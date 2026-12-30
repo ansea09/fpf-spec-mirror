@@ -6,12 +6,12 @@ section_id: "C.40.EV:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.EV/C.40.EV__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.40.EV — Explain and Shape Evolvability"
   - "C.40.EV:4 — Solution"
-line_start: 107993
-line_end: 108092
+line_start: 108353
+line_end: 108452
 dependencies:
   - "C.18"
   - "C.19"
@@ -55,13 +55,13 @@ If the better performer changes with the setting, compare keeping both specialis
 - In neuroevolution identify the program or settings that generate the next candidates. Compare starting behaviour, then what develops during like training. Equal starts on a test can hide different rates of learning.
 - For [cultural transmission](https://fpf.tools/C.36:4), identify the practices, demonstrations and means of learning available to newcomers. Who saw which demonstrations? Which practice could they reconstruct and what could they demonstrate in turn? Separate access while learning from support during use. Who could restore the conditions for others to learn?
 
-**What accumulated?** Trace a later improvement to an earlier contribution the recipient could build on. Compare what newcomers achieve with that contribution, with equally long practice and comparable help but without it, and on a first unaided attempt. Follow what each can make available in turn. Earlier success can reflect faster learning in company. To claim a result beyond independent discovery, establish what an individual could have developed under the stated limits. A failed attempt alone leaves that question open.
+**What accumulated?** Trace a later improvement to an earlier contribution the recipient could build on. To learn what newcomers can do unaided, observe their first attempt before exposing them to the contribution. Compare practice with and without it using matched newcomers, equal time and comparable other help. Account for any effects of the initial attempt. Follow what each can make available in turn. Earlier success can reflect faster learning in company. To claim a result beyond independent discovery, establish what an individual could have developed under the stated limits. A failed attempt alone leaves that question open.
 
 **Where did the improvement occur?** Hold the achievement fixed. When one contribution changes, what else must adjust to compensate? A final success may be the product of correction. Work back through the corrections. Which earlier attempts could each correction turn into the result recorded afterwards? Keep those compatible with the preparation and all the evidence together. If none remains, check the account of the correction and the evidence. One remaining attempt identifies it on those assumptions. With several, look for a reading while the histories still differ. Before replacing an attempt, keep what will let you judge how it was produced and what else it could have developed into. If the record is gone, a new trial can show a possibility without recovering the past. See §5.1.
 
 #### C.40.EV:4.3 - Trace selection into what the successor receives
 
-Follow a difference to the first choice it could affect. Was a variant produced, expressed, noticed, eligible and selected? What gave it a greater or smaller share in the next generation? What was actually passed on, to whom and with which means of development? Resemblance alone leaves both transmission and independent discovery possible.
+Follow a difference to the first choice it could affect. Start with the attempts, including those never submitted. Compare what was produced and what survived any correction with what the evaluator could inspect. Use the submissions, assessments and decisions to distinguish what was eligible, noticed and selected as far as the evidence allows. Trace what each recipient got and could change back to its sources. Compare the resulting shares with those the selection rule predicts or permits. A selection can leave no usable copy, and an excluded version can still reach a recipient by another route. Resemblance alone leaves both transmission and independent discovery possible.
 
 **Could learning steer evolution even if every learnt change is lost?** Compare the same starting variants with and without the opportunity to learn. Which would contribute under the stated selection rule? If training changes the contributors, the next generation can inherit different starting material even when none of the acquired changes travels. In neuroevolution check separately which weights are reset. Keep the selected contributors fixed and trace what would differ if the trained state travelled too. Where the two changes depend on each other, compare the attainable combinations. Charge each for its training and transmission. A difference in the selected contributors need not change the next generation's capabilities. Follow their contributions through development again.
 

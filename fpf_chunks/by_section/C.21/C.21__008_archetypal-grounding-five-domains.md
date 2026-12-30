@@ -6,12 +6,12 @@ section_id: "C.21:6"
 section_title: "Archetypal Grounding (five domains)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.21/C.21__008_archetypal-grounding-five-domains.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.21 — Field Health & Structure (Discipline-CHR)"
   - "C.21:6 — Archetypal Grounding (five domains)"
-line_start: 70759
-line_end: 70794
+line_start: 70913
+line_end: 70948
 dependencies:
   - "A.10"
   - "A.17-A.18"
@@ -62,7 +62,7 @@ For example, count a claim as replicated if at least one independent team reprod
 
 #### C.21:6.2 - Biomedicine: evidence resolution without ratio substitution
 
-An editor asks whether the corpus lets a reviewer locate support for each biomedical claim and how much support is cited. Choose the unit and the relation before asking for a count. `EvidenceUnitResolution = claim` under `ClinicalClaimSegmentation-3` says where support can be attached. `SupportAnchorsPerClaim = 2.4 anchors/claim` gives an average across the declared corpus. The same average can occur when some claims have no anchor, so inspect the claim-to-anchor links if coverage of every claim matters. Counting claims per artifact answers a question about documents. For replication, choose the tested claims, independent cohorts and 36-month window used by `ReproducibilityRate`.
+An editor asks whether the corpus lets a reviewer locate support for each biomedical claim and how much support is cited. Choose the unit and the relation before asking for a count. `EvidenceUnitResolution = claim` under `ClinicalClaimSegmentation-3` says where support can be attached. `SupportAnchorsPerClaim = 2.4 anchors/claim` gives an average across the declared corpus. The same average can occur when some claims have no anchor, so inspect the claim-to-anchor links if coverage of every claim matters. Counting claims per artifact answers a question about documents.
 
 #### C.21:6.3 - Software performance engineering: explicit cross-local use
 
@@ -80,5 +80,5 @@ For two independent selections of work, the chance of encountering different tra
 
 #### C.21:6.5 - Evolutionary architecture: banded disruption
 
-`DisruptionBalance` is computed over one declared corpus and method edition. The result is interpreted against an explicit target band and distance rule; a higher raw value is not automatically healthier. Architecture decision records and fitness tests remain inputs or neighboring objects, not evidence that the field itself is healthy.
+`DisruptionBalance` is computed over one declared corpus and method edition. Suppose the receiving policy prefers smaller distance to a target band, measured by the gap to its nearest edge outside the band and zero inside it. A rise that leaves the reading below the band improves its standing. The same rise starting above the band makes it worse. Use the band's actual distance rule (§4.2). Architecture decision records and fitness tests remain inputs or neighboring objects, not evidence that the field itself is healthy.
 

@@ -6,12 +6,12 @@ section_id: "E.10.D1:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.D1/E.10.D1__010_consequences.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.10.D1 — Recovering What “Context” Means in Use"
   - "E.10.D1:9 — Consequences"
-line_start: 126412
-line_end: 126419
+line_start: 126833
+line_end: 126840
 dependencies:
   - "A.1.1"
   - "A.2.6"

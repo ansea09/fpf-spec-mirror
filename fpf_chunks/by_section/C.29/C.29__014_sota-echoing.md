@@ -6,12 +6,12 @@ section_id: "C.29:13"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29/C.29__014_sota-echoing.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.29 — Mathematical Lens Use"
   - "C.29:13 — SoTA-Echoing"
-line_start: 79224
-line_end: 79276
+line_start: 79402
+line_end: 79454
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -65,7 +65,7 @@ keywords:
 
 **Question and selected line.** How should a practitioner choose and bound a mathematical representation before relying on its result? Adopt problem-first domain modeling as the first-use Method: recover the question and required precision, choose an adequate construction from known structure and available data, compute its consequence, and check the application conditions. Adapt C.29 as assistance with missing correspondence, loss and transfer conditions, not a preliminary hierarchy of forms.
 
-**Same-case comparison.** In §4.4, give both approaches the same arrivals, routing, service assumptions, four-job prefix, two service-time variations and a reader who can use maxima and minutes-per-hour arithmetic. To distinguish throughput from latency, construct the departures from arrivals and station availability. A form still needs this calculation. The direct queue method suffices when it already explains the calculation and its limits.
+**Same-case comparison.** In §7.6, give both approaches the same arrivals, routing, service assumptions, four-job prefix, two service-time variations and a reader who can use maxima and minutes-per-hour arithmetic. To distinguish throughput from latency, construct the departures from arrivals and station availability. A form still needs this calculation. The direct queue method suffices when it already explains the calculation and its limits.
 
 For a new line, “4 jobs/hour” alone leaves open what each service interval covers. Restoring the omitted inspection changes the rate to 3. Use §4.1 to recover any missing correspondence and §4.5a when the decision relies on actual capacity.
 

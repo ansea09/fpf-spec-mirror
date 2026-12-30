@@ -6,12 +6,12 @@ section_id: "C.24:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.24/C.24__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.24 — Plan Tool or Service Calls for a Fixed Action (C.Agent-Tools-CAL)"
   - "C.24:4 — Solution"
-line_start: 73075
-line_end: 73246
+line_start: 73227
+line_end: 73398
 dependencies:
   - "A.10"
   - "A.15"
@@ -130,7 +130,7 @@ A `commitTrigger` names the condition for using a specified plan. If the holder 
 
 **Can I defer producing part of the answer?** Separate what the next operation needs from what a later recipient requires. What could I release now and recover after peak demand? Include the inputs, rights, version and state needed for recovery. Compare both orders by [§4.1](https://fpf.tools/C.24:4.1), charging the recovery time and cost. A fresh run can give a usable new answer while leaving the original outcome unknown. If the job requires that earlier observation, establish how to recover it.
 
-**When the plan fails, what needs changing?** Recover the instruction and the state reached. Would the intended calls, correctly executed, have supplied what was ordered? Could the performer identify the right operation and inputs at the time? Check what actually ran and whether the result reached its next use (ATC-5). At a departure from the plan, what could the performer recognise and still change? Revise from the state left by the attempt. Resolve an uncertain effect of an earlier call before repeating it if repetition could break a commitment.
+**When the plan fails, what needs changing?** Recover the instruction and the state reached. Would the intended calls, correctly executed, have supplied what was ordered? Could the performer identify the right operation and inputs at the time? Check what actually ran and whether the result reached its next use (ATC-5). At a departure from the plan, what could the performer recognise and still change? Revise from the state left by the attempt. If repetition could break a commitment, hold the repeat. Use a receipt, a status check tied to that request or evidence of the effect itself to establish what has already taken effect and what the provider could still do. Acceptance alone can leave both open. While the effect remains uncertain, look for a permitted route that works in all remaining cases, including partial completion, a late success or no reply (§4.1).
 
 When no admitted route fits, return the rejected choices and the binding constraint. Did [selection discard a usable route](https://fpf.tools/C.40:4.2.10)? If each situation admits a route but you cannot tell which to take, [design a probe that leaves a usable route for each possible reply](https://fpf.tools/C.39.INV:4.3.1). If even full knowledge leaves a situation without a route, [work out what operation could connect a reachable start to a feasible finish](https://fpf.tools/C.39.INV:4.4.1). Submit any new Method for admission (A.3.1). Reuse recorded answers under a new order where their validity carries over. Obtain missing grounds where the old order stopped early or the new one changes what is observed.
 
@@ -212,5 +212,5 @@ An existing plan in ordinary prose can suffice. Include material dependencies, c
 
 #### C.24:4.7 - Closure and worked cases
 
-When asked for a plan, return a `CallPlan` with an order and budgeted route that meet the requirements, or report what prevents you from offering one (§4.1). After a bounded route probe, state in the `CheckpointReturn` whether to probe again, stop, use a previously adopted route whose conditions now hold, or seek the still-required adoption decision. When the action reopens, return to the commission or the corresponding domain prescription, A.15.7 or C.11 decision. Use the applicable neighbouring pattern when pool treatment, selector declaration, readiness, execution or publication becomes the question.
+When asked for a plan, return a `CallPlan` with an order and budgeted route that can complete the specified action within its applicable limits, or report what prevents you from offering one (§4.1). After a bounded route probe, state in the `CheckpointReturn` whether to probe again, stop, use a previously adopted route whose conditions now hold, or seek the still-required adoption decision. When the action reopens, return to the commission or the corresponding domain prescription, A.15.7 or C.11 decision. Use the applicable neighbouring pattern when pool treatment, selector declaration, readiness, execution or publication becomes the question.
 

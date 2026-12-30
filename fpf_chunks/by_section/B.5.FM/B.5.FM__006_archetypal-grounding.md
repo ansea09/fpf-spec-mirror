@@ -6,12 +6,12 @@ section_id: "B.5.FM:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.FM/B.5.FM__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.FM — Construct a Model for the Question"
   - "B.5.FM:5 — Archetypal Grounding"
-line_start: 55043
-line_end: 55108
+line_start: 55115
+line_end: 55182
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -64,7 +64,7 @@ Allowing ambient air to reach the gas space changes the model: gas pressure can 
 
 How many binary strings of each length avoid consecutive 1s? We have a restriction but no recurrence.
 
-Let r_n count valid length-n prefixes that are empty or end in 0 and b_n those ending in 1. Every valid prefix can receive 0, while only the r_n prefixes can receive 1. The appended symbol determines the new group. Deleting it recovers a unique predecessor, so each extension counts once.
+Try appending each symbol. A new violation must involve the appended symbol and its immediate predecessor. Which prefixes would let us append 1? Group them together (§4.2). Let r_n count valid length-n prefixes that are empty or end in 0 and b_n those ending in 1. Every valid prefix can receive 0, while only the r_n prefixes can receive 1. The appended symbol determines the new group. Deleting it recovers a unique predecessor, so each extension counts once.
 
 ```text
 r_0 = 1, b_0 = 0
@@ -89,4 +89,6 @@ Use the relation between attempted action, observation and feedback to ask wheth
 Now suppose twelve independent stations provide the required task-specific feedback and can be used concurrently. The serial calculation no longer describes the work. If the order allows station feedback and each station supplies the four-minute attempt and two-minute feedback in parallel with the others, assign one learner to each station for the same six minutes. Compare the remaining activities with the 54 minutes available. If the order specifies observation by the instructor, feedback from the stations alone leaves that part of the order open. If the intended event is instead a demonstration with no individual practice, the individual-feedback relation does not impose that practice on it. Clarify the event's purpose before treating this scheme as applicable.
 
 The same question-forming move can use a measurement scheme: a shared column label, such as temperature, leaves the relevant quantity, observing conditions and aggregation to be recovered before combining records. If the existing documentation establishes their suitability, use that answer. The scheme supplies a question, not a compulsory new measurement.
+
+**Can we match the relations together?** For example, a smaller wing in a wind tunnel may have the right shape. To compare the effects of viscosity, check the Reynolds number, which in a given fluid at fixed conditions varies with the product of flow speed and a length such as the wing chord. To compare compressibility, check the Mach number, the ratio of flow speed to sound speed. In the same gas at the same temperature and pressure, halving that length requires twice the speed to match the Reynolds number. That doubles the Mach number. A match on one ratio can defeat another. Return to §4.3 to decide which departures matter for the intended inference.
 

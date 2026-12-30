@@ -6,12 +6,12 @@ section_id: "C.16.P:5"
 section_title: "Trigger split"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.P/C.16.P__007_trigger-split.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.16.P — Restore Precision to Characteristic and Scale Wording"
   - "C.16.P:5 — Trigger split"
-line_start: 67174
-line_end: 67188
+line_start: 67334
+line_end: 67348
 dependencies:
   - "A.17"
   - "A.18"
@@ -38,8 +38,8 @@ keywords:
 | `axis` or `dimension` | Is this a `Characteristic`, coordinate in a characteristic space, mathematical factor, latent coordinate, structural aspect, or ordinary explanatory direction? What does it distinguish or predict here? | `Axis` or `dimension` as self-evident ontology. |
 | `feature` or `property` | Is this an observed feature, characteristic, model feature, entity property, relation property, or ordinary prose? | `Feature` or `property` as automatic characteristic. |
 | `strong` or `weak` | Does it state a degree of a characteristic or another claim? For a degree, on which scale and under which comparison reference or comparator set? | A degree of a characteristic without its scale. |
-| `robust` | Robust to what perturbation, under which scale, comparison, loss, or preserved-structure and lost-structure? | Robust as general praise. |
-| `level` | Which entities or values are ordered, and by what relation? Use C.29.PO when the comparison relation remains to be established. For a rating, recover the category and measurement scale. For a part and its encompassing whole, recover their kind and the constituent relation (C.39.SA:4). For membership in a control layer, identify the organizing function. When an ordering, exchange or influence across layers matters, establish that particular relation. When its Methods are claimed as constituents of one Method, establish that composition. For model refinement, hold the inquiry and interpretation fixed. Under B.5.MR:4.2–4.3 a strict refinement admits at least one answer, preserves the broader requirements in all admitted cases and excludes a previously possible answer. | A new rating, a move to a constituent or a deeper place in a hierarchy used as proof of model refinement. |
+| `robust` | Find the disturbances the claim covers in the operating limits, test conditions or derivation. Identify the reference and what is claimed to stay true or how much the result can change on the stated scale. For a model, try the disturbance on a relation or prediction the claim concerns. For a proposed use, compare the resulting changes with what that use can tolerate and any applicable limit. | Robust as general praise. |
+| `level` | Which entities or values are ordered, and by what relation? Use C.29.PO when the comparison relation remains to be established. For a rating, recover the category and measurement scale. For a part and its encompassing whole, recover their kind and the constituent relation (C.39.SA:4). For membership in a control layer, identify the organizing function. When an ordering, exchange or influence across layers matters, establish that particular relation. When its Methods are claimed as constituents of one Method, establish that composition. For model refinement, hold the inquiry and interpretation fixed. Under B.5.MR:4.2–4.3 a strict refinement admits at least one completion. Every such completion, interpreted in the earlier model’s terms, satisfies that model’s assertions, and at least one previously possible answer to the question is ruled out. | A new rating, a move to a constituent or a deeper place in a hierarchy used as proof of model refinement. |
 | `indicator` | Indicator of what characteristic or claim, through which direct relation? If it is a proxy, what is the proxy relation and distortion risk? | Indicator as the indicated property. |
 | `threshold` | What condition must which values satisfy? Does it apply to each reading or to a summary (§4.1)? Identify the applicable comparison operator, cut value, band, region or dominance condition; any scalarization policy; the comparison reference or comparator set; any gate or acceptance relation used by the claim; and necessary applicability or stop conditions. Add an explanatory non-use guard only under F.19:4. | Threshold as characteristic, measure, scalar score, decision, or proof by itself. |
 | `benchmark` | Benchmark for which characteristic, comparison set, front, archive, or harness? | Benchmark result as proof or release. |

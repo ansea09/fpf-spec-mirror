@@ -6,12 +6,12 @@ section_id: "A.6.RSIG:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RSIG/A.6.RSIG__012_sota-echoing.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.RSIG — Recognition Signatures: Find the Defining Episteme for a Description"
   - "A.6.RSIG:11 — SoTA-Echoing"
-line_start: 16771
-line_end: 16783
+line_start: 16891
+line_end: 16903
 dependencies:
   - "A.6"
   - "A.6.P"
@@ -22,7 +22,7 @@ keywords:
 
 ### A.6.RSIG:11 - SoTA-Echoing
 
-How little can we say and still direct a reader to the right account? Keep the shortest cue shown to lead the intended reader to the right account in that setting. Recheck when the task, context, reader's preparation or available editions change.
+How little can we say and still direct a reader to the right account? Try removing a detail. Could the remaining words and surroundings send the reader elsewhere, leave them with no reason to look or conceal a condition they need before relying on what they find? Check proposed omissions together. Among the versions tried, keep the shortest shown to lead the intended reader to the right account in that setting (§4.2.1). Recheck when the task, context, reader's preparation or available editions change.
 
 | Recognition question | Source contribution | Connection to this pattern | Use and limits |
 | --- | --- | --- | --- |

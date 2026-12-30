@@ -6,12 +6,12 @@ section_id: "E.24.CD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.24.CD/E.24.CD__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.24.CD — Ontic Candidate Detection and First-Use Disposition"
   - "E.24.CD:4 — Solution"
-line_start: 142897
-line_end: 142971
+line_start: 143325
+line_end: 143401
 dependencies:
   - "A.1"
   - "A.14"
@@ -56,10 +56,10 @@ keywords:
 
 Start from the work that is blocked, not from the shape of the source material.
 
-Ask these four questions in order:
+Work through the following questions in order. If all you have is an expression, first look at a passage or task in which someone has to use it. Follow the instruction to the result it should give them, or ask the intended recipient what they need from it. Keep the use open if you can only suggest one.
 
 1. **What must the recipient establish, decide or do?** Name the comparison, classification, publication, repair, decision, or other practical use.
-2. **What is that use about?** Name the subject, claim, or source expression without treating its card, row, filename, diagram, or field bundle as the answer.
+2. **What is that use about?** Follow the required result back to the thing to be examined, acted on or referred to. Try changing that thing while leaving the wording in place. Name the subject, claim or source expression the use depends on. For a card, row, filename, diagram or field bundle, use §4.2.
 3. **Which current pattern already governs the needed claim?** Name the predicate or judgment that would let the work proceed.
 4. **What follows for the original work?** If the claim supplies the answer, give it. If it supplies one premise, establish what connects it to the other premises the recipient needs. A remaining gap can concern how the parts interact, which cases a model must distinguish, or an ordinary matter of fact. Select the disposition in §4.1 for the claim that is open.
 
@@ -86,7 +86,7 @@ When a durable public `U.*` kind is also proposed, `E.24.UK` returns its separat
 
 #### E.24.CD:4.2 - Recover objects hidden by a visible form
 
-For a project card, row, schema, or diagram, inspect only what the current work consumes:
+For a project card, row, schema or diagram, take a field or feature on which the work depends. For a proposed form, try filling it from the instructions. For an existing entry, check how it could have arisen and, where needed, how it did. Compare what this can establish with what the recipient needs to infer. Try another way the same entry could have arisen. If the answers differ, check the source rule, the actual work or both as needed. Use the following questions only for the distinctions the work needs.
 
 1. Which filled statements are claims, and what is each claim about?
 2. Which entities or non-entity values are independently identified under their direct patterns?
@@ -96,6 +96,8 @@ For a project card, row, schema, or diagram, inspect only what the current work 
 6. For a suspected overread of the visible form, use `F.19`'s grounded-contribution test and state the correction that changes the needed claim or next action.
 
 A field label is not a `SlotSpec`. `A.6.5` governs the declaration: a reusable `SlotSpec` appears only inside a `RelationSignature` for an already recovered direct relation and only when a named later use needs that declaration. A row value is not an actual relation participant merely because it occupies a column.
+
+For a formal conflict, identify the claims, their common interpretation and the rules under which they cannot hold together. To exclude a way of working on these grounds, trace the constraints to the operations or terms that would require them to hold together. Check their meaning, units and scope. Does the conflict rule out every acceptable performance? Where different constraints apply to different alternatives, check which alternatives each conflict excludes. Retain the formal result even if its bearing on the work remains open (C.29 and §5.8 below).
 
 #### E.24.CD:4.3 - Open E.24 when cross-pattern pressure is concrete
 

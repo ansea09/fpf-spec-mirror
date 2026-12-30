@@ -6,12 +6,12 @@ section_id: "E.5.2:5"
 section_title: "Archetypal Grounding (System / Episteme)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.5.2/E.5.2__006_archetypal-grounding-system-episteme.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.5.2 — Notational Independence"
   - "E.5.2:5 — Archetypal Grounding (System / Episteme)"
-line_start: 119816
-line_end: 119833
+line_start: 120204
+line_end: 120221
 dependencies:
   - "A.6.3.RT"
   - "A.6.3.RT.OE"
@@ -27,7 +27,7 @@ A pattern describes a pump boundary by specifying which components belong to the
 
 The table's reading convention assigns membership through a field value. The diagram's convention assigns it through enclosure. The table and diagram are the two expressions being compared. Their semantic mapping relates entries to labelled components and membership values to placement relative to the line. Both expressions preserve the membership claims.
 
-The diagram can help the user examine connections across the boundary. That operation depends on the represented connections and their interpretation. The boundary's meaning remains available if the table, or another notation that preserves the membership claims, replaces the diagram.
+The diagram can help the user examine connections across the boundary. That operation depends on the represented connections and their interpretation. A table of membership can replace the diagram for locating parts inside or outside that boundary. To trace a pipe across it, we still need to know which parts the pipe connects. For an installed pump, check those connections on the equipment or in a record that covers the installation as it stands.
 
 In the episteme case, F-G-R assurance components can be described in prose and represented in a diagram. Explain which elements denote the assurance components and which relations denote their connections. A triple-store serialization stores this content using tooling conventions. Its storage names do not define the components.
 
@@ -37,5 +37,5 @@ A project instruction permits a motor to start only while both the clamp-closed 
 
 The sketch shows an event order but omits the required overlap: it does not rule out the clamp reopening before pressure arrives.
 
-To replace this instruction, show the overlap at start and preserve the permitted starts. Either signal can arrive first and both must still hold. An ordered trace can instead show one compliant run if it establishes both signals at start.
+To replace this check, require both signals to hold at start. This check alone rules out neither arrival order. Retain any further conditions for permission to start. An ordered trace can instead show one run satisfying this check if it establishes both signals at start.
 

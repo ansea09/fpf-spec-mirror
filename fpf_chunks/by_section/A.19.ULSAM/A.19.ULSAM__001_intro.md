@@ -6,12 +6,12 @@ section_id: "A.19.ULSAM:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.ULSAM/A.19.ULSAM__001_intro.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.19.ULSAM — Unified Lawful Scale Aggregation Mechanism"
   - "A.19.ULSAM:intro — Intro"
-line_start: 43993
-line_end: 44000
+line_start: 44046
+line_end: 44053
 dependencies:
   - "A.19.CPM"
   - "A.19.SelectorMechanism"
@@ -35,5 +35,5 @@ keywords:
 > **Status:** Stable
 > **Normativity:** Normative (unless marked informative)
 
-**Use this when** you need an aggregate such as total mass, an overall risk measure or a mean score. State what the aggregate must mean and which contributors it covers. Resolve the fold and its conditions, then check the inputs. If separate measures already answer the receiving question, stop without folding. Make the actual contributors recoverable. A separate ContributorSet result is optional.
+**Use this when** you need an aggregate such as total mass, an overall risk measure or a mean score. State what the aggregate must mean and which contributors it covers. Resolve the fold and its conditions, then check the inputs. If separate measures already answer the receiving question, omit the fold unless the aggregate or the calculation itself is also required. Make the actual contributors recoverable. A separate ContributorSet result is optional.
 

@@ -6,12 +6,12 @@ section_id: "G.4:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.4/G.4__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.4 — CAL Authoring for a CG-Frame: Operators, Acceptance Clauses, Evidence Wiring"
   - "G.4:1 — Problem frame"
-line_start: 156123
-line_end: 156138
+line_start: 156629
+line_end: 156644
 dependencies:
   - "A.10"
   - "A.13"
@@ -68,7 +68,7 @@ CAL authoring starts from:
 When selection, comparison, aggregation or set formation depends on these declarations, publish an auditable **CAL Pack** that does the following.
 
 1. defines *what operators exist* and what they are allowed to do over CHR types,
-2. externalizes *fit-for-purpose acceptance* as typed predicates whose use is bounded by an exact `ClaimScope`, any evaluation window required by the predicate or receiving use, and any separate qualification window that limits use, and
+2. states what an evaluator must establish about which results before accepting them for the intended use, specifying for each test (a typed predicate) the exact `ClaimScope`, any evaluation window required by the test or the receiving use, and any separate qualification window that limits its use, and
 3. binds these choices to an evidence wiring surface (lanes, provenance anchors, policy pins, and refresh triggers) so that downstream selection, logging, parity, and shipping can cite *stable ids* rather than re‑inventing semantics.
 
 Use this kit to author and publish CAL declarations at design time. Use `G.Core` for shared Part G invariants, `CG‑Spec` for the comparison legality gate and `CN‑Spec` for governance.

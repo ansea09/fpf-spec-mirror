@@ -6,12 +6,12 @@ section_id: "A.19.SPR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SPR/A.19.SPR__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.19.SPR — Repair State and Status Wording"
   - "A.19.SPR:4 — Solution"
-line_start: 40977
-line_end: 41083
+line_start: 41022
+line_end: 41128
 dependencies:
   - "A.10"
   - "A.16"
@@ -84,7 +84,7 @@ A relation, classification, assertion episteme, evaluation result, decision resu
 
 #### A.19.SPR:4.1 - Repair
 
-For ordinary prose, inspect the sentence and the nearby text needed to recover its participants and referents:
+For ordinary prose, start with the sentence and its neighbours. If several readings fit, find a condition required by one reading. Try changing it while keeping the others fixed where possible. If other conditions must change with it, check the readings on that combination. A technician can lose access while the pump readings stay the same. Check the rule, the source of the message or the speaker’s account to see which change would affect the statement. If the claim concerns the equipment, check the corresponding observations (§5.1). Then:
 
 1. **Find the item.** For system-role wording, distinguish a local system-role kind, an obtaining assignment, its state condition, the world-side assignment-state relation, and an assertion about either. Do not stop at bare `role`.
 2. **Write the claim.** Say that the item has a value, that a relation obtains, that an assertion or result says something, or that a project record has a field value.

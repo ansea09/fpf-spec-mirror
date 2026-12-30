@@ -6,12 +6,12 @@ section_id: "B.5.QD.CF:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.QD.CF/B.5.QD.CF__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.QD.CF — Reformulate a Problem by Examining Its Conflicting Assumptions"
   - "B.5.QD.CF:1 — Problem frame"
-line_start: 56133
-line_end: 56140
+line_start: 56221
+line_end: 56228
 dependencies:
   - "B.1.5.EW"
   - "B.5.FM"
@@ -25,9 +25,9 @@ keywords:
 
 ### B.5.QD.CF:1 - Problem frame
 
-**Use this when** an account makes needed outcomes appear incompatible and you need to find what could change without losing the purpose of the work. Two requirements may concern different operating conditions, yet the model gives them one setting. A familiar means of obtaining one result may obstruct another result, although that means has never been shown necessary.
+**Use this when** an account makes needed outcomes appear incompatible and you need to find what could change without losing the purpose of the work. Two uses may call for different settings, yet the model assigns the same setting to both. A familiar means of obtaining one result may obstruct another result, although that means has never been shown necessary.
 
-**First useful move.** Identify which demands must hold together for the wanted result, and what makes you think they conflict. A shared condition may rule out the whole combination while every pair is compatible. For example, a setting must reach at least 6 during work and stay at most 2 during quiet operation. A third demand, using the same setting for both, makes the three incompatible. Whether the device may change settings between conditions is a question about its design and use.
+**First useful move.** If you start with a disagreement, follow each reading into the work. If anyone has proposed a change, imagine supplying exactly what it would give the participants. Follow what they could then do. If the work stops, compare what the next step uses with what the participant can obtain. Use that comparison to propose a test of success. Establish which results and limits have to hold together. Trace them back to any step, part or resource they depend on. Check what forces the apparent conflict. A common way forward may suffice unless settling the disagreement is itself required ([C.22.2 §2.1](https://fpf.tools/C.22.2:2.1)). A choice that several uses share can prevent serving them all even when each pair of premises is consistent. If separate choices would work, establish what imposes a shared choice and whether anyone could make the change in time (§§4.3–4.4, 5.1).
 
-State the requirements in ordinary language. Obtain help with an unfamiliar inference. Give the retained requirements, the premise you changed and any remaining obstacle. Sometimes the useful result is an impossibility under the retained conditions, followed by a decision about which requirement can change. Use an adequate existing solution. If all that remains is to choose an accepted trade-off, compare the options.
+Say what each participant needs to achieve and what limits the work. Obtain help with an unfamiliar inference. Explain which results and limits you kept, which premise you changed and what still stands in the way. An impossibility proof can help whoever sets the terms decide whether to change them. Use an adequate existing solution. If all that remains is to choose an accepted trade-off, compare the options.
 

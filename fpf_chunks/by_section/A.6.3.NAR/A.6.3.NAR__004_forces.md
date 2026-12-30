@@ -6,12 +6,12 @@ section_id: "A.6.3.NAR:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.NAR/A.6.3.NAR__004_forces.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.3.NAR — Structure-to-Narrative Rendering"
   - "A.6.3.NAR:3 — Forces"
-line_start: 23635
-line_end: 23644
+line_start: 23767
+line_end: 23776
 dependencies:
   - "A.10"
   - "A.22.CGUS"
@@ -47,7 +47,7 @@ keywords:
 | --- | --- |
 | Selected source structure vs reader sequence | A reader often needs an ordered path, while the selected source structure may be a graph, mechanism, option set, architecture, or evidence field rather than a line. |
 | Engagement vs truth boundary | Tension, viewpoint, protagonist, and pacing can help attention, but they do not widen truth, evidence, authority, ethical permission, or admissible downstream use. |
-| Compression vs recoverability | A narrative foregrounds some structure and leaves other structure behind. The useful loss must be visible. |
+| Compression vs recoverability | A sequence can make it easy to follow one path but hide another option or suggest that a predecessor was indispensable. Which alternatives and dependencies must readers still be able to recover? |
 | Event comprehension vs non-event structure | Some selected source structures involve events and actions; others involve dependencies, constraints, alternatives, or architectures. The pattern must support both without forcing a fiction model. |
 | Domain richness vs a usable common method | Narrative domains use different ordering, viewpoint and evaluation conventions. Use the relevant domain distinctions while keeping the source-to-sequence comparison explicit. |
 

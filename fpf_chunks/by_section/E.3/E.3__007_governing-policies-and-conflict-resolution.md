@@ -6,12 +6,12 @@ section_id: "E.3:6"
 section_title: "Governing policies and conflict resolution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.3/E.3__007_governing-policies-and-conflict-resolution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.3 — Principle Taxonomy, Precedence and Agent Autonomy Profiles (ABL)"
   - "E.3:6 — Governing policies and conflict resolution"
-line_start: 115541
-line_end: 115615
+line_start: 115925
+line_end: 115999
 dependencies:
   - "E.1"
   - "E.2"
@@ -37,7 +37,7 @@ keywords:
 
 **Notes.**
 * BLP is a constitutional policy (E.2) governing an activated scale comparison. E.5 Guard‑Rails and applicable B.3 assurance floors retain their force. A project can apply a separate generality preference only under the conditions its policy specifies.
-* Wherever **NQD/E/E‑LOG** promotes illumination telemetry to dominance (via an explicit **CAL** policy; **policy‑id recorded in SCR**), **BLP adopts that lens** rather than overriding it (see E.2 BLP‑6).
+* Wherever **NQD/E/E‑LOG** promotes illumination telemetry to dominance (via an explicit **CAL** policy; **policy‑id recorded in SCR**), include the result the policy specifies for that report (C.17 §5.1) when deciding whether one admissible option dominates another under BLP. Apply it with the other declared objectives (see E.2 BLP‑6).
 * Any exception to policy **MUST** include a DRR with rationale and expiry.
 * **BLP Override (Waiver).** A waiver is needed only when an applicable declared generality policy would otherwise decide the use and its exception rule is invoked. Name that policy, the rationale, responsible review System and direct responsibility basis, expiry/review, and the evidence required by the exception. Apply C.19.1's waiver and debt conditions. Ordinary bounded specialization is not an override. Add an AutonomyProfileId and GateDecision authority only when an independently applicable agentic profile governs the action.
 
@@ -45,7 +45,7 @@ keywords:
 
 **BLP — Bitter-Lesson Hooks into Precedence**
 1) **Comparison and tie-breaking.** Under E.2 BLP-2, compare usable performance over the declared range and receiving conditions, with uncertainty in the contrast and applicable α/δ tolerances. When the comparison yields no scale-based preference, identify whether it establishes equivalence, establishes a trade-off or leaves the order open. A declared generality policy can settle the case if its terms cover that outcome and higher rules permit the choice.
-2) **Procedure and search.** Select a positive procedure or general search under the task/control requirements and applicable policy. A mandated safety procedure keeps its force. BLP adds no universal prohibition-first rule or waiver for a fixed procedure.
+2) **Procedure and search.** Trace where the task calls for a particular action and where the agent needs a choice. Select a positive procedure or general search within the limits on that choice set by the applicable policy. A mandated safety procedure keeps its force. BLP adds no universal prohibition-first rule or waiver for a fixed procedure.
 3) **Publication.** A BLP precedence result retains the policy/edition and comparison basis. For a full audit publish the material resource and assurance accounts under E.2 BLP-1d and the references under BLP-1e. Use G.11 for refresh. A bounded use alone calls for no audit. Check any scale claim, generality policy and independently applicable requirements (§6).
 
 **ABL — Autonomy‑Budget & Oversight Profiles (GateProfile)**
@@ -72,7 +72,7 @@ Compare the profiles below on those terms, including who can authorise execution
 * **Exploration discipline.** When a live C.19 pool constrains the `CallPlan`, cite its `PoolPolicyResult`. Include the `EmitterPolicy` used by the plan and `explore_share` only when the plan uses that profile, including `0` when it explicitly plans no exploration. Apply the declared profile's exception rule to a deviation; do not invent live-pool refs after the action is fixed and pool treatment is irrelevant.
 * **Provenance.** L1+ MUST emit a **CallGraph** with Service/Method editions, any used EmitterPolicyRef, budget deltas, and observation hooks (C.Agent‑Tools‑CAL **ATC‑5**).
 * **BLP conformance.** Apply E.2 BLP when selection makes a scale claim or invokes a declared generality policy, retaining its α/δ tolerances and conditional debt requirements. L2+ alone does not establish a scale claim. A profile that independently requires a fuller comparison or audit must state that trigger and basis; its other budget, oversight and assurance duties remain binding.
-* **Learning/Adaptation.** L3–L4 MAY enable adaptation only under product permission, change authority, E.5 and privacy controls. L0–L2 retain their profile default off unless their authorized policy change documents mitigation. Remaining fixed needs no BLP waiver; changing an applicable product requirement follows that requirement's exception rule.
+* **Learning/Adaptation.** L3–L4 MAY enable adaptation only under product permission, change authority, E.5 and privacy controls. L0–L2 retain their profile default off unless their authorized policy change documents mitigation. Remaining fixed needs no BLP waiver; for an exception to a product rule, follow its exception procedure where one applies. Otherwise obtain an authorized change before departing from that rule.
 * **Authority at a gate or pause.** Use the profile’s **gate decisions and pause/resume hooks**. Recover the governing terms for the particular action. They may reserve a judgement to a person, authorize another System to make it within a specified remit, or require several holders to act together. A sentinel that signals a pause supplies the signal. Authority to permit resumption comes from the applicable rule. First distinguish authority to decide from a decision already in force. If the profile permits a standing resolution, establish that it covers this action, budget and window. Obtain a fresh decision wherever the profile requires one.
   * **L0–L1:** execution MAY start only after a **GateDecision** authorizing the CallPlan is present in the declared window.
   * **L2:** sentinels MUST be able to pause execution; resumption requires a new **GateDecision** recorded in the DecisionLog.

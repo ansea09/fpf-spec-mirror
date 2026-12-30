@@ -6,12 +6,12 @@ section_id: "F.12:7"
 section_title: "Evaluation shapes"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.12/F.12__008_evaluation-shapes.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.12 — Evaluate Promise Fulfilment from Work Evidence (Service Acceptance)"
   - "F.12:7 — Evaluation shapes"
-line_start: 149349
-line_end: 149382
+line_start: 149777
+line_end: 149810
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -75,7 +75,7 @@ If the promise covers the entire interval, what limits the change between readin
 
 Otherwise a compliant history exists. At each time take the point of $[a(t),b(t)]$ nearest $L$. This gives $\max(a(t),\min(L,b(t)))$. It fits the readings and stays in band during the required period. Taking a minimum or maximum preserves the common rate bound, since none of the arguments changes faster. With additional restrictions, including a shared calibration error, check the candidate histories against them. Failure of one candidate alone leaves others to examine. Without grounds for extending readings, they may settle only the sampled values.
 
-For a promise covering an entire product, also establish what each measurement warrants at other locations. Use the agreed sampling and uncertainty rules for the actual subject. Recover the evaluation Work and its exact application where required (R4). A ClauseStatus follows through its own rule ([§9.2](https://fpf.tools/F.12:9.2)).
+For a promise covering an entire product, also establish what each measurement warrants at other locations. A direct test covering the product may suffice. To try extending a point reading, trace what could vary between the locations and look for a bound on that difference in the material properties, arrangement and operating conditions. If you can bound the difference, widen the interval for the measured point by that bound and check which locations and times it covers (§9.2). If that leaves a gap, seek a tighter relation or observations there. Use the agreed sampling and uncertainty rules for the actual subject. Recover the evaluation Work and its exact application where required (R4). A ClauseStatus follows through its own rule ([§9.2](https://fpf.tools/F.12:9.2)).
 
 #### F.12:7.4 - Incident duration
 

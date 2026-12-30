@@ -6,12 +6,12 @@ section_id: "C.2.LS:13"
 section_title: "Worked Examples and Composition Notes"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.LS/C.2.LS__014_worked-examples-and-composition-notes.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2.LS — Language-State Facet Profile: Publish Readings and Use Conditions Together"
   - "C.2.LS:13 — Worked Examples and Composition Notes"
-line_start: 60551
-line_end: 60600
+line_start: 60683
+line_end: 60732
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -81,10 +81,10 @@ Can the operator who selects the next diagnostic check also change what the serv
 An observer reports a vibration just after startup. The note identifies the machine, the observer and the occasion. It leaves open what changed and which part vibrated. The next investigator can locate the observation and seek a comparison or a trace. If a later summary proposes a cause, identify which evidence supports that claim. A.16.1 can preserve the initial cue. Use A.6.P for an unclear relation or B.5.2 when the material supplies the conditions for an abductive prompt.
 
 #### C.2.LS:13.3 - Architecture-description case
-A note evaluates whether a named edition of an architecture description assigns a responder to each failure mode. For one mode the description names two possible responders and gives no rule for choosing between them. The note can express this finding precisely. The assignment remains open in the description. To determine who responded in service, inspect the record of that incident.
+A note evaluates whether a named edition of an architecture description assigns a responder to each failure mode. For one mode the description names two possible responders and gives no rule for choosing between them. The note can express this finding precisely. The assignment remains open in the description. To determine who responded in service, inspect the incident record. What counts as a response here? Does the record show an assignment, an acknowledgement or work on the fault? Trace the response to the person or service that performed it. If the record stops at assignment, seek evidence from the work or leave the response open.
 
 #### C.2.LS:13.4 - Same `F`, different profile
-For the formality comparison, ask whether each note gives an explicit threshold predicate with a named quantity and unit. The operator’s note says `p_indicated(P7,t21) < 90 kPa` and leaves the cause open. A second note tests a discharge requirement: `p_out ≥ 100 kPa`. It reports an accepted lower bound of 101 kPa at the specified load. Both express the threshold in the required form. The first guides the next observation. The second settles compliance at that load.
+For the formality comparison, ask whether each note gives an explicit threshold predicate with a named quantity and unit. The operator’s note says `p_indicated(P7,t21) < 90 kPa` and leaves the cause open. A second note checks the specified lower limit on discharge pressure: `p_out ≥ 100 kPa`. It reports an accepted lower bound of 101 kPa at the specified load. Both express the threshold in the required form. The first guides the next observation. The second settles compliance at that load.
 
 #### C.2.LS:13.5 - Reuse the selection while readings or thresholds change
 

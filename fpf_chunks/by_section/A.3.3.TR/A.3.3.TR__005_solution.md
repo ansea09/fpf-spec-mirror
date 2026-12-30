@@ -6,12 +6,12 @@ section_id: "A.3.3.TR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.TR/A.3.3.TR__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.3.TR — Construct a Rule for State Change"
   - "A.3.3.TR:4 — Solution"
-line_start: 14343
-line_end: 14446
+line_start: 14467
+line_end: 14570
 dependencies:
   - "A.22.CGUS"
   - "A.3.3"
@@ -49,7 +49,7 @@ For continuous evolution, trace the physical connections ([B.5.MPC §4.2](https:
 
 Choose what to eliminate by asking what you need to find. In an additive balance, equal and opposite contributions cancel when you combine the parts ([C.29.BB §§4.2–4](https://fpf.tools/C.29.BB:4.2)). If you need an internal force, cut the system at that connection and retain the force in a component balance. For motion, derive which velocities and accelerations the active constraints permit. Can the connections together supply reactions consistent with that motion? Keep all solutions that satisfy their physical limits. Check other permitted modes by their own laws and conditions, especially when the assumed constraints cannot hold. Report any missing law or unresolved inconsistency ([§5.2](https://fpf.tools/A.3.3.TR:5.2)).
 
-The form of an equation does not establish its physical applicability. Recover its domain meaning and conditions from the subject account. When that account is missing, name the missing relation and return the conditional result already obtainable.
+The form of an equation does not establish its physical applicability. Trace each term to the property, operation or interaction it represents. Under what conditions does the stated law apply? For a transfer, identify which side gains what and over which interval. Check the sign against that convention, and the magnitude and units against the rule for the amount or rate. If two couplings can yield the equation, inspect how the parts are joined and what they can transmit. Motion alone may leave this open (§5.2). When that account is missing, name the missing relation and return the conditional result already obtainable.
 
 #### A.3.3.TR:4.3 - Combine jointly active relations and alternative actions
 
@@ -113,7 +113,7 @@ When no successor is found, determine what that result establishes. A contradict
 
 State what selects among remaining continuations: an input, a scheduler, a control choice, an unresolved environmental condition or a stochastic mechanism. If the current use needs only possibility or a counterexample, the alternative set may be sufficient.
 
-**Must the goal be reached?** A preserved condition can hold through endless repetition. To guarantee arrival, show that a next step must occur whenever the goal is still ahead. One sufficient argument then assigns a nonnegative integer to every reachable state before the goal and proves that every step staying short strictly decreases it. An infinite descent is impossible ([§5.3](https://fpf.tools/A.3.3.TR:5.3)).
+**Must the goal be reached?** A buffer can stay within capacity forever while one job waits in it. A proof that each allowed step respects the capacity limit leaves that possibility open. For a goal tested at discrete steps, first show that another step must occur whenever the goal is still ahead. To find a measure of progress, look at what remains to be processed or which options still have to be tried. Could a permitted step leave that amount unchanged, add more work or reopen a rejected option? One sufficient argument then assigns a nonnegative integer to every reachable state before the goal and proves that every step staying short strictly decreases it. An infinite descent is impossible ([§5.3](https://fpf.tools/A.3.3.TR:5.3)).
 
 For a complete finite graph with unrestricted scheduling, [check in the full graph for a reachable stop before the goal and look for a reachable cycle that avoids the goal](https://fpf.tools/A.6:4.7). Follow paths only up to their first arrival at the goal. Include permitted steps that leave the state unchanged. If no premature stop or such cycle is possible, [the longest remaining path to the goal](https://fpf.tools/C.39:4.3.4.17) gives a decreasing count of steps. A deadline also needs bounds on elapsed time.
 

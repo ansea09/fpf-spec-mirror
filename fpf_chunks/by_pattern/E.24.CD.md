@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.24.CD.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.24.CD — Ontic Candidate Detection and First-Use Disposition"
-line_start: 142836
-line_end: 143191
+line_start: 143264
+line_end: 143621
 dependencies:
   - "A.1"
   - "A.14"
@@ -116,10 +116,10 @@ Without an explicit first-use disposition:
 
 Start from the work that is blocked, not from the shape of the source material.
 
-Ask these four questions in order:
+Work through the following questions in order. If all you have is an expression, first look at a passage or task in which someone has to use it. Follow the instruction to the result it should give them, or ask the intended recipient what they need from it. Keep the use open if you can only suggest one.
 
 1. **What must the recipient establish, decide or do?** Name the comparison, classification, publication, repair, decision, or other practical use.
-2. **What is that use about?** Name the subject, claim, or source expression without treating its card, row, filename, diagram, or field bundle as the answer.
+2. **What is that use about?** Follow the required result back to the thing to be examined, acted on or referred to. Try changing that thing while leaving the wording in place. Name the subject, claim or source expression the use depends on. For a card, row, filename, diagram or field bundle, use §4.2.
 3. **Which current pattern already governs the needed claim?** Name the predicate or judgment that would let the work proceed.
 4. **What follows for the original work?** If the claim supplies the answer, give it. If it supplies one premise, establish what connects it to the other premises the recipient needs. A remaining gap can concern how the parts interact, which cases a model must distinguish, or an ordinary matter of fact. Select the disposition in §4.1 for the claim that is open.
 
@@ -146,7 +146,7 @@ When a durable public `U.*` kind is also proposed, `E.24.UK` returns its separat
 
 #### E.24.CD:4.2 - Recover objects hidden by a visible form
 
-For a project card, row, schema, or diagram, inspect only what the current work consumes:
+For a project card, row, schema or diagram, take a field or feature on which the work depends. For a proposed form, try filling it from the instructions. For an existing entry, check how it could have arisen and, where needed, how it did. Compare what this can establish with what the recipient needs to infer. Try another way the same entry could have arisen. If the answers differ, check the source rule, the actual work or both as needed. Use the following questions only for the distinctions the work needs.
 
 1. Which filled statements are claims, and what is each claim about?
 2. Which entities or non-entity values are independently identified under their direct patterns?
@@ -156,6 +156,8 @@ For a project card, row, schema, or diagram, inspect only what the current work 
 6. For a suspected overread of the visible form, use `F.19`'s grounded-contribution test and state the correction that changes the needed claim or next action.
 
 A field label is not a `SlotSpec`. `A.6.5` governs the declaration: a reusable `SlotSpec` appears only inside a `RelationSignature` for an already recovered direct relation and only when a named later use needs that declaration. A row value is not an actual relation participant merely because it occupies a column.
+
+For a formal conflict, identify the claims, their common interpretation and the rules under which they cannot hold together. To exclude a way of working on these grounds, trace the constraints to the operations or terms that would require them to hold together. Check their meaning, units and scope. Does the conflict rule out every acceptable performance? Where different constraints apply to different alternatives, check which alternatives each conflict excludes. Retain the formal result even if its bearing on the work remains open (C.29 and §5.8 below).
 
 #### E.24.CD:4.3 - Open E.24 when cross-pattern pressure is concrete
 
@@ -238,7 +240,7 @@ Use the schema as source material. Its fields do not establish an ontology. A pr
 | Field cue | Object and relation to recover |
 | --- | --- |
 | `owner` | Apply E.10's bounded `owner` recovery, then name the recovered relation and participants, ordinary or quoted non-use, or blocker. An established architectural owner—for example, the module designated for one functional-architecture object—keeps that direct architecture relation. Organizational, policy, source-maintenance or stewardship, legal ownership, responsibility, authority, and commitment uses keep their own recovered relations. Only a claim recovered as work-facing local classification or assignment proceeds through E.10.ROLE to A.2 or A.2.1. The field alone creates no System, kind, assignment, ownership occurrence, responsibility, or authority. |
-| `status` | Name the exact bearer and the governed state or status value, claim, gate disposition, decision result, or other current relation. Field presence implies no readiness, validity, gate passage, work authorization, or release. |
+| `status` | Find what can receive that status under the rule. For an actual entry, trace its initial assignment or update to the object and revision it affected. For example, a review can accept a plan before anyone performs the work. Name the exact bearer and the governed state or status value, claim, gate disposition, decision result, or other current relation. Field presence implies no readiness, validity, gate passage, work authorization, or release. |
 | `method` and `mechanism` | Keep an admitted `U.Method` and any qualifying `U.MethodDescription` distinct from the A.6.1 `U.Mechanism` declaration episteme and its declared operation family. For performance of the Method recover the Work and how it enacted that Method. Only if application of a declared operation is at issue identify the exact operation application and only its declaration-local argument or result bindings that obtain. If it concerns realization, identify the realizing entity and the obtaining mechanism-realization relation. Apply `A.6.1` when the row does not yet distinguish these readings. Shared wording identifies none of them. |
 | plan, intended work, and actual work | Keep a `U.WorkPlan` or intended-work claim under `A.15.2`. Add a `U.Work` under `A.15.1` only for an independently grounded performed occurrence, whether ongoing with an open end or completed. A proposal, row, trace, or completion label does not make work occur. |
 | `evidence` | First identify what the field points to; do not rename it to fit a pattern. Keep its direct kind: an episteme or evidence record, a carrier, the work that produced or interpreted evidence, a currentness relation, or a provenance relation. If it is an episteme and the meeting asks only about its bounded evidence-use or status-use for the claim, use `A.2.4` first. Use `A.10` when the source-to-use account remains implicit or must be retraceable; include only the record, carrier, work, currentness relation, and provenance relation needed for this claim. Use `B.3` only when a separate assurance claim is current. The field proves neither the claim nor the row's status. |
@@ -282,7 +284,7 @@ Use a C.2.1 emergency-description episteme only when the receiving work needs cl
 
 Two specification epistemes state constraints that cannot both hold under one declared `FormalSubstrate` and applicability. Identify the exact claims or epistemes, name that formal substrate, and state the exact inconsistency or consequence relation under its direct formal governor. Use `C.29` when using the formalism as a mathematical lens leaves a representation, transfer or reliance question unresolved.
 
-The formal relation may guide a later decision or repair-work occurrence, but it establishes no project-world event, work, transformation, causal relation, adverse episode, actual Problem, or situation entity. Formal consequence is not causation.
+The formal relation may guide a later decision or repair-work occurrence, but it establishes no project-world event, work, transformation, causal relation, adverse episode, actual Problem, or situation entity. For a question about practicability, trace each constraint to the work it governs. Check whether both constraints apply together and limit the same quantity or choice, directly or through a dependency. Two teams may want delivery at incompatible times. Trace each proposed bound to what the team would do with the delivery. Check which bounds the work makes necessary and which have been agreed or imposed by a rule. If every acceptable performance would have to satisfy both constraints in that interpretation, their inconsistency rules it out. Check the meaning, units and scope before seeking a repair. For a direct question use E.11.PUA. From an accepted problem formulation, use E.18.1 to recover the result needed, who could change the work or revise its terms and how to check that the revised arrangement can serve the recipients and meet the terms still in force. Formal consequence is not causation.
 
 Inconsistent descriptions do not make their world-side subjects inconsistent without a separately governed bridge claim. If the exact relation or substrate cannot be named, leave the formal claim unresolved rather than letting the word `inconsistency` stand for it.
 
@@ -296,13 +298,13 @@ The diagram does not become the architecture, structure, or ontic by being visib
 
 #### E.24.CD:5.10 - Broad source word
 
-A source says that a method “supports” production. If the author can recover a required-effect, method-use, work-enactment, capability, evidence-use, or other direct claim, apply its subject pattern. If the source word still compresses several claims, use E.10 and E.10.ARCH to retain it only with its bounded meaning or in quote-only or reduced use.
+A source says that a method “supports” production. Read what the source says the method would contribute or did contribute. Trace that claim to whatever grounds the source gives. A design proposal can describe what the method is expected to contribute. Check that expectation against the operation that would use its result. Identify separately anything the parties have undertaken to deliver. To establish use of the method on a production run, use observations or records of the run to compare the operations performed with the method as described. Check how they were combined, including any steps or connections that distinguish this method from its alternatives. If the evidence fits several methods, leave the choice between them open. For a direct claim about an intended or observed effect, the method used, its enactment, a capability, the use of evidence or another subject, apply the pattern that governs that claim. If the source word still compresses several claims, use E.10 and E.10.ARCH to retain it only with its bounded meaning or in quote-only or reduced use.
 
 Do not open E.24 merely because `support` recurs, and do not invent `SupportRelation` as the candidate.
 
 #### E.24.CD:5.11 - Score table and characteristic space
 
-A completed score table may express an evaluation result over a declared characteristic space or serve a local reporting need. Recover the reusable form from the rules the table must satisfy (E.24.PUB). Use A.19 when the characteristic space itself must be identified and A.19.ECS when the work is constructing the evaluation characteristics for a contested comparison. Use the table's adequate mathematical structure and operations directly. Use C.29 when a representation choice, transfer, or reliance question remains unresolved.
+A completed score table may express an evaluation result over a declared characteristic space or serve a local reporting need. Recover the reusable form from the rules the table must satisfy (E.24.PUB). Use A.19 when the characteristic space itself must be identified and A.19.ECS when the work is constructing the evaluation characteristics for a contested comparison. For a calculation, trace the scores to the rules that assigned them. For instance, if the numbers indicate only order, changing their spacing can change a comparison of means while leaving the order intact. Use the table's adequate mathematical structure and operations directly. Use C.29 when a representation choice, transfer, or reliance question remains unresolved.
 
 The table alone establishes neither the space nor admission of `U.CharacteristicSpace`. Where the criterion in A.19:5.1.1.1 applies, use `DeclaredCharacteristicSpace`.
 
@@ -340,7 +342,7 @@ Name the work, the subject and claim you can identify, and the applicable patter
 | `CC-E24CD-14` | For an operative entry, establish the authority, act and conditions giving it effect. Use C.2.P.DR when the claim relies on the appearance of a form alone, and reusable naming starts in F.18 only after the governed value and any needed relation settlement are available. |
 | `CC-E24CD-15` | Wording such as `situation`, `incident`, `current configuration`, `operating <system>`, or `emergency` recovers only the Systems, claims, Work, change, and temporal or causal relations needed by the current use; their conjunction creates neither `U.Situation` nor `U.IncidentSituation`. Every asserted actual Work has an A.13 basis for each System to which the work is attributed at the stated scale and is independently admitted under A.15.1 from its performance history, Method, time, and containing System. F.6 is added only when precise assignment-bound attribution is also current; local system-role-kind classification remains separate. Intended action stays plan or other modal content until its predicates obtain. |
 | `CC-E24CD-16` | An arbitrary fusion, co-presence, connectedness, or a chosen boundary is insufficient on its own to establish a whole. Only a surviving constructed-object candidate is tested for exact inputs, whole-forming relations, and identity under B.1, A.14, C.13, and B.2 when reidentification is current. |
-| `CC-E24CD-17` | Mathematical inconsistency names exact claims or epistemes, the declared formal substrate, and the direct inconsistency or consequence relation; it establishes no world event, causation, Work, Transformation, Problem, or situation. |
+| `CC-E24CD-17` | Mathematical inconsistency names exact claims or epistemes, the declared formal substrate, and the direct inconsistency or consequence relation; it establishes no world event, causation, Work, Transformation, Problem, or situation. For a conclusion about practicability, apply §4.2. |
 | `CC-E24CD-18` | A ProblemCard, signal, forecast, scenario, formulation, actual Problem, and later problematization or work remain under C.22.2, C.22.PFR, and their exact continuation governors rather than one card-derived ontic. |
 
 ### E.24.CD:8 - Common Anti-Patterns and How to Avoid Them

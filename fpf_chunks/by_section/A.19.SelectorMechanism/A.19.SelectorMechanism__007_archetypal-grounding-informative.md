@@ -6,12 +6,12 @@ section_id: "A.19.SelectorMechanism:5"
 section_title: "Archetypal Grounding — informative"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SelectorMechanism/A.19.SelectorMechanism__007_archetypal-grounding-informative.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.19.SelectorMechanism — Selection Kernel"
   - "A.19.SelectorMechanism:5 — Archetypal Grounding — informative"
-line_start: 44776
-line_end: 44834
+line_start: 44829
+line_end: 44887
 dependencies:
   - "A.19.CHR"
   - "A.19.CN"
@@ -42,7 +42,7 @@ keywords:
 
 **Which candidates does the rule tell you to retain?** Start with the intended use. Retaining every nondominated candidate, choosing one and forming a portfolio can call for different comparisons of the same candidates. Use `CriteriaSlot` and the applicable policy to identify the pairs needed and what to do if evidence is missing.
 
-For each required pair recover the eligibility result and the relations established. An abstention by `CompareEligibility` leaves the required comparison missing. Stop on this basis. A later comparison needs a new basis. For `degrade` apply the permitted restriction, even where the candidate set stays the same. Resolve any choice between restrictions with the responsible party and bind it in the criteria or policy.
+For each required pair recover the eligibility result and the relations established. An abstention by `CompareEligibility` supplies no comparison. Check whether another admitted application already supplies the comparison for that pair. If a required comparison is missing, stop on this basis. Include any replacement in the basis for a new assessment. For `degrade` apply the permitted restriction, even where the candidate set stays the same. Resolve any choice between restrictions with the responsible party and bind it in the criteria or policy.
 
 In §5.2 the policy excludes C for lack of an attestation. Empty outputs for the pairs involving C could never establish its inferiority. In §5.3, actual dominance results justify both exclusions. Compare the different grounds under §4.2.
 
@@ -50,9 +50,9 @@ Use `SelectEligibility` to check admission, acceptance, evidence and coverage un
 
 **If an option disappears, which exclusions should you revisit?** For a rule retaining every nondominated candidate, use C.18 §4.4.1 to find out what still follows from earlier comparisons. To perform `Select` on the changed universe, establish the required comparison basis and eligibility for that universe (§4.1, Law 6). A proof about the revised front supplies no missing CPM return.
 
-**Can I develop the next method from any winner?** Find out which alternatives reached the developer before the choice. Who set the priorities, who carried out the selection and which method did the developer actually use? Try a change of priority. Would the same alternatives even be offered (C.40 §4.8.3)? Check access to parts and permission to change them.
+**Can I develop the next method from any winner?** Compare the supplier’s available options with what the developer could access before choosing. To explain what happened, trace the priorities to whoever set them and the selection to whoever ran it, using the instructions, execution records and actual inputs and return. Check what the developer took forward and which version, if any, the next trial used. Try a change of priority. Would the same alternatives even be offered (C.40 §4.8.3)? Check access to parts and permission to change them.
 
-For example, the methods in A.19.CPM §5.1 tie on mean time. Suppose the only permitted edit adjusts a test limit and applies only to the second method. Either meets an order for one fastest method at the old weights. If the supplier sends only the first, could the developer still obtain or build the second? Without it the developer cannot make that edit. For a general test before dropping tied inputs, see C.18 §4.4.3.
+For example, the methods in A.19.CPM §5.1 tie on mean time. Suppose the only permitted edit adjusts a test limit and applies only to the second method. Among these two, either meets an order for one method with the shortest mean time at the old weights. If the supplier sends only the first, look for a copy the developer can retrieve or for available inputs and permitted operations from which to build the second method in time. Without it the developer cannot make that edit. For a general test before dropping tied inputs, see C.18 §4.4.3.
 
 #### A.19.SelectorMechanism:5.2 - Deployment options
 

@@ -6,12 +6,12 @@ section_id: "B.5.EA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.EA/B.5.EA__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.EA — Articulate a Distinction from Experience"
   - "B.5.EA:5 — Archetypal Grounding"
-line_start: 52670
-line_end: 52711
+line_start: 52728
+line_end: 52769
 dependencies:
   - "B.5"
   - "B.5.4"
@@ -33,9 +33,9 @@ Asked whether another occasion helps explain that phrase, the designer recalls s
 
 The listener asks, “What does the form help you notice about the meeting?” The designer answers, “Both took what I said as a comment. I wanted my proposal to become a third option.” The meeting prompts the designer to ask about the form. “Who could put a suggestion from the comment box on the list before the decision?” If the reviewer could do that, the two fields limited what the designer could enter directly. The proposal could still reach the list. If the decision used only the two fields and nobody could add an option, the form closed that route.
 
-The initial contradiction separates into two conditions: permission to speak and the possibility of changing the set being considered. The designer can request consideration of a third option. The listener has not established that the chair intended to exclude it.
+The designer could speak. What they wanted was a way to get their proposal considered alongside the other two. That would take someone able to add it to the choice before the decision. The designer can request consideration of a third option. The listener has not established that the chair intended to exclude it.
 
-If the chair explains that the third option was already considered and was excluded by a constraint, the next question concerns that constraint and whether it applies. Repeating the claim that speaking was ineffective would lose the new condition.
+If the chair explains that the third option was already considered and was excluded by a constraint, ask which feature of the proposal led to its exclusion and check the grounds the chair gives. A proposal can reach the comparison and lose there. The chair’s account gives the listener a reason to check whether that happened.
 
 The designer's request to explain what “no room” meant can end with that distinction. Suppose the review owner asks whether the standing procedure allows a third option. Follow how a proposal becomes an option for decision. If the applicable procedure gives the chair discretion to add an eligible proposal, that provision can settle the permission question. Whether this proposal qualified and why the chair continued with two options concern the particular review.
 

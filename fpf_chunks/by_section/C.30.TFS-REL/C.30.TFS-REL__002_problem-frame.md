@@ -6,12 +6,12 @@ section_id: "C.30.TFS-REL:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.TFS-REL/C.30.TFS-REL__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.30.TFS-REL — Use Transformation-Flow Structures and Networks in Architecture"
   - "C.30.TFS-REL:1 — Problem frame"
-line_start: 85187
-line_end: 85272
+line_start: 85373
+line_end: 85458
 dependencies:
   - "A.10"
   - "A.15"
@@ -55,7 +55,7 @@ keywords:
 
 Use this pattern when an architecture discussion depends on one selected `TransformationFlowStructure`, one selected `TransformationFlowStructureNetwork`, or a current path, path slice, crossing, flow valuation, edition pin, plane pin, context pin, no-hidden-scalarization claim, or mathematical description of the selected flow structure.
 
-Begin with what the architecture account must explain or help someone decide. If an existing flow map establishes the required path, use it even if its author is unknown. To construct a missing account, work back from the required effect to the participating transformations and the relations that could change it. Use E.18:5.1–5.2 to identify a flow structure and assess the path through it. For several such structures use E.18.NET:4.1 and :4.5 to establish how their connections matter. Show what the selected structure establishes for the architecture in question. To assess the designer's own contribution, distinguish the dependencies they identified from those already supplied. `ArchitectureTransformationFlowStructureRelation` can retain the resulting architecture-to-flow account.
+Begin with what the architecture account must explain or help someone decide. If an existing flow map establishes the required path, use it even if its author is unknown. To construct a missing account, trace what a recipient needs to the work that could supply it. If only a diagram is available, pick a connection and identify what its ends stand for and what could pass between them. Check which activity could depend on that transfer. For an actual transfer, trace the particular result from the work that produced it to the recipient. Check separately what they used (§4). For a claim that the result was indispensable, test the other possible ways of doing the work (§4). Use E.18:5.1–5.2 to identify a flow structure and assess the path through it. For several such structures use E.18.NET:4.1 and :4.5 to establish how their connections matter. Show what the selected structure establishes for the architecture in question. To assess the designer's own contribution, distinguish the dependencies they identified from those already supplied. `ArchitectureTransformationFlowStructureRelation` can retain the resulting architecture-to-flow account.
 
 The locus can be an `ArchitectureRelation` occurrence, selected architecture structure, architecture-description or structural-view episteme, or bounded architecture claim. For a network, distinguish an actual containing-holon relation, a bounded claim about one named holon, and a use spanning several named holons.
 
@@ -131,7 +131,7 @@ Include an explanatory `nonAdmissibleUse` guard only when an independently groun
 
 Use this record only when an actual architecture relation, bounded architecture claim, selected architecture-relevant structure, structural-view episteme, functional-structure view, transformation-flow-structure claim, or conditional architecture-description use depends on an E.18 TFS, an E.18.NET network, or one of the selected TFS's paths, crossings, or valuations. Stop when that architecture-to-flow-structure use and its stop or return condition are clear. If another claim is being made, apply its governing pattern and keep this record to the architecture/flow boundary.
 
-What goes wrong if this pattern is missed: a transformation-flow diagram, graph-shaped mathematical description, path slice, flow valuation, requirement, or functional-view row becomes functional architecture, whole architecture ontology, actual `U.Transformation`, performed Work, work-result record, evidence, gate passage, or project decision by appearance.
+What goes wrong if this pattern is missed: a transformation-flow diagram, graph-shaped mathematical description, path slice, flow valuation, statement of a desired or prescribed effect, or functional-view row becomes functional architecture, whole architecture ontology, actual `U.Transformation`, performed Work, work-result record, evidence, gate passage, or project decision by appearance.
 
 What this buys in practice: the practitioner can use E.18 for one TFS or E.18.NET for one network while C.30 remains the direct architecture-relation and selected-structure adequacy locus and C.30.ASV remains the architecture-structural-view locus.
 

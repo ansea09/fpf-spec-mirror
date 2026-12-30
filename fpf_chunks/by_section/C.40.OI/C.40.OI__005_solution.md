@@ -6,12 +6,12 @@ section_id: "C.40.OI:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OI/C.40.OI__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.40.OI — Bound an Opportunity Inquiry"
   - "C.40.OI:4 — Solution"
-line_start: 105308
-line_end: 105410
+line_start: 105668
+line_end: 105770
 dependencies:
   - "A.15.9"
   - "B.5.PI"
@@ -29,7 +29,7 @@ keywords:
 
 #### C.40.OI:4.1 - Identify the subject and claim posture
 
-Work back from what the recipient needs to explain or change. Which subject could have that property? Would the same part have a different consequence in another permitted whole? Would the same readings for the parts conceal a different relation between them? Follow the connections on which the answer depends. The subject might be a person, organization, community arrangement, AI model-and-scaffold configuration, facility, platform, research programme, episteme, or another subject. If identification is provisional, state the candidate boundary and what would settle it.
+If the only lead is a subject area, look for a procedure, a worked example or a definition from that area. Use the open inquiry in §4.2 to find an effect or a question to investigate. If the recipient already knows what to explain or change, start there. Look for who or what could have the property they care about. For an effect, trace who or what could produce it, including any support. If you start with one part, follow its contribution into the different wholes it could serve. Keep the parts and their readings fixed and try changing how the parts work together. If the effect can change, include that connection in the inquiry. The subject might be a person, organization, community arrangement, AI model-and-scaffold configuration, facility, platform, research programme, episteme, or another subject. If the boundary is open, draw a first boundary around the subject of the claim. Look for something outside it that supplies a means, changes an input or limits what the subject can do. Where possible, vary that influence while keeping the subject the same. If the answer can change, account for that dependence. You may be able to specify the support assumed. If you need to explain or change how it is provided, include that work in the inquiry. Say what would settle any remaining doubt about the boundary.
 
 Mark the claim posture. A proposed future contribution is not actual change. A plan is not performed Work. A model prediction is not an observed result. If *development* or *evolution* still hides the subject, continuity rule, or value claim, use [`E.10.DEV`](https://fpf.tools/E.10.DEV) and return with the subject owner.
 
@@ -47,7 +47,7 @@ If the use is still open, start with material you can inspect or change. Look in
 
 Find the first commitment that could close a route worth keeping. Work back through the time needed to interpret the answer, communicate it and act. When must the finding reach its user? If several choices depend on it, can a narrower early answer preserve the most urgent one? Include permissions, waiting and the times when the participants are available (§4.5). Work that fits the effort allowance may still finish too late. Separately identify how long the proposed change must serve and how far its consequences matter.
 
-Name conditions that the inquiry may not silently trade away. Depending on the subject and use, these can include safety, legal or professional limits, privacy, confidentiality, workload, service continuity, accessibility, resource ceilings, reversibility, distributional consequences, or preservation of future options. The practice governing those conditions owns their meaning and evidence.
+Trace the people, resources and information the inquiry would involve to their existing obligations. Check the terms of access and the applicable commitments and rules. Take unresolved questions about what is allowed and for how long to those entitled to decide them. Name conditions that the inquiry may not silently trade away. Depending on the subject and use, these can include safety, legal or professional limits, privacy, confidentiality, workload, service continuity, accessibility, resource ceilings, reversibility, distributional consequences, or preservation of future options. The practice governing those conditions owns their meaning and evidence.
 
 #### C.40.OI:4.4 - State the reason to explore and separate its status
 

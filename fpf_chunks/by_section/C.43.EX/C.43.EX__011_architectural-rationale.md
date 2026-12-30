@@ -6,12 +6,12 @@ section_id: "C.43.EX:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43.EX/C.43.EX__011_architectural-rationale.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.43.EX — Explain a Control Response"
   - "C.43.EX:10 — Architectural Rationale"
-line_start: 110910
-line_end: 110913
+line_start: 111280
+line_end: 111283
 dependencies:
   - "C.28.CM"
   - "C.28.MR"

@@ -6,12 +6,12 @@ section_id: "C.16:15a"
 section_title: "Measurement and probe note for quantum-like readings"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16/C.16__019_measurement-and-probe-note-for-quantum-like-readings.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.16 — Measurement & Metrics Characterization (MM‑CHR)"
   - "C.16:15a — Measurement and probe note for quantum-like readings"
-line_start: 66265
-line_end: 66283
+line_start: 66425
+line_end: 66443
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -55,7 +55,7 @@ keywords:
 
 ### C.16:15a - Measurement and probe note for quantum-like readings
 
-For a sensor indication, survey response, dashboard value, score or model coordinate, establish what the receiving question asks about it. A question about a proposed probe can be answered by a model of what the probe changes. A claim about an observed effect of probe order needs grounds for the performed comparison. For example, if the first survey item reveals information needed to answer the second, their wording and order show how the two administrations differ. Whether that information changed respondents' answers requires evidence about their responses.
+For a sensor indication, survey response, dashboard value, score or model coordinate, establish what the receiving question asks about it. A question about a proposed probe can be answered by a model of what the probe changes. A claim about an observed effect of probe order needs grounds for the performed comparison. Trace what the first probe makes available to the next. A change in available information can follow from the procedure alone. To attribute a change in responses to the order, compare responses on grounds that distinguish its effect from other differences. To attribute it specifically to the information gained, distinguish that explanation from other effects of going second (C.28, §8.3.2).
 
 Use the subject or measurement account as far as this question requires. For an obtained result, recover the measurand, subject, Scale, Unit where applicable, time and uncertainty, with the method, model, calibration and provenance that support the intended inference (§5). Name the particular performer or Work occurrence when that attribution matters. Distinguish the indication, attributed value and any verdict. For a model prediction, state what follows under its premises.
 

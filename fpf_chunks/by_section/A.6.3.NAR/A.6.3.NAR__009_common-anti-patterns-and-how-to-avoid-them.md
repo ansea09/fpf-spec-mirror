@@ -6,12 +6,12 @@ section_id: "A.6.3.NAR:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.NAR/A.6.3.NAR__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.3.NAR — Structure-to-Narrative Rendering"
   - "A.6.3.NAR:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 23992
-line_end: 24004
+line_start: 24124
+line_end: 24136
 dependencies:
   - "A.10"
   - "A.22.CGUS"
@@ -46,8 +46,8 @@ keywords:
 | Anti-pattern | What fails | Repair move |
 | --- | --- | --- |
 | Identity dossier before narrative | Ordinary teaching or orientation stalls before anyone receives a useful account. | Draft the smallest reader-useful sequence and source comparison first; open exact identity only when a named receiving use triggers it. |
-| Good story as source replacement | The narrative is memorable, but later users cannot recover the selected source structure. | Restore the selected structures, preservation/loss, bounded use and source return in the narrative or its source comparison; add an exact construction account only when the receiving use requires it. |
-| Tacit selection as narrative success | The author or model picked structures, but no one can explain why they serve this reader. | Recover the selection rationale and intended reader use. Retain only a use supported by that account; if none is established, keep the narrative as a draft for revision. |
+| Good story as source replacement | The narrative is memorable, but later users cannot recover the selected source structure. | Take one step from the story. Trace what enabled it. Which continuations does the source allow or rule out (§4.3.1)? Try an alternative where one is open. Show where readers can recover those dependencies and alternatives. State what follows and where to check omissions, then add an exact construction account only when the receiving use requires it. |
+| Tacit selection as narrative success | The author or model picked structures, but no one can explain why they serve this reader. | Ask what the reader should be able to conclude or do. Leave one selected relation out. What would a reader now have to guess? Try the omissions together. Distinguish a reason you find now from evidence of the author's choice (§4.3.1). Retain only a use supported by that account; if none is established, keep the narrative as a draft for revision. |
 | Sequence by habit | Chronology, textbook order, or dramatic order is used without saying why it helps or what it hides. | State the ordering/connective account and compare it with the source. |
 | Engagement as evidence | Attention, transportation, or emotional uptake is treated as stronger truth or permission. | Keep engagement as a bounded use effect; use A.10, B.3, or D.1–D.5 only for the specific evidence, assurance, or ethics claim. |
 | Narratology word import | Plot, focalization, voice, protagonist, suspense, or narrator are treated as automatic Core kinds. | Keep domain vocabulary in narrative practice unless a separate Core decision admits a reusable distinction. |

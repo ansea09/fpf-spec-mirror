@@ -6,12 +6,12 @@ section_id: "F.2:6"
 section_title: "Solution — three mental moves"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.2/F.2__007_solution-three-mental-moves.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.2 — Source-Local Term Harvesting & Normalisation"
   - "F.2:6 — Solution — three mental moves"
-line_start: 145556
-line_end: 145575
+line_start: 145988
+line_end: 146007
 dependencies:
   - "A.11"
   - "A.7"
@@ -35,7 +35,7 @@ keywords:
 
 #### F.2:6.1 - Move A — Recover the basis
 
-Ask which expressions in this source could change the answer the reader needs. For a glossary, recover how the source uses the words in its declared scope. For a question about the practice described, look for the wording of the relevant action or relation, including an expression that connects several passages.
+Take a passage that contributes to the answer. Find the words for what happens, to whom or what, and on what terms. Try dropping a qualifier or replacing a phrase with the familiar term. Keep the wording that makes a difference to the answer or its grounds. For a glossary, recover how the source uses the words in its declared scope. For a question about the practice described, look for the wording of the relevant action or relation, including an expression that connects several passages.
 
 Name the source and edition, locate the passages that support the meaning, and recover the effective reference scheme with F.0.1. Quote representative wording when it helps the reader recover that meaning. Keep each supported reading. If the basis leaves a choice open, say which distinction it fails to resolve.
 
@@ -43,7 +43,7 @@ Name the source and edition, locate the passages that support the meaning, and r
 
 Ask: **“How does this source express the meaning?”**
 
-Choose the LNF with minimal editing and explain the LocalSenseClaim. When the receiving use needs an additional label, keep the Tech designation in the source's idiom; add a Plain designation when it helps the intended reader recover the same meaning. Preserve meaningful head nouns and modifiers. Include a source-grounded equation, obligation or kind criterion when it is part of that meaning. Establishing a factual instance, performance, obligation or classification remains a separate claim under its direct pattern.
+Choose the LNF with minimal editing and explain the LocalSenseClaim. When the receiving use needs an additional label, keep the Tech designation in the source's idiom; add a Plain designation when it helps the intended reader recover the same meaning. Preserve meaningful head nouns and modifiers. To test a shorter explanation, put it back into a source rule and its exceptions. Look for a case the short wording would now admit or rule out. Restore any lost condition and try again. Include a source-grounded equation, obligation or kind criterion when it is part of that meaning. Establishing a factual instance, performance, obligation or classification remains a separate claim under its direct pattern.
 
 #### F.2:6.3 - Move C — Fence the result
 

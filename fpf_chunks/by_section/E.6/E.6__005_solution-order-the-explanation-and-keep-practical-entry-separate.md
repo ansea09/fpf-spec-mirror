@@ -6,12 +6,12 @@ section_id: "E.6:4"
 section_title: "Solution — Order the explanation and keep practical entry separate"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.6/E.6__005_solution-order-the-explanation-and-keep-practical-entry-separate.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.6 — Didactic Architecture of the FPF Specification"
   - "E.6:4 — Solution — Order the explanation and keep practical entry separate"
-line_start: 120164
-line_end: 120188
+line_start: 120549
+line_end: 120573
 dependencies:
   - "E.2"
 keywords:
@@ -25,7 +25,7 @@ The document's macro-order organizes explanation. It does not prescribe one prac
 
 After the Table of Contents, the Readme offers recognizable working questions and direct entries. The Architectural Reference explains the whole pattern language, its cross-cutting ideas, connections and architectural choices, including introductory explanation.
 
-Choose the opening from the reader’s question. What are they trying to understand, do or construct? Which whole, constituent or relation is the question about, and what must the model let them distinguish? Begin where the reader can obtain the first grounds or perform the first operation they need. Follow its contribution to the promised result across Parts when necessary. Use E.11.FIND when you are looking for help with a task. Use E.11 to help readers choose among entries that would lead to different work.
+Choose the opening from the reader’s question. If you have only a topic, look in the practice for an instruction, a request or an account of work on that subject. What was someone trying to do? If you have a finding, trace what it concerns to a task in which it might help. Try that task. Compare what the available account settles with what the next step needs. Vary a part or connection that step depends on and see whether the same advice would still work (FPF.Reference §16.1). What are they trying to understand, do or construct? Which whole, constituent or relation is the question about, and what must the model let them distinguish? Begin where the reader can obtain the first grounds or perform the first operation they need. Follow its contribution to the promised result across Parts when necessary. Use E.11.FIND when you are looking for help with a task. Use E.11 to help readers choose among entries that would lead to different work.
 
 Keep the main explanatory sequence recoverable:
 

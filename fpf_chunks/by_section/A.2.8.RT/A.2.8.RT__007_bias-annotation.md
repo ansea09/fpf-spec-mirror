@@ -6,12 +6,12 @@ section_id: "A.2.8.RT:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.8.RT/A.2.8.RT__007_bias-annotation.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.8.RT — Establish Who Can Require or Change What"
   - "A.2.8.RT:6 — Bias-Annotation"
-line_start: 10008
-line_end: 10011
+line_start: 10106
+line_end: 10109
 dependencies:
   - "A.2.8"
   - "A.2.8.PER"

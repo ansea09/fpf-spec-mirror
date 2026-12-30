@@ -6,12 +6,12 @@ section_id: "B.5.PI:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.PI/B.5.PI__003_problem.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.PI — Initiate Inquiry from Work"
   - "B.5.PI:2 — Problem"
-line_start: 57444
-line_end: 57451
+line_start: 57530
+line_end: 57537
 dependencies:
   - "A.1.STM"
   - "A.15.11"
@@ -27,7 +27,7 @@ keywords:
 
 ### B.5.PI:2 - Problem
 
-A worker receives enormous values from a familiar calculation and says, “It sometimes does that.” A team meets every deadline through repeated manual repair. An assistant answers a colleague's objection with a familiar recommendation, then treats the colleague's inability to name a better answer as closure. The work continues without a question about the unexplained part.
+A result can serve its immediate purpose while concealing what made it usable, a different use it cannot support or a concern nobody can yet put into words (§§5.1–5.3).
 
 Improving search alone can leave the occasion to seek advice unnoticed. “Ask for help when there is a problem” assumes the recognition that is missing. “Look for anomalies” leaves both the occasion for looking and the relevant comparison unspecified. A passed checklist establishes only the conditions it checked.
 

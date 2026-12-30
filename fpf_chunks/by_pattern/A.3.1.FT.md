@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.1.FT.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.1.FT — Qualify Method Fit and Transfer"
-line_start: 12408
-line_end: 12666
+line_start: 12527
+line_end: 12785
 dependencies:
   - "A.3.1"
   - "A.3.1.QM"
@@ -73,7 +73,7 @@ These shortcuts produce confident but unreplayable applicability claims. Practit
 
 ### A.3.1.FT:4 - Solution
 
-Method identity under A.3.1 does not settle fit. Work back from the receiving result to the operations and conditions on which the Method’s contribution depends. Identify grounds for those conditions in the receiving situation. A shared premise, an invariant, a sufficient bound, applicable records or an observed performance may settle the question. For a claim drawn from observed Work, establish which features made that observation relevant and whether they carry over.
+Method identity under A.3.1 does not settle fit. Work back from the receiving result to the operations and conditions on which the Method’s contribution depends. Identify grounds for those conditions in the receiving situation. For a first use, trace what must hold for each operation to work. For transfer, try the changes between the two jobs, together where necessary. What keeps the equipment within limits, warrants the inference or tells the performer when to act under those conditions? A shared premise, a demonstration that the required relation still holds, a sufficient bound, applicable records or an observed performance may settle the question. For a claim drawn from observed Work, establish which features made that observation relevant and whether they carry over.
 
 **What does a failure rule out?** Find the operation for which something is missing. Could the receiving team supply it in another way that the Method and the project rules allow? A lost source of support can rule out the proposed arrangement while leaving that possibility open. Check the replacement against the same need, including when it can supply the result. If a necessary input cannot be obtained in time by any permitted route, exclude that use for this occasion. If you have yet to establish whether it is available, name the missing evidence. Compare an allowed hold with a promised clearance in §5.3.
 
@@ -99,7 +99,7 @@ Keep the Method and its status fixed for the comparison. Seek a further observat
 
 A replacement can change which cases reach a performer. Start from those cases, including ones the old arrangement screened out. Could the rule now in use handle them (B.1.5.RS:4.3)? If the existing evidence settles this, you can keep that conclusion without another trial.
 
-**Work back from disagreement about the receiving use.** Suppose the decision is whether an existing check will still meet its requirement. Which rules are consistent with the earlier observations? If you have to infer them, start with what the performer could tell or had already been told before acting (A.3.1.MR §4.2). What grounds do you have for expecting the same response under the new conditions? If the response itself could change, include the possible changes in the accounts you compare. To claim a guarantee, establish that the accounts cover the possibilities under the stated conditions.
+**Work back from disagreement about the receiving use.** Suppose the decision is whether an existing check will still give an acceptable response in each case covered by the new use. Which rules are consistent with the earlier observations? If you have to infer them, start with what the performer could tell or had already been told before acting (A.3.1.MR §4.2). What grounds do you have for expecting the same response under the new conditions? If the response itself could change, include the possible changes in the accounts you compare. To claim a guarantee, establish that the accounts cover the possibilities under the stated conditions.
 
 For a finite comparison, take each pair of accounts giving opposite answers about fit. What could you still observe that would give different results under those two accounts? If tests have fixed outcomes under each account and you can read each result separately, mark the pairs each test distinguishes. Choose a set of tests that covers every such pair and that you can complete in time. If the fewest tests matter and the search fits the budget, try feasible sets in increasing size. If no feasible set covers all pairs in time, state which distinctions you can secure together. Reconsider the observations, access or scope.
 
@@ -130,7 +130,7 @@ A finding for one holder in the observed conditions can support a local decision
 
 #### A.3.1.FT:4.4 - How far does the original decision carry?
 
-Start with one result the receiving participant needs. What distinctions among inputs can change that decision? When the inputs have a different form, ask what each new input could stand for. Recover the required answer under each interpretation. Does the new form preserve the distinctions needed at the decision, including what happens at a limit? Establish that the correspondence covers all the receiving cases in the claim.
+Start with one result the receiving participant needs. What distinctions among inputs can change that decision? Take a receiving input. Which original cases, if any, could it represent? Trace how each job produces or records the information. Does the time on one form mean dispatch and on the other receipt? Check the instructions and the events that produce the entries. When several readings still fit, take each in turn. Recover the required answer under each interpretation. Does the new form preserve the distinctions needed at the decision, including what happens at a limit? Establish that the correspondence covers all the receiving cases in the claim.
 
 **When the Method produces a model, what must the next practitioner be able to do with it?** Test each use separately. Keep what the model and available supporting material show fixed. Which histories are still possible? Follow the work into its next step, including [which earlier effect informs a later action](https://fpf.tools/C.43:4.1.1). Can the practitioner give one answer that works for all those histories? If several answers are allowed, check them across the whole group. If none works, the material alone cannot support the decision. Find a distinction the practitioner can recover in time and repeat the comparison. If you cannot obtain it, retain the limitation for that use while keeping any independently supported use ([§5](https://fpf.tools/A.3.1.FT:5)).
 
@@ -180,7 +180,7 @@ Use §4.4 with the [trial in A.3.1.WT §5.4](https://fpf.tools/A.3.1.WT:5.4) for
 
 `W-Rep-1` and `W-Disc-1` are Work occurrences in `Calibration-Team-A` with the same reviewer, `CAP-R17-1` (`QR-R17-1`), edition 4 and manual table. Check the acceptance against the same-unit readings and tolerance. In `S-Disc-1` a change of unit label leaves the displayed numbers equal. The reviewer converts, finds a difference beyond tolerance and stops release. Both decisions meet the rule. Use the corrected `C37-UR-Flow-4` and `REP-UR-Flow-4` from [A.3.1.CC §5.2](https://fpf.tools/A.3.1.CC:5.2) when relying on the representation of normalization.
 
-Return `fit-within[Reviewer-17, S-Rep-1 and S-Disc-1 as observed, edition 4, manual conversion table]` for the two reviews under the recorded conditions. The qualification record reports detection of all four seeded unit cases with edition 4. The qualification remains current through D30 under its own criterion. To extend the result to every eligible report through D30, establish what those reports may contain, how the reviewer can recognise and handle each relevant case by the release decision, and whether the necessary support will be available then.
+Return `fit-within[Reviewer-17, S-Rep-1 and S-Disc-1 as observed, edition 4, manual conversion table]` for the two reviews under the recorded conditions. The qualification record reports detection of all four seeded unit cases with edition 4. The qualification remains current through D30 under its own criterion. To extend the result to every eligible report through D30, establish what those reports may contain, how the reviewer can recognise and handle each relevant case by the release decision, and whether the necessary support will be available then. For a promise to handle the whole workload, compare possible arrival times with how many reports the reviewer and any shared helpers can deal with before each deadline (A.2.2 §3).
 
 For example, a missing unit label may require information that arrives too late. If the method permits timely referral and the commission allows a report to be held, a justified hold can be the right outcome. A promise to clear every report by a deadline needs grounds for clearance as well. Where the trial and other grounds leave one of these conditions open, report that limit on the through-D30 claim. Transfer to another reviewer, product family or support route also depends on the conditions of that use. A claim of causal superiority or practical worth would require its own comparison.
 

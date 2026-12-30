@@ -6,12 +6,12 @@ section_id: "A.2.2:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.2/A.2.2__001_intro.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.2 — System Capability: Conditions, Measures and Fit"
   - "A.2.2:intro — Intro"
-line_start: 6127
-line_end: 6156
+line_start: 6219
+line_end: 6248
 dependencies:
   - "A.1"
   - "A.15"
@@ -43,7 +43,7 @@ Capability is a System's ability to perform a work family or produce a result cl
 
 **Working reader.** A practitioner deciding whether a holder can meet a Work, Method-step, service-promise or architecture need.
 
-**First useful move.** What must the recipient obtain, and which part must this particular holder decide or perform? Identify the holder, its conditions of work and the evidence that it can meet the criterion with the help allowed. An existing assessment can settle that question. To assign several contributions, establish how they can be supplied together alongside work already promised. Section 2.1 distinguishes what the holder can do with help from what the helper supplies.
+**First useful move.** Follow the recipient’s intended use to the result it depends on. Include any separately promised work. Identify which decisions or operations fall to the holder being assessed. Compare what the holder has been shown able to do with the work and standard of performance needed in the proposed setting. Count on help only where it will be available and permitted. An existing assessment may already establish the holder’s ability in that setting. To assign several contributions, establish how they can be supplied together alongside work already promised. Section 2.1 distinguishes what the holder can do with help from what the helper supplies.
 
 **What goes wrong if missed.** A practitioner may infer ability from an assignment, a MethodDescription, one successful run or a promise. An expired report can change reliance on the assessment while the holder retains its ability. Individually capable holders can depend on the same help at the same time.
 

@@ -6,12 +6,12 @@ section_id: "F.9:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9/F.9__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.9 — Relate Local Meanings across Contexts (Alignment and Bridge)"
   - "F.9:4 — Solution"
-line_start: 147789
-line_end: 147872
+line_start: 148217
+line_end: 148300
 dependencies:
   - "A.10"
   - "A.13"
@@ -115,7 +115,7 @@ A later applicability or as-of basis changes the profile and therefore opens ano
 
 #### F.9:4.2 - Judge a bounded use separately
 
-When the question is whether an established Bridge `b` suits a particular use, work back from the recipient’s intended inference or action. Which differences in the source can the receiving rule merge while still giving a warranted answer? Try source cases that the receiving expression treats alike. Can the same answer with the required grounds serve all the cases still possible, within the permitted loss? If so, check that the proposed rule actually gives such an answer. Otherwise preserve the distinction, restrict the use to a range for which the rule works, or reject that use. Name the finding that must survive translation. One counterexample can refute a universal guarantee. To warrant it show how the rule preserves the finding over the stated range. Leave suitability open where neither conclusion follows.
+When the question is whether an established Bridge `b` suits a particular use, work back from the recipient’s intended inference or action. Take a step the recipient must justify. Trace the distinctions it needs back to the source. Use the agreed limits on error or omission. To propose a tolerance, try dropping or blurring one of those distinctions. Which cases could then look alike to the recipient? Check losses together. When larger losses can only remove information, look for a bound within which the step remains justified. Otherwise specify which combinations it tolerates. Keep any proposed limit separate from one already accepted. Try source cases that the receiving expression treats alike. Can the same answer with the required grounds serve all the cases still possible, within the permitted loss? If so, check that the proposed rule actually gives such an answer. Otherwise preserve the distinction, restrict the use to a range for which the rule works, or reject that use. Name the finding that must survive translation. One counterexample can refute a universal guarantee. To warrant it show how the rule preserves the finding over the stated range. Leave suitability open where neither conclusion follows.
 
 **Which answer can you infer in each direction?** Suppose every case that passes a narrower test also passes a broader one. A pass on the narrower test entails a pass on the broader one. A definite failure on the broader test therefore rules out a pass on the narrower one. If some cases pass both tests and others pass only the broader one, a pass on the broader test alone leaves the narrower result open. Apply these rules to the same case under the conditions that warrant the inclusion. To rule out the property itself, establish that every case with that property would have passed the broader test. Check also that a reported failure was an actual negative result. A missing report alone tells you neither outcome. Judge each inference as a separate use. The orientation of the Bridge stays the same.
 

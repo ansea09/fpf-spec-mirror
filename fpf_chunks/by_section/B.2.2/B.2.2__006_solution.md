@@ -6,12 +6,12 @@ section_id: "B.2.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.2/B.2.2__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.2.2 — Test the Proposed New Whole as a System"
   - "B.2.2:4 — Solution"
-line_start: 49794
-line_end: 49868
+line_start: 49845
+line_end: 49919
 dependencies:
   - "A.1"
   - "A.10"
@@ -55,7 +55,7 @@ After the recognition tests below establish the result, use B.2's one `resultHol
 Before calling the candidate a system result:
 
 1. execute the A.1 criterion over the candidate's constituents, obtaining constructive relations, governed assembly, reidentification rule, and composition-grounded whole characteristic;
-2. show that its boundary, interfaces, relevant characteristics, and identity-preservation conditions satisfy at least one applicable governed larger-assembly construction method or rule under which it can remain a constituent;
+2. show that its boundary, required connections (including any required interfaces), relevant characteristics, and identity-preservation conditions satisfy at least one applicable governed larger-assembly construction method or rule under which it can remain a constituent;
 3. apply the `U.System` criterion to that individual: establish that it is physically embodied and that its organization makes it eligible to act causally in work or transformation while preserving its identity;
 4. recover only the additional system facts used by the case—including any delimitation, objective, commitments, coordination, capability, system-role kind or assignment, method, work, transformation, functioning, architecture, evidence, assurance, or temporal claim—and state each through the pattern that defines its object or relation; and
 5. keep the classification judgment, evidence or assurance, currentness, and receiving reliance separate from those world-side facts.
@@ -107,11 +107,11 @@ A lathe making a workpiece, a controller steering a plant, or a teacher changing
 
 #### B.2.2:4.5 - Assurance Re-Basing
 
-When a receiving use or binding requirement calls for assurance (B.2:4.3, B.3), first test whether existing evidence settles this claim about this System. If you rely on component claims, establish the relations needed to use them together. Which premises still hold for the same subjects? Which need an explicit correspondence or source-use relation? Reuse a matching applicability judgment. Reassess it if the claim, basis or conditions change.
+When the intended use, an applicable rule or an agreement calls for assurance (B.2:4.3, B.3), first test whether existing evidence settles this claim about this System. If you rely on component claims, establish the relations needed to use them together. Trace a component finding to what it covers. For a test, check the item, conditions and work actually tested. For a proof or certificate, recover its subject, premises and limits. Compare these grounds with how the parts interact in the proposed or actual assembly and what the assembly must achieve. For any difference, justify the transfer or identify what remains to be checked. Establish any correspondence or source-use relation the inference needs. Reuse a matching applicability judgment. Reassess it if the claim, basis or conditions change.
 
-**What remains to establish about the assembly?** Keep all the supported claims about the components true. Vary how the components work together within the established constraints. Can the whole now miss the result? A claim that every member meets a condition follows from complete membership and support for that condition for each member. A claim that together they cover a requirement calls for more. For each required contribution, establish where it will come from and whether those contributions can be supplied together. Overlap can leave a gap even when the sum of individual capacities is ample ([B.1.2 §4.4](https://fpf.tools/B.1.2:4.4)). A failure allowed by the evidence reveals a missing ground. Establish whether it is possible in the actual assembly before requiring a redesign.
+**What remains to establish about the assembly?** Keep all the supported claims about the components true. Vary how the components work together within the established constraints. Can the whole now miss the result? A claim that every member meets a condition follows from complete membership and support for that condition for each member. To tell whether the assembly can deliver the result, check what the parts can do together. For each required contribution, establish where it will come from and whether those contributions can be supplied together. Overlap can leave a gap even when the sum of individual capacities is ample ([B.1.2 §4.4](https://fpf.tools/B.1.2:4.4)). A failure allowed by the evidence reveals a missing ground. Establish whether it is possible in the actual assembly before requiring a redesign.
 
-**When a service changes, who can still do what?** Recover the input and conditions of its test. Can the assembly still produce and submit the input, and can it use the result in time? Where the input never reaches the service, find out what the service would do from its rule, a trace or a separate submission under matching conditions ([C.40 §4.2.1](https://fpf.tools/C.40:4.2.1)). This can settle the response to that input while leaving production of the input open.
+**When a service changes, who can still do what?** Recover the input and conditions of its test. Can the assembly still produce and submit the input, and can it use the result in time? For an input that has not arrived, check whether the producer can represent it, whether the available operations can generate it and whether it can be submitted. If selection acts only on finished inputs, changing it can help only with inputs that can reach that choice. When earlier selections determine which candidates undergo further work, trace a required input back through its predecessors. Could retaining a different predecessor enable the existing process to produce that input? Where the input never reaches the service, find out what the service would do from its rule, a trace or a separate submission under matching conditions ([C.40 §4.2.1](https://fpf.tools/C.40:4.2.1)). This can settle the response to that input while leaving production of the input open.
 
-For each proposed remedy follow what it can change. A refusal that survives the remedy and still blocks every route rules it out. If the service can influence what is submitted, include that return before treating production and acceptance as independent. Check who may change each condition, including any change that would require a new agreement with the provider. [What can the team itself change under the same supplier rules?](https://fpf.tools/B.2.4:4.3)
+For each proposed remedy follow what it can change. A refusal that survives the remedy and still blocks every route rules it out. If the service can influence what is submitted, include that return before treating production and acceptance as independent. Check whether the input was produced and reached the service. For a refusal by the service, trace it to what was submitted and the rule the service applied. Find out what each party could change and has authority to change. Where the cause lies beyond their control, try another way to obtain the result. Identify any change that would require a new agreement with the provider. [What can the team itself change under the same supplier rules?](https://fpf.tools/B.2.4:4.3)
 

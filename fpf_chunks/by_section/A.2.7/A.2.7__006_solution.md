@@ -6,12 +6,12 @@ section_id: "A.2.7:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.7/A.2.7__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.7 — SystemRoleKindRelationStructure - Relations among System-Role Kinds"
   - "A.2.7:4 — Solution"
-line_start: 8828
-line_end: 9051
+line_start: 8926
+line_end: 9149
 dependencies:
   - "A.2"
   - "A.2.1"
@@ -235,7 +235,7 @@ This recovery introduces no system-role mereology. Recover kinds, relations, ass
 
 #### A.2.7:4.9 - Representation, Model-Use, and Cross-Scheme Boundaries
 
-A graph, table, matrix, algebra, embedding, policy file, taxonomy, or organization chart may describe a `SystemRoleKindRelationStructure` or support a C.29 mathematical-lens use. It is not the selected structure or any selected relation occurrence by form. State what organization the representation preserves and loses before relying on it.
+A graph, table, matrix, algebra, embedding, policy file, taxonomy, or organization chart may describe a `SystemRoleKindRelationStructure` or support a C.29 mathematical-lens use. It is not the selected structure or any selected relation occurrence by form. Follow one mark back to the rule for putting it there and forward to the check that uses it. For a chart of seniority, ask who may stand in for whom, for which jobs and when. Can a senior technician be barred from a pressure test while the same arrow stays on the chart? Compare the chart with the admission rule and the assignments it covers. If the arrow shows only grade, look for the rule on substitution and test it separately (§4.2). Check any permission to act on its own grounds. For each comparison your decision needs, state what you can infer from the representation and what it leaves open, including whether one holder may cover both jobs (§4.5).
 
 Reference an independently selected `BoundedModelUseStructure` only when interpretation depends on that model-use organization. Keep it with the receiving assertion or use unless one direct relation predicate depends on its edition; only then does that edition enter the predicate's semantic basis.
 

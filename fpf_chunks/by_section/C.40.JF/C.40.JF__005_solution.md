@@ -6,12 +6,12 @@ section_id: "C.40.JF:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JF/C.40.JF__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.40.JF — Qualify Dependencies and Joint Reachability"
   - "C.40.JF:4 — Solution"
-line_start: 106516
-line_end: 106598
+line_start: 106876
+line_end: 106958
 dependencies:
   - "A.10"
   - "A.15.9"
@@ -33,7 +33,7 @@ Name the subject, receiving use, actual or currently relied-on starting configur
 
 Are we testing one direction, several together, a sequence or a branch under a stated condition? For a possible outcome, establish one compatible route from the start. For a guarantee, establish who decides, what they can know by each irreversible step and how their rule works across all permitted combinations. To exclude the whole opportunity, show why every permitted route fails. Check separately whether we can reach each result, obtain them together and move from one to another (§5.1).
 
-Select dependencies by consequence. Ask what absence or failure would block the proposed transition, breach a protection, or materially change its contribution. Include dependencies on capability, access, evidence, acceptance, support, time, resources, authority, and continuing Work only where they affect this claim. An unstated material dependency is a gap, not a satisfied condition.
+Trace each result the change is meant to provide back through preparation and delivery. Include results others already rely on that the change could put at risk. For each step identify what the performer would draw on. In the proposed arrangement, try losing or delaying an input, permission or source of help. Follow the effect through the substitutes still available. Try losses together where they can coincide. Retain dependencies whose loss could block the transition, breach a protection or materially change its contribution. Include dependencies on capability, access, evidence, acceptance, support, time, resources, authority, and continuing Work only where they affect this claim. An unstated material dependency is a gap, not a satisfied condition.
 
 #### C.40.JF:4.2 - Use the supplying practice's qualified result
 
@@ -96,7 +96,7 @@ Write the result at the smallest affected scope.
 | A qualified constraint defeats the proposed transition or combination | Reject that route for the stated use, or construct a revised candidate; retain independently supported alternatives. |
 | The starting condition, finite change, or jointly necessary conditions are too unclear to test | Return an unresolved candidate and the missing description or evidence, without asserting reachability or impossibility. |
 
-If the answer depends on an unknown condition, say what each outcome would change. If the proposed route fails, identify the conflicting requirements and how far the conflict extends. A different route need only reopen the grounds it changes.
+If the answer depends on an unknown condition, say what each outcome would change. If the proposed route fails, trace the failure to a missing contribution, a limit or demands that cannot be met together. Establish which other routes share that obstacle. A different route need only reopen the grounds it changes.
 
 **Recognition and assurance.** The reader should be able to find the proposed transition, its joint limits and the grounds for the conclusion. Reliance also requires the relevant evidence about the work, uncertainty, safety and authority.
 

@@ -6,12 +6,12 @@ section_id: "E.11.PFP:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.PFP/E.11.PFP__009_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.11.PFP — Framework Publication Form Profile for Markdown"
   - "E.11.PFP:5 — Archetypal Grounding"
-line_start: 129350
-line_end: 129371
+line_start: 129771
+line_end: 129792
 dependencies:
   - "A.3.2"
   - "C.29"
@@ -48,7 +48,7 @@ keywords:
 
 **Condition of a whole combination.** Three proposed activities each need seven observer-hours that cannot be shared. Eighteen observer-hours are available. Any pair fits this hours constraint. All three need twenty-one hours, so obtaining at least three more is necessary for the whole. To commit to a subset, a coordinator also needs authority to allocate the time and qualified observers available when the activities take place. The whole account can state the shared constraint once.
 
-**Inquiry and direct use.** Three pump inspections without a vibration cue followed the usual order. In the fourth the person choosing the order received that cue before choosing and reversed the order. `A.3.1.MR` compares a fixed order with an unspecified exception against reversal on that cue. Both fit. For a comparison on those records, stop here. To test the cue rule, look for a comparable held-out inspection where the decision maker had the cue in time. The usual order there would contradict the rule. Another reversal still fits both accounts.
+**Inquiry and direct use.** Check the route from `FPF.Reference:16.1` to `A.3.1.MR` §§4.2–4.3. Can a reader asked only to compare candidate accounts with the available records stop with several accounts still possible? Can a reader who must distinguish them find when to seek further evidence and what it could rule out? Preserve both routes. The comparison in `A.3.1.MR` §§5.1 and 5.4 shows why the same records can suffice for the first use.
 
 **Shared profile.** A Russian-language profile supports both a guide and a slidement. It inherits `F.19` for recovering a sentence's claim, participants, and useful action, and adds Russian agreement checks. For example, English “the team are checking the result” can take plural agreement in British usage. Russian «группа проверяет результат» takes singular agreement when «группа» is the subject here. The named team performs the work in both versions. The translator can correct the verb without changing who acts. Read the repaired sentence under F.19; reuse that matching result when the unchanged sentence appears in both formats. The guide and slidement retain their own format and use conditions. The profile's public account explains this shared contribution and language-specific delta once, with returns from both uses.
 

@@ -6,12 +6,12 @@ section_id: "C.32.PAD:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.PAD/C.32.PAD__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.PAD — Project Architecture Decision After Candidate Synthesis"
   - "C.32.PAD:1 — Problem frame"
-line_start: 92371
-line_end: 92498
+line_start: 92564
+line_end: 92691
 dependencies:
   - "A.1.STM"
   - "A.10"
@@ -80,7 +80,7 @@ Typical entry phrases:
 
 **How far should the decision go?** Ask which choices by one team can prevent another from doing what the project has promised. For each dependency, identify what has to stay compatible, who can coordinate a change and when. Check which decisions a rule or agreement already settles. Leave the remaining choices to the teams wherever they can make them independently and still keep the agreement.
 
-**Example of the scope of a decision.** A product-family team has evaluated three arrangements for modules, placement and supporting evidence. Within the authority granted for this release, its architect adopts one configuration. The decision fixes certain interfaces, accepts a stated loss of evidence reuse and leaves product teams free to choose local implementations within those constraints. Record the governing act, scope, remaining choices and condition for reconsideration. If the architect was commissioned to recommend, return the preferred configuration and its grounds to the recipient of the recommendation. To establish what the project has undertaken, identify the act that binds it and the authority for that act. An ADR can describe either status.
+**What binds the project?** Record the governing act, scope, remaining choices and condition for reconsideration. If the architect was commissioned to recommend, return the preferred configuration and its grounds to the recipient of the recommendation. To establish what the project has undertaken, identify the act that binds it and the authority for that act. An ADR can describe either status. See the choice of a service architecture in §5.
 
 The primary `EntityOfConcern` is `ArchitectureDecisionRelation@Project`: an architecture decision relation over one bounded architecture question with one exact composite project `U.Work` as a participant. It links that work, the decision subject, candidate basis or binding condition, selected architecture option, affected structures, architecture characteristics, rationale, accepted losses, consequences, method and work expectations, publication projection, evidence or eval exits, and reopen conditions.
 

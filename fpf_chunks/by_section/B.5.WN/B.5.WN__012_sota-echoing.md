@@ -6,12 +6,12 @@ section_id: "B.5.WN:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.WN/B.5.WN__012_sota-echoing.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.WN — Develop Lines of Thought with Notes"
   - "B.5.WN:11 — SoTA-Echoing"
-line_start: 53029
-line_end: 53042
+line_start: 53087
+line_end: 53100
 dependencies:
   - "A.15.10"
   - "A.15.11"
@@ -28,7 +28,7 @@ keywords:
 
 **How can I get beyond what I went looking for?** We adapt Sönke Ahrens, *How to Take Smart Notes* (revised edition, 2022), chapters 2 and 10–13. Put the thought in your own words and try it in a developing argument (§§4.2, 4.6). Follow [Luhmann’s proposal](https://ckrybus.com/static/papers/luhmann1981.pdf#page=5) to seek a connection outside the heading that suggested itself. In §4.4 leave a way in for someone who does not yet suspect the answer. A title naming the finding helps someone who already does (§5.1).
 
-**How could a second arrangement suggest a new operation?** We adapt [Kirsh, Fig. 6](https://doi.org/10.1007/s00146-010-0272-8) on rearranging material to expose a relation and [Suwa and Tversky, pp. 341–343](https://adrenaline.ucsd.edu/kirsh/fileupload/Diagrams/external_reps_contribute_dynamic_tversky.pdf#page=2) on the interplay between a new idea and a further discovery in a sketch. In §4.3 try a grouping that brings together work with different purposes. Take a distinction discovered there back to the sources. Our test in §5.3 asks whether we could carry the observation itself over. The design studies give no assurance that rearranging these notes will yield an insight.
+**How could a second arrangement suggest a new operation?** We adapt [Kirsh, Fig. 6](https://doi.org/10.1007/s00146-010-0272-8) on rearranging material to expose a relation and [Suwa and Tversky, pp. 341–343](https://adrenaline.ucsd.edu/kirsh/fileupload/Diagrams/external_reps_contribute_dynamic_tversky.pdf#page=2) on the interplay between a new idea and a further discovery in a sketch. In §4.3 try a grouping that brings together work with different purposes. Take a distinction discovered there back to the sources. In §5.3 we borrow a way of telling attempts apart. The delivery records must supply the new observation, and it may still be missing for the earlier occasion. The design studies give no assurance that rearranging these notes will yield an insight.
 
 **Alternatives.** A chronological record suffices for the bench calculation (§5.1). A linked note costs work but can prompt a later comparison without recalling the bench. For the assigned question in §5.2, draft directly from the theorem and two cases. In §5.3 resume from the case record. Use the network to pursue the question across cases and establish what transfers under the changed conditions.
 

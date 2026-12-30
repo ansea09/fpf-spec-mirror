@@ -6,12 +6,12 @@ section_id: "B.5.SD:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.SD/B.5.SD__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.SD — Construct an Answer through Substantive Discussion"
   - "B.5.SD:1 — Problem frame"
-line_start: 57674
-line_end: 57681
+line_start: 57760
+line_end: 57767
 dependencies:
   - "A.3.1"
   - "B.5.RA"
@@ -24,7 +24,7 @@ keywords:
 
 Use this pattern when a discussion is meant to produce an explanation, model, proposal or plan for inquiry that another practitioner can use, but orderly participation has not yet supplied that result. Begin with the receiving question and the reasoning needed to answer it. Arrange capable participants to construct the answer together, making the important relations and uncertainties examinable.
 
-For example, individual module tests have passed, but a reviewer needs grounds for the assembled configuration. Collecting the test reports or asking each participant for an opinion does not yet explain whether their results compose.
+If the group needs a conclusion about a whole, which relation between the contributions would warrant it (§5.1)?
 
 A competent expert's answer, an already adequate model or a short clarification may settle the question. Use it, including in any discussion still owed (§4.1). This method does not require a workshop and does not replace engineering, research, strategy or another practice that supplies the subject reasoning.
 

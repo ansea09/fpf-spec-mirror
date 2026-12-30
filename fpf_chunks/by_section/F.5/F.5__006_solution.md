@@ -6,12 +6,12 @@ section_id: "F.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.5/F.5__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.5 — Name U-kinds, Local System-Role Kinds and SystemRoleKindDescriptions"
   - "F.5:4 — Solution"
-line_start: 146398
-line_end: 146484
+line_start: 146830
+line_end: 146916
 dependencies:
   - "A.10"
   - "A.15"
@@ -75,7 +75,7 @@ Make these facts recoverable in the prose, direct admission, F.4 description, Co
 | `SystemRoleKindDescription` designation | F.4 description episteme whose exact EntityOfConcern is one local system-role kind | Name the description separately, for example `PumpInspectorSystemRoleKindDescription`; never use the description name as the kind or assignment name. |
 | Relation among system-role kinds or a system-role–Method expression | Exact relation under A.2.7 and, when current, a separately recovered Method, MethodDescription, or Work | Name the recovered relation or neighboring object. Ordinary phrasing may stay compact but must not hide independent classifications or assignments. |
 | Method, Method family, Method relation structure, WorkPlan, or Work name | A.3, A.15, G.5, and the exact composition or Work pattern | Name that object directly. Shared words with a system-role-kind label create no relation or identity. |
-| Mathematical or representation lens name | Description of a selected system-role-kind relation structure, Method relation structure, transformation-flow structure, or another governed structure | Name the lens only when the representation is itself the governed value. Otherwise name the underlying structure or relation. |
+| Mathematical or representation lens name | Description of a selected system-role-kind relation structure, Method relation structure, transformation-flow structure, or another governed structure | Try a change to the representation alone. To move a node on a chart, name the node. To change who sends a report to whom, name the handover and its participants. Name the underlying structure or relation unless the representation itself is the subject (F.18 §4.3.1). |
 | Status, evidence, clause, source, standard, publication, assurance, gate, or decision name | Exact direct relation or value | Do not treat it as a `SystemRoleKindDescription` branch. Use F.18 only after the direct object is recovered. |
 | Relation slot or argument-position name | A.6.RSIR, A.6.5, and the exact relation or signature declaration | Name the participant meaning, slot, or argument position. Do not use `SystemRole` morphology unless the value is independently a local system-role kind. |
 
@@ -107,7 +107,7 @@ If a later naming use needs the identity of a dated Work occurrence, the Work mu
 
 If the naming record or its user needs precise attribution, identify that assignment, confirm that its holder is the performer and establish the link to this Work under F.6. Failure to establish attribution alone leaves independently admitted Work intact. If the same finding invalidates a premise consumed by its A.13/A.15.1 admission, recheck that premise and its dependent conclusions under F.6:4.2. When the naming use does not consume a dated Work identity, keep the activity in ordinary wording.
 
-For a U-kind choose a Tech designation neutral across contributing sources. If they offer `Observation`, `Reading` and `MeasurementResult`, compare the candidates first. What subject and invariants would each name preserve? Use a Concept-Set row if prose scatters the distinctions. Use the accepted E.24.UK result for a public U-kind, the direct defining rule for another value.
+For a U-kind choose a Tech designation neutral across contributing sources. If they offer `Observation`, `Reading` and `MeasurementResult`, compare the candidates first. Try each name in the instruction the reader will use. Vary what the definition leaves open and check which names still let the reader identify that subject and recognise the properties the work depends on. Then try a change that would put the subject outside the definition. See §5.1 for a name that could send the reader to the wrong object. Use changes the work allows. If none of the names fits, form one from the distinction in the definition (F.18 §4.3). Use a Concept-Set row if prose scatters the distinctions. Use the accepted E.24.UK result for a public U-kind, the direct defining rule for another value.
 
 #### F.5:4.3 - Positive Naming Rules
 
@@ -128,7 +128,7 @@ When a candidate contains a tempting word, recover the current claim instead of 
 | Source wording | First ontological question | Direct next locus |
 | --- | --- | --- |
 | `EvidenceRole`, `ModelFitEvidenceRole`, or “evidence role” | Is an episteme used as evidence for a target claim with the needed scope, polarity and provenance, including a relevance window when the use depends on it? | A.2.4, A.10, B.3 for a named assurance claim, or the exact evidence-use relation |
-| `RequirementRole` or “standard role” | Is the entry evidence of a request, a proposed design condition, a term the parties accepted or a provision of a standard? How is the standard being used? If it serves as a specification, what gives it effect here? | E.10.D2:4.1.3 for how the source is used, E.10:0.2b.1 to identify the claim, A.6.B for its force, F.10 for a status, E.17 for a separate publication question |
+| `RequirementRole` or “standard role” | Identify what each statement records. Trace a request to its maker, a need to the work that would benefit, proposed behaviour to the use it could serve and an agreed term to the parties’ undertaking. For a provision of a standard, check how it is used and what gives it effect here if used as a specification. | E.10.D2:4.1.3 for how the source is used, E.10:0.2b.1 to identify the claim, A.6.B for its force, F.10 for a status, E.17 for a separate publication question |
 | `Access Role` in RBAC | Is this a policy or permission grouping rather than a work-facing kind? | Exact access, policy, permission, or status relation; F.18 only if durable naming is needed |
 | “role of subject, provider, or input” | Is this participant meaning, a declaration slot, or a representation position? | E.10.ROLE, A.6.RSIR, and A.6.5 |
 | `ReviewerSystemRole` | Is one exact local C.3 kind with a direct criterion current? | A.2 with C.3; F.4 for its description; A.2.1 to check an assignment |

@@ -6,12 +6,12 @@ section_id: "C.26.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.1/C.26.1__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.26.1 — Probe-Coupled Boundary Interaction"
   - "C.26.1:4 — Solution"
-line_start: 74425
-line_end: 74592
+line_start: 74577
+line_end: 74744
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -21,6 +21,7 @@ dependencies:
   - "A.6.P"
   - "B.3"
   - "C.16"
+  - "C.16.MR"
   - "C.25"
   - "C.26"
   - "C.26.2"
@@ -71,7 +72,7 @@ Give the supported interpretation or the gap. A change of procedure or further i
 | Keep boundary, mark probe-coupled | The boundary remains, but the output is interpreted with its supported probe effect. |
 | Redesign probe/order/frame | If a change could supply the reading with less distortion, compare it with using existing evidence under §4.4, step 5. |
 | Redesign bridge/export | Preserve the state, timing and use conditions lost by the attempted export; state confidence or a return-to-source condition when the receiving use needs it. |
-| Reconsider the boundary arrangement | When a corrected reading changes the requirement or what is known about how the arrangements meet it, compare the affected arrangements under those conditions. Establish any change actually made from the work that put it into effect. |
+| Reconsider the boundary arrangement | If a corrected reading changes what you think the work needs or what each arrangement could supply, compare what the affected arrangements would let the participants do in that use. Check separately whether any agreement has changed. Establish any change actually made from the work that put it into effect. |
 | Apply `F.9` | Only bridge and loss remain live. |
 | Apply `C.16` | The probe is a standard measurement with declared scale, method, evidence, and result. |
 | Apply `A.15` | The question concerns work enactment rather than probe-coupled reading. |
@@ -102,7 +103,7 @@ Operational sequence:
 5. Retain the effects, export losses, order, memory or frame conditions that matter for this use. Seek an existing trace or procedural fact that distinguishes material alternatives. For an optional comparison or probe, weigh the attainable gain against the cost (C.11.DUA §4.2). Meet any separate measurement or reporting obligation. If the distinction remains open, state its consequence.
 6. Return the supported reading and choose any needed continuation: qualify the output, redesign the probe or export, change the boundary arrangement, or use the subject method for the remaining question. A sufficient reading finishes here.
 
-Locate the sampling interval relative to any change the operation could cause. If the required value concerns an earlier state, determine whether it was sampled while that state still held and preserved up to delivery. If the change and sampling can overlap, compare the readings possible under each allowable order. Can the receiver still draw the same conclusion? Obtain the missing timing or restrict the claim if the conclusion depends on it (§5.1).
+Locate the sampling interval relative to any change the operation could cause. For an earlier value, check whether it was sampled then and the reading survived delivery. A later reading can also help. Start with each possible earlier condition, apply the changes and the sampling rule, and retain the histories consistent with all the evidence. If no history fits, revisit the evidence and assumptions (C.16.IR §4.4). Otherwise check the requested claim across the surviving histories. An earlier value is recoverable exactly when all surviving histories give it the same value. A coarser claim may be settled even when that value varies. If the change and sampling can overlap, compare the readings possible under each allowable order. Can the receiver still draw the same conclusion? Obtain the missing timing or restrict the claim if the conclusion depends on it (§5.1).
 
 ##### C.26.1:4.4.1 - Why did reversing the checks change the results?
 
@@ -185,7 +186,7 @@ Use the direct relation pattern when the relation and participants are known, `A
 
 #### C.26.1:4.8 - Positive examples and near misses
 
-**Did using the output change what we next observe?** To decide whether a probe changed the reported state, compare its actual use with a plausible alternative account in which only the description changed. Recover the evidence that would tell them apart. Compare the interventions and near misses in §5.1.
+**Did using the output change what we next observe?** To decide whether a probe changed the reported state, look for changes in the work, starting when the probe could first be anticipated (§4.4). Locate any change relative to the probe and receipt of its output. Trace possible responses to what the participants could know then, and check whether the operation itself changed the subject. Compare this account with changes in reporting alone and with independent causes of a change in the work. Recover the evidence that would tell them apart. Compare the interventions and near misses in §5.1.
 
 **What would happen under the rule we are about to use?** If a prediction guides action, trace who sees it, how they can respond and whose outcomes then enter the record. Separate a change in reporting from a change in outcomes. Compare proposed rules on the people and conditions each rule would bring about. To reuse the old observations, justify the transfer to those conditions. Where comparable outcomes are unavailable, identify which comparison remains open (§5.1).
 

@@ -6,12 +6,12 @@ section_id: "G.7:5"
 section_title: "Archetypal Grounding (System / Episteme)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.7/G.7__006_archetypal-grounding-system-episteme.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.7 — Cross‑Tradition Bridge Calibration Kit (BridgeMatrix → BridgeCards + BCT/Sentinels)"
   - "G.7:5 — Archetypal Grounding (System / Episteme)"
-line_start: 158013
-line_end: 158067
+line_start: 158497
+line_end: 158551
 dependencies:
   - "A.21"
   - "B.3"
@@ -61,7 +61,7 @@ keywords:
 
 1. **Preference‑learning objective (Method; RowScope = “training‑objective‑intent”).**
    *Compare* the training objective of `RLHF@Context‑A` separately with those of `DPO@Context‑B` and `IPO@Context‑C`.
-   *Loss notes:* different inductive biases (reward model vs direct preference likelihood; sensitivity to preference noise model; implicit regularisation forms).
+   *Loss notes.* Choose one pair of responses to the same prompt and follow the preference judgement into each training rule. In the [formulations compared by Gheshlaghi Azar and colleagues, §§2–5](https://proceedings.mlr.press/v238/gheshlaghi-azar24a/gheshlaghi-azar24a.pdf), the RLHF procedure fits a reward model first. Direct preference optimization (DPO) uses a preference likelihood and identity preference optimization (IPO) uses a squared loss in its sampled training rule. Check how each accounts for uncertain preferences and how the reference policy affects the update. Suppose these are the only possible responses and all comparisons in the sample favour the same one. Keep those judgements fixed. Hold the reference policy fixed and vary the candidate policy. Both policies give each response positive probability. For each policy divide the probability of generating the preferred response by that of generating the other. Write `h = ln(candidate odds / reference odds)`. For fixed `τ > 0`, the DPO model assigns probability `1/(1 + exp(−τh))` to the event that a judge prefers the response that won in this sample. This probability increases with `h`, so its negative logarithm falls (Eq. 4). The sampled IPO loss `τ(h − 1/(2τ))²` is smallest at `h = 1/(2τ)` and rises beyond it (Algorithm 1 and §5.3.1). This comparison concerns the objectives. A fitted model can have further restrictions. Check separately what limits the fitted reward in RLHF. A shared preference for the same response leaves those differences open.
    *Proposed use:* a didactic comparison of objective intent. Its separate claim must limit the comparison to that intent and retain the listed differences; method eligibility and acceptance require their own rule.
 
 2. **Robustness evaluation (Measurement; RowScope = “metric‑family‑intent”).**
@@ -79,13 +79,13 @@ keywords:
    *Loss notes:* environment validity region differs; transfer timing and selection pressures differ; pinning transfer rule editions is mandatory for audit.
    *Receiving question:* one benchmark tests immediate transfer to a new puzzle. Another permits practice first. For immediate unassisted transfer check that the solver's first attempt on that puzzle was unassisted and used its state from before any practice or hint. For assisted transfer match the help to the intended use (C.22.1). A post-practice result alone answers only the question about performance after that allowance.
 
-**Paired receiving case — Vehicle to TransportUnit.** Build a row from the two correspondences in [C.3.3 §9.1](https://fpf.tools/C.3.3:9.1). Keep the exact source and target kind declarations, scheme editions, `registryAPI v1.4` and selected time window. In row `VehicleTransportOrder`, record both obtaining KindBridges, the preserved PassengerCar/Vehicle subkind order and the losses. Battery-electric and combustion-only passenger cars both map to PassengerTransportUnit. Battery health is also lost. This combination of preserved order and collapsed subkinds fits the *medium* description in [C.3.3 §8.3](https://fpf.tools/C.3.3:8.3). This is the kind channel; an F.9 sense Bridge is added only if the receiving claim separately relies on one.
+**Paired receiving case — Vehicle to TransportUnit.** Build a row from the two correspondences in [C.3.3 §9.1](https://fpf.tools/C.3.3:9.1). Keep the exact source and target kind declarations, scheme editions, `registryAPI v1.4` and selected time window. In row `VehicleTransportOrder`, record both established KindBridges. Every PassengerCar is a Vehicle. In the receiving catalogue every PassengerTransportUnit is a TransportUnit. A search by the broader category can include the narrower one in each catalogue. Battery-electric and combustion-only passenger cars both map to PassengerTransportUnit. That category also leaves the condition of a particular battery unknown. This combination of matching inclusion and collapsed subkinds fits the *medium* description in [C.3.3 §8.3](https://fpf.tools/C.3.3:8.3). This is the kind channel; an F.9 sense Bridge is added only if the receiving claim separately relies on one.
 
-For a G.5 shortlist of independently admitted Methods for a transport review, suppose the applicability criterion uses only the preserved transport/passenger order and explicitly ignores propulsion. The row can support that narrow applicability comparison once the receiving use is admissible, the stated eligibility of the vehicles is established under the target classification rule, and the evidence supports reliance for this use. An existing classification can supply this ground when it covers those vehicles and this use. The Methods' other eligibility criteria remain applicable.
+For a G.5 shortlist of independently admitted Methods for a transport review, suppose the applicability criterion asks only whether a search for transport units can include passenger transport units under that rule. It explicitly ignores propulsion. The row can support that narrow applicability comparison once the receiving use is admissible, the stated eligibility of the vehicles is established under the target classification rule, and the evidence supports reliance for this use. An existing classification can supply this ground when it covers those vehicles and this use. The Methods' other eligibility criteria remain applicable.
 
 For a battery-health review whose Method-selection rule needs EV/battery information, the same correspondence fails that use because the required distinction is lost. A favourable CL value or a waiver cannot supply the battery premise. The correspondence and calibration can stay unchanged while these two use conclusions differ. If the task calls for the original test records, [which batches would cover the vehicles](https://fpf.tools/C.3.3:9.1)? A missing test still needs separate attention.
 
-Use these two questions as a paired RegressionSet probe when this row is reused: recover the transport-order premise for the first and expose the missing battery premise for the second. Recheck the affected use after its criterion or the row's preservation/loss basis changes.
+Use these two questions as a paired RegressionSet probe when this row is reused: check the inclusion of passenger transport units in the first and expose the missing battery information in the second. If either definition, its evidence or the receiving rule changes, check again which units qualify and what you can establish about the battery from these sources.
 
 In [C.3.3 §9.3](https://fpf.tools/C.3.3:9.3), AdultPatient requires a minimum age of 18 and AdultPerson_Y a minimum of 21. Record the distinction lost when the only age information available is a pass on the lower threshold for the same date. If both 20 and 22 are possible at the target date, a waiver leaves the age test for 21 unresolved. An admitted lower bound of 22 settles it. Check any other target conditions separately.
 
@@ -93,7 +93,7 @@ In [C.3.3 §9.3](https://fpf.tools/C.3.3:9.3), AdultPatient requires a minimum a
 
 | Use | What the result must retain |
 | --- | --- |
-| VehicleTransportOrder kind-only calibration | both C.3.3 kind relations, endpoints, assertions, preserved order, basis for the qualitative rating in C.3.3 §8.3, battery-health loss, row/freshness and kit references; when no path is available a live sentinel identifies its scope by PatternScopeId. No sense Bridge, plane relation or loss policy follows from this row. |
+| VehicleTransportOrder kind-only calibration | both C.3.3 kind relations, endpoints, assertions, the two class inclusions, basis for the qualitative rating in C.3.3 §8.3, battery-health loss, row/freshness and kit references; when no path is available a live sentinel identifies its scope by PatternScopeId. No sense Bridge, plane relation or loss policy follows from this row. |
 | F.9 sense-only calibration | exact F.17 sense endpoints, BridgeCard with its claim mode, obtaining Bridge for actual reuse and any reported CL basis; add neither a kind correspondence nor a plane claim without its own basis. |
 | Plane-only calibration | the independently governed plane relation, planes and calibration rule/basis; add a numerical loss policy only if that receiving model is used. Plane change alone supplies no F.9 Bridge. |
 | A G.2 harvest with no crossing, or a suite contract reused on another entity of the same kind | ordinary source/edition and applicability information; no crossing pin set is instantiated merely from the harvest, entity change or a new declaration edition. |

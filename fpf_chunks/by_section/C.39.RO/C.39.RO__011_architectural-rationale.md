@@ -6,12 +6,12 @@ section_id: "C.39.RO:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RO/C.39.RO__011_architectural-rationale.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.RO — Turn a Construction into a Reusable Operation"
   - "C.39.RO:10 — Architectural Rationale"
-line_start: 100702
-line_end: 100707
+line_start: 101058
+line_end: 101063
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -26,7 +26,7 @@ keywords:
 
 ### C.39.RO:10 - Architectural Rationale
 
-The reason for the old choice tells the next user which changes it can withstand. Expose what can vary, preserve the dependencies and locate the first limit a revised input would violate. The same local alternatives can support different whole results. A requirement to keep consecutive positions together limits regrouping. A deadline for approval can require preparing several variants before the recipient knows which one to use.
+The reason for the old choice tells the next user which changes it can withstand. Expose what can vary, preserve the dependencies and locate the first limit a revised input would violate. The same local alternatives can support different whole results. Where a setting cannot change between consecutive positions, regrouping has to keep them together. A deadline for approval can require preparing several variants before the recipient knows which one to use.
 
 Whatever the expression, recover what it means and who can perform it. For formal classifications see §1.
 

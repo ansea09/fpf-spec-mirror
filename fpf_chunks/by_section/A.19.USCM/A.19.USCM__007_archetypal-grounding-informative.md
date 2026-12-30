@@ -6,12 +6,12 @@ section_id: "A.19.USCM:5"
 section_title: "Archetypal Grounding — informative"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.USCM/A.19.USCM__007_archetypal-grounding-informative.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.19.USCM — Scoring Mechanism"
   - "A.19.USCM:5 — Archetypal Grounding — informative"
-line_start: 43847
-line_end: 43871
+line_start: 43900
+line_end: 43924
 dependencies:
 keywords:
   - "CG-Spec.MinimalEvidence"
@@ -27,7 +27,7 @@ keywords:
 
 #### A.19.USCM:5.1 - From admitted measurements to scores
 
-What did the method assign to these measures? Recover the admitted profile with its conditions (§4.1). Calculate the declared scores. To see whether a later comparison can use those scores alone, hold them fixed and vary the inputs (A.19.CHR:4.5.1). For the exact Celsius score in §4.2, multiplying by 40 recovers the reading. A capped score can lose the difference you need.
+What scores follow from these measures? Recover the admitted profile with its conditions (§4.1). Calculate the declared scores. For a claim about a past calculation, check what it took in and returned (§4.1, Audit). To see whether a later comparison can use those scores alone, hold them fixed and vary the inputs (A.19.CHR:4.5.1). For the exact Celsius score in A.19.UINDM §5.4, multiplying by 40 recovers the reading. A capped score can lose the difference you need.
 
 #### A.19.USCM:5.2 - Evaluating plans for a product rollout
 

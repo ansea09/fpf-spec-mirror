@@ -6,12 +6,12 @@ section_id: "A.2.2:13"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.2/A.2.2__014_relations.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.2 — System Capability: Conditions, Measures and Fit"
   - "A.2.2:13 — Relations"
-line_start: 6490
-line_end: 6515
+line_start: 6582
+line_end: 6607
 dependencies:
   - "A.1"
   - "A.15"
@@ -52,7 +52,7 @@ keywords:
 | `C.2.1`, `A.10`, `B.3`, `C.28`, `F.10`, `E.17` | Govern episteme, evidence, assurance, counterfactual, status, and publication-use relations that may justify or qualify a statement or reliance use about a capability claim. |
 | `A.17`, `A.18`, `C.16`, `C.16.P`, `A.19` | For a capability measure recover the Characteristic, Scale and measurement. Use C.16.P for unresolved wording and A.19 for a characteristic space. |
 | `A.17`, `A.18`, `C.16` | Govern the relational characteristic, a declared coverage scale and an actual measurement of usable Method structure in :2.1. |
-| `C.2.8` | Governs structure recoverable from an expressed account; that recovery can inform a Method-relative profile without establishing enactment capability. |
+| `C.2.8` | Use C.2.8 for what the reader can reconstruct from an account, such as the rule for updating the state through a silent pulse (§6.5). In the holder’s profile, distinguish what the holder can reconstruct unaided from what they can reconstruct with help. Attribute each ability only as far as the evidence warrants. Establish separately whether the holder can perform the operation under the conditions the job requires. |
 | `E.23.CDI`, `E.23.CAE` | E.23.CDI develops the acquisition or provision choice; E.23.CAE distinguishes apparent loss or failed use from a supported capability change. |
 | `C.25` | Governs composite quality families and Q-Bundles that may supply slots for capability-fit checks. |
 | `C.30`, `C.32.HCS`, `C.32.ACS`, `C.32.ACE` | Govern architecture-characteristic material, project criteria rows, and eval readings that may constrain capability use without thereby establishing the holder's ability. |

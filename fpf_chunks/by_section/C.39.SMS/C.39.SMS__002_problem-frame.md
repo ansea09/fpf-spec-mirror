@@ -6,12 +6,12 @@ section_id: "C.39.SMS:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:1 — Problem frame"
-line_start: 98191
-line_end: 98198
+line_start: 98489
+line_end: 98496
 dependencies:
   - "B.5.MR"
   - "C.36"
@@ -28,7 +28,7 @@ keywords:
 
 **Use this when** several schools appear to address the same subject and you want a method for a family of tasks. You know some of the schools. You still have to discover who else has made progress, which achievements belong together and what a practitioner could work out from them. You can also start from a practice that has spread across a community. People may know how to choose and adapt methods without remembering where they learnt to do it.
 
-**What can we learn once across schools?** In a **methodological synthesis** we put the achievements of several schools to work together. Where do practitioners still get stuck? What do they want to be able to find out or do, and why? Try bringing one school's achievement to the point where another runs out of means. Find the operations they can learn once. Give practitioners a common vocabulary for the things they reason about, how to tell them apart and what relates them. With that explanation and each school’s own premises, practitioners can derive, combine and revise methods for a family of tasks. A compact synthesis replaces several explanations they would otherwise have to learn separately. Section 4 does this for methods of synthesis themselves. Section 5.1 illustrates the result.
+**What can we learn once across schools?** In a **methodological synthesis** we put the achievements of several schools to work together. Start with what practitioners are trying to find out or do and why. Follow an attempt (§4.1). Where the method leaves a step open or the practitioner gets stuck, try using an achievement of another school. Or look for reasoning the schools developed separately that practitioners could learn once. Give them a common vocabulary for the things they reason about, how to tell them apart and what relates them. With that explanation and each school’s own premises, practitioners can derive, combine and revise methods for a family of tasks. A compact synthesis replaces several explanations they would otherwise have to learn separately. Section 4 does this for methods of synthesis themselves. Section 5.1 illustrates the result.
 
 Compare known alternatives directly. C.39:4.3.3 can suffice for devising a method from known achievements. F.0.2 can settle how two accounts relate. Continue here when a discovery could change which tasks, methods or achievements belong together.
 

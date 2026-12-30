@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2 — Epistemic holon composition (KD-CAL)"
-line_start: 57874
-line_end: 58020
+line_start: 57960
+line_end: 58108
 dependencies:
   - "A.1"
   - "A.10"
@@ -94,7 +94,7 @@ A proof can leave its assumptions untested in the actual system. A program may b
 
 **KD-CAL substitution constraint:** plane preservation and **CL ≥ 2** are necessary for a substitution under this calculus; substituting **type‑structure** additionally requires **CL = 3**. These conditions do not establish suitability for the proposed use.
 
-State the substitution, direction, correspondence rule, and tolerated loss under the pattern governing the proposed use, and establish reliance separately.
+Name the account to replace and its proposed substitute. Trace the recipient’s inference back to the quantities, relations and rules it uses. Work from what the substitute supplies to what the recipient needs. State the direction of transfer. Establish what corresponds to each required item or how to obtain its contribution another way. Try the inference within the precision and exceptions allowed for this use. State the correspondence rule and tolerated loss under the governing pattern. Check the grounds for relying on the account separately.
 
 When local meanings cross semantic contexts, first test the F.9 Bridge predicate on the F.17 cells for those local meanings; keep the obtaining Bridge, bounded-use claim, and reliance result distinct. A CL value establishes no local system-role-kind membership or assignment.
 
@@ -117,7 +117,7 @@ Let **Γ_epist** compose epistemes `{Eᵢ}` for one declared claim and use. B.1.
 * **G (Claim scope).** Intersect the conditions that required premises place on the same slice. For successive stages, trace the reachable outputs into the next stage. To guarantee delivery, show how the participants can choose and finish with the information, means and authority they will have, meeting any promised deadline (A.2.6 §7.2). Keep the grounds for each supported area. Use `SpanUnion({G_path})` for independently supported areas under A.2.6 §7.3 and C.2.2's type-before-scope rule. Stronger support on the same slices leaves G unchanged. Exclude unsupported slices. Identify any gains and losses (§4.2).
 * **CL (Congruence).** Keep each traversed mapping and the ordered meaning of its declared CL visible. A chain minimum is usable where that relation's congruence rule justifies it. A notation, scope-translation, kind, plane, source-local, model-use, or evidence-reuse relation contributes only its own warranted loss. A numerical Φ needs its receiving model; a monotone table or clipped output does not supply one.
 
-When both conditions are necessary for success, their joint probability bounds the probability of success **from above**. Every success lies in the overlap. If the two conditions together suffice, every occasion in the overlap is a success. [B.1.3 §4.3](https://fpf.tools/B.1.3:4.3) derives the bounds when dependence or sufficiency is uncertain. For two independent conditions of probability 0.9 each, the overlap has probability 0.81.
+When both conditions are necessary for success, their joint probability bounds the probability of success **from above**. Every success lies in the overlap. If the two conditions together suffice, every occasion in the overlap is a success. [B.1.3 §4.3](https://fpf.tools/B.1.3:4.3) derives the bounds when dependence or sufficiency is uncertain. Independence permits multiplication for the overlap. For that product to give the probability of success when both conditions are necessary, the overlap must also suffice up to events of probability zero.
 
 A limited complementary source need not weaken existing grounds. Reconsider affected conclusions in light of contrary evidence. A proof of `A ⇒ P` can stand when evidence against A defeats its application.
 
@@ -147,7 +147,11 @@ A limited complementary source need not weaken existing grounds. Reconsider affe
 
 **Now suppose the next team can still check a calibration.** They have kept A through D. C and D are confirmed. A and B each depend on approval of the same calibration. No further withdrawals are possible. The team must say whether it holds a valid report for a setting to be named later and supply one if so. Low and high are covered. Only medium needs a check. One verdict on that calibration settles both reports. If A and B instead depend on separate calibrations and all outcomes are possible, either approval suffices but one refusal leaves the other decisive. Secure both answers if you have to ask in advance. A confirmed E would save both inquiries (C.29.1 §4.4.2). A new trial could support the temperature claim. Check whether the recipient may accept a new report.
 
-**Episteme case.** A water authority asks about mean summer air temperature in its river basin in 2041–2060 under a specified forcing scenario. In this climate projection the basin’s climate is the EntityOfConcern. The equations and parameterisations supply claims about it. The reference scheme fixes the basin boundary, aggregation period and meaning of the reported temperature. A separate `U.ClaimScope` names historical forcings, resolution, and assumptions. Any empirical-grounding occurrence names the grounding holon and covered claim subgraph separately. Its representation may include domain equations and a tabular schema; reasoning between them uses their correspondence and any preservation limits. When composing radiation, cloud, and ocean-mixing contributions, identify which assumptions the projection requires and what each hindcast tests. Shared models or data do not establish independent confirmation. An aggregate R needs the domain quantity and dependency model; otherwise retain the separate tests, assumptions, scope limits, and any disagreements. F describes the required expression properties of the essential constituents and their connections, including the interpretation of the coupled equations.
+**Episteme case.** A water authority asks about mean summer air temperature in its river basin in 2041–2060 under a specified forcing scenario. In this climate projection the basin’s climate is the EntityOfConcern. The equations and parameterisations supply claims about it. The reference scheme fixes the basin boundary, aggregation period and meaning of the reported temperature. A separate `U.ClaimScope` states the scenario, resolution and assumptions of the projection. Specify the historical forcings for each hindcast. Any empirical-grounding occurrence names the grounding holon and covered claim subgraph separately. Can the authority get the basin mean from the table? Trace a column to the temperature in the equations and find out how the values were averaged. For an area mean, find how much of each cell lies in the basin. Check whether the cell’s reported mean applies to that portion, or estimate its mean separately on stated grounds. Multiply each applicable mean by its share of the basin area and add the products. Check that the pieces cover the basin once and that the summer periods and time weights agree. With only unweighted totals for unequal areas, check whether the model determines the missing contributions. If they still matter, seek the underlying values or a justified estimate. When composing radiation, cloud, and ocean-mixing contributions, identify which assumptions the projection requires and what each hindcast tests. Shared models or data do not establish independent confirmation. An aggregate R needs the domain quantity and dependency model; otherwise retain the separate tests, assumptions, scope limits, and any disagreements. F describes the required expression properties of the essential constituents and their connections, including the interpretation of the coupled equations.
+
+**Selecting or combining.** Selecting the stronger of two comparable arguments can identify one argument to present. It leaves their combined support to be established under §4.3.
+
+**Changing notation (§4.1).** Suppose a translation makes some variables explicit but drops a required type invariant. Do the remaining rules together still entail it? If they do not, identify the loss. The translation falls below CL 3 for type-structure substitution. Check separately which proofs still go through without the invariant. A claim of correspondence between fields needs grounds for the mapping, and a more explicit notation alone supplies no empirical gain.
 
 ### C.2:6 - Bias‑Annotation
 
@@ -178,11 +182,9 @@ Two expressions can convey one claim with quite different demands on the reader.
 * **Depends on:** `C.2.1 U.Episteme: Constitution, Empirical Grounding, and Edition Relations` for episteme identity, the constitution relation, and the separate grounding and edition relations; `E.17.0` for viewpoint selection and `U.View` conformance; `A.6.3.RT.OE`/`A.6.3.RT` for expression construction and scheme changes; `C.29` for an unresolved question about choosing, transferring, or relying on a mathematical representation; and `E.17`/`E.24.PUB` for publication occurrence, form, and carrier.
 * **System-related claims:** system composition, boundary, state, conservation, resource, and measurement claims use `A.1`, `A.14`, `A.22`, `A.3.4`, `B.1.6`, and `C.16` as applicable. Use C.29.BB for a balance across a boundary. KD-CAL composes **epistemes** and feeds assurance lenses in Part B.
 
-### C.2:11 - Worked mini‑examples
+### C.2:11 - Further applications of §4
 
-* **Formalization (ΔF).** Recasting a **variational free-energy** narrative into a typed calculus can make its variables, assumptions and inferential relations explicit. State those changes and any corrected scope. A correspondence between biological and ML formulations still needs its own mapping and preservation basis; formalization alone establishes neither that correspondence nor an empirical gain (**R**).
-* **Complementary hindcast evidence.** Two hindcast lines supporting a climate projection may address different errors, reuse data, or cover different conditions. Identify those relations before combining them; a maximum may select one attested argument only under that declared meaning, not measure their combined corroboration. Keep disagreement and unsupported scope visible. This illustration supplies no climate-specific reliability model.
-* **Preservation across notations.** Suppose a rendering of a **type-theoretic specification** in a semi-formal DSL omits a required source invariant and no remaining rule entails it. State the correspondence, omitted invariant and resulting limit on inference. On the KD-CAL ladder this preservation loss is below CL 3 and cannot justify type-structure substitution under §4.1. A transported theorem requires preservation of the invariants its proof uses.
+For what can survive a change of notation and what combining evidence can establish, see §5.
 
 ### C.2:End
 

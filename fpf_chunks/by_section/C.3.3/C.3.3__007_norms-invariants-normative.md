@@ -6,12 +6,12 @@ section_id: "C.3.3:6"
 section_title: "Norms & Invariants (normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.3/C.3.3__007_norms-invariants-normative.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.3.3 — KindBridge and CL^k — Correspondence between Distinct Kinds"
   - "C.3.3:6 — Norms & Invariants (normative)"
-line_start: 62830
-line_end: 62880
+line_start: 62986
+line_end: 63036
 dependencies:
   - "A.2.6"
   - "A.6.REL"
@@ -59,11 +59,11 @@ Another assertion, mapping expression, card, signature, scheme edition, or publi
 
 **KB-08 (Kind congruence and KindAT neutrality).** For `CL^k`, state which properties and order relations the correspondence preserves for this use (§8.3). Establish the evidence separately. F.9’s CL rates support for a sense correspondence, so its numbers do not rate preservation of kind distinctions. The bridge-assertion episteme labels it kind-congruence. KindAT remains editorial under C.3.5 and independent of `CL^k`.
 **KB-09 (Effect on R only).** After receiving admissibility has been checked and the receiving judgment for an admissible candidate has been established, a claim that relies on both that result and an obtaining KindBridge may apply only the bridge assertion's justified monotone `Ψ(CL^k)` consequence to R, alongside any independently established scope-relation consequence. A `not-applicable` candidate forms no judgment; `unknown` stays `unknown`; F and G do not change.
-**KB-10 (Chaining).** A minimum over comparable link assessments reports the lowest link rank on their common scale and calibration question. It does not by itself assess the composed correspondence. For a receiving use that depends on preservation through the chain, recover the mappings and intermediate interpretations, establish their joint definedness, and check that the required source distinctions survive every link and the composition. Keep each obtaining KindBridge and its assertion distinct. Return the preserved structure, losses and unresolved requirements; use another correspondence, narrower application or additional basis when an essential distinction is unavailable.
+**KB-10 (Chaining).** A minimum over comparable link assessments reports the lowest link rank on their common scale and calibration question. It does not by itself assess the composed correspondence. For a receiving use that depends on preservation through the chain, recover the mappings and intermediate interpretations, establish their joint definedness, and check that the required source distinctions survive every link and the composition. Keep each obtaining KindBridge and its assertion distinct. Return the preserved structure and any losses. Identify what the recipient still cannot establish. Where an essential distinction is unavailable, use another correspondence, a narrower application or additional grounds.
 
 **Where is the distinction lost?** Start with the exact question to be answered from the transferred information. Take two admissible source cases requiring different answers. Follow what the recipient could receive from each through the chain, including any information carried alongside the mapped kinds. Where can the two first give the same complete input to the next step? Any further step using only that input can give the same result in both cases. To recover the distinction, carry the deciding fact past that point or find an independent source the recipient can use in time. The latter can restore an answer without establishing that the chain preserved it.
 
-For an exact answer, work backwards from each reachable final input. If all compatible cases require the same answer, that common answer suffices there. If they disagree, the input cannot settle the question. Check which intermediate values the earlier mappings can actually produce. A later mapping can preserve differences elsewhere while erasing every difference in the range it receives.
+For an exact answer, work backwards from each reachable final input. If all compatible cases require the same answer, the information determines it. To deliver it, try reconstructing one such case and applying the rule, or deriving the answer directly from the input. Allow time for the recipient to do this (§5 and C.3 §5). If compatible cases require different answers, the input cannot settle the question. Check which intermediate values the earlier mappings can actually produce. A later mapping can preserve differences elsewhere while erasing every difference in the range it receives.
 
 For example, take the order `0 < 1 < 2`. Let each of two successive maps take 0 and 1 to 0, and 2 to 1. Each is monotone and preserves some distinction. The second receives only 0 and 1, so the composition is constant.
 

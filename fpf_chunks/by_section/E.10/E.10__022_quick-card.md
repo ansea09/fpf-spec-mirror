@@ -6,12 +6,12 @@ section_id: "E.10:20"
 section_title: "Quick card"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10/E.10__022_quick-card.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
   - "E.10:20 — Quick card"
-line_start: 124549
-line_end: 124557
+line_start: 124976
+line_end: 124984
 dependencies:
   - "A.10"
   - "A.15"
@@ -60,7 +60,7 @@ keywords:
 
 ### E.10:20 - Quick card
 
-> Read the complete natural span with `F.19`. Use E.10 cues to notice an overloaded head, doubtful agentive or causal predicate, ungrounded contrast, missing operand or referent, grouping or list pressure, loaded qualifier, or source/representation ambiguity. Try the wording against the reader’s original task. When the claim and its grounds are clear enough for that task, keep it or repair it and check its use (§0.4). Where its subject, composition scale, model distinctions or entrusted choice shift, return through F.19:4.3.1.1. Open a subject rule for the distinction still needed. The result is repaired text or a blocker, never a mandatory form or catalogue of possible meanings.
+> Read the complete natural span with `F.19`. Use E.10 cues to notice an overloaded head, doubtful agentive or causal predicate, ungrounded contrast, missing operand or referent, grouping or list pressure, loaded qualifier, or source/representation ambiguity. Try the wording against the reader’s original task. When the claim and its grounds are clear enough for that task, keep it or repair it and check its use (§0.4). Where its subject, composition scale, model distinctions or entrusted choice shift, return through F.19:4.3.1.1. Open a subject rule for the distinction still needed. The result is wording you can retain, a repair, the answer from the subject pattern or a specific blocker, never a mandatory form or catalogue of possible meanings.
 
 - Use sections 5–9 only for the selected register, token, morphology, or overloaded-head problem.
 - Use `E.10.ARCH` only while fact, declaration, report, and representation remain confused; use the subject pattern directly once the claim is clear.

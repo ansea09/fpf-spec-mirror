@@ -6,12 +6,12 @@ section_id: "A.19.CN:4"
 section_title: "Solution — Specify the comparison basis and maintain it when reused"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CN/A.19.CN__005_solution-specify-the-comparison-basis-and-maintain-it-when-reused.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.19.CN — CN-frame: Specify and Maintain Comparability and Normalization"
   - "A.19.CN:4 — Solution — Specify the comparison basis and maintain it when reused"
-line_start: 41994
-line_end: 42089
+line_start: 42039
+line_end: 42134
 dependencies:
   - "A.10"
   - "A.19"
@@ -42,7 +42,7 @@ keywords:
 
 #### A.19.CN:4.1 - The **CN‑Spec** (comparability and normalization specification)
 
-A **CN‑frame** is described by a notation-free specification. The specification names the bearer and the boundary within which its readings may be compared:
+Start with the two results to compare or the comparison you want to make. Work back to the objects, events and conditions each value must describe. For latency, place both pairs of start and finish events on a request’s path (§8.2). If only one of the two intervals includes the return trip, obtain comparable endpoints or keep the durations separate. Check which requests enter each summary and how it treats missing replies. For an evaluation use the corresponding assessment rules. A **CN‑frame** is described by a notation-free specification. The specification names the bearer and the boundary within which its readings may be compared:
 
 ```
 CN‑Spec {
@@ -87,7 +87,7 @@ The normalization block is needed for normalization-based comparison; coordinate
 
 The space reference selects the space itself. Add `characteristicSpaceDescriptionRef` when the selected use needs one definition or description edition; UNM and UINDM require this pin for their applications. Resolve the pair under A.19:5.1.1.1 and check that the description supplies the basis of that same space. An unchanged space may have a different description episteme, and a changed basis may require a different space even when the description retains its familiar title.
 
-**How far back must I go to compare again?** Recover the comparison now wanted. What has changed in the measured property, the observation, the conversion or the preference? Could two sets of original observations agree on the retained values yet give different answers to the new comparison? If so, trace both sets forward to the first operation that erased the distinction. Recover its inputs or obtain the distinction afresh. If at least one set fits and all give the same comparison, carry that conclusion forward on those grounds. The original values can still be unknown. If preferences do not settle the exchange between properties, keep their separate readings available.
+**How far back must I go to compare again?** Recover the comparison now wanted. What has changed in the measured property, the observation, the conversion or the preference? Could two sets of original observations agree on the retained values yet give different answers to the new comparison? If so, trace both sets forward to the first operation that erased the distinction. Recover enough of its inputs or use other evidence for those observations. A fresh measurement can answer a new comparison. To establish a past value from it you also need grounds linking the two occasions. If at least one set fits and all give the same comparison, carry that conclusion forward on those grounds. The original values can still be unknown. If preferences do not settle the exchange between properties, keep their separate readings available.
 
 **Did the change occur before or after the calculation?** To reuse a difference, substitute the new readings at its two ends. The same [positive affine conversion](https://fpf.tools/A.18:4.2) at both ends of every pair multiplies all differences by the same positive factor. Their order survives. A strictly increasing conversion by itself preserves the order of the endpoints. It can stretch one part of the Scale more than another. If the same old difference can then have different values, recover the endpoints or establish bounds sufficient for the comparison. For a revised calibration, include the uncertainty shared by the readings ([C.16.IR §4.3](https://fpf.tools/C.16.IR:4.3)).
 
@@ -132,5 +132,5 @@ BoundedUseClaim:
   extra_guards?: {additional evidence, required review, or an authorized exception within its applicable scope}
 ```
 
-The Bridge is only the sense relation. The separate C.2.1 claim states whether it suits the named use, direction, rule and tolerated loss. For reliance on an affirmative claim, obtain or reuse the A.10 disposition required by F.9:4.2; a negative or unresolved claim supplies no positive use basis. Add a B.3 result only for a current named assurance claim. Matching names establish no Bridge, and a reverse use needs its own justified direction. B.3 determines any assurance consequence under the selected argument or model; CN-Spec may state additional receiving-use conditions.
+The Bridge is only the sense relation. The separate C.2.1 claim states whether it suits the named use, direction, rule and tolerated loss. For reliance on an affirmative claim, obtain or reuse the A.10 disposition required by F.9:4.2; a negative or unresolved claim supplies no positive use basis. Add a B.3 result only for a current named assurance claim. Matching names establish no Bridge, and a reverse use needs its own justified direction. B.3 determines any assurance consequence under the selected argument or model; CN-Spec may state additional receiving-use conditions. To exhibit one case admitted under both schemes, find a corresponding pair that passes both tests. To carry admission across for every case, establish coverage of the admitted sources in scope and show that the correspondence used cannot take one to a failing target. A missing match leaves that transfer unsupported (§8.4.3).
 

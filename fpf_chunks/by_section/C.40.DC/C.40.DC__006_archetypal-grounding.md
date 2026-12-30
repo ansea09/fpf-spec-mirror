@@ -6,12 +6,12 @@ section_id: "C.40.DC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.DC/C.40.DC__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.40.DC — Construct Directions with Support Configurations"
   - "C.40.DC:5 — Archetypal Grounding"
-line_start: 106348
-line_end: 106411
+line_start: 106708
+line_end: 106771
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -70,10 +70,10 @@ This constructed example stipulates a service unit's manual qualification arrang
 | Result latency | 60 minutes per representative package in the case record. | 40 minutes estimated for the same package class. | Potential improvement, not an observed effect of an implemented change. |
 | Index-maintainer capacity | No index maintenance is needed in this manual configuration. | Two maintenance hours per week are required by the estimate. | A resource increase that cannot be omitted or silently netted against a different person's time saving. |
 | Transition | Continuing operation. | Six setup hours plus a representative verification are needed. | Setup and verification compete with other unit Work. |
-| Affected-System distribution | Reviewers currently bear the recovery burden. | Some burden moves to the index maintainer. | The recipient of the time saving and bearer of the new burden differ. |
+| Affected-System distribution | Reviewers currently bear the recovery burden. | Some burden moves to the index maintainer. | Find out who gets the result sooner and who, if anyone, can use the time saved. The maintainer takes on the new burden. |
 | Protected conditions | Existing confidentiality and traceability basis. | The proposed index's custody and coverage are not yet qualified. | The protected-condition premise blocks a positive whole-configuration conclusion. |
 
-Compare the whole change (§4.5). The estimate saves twenty minutes per package for reviewers and adds setup and maintenance for someone else. Discarding the index would end its use without recovering setup time. A later model-assisted retrieval proposal would start with whatever arrangement then exists. If that includes the index, compare the new proposal with continued use of the index.
+Compare the whole change (§4.5). The estimate cuts the wait for a result by twenty minutes per package and adds setup and maintenance for someone else. To count time freed for reviewers, compare how long they must work or stay available in each arrangement. A shorter unattended wait need free none of their time. Discarding the index would end its use without recovering setup time. A later model-assisted retrieval proposal would start with whatever arrangement then exists. If that includes the index, compare the new proposal with continued use of the index.
 
 Check custody and use with the access owner. Can reviewers still account for the required claims and trace their support using the index? Can the unit provide setup, verification and maintenance while protecting ongoing work? Even if latency improves, the resource increase prevents a no-worsening Pareto claim. C.11.CRC supplies the finite-comparison discipline; `C.40.JF` must qualify the joint premises before a stronger reachability claim. The illustrative numbers establish no measured effectiveness.
 

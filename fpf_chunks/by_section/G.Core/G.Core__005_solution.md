@@ -6,12 +6,12 @@ section_id: "G.Core:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.Core/G.Core__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.Core — Discipline SoTA Kit Invariants, Defaults and Refresh Triggers (Part G)"
   - "G.Core:4 — Solution"
-line_start: 153863
-line_end: 154130
+line_start: 154343
+line_end: 154612
 dependencies:
   - "A.15.3"
   - "A.19"
@@ -34,7 +34,7 @@ keywords:
 
 ### G.Core:4 - Solution
 
-`G.Core` establishes Part‑G‑wide invariants as **delegation rules + typed catalogs + authoring discipline**.
+Try using a result for the job at hand. Start with one conclusion a reader might draw. Follow it back to the operation that produced it and the rule that allowed that operation on these inputs. Use §4.1 to locate the rule and §4.2 to identify the edition and conditions that apply. When you rely on a default, check the governing rule in §4.4. For a change, use §4.3 to identify what needs another look, and §4.5 to keep earlier citations usable. The catalogues below shorten references to shared rules.
 
 #### G.Core:4.1 - Delegation-first citation for Part‑G‑wide invariants
 
@@ -68,7 +68,9 @@ This pattern also governs four pieces of Part‑G‑wide infrastructure that are
 
 Each Part-G pattern makes its applicable core conditions, pins, defaults and refresh triggers recoverable. A direct reference with its use conditions is sufficient; `GCoreLinkageManifest` provides a compact representation when several shared sets are used.
 
-Start from the use the recipient has commissioned. Follow the result they need back to the contributions, relations and rules it depends on. To supply an existing result, establish which result the recipient needs and the conditions for relying on it. If the work calls for comparison, an author asked for the governing default can finish by locating the rule and establishing that its conditions hold. An author entrusted with designing the comparison can use G.0:4.5.1 to choose its subjects and basis. The entries below identify governing definitions for the operations actually used.
+Start with what the recipient needs to establish or do. You may need the result yourself. For commissioned work, check which part you have been asked to provide. Follow the result they need back to the contributions, relations and rules it depends on. To supply an existing result, establish which result the recipient needs and the conditions for relying on it. If the work calls for comparison, an author asked for the governing default can finish by locating the rule and establishing that its conditions hold. An author entrusted with designing the comparison can use G.0:4.5.1 to choose its subjects and basis. Distinguish a report of the results actually obtained from a claim about what would satisfy the rule. For the former, check coverage and match results to the versions tested. For the latter, include untested candidates in scope and identify what the rule leaves undecided without a trial. Ranking requires a separate comparison rule. The entries below identify governing definitions for the operations actually used.
+
+**Reading the notation.** A pin identifies the exact version or choice specified for an operation. Check the record of the run to establish what was actually used. A set name can stand for several checks, triggers or pins. Expand it using the catalogues below. Check when each entry applies and include any others the job calls for. In the manifest a question mark after a field name allows its omission under the stated rule. Within a set of pins it marks a reference to include when the object or use calls for it. Check also whether a selected kit or contract calls for that reference (§4.2.3).
 
 * Cite `G.Core` and the governing definitions of the conditions used.
 * When using a `GCoreLinkageManifest`, identify the applicable sets or individual ids:
@@ -160,7 +162,7 @@ When more than one channel is used, retain every channel's independently require
   ⟩
   ```
 
-  For each established cause and affected scope, identify the result that relied on what changed. Include in `payloadPins` the pins needed to act on the trigger, such as edition pins, policy IDs, Bridge IDs, evidence pins, and regression-set IDs.
+  Compare the editions, observations or applicable conditions behind the signal. A deadline for using evidence can pass with no change in the evidence itself. Trace each change to the results that depended on the earlier condition, including any selection that excluded a proposal because of it. For example, find the comparison that used the earlier test result and check whether it still qualifies under the revised conditions. For each established cause and affected scope, identify the result that relied on what changed. Include in `payloadPins` the pins needed to act on the trigger, such as edition pins, policy IDs, Bridge IDs, evidence pins, and regression-set IDs.
 
 ##### G.Core:4.3.2 - Governing-definition model
 
@@ -286,7 +288,7 @@ When moving universal norms out of `G.x` into `G.Core`:
 * such CC items SHALL become **delegation** items that point to the relevant `CC‑GCORE‑…` item(s);
 * each affected `G.x` SHALL put exactly one `CC‑Gx‑CoreRef` first in its CC list, delegating the applicable `CC‑GCORE‑…` conditions.
 
-Cite each checklist item exactly as written in its governing edition. For an earlier citation with a different spelling, identify the item and verify its meaning before relying on it. Preserve the original citation. Deprecated trigger labels (e.g., `G.11:T*`, `G.6:H3:*`) are preserved as aliases and MUST map to canonical trigger kinds.
+Cite each checklist item exactly as written in its governing edition. For an earlier citation with a different spelling, look it up in the cited edition. Compare the obligation and the circumstances in which it applied with those at the proposed destination. Try a case covered by one wording that the other might exclude. Keep the original citation. If an edition or the intended rule cannot be identified, say which use still lacks a basis. Deprecated trigger labels (e.g., `G.11:T*`, `G.6:H3:*`) are preserved as aliases and MUST map to canonical trigger kinds.
 
 The same Δ-discipline applies to every non-CC public identifier, including `UTSRowId` and `RSCRTriggerAliasId`. Publications MUST preserve earlier ids. Use aliases, deprecation notices and edition changes to express drift (see `F.17 (UTS)`). When downstream use may be affected, emit the applicable canonical trigger kinds (`RSCRTriggerKindId.TokenizationOrNameChange`, `RSCRTriggerKindId.EditionPinChange`).
 

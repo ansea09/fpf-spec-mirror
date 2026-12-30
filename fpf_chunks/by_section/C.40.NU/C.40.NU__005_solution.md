@@ -6,12 +6,12 @@ section_id: "C.40.NU:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NU/C.40.NU__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.40.NU — Search Neighboring Uses and Means"
   - "C.40.NU:4 — Solution"
-line_start: 105863
-line_end: 105927
+line_start: 106223
+line_end: 106287
 dependencies:
   - "C.17"
   - "C.18"
@@ -43,7 +43,7 @@ Name what may be investigated at the chosen effort and with the available permis
 
 **From a means to a use.** [Identify an effect](https://fpf.tools/C.39.INV:4.2) the means can produce. What changes? What could you see or measure with and without that change? If you have no user in mind, search available instructions or accounts of failed attempts for the object affected, the change or signs of its presence or absence. Or follow the object through work you can observe (§4.1). Who handles it next? Look for a step where someone checks for the change, pays to produce it, waits for it, works around its absence or gives up without it. To test the connection, observe or ask the performer what happens without the effect. What could the performer do if the effect were available at the step where it mattered? Follow the work past that step. A second constraint can still prevent the gain.
 
-**From a use to another means.** Take the first step that would fail without the proposed means. What would restore it? Look upstream for a step that already produces what it needs, even briefly. Could the recipient act earlier, carry that effect forward or change the work so the step becomes unnecessary? [C.39.INV §§4.1–3](https://fpf.tools/C.39.INV:4.1) develops these moves.
+**From a use to another means.** If a means is already proposed, trace what it supplies to the user’s work. Without it, where would the work first fail, cost more or lose a useful option? If you have only the request, take what the recipient needs to establish or do first. What must they have or know by then? Look earlier in that work or in another practice for a step that supplies the needed effect, even briefly. Could the recipient act earlier, carry that effect forward or change the work so the step becomes unnecessary? [C.39.INV §§4.1–3](https://fpf.tools/C.39.INV:4.1) develops these moves.
 
 **Where should the search turn next?** Take a condition under which the proposed means loses its use. Look for that effect in accounts of work done under this condition or observe a permitted attempt. Who, if anyone, still obtains it? What do they rely on instead? Could you obtain it here? Conversely, look for a use where a limitation of the original means would cease to matter. If that use needs a different effect, look for a way to produce it under the new conditions. A means that failed in the original job may be the first to try in the new one. Use the questions below to locate a change worth pursuing (§§5.1, 5.4).
 
@@ -56,7 +56,7 @@ Name what may be investigated at the chosen effort and with the available permis
 | Combine or change support | Could access, feedback, review, interfaces, resources, or a different division of contributions make an existing capability usable? | The support change and the dependency it would remove or introduce. |
 | Challenge an assumed constraint | Is this restriction a fact, an authoritative limit, a chosen premise, or an untested assumption? | A conditional alternative and the premise that must be resolved. |
 
-Protect binding limits, including safety, confidentiality, legal obligations and authority. When a requirement itself is in question, use C.11.DUA §4.3 with the responsible specialists. Identify whom or what it protects, the activity or quantity it governs and the outcome it should prevent. Compare the additional protection, evidence for the threshold, full burden and displaced protection across the relevant alternatives. Return that judgement separately from who could change the requirement and when. Even if an amendment would help, retain the current limit for work due before a change can take effect. Keep a conditional lead for later if the prospect of change warrants it.
+Protect binding limits, including safety, confidentiality, legal obligations and authority. To judge whether a protective limit or a prescribed precaution is warranted, use C.11.DUA §4.3 with the responsible specialists. Identify whom or what it protects, the activity or quantity it governs and the outcome it should prevent. Compare the additional protection, evidence for the threshold, full burden and displaced protection across the relevant alternatives. Establish separately who may revise that limit or precaution and when. Even if an amendment would help, retain the current limit for work due before a change can take effect. Keep a conditional lead for later if the prospect of change warrants it.
 
 **What has our favourite proposal kept us from considering?** Ask those who would use or support the result what they most want to achieve, what burden they could avoid and what must remain protected. Take each aim in turn. If it guided the search, what would you change, who else might benefit and which other means might work? If early proposals could steer a group, let people try this independently before they hear one another’s suggestions. Use a difference between the proposals to look for a possibility neither participant raised. Then take each lead back to all the aims and protections together (§5.1). [C.40.OCN §4.2](https://fpf.tools/C.40.OCN:4.2) follows that search into later work.
 

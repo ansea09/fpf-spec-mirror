@@ -6,12 +6,12 @@ section_id: "C.29:10"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29/C.29__011_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.29 — Mathematical Lens Use"
   - "C.29:10 — Common Anti-Patterns and How to Avoid Them"
-line_start: 79183
-line_end: 79209
+line_start: 79361
+line_end: 79387
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -76,7 +76,7 @@ keywords:
 | **Elegant-math override** | A specialized or elegant mathematical lens is selected over a more general or scale-amenable alternative because of elegance or prestige while a general method scale-preference claim or architecture scale-preference claim is being made. | Use BLP scale-audit when a general method scale-preference claim is being made; use C.31.ASAP when an architecture scale-preference claim is being made; otherwise mark the lens as local and bounded by `C.29` stop condition. |
 | **Familiar math misses needed structure** | A graph, linear trend, average, two-characteristic chart, or score omits structure needed by the working question. | Recover that question and construct a representation that supports its answer. Suspend the consequence dependent on the missing structure; retain results the existing mathematics still supports. |
 | **Vanchurin over-adoption** | “FPF now says physics is learning.” | Mark as candidate lens; retain open questions and evidence limits. |
-| **Invariant-free metaphor** | “Market is a field” with no invariant, transition law, observation map, or `LensUseBoundaryValue`. | Downgrade to local metaphor or build a `MathLensUse.OneLine` or mini-card. |
+| **A metaphor used as a result** | “The market is a field” used to predict prices without specifying the quantity, its arguments, how it was measured or a law for the prediction. | Keep the metaphor for orientation or use a `MathLensUse.OneLine` or a `MiniCard` to develop the comparison (§7). To rely on a price forecast, justify the prediction rule and validate it for that market and period under §§4.4–4.5a. |
 | **Loss-free bridge** | Mathematical structure is exported across semantic contexts as a Bridge without `F.9`, loss notes, counter-example, or declared lens use. | Use `F.9` Bridge plus MathLensUse `LostStructure` and `StopCondition`. |
 | **Duplicate bridge writing** | C.29 repeats sense cells, optional CL, or the grounds for using the correspondence in the receiving task. | Use `F.9` to establish the correspondence between contexts. Cite the Bridge and, when relying on it, the separate finding for this use (§4.4.6). |
 | **LensMappingMode as BridgeKind** | A local `LensMappingMode` value is used to skip `F.9`. | Do not define a bridge-valued `LensMappingMode`; use a local transfer class only for declared lens use and use `F.9` to establish the correspondence. Check its suitability for the intended use separately, including any substitution and tolerance. Check authority to act under the applicable rule. |
@@ -85,6 +85,6 @@ keywords:
 | **LensUseBoundaryValue as authority** | `SoTA-echo candidate` sounds like authority. | Restrict to exploration or lens-use tests unless validation and neighboring evidence patterns define or constrain prediction, decision, causal use, bridge substitution, assurance, or ontology. |
 | **RivalLensSet as literature review** | A broad survey is produced before a material rival question has been named. | When a comparison matters, start with the principal alternative for the same task. If you need one, try the usual calculation or direct observation (§4.2b). Hold the proposed model’s answer fixed. Could a change in the work alter what the alternative would show (§4.1)? Would that difference or the cost of obtaining the answer affect which method you use or what you can rely on it for? Broaden the comparison only when the selection or superiority question requires it. |
 | **StopCondition boilerplate** | The card says only “does not prove everything.” | State the concrete stop, no-lens exit, or source-return condition; include a blocked overread only when it passes F.19's plausible-reader test. |
-| **Plain metaphor carrying law** | “What survives transfer” carries a claim whose operation or preservation condition is unclear. | State the operation, correspondence and required preservation. Use C.2.P only when unresolved epistemic meaning prevents that recovery; keep adequate ordinary wording. |
+| **Plain metaphor carrying law** | “What survives transfer” carries a claim whose operation or preservation condition is unclear. | Work back from the claim to the operation used. Name what it does in the subject and in the model, and show why the two agree as far as the claim requires. Use C.2.P only when unresolved epistemic meaning prevents that recovery; keep adequate ordinary wording. |
 | **C.29 local-kind inflation** | `MathLensUse.Card` is treated as a universal `U.*` object or durable FPF record. | Keep it pattern-local; durable cross-pattern records require explicit minting or reuse, naming, kind, and design-rationale decision through `F.8`, `F.18`, `C.3`, and `E.9`. |
 

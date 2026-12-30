@@ -6,12 +6,12 @@ section_id: "D.1:9"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.1/D.1__013_sota-echoing.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "D.1 — Clarify an Ethical Claim's Value Basis (Value Plurality)"
   - "D.1:9 — SoTA-Echoing"
-line_start: 113459
-line_end: 113464
+line_start: 113835
+line_end: 113842
 dependencies:
   - "A.1"
   - "A.1.CSD"
@@ -38,5 +38,7 @@ keywords:
 
 For judging a person's participation in :2.2, **adapt** the developed consent reasoning in the [Belmont Report, “Respect for Persons” and “Informed Consent”](https://www.hhs.gov/ohrp/regulations-and-policy/belmont-report/read-the-belmont-report/index.html) (1979), [UNESCO's bioethics declaration, Articles 5–7](https://www.unesco.org/en/legal-affairs/universal-declaration-bioethics-and-human-rights) (2005), and the [Declaration of Helsinki, paragraphs 25–30](https://www.wma.net/policies-post/wma-declaration-of-helsinki/) (2024). Against treating expressed willingness or a sponsor's approval as sufficient, :2.2 examines the agreement's scope, information, understanding, voluntariness and applicable capacity or representation conditions. The participation case changes its conclusion when the claimed authority or an existing commitment changes.
 
-These sources supply developed treatments in medicine and research; their requirements retain those domains, while D.1's broader argument remains conditional on its stated normative premises. Reopen that argument when a changed obligation, affected party, consent condition or domain rule changes the grounds of the judgement.
+[The Value Sensitive Design lab](https://vsdesign.org/vsd/) distinguishes the values held by designers, those explicitly supported by the technology and those of the people affected. In §§2–2.1 trace effects on direct and indirect participants, then check whose values the argument expresses. Finding a cost a designer overlooked can bring an ethical question into view without settling whose interests should take priority.
+
+The Belmont Report, UNESCO’s bioethics declaration and the Declaration of Helsinki address consent in medicine and research. Identify and apply the provisions that govern the proposed activity. D.1’s broader argument remains conditional on its stated normative premises. Reopen that argument when a changed obligation, affected party, consent condition or domain rule changes the grounds of the judgement.
 

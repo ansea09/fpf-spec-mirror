@@ -6,12 +6,12 @@ section_id: "C.43:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__012_sota-echoing.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.43 — Control a Process: Coordinate Planning and Correction"
   - "C.43:11 — SoTA-Echoing"
-line_start: 110696
-line_end: 110727
+line_start: 111066
+line_end: 111097
 dependencies:
   - "A.12"
   - "C.11"

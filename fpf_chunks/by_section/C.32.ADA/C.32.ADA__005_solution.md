@@ -6,12 +6,12 @@ section_id: "C.32.ADA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ADA/C.32.ADA__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.ADA — Architecture Decision Adequacy Scales"
   - "C.32.ADA:4 — Solution"
-line_start: 93082
-line_end: 93197
+line_start: 93279
+line_end: 93346
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -87,7 +87,7 @@ The result-bearing coordinate row uses the E.21 label domain with an architectur
 
 Evaluate every coordinate. If a coordinate is not live, mark it `notTriggered` only with a short reason grounded in the declared use. An established absence of required content can warrant a low value; an unperformed check or unavailable basis leaves the dependent value unestablished. Name that missing judgement, retain supported coordinate results and keep the complete evaluation as draft until its required basis is available. Do not use `notTriggered` to conceal that gap.
 
-Assess each statement at the source needed for the decision. An omission in a memo can make the memo unusable for its audience. It leaves open whether the governing decision contains the missing provision. To judge transfer to another team, identify which information and help that team would have and which choices it must recover. Reuse adequate evidence for that coordinate and its stated use. Claim that another team actually succeeded only when its performance is evidenced.
+Assess each statement at the source needed for the decision. An omission in a memo can make the memo unusable for its audience. It leaves open whether the governing decision contains the missing provision. To judge transfer to another team, identify which information and help it will have. Take a task the team must perform, such as deciding whether a proposed change is allowed. First trace what the team could recover and justify in time from the instructions, sources and help it will have. Compare this with what the governing decision requires and permits. Do not count a difference you spotted only because you knew that decision as one the instructions explain. A trial on one task can expose a gap. For a judgement on a wider range, establish which differences across it could affect that work and examine them too. Reuse adequate evidence for that coordinate and its stated use. Claim that another team actually succeeded only when its performance is evidenced.
 
 | Coordinate | What is evaluated | Repair when weak |
 |---|---|---|
@@ -95,7 +95,7 @@ Assess each statement at the source needed for the decision. An omission in a me
 | `CandidateBasisAndSelectionTraceability` | Candidate palette, residual frame, comparison, selection, selected set, or reason no candidate-set question is live is recoverable. If the selection depends on which alternatives were possible, can you distinguish those the designers could not pursue, those they left untried and those they examined and rejected? | Check the [reach of the comparison](https://fpf.tools/C.32.PAD:4.1). Repair the missing candidate, comparison, or selection assertion using the applicable content in `C.32`, `C.32.MLAO`, `A.19.CPM`, `A.19.SelectorMechanism`, `G.5`, or `C.11`. |
 | `AffectedStructureAndDescriptionAdequacy` | Affected selected structures, views, architecture descriptions, correspondence, structural-information lens uses, and source-return are recoverable. | Repair the missing structure, description, correspondence, or lens-use assertion using `C.30`, `C.30.ASV`, `C.30.AD`, `A.6.F`, `A.6.M`, or `C.29`. |
 | `ArchitectureCharacteristicTradeoffAdequacy` | Architecture characteristics, criteria rows, Q-Bundles, eval readings, accepted losses, and guardrails are explicit. | Repair the missing characteristic, criterion, reading, loss, or guardrail assertion using `C.32.ACS`, `C.32.HCS`, `C.25`, `C.32.ACE`, `C.16`, `C.31`, or `C.31.ASAP`. |
-| `MethodAndWorkDockingAdequacy` | Can a team tell which effects to preserve, what it can decide and when its choices need coordination? When the decision prescribes a procedure, establish which one and on what authority. Where it leaves the method open, can the team choose a way of working that preserves the agreed effects? For a decision to start, check capability, permission and readiness for the work in either case. Name the intended System when readiness depends on its identity. For performed work, identify the acting System and the extent of its Work. Actual Work retains its obtaining A.13 assignment basis even when the record omits separate assignment fields. Explicit assignment refs and F.6 are added for precise assignment-bound attribution; responsibility remains independently governed. | Repair a missing decision boundary through `C.32.PAD`. For the claims the decision relies on, repair the missing MethodDescription, Method, A.13 performer basis, A.15.1 Work fact, optional assignment species and F.6 attribution, responsibility predicate or missing governor, readiness, or expected-effect assertion using `A.15`, `A.15.1`, `A.15.2`, `A.15.5`, `E.8`, `E.11.PUR`, `A.6.RCD`, or `C.24`. |
+| `MethodAndWorkDockingAdequacy` | Can a team find what the parts must achieve together, which services must continue, what each affected part must deliver, which constraints still apply, what it can decide and when its choices need coordination? When the decision prescribes a procedure, establish which one and on what authority. Where it leaves the method open, can the team choose a way to deliver those results together within the applicable constraints and honour any commitments it has made? For a decision to start, check capability, permission and readiness for the work in either case. Name the intended System when readiness depends on its identity. For performed work, identify the acting System and the extent of its Work. Actual Work retains its obtaining A.13 assignment basis even when the record omits separate assignment fields. Explicit assignment refs and F.6 are added for precise assignment-bound attribution; responsibility remains independently governed. | Repair a missing decision boundary through `C.32.PAD`. For the claims the decision relies on, repair the missing MethodDescription, Method, A.13 performer basis, A.15.1 Work fact, optional assignment species and F.6 attribution, responsibility predicate or missing governor, readiness, or expected-effect assertion using `A.15`, `A.15.1`, `A.15.2`, `A.15.5`, `E.8`, `E.11.PUR`, `A.6.RCD`, or `C.24`. |
 | `ArchitectDeveloperSplitAdequacy` | Structures fixed by the decision, refinement left open to developers, holon-transition or BOSC-triggered boundary refs, and source-return condition are explicit. | Repair the split or claim-kind assertion using `C.32.PAD`, `A.15`, or `B.2.P`; use `B.2` only when whole reidentification is triggered. |
 | `PublicationProjectionAdequacy` | ADR-like or other publication projection carries the needed section functions for the declared readers. | Use `C.32.ADR` for the needed projection and `E.24.PUB` for the publication occurrence, form, carrier, audience and availability; add `E.17` when a source-backed face and source return are needed. |
 | `EvidenceEvalAndGateExitAdequacy` | Eval, evidence, assurance, gate, or institutional-governance assertions are named only when live, with their exact predicates and subject-pattern locators. | Repair the assertion using `C.32.ACE`, `C.16`, `A.10`, `B.3`, `A.21`, or the named institutional-governance content. |
@@ -118,55 +118,7 @@ Declare the use before scoring. Common uses:
 
 Use these as ordinary defaults. A project can declare stricter stop conditions. It must not weaken a triggered coordinate by hiding it under an average, and it must not call a diagnostic result ready for developer work or governance enforcement.
 
-#### C.32.ADA:4.4 - Small complete evaluation slice
+#### C.32.ADA:4.4 - Locate the repair
 
-This slice additionally records a dated evaluation and precise assignment-bound attribution. `ArchitectureReviewService-4` has the A.13 performer basis for decision-adequacy evaluation. A.15.1 independently admits `DecisionAdequacyEvaluationWork-12`, performed from 10:00 to 10:20 on 2026-08-12, enacting `DecisionAdequacyEvaluationMethod-2` within `ArchitectureReviewService-4 : U.System`. The obtaining `ArchitectureReviewerAssignment-6` is of the declared species `ArchitectureReviewerAssignment`, has that recovered performer as holder and covers the Work. The separate F.6 relation uses that same obtaining A.13 assignment. These are the grounds for the Work and attribution fields below; the coordinate result is a separate episteme.
-
-```text
-ArchitectureDecisionAdequacyEvaluation@OrderFlow:
-  declaredUse: readyForDeveloperWork
-  claimScopeRef: OrderFlow developer-work readiness for the named decision and release slice
-  selectedContextSliceRefs: OrderFlow service, named product-family release, and current developer-work window slices
-  effectiveReferenceScheme: OrderFlow architecture decision scheme edition 4
-  referencePlane: selected architecture and developer-work commitment
-  evaluationWindow: review session 2026-08-12, 10:00–10:20
-  decisionQuestionInputProjectionRef: PAD decision relation plus its declared-use and source-return fields
-  evaluatorSystemRef: ArchitectureReviewService-4
-  evaluatorAssignmentSpeciesRef: ArchitectureReviewerAssignment
-  evaluatorAssignmentOccurrenceRef: ArchitectureReviewerAssignment-6
-  evaluationWorkRef: DecisionAdequacyEvaluationWork-12
-  evaluationPerformedUnderAssignmentRef: performedUnderAssignment(DecisionAdequacyEvaluationWork-12, ArchitectureReviewerAssignment-6)
-  adequacyResultEpistemeRef: DecisionAdequacyResult-12
-  architectureDecisionRelationRef: PAD:order-flow-event-integration
-  architectureDecisionRecordProjectionRef: ADR:order-flow-event-integration
-  noAveragePolicy: true
-  stopCondition: every triggered coordinate >= 4 wellExpressedForDeclaredUse and joint usability under §4.3
-  strongestBlockingCoordinates:
-    - MethodAndWorkDockingAdequacy
-    - ArchitectureCharacteristicTradeoffAdequacy
-    - ArchitectDeveloperSplitAdequacy
-    - EvidenceEvalAndGateExitAdequacy
-  result: repairBeforeUse
-```
-
-**Example of assessing instructions for implementation.** Consider a variant of the OrderFlow decision from [C.32.PAD §4.3](https://fpf.tools/C.32.PAD:4.3). This variant omits both the joint review rule and the condition for referring a field change back to the architecture decision. The team evaluating `PAD:order-flow-event-integration` has the governing decision and the record for this release. The decision fixes the use of events between specified modules and leaves storage within each module to its developers. The work instructions say nothing about how the teams will handle changes while different versions are running together. The evaluators can recover the grounds for the choice of events by following the comparison reference. For the ratings of `4` below, revision links preserve the answer through likely changes but developers must repeat the indicated matches by hand after revisions.
-
-| Coordinate | Value | Label | Short rationale and repair |
-|---|---:|---|---|
-| `BoundedDecisionQuestionRecoverability` | `4` | `wellExpressedForDeclaredUse` | The decision identifies the question and affected modules. Its status history identifies the effective window even after a postponement. The reader still has to match the release to that history. |
-| `CandidateBasisAndSelectionTraceability` | `4` | `wellExpressedForDeclaredUse` | The choice was confined to the listed options. The comparison identifies the selection and which alternatives to revisit if the latency limit changes. To recover why this option was chosen for this release, the reader follows the palette reference and matches the selected comparison row. |
-| `AffectedStructureAndDescriptionAdequacy` | `4` | `wellExpressedForDeclaredUse` | A versioned correspondence identifies which module and information views must change together for an interface revision. The reader must match their scope references to find where they concern the same interface in this release. |
-| `ArchitectureCharacteristicTradeoffAdequacy` | `3` | `sufficientlyExpressedForDeclaredUse` | At the present load the measured delay meets the agreed latency limit. The decision accepts that cost for independent replacement. It omits how to reassess delay at the proposed higher load. Supply that evaluation path (C.32.ACE). |
-| `MethodAndWorkDockingAdequacy` | `2` | `partiallyExpressedForDeclaredUse` | The specified messages let developers start designing the receiving interface. To plan deployment they still need to know which versions can run together, who can coordinate the change and what capabilities and preparations it needs. That prevents `3`. Recover those limits from PAD, including any prescribed method. The record also attributes past implementation Work to `ServiceTeamAssignment`. Recover the Work and its A.13/A.15.1 grounds. For that further claim establish the species, obtaining assignment and F.6 attribution. A future instruction can name the assignment still to be secured. |
-| `ArchitectDeveloperSplitAdequacy` | `3` | `sufficientlyExpressedForDeclaredUse` | The service teams can decide on local storage while keeping the agreed event boundary. This supports an actual design choice beyond `2`. For a later proposal to change the schema they still need to know when to return to the architect, which prevents `4`. Repair that boundary in PAD. If responsibility is claimed, cite its direct predicate, participants, applicability, and identity or return the missing governor; use B.2.P or B.2 only when the corresponding level or whole question is current. |
-| `PublicationProjectionAdequacy` | `5` | `exceptionallyExpressedForDeclaredUse` | The ADR opens the effective decision directly even after a revision. It shows status, unresolved deployment conditions and exactly where to look for each answer or amendment. A link that made them choose among several editions would call for a lower rating. The separate judgement about whether the decision gives enough guidance for deployment remains at `2`. |
-| `EvidenceEvalAndGateExitAdequacy` | `3` | `sufficientlyExpressedForDeclaredUse` | Developers can run the current interface checks and submit their results to the named reviewer. No rule identifies which checks to repeat if either module changes. Recover that rule through C.32.ACE or the applicable gate (A.21). |
-| `EvolutionAndReopenConditionAdequacy` | `4` | `wellExpressedForDeclaredUse` | The record identifies latency and schema-version pressure as reasons to reopen. The guardrail lists triggers and the review procedure by revision. The reader must match the order-flow release and discard the superseded threshold to recover the applicable trigger. |
-| `TransformerTransformedCorrespondenceAdequacy` | `notTriggered` | — | The OrderFlow decision in this slice does not rely on the locally mentioned toolchain/product-structure correspondence. Keep that observation as a cue; reopen this coordinate and use `C.32.CONWAY` if the correspondence becomes decision-relevant. |
-| `NonOverreadAndSubjectAssertionAdequacy` | `4` | `wellExpressedForDeclaredUse` | Scope and revision links let implementers distinguish an evaluation result from a release approval even after re-evaluation. The implementer must match a decision entry to a separately indexed gate entry to establish which governs the next implementation step. |
-| `ConsequenceAndRepairGuidanceAdequacy` | `4` | `wellExpressedForDeclaredUse` | The repair instructions identify the choices affected by a revision, the consequences and the source to update. The reader uses the coordinate table and linked instructions together to locate the applicable action. |
-
-**PAD adequate, ADR weak.** A fixture architecture decision relation can reach `4 wellExpressedForDeclaredUse` on every triggered PAD, Method, work-split, trade-off, and reopen coordinate while the trade-study memo omits status and supersession. When the effective decision supplies both, restore access in the memo under `C.32.ADR` and retain the supported PAD findings.
-
-**ADR readable, PAD weak.** A Markdown ADR can have clear headings, status, context, decision, and consequences while the project relation lacks candidate basis, affected selected structures, and Method/Work docking. ADA identifies those missing assertions and cites `C.32.PAD`, `C.32`, and `A.15` as their subject-pattern locators; template completeness does not make the architecture decision adequate.
+For each unsupported use, find the first point where the reader lacks a necessary fact, permission or instruction. Compare what the decision settles with what its publication makes available in time. If the decision supplies what is missing, restore the reader’s authorised access to it or identify who could do so. Otherwise identify who can supply it or settle the open question. Recheck the findings that depended on the change (§§4.2–4.3). See the complete OrderFlow evaluation in §5.
 

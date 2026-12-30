@@ -6,12 +6,12 @@ section_id: "A.3.3:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3/A.3.3__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.3 — U.Dynamics: State-Space and Transition-Law Episteme"
   - "A.3.3:4 — Solution"
-line_start: 13741
-line_end: 13885
+line_start: 13865
+line_end: 14009
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -139,11 +139,11 @@ Topology, geometry, aggregation or coordinate transformations are supplied over 
 
 `transitionLaw`, `observationRelation`, `constraintsOrInvariants`, and `calibrationOrParameterSourceIfReliedOn` are ClaimGraph content or exact references inside the `U.Dynamics` episteme unless another governing pattern independently identifies one as an episteme, source, relation, or structure.
 
-`observationRelation` specifies how the model connects its state to the observed quantity. For a deterministic observation, give the map `y = h(x)`, where `x` is the model state and `y` the observed quantity. Identity observation (`h(x) = x`) is allowed only when the claim says the state coordinate is directly observed.
+`observationRelation` specifies how the model connects its state to the observed quantity. Start at the instrument or record. Locate what it samples, when it samples and how the reading is formed. Trace each input needed to form the reading at that time to what the model state retains. Check whether the same model state permits different readings, for instance after different histories. For a moving average, identify the samples still in the window. Can you recover their mean from the state? To update an equally weighted mean over a fixed number of samples, you may also need the value about to drop out. If the reading can vary at the same state, allow for that uncertainty or supply the missing information. For a deterministic observation, give the map `y = h(x)`, where `x` is the model state and `y` the observed quantity. Identity observation (`h(x) = x`) is allowed only when the claim says the state coordinate is directly observed.
 
 When proposing an exact deterministic one-step law on measured or aggregated coordinates, check whether two admitted states with the same current values of those coordinates, time and inputs can give different next coordinate values. Such a pair disproves that proposed law. Section 5.6 shows how to recover the missing predictive information or give a bounded answer.
 
-For a proposed stochastic one-step law on aggregated coordinates, compare the next-observation distributions from the states it merges under the same time and inputs. If those distributions differ, the current aggregate omits predictive information. Retain a more informative state, condition a distribution over hidden states on the available history, or use a bound sufficient for the question. Equality for every merged group supports the aggregated one-step law under those conditions; longer use must preserve the later outputs and conditions it needs. Section :5.8 separates this question from long-run averaging.
+For a stochastic one-step law on aggregated coordinates that is to hold from every admitted start, compare the distributions of the **next aggregate** from each state in a group at the same time and inputs. If those distributions differ, the current aggregate omits predictive information. Retain a more informative state, condition a distribution over hidden states on the available history, or use a bound sufficient for the question. Equality for every merged group supports the aggregated one-step law under those conditions; longer use must preserve the later outputs and conditions it needs. If the question concerns a separate readout, apply its observation rule and compare the resulting distributions for that question. Section 5.8 separates this question from long-run averaging.
 
 ##### A.3.3:4.4.1 - Construct the state and allowed continuations
 
@@ -184,7 +184,7 @@ A fresh observation may replace or check the prediction when the policy calls fo
 
 Stay in A.3.3 when the transition law or observation relation uses accepted local dynamics under one explicit semantic basis and applicability boundary.
 
-Use C.29 when the law's use depends on a contested transfer, cross-domain analogy, learned or speculative mathematical lens, scale change, abstraction, quotienting or reusable explanation across contexts. Establish the preserved and lost structure, operating region or scale window, applicable rival, lens-use boundary and stop condition. Then state the resulting dynamics law and its observation, constraint and calibration conditions here. The direct prediction consumer determines reliance under :4.6.
+Use C.29 when the law's use depends on a contested transfer, cross-domain analogy, learned or speculative mathematical lens, scale change, abstraction, quotienting or reusable explanation across contexts. Follow one term through a predicted change. Trace it to the interaction, action or observation that supplied it. In the new setting locate a possible counterpart and check what the arrangement lets it do. If the model merges states, test whether their predictions agree for this use (§4.4). Where a rival model matters, vary an input or condition it treats differently. Compare the predictions on the same question and, for an empirical test, with observations. State what the transfer preserves or loses, at which scales and operating conditions, which uses that supports and when to stop. Then state the resulting dynamics law and its observation, constraint and calibration conditions here. The direct prediction consumer determines reliance under :4.6.
 
 #### A.3.3:4.8 - Recover an ambiguous source claim
 

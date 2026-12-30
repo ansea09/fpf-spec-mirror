@@ -6,12 +6,12 @@ section_id: "B.5:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5/B.5__013_relations.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5 — Choose the Next Reasoning Contribution (Canonical Reasoning Cycle)"
   - "B.5:12 — Relations"
-line_start: 52572
-line_end: 52587
+line_start: 52630
+line_end: 52645
 dependencies:
   - "A.10"
   - "B.5.1"
@@ -25,7 +25,7 @@ keywords:
 ### B.5:12 - Relations
 
 - **B.5.2** supplies the explanation-led abductive Method; **B.5.1** coordinates development states when that separate question arises.
-- **C.22.2** supplies an inspectable problem formulation and next use. **C.29** supplies mathematical-lens selection and correspondence, including preserved and lost structure.
+- **C.22.2** supplies an inspectable problem formulation and next use. **C.29** supplies mathematical-lens selection and correspondence, including how to tell which distinctions about the subject the model lets you recover and which it leaves open.
 - **B.5.PI, B.5.EA and B.5.FM** supply inquiry entry, an expressible distinction and a first model. **B.5.QD, C.39 and C.40.CD** develop questions and ways of pursuing them. **C.39.INV** connects an effect needed for one step to a means of producing it. **C.11.DUA** appraises attainable further inquiry; **C.43** constructs observation-dependent action where control is the receiving use.
 - **A.15.9** supplies bounded use or acquisition of another practice's result, including help with a missing formulation.
 - **A.6.3.RT** prepares and compares an expression when its representation hinders the needed operation. The construction or argument obtained through that expression remains the result of the applicable subject Method.

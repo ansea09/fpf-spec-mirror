@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.6.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2.6 — Sources, Evidence and Conditions for Using an Episteme"
-line_start: 61119
-line_end: 61317
+line_start: 61251
+line_end: 61451
 dependencies:
   - "A.10"
   - "A.16"
@@ -99,13 +99,13 @@ The following are recurring examples of questions to resolve, not a closed taxon
 3. State each needed relation with its participants, applicable scope and grounds. When a trace is used as evidence, establish its relation to the target claim as well as its provenance. For an actual action, establish who performed it and how. Separate what was required, what was possible and what happened. Preserve a consequential unknown instead of filling it from a neighbouring fact.
 4. Compare what those preparing the account can observe, obtain or do at that stage with what the recipient can observe, obtain or do at the time of use. Which claims or actions still have the conditions they require? For a blocked check, identify what is missing. An instrument, a calibration reference, access to a record or authority to act each calls for a different response. For an event that cannot be repeated, seek a contemporaneous record or limit the conclusion to what the surviving evidence supports. Another performer can supply a present check. For the recipient’s ability, use evidence of the recipient’s own work under the assistance and access conditions at issue. A further occasion can establish a still-open question about independent choice, transfer or retention.
 
-For example, an alert can be computed from a measurement, delivered in a report and acknowledged by an operator. Replacing the report file while preserving the accessible assertions can leave the derivation and evidence unchanged. Discovering that the measurement concerned another pump changes its evidential use for the pressure claim. Disabling an acknowledgement channel changes the interaction available to the operator. These changes call for different continuations, so the account must keep their predicates distinct.
+For a check that still has to be made, establish whether the authorised performer can obtain the means, access and permitted assistance together when needed and whether the result can reach the recipient in time (§15.1). If a condition changes, follow it to the particular assertion or action it supports. A change of carrier can preserve both source and evidence while an interruption in communication can prevent an action (§5 and §13.3).
 
 **Can one observation serve several uses?** For each use, work back from the claim to the observation that supports it. If the claim has to be certain, try to explain how the same reading could arise if the claim were false. Keep the other facts known to the recipient fixed. For certainty establish that the evidence fits at least one account and excludes every admissible failure. If both explanations fit, look for an observation that would tell them apart. A reading can settle one question while leaving another open. Even when it settles both, check what each recipient asked someone to do.
 
 **What could survive every repeat?** Trace two answers back to the point where their production separates. A repeat after that point can expose a difference in the later operations. To examine an earlier step they share, ask which other inputs and errors could have left its output unchanged. Would they change the claim? Seek a comparison whose result would differ under those accounts ([C.16.IR §4.3](https://fpf.tools/C.16.IR:4.3)). If a source turns out to concern a different subject, use an established relation between the subjects at the relevant time to bound what follows for the intended one (§13.3).
 
-For example, two analysts may calculate the same mean from readings with a constant offset. Averaging retains that offset because every term carries it. A comparison with a suitable independent reference can expose it.
+For the effect of a shared error on repeated calculations, see §5.
 
 **Return to the work agreed for each use.** Keep the evidence that still supports each claim. Which operation, if any, has to be performed again, and by whom? Separate judgements can share observations. If the agreed task includes making a fresh observation, answering the question from earlier evidence leaves that operation undone. For work already done, establish what actually took place (A.15.1, B.1.5.EW:4.2). To credit one performance against several plan items, check that the applicable rule provides for it (A.15.2:4.5). If the rule is unknown, distinguish what the evidence shows from what can be credited.
 
@@ -124,9 +124,11 @@ A receiving use may need a semantic relation between local senses from different
 ### C.2.6:5 - Archetypal Grounding
 A felt cue, a controller-side probe score and a textual design note can all help begin an inquiry. Recover the observation, computation or reported assertions that the intended inquiry needs.
 
-A console alert is used in an acknowledgement-and-check procedure. Its use account identifies the operator's acknowledgement and how the next diagnostic check is selected. A text display can carry the alert while these action conditions remain essential. In §13.3, the operator acknowledges the alert about pump P. A trusted observation or record that identifies the responding operator can establish who acknowledged the alert. An anonymous acknowledgement establishes that someone responded and leaves their identity open. Even after that acknowledgement, a trace from Q warrants a claim about P only if the two pressures are appropriately related under the actual conditions.
+A console alert is used in an acknowledgement-and-check procedure. Its use account identifies the operator's acknowledgement and how the next diagnostic check is selected. A replacement display may show the same alert. If the operator loses the only acknowledgement channel in the change, the procedure can no longer continue as specified. In §13.3, the operator acknowledges the alert about pump P. A trusted observation or record that identifies the responding operator can establish who acknowledged the alert. An anonymous acknowledgement establishes that someone responded and leaves their identity open. Even after that acknowledgement, a trace from Q warrants a claim about P only if the two pressures are appropriately related under the actual conditions.
 
 A prose account reports a score. An analyst reproduces it by applying a probe to a model state. Could another probe have returned that number? To attribute the score, find which probe the original run used on which state. Its interpretation needs separate grounds.
+
+**Which error can a repeat expose (§4.1.1)?** Two analysts may calculate the same mean from readings with a constant offset. Averaging retains that offset because every term carries it. A comparison with a suitable independent reference can expose it.
 
 ### C.2.6:6 - Bias-Annotation
 The questions favour explicit source and use claims when they affect a decision. Statements about bodily experience need an obtainable witness or other appropriate basis for the claim being made; describing that experience does not require reducing it to a document property.
@@ -176,7 +178,7 @@ A score was calculated from a model state and published in an alert. Recover the
 #### C.2.6:13.3 - Provenance, evidence and interaction in one alert
 An alert E asserts that Pump P's pressure is below 90 kPa. The software produced E from trace T. An operator has acknowledged E and selected a diagnostic check under the stated procedure. Inspection then shows that T was a measurement of Pump Q.
 
-The derivation from T remains established. T establishes a measurement of Q. To support the claim about P, look for an applicable relation between the pressures or another source about P. For example, if T establishes 82 kPa at Q and an independently warranted relation for that configuration and time puts P at most 5 kPa above Q, P was below 90 kPa. Without such grounds, T alone leaves the alert's pressure claim open. A commission to measure P directly still requires that measurement.
+The derivation from T remains established. T establishes a measurement of Q. To support the claim about P, look for another source about P or trace the link between the two measurement points. Check the piping, valve settings and operating conditions at the time. Can the plant model or paired measurements under those conditions bound the pressure difference? A valve operated after the alert could change that relation. For example, if T establishes 82 kPa at Q and an independently warranted relation for that configuration and time puts P at most 5 kPa above Q, P was below 90 kPa. Without such grounds, T alone leaves the alert's pressure claim open. A commission to measure P directly still requires that measurement.
 
 The acknowledgement and selected check remain facts about the operator's work. Whether to continue, suspend or change that check follows its rule and purpose; neither derivation nor acknowledgement settles the truth of the pressure claim. A report can publish all these statements together with their different grounds.
 
@@ -196,7 +198,7 @@ If a changed source, access or interaction raises a semantic-correspondence ques
 #### C.2.6:15.1 - Local summary rule
 A repeated comparison may benefit from a nominal Characteristic summarizing one aspect of the recovered facts. Define that aspect and its subject/input signature, the Scale, the rule mapping the relevant facts to a value, and the receiving comparison that uses it under A.18/A.19. Account for jointly satisfied conditions and keep incomplete information separate from a value. A new relation is not automatically a new value of an existing Scale.
 
-For example, is a check available? Fix the claim, check, recipient and time. A missing prerequisite can settle a refusal even when skill is unknown. For a positive answer show how the recipient can meet the requirements **together** (A.3.1.QM §4.1.1). Access to the instrument today and to the only qualified helper tomorrow will not suffice for a joint reading today. If availability is unresolved, ask what would decide it. Would access, assistance or learning change that answer? Existing evidence may already settle the underlying claim.
+For example, is a check available? Fix the claim, check, recipient and time. A missing prerequisite can settle a refusal even when skill is unknown. For a positive answer, follow the check through to the judgement the recipient must make (§4.1.1). If another performer may supply the check, establish that the recipient can obtain and use the result in time. Show that whoever must perform the check can and may do so with the help allowed, and that the means, access and assistance it needs are available **together** when called for (A.3.1.QM §4.1.1). Access to the instrument today and to the only qualified helper tomorrow will not suffice for a joint reading today. If availability is unresolved, ask what would decide it. Would access, assistance or learning change that answer? Existing evidence may already settle the underlying claim.
 
 When the summary is used in a language-state chart, declare its Characteristic as its own slot. A changed aspect or Scale changes that chart's meaning under A.19:5.1.2; preserve or establish an explicit mapping when an old position must be compared with it. C.3.2 governs any separate classification using these readings.
 

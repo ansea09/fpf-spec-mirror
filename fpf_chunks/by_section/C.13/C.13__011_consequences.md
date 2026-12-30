@@ -6,12 +6,12 @@ section_id: "C.13:8"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.13/C.13__011_consequences.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.13 — Constructional Mereology (Compose‑CAL)"
   - "C.13:8 — Consequences"
-line_start: 65842
-line_end: 65860
+line_start: 66002
+line_end: 66020
 dependencies:
   - "A.1"
   - "A.14"
@@ -41,7 +41,7 @@ keywords:
 **Costs and mitigations**
 
 - A truthful trace needs more than a parts list: relation occurrences, assembly, and identity conditions must be named. Reuse a direct pattern's existing facts rather than duplicating them.
-- A world-side construction can obtain before anyone writes a trace, and its direct relation claim can remain usable without an assurance profile. When its publication elects B.3.5 or a named current requirement demands it, materialize the required trace and validation mode without treating publication as the cause of construction.
+- A world-side construction can obtain before anyone writes a trace, and its direct relation claim can remain usable without an assurance profile. When an authorised party chooses B.3.5 for that claim or an applicable rule, agreement or commission prescribes the profile for it, materialize the required trace and validation mode without treating publication as the cause of construction.
 - The same inputs can support different assemblies, and one whole can survive permitted replacements. Always carry the direct reidentification rule.
 
 > **One-line takeaway.** `sum`, `set`, and `slice` explain identified construction facts in a form another reader can inspect.

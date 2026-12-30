@@ -6,12 +6,12 @@ section_id: "A.22:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.22/A.22__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.22 — Structure and Structural Views"
   - "A.22:5 — Archetypal Grounding"
-line_start: 46002
-line_end: 46009
+line_start: 46053
+line_end: 46060
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -73,5 +73,5 @@ keywords:
 | --- | --- |
 | Tell | Start with what the recipient needs to establish or do. Trace a needed contribution to its source, a part to its whole or a shared constraint to its participants (§1). Could a permitted change leave the description unchanged but alter the answer, action or grounds? Retain the constituents, relations and distinctions needed to justify the result. Establish which relations hold for the subject in question. A diagram can supply grounds for that work when its interpretation and scope support the claim. |
 | Show: `U.System` | For planning isolation (§4.8), trace the paths that can supply energy or material to the pump. An omitted live feed bypassing every planned isolation point would change the plan. Restore it and recheck completeness. Planning from those paths leaves actual isolation to be established. |
-| Show: `U.Episteme` | For the refrigerator drawing in §4.8 use the legend to recover which stage directly follows the compressor. The direction answers a question about the design. To infer actual circulation you need further evidence. State what the description supplies, any reliance boundary and when to recheck it (§4.5). Test any claimed A.6.6 base dependence separately. |
+| Show: `U.Episteme` | For the refrigerator drawing in §4.8 use the legend to recover which stage directly follows the compressor. The direction answers a question about the design. To infer actual circulation you need further evidence. State what the description supplies, any reliance boundary and when to recheck it (§4.5). For the organization of the description itself, trace each represented connection to the design claim it expresses and the convention it depends on. A change of legend can change what the drawing says while the circuit stays the same (§4.8). Test any claimed A.6.6 base dependence separately. |
 

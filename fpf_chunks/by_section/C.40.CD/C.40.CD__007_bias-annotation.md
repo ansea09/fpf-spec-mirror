@@ -6,12 +6,12 @@ section_id: "C.40.CD:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.CD/C.40.CD__007_bias-annotation.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.40.CD — Develop Problems and Ways of Solving Them Together"
   - "C.40.CD:6 — Bias-Annotation"
-line_start: 104627
-line_end: 104630
+line_start: 104987
+line_end: 104990
 dependencies:
   - "B.5.MPC"
   - "B.5.MPC.R"
@@ -30,5 +30,5 @@ keywords:
 
 ### C.40.CD:6 - Bias-Annotation
 
-An attractive new question can make a partial result look like completion of the receiving need. Keep the old condition at the point where the new result is used. Conversely, fixation on the original formulation can hide a useful invariant, obstruction or intermediate operation. Examine what that result permits before discarding it.
+An attractive new question can make a partial result look like completion of the receiving need. Where the new result enters the original work, restore the inputs, limits and intended outcome of that work and check how far it can now proceed. Conversely, fixation on the original formulation can hide a useful invariant, obstruction or intermediate operation. Examine what that result permits before discarding it.
 

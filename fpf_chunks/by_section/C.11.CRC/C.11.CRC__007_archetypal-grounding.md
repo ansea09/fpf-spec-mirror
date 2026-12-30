@@ -6,12 +6,12 @@ section_id: "C.11.CRC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.CRC/C.11.CRC__007_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.11.CRC — Configuration-Relative Contribution Comparison"
   - "C.11.CRC:5 — Archetypal Grounding"
-line_start: 64667
-line_end: 64692
+line_start: 64827
+line_end: 64852
 dependencies:
   - "A.1.CSD"
   - "A.10"
@@ -50,7 +50,7 @@ Station `FPS7-C19` currently supports bounded discharge use. Compare two ways of
 
 Result coordinates include discharge continuity, failure detection, maintenance access, recoverability, and evidence continuity. Resource coordinates include outage time and maintenance burden plus the resource costs of installation work, calibration, and observation.
 
-Two gaps affect this proposal. Establish whether the proposed location can be reached during an allowed maintenance window. Suppose the current rule uses only the old sensors and the proposed rule also needs the new reading. For a replay, use independently timed records from both sets of sensors without delaying any required response. To assess earlier warning, run each rule with its own inputs on the same independently established events at the relevant loads. Check that recording the new signal leaves those events and the old readings undisturbed. If responding to an alarm would change the later readings, the replay alone cannot establish the effect of operating under the new rule (§4, step 9). Check lead time against the time needed to respond. Include misses and false alarms. A load observation alone cannot establish access. Carry out the required checks. For an optional check, weigh what it could add to the comparison, its grounds or the choice against its full cost (C.11.DUA). If access is impossible at this location, compare a feasible placement or retain the current configuration if still admissible. If the access check can rule out the placement before the team commissions the warning study, what would that save? An early study may still be useful if it also applies to the alternative placement. Check that transfer before counting the saving (§4, step 8).
+Two gaps affect this proposal. Establish whether the proposed location can be reached during an allowed maintenance window. Suppose the current rule uses only the old sensors and the proposed rule also needs the new reading. Do records from both sets of sensors exist for the same events? If not, check whether an authorized trial can collect them with the new sensor at the proposed location. If paired records are unobtainable, use a justified transfer from comparable equipment or leave the expected warning time open. For a replay, use independently timed records from both sets on a common time basis without delaying any required response. To assess earlier warning, run each rule with its own inputs on the same independently established events at the relevant loads. Check that recording the new signal leaves those events and the old readings undisturbed. If responding to an alarm would change the later readings, the replay alone cannot establish the effect of operating under the new rule (§4, step 9). Check lead time against the time needed to respond. Include misses and false alarms. A load observation alone cannot establish access. Carry out the required checks. For an optional check, weigh what it could add to the comparison, its grounds or the choice against its full cost (C.11.DUA). If access is impossible at this location, compare a feasible placement or retain the current configuration if still admissible. If the access check can rule out the placement before the team commissions the warning study, what would that save? An early study may still be useful if it also applies to the alternative placement. Check that transfer before counting the saving (§4, step 8).
 
 #### C.11.CRC:5.2 - Capability-development programme
 

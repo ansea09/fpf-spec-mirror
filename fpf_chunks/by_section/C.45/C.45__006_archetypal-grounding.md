@@ -6,12 +6,12 @@ section_id: "C.45:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.45/C.45__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.45 — Design How Signs Guide Thought and Action"
   - "C.45:5 — Archetypal Grounding"
-line_start: 111962
-line_end: 112011
+line_start: 112334
+line_end: 112385
 dependencies:
   - "A.15.11"
   - "A.16.1"
@@ -55,7 +55,9 @@ Charlie asks the next pair to agree before rehearsal that either may stop and pr
 
 An engineer has a pump test report and must justify a promised flow at a station outlet. “Go up one system level” invites moving to the next box in a diagram. “Change scale” could still invite looking for something bigger. The engineer could stop at the station box with the original figure. **What would bring the grounds for transferring that figure into view?**
 
-“Ask if in doubt” would be circular if only consulting the original drawing could raise the doubt. [Change what counts as finishing the justification](https://fpf.tools/C.45:4.3). Place the measurement point and the boundary of the promise on the same drawing. Trace what could alter the flow between them. For steady flow with a single pump discharge split only between delivery and a return, with no accumulation, the rate delivered equals the discharge rate less the return rate on the same conserved basis. Even with a test applicable to this operating condition, an unknown return can leave the promised minimum undecided. A sufficient bound could settle it. A missing line on an incomplete drawing cannot. Give access to the operating conditions as well as the drawing.
+“Ask if in doubt” would be circular if only consulting the original drawing could raise the doubt. [Change what counts as finishing the justification](https://fpf.tools/C.45:4.3). Place the measurement point and the boundary of the promise on the same drawing. Trace what could alter the flow between them. For steady flow with a single pump discharge split only between delivery and a return, with no accumulation, the rate delivered equals the discharge rate less the return rate on the same conserved basis. Even with a test applicable to this operating condition, an unknown return can leave the promised minimum undecided. A sufficient bound could settle it. A missing line on an incomplete drawing cannot. Make the relevant operating conditions accessible too. Check the modes the promise covers and the settings and loads during the test.
+
+**Did the two readings go together?** Suppose that in this arrangement the station must supply at least 90 m³/h in each of two steady operating modes. Take the following rates as exact and applicable to those modes. The liquid has the same density throughout. The pump discharges 105 in one mode and 95 in the other. The return rates are 15 and 5, but the copy of the report has lost the mode labels for the returns. Pairing 105 with 15 and 95 with 5 gives 90 twice. Reversing the pairing gives 100 and 80. Every number and unit can be correct. Before subtracting, find the discharge and return observations in the original runs. Match them by valve settings and time, or establish why readings from different runs apply together. If the pairing cannot be recovered, the smaller discharge less the larger return still assures at least 80. A guarantee of 90 remains open.
 
 The pump is part of the station. These are different **scales of composition**. Two models of the same station can differ in abstraction. Moving between models need not change the subject of the promise. If [learners must themselves discover](https://fpf.tools/C.45:4.7) which relationship matters, highlighting the return line has already made part of their choice. Ask them instead to locate what the evidence covers and what the claim covers. This has already suggested a comparison of boundaries. It still leaves the learner to find what happens between them. To find out who thought of the comparison, withhold even that question at first. Even at coincident points the operating conditions may differ. This way of finishing the argument can survive the removal of the return line.
 
@@ -71,7 +73,7 @@ Replace the model but leave it the inspection record. The record can still estab
 
 A caller can see which of three situations holds. The worker may do *a* or *b* in the first, *b* or *c* in the second, *a* or *c* in the third. The worker cannot tell the situations apart. [Which decision is safe](https://fpf.tools/C.45:4.2)? Each pair shares an action. None serves all three.
 
-For [one suitable action](https://fpf.tools/C.45:4.5), the caller can use one sign for the first two situations and a second for the third. Do *b* on the first sign and *a* on the second. If the worker can already recognise the third situation, one form suffices. To offer exactly the suitable choices without that local knowledge, we need three forms. With it, we need two: distinguish the first from the second, and reuse either form for the third.
+For [one suitable action](https://fpf.tools/C.45:4.5), the caller can use one sign for the first two situations and a second for the third. Do *b* on the first sign and *a* on the second. If the worker can already recognise the third situation, one form suffices. To offer exactly the suitable choices without that local knowledge, we need three forms. With it, we need two: distinguish the first from the second, and reuse either form for the third. A different question also works. Ask the caller to rule out any one situation known to be false. If the first is ruled out, use *c*. If the second is ruled out, use *a*. If the third is ruled out, use *b*. Any pair of situations can produce a common reply, yet every such reply leaves just two situations possible. Silence could leave all three, so check that a reply will reach the worker in time.
 
 Now promise the worker both suitable options and have an assistant hand over just one tool, for whichever action the worker chooses. Each action has a different tool. Knowing which of the three situations holds still leaves the assistant unable to pick the tool. Can the worker point to it in time? If not, would the worker accept a **different** arrangement: both tools available for them to pick from? Neither a more precise indication of the situation nor a rule deciding the action for the worker would meet the original request.
 

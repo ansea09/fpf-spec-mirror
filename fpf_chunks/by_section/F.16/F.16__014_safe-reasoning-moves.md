@@ -6,12 +6,12 @@ section_id: "F.16:13"
 section_title: "Safe reasoning moves"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__014_safe-reasoning-moves.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:13 — Safe reasoning moves"
-line_start: 150942
-line_end: 150955
+line_start: 151369
+line_end: 151382
 dependencies:
   - "A.10"
   - "A.15"
@@ -52,7 +52,7 @@ keywords:
 
 1. **Recognize.** State the working situation, failure, and practical gain.
 2. **Bound.** State the reader’s question, the claim and its grounds. Which step will the example help this reader understand? If the question leaves scope or model choice to the reader, explain how to make that choice and where the case illustrates it.
-3. **Name actual subjects.** Show which objects in the field play which part in the argument and how the practitioner finds them. In a service evaluation, what makes an incident eligible, and how would the evaluator find an eligible incident that nobody handled?
+3. **Name actual subjects.** Show which objects in the field play which part in the argument and how the practitioner finds them. In a service evaluation, show how the evaluator follows the clause to the event that makes an incident count, then looks for evidence of that event from a point before any omission in the provider’s log, such as the recipient’s copy of the original request (F.12 §6.1).
 4. **Establish relations.** Show why they hold. Check direct measurement first. Missing a distinct indicator rule blocks the dependent inference (A.6.RCD `missing-governor`).
 5. **Recover local wording.** Cite its source, edition and scheme. Resolve both F.17 cells for F.9.
 6. **Show evidence and evaluation.** Recover the direct evidence-use relations, their descriptive A.10 account and its bounded-reliance disposition.

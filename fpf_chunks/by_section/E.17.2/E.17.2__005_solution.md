@@ -6,12 +6,12 @@ section_id: "E.17.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.2/E.17.2__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.17.2 — TEVB - Project-local Typical Engineering Viewpoint Bundle Template for Holons"
   - "E.17.2:4 — Solution"
-line_start: 132346
-line_end: 132526
+line_start: 132763
+line_end: 132947
 dependencies:
   - "A.22"
   - "A.6.3"
@@ -69,7 +69,7 @@ The four positions are fixed for a project declaration that claims conformance t
 
 Each `P_*` variable must be bound to one C.2.1 episteme that independently gains `U.Viewpoint` membership under E.17.0.
 
-Reuse an adequate viewpoint. For new ones start with E.17.0's self-contained branch: give P its admitted target kind as EntityOfConcern and put the complete fixed target-kind, concern, admissibility, semantic-form, coverage, consistency, completeness, omission, and describing-use test in its ClaimGraph.
+Reuse an adequate viewpoint. For new ones, take a recurring engineering question. Try answering it from the design, the actual installation or the available records, as the question requires. Use the distinctions you relied on to draft the coverage rules. Try again with just what those rules require and the reader’s stated preparation (§4.3). Where would a reader still have to guess? Use the missing distinctions to set the rules (E.17.0 §§4.8 and 4.6.1). Start with E.17.0's self-contained branch and give P its admitted target kind as EntityOfConcern and put the complete fixed target-kind, concern, admissibility, semantic-form, coverage, consistency, completeness, omission, and describing-use test in its ClaimGraph.
 
 Use the structured branch only when the test in E.17.0:4.6.2 calls for it.
 
@@ -122,7 +122,7 @@ Each project-bound structured witness remains independently recoverable. Constit
 
 Changing only the Q edition leaves S unchanged when those selection inputs remain semantically unchanged. No topic list, citation, displayed edge, hidden O, D, template variable, or neighboring witness establishes that another structured witness meets these requirements.
 
-The dependency relation in this table is `ViewpointConventionDependencyRelation` from E.17.0. It obtains only when interpreting or replaying the fixed claims of the dependent episteme relies on a criterion, law, public name, or method claim of the base episteme, and replacing the base edition can change that interpretation or replay. Co-membership, citation, or a visible arrow is insufficient.
+The dependency relation in this table is `ViewpointConventionDependencyRelation` from E.17.0. It obtains only when interpreting or replaying the fixed claims of the dependent episteme relies on a criterion, law, public name, or method claim of the base episteme, and replacing the base edition or losing access to the required content can change that interpretation or replay. Co-membership, citation, or a visible arrow is insufficient.
 
 
 
@@ -130,7 +130,11 @@ When an A.22 selection judgment needs an explicit claim that one obtaining depen
 
 #### E.17.2:4.3 - Keep the four concern conventions distinct
 
-Choose among these concerns from the engineering question. Which difference in the holon, its use or its parts could change the answer? For example, a plant-wide flow bound during a pump change can establish a minimum total flow. If each outlet has a separate minimum, the same total can hide a loss at one outlet. Trace which paths serve which outlets during the change. Where supply depends on switching order, relate the operations of the switching Method to the equipment available at each stage. A claim that yesterday’s crew actually switched in that order draws on its work. A single view can already carry all the grounds for the particular answer.
+Start with the engineering question. What contribution of the holon or its use must the description explain or help design? Identify the holon. Where the result depends on its parts, trace how they contribute (A.1 §4.2). For an episteme, trace which claims together support the needed conclusion under its interpretation. For a Method, trace which operations and alternatives supply the required result under its applicability conditions. Attribute capabilities and actions to the Systems concerned. A view of the holon can describe its contribution without making it the performer. Use §4.4 when the question changes subject.
+
+Try answering from the claims required by a candidate viewpoint. Vary what these claims leave open. If the answer or its grounds change, trace the difference to the effect, order of operations, allocation or connection that the description must also cover (§4.6). A single view may suffice. If no combination covers the question, identify the missing grounds (§7).
+
+For a guarantee, establish where and when each condition must hold. With the same result for the whole, what could differ for an individual part or recipient? Check the combinations still possible together. For an additive total with each contribution counted once, subtract upper bounds on the other contributions from a lower bound on the total to bound one contribution below. Use bounds in the same units that hold together at the required times. A bound that falls short leaves open whether a violation is attainable. If success depends on control, group the possible situations by what each performer can distinguish in time. Seek a choice for each such group that the performer can enforce and that works with the others’ choices throughout the group. Check all outcomes still possible under that rule (C.43 §§4.1.1, 4.3). See E.17.2 §5.1 for the plant application.
 
 **Functional.** A conforming candidate episteme foregrounds transformations, capabilities, effects, functional elements, or transformation-flow relations of its holon. It does not identify a module structure by functional vocabulary and does not mint `U.Function`. Any neighboring responsibility claim keeps the admitted System, local system-role kind, current C.3.2 classification judgment, assignment, kind-relation structure, capability, transformation, and direct responsibility relation separate. Use A.2, C.3.2, A.2.1, A.2.7, or the direct responsibility pattern for the claim made.
 
@@ -192,7 +196,7 @@ A project may bind its local four positions to reader names such as `Functional`
 
 A materialized local TEVB instance provides four project references. The template alone provides none. Neither instance nor template asserts correspondence among resulting views. When a later engineering use depends on a relation between a functional claim and a module claim, or between a procedural claim and a system-role-assignment claim:
 
-1. identify the participating entities or epistemes;
+1. start from the effect, procedure, module or assignment named in the claim. Trace the effect to an operation that could produce it or the named operation to what it acts on and what it changes. For a proposed allocation, follow what each module would supply across its interfaces. Compare what the operation uses with what the participating systems could supply together under the stated conditions. For an assignment, check the assigned system’s ability to do its part. Where authorisation matters, identify who may act and on what terms. Use the design for a proposed arrangement and inspect the configuration or work for claims about what actually happened (E.17.0 §5.6). Identify the participating entities or epistemes;
 2. state the realization, allocation, dependency, consistency, trace, or other direct relation claimed;
 3. use the pattern that defines and tests that relation, including its obtaining law;
 4. use A.6.RCD when no existing direct or derived relation is sufficient;

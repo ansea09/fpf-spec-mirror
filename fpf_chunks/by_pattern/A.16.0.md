@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.16.0.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.16.0 — Keep an Episteme's Language-State and Publication History Recoverable"
-line_start: 39205
-line_end: 39495
+line_start: 39244
+line_end: 39534
 dependencies:
   - "A.16"
   - "A.16.1"
@@ -91,7 +91,7 @@ When history needed for the receiving use is left implicit:
 
 It does not define position semantics, move admissibility, publication forms, or transformation-flow structure. Use `C.2.2a` and `A.19` for positions, `A.16` for moves, `E.24.PUB` for publication availability, and `E.17` for publication faces. `E.18` applies only when the current subject is an independently selected TransformationFlowStructure; `E.18.2` describes that structure mathematically.
 
-Start with the later question. Which edition supplied the claim? Where did the grounds, available alternatives or responsibility change? What can the recipient still do?
+Start with the later question. Find the sentence or decision that now needs support. Establish which edition supplied each claim, as far as the evidence allows (§4.3). Compare what each contributor received with what they used and passed on. Locate where a condition, alternative or reason appeared, changed or disappeared, or which stretch of the history leaves that open. Try the next user’s task with what remains. Check any change of responsibility against its own rule (§4.6).
 
 #### A.16.0:4.0a - Identify the account and its expression
 
@@ -101,7 +101,7 @@ Start with the later question. Which edition supplied the claim? Where did the g
 4. **Choose an adequate expression.** The `LanguageStateMoveTrajectory` form can express that account. Under E.24.PUB, publication form is a relation-defined participant meaning over an independently identified entity; using the form admits no subtype or second account individual. Recover its expression relation, carrier and any availability occurrence only when the receiving claim needs those distinctions.
 5. **Return the history needed by the next use.** Make the relevant branch, loss, limit or responsibility fact recoverable. Stop when that use is supported; a further account of the account's own history is needed only if another receiving question requires it.
 
-The filled account has its own C.2.1 identity. Described source editions, position claims, loss notes and relation facts contribute to its content; they are not additional identity fields. A source-history event and the account acquiring knowledge of that event are different changes. Changed account content identifies another episteme, with edition continuity asserted only when its own relation obtains.
+The filled account has its own C.2.1 identity. Described source editions, position claims, loss notes and relation facts contribute to its content; they are not additional identity fields. Distinguish the event in the source’s history, the author learning of it and any change the author makes to the account. Changed account content identifies another episteme, with edition continuity asserted only when its own relation obtains.
 
 Several unrelated sources displayed in one table do not become one history individual. A common carrier or form can support separately grounded accounts and expression claims. Each claimed E.24.PUB publication occurrence still concerns one selected episteme edition and one bounded use. Publishing a history account is also distinct from publishing each source edition that it describes.
 
@@ -184,7 +184,7 @@ Name the next pattern and what its content defines, constrains, or tests. The ac
 After docking to a next use, monitoring, maintenance, revisit, or later re-entry may continue through new lineage entries or later trajectories. Keep lineage continuity separate from the current endpoint use and from any separately established responsibility or authority relation.
 
 #### A.16.0:4.7 - Re-expression and additional world-facing Work
-Some `formalize` and `operationalize` steps re-express already available grounds through rewriting, slot-explicit articulation, route-bounded partialization, view retargeting, or normal-form repair. Performing those activities can itself be dated Work under A.15.1; the distinction here is whether new world-side measurements or interventions are needed.
+Trace where each new restriction entered and where any earlier one disappeared. Compare what a reader could derive before and after the change, including any conditions removed or replaced together (A.16 §4.5). If an editor supplied a missing assumption, identify it and check whether the original work supports it. Some `formalize` and `operationalize` steps re-express already available grounds through rewriting, slot-explicit articulation, route-bounded partialization, view retargeting, or normal-form repair. Performing those activities can itself be dated Work under A.15.1; the distinction here is whether new world-side measurements or interventions are needed.
 
 Some steps additionally require new measurements, experiments, installation or use of instrumentation, or execution. Make that needed action and its reason visible; use the relevant measurement, experiment, gate, or endpoint pattern to describe or test it. A distinct Work identity is needed only when the receiving claim or reliance depends on that occurrence: establish the A.13 basis and independent A.15.1 admission, then apply F.6 if precise assignment-bound attribution is needed. An assertion or `ClaimGraph` identity is likewise conditional on its use.
 
@@ -315,12 +315,12 @@ Here an incident note continues S0 exactly when it uses S0, keeps that System an
 | S1, a briefing composed from S0 | “Checkout is permanently undersized; add replicas.” The note specifies the intervention (AE3) and settles for now on one diagnosis (CD3). It omits both the restart window and the later success, and drops the rival explanations. | S1 has changed claim content and fails the stated edition-continuity rule. Record that failed continuation claim rather than linking it as the next valid edition. Its polish and closure establish no stronger warrant. |
 | S2, a corrected note composed directly from S0 after S1's loss is found | Retains both observations and rivals. It asks “What could explain the three timeouts after this restart? Which observation would distinguish the two proposed explanations?” It withdraws the permanent-shortage conclusion. Its explicit diagnostic structure gives `ValueSet(AE)={AE3}`; restored rivals give `ValueSet(CD)={CD2}`. | C.2.1 continuation from S0 to S2 obtains: distinct content, actual source use, same System/scheme, retained observations and an explicitly changed question satisfy the stated rule. Do not infer continuation from S1. |
 
-Recovering S0 exposes the lost scope and discarded rivals. This warrants reopening the diagnosis under A.16. Here a note at AE2 or above that preserves both rivals and the observation window suffices to start framing the diagnostic question under B.5.2.0. S2 qualifies. Check B.5.2.0 separately before claiming a `U.AbductivePrompt`. Measurement remains to be planned and performed under its own rule. Admit distinct Work when claimed. No authority to add replicas follows.
+Recovering S0 exposes the lost scope and discarded rivals. This warrants reopening the diagnosis under A.16. Here a note at AE2 or above that preserves both rivals and the observation window suffices to start framing the diagnostic question under B.5.2.0. S2 qualifies. To see how a reader could proceed, trace where each account predicts a delay. For each affected request look for a cache miss and time spent waiting for a database connection. If a miss leads to a query, both can occur. Did the wait for a connection even begin before that request timed out? If the records cannot tell, plan to capture the timings on a comparable restart. Keep the diagnosis of the original incident open where those observations cannot settle it. Check B.5.2.0 separately before claiming a `U.AbductivePrompt`. Plan and perform any further measurement the inquiry needs under its own rule. Admit distinct Work when claimed. No authority to add replicas follows.
 
 **Who omitted the alternatives?** S0 and S1 locate the loss between notes. Suppose an editor prepared S1 from a draft based on S0. Both rivals could already be missing from the draft. Compare the draft as delivered with the editor's changes. S0 alone lets the next shift reopen both explanations even if the editor's part remains unknown. If one local note already answers the receiving question, stop there (§4.3). No successor publication, fork, responsibility transfer or history of H17 is needed.
 
 ### A.16.0:15 - Practitioner check
-A practitioner should ask:
+Try reconstructing one conclusion from the history available to the recipient. Start with the later note and look for the evidence, the earlier alternatives and who had the choice (§§4.3, 14). Use these questions where they matter:
 
 1. Is the author describing history over the declared language-state `U.CharacteristicSpace`, or only narrating progress informally?
 2. Is the selected episteme edition distinct from the grounds, publication form, occurrence, face, and carrier?

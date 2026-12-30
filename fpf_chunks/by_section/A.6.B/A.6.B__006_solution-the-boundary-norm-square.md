@@ -6,12 +6,12 @@ section_id: "A.6.B:4"
 section_title: "Solution — the Boundary Norm Square"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.B/A.6.B__006_solution-the-boundary-norm-square.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.B — Boundary Norm Square (Laws / Admissibility / Deontics / Work‑Effects)"
   - "A.6.B:4 — Solution — the Boundary Norm Square"
-line_start: 16864
-line_end: 16942
+line_start: 16984
+line_end: 17062
 dependencies:
   - "A.10"
   - "A.2.3"
@@ -59,18 +59,19 @@ keywords:
   - "direct obtaining conditions"
   - "entry predicates"
   - "evaluated findings"
-  - "evaluation"
+  - "finding"
   - "individual institution"
   - "laws"
   - "not a duty.)"
   - "observable effects and evidence"
+  - "observed condition or support relation it reports"
   - "or (iii) assert evidence existence or measurement outcomes (those are E-*)"
   - "or (iii) assign responsibility or enforcement (that is D-*)"
   - "or MAY) as operators inside the law or definition itself"
-  - "or observation that settles it and any evidence used for reliance"
   - "responsibility"
   - "then establish the E result under its own predicate"
   - "they report adjudicable results rather than obligations"
+  - "what establishes it and any evidence used for reliance"
   - "”) used as operators inside L- or A- predicates (should be D- that references L-/A-)"
 ---
 
@@ -108,7 +109,7 @@ The quadrants have canonical placements in the boundary stack:
 * **L → Signature layer:** `U.Signature.Laws` (and mechanism‑local semantic laws if present).
 * **A → Admission layer:** keep the condition in its governing rule's canonical source. Mechanism applications use `U.Mechanism.AdmissibilityConditions`; A.21 gates use the applicable profile rule.
 * **D → Deontics & Commitments layer:** atomic claims about a generic prescription or about one separately obtaining individual duty, recommendation-as-duty, prohibition, or commitment. When permission wording is live, §4.5 decides whether its claim also belongs here.
-* **E → Work-Effects & Evidence layer:** truth-conditional claims whose satisfaction requires actual work, evaluation, observation, or produced carriers.
+* **E → Work-Effects & Evidence layer:** reports of occurrences, findings, observed conditions or evidence support (§5.4).
 
 A publication face **MUST NOT** introduce new semantic claims outside this L/A/D/E-classified claim set. **E.17 (MVPK)** enforces this rule for publication faces and their selected profiles.
 
@@ -122,7 +123,7 @@ Start with the boundary passage, its available sources and the reader's question
 
 When [designing behavior at a boundary](https://fpf.tools/SYSE.2:4.0), express the intended use as a test. Keep the hypothesis that the test captures that use open to challenge. Classify what is actually asserted. What counts as satisfying the test is a definition (L). If the outcome governs entry, identify the rule for that decision (A). Who, if anyone, owes the performance or the test (D)? What happened under the test conditions, and on what evidence (E)? Changing the proposed test leaves an earlier undertaking in force unless its own terms or an effective change provide otherwise. [Which population does a latency figure describe?](https://fpf.tools/A.6.B:8.4.3.2)
 
-**3. Select the claims and detail on which the reader's answer depends.** Work backward from that answer. Which facts would the conclusion require and under what interpretation? For a reported measurement recover the quantity, population, conditions and interpretation. Compare the observations with the population at issue [before any selection](https://fpf.tools/A.6:4.1.1). Could an omission change the answer? Which rules governed the decision at the time? To judge fulfilment, recover the commitment and the rule for comparing what was done with what was owed. Follow such dependencies until the remaining premises are supplied by the text or by references the intended reader can obtain and understand. Use §6 for their relations. Include a detail when changing it could change the answer, when it explains why a step follows, or when the reader needs it to perform the stated use. A complete four-quadrant account is warranted when the question crosses all four jobs. Keep other valid claims in their canonical sources for their own uses.
+**3. Select the claims and detail on which the reader's answer depends.** For an open question, work through what the reader would do, calculate or have to establish. Use any applicable rule. For a proposed boundary, trace how the recipient would use the result and what could still go wrong even if the proposal worked as described. For an inquiry into past events, start with the available observations (§5.4). For each term in the rule or calculation, trace where its value or meaning would come from. Work back from a proposed answer in the same way. For a reported measurement recover the quantity, population, conditions and interpretation. Compare the observations with the population at issue [before any selection](https://fpf.tools/A.6:4.1.1). Could an omission change the answer? Which rules governed the decision at the time? To judge fulfilment, recover the commitment and the rule for comparing what was done with what was owed. Follow such dependencies until the remaining premises are supplied by the text or by references the intended reader can obtain and understand. Use §6 for their relations. Include a detail when changing it could change the answer, when it explains why a step follows, or when the reader needs it to perform the stated use. A complete four-quadrant account is warranted when the question crosses all four jobs. Keep other valid claims in their canonical sources for their own uses.
 
 **4. Compose the explanation around that reasoning.** State the answer in the reader's working terms, connect its supporting claims, and make the conditions that limit its use recoverable. Place a definition beside the claim that needs it and an observation beside the inference it supports. IDs or canonical locations preserve material dependencies under §6.1; the accompanying explanation supplies their meaning for this reader. Use a Claim Register or separate Tech and Plain forms when the reuse or publication conditions call for them. Selection and recomposition preserve the source claims; a new semantic constraint first needs its own canonical claim.
 
@@ -142,14 +143,14 @@ When [designing behavior at a boundary](https://fpf.tools/SYSE.2:4.0), express t
 |---|---|---|---|
 | **Grant or norm** `A6-AW-NORM-GRANT` | What does the rule require or permit? Who is bound or entitled? | **D** | For a prescription cite the rule. For an individual duty establish the bearer and commitment (A.2.8). For a right use A.2.8.PER. Cite the standing rule and qualifying facts, or the grant and every contribution required to institute it (A.2.9). Check beneficiary, action, scope, time and continued effect. Apply joint terms to the parties acting together. |
 | **Gate predicate or result** `A6-AW-GATE` | What permits entry? What did the gate decide? | **A** for the predicate, **E** for an actual result | For the A.21 `GateDecisionResult` name the action, profile application, scope, time, `decisionValue`, consequence and recheck condition. Account for every required check and its `GateCheckApplicationResult` or absence. Apply the profile. A decisive block may settle the decision despite another missing result. An input permission or conflict remains a separate claim. |
-| **Actual exercise** `A6-AW-EXERCISE` | Did the beneficiary act under the right? | **E** | Identify the dated Work (A.15.1). Match contributions to the terms of the right, including any required assignment or representation. For a grant, `PermissionExerciseRelation@Context` in A.2.8.PER §4.5 connects the Work to that exact grant. A failed match rules out that exercise. |
+| **Actual exercise** `A6-AW-EXERCISE` | Did the beneficiary act under the right? | **E** | Identify the dated Work (A.15.1). Match contributions to the terms of the right, including any required assignment or representation. For a grant, `PermissionExerciseRelation@Context` in A.2.8.PER §4.5 connects the Work to that exact grant. A known mismatch rules out that exercise. If the record is missing, look for evidence of the act and its circumstances in other records or the accounts of participants. If an assignment matters, check which one covered the act and which one the performer acted under. Leave exercise open where both answers still fit. |
 | **Weak evaluation or non-violation** `A6-AW-WEAK` | Did the check establish absence of a prohibition or violation? | **E** | Apply A.2.8.PER §4.3 to the proposed action or actual Work. Name the frame, scope and window. Identify separate evaluation Work if claimed or required for use. A search too narrow for the claim leaves it `unresolved`. |
 | **Conflict** `A6-AW-CONFLICT` | Which norm governs where their effects conflict? | **E** for the finding | State where the rules overlap, what conflicts and which rule or authorized decisions settle the use. For a grant use `PermissionNormConflictFinding@Context` (A.2.8.PER §4.6). Establish all required decisions and authority. An unresolved conflict blocks reliance. A settled one can bar the action. |
 | **Source or display only** `A6-AW-SOURCE` | Does the sentence only say that a permit, badge, registry entry, message, or carrier exists, displays, or evidences something? | **E** for an observed carrier/evidence claim; **L** for its definition | Use §5.4's evidence-use route and the applicable publication or carrier pattern for the relation being claimed. Visibility or publication alone establishes no grant, exercise, finding or resolution. |
 
 For a decision to act, check all necessary rights and every relevant restriction under A.2.8.PER. Use A.21 for any separate admission decision. Determine whether the communication reports a decision or helps institute a right, or does both. In the latter two cases establish what takes effect, for whom and when, under the grant row above. Count only rights effective for the intended action.
 
-**Does the successor need more than the decision?** Hold fixed the decision as reported and everything else the successor can tell in time. Check that at least one situation fits. If none does, resolve the conflict in the grounds. Vary what the evidence leaves open, including who holds which right and when. In each situation keep the actions that meet the need, are available to that successor and satisfy the applicable terms. Where even full information would leave no permitted action, return to the assignment or the grant.
+**Does the successor need more than the decision?** Hold fixed the decision as reported and everything else the successor can tell in time. Check that at least one situation fits. If none does, resolve the conflict in the grounds. Vary what the evidence leaves open, including who holds which right and when. If no action has been proposed, start from what the successor must deliver, maintain or prevent. For each occasion when it matters, look for an operation that could meet that need. Work back to its prerequisites and deadlines (A.3.1 §4.1). In each situation keep the actions that meet the need, are available to that successor and satisfy the applicable terms. Where even full information would leave no permitted action, return to the assignment or the grant.
 
 For one immediate choice, take the actions common to all the remaining situations. Any such action works throughout. Every other action fails in at least one situation the successor cannot rule out. If each situation allows action but none works throughout, [work out what the sender can tell the successor](https://fpf.tools/A.6.3:4.1). Check again after any change to the rights themselves. When later decisions depend on the first one, retain a first action only with a way to continue on what each participant can then tell. [What does a refusal still leave open?](https://fpf.tools/A.6.B:8.4.5.4)
 

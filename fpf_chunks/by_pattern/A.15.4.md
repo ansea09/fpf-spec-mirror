@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.4.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.15.4 — Work-Relevant Appearance-Based Reliance Repair"
-line_start: 35394
-line_end: 35858
+line_start: 35517
+line_end: 35903
 dependencies:
   - "A.10"
   - "A.13"
@@ -57,15 +57,15 @@ keywords:
 > **Status:** Stable
 > **Normativity:** Normative unless marked informative
 
-**At a glance.** Use `A.15.4` when a display, copied approval or generated explanation is about to justify work or reliance, but the prerequisite for that use is unclear. Ask three questions: **What am I about to do or rely on? Which fact, relation, decision, or result would warrant that use? Can I check that it holds for this case and time?** Keep the appearance at the lightest safe use until that prerequisite can be checked.
+**At a glance.** Use `A.15.4` when a display, copied approval or generated explanation is about to justify work or reliance, but the prerequisite for that use is unclear. Name the action or conclusion you want the display or text to support. For an action, look in the procedure or agreement for what entitles you to act. For a conclusion, identify what must have happened or be true for it to hold. Check what evidence each claim needs. Use §3.5 to locate the check. Trace the display to its source and compare what the source establishes with what you need for this case and time. Keep the appearance at the lightest safe use until that prerequisite can be checked.
 
 **Use this when.** Use this pattern only while appearance hides the direct object and test needed for one attempted use. If the direct question and the pattern that defines or tests it are already known, apply that pattern directly.
 
-**First output.** Start with one ordinary sentence:
+**First output.** Say what the reader wanted to establish, what the visible item can support now and what would let them go further.
 
-> This green tile points to `GateDecision-42`, but its link is stale. Use the tile only to find the current decision; do not deploy `Release-42` until that decision says `pass` for this release, target, scope, and window.
+> The link on this tile is stale, so use it to find the decision and withhold the gate-passage claim until you can establish a current pass for this release, target, scope and window (§3.1).
 
-That sentence is a complete first result for this one-prerequisite use: it identifies the attempted use, appearance, missing prerequisite, allowed use now and return condition. If the prerequisite is recovered immediately, omit the note and apply its direct rule.
+This settles what to do with the tile. The action itself may have other prerequisites or another sufficient basis. If you can recover the prerequisite immediately, omit the note and apply its direct rule.
 
 When a short worksheet is useful, unpack the same result without adding ontology:
 
@@ -102,7 +102,7 @@ These rows represent prerequisites defined by their subject patterns. When the a
 2. Name the attempted use and the subject that use concerns.
 3. What would suffice under the governing rule? Name a missing prerequisite and its test. It can stop a proposed route. If the rule offers alternatives, check them before concluding that none permits the use.
 4. Keep each independently required claim, instituted effect, relation occurrence, result, decision, assignment, evidence relation, currentness relation, or plan separately recoverable. Choose typed rows when their arrangement helps comparison or inspection.
-5. Establish one sufficient combination for the same action, participants, scope and time. Test its prerequisites together, each with its own reliance basis. Reuse applicable results and recheck changed, missing or expired premises.
+5. Establish one sufficient combination for the same action, participants, scope and time. Work back from that action to what must already hold when each participant acts. Test the prerequisites together, each on its own grounds. Check coverage over the times they must hold together (§9.1). If the source states a rule, establish both access to it and its applicability wherever the two matter separately (§3.2). Reuse applicable results and recheck changed, missing or expired premises.
 6. A relevant permission or norm conflict, gate decision, or work-entry-readiness result remains a separate prerequisite. An unresolved conflict blocks only the affected use and does not make an independently obtaining grant cease.
 
 **Not this pattern when.** Stay in A.15 when the question is only separation among the acting System, local system-role kind, classification judgment, direct `U.SystemRoleAssignment` species, `U.Method`, `U.MethodDescription`, `U.WorkPlan`, and `U.Work`. Stay in `A.15.2` for WorkPlan construction, `A.15.3` for declaration-local planned-filling content, and `A.15.5` for full-kit condition or work-entry readiness. Stay in `A.16.1` and `C.2.4` for pre-articulation cue preservation, `C.16.Q` for ambiguity about what ‘dynamic quality’ means, `A.6.A` for an action invitation, and E.17 for publication-face exposure. When the direct evidence, gate, constraint, boundary, permission, authority, Work, or other claim is already known, use the pattern and test selected by the §3 lookup instead of A.15.4.
@@ -154,7 +154,7 @@ Treat an irreversible use or one with external impact as high-impact. For severa
 
 The reliance appearance may be a tile, credential view, approval-looking memo, generated explanation, copied review, provenance mark, API wording, functional-description publication, or composed source-relation chain. The A.15.4 check asks whether every direct object required by the attempted use resolves and meets the posture and currentness predicates defined for that object, not merely whether a project-side reference is named or the reliance appearance is impressive, fluent, easy to inspect, or visually salient.
 
-**Choose the worksheet detail by use.** The questions below help recover the distinctions required by the attempted use and each prerequisite's own rule. Such a rule may require assignment identity, assignment state, credential status, assurance, currentness, revocation, or cross-context detail. Keep that detail available in whichever expression serves the use. The fields can help an ordinary note or a separately identified C.2.1 account.
+**Choose the worksheet detail by use.** The questions below help recover the distinctions required by the attempted use and each prerequisite's own rule. Such a rule may require assignment identity, assignment state, credential status, assurance, currentness, revocation, or cross-context detail. Keep that detail available in whichever expression serves the use. Read the rows you need from both ends. For a status dispute, find which entry the display actually reads. Use the rule for the proposed action to locate the entry that governs it. A check for revocation can leave suspension open (§3.1). The fields can help an ordinary note or a separately identified C.2.1 account.
 
 | Field | Working question |
 | --- | --- |
@@ -225,7 +225,7 @@ Keep the reason for an unresolved repair claim precise under A.6.RCD: use `missi
 
 **Where can we prevent the same loss next time?** Follow the decision and its grounds through each selection, copy and presentation to the agent that must act. Try two source states calling for different actions, explanations or remedies. With everything else the recipient can learn in time, where can they first lose the distinction? Restore access there or arrange a timely answer from someone who can still tell. Would a repeat query reach the changed source? Establish separately who may disclose the grounds, correct the source and change the decision.
 
-**Can the affected party obtain a correction in time?** When apparent authority could affect an assignment, status, access, responsibility, release, compliance claim or safety, establish the route for challenging the claim before relying on it. What is disputed? Which use could cause harm? Who can request a review, where, and on what grounds? What evidence or argument can the reviewer consider? What change of fact, authority or interpretation would warrant a different decision or reopen a settled one?
+**Can the affected party obtain a correction in time?** When apparent authority could affect an assignment, status, access, responsibility, release, compliance claim or safety, establish the route for challenging the claim before relying on it. Follow the disputed claim to the action that could cause harm. Use the review procedure to identify who can challenge it and where. Check which reasons for the decision are available. If necessary, ask which facts, interpretation or authority it rested on. Compare the answers you have with the grounds on which the reviewer can change or reopen it. Check whether a challenge can proceed without the missing reasons. Use those grounds to select evidence or an argument the reviewer can consider.
 
 For each consequence still preventable, work back from the last opportunity to prevent it. Allow time for the remedy, notification, reconsideration and submission of evidence. Under the access conditions of each source, who can keep the grounds available until they can be considered? If access ends earlier, arrange an earlier review or secure a permitted account that the reviewer can use. If neither works, identify what will be lost. If timely review is in doubt, who can suspend the disputed step or provide interim relief? Check how the answer will reach the affected party and anyone still relying on the earlier decision [even after access changes](https://fpf.tools/A.15.4:3.1).
 
@@ -343,101 +343,23 @@ The register custodian may retain a signed account for the reviewer showing the 
 
 ### A.15.4:3.2 - Archetypal Grounding - High-Impact Reliance-Repair Slice
 
-In this constructed case, a lab manager sees `CRISPR-guide-G42 ready` and a copied approval. The intended use is to determine the next permitted preparation or intervention step. The local policy separately requires the following prerequisites; this is not a universal kit for all appearance-repair cases.
+Return to the release in §3.1 while the pass is current. The recovered decision settles one issue. Suppose the local rule also requires a current grant to the assigned performer and a current `ready` finding on the plan item before the team can seek a commitment to deploy. Deployment requires that commitment as well. Which step can the team take?
+
+For the gate alone, one row in the optional worksheet (§3.3) reads:
 
 ```text
-A.15.4 structured local note:
-  RelianceAppearanceRef: B17-G42-GreenTile plus B17-CopiedApprovalMessage
-  RelianceAppearanceKind: dashboard display plus copied wording
-  WorkOrRelianceUseKind: intended work
-  WorkOrRelianceUseRef: B17-GeneEditIntervention
-  RequiredPositionEntries:
-    - EntryId: B17-PROTOCOL
-      SubjectPatternLocator: E.24.PUB
-      DirectObjectKind: EpistemePublicationRelation
-      ProjectSideObjectRef: B17-ProtocolPublication-e5
-      RequiredPostureOrCurrentness: obtains; protocol edition e5 is currently available to the B-17 lab audience for this intervention use
-      DependencyOnAttemptedUse: supplies availability of edition e5; selecting that edition for the intended Work also requires the intervention's protocol-applicability rule and case facts
-    - EntryId: B17-GRANT-ACT
-      SubjectPatternLocator: A.2.9
-      DirectObjectKind: U.SpeechAct occurrence
-      ProjectSideObjectRef: B17-GrantSpeechAct
-      RequiredPostureOrCurrentness: actual performer identified; performer's A.13 core basis independently recovered; speech-act Work independently admitted through A.15.1; the grantor assignment required by A.2.8.PER:4.7 is recoverable and F.6 establishes that the act was performed under it, with its holder matching the performer; recognized by the current grant policy
-      DependencyOnAttemptedUse: grounds B17-InterventionGrant; the act itself is not permission
-    - EntryId: B17-GRANT
-      SubjectPatternLocator: A.2.8.PER
-      DirectObjectKind: GrantedPermissionRelation@Context occurrence
-      ProjectSideObjectRef: B17-InterventionGrant
-      RequiredPostureOrCurrentness: obtains and is current for the exact beneficiary, intervention action, sample batch, scope, and window, with no valid revocation or supersession ending the grant
-      DependencyOnAttemptedUse: the intervention requires this strong grant
-    - EntryId: B17-CONFLICT
-      SubjectPatternLocator: A.2.8.PER
-      DirectObjectKind: PermissionNormConflictFinding@Context
-      ProjectSideObjectRef: B17-InterventionPermissionNormConflictFinding
-      RequiredPostureOrCurrentness: current disposition=settledByApplicableRule; B17-ConflictPrecedenceRule-e2 matches this beneficiary, intervention action, sample batch, scope, and window and selects the grant for this attempted intervention
-      DependencyOnAttemptedUse: an unresolved or norm-selecting disposition blocks AllowedUseNow for this intervention; the finding neither revokes nor ends B17-InterventionGrant
-    - EntryId: B17-CONFLICT-EVIDENCE
-      SubjectPatternLocator: A.10
-      DirectObjectKind: C.2.1 episteme carrying an A.10 evidence-provenance account
-      ProjectSideObjectRef: B17-ConflictFindingEvidence
-      RequiredPostureOrCurrentness: supports only the current B17-InterventionPermissionNormConflictFinding disposition and the applicability of B17-ConflictPrecedenceRule-e2 to this exact attempted use
-      DependencyOnAttemptedUse: supplies the evidence/currentness path for B17-CONFLICT without becoming the finding, rule, or grant
-    - EntryId: B17-GATE
-      SubjectPatternLocator: A.21
-      DirectObjectKind: GateDecisionResult
-      ProjectSideObjectRef: B17-InterventionGateDecision-e2
-      RequiredPostureOrCurrentness: current GateDecisionResult with decisionValue=pass under the applicable GateProfile application, with its DecisionLog recoverable
-      DependencyOnAttemptedUse: the current lab policy separately requires gate passage; this decision does not create the grant
-    - EntryId: B17-WORK-ENTRY
-      SubjectPatternLocator: A.15.5
-      DirectObjectKind: C.2.1 result episteme carrying an A.15.5 readiness claim
-      ProjectSideObjectRef: B17-WorkEntryReadiness-e3
-      RequiredPostureOrCurrentness: current A.15.5 readiness claim for the exact plan item and intended B17-GeneEditIntervention in B17-GeneEditWorkPlan-e4, performer, kit, context, and entry window; ReadinessResultValue=ready, seeking a separately governed commitment is its stated next move, and no StopCondition is triggered
-      DependencyOnAttemptedUse: the current lab policy separately requires work-entry readiness; readiness does not create the grant or gate decision
-    - EntryId: B17-ASSIGNMENT
-      SubjectPatternLocator: A.2.1
-      DirectObjectKind: B17EditorSystemRoleAssignment, a direct species of U.SystemRoleAssignment
-      ProjectSideObjectRef: B17-EditorAssignment
-      RequiredPostureOrCurrentness: obtains, names the intended performer as holder, and covers the proposed Work window
-      DependencyOnAttemptedUse: supplies the holder-and-kind condition consumed by the grant beneficiary branch; any later precise Work attribution requires its own F.6 check after Work admission
-    - EntryId: B17-PROTOCOL-EVIDENCE
-      SubjectPatternLocator: A.10
-      DirectObjectKind: C.2.1 episteme carrying an A.10 evidence-provenance account
-      ProjectSideObjectRef: B17-ProtocolPublicationEvidence
-      RequiredPostureOrCurrentness: supports only the claim that B17-ProtocolPublication-e5 obtains and exposes protocol edition e5 for this lab audience and intervention use throughout the decision window
-      DependencyOnAttemptedUse: supplies the publication/currentness evidence required for B17-PROTOCOL without standing in for that publication relation
-    - EntryId: B17-GRANT-EVIDENCE
-      SubjectPatternLocator: A.10
-      DirectObjectKind: C.2.1 episteme carrying an A.10 evidence-provenance account
-      ProjectSideObjectRef: B17-InterventionGrantEvidence
-      RequiredPostureOrCurrentness: supports only the claim that B17-InterventionGrant obtains and is current for this beneficiary, action, batch, scope, and window, including the instituting act, policy, revocation, and supersession sources used by that claim
-      DependencyOnAttemptedUse: supplies the evidence/currentness path required for B17-GRANT without creating or replacing the grant
-    - EntryId: B17-GATE-EVIDENCE
-      SubjectPatternLocator: A.10
-      DirectObjectKind: C.2.1 episteme carrying an A.10 evidence-provenance account
-      ProjectSideObjectRef: B17-InterventionGateEvidence
-      RequiredPostureOrCurrentness: supports only the claim that B17-InterventionGateDecision-e2 is the current GateDecisionResult with decisionValue=pass for this attempted use under its GateProfile application, with its DecisionLog recoverable
-      DependencyOnAttemptedUse: supplies the evidence/currentness path required for B17-GATE without becoming gate passage
-    - EntryId: B17-ASSIGNMENT-EVIDENCE
-      SubjectPatternLocator: A.10
-      DirectObjectKind: C.2.1 episteme carrying an A.10 evidence-provenance account
-      ProjectSideObjectRef: B17-EditorAssignmentEvidence
-      RequiredPostureOrCurrentness: supports only the claim that B17-EditorAssignment obtains, has the intended performer as holder, and covers the proposed Work window
-      DependencyOnAttemptedUse: supplies the evidence/currentness path required for B17-ASSIGNMENT without creating or extending the assignment
-    - EntryId: B17-PLAN
-      SubjectPatternLocator: A.15.2
-      DirectObjectKind: U.WorkPlan
-      ProjectSideObjectRef: B17-GeneEditWorkPlan-e4
-      RequiredPostureOrCurrentness: current plan for the intended performer, intervention, sample batch, method, resources, and window; not actual Work or permission
-      DependencyOnAttemptedUse: coordinates intended Work; after the other entry prerequisites pass, seek the separately governed commitment required by this case before starting
-  AllowedUseNow: source-finding and prerequisite refresh only; do not intervene while any entry is absent or fails its required posture or currentness
-  AppearanceOverreadBlocked: tile color and copied message do not authorize biological work or prove safety
-  RecoveryOrStopCondition: revisit each missing or failed prerequisite and its affected dependencies; retain unchanged applicable results. The conflict must have a current grant-selecting disposition, the gate must pass, and readiness must be ready for this use. Before the stated commitment-seeking next move, the selected protocol must also be applicable under the rule for this intervention. Intervention remains blocked until the separately required commitment and all other entry conditions obtain.
+SubjectPatternLocator: A.21
+DirectObjectKind: GateDecisionResult
+ProjectSideObjectRef: GateDecision-May08-prod
+RequiredPostureOrCurrentness: current pass for the release, environment, profile and window in §3.1
+DependencyOnAttemptedUse: required before seeking the commitment
 ```
 
-The note identifies the publication prerequisite; the protocol-selection rule and its case facts remain to be recovered. Keep that applicability question separate and add its prerequisite to the account when recovered. The present result remains source finding. Once all prerequisites for the next move are satisfied, follow the readiness result's stated commitment-seeking action; the commitment has its own rule and instituting basis.
+Recover the other prerequisites separately. Under the applicable rule, match the intended performer in the plan (A.15.2) to the assignment holder (A.2.1) and the beneficiary of the grant. Check the instituting act and any required assignment attribution (A.2.9, A.2.8.PER §4.7, F.6). Check for revocation and resolve any applicable conflict under §3.5. Keep the grounds for the conflict finding distinct from those for the grant. Check that the readiness result covers the same plan item and entry window, identifies seeking the commitment as the next move and still applies under its stop and recheck conditions (A.15.5). For each claim, retain the evidence and currentness grounds it requires (A.10).
 
-**Named-but-revoked grant near-miss.** Suppose `B17-InterventionGrant` and its complete-looking record are present, but policy-valid `B17-GrantRevocation` took effect before the intervention window. The `B17-GRANT` entry then fails `RequiredPostureOrCurrentness` because the grant no longer obtains. A current protocol, plan, `GateDecisionResult` with `decisionValue=pass`, readiness result, and green tile do not repair that failure: `AllowedUseNow` remains source-finding and prerequisite repair, and the intervention stays blocked.
+If the team needs a particular release procedure, find the rule that selects the applicable edition and check its conditions. Publication (E.24.PUB) can establish availability to the specified audience for the stated use. Check whether the team can obtain the edition in time. Availability alone leaves applicability open. If a valid revocation ended the grant before the required window, that route fails even with a current pass and a favourable readiness result. A conflict can block reliance while the grant still holds. In either case check any alternatives the rule allows (§3.3).
+
+With only the pass established, use it for the gate question and recover the other grounds. Once all the grounds for seeking the commitment hold together, the team can seek it. Establish the commitment separately (A.2.8) and recheck affected prerequisites before deployment. The later block in §3.1 reopens the gate question.
 
 ### A.15.4:4.1 - Bias-Annotation
 
@@ -497,7 +419,7 @@ Once the required §3 relation or result is recovered, apply its own predicate a
 
 #### A.15.4:9.1 - C.29 mathematical-lens use relation
 
-> Use C.29 when choosing or transferring a mathematical representation could answer the reliance question or expose a limit on the proposed inference. Select the mathematical object and its correspondence to the situation, identify preserved and omitted distinctions and assumptions, and derive the consequence for the prerequisite test. State what would defeat that use. An adequate local calculation needs no additional lens account. For a Method, MethodDescription, plan or performed Work claim, use A.3.1, A.3.2, A.15.2 or A.15.1 respectively; A.15 explains their alignment.
+> Use C.29 when choosing or transferring a mathematical representation could answer the reliance question or expose a limit on the proposed inference. Start with the condition the decision requires. If two approvals must hold together, take the times when each is in force. Keep only the times common to both and check that they include every instant when both are required. For two intervals, start with the later start and the earlier end. If the start is later than the end there is no overlap. Count a boundary instant only if both intervals include it. Check how the displayed dates relate to those intervals. Issue dates alone can leave overlap unknown. For another condition, choose a representation that lets you test it, explain what each quantity or relation stands for and check the assumptions and omissions against the proposed inference. State what would defeat that use. An adequate local calculation needs no additional lens account. For a Method, MethodDescription, plan or performed Work claim, use A.3.1, A.3.2, A.15.2 or A.15.1 respectively; A.15 explains their alignment.
 
 #### A.15.4:9.2 - P2W Result-Related Source Boundary
 

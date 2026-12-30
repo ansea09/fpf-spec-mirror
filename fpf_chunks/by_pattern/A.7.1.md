@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.7.1.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.7.1 — Consequence-Guided Ontological Problem Solving"
-line_start: 30371
-line_end: 30554
+line_start: 30506
+line_end: 30689
 dependencies:
   - "A.11"
   - "A.7"
@@ -40,7 +40,7 @@ keywords:
 
 Use this pattern when a clear or apparently clear engineering claim produces the wrong action, identity, dependence, obtaining, responsibility, or projection consequence, and a typed or constructive distinction may repair it. One grounded counterexample or one subject-pattern invariant can trigger the work; you do not need two alternative ontologies before starting.
 
-Name the engineering result and the disputed claim. If you have only a failure or a violated rule, compare what the claim would allow with what the engineering requirement allows (§4.2). Start where resolving a difference could change that result. Follow the remaining differences that matter until you can support the required conclusion or action, or identify what blocks it.
+Start with the result the engineer sought or the difficulty they noticed. Include any claim already in dispute. If you have only a failure, follow the work to what someone could no longer do or establish. If a rule was broken, find what it prescribed or ruled out in this case. At the step in question, look for a claim that could justify what happened or block an alternative. Would it allow a faulty result or exclude a permissible way of doing the job? Compare what it allows with what would let the work proceed and with any applicable rule (§§4.2, 4.4). If someone acted, trace what the person or controller took as sufficient. If you can reconstruct only a possible reason, test that explanation without attributing it to the decision maker. Start where resolving a difference could change that result. Follow the remaining differences that matter until you can support the required conclusion or action, or identify what blocks it.
 
 **Not this pattern when.** If the blocker is missing observation or evidence, reopen the domain or evidence question and its predicate. If wording alone hides the distinction, use `F.19`, with `C.2.P` or `E.10` for a remaining semantic question. Use `A.7.2` when FPF methods have incompatible consequences for the same claim or decision. For a design question, identify the proposed clauses and an admissible case in which their prescribed conclusions conflict. For a disagreement between actual applications, identify what each application concluded and relied on. A proposed new framework pattern or U-kind follows the applicable `E.24` or `E.24.UK` admission, with `A.8` and `A.11`; a local clarification or saved result alone requires neither proposal.
 
@@ -107,7 +107,7 @@ The four loci are a named diagnostic set; they are not a mandatory sequence.
 
 #### A.7.1:4.4 - Perform only consequence-changing ontology work
 
-1. Start with a difference that could affect the result. To find one, trace the disputed inference back to the facts or relations it uses. Which cases does that step treat alike where the requirement distinguishes them? Where does it rule out a permitted case? Try adding the missing condition or removing the unwarranted restriction. Check the result against the failure and the cases the rule must still admit. If the grounds are missing, ask whoever applies the rule what would warrant that step. Which of the four inquiries can resolve the difference?
+1. Start with a difference that could affect the result. To find one, trace the disputed inference back to the facts or relations it uses. Which cases does that step treat alike even though the work or the applicable rule calls for different answers? Where does it rule out a permitted case? Trace the difference to what someone could observe or do in those cases, or to a clause that distinguishes them. Try making that distinction explicit or removing an unwarranted restriction. Check the result against the failure and the cases that must remain possible. Where the grounds are missing, ask the practitioner what would warrant the step and check against the work or the applicable rule. Which of the four inquiries can resolve the difference?
 2. Perform the required domain inquiry, wording repair, typing, evidence assessment or construction analysis.
 3. Cite `A.7.CP` claim IDs when their contents are load-bearing. Use `ClaimUsedAsReasoningBasisRelation@Context` when the receiving use needs to recover the Work, receiving result, posture, scope, or interval of that reliance. Do not traverse the compact by default.
 4. Preserve direct evidence, currentness, source-use, kind-admission, and subject-construction patterns.
@@ -150,7 +150,7 @@ Use `A7CP-01` and `A7CP-10` only when their claims are load-bearing in this reas
 
 **Missing telemetry non-use.** A team cannot determine pump state because telemetry was never collected. State kinds, evidence relations, and candidate actions are already clear. The result is `returnToDirectOwner` for measurement and evidence work with the blocked state claim; no premise-use occurrence or ontology artifact is created.
 
-**Construction-changing case.** A maintenance account uses “part” both for an item belonging to inventory collection R and for a component installed in pump P. Suppose R's membership rule includes exactly items with an active inventory entry. Closing that entry ends belonging to R; it does not by itself remove the installed component. Physical removal changes ComponentOf only under the direct A.14/subject predicate and case facts. If one item participates in both relations, test each separately. Use C.13 when the decision also needs the resulting construction account. Repair the maintenance claim to name the change and preserve any unaffected relation.
+**Which relation changed?** A maintenance account uses “part” both for an item belonging to inventory collection R and for a component installed in pump P. Suppose R's membership rule includes exactly items with an active inventory entry. Closing that entry ends belonging to R; it does not by itself remove the installed component. Physical removal changes ComponentOf only under the direct A.14/subject predicate and case facts. If one item participates in both relations, test each separately. Use C.13 when the decision also needs the resulting construction account. Repair the maintenance claim to name the change and preserve any unaffected relation.
 
 ### A.7.1:6 - Bias-Annotation
 
@@ -179,7 +179,7 @@ Ontology-display bias favors elaborate category systems even when existing predi
 | Begin from a glossary or full ontology checklist. | Begin from the affected result and defeated claim; follow the distinctions that can change the claim or decision until §4.5 holds or the missing grounds are clear. |
 | Treat missing evidence as a missing kind. | Return to measurement/evidence with the blocked claim. |
 | Run constructive analysis for every typed relation. | Stop when direct kinds, positions, direction, time, and identity already settle the required finding or action and its grounds (§4.5). |
-| Treat a graph, predicate, or formal class as the world construction. | Recover CT2R loss and the direct subject construction before reverse inference. |
+| Treat a graph, predicate, or formal class as the world construction. | Check how the author chose what to show and how the entry was made. Which differences in the subject disappear in the representation (CT2R)? Keep the entry fixed and vary the underlying facts. If the conclusion changes, recover the missing facts before inferring back (§4.4). For example, check how the parts are actually joined against what the drawing shows. |
 | Let a description episteme, local kind or assignment act. | Name the capable System when it is unclear. For a deliberately asserted dated ontology-analysis Work, apply the §0 basis; keep local-kind classification, assignment and any F.6 attribution distinct. Ordinary reader action needs no invented Work identity. |
 | Copy the twelve compact claims into the method. | Cite `A7CP-*` IDs only when load-bearing; keep `A.7.CP` as the authoritative source. |
 

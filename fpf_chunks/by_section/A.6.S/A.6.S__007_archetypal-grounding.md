@@ -6,12 +6,12 @@ section_id: "A.6.S:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.S/A.6.S__007_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.S — TargetSignature and optional ConstructorSignature - demand-driven signature engineering"
   - "A.6.S:5 — Archetypal Grounding"
-line_start: 29520
-line_end: 29580
+line_start: 29657
+line_end: 29715
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -55,8 +55,6 @@ keywords:
 * an E.17 publication operation for the repeated Plain, Tech, and interoperability publications, with a reusable view-producing operation only when needed and any A.6.3 construction identified separately.
 
 `PaymentSignatureEngineeringPipeline`, if admitted as a System, may apply the described operations. Any claimed dated authoring or publication Work requires its complete A.13 performer core and independent A.15.1 admission as in §4.0. The ConstructorSignature does not act. Add the separate F.6 Work-assignment relation only for precise attribution through that same obtaining assignment; state an application binding, carrier, evidence relation, or additional classification or assignment only when its own claim is current.
-
-To test `Charges are recorded in Ledger L for the external API`, identify the charges in scope independently of L. Match them to entries under the recording rule and check coverage, including unresolved matches. Establish any duty to record separately. A.6.6 can preserve the history of this assertion when later comparison requires it.
 
 **Can the caller still choose the charge?** Suppose two charges qualify. The caller may pick either for a refund and the service must refund the one chosen. A revision makes the service always refund the first and report exactly what it did. The report is accurate even when the caller chose the second. To [preserve the choice](https://fpf.tools/A.6.S:4.1), carry the selected charge through to the posting and [check the effect for each admitted request](https://fpf.tools/A.6:4.7). A display of the selection before posting cannot establish which charge was refunded.
 

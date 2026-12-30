@@ -6,12 +6,12 @@ section_id: "B.5.FM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.FM/B.5.FM__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.FM — Construct a Model for the Question"
   - "B.5.FM:4 — Solution"
-line_start: 54957
-line_end: 55042
+line_start: 55017
+line_end: 55114
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -26,11 +26,11 @@ keywords:
 
 ### B.5.FM:4 - Solution
 
-Construct a model by selecting distinctions, proposing their relations and making those relations usable in an inference. Work can move back and forth between these contributions. Keep the question and the consequence connected as the model changes.
+Construct a model by selecting distinctions, proposing relations among the things distinguished and finding out how to use those relations to draw a conclusion. Work can move back and forth between these activities. A working model may be another physical system. Start with §4.3 if you already have something to use as a model and need to find out what you could learn with it.
 
 #### B.5.FM:4.1 - Recover the contrast the answer must resolve
 
-State what alternatives the answer should distinguish: whether an intervention can reach a target, which arrangement could explain an observation, how many constructions meet a rule, or what condition prevents a result.
+Start with the difference an answer could make. Follow a proposal to what it might change or an observation back to what might have produced it. Try following a different route or omitting a step whose contribution is in doubt. Use the contrast to specify what to find out. An inquiry might concern the reach of an intervention, the explanation of an observation, the number of constructions meeting a rule or the obstacle to a result.
 
 Start from the rule, observations or arrangement that bear on the question. Inspect a small instance when it can expose a consequential difference. Describe the supplied facts and the account you propose. If the construction reveals a better question, ask what its answer would contribute to the investigation already in hand.
 
@@ -54,7 +54,7 @@ If the configurations are given implicitly, even writing that table may be prohi
 
 ##### B.5.FM:4.2.1 - Let a conceptual scheme expose a useful question
 
-Start from what the account is meant to enable, even when the question is provisional: prepare a workshop, interpret an effect or improve a construction. Pick one result you want to obtain or explain. What familiar relation could account for it or rule it out? Start with a small conceptual scheme that supplies such a relation, the concepts it connects and an inference it permits. For example, connecting a learner's attempt, what an instructor can observe and the feedback required can expose a question that a seating plan leaves unanswered.
+Start from the purpose, even when the question is provisional. You might be preparing a workshop, interpreting an effect or improving a construction. Trace one change forward from what the account describes, or work back from the result to what the preceding action must supply. Look among familiar explanations for one linking this kind of input to that effect. For a fixed arrangement, compare what it provides with what the intended use requires. Start with a small conceptual scheme that gives you such a relation, the concepts it connects and an inference it permits. Connecting a learner’s attempt, what an instructor can observe and the feedback required can expose a question that a seating plan leaves unanswered.
 
 State the possible contribution before expanding the account. Recover the selected relation's participants, conditions and a consequence; B.5.TU helps if that theoretical contribution is unfamiliar. Use B.5.4 to construct its tentative correspondence to the case. Keep what the source account says distinguishable from what the scheme suggests adding. A sketch or ordinary question can carry the correspondence.
 
@@ -63,32 +63,44 @@ When a relation appears absent, distinguish the following outcomes:
 | What is available | Useful continuation |
 | --- | --- |
 | The account supplies the relation and answer. | Use them. |
-| The relation applies, but a participant or condition is unknown. | Ask whether resolving it could change the work. |
-| The relation does not apply under the scheme's conditions. | Drop that question or try an applicable scheme. |
+| The relation applies, but a participant or condition is unknown. | Try the remaining possibilities in the relation. If they would support different actions or explanations, follow the disputed interaction back to an observation or rule that could settle it. |
+| The relation does not apply under the scheme's conditions. | Set aside the question this scheme suggested. If the original task still needs an answer, look for a relation that holds in the situation at hand. |
 | The expression cannot represent the needed distinction. | Change the expression or scheme; A.6.3.RT helps when that change needs work. |
 | The scheme conflicts with a consequential part of the case. | Reconsider the correspondence or assumption before using its consequence. |
 
 An empty position in a diagram establishes none of these outcomes by itself. If adapting a scheme changes a relation's meaning, state that change and reconsider the conclusions that depend on it.
 
-Compare plausible answers when that cheaply reveals what is at stake. A difference that changes the continuation gives a reason to inquire. Use the decision criterion the work requires. For a guarantee, a rule or a bound may establish that one action works in every admissible situation. When the recipient can observe a condition before acting, assess the resulting choices together. For a decision based on risk or expected outcome, apply the agreed measure. If the choice is still open, formulate what would help in the participant's working language: a condition, construction, distinction or bound. The benefit can concern a later inquiry or a new method. C.11.DUA governs whether obtaining the answer is worth its burden.
+Compare plausible answers when that can reveal what is at stake. A difference that affects later work gives a reason to inquire. For a guarantee, a rule or a bound may show that one action works in every admissible situation. If the recipient can choose as they learn more, group cases by what they can distinguish at each choice. Try one action per group and check that they can still finish in every case. Repeat at the next choice after each possible reply or silence ([C.43 §4.2](https://fpf.tools/C.43:4.2)). For a decision based on risk or expected outcome, apply the agreed measure. State what would help settle an open choice in the participant’s terms. A construction or a bound may help in a later inquiry or suggest a new method. C.11.DUA governs whether obtaining the answer is worth its burden.
 
 Use the answer or continue constructing the model it needs. A specialist or AI may supply the relation, the correspondence or just the calculation.
 
 #### B.5.FM:4.3 - Build relations that can produce a consequence
 
-Use subject knowledge to propose how the selected participants interact or which operations are permitted. Explain how each proposed relation answers part of the question. A physical interaction law, a mathematical formation rule and an execution rule supply different kinds of premise.
+**What can we learn about one thing by working with another?** Start with what you need to account for. Trace how it comes about. Try varying one participant’s state or applying one permitted operation. If several states have to change together, use the subject rules to find possible combinations and compare those. Follow what passes between the participants, what limits a change and what you could observe. Use these findings to propose a relation. A physical law, a mathematical formation rule and a rule for executing a program can each supply grounds for a different step.
+
+Look for something you can work with that lets you investigate that relation. You might prepare a physical analogue, construct a table of possible moves, or use one description to find out what another says.
+
+**Finding a use for something you already have.** From its construction, instructions or a demonstration, find an operation, an input you could supply and a change or distinction you could observe. [Work out what to expect](https://fpf.tools/C.39.INV:4.2) or compare what you observe with and without the operation in a permitted trial. Look in reports of other work for steps where people have to estimate that effect, design for it or do without it ([C.40.NU §4.2](https://fpf.tools/C.40.NU:4.2)). Propose what you could learn about their subject and try the comparison below.
+
+**Make the connection in the direction you need.** Work back from the conclusion about the subject to what you would have to observe, calculate or prove on the model. Work forward from what you can actually prepare and do on it. Explain how to read the result as a claim about the subject. Then establish what would make that claim true, and with what accuracy. Agreeing on the reading lets you state even a prediction that will turn out wrong.
+
+To find a limit, try changing the subject in a way the model cannot show. Try a move the model permits and find out what it would take to perform it on the subject. An impossible move can invalidate a design while leaving a useful bound (§4.4). An observation can change the very state you want to recover. If you need the earlier state, compare two possible starts needing different answers. Include what you could learn during the intervention, from other traces and from later checks. If the proposed procedure could leave the same evidence in both cases, it cannot guarantee that distinction. Try changing the check or capturing the difference sooner while still giving any help due in time (C.28.IE §4.1 and [§4.2](https://fpf.tools/C.28.IE:4.2)). For an existing report, trace how and when the observation was made and what the report retained. Check which states it could describe ([C.26.1 §4.4](https://fpf.tools/C.26.1:4.4)).
 
 When the question is causal and the proposed mechanisms need to be expressed as comparable models, use C.28.CM to construct and challenge those models. Keep the outcome and time horizon comparable across the accounts, together with any intervention being considered. Make the variables, mechanisms, assumptions and material alternative influences explicit. Return each model with its useful consequence or the premise needed to derive one; continue with inference and criticism in :4.4–4.5.
 
-Who supplied the model? Follow a consequential relation back through the calculation. Which participants did you select, which did the tool already group together, and whose rule linked them? Recover where the rule was chosen, built into the tool and actually used. Who can now change it? When adapting another model by analogy, check the correspondence again after changing the relation.
+**Which choices are already built in?** Trace a relation you rely on through the calculation or experiment to the assumptions and rules used. Distinguish what you chose from what a supplied model or tool already groups together. For attribution, establish who selected the rule, who put it into effect and who used it. For a proposed revision, find out who can change it. When adapting a model by analogy, check the correspondence again after changing the relation.
 
-Follow one proposed change through all the relations that use what it changes. Where several effects depend on the same event, use the same occurrence, amount and timing throughout. Where a response affects its own cause, derive the changes in order or solve the simultaneous conditions together. Ask what the intervention can change along this path and what would stay fixed even at its most favourable setting.
+Follow a proposed change wherever its effects are used. If several effects depend on the same event, use a single history of that event. Check its amount and timing against all those effects. For repeated names or quantities, [work out each contribution separately](https://fpf.tools/C.39.SMS:4.2) before treating them as identical. Where a response affects its own cause, follow the changes in order or solve the simultaneous conditions together. To find what might still prevent success, try a favourable setting and look for a limit on what any permitted setting could change (§4.4).
 
-Use an expression that lets you carry out the next inference: an annotated sketch, a table of permitted operations, equations or a computational construction. When a physical surrogate is used as the model, establish which results of observing or testing its material behavior can inform the original situation. C.29 helps construct and use a mathematical representation, including when no mathematical object has been selected. A.6.3.RT helps when the expression prevents the operation.
+**Using one system as a model of another.** Trace the interactions responsible for the response of interest. Find a way to produce the corresponding effect and measure it in the apparatus available. Identify what could affect the comparison in each system. Find settings on the apparatus that reproduce the relevant relations together. When two comparisons use the same setting, identify the settings that satisfy one requirement and check which of them also satisfy the other (§5, ‘Can we match the relations together?’). Use [PHY.1](https://fpf.tools/PHY.1:4) to work out which ratios, initial conditions and boundary conditions matter for the effect you want to compare. Check whether you can match them together on the relevant scales. [PHY.2](https://fpf.tools/PHY.2:4) helps when the available system works by a different mechanism. If full agreement is out of reach, bound the effect of the mismatch on the answer or limit the conclusion to what the experiment establishes.
+
+**Using one account to reason about another.** When someone derived a second account from the first, trace the entries, omissions and rules that produced it. Try changing what the first says while leaving the second unchanged. For an exact answer from the second alone, check that at least one original fits. Show why every original that fits gives the same answer and how to obtain it ([B.5.MR §4.2.2](https://fpf.tools/B.5.MR:4.2.2)). To use the answer to predict what will actually happen, establish the connection to the work as well ([C.2.1 §4.0.3](https://fpf.tools/C.2.1:4.0.3)). When neither account was made from the other, look for premises and operations that connect them, for instance a common method of observation. State what remains undecided when the evidence cannot settle the question.
+
+Use an expression that helps with the next inference. [C.29](https://fpf.tools/C.29:4.1) helps construct a mathematical representation, including when you have yet to choose the mathematical object. Use A.6.3.RT where the expression prevents the operation. [C.2.3 §4.3](https://fpf.tools/C.2.3:4.3) helps distinguish making the expression more precise from revising the model.
 
 #### B.5.FM:4.4 - Obtain the smallest useful consequence
 
-**Can any change of this kind suffice?** One case can settle that case, demonstrate feasibility or refute a universal claim. To rule out every change in a class, give an argument that covers every allowed variation. Keep the conditions that every proposal must respect. Give the proposed intervention every advantage by relaxing the other restrictions. Every attainable outcome is still admitted. If even this enlarged range misses the target, trace which retained relation enforces the limit. A different proposal would have to change at least one premise of that bound. If the range reaches the target, restore the restrictions before promising a way to achieve it.
+**Can any change of this kind suffice?** One case can settle that case, demonstrate feasibility or refute a universal claim. To rule out every change in a class, give an argument that covers every allowed variation. Identify what defines the class of proposals and the target for this use. For a bound, keep the relations that could limit the effect and allow more freedom elsewhere, even if the most favourable case could only be imagined. Check that every outcome attainable by an allowed proposal remains in the enlarged range. If even this enlarged range misses the target, trace which retained relation enforces the limit. A different proposal would have to change at least one premise of that bound. If the range reaches the target, restore the restrictions before promising a way to achieve it.
 
 **How many constructions are possible?** Suppose each reachable group offers finitely many distinct operations, each with a single destination group. For a fixed start, put one empty sequence in its group (§4.2) and zero in the others. For each new length send the previous count in each group along every permitted operation to its destination and add the incoming counts there. Each sequence contributes once because deleting its last operation recovers a unique predecessor and that operation has a single destination. To count completed sequences include just those allowed to stop at the requested length. If different sequences give the same product, establish which ones coincide before counting products. Even all the totals can conceal which operations to offer (§5.3).
 
@@ -100,7 +112,7 @@ Return the consequence to the question. A limiting value can rule out an interve
 
 Challenge the model at a consequential choice: an omitted interaction, a grouping of cases, a fixed quantity, an operation rule or a correspondence. Use an available observation, a contrasting case or an inexpensive trial when it can distinguish the remaining alternatives.
 
-An operation performed on a model establishes a model consequence. Reliance on a physical prediction also depends on the physical correspondence and conditions. Obtain the assurance needed for that receiving use; a sufficient conditional answer can remain useful while a premise is unresolved.
+A computation can establish a consequence of a model. A test can establish how the test piece behaved. To predict what will happen in the intended use, check which interactions and operating conditions the calculation or test represents and which could differ. Obtain the support that use calls for. For a guarantee, cover the whole stated range. Complete any separately prescribed verification. If part of the case is still open, give the conditional answer where that suffices.
 
 When a discrepancy has several possible explanations, retain those possibilities until the question needs them distinguished. B.5.MPC.R helps repair a failed physical, mathematical and computational connection. B.5.RR carries a changed premise through affected reasoning.
 

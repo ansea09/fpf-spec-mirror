@@ -6,12 +6,12 @@ section_id: "C.39.RQ:5"
 section_title: "Archetypal Grounding — EC-417 Situational Criteria"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__007_archetypal-grounding-ec-417-situational-criteria.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.RQ — Derive Criteria for a Method in Use"
   - "C.39.RQ:5 — Archetypal Grounding — EC-417 Situational Criteria"
-line_start: 101749
-line_end: 101840
+line_start: 102105
+line_end: 102196
 dependencies:
   - "A.3.1"
   - "C.11"
@@ -52,7 +52,7 @@ Responsibility, access, capability, assignment, permission, authority, performed
 | `SC-ASSIGN-01` | the three admitted human Systems, their decision Work, and `ASG-TraceReview-17`, `ASG-SafetyReview-17`, and `ASG-ReleaseDecision-17` | every performed decision-Work occurrence has a named System that matches the holder, Work scope, and window of its covering assignment | assignment and Work records; a missing assignment, holder mismatch, uncovered Work, or out-of-window occurrence is `failed`; retain independently grounded occurrence facts and apply the premise-recheck rule above if the finding defeats an A.13 or A.15.1 admission premise |
 | `SC-AUTH-01` | `PERM-TraceAcceptReject-17`, `AUTH-SafetyEvidence-17`, `AUTH-ReleaseDecision-17` | `TraceReviewer-17` accepts or rejects on each use. No decision rights pass to the AI provider. | Apply the register and evidence tests above. An established lack of rights, an out-of-scope decision, delegation of authority to the provider or an unnamed required result is `failed`. |
 | `SC-EVID-01` | provisional and signed hardware-evidence inputs, their relation, and the safety-closure guard | provisional evidence may be used before closure only with edition and uncertainty; signed evidence supersedes it for safety-closure reliance, while the provisional edition, uncertainty, earlier Work use, and relation to the later signed evidence remain traceable | version/uncertainty fields, earlier-use record, signed supplier evidence, and inspectable provisional-to-signed relation; missing signed evidence at closure stops release |
-| `SC-REV-01` | integration Work and the implementation state | for early integration the project plan reserves the option to roll back within one hour until `D-1`; the project may choose a signed-first or provisional-first branch before entry | replayable rollback demonstration for the current toolchain; inability to restore within one hour is `failed` for an early-integration route |
+| `SC-REV-01` | integration Work and the implementation state | for early integration the project plan reserves the option to roll back within one hour until `D-1`; the project may choose a signed-first or provisional-first branch before entry | replayable rollback demonstration for the current toolchain. For each covered configuration and occasion, establish when the hour starts and what counts as restored. Bound the elapsed time for a feasible rollback plan across the covered cases, including waits for access and other possible delays. The plan must use information available in time (§4). An upper bound above one hour alone is inconclusive. Check whether the plan can actually take more than an hour. If so, look for another permitted plan that guarantees restoration in time. Mark the early route `failed` when every permitted plan can miss the hour. If the evidence cannot settle feasibility, keep it `unknown` |
 | `SC-CAP-01` | hardware-verification and safety-evidence capabilities of the named performers | hardware verification and safety evidence judgment require current capability for the named controller, rig, and safety scope; capability grants neither assignment, permission, nor release authority | current capability evidence for each named performer; the separate assignment, permission, and decision-authority conditions must also hold, and missing capability stops the contribution that needs it |
 | `SC-TECH-01` | PLM/CI support, pinout schema, test-rig access, and their relations to Work | the evidence version used by integration remains recoverable; required verification has a named rig/access route; equivalent tools are allowed when they preserve the same result and evidence conditions | configuration, schema-edition, and access records; an unidentified material edition leaves its dependent conclusion open. A route known to be unavailable rules out that route. Check whether another permitted route supplies the required verification |
 | `SC-BURDEN-01` | safety-engineer allocation on the peak safety day | the approved allocation limits the safety engineer’s work to `0.40` of an eight-hour day (`3.20 h`); burden shifted to another performer remains visible rather than disappearing | check every affected day, including work already done and remaining recovery work; demand above `0.40` is `failed` for the proposed structure, not proof that any one Method is unfit |
@@ -67,7 +67,7 @@ A later architecture comparison must inspect combined peak demand, timing, cover
 
 Try to defeat the proposed criteria. Integration and verification might each have a signed record and refer to different configurations. That is why `SC-TRACE-01` asks which results apply to the configuration proposed for release. It allows the reviewer to carry over a result when a change leaves its grounds intact.
 
-In B2, a breach of an applicable confidentiality, assignment, permission or authority condition stops the trial immediately. Missing signed evidence stops release. Capability and verification gaps stop the contributions that require them. Rollback beyond one hour excludes early integration. Excess peak demand or board duration excludes the proposed arrangement.
+In B2, a breach of an applicable confidentiality, assignment, permission or authority condition stops the trial immediately. Missing signed evidence stops release. Capability and verification gaps stop the contributions that require them. Before early integration, establish how the team can ensure rollback within one hour. Obtain the demonstration specified in `SC-REV-01`. Until then, keep the early route on hold even if restoration is technically possible. Keep the one-hour rollback available until `D-1`. Losing that ability in the covered period rules out continuing on that basis. For a later action that needs rollback, check availability then. Excess peak demand or board duration excludes the proposed arrangement.
 
 Preserve independently supported alternatives. Reopen when the change class, supplier information boundary, evidence timing, toolchain, performer assignment, release authority, capacity window, or receiving-result acceptance rule changes.
 
@@ -89,7 +89,7 @@ Return to the case where nobody uses copying as a check. Change only the reviewe
 
 In the recommendation, name the rule and identify who can amend it. The release decider can change the rule only if the decider also holds that authority.
 
-If the change cannot take effect in time, the team needs a way to comply within the available time or a later release slot. The recommendation can stand. Conduct any required investigation. Choose an additional one only if what it could reveal would change the judgement enough to justify its full cost.
+If the change cannot take effect in time, the team needs a way to comply within the available time or a later release slot. The recommendation can stand. Conduct any required investigation. Choose an additional one only if the findings could change the judgement or its required grounds enough to justify its full cost.
 
 #### C.39.RQ:5.2 - Can two examiners check an assessment plan?
 
@@ -101,7 +101,7 @@ Read each of the three items alone. Every item in a mismatched plan could come f
 
 When both examiners have the governing version, the timing determines the only acceptable aim and the only acceptable conclusion. That is why the overlapping checks then suffice under §4.1.1. The reasoning for choosing the timing is in [C.39.QR §5.4](https://fpf.tools/C.39.QR:5.4).
 
-**Can the tutor carry out both plans?** If one tutor must be ready to carry out either plan, what tells the tutor when to show the checklist? In a trial the tutor sees the aim. At work the organiser might remove it from the invitation. If nothing else reveals the aim in time, the two timing requirements now conflict. The organiser could send the timing instruction alone. That restores the lesson but leaves the tutor no need to derive the timing from the aim (§4.1.1).
+**Can the tutor carry out both plans?** If one tutor must be ready to carry out either plan, what tells the tutor when to show the checklist? In a trial the tutor sees the aim. At work the organiser might remove it from the invitation. If nothing else tells the tutor which plan to follow in time, showing the checklist early spoils one assessment and withholding it spoils the other. The organiser could send the timing instruction alone. That restores the lesson but leaves the tutor no need to derive the timing from the aim (§4.1.1).
 
 **Can we choose the next check in time?** Suppose the aim and conclusion now agree by construction. The two plans use different delivery systems. For unaided recognition the platform must keep the checklist closed until the learner submits a first attempt. For assisted use the tutor must supply the checklist before the attempt. The two providers each run a rehearsal. The user requires evidence only for the plan selected. The examiner can inspect one of two independent records before deciding. The platform log settles whether access was withheld. The tutor’s register settles whether the checklist was supplied in time. Either provision can succeed or fail independently of the other and of which plan is selected.
 

@@ -6,12 +6,12 @@ section_id: "A.6.CO.NET:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO.NET/A.6.CO.NET__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.CO.NET — Design an Offer Through a Group or Intermediary"
   - "A.6.CO.NET:5 — Archetypal Grounding"
-line_start: 18431
-line_end: 18446
+line_start: 18553
+line_end: 18568
 dependencies:
   - "A.6.C"
   - "A.6.CO"

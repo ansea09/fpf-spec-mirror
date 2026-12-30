@@ -6,12 +6,12 @@ section_id: "C.2.3:19"
 section_title: "Reusing an earlier assessment"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.3/C.2.3__020_reusing-an-earlier-assessment.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2.3 — Formality of an Episteme"
   - "C.2.3:19 — Reusing an earlier assessment"
-line_start: 60419
-line_end: 60432
+line_start: 60551
+line_end: 60564
 dependencies:
   - "A.16"
   - "A.18"
@@ -43,7 +43,7 @@ Use an earlier F4 or F8 label to find the assessed expression, criteria and grou
 
 #### C.2.3:19.2 - Reuse a sufficient result
 
-Recover what the old rank was meant to protect. Reuse an adequate assessment. For any changed basis revisit the affected properties and conclusions. Replace a rank by explicit criteria or a justified threshold only within the authority to change that requirement.
+Recover what the old rank was meant to protect. Reuse an adequate assessment. For any changed basis revisit the affected properties and conclusions. To explain an earlier rank, state the criteria used. Where a rule or agreement prescribes a rank, replace it with explicit criteria or a justified threshold only if authorised to make that change.
 
 #### C.2.3:19.3 - Boundary to language-state facets
 

@@ -6,12 +6,12 @@ section_id: "A.11:2.1"
 section_title: "Archetypal Grounding - Maintenance"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.11/A.11__007_archetypal-grounding-maintenance.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.11 — Ontological Parsimony"
   - "A.11:2.1 — Archetypal Grounding - Maintenance"
-line_start: 32209
-line_end: 32223
+line_start: 32346
+line_end: 32358
 dependencies:
   - "A.6.P"
   - "A.6.RCD"
@@ -37,6 +37,4 @@ keywords:
 **Worked case: retain a local classification.** A maintenance inventory needs to select the installed pumps whose specified function is coolant circulation in Loop-L. The stated project facts admit P-17 as a `U.System` and establish that it is an installed pump with that function. P-18 is also an installed pump, but its only specified function is fuel supply. The project already has a C.3.2 declaration of the local kind `CoolingPumpInLoopL` whose membership rule is the inventory selection condition; its classification admits P-17 and excludes P-18.
 
 The proposal is to add a root `U.CoolingPumpInLoopL` with the same membership rule. The four gates give one result. Composition already expresses the selection without loss; the proposed extension coincides with the local kind; the new root admits no additional claim or maintenance action; and the P-18 boundary is already supplied by the local rule. Retain that local classification. If the proposal is carried into an E.24.UK decision, record `local-kind` through the existing C.3.2 declaration. If later work needs a claim the local classification cannot express, reopen that loss and the applicable admission test; the useful project label remains available in the meantime.
-
-**When would the addition cease to earn its place?** Recover a distinction for which it was retained. Try the best current alternative on the uses that still need the distinction, including combinations of uses. If it now works, check what existing users would have to change to recover the same result. State when to reopen the finding and admission under the governing rule. Reconsider them when an existing expression now suffices, use declines sharply, overlap emerges, a boundary becomes unclear or the wording conceals the claim. Schedule a review only where it could detect such a change.
 

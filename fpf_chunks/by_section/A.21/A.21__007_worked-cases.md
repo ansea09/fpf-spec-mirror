@@ -6,12 +6,12 @@ section_id: "A.21:5"
 section_title: "Worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.21/A.21__007_worked-cases.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.21 — Gate Decisions from Independent Check Results"
   - "A.21:5 — Worked cases"
-line_start: 45413
-line_end: 45430
+line_start: 45464
+line_end: 45481
 dependencies:
   - "A.10"
   - "A.15.5"
@@ -36,7 +36,7 @@ keywords:
 
 #### A.21:5.1 - Ordinary local pass
 
-At the workshop in §0, `CalibrationCertificate-44` for `TorqueWrench-12` is current under `CalibrationRule-E3`. `WorkshopEnclosure-2` is closed under `EnclosureRule-E2`. Both checks were performed. The pass completes the assigned operator’s start conditions if the operating rule so provides and the authorization is current. Where a further release is required the same pass settles only the equipment question. Neither publication nor a replay record is required here.
+To start `CalibrationCycle-17` before 16:00, `WorkshopEntryProfile-E5` requires a current calibration certificate for the wrench and a closed enclosure. Here `CalibrationCertificate-44` for `TorqueWrench-12` is current under `CalibrationRule-E3`. `WorkshopEnclosure-2` is closed under `EnclosureRule-E2`. Both checks were performed. Both results map to `pass`, so `WorkshopEntryGate-4` returns `pass`. The pass completes the assigned operator’s start conditions if the operating rule so provides and the authorization is current. Where a further release is required the same pass settles only the equipment question. Recheck if the instrument, certificate edition, enclosure state, profile edition or time window changes. Neither publication nor a replay record is required here.
 
 #### A.21:5.2 - Unknown and failed checks
 

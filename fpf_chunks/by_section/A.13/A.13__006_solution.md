@@ -6,12 +6,12 @@ section_id: "A.13:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.13/A.13__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.13 — The Agential Role & Agency Spectrum"
   - "A.13:4 — Solution"
-line_start: 32938
-line_end: 33023
+line_start: 33067
+line_end: 33152
 dependencies:
   - "A.10"
   - "A.12"
@@ -51,7 +51,7 @@ An ordinary-language **"agent"** is not a fundamental FPF type. When a precise a
 3. an occurrence of a directly declared `U.SystemRoleAssignment` species that assigns that kind to the holder and actually obtains; and
 4. any claim scope, working situation, and time window needed by the intended use, kept separate from the assignment's identity.
 
-**Who is pursuing the outcome?** Work back from what must happen. Which action can bring it about? Who can initiate it and make any corrections the job requires? Identify the System that fulfils the local criterion. It may be a person, a deployed AI service, a robot, a department or an outside provider. Instructions can supply a Method and a tool can enable the action. Several performers can obtain the result together. Establish each contribution. To attribute the action to a team, establish that the team itself qualifies as a System, meets the local criterion and holds the assignment.
+**Who is pursuing the outcome?** Work back from what must happen. Identify what someone has to establish, change, keep in service or prevent. For a change, trace what could affect the subject. For continued service, find what has to remain available, when and for whom. Trace how it is maintained and how any calls can be answered. Consider a possible interruption and look for whoever could prevent it or restore service in time. For a finding, locate the observation or inference needed. Find who can start or correct those operations. For heating, follow the heat supply to the switch or valve and the control signal to whoever can issue or revise the command. Check what each candidate can observe and change in time. Identify the System that fulfils the local criterion. It may be a person, a deployed AI service, a robot, a department or an outside provider. Instructions can supply a Method and a tool can enable the action. Several performers can obtain the result together. Establish each contribution. To attribute the action to a team, establish that the team itself qualifies as a System, meets the local criterion and holds the assignment.
 
 **Who settled the choice?** If the job includes choosing a Method, which alternatives were still open when the participant acted? Trace what took effect back through the contributions that settled it. In an organisation, recover the rule for adoption and the acts that met it. In a distributed controller, follow the commands through the rule that combines or overrides them. Who determined what got considered, made a selection or stopped it? A decision can belong to the whole under its rule even when no member could take it alone. If the same result could come from a choice already supplied, look for a proposal or action [before that help](https://fpf.tools/C.46:4.2). Leave the attribution open if the evidence fits both histories.
 
@@ -59,9 +59,9 @@ An ordinary-language **"agent"** is not a fundamental FPF type. When a precise a
 
 **Whose participation is needed for a guarantee?** [Derive the decisions participants can take together](https://fpf.tools/C.32.LCA:4.4). If they can secure the result together, can the others still secure it when one participant is free to choose any response consistent with existing commitments? Include ways of achieving it that bypass the original arrangement. Say what counts as support. Without a guarantee, there may still be a way to succeed without that participant’s support. To establish that support is indispensable, exclude every such way. To show that the participant can prevent an otherwise attainable result, find one course open to that participant that defeats every permitted response under the stated conditions. Who *may* change the Method or the assignment depends on the [terms in force](https://fpf.tools/C.32.LCA:4.2). For corporate decisions, [check the rights and routes to adoption](https://fpf.tools/CGOV.2:4.3).
 
-**Will a successor keep every such guarantee?** Check known undertakings directly. For a wider comparison, suppose the requirement can be any set of acceptable outcomes, known before choosing how to act. Keep the same starting conditions and outcome descriptions. Include the initial situation in each outcome if requirements can depend on it.
+**Will a successor keep every such guarantee?** Check known undertakings directly. For a wider comparison, allow any set of acceptable outcomes drawn from the possibilities. Suppose the participant knows that set before choosing how to act. Keep the same starting conditions and outcome descriptions. Include the initial situation in each outcome if acceptability can depend on it.
 
-Take one course the predecessor could follow. Mark every possible outcome of that course, including any failure to act or finish. Can the successor choose a course that stays within that set? If so, any requirement the old course guaranteed still holds under the new one. If not, requiring just membership in the marked set gives a guarantee that would be lost. Repeat for every old course or prove the inclusion for all at once. For a finite list you can skip any old set that contains another already covered. A replacement that stays in the smaller set stays in both. Include the Method used if its selection matters.
+Take one course the predecessor could follow. Mark every possible outcome of that course, including any failure to act or finish. Can the successor choose a course that stays within that set? If so, any set that includes every marked outcome includes every possible outcome of that new course. If no such course exists, take just the marked outcomes as acceptable. The predecessor could guarantee an acceptable outcome and the successor cannot. Repeat for every old course or prove the inclusion for all at once. For a finite list you can skip any old set that contains another already covered. A replacement that stays in the smaller set stays in both. Include the Method used if its selection matters.
 
 **Can we leave the choice open until later?** Separate plans for different requests can depend on incompatible preparations. [Find one preparation](https://fpf.tools/C.32.LCA:4.4.2) before the requests can be distinguished. Keep it only if the successor can still meet each possible request from every situation it can leave, using the information then available. Include how the successor will [notice the need to revise](https://fpf.tools/C.43:4.6) if nobody will ask.
 
@@ -86,7 +86,7 @@ The following descriptions state what the five characteristics concern. A measur
 
 **Build the profile for its receiving use.** First name the claim or decision that needs a characteristic. Select the characteristics whose values can change that answer. Keep the holder, configuration, task or Method, assistance and relevant conditions common across the results you combine. Reuse a sufficient existing account; a characteristic-only claim can remain separate from an assignment claim.
 
-For each selected question, use or construct a domain definition that connects an observable distinction to a characteristic value. A.17 and A.18 separate the characteristic, its scale and allowed operations from preference or scoring. C.16 supplies measurement discipline. Explain how the observation distinguishes the values needed by the receiving use. If the same observations fit materially different values, obtain a discriminating observation or retain that uncertainty.
+For each selected question, use or construct a domain definition that connects an observable distinction to a characteristic value. Start with the aspect the user needs to assess. Which property of the design or performance could take a different value? What would reveal that difference? To assess how much the holder can manage, try varying the load or the time available. Where the job sets a limit, try a case near it. Trace what the holder must do, what assistance could produce the same outcome and how to distinguish the contributions. A.17 and A.18 separate the characteristic, its scale and allowed operations from preference or scoring. C.16 supplies measurement discipline. Explain how the observation distinguishes the values needed by the receiving use. If the same observations fit materially different values, obtain a discriminating observation or retain that uncertainty.
 
 | Characteristic | Construct the measurement needed by the use |
 | --- | --- |
@@ -96,7 +96,7 @@ For each selected question, use or construct a domain definition that connects a
 | PER | Identify the Method to be executed, successful-execution event, operational population and probability model. Include required operations and permitted stops in the event definition. A sample frequency estimates a probability only under the stated sampling and inference assumptions. |
 | OC | Describe the objective and select a complexity criterion, such as independently adjustable targets or a declared rubric for coordinating conditional goals. Establish that the holder can pursue an objective with that structure. A demonstrated objective can supply a result without establishing the holder's maximum capacity. |
 
-Retain each value or admissible value range, uncertainty, evidence and applicability. An unmeasured characteristic remains unmeasured. Evidence that a holder has no predictive mechanism can establish zero PH; missing information about that mechanism cannot. A model-update rate and a task-performance improvement answer separate questions. A.13:4.3.1 connects a supported adaptation result to the task-family claim.
+Retain each value or admissible value range, uncertainty, evidence and applicability. An unmeasured characteristic remains unmeasured. Evidence that a holder has no predictive mechanism can establish zero PH; missing information about that mechanism cannot. A model-update rate and a task-performance improvement answer separate questions. A.13:4.3.1 connects a supported adaptation result to the task-family claim. To judge attainment by a deadline, follow the supported changes to the property that must reach the target. Include uncertainty. For a guarantee, establish which changes can be completed and retained in time, including across interruptions (§5.1).
 
 Assemble only the results that the receiving use consumes, and apply its comparison or decision rule. Values require compatible meanings and conditions, or a justified transformation, before comparison. A faster model change can be useful correction or harmful oscillation; the receiving objective determines that preference. Use the Grade mapping in §4.4 only when a didactic summary is wanted. After a change, reopen the dependent result: new measurement error changes its warranted value range; a tighter task tolerance can change suitability while leaving that range intact; a new model can require a different PH or MP definition.
 
@@ -116,7 +116,7 @@ Engineers and managers can use the **Agency Grade** as a **non-normative, didact
 | **1** | **Reactive** | `BMC > 0`, `PH ≈ 0`, `MP ≈ 0` | A thermostat; a simple feedback controller. Follows fixed rules. |
 | **2** | **Predictive** | `BMC > 0`, `PH > 0`, `MP ≈ 0` | A model-predictive controller with a fixed model; a chess engine that plans moves but doesn't learn new strategies. |
 | **3** | **Adaptive** | `BMC > 0`, `PH > 0`, `MP > 0` | A self-calibrating sensor system; a machine learning agent that updates its model with new data. |
-| **4** | **Reflective/Strategic** | High `BMC`, `PH`, `MP`, `PER`, and `OC` under the local mapping. To attribute reflection on its own reasoning or independent choice of objectives to the holder, establish that capability in the conditions of the claim. | An autonomous R&D system; a cohesive, self-organizing DevOps team. |
+| **4** | **Reflective/Strategic** | High `BMC`, `PH`, `MP`, `PER`, and `OC` under the local mapping. To attribute reflection on its own reasoning or independent choice of objectives to the holder, establish that capability in the conditions of the claim. | The team in §5 qualifies only if the local mapping accepts its Medium-High `PER`. To attribute a choice to the team, check what it can decide under its rule and what its members can decide separately (§4.1). |
 
 The Grade 0 label summarizes a profile; it does not settle the separate local-kind classification or assignment claim.
 

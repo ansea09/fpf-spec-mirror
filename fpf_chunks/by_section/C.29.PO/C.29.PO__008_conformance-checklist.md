@@ -6,12 +6,12 @@ section_id: "C.29.PO:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.PO/C.29.PO__008_conformance-checklist.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.29.PO — Establish What an Order Allows You to Conclude"
   - "C.29.PO:7 — Conformance Checklist"
-line_start: 81475
-line_end: 81478
+line_start: 81655
+line_end: 81658
 dependencies:
   - "A.18"
   - "A.19"
@@ -36,5 +36,5 @@ keywords:
 
 ### C.29.PO:7 - Conformance Checklist
 
-Can a reader identify the ordered objects, justify direction and the claimed order properties, and distinguish incomparability from missing evidence? What carries across scales or decisions? For transferred precedence rules, construct a sequence allowed on one side only or establish inclusion. For grading by thresholds, recover each required verdict under the stated order. To show that a group is indispensable for deciding from individual checks, establish two possible cases that only a check in that group can separate (§4.2.4).
+Check that the reader can identify the items and use the comparison in the direction the task requires (§4.1). To establish incomparability, try the same pair in both directions. Check the grounds for the claimed order and distinguish incomparability from missing evidence. For an inference across scales or decisions, trace the interaction or rule that warrants it (§§4.3.2–4.4). For transferred precedence rules, construct a sequence allowed on one side only or establish inclusion. For grading by thresholds, recover each required verdict under the stated order. To show that a group is indispensable for deciding from individual checks, establish two possible cases that only a check in that group can separate (§4.2.4).
 

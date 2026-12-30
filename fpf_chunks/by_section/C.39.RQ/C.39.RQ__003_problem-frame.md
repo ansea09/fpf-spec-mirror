@@ -6,12 +6,12 @@ section_id: "C.39.RQ:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__003_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.RQ — Derive Criteria for a Method in Use"
   - "C.39.RQ:1 — Problem Frame"
-line_start: 101612
-line_end: 101617
+line_start: 101968
+line_end: 101973
 dependencies:
   - "A.3.1"
   - "C.11"
@@ -25,5 +25,5 @@ keywords:
 
 Situational Method Engineering starts from the context in which a method must work. Method Content Theory asks about its goal, procedure, rationale, framing and mindset. Design research also asks how people will represent, equip and use it (§11).
 
-Which of those conditions belongs to the method? Protected information can limit access to a tool. A release rule can require an independent decision. A provision in the design can make an observation unnecessary. Each calls for a different response when it changes.
+What does the method itself depend on? Which limits come from elsewhere? Protected information can limit access to a tool. A release rule can require an independent decision. A provision in the design can make an observation unnecessary. Each calls for a different response when it changes.
 

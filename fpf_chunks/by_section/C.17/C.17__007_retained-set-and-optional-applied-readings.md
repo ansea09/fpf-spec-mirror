@@ -6,12 +6,12 @@ section_id: "C.17:5"
 section_title: "Retained-set and optional applied readings"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.17/C.17__007_retained-set-and-optional-applied-readings.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.17 — Characterising Generative Novelty and Value"
   - "C.17:5 — Retained-set and optional applied readings"
-line_start: 68253
-line_end: 68309
+line_start: 68408
+line_end: 68464
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -87,11 +87,11 @@ These readings characterize the named set. They do not admit sources, select mem
 
 #### C.17:5.2 - Optional applied characteristics
 
-The following are executable local examples. Use one only when the receiving question needs it and identify its bearer, rule, Scale, and evidence.
+Choose an applied reading by the distinction you need to make. The six local rules below specify ways to obtain a reading when their assumptions fit. Use one only when the receiving question needs it and identify its bearer, rule, Scale, and evidence.
 
 - **`ReframeDelta`.** Compare the earlier and later problem-frame epistemes. One local ordinal rule uses `None` for unchanged meaning, `Local` for a change of meaning within the same scope, `BoundaryShift` for a change in which activities, participants or outcomes lie within scope, and `Systemic` for replacing the governing explanation of how the whole achieves its purpose. Use the highest applicable category. Splitting a description can leave meaning unchanged. Cite the scope and causal differences. Judge Use-Value separately.
 - **`Compositionality`.** The bearer is the design or episteme being assessed. One local rule requires reuse of at least a declared number of components and evidence of at least one new relation among them; it may return a boolean plus a separately defined structure reading. Cite the component graph and component provenance.
-- **`Transferability`.** The bearer is the design, result, or episteme whose use is tested in one named receiving setting. One local ordinal Scale is `use unsupported | only part of the use supported, with stated loss | full stated use supported`. Distinguish a loss that limits this use from one that leaves the required conclusions intact. Cite receiving-use pilot evidence and the preserved and lost meaning; use an F.9 Bridge only when a relation between different reference-scheme senses obtains.
+- **`Transferability`.** The bearer is the design, result, or episteme whose use is tested in one named receiving setting. One local ordinal Scale is `use unsupported | only part of the use supported, with stated loss | full stated use supported`. Distinguish a loss that limits this use from one that leaves the required conclusions intact. Try the receiving job from the inputs available there. Identify the steps the recipient can carry out and the conclusions that follow. Trace each needed premise to what establishes it in the receiving setting. Cite the evidence for that use and explain any loss. A justified correspondence may suffice (§9.3). Cite a pilot where the inference or the terms of use require one. Use an F.9 Bridge only when a relation between different reference-scheme senses obtains.
 - **`DiversityOfSearch`.** The bearer is a finite set of dated Work attempts. Count distinct approach classes under a declared local typology, optionally as a rate over a stated time window, and cite the tagged Work and typology. Cosmetic variants do not create new classes.
 - **`Time-to-First-Viable`.** Specify the start of the Work episode. Is the event producing a result that would pass, or obtaining a passing test? Establish a dated event of the required kind and exclude every earlier one (§9.2). A dated success alone gives an upper bound on the time to the first. Look for discarded attempts as well as survivors. A later test can bear on earlier viability if the original result and conditions can be recovered. If no event occurred by the cutoff, report `not yet obtained` or a right-censored duration. Missing earlier records can instead leave the date unresolved.
 - **`Risk-BudgetedExperimentation`.** Compare exploratory use under the WorkPlan and in dated Work with the allowed budget in the same measure. For a positive budget report each requested ratio for which the planned or realized use is known. Otherwise compare amounts directly. Cite their basis and show overruns. The reading confers no authority.

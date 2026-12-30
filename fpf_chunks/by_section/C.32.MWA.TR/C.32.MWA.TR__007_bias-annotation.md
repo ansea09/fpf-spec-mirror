@@ -6,12 +6,12 @@ section_id: "C.32.MWA.TR:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.TR/C.32.MWA.TR__007_bias-annotation.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.MWA.TR — Choose What to Hand Over and Keep the Means to Intervene"
   - "C.32.MWA.TR:6 — Bias-Annotation"
-line_start: 92086
-line_end: 92089
+line_start: 92279
+line_end: 92282
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.JD"

@@ -6,12 +6,12 @@ section_id: "C.32.ADR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ADR/C.32.ADR__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.ADR — Architecture Decision Record Projection"
   - "C.32.ADR:5 — Archetypal Grounding"
-line_start: 92891
-line_end: 92900
+line_start: 93088
+line_end: 93097
 dependencies:
   - "A.10"
   - "A.15"
@@ -48,7 +48,7 @@ keywords:
 
 **Manufacturing trade-study record.** A fixture decision is published as a trade-study memo. It names the variants, the products that can share a base and the accepted setup time. The architect asks designers to check location accuracy and tool access together. The decision leaves adapter design to them (C.32.PAD §5). Preserve that freedom in the memo, along with the evidence and the condition for reopening the choice.
 
-**Certification rationale.** A regulated product records a safety-architecture decision in a certification rationale. The record carries the decision outcome, rationale, evidence refs, architecture-description refs, and confirmation path, while evidence validity retains its direct grounds and assurance uses `B.3`. Use `A.10` when the source-to-use account needs recovery or replay.
+**Checking a certification rationale.** A record can cite the approved design and still leave a certifier unable to tell which design was installed. Where that distinction matters, trace the cited evidence to the configuration actually examined and check whether it covers the installation in question. Keep the grounds for evidence validity and the confirmation path accessible. Use `A.10` for recovery or replay of the support and `B.3` for assurance.
 
 **Example of recording a prescribed method.** Under its project charter the review board adopts an evidence handover procedure for all final reviews in the release. The record cites the decision and the Method description. It explains how the procedure keeps each finding linked to the evidence the next reviewer will need. A team proposing a different procedure takes it to the board for approval. To report what a reviewer actually did, recover the review Work and its result.
 

@@ -6,12 +6,12 @@ section_id: "A.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1/A.1__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.1 — Recognize a Whole with Parts (U.Holon and Admitted Holon Kinds)"
   - "A.1:4 — Solution"
-line_start: 3149
-line_end: 3295
+line_start: 3243
+line_end: 3389
 dependencies:
   - "A.1.1"
   - "A.1.STM"
@@ -81,8 +81,8 @@ To establish positive recognition, recover the following six constructive compon
 2. **Constituents.** Identify the entities claimed to constitute this candidate. Nearby entities, members of a set, sampled points, and arbitrary slices are not constituents by inclusion or wording.
 3. **Constructive part relations and assembly.** Recover the obtaining part-relation occurrences under their direct patterns and the assembly by which those constituents compose this candidate. A list, diagram, or shared boundary does not establish those relations.
 4. **Reidentification rule.** State the rule that distinguishes this whole and says which constituent, relation, boundary, or phase changes preserve or end its identity. Try two constructions that give the same result. Which differences in origin, connections or subsequent history would count under that rule? Follow the candidate through the changes. If the rule gives only a sufficient test for continuity, failure of that test leaves identity open ([A.1.RI §4](https://fpf.tools/A.1.RI:4)).
-5. **Composition-grounded characteristic of the whole.** Recover at least one characteristic whose value or state is produced or sustained by the composition and is not attributable to one constituent alone.
-6. **Possible participation in a larger constructive assembly.** Recover the candidate's actual boundary, interfaces, relevant characteristics, and identity-preservation conditions. Those facts must satisfy the applicability and compatibility conditions of at least one governed larger-assembly construction method or rule under which an admissible construction would include this candidate as a constituent while preserving its identity. An episteme may describe that method or state that rule and its conditions.
+5. **Composition-grounded characteristic of the whole.** Trace how the parts fit together under the construction rule for this kind of whole (§§4.2.1–4.3). What can the system do, the combined claims explain or the method achieve by bringing these contributions together? Where possible, keep the parts and vary how they fit. Alternatively, work out what each part could supply alone. Recover at least one characteristic whose value or state is produced or sustained by the composition and is not attributable to one constituent alone.
+6. **Possible participation in a larger constructive assembly.** Establish what belongs to the candidate, which characteristics and connections the proposed larger assembly requires, and what preserves the candidate’s identity. Check any interface the construction rule requires. Those facts must satisfy the applicability and compatibility conditions of at least one governed larger-assembly construction method or rule under which an admissible construction would include this candidate as a constituent while preserving its identity. An episteme may describe that method or state that rule and its conditions.
 
 Name the already admitted holon kind and its direct kind-specific pattern separately from those six components. The candidate satisfies the A.1 criterion when all six world-side components hold and any kind-specific condition is satisfied; it fails when a required component or condition does not hold. Satisfaction or failure does not vary with current evidence availability or evaluator access. Replacing a constituent or part-relation occurrence preserves the same holon only when the reidentification rule admits that change. An unassembled collection fails even when a project card calls it a holon.
 
@@ -155,7 +155,7 @@ A system may decide, approve, perform work, promise, revise, authorize, or bear 
 
 #### A.1:4.6 - Recover Holon Delimitation And Boundary Crossing
 
-When a claim concerns where a holon is delimited, recover the delimitation relation, criterion, or selected structure supplied by the direct holon, mereology, architecture, or domain pattern. Do not force an identity rule, collection-belonging relation, environment relation, selected structure, and boundary condition into one universal relation signature. Those objects have different kinds and predicates.
+For a line on a drawing, check the key or drawing convention. Does it mark which items belong together, a passage between them or simply the extent of the view? For a proposed assembly, follow the connections the construction requires. For an existing one, check the assembly itself or its installation history to distinguish a constituent from an outside supply or an item shown alongside. Leave unresolved any distinction the evidence cannot settle. When a claim concerns where a holon is delimited, recover the delimitation relation, criterion, or selected structure supplied by the direct holon, mereology, architecture, or domain pattern. Do not force an identity rule, collection-belonging relation, environment relation, selected structure, and boundary condition into one universal relation signature. Those objects have different kinds and predicates.
 
 When one direct relation crosses that delimitation, keep the direct relation occurrence under its own pattern. State the delimited holon, the direct crossing relation, direction, fit, loss, scope, and qualification window that are current for that use. When the claim also needs a semantic correspondence or difference between two F.17 local senses from different semantic contexts, use F.9 for that Bridge question. A crossing classification does not replace the signal, control, measurement, transformation, source-use, publication-use, evidence-use, coupling, or other direct relation occurrence.
 
@@ -163,7 +163,7 @@ Do not call every boundary an interface. Use interface language only when a gove
 
 External holon vocabularies do not admit FPF kinds or establish candidate holonhood by label. Recover the current FPF claim first. Acting-agent and organization claims test the `U.System` criterion; data, document, and projected-content claims usually use `U.Episteme`, publication, source-use, evidence, or description rules; process-holon wording uses work, method, work-plan, or transformation rules; portal or traversal wording uses an access, crossing, policy, or evidence relation. A candidate-side holon or system claim passes only when the A.1 criterion is satisfied.
 
-A Markov blanket is not a holon boundary by name. First recover whether the source names accepted local Markov dynamics, a mathematical or probabilistic lens, a holon-delimitation claim, a physical interface module or component, a functional element, a boundary description, or an agency-threshold claim. Apply the rule that defines or tests that recovered claim. The candidate is a holon under A.1 only when its constructive criterion is satisfied; the neighboring delimitation claim does not establish holonhood.
+A Markov blanket is not a holon boundary by name. First recover whether the source names accepted local Markov dynamics, a mathematical or probabilistic lens, a holon-delimitation claim, a physical interface module or component, a functional element, a boundary description, or an agency-threshold claim. For a statistical separation, identify the variables and the joint distribution under consideration. Check conditional independence under that model (A.6 §4.2, C.29 §4.2b). For an application, establish what each variable represents and how its values were or could be obtained. To test a proposed physical boundary, check the actual connections separately (§4.2.1). Apply the rule that defines or tests the recovered claim. The candidate is a holon under A.1 only when its constructive criterion is satisfied; the neighboring delimitation claim does not establish holonhood.
 
 #### A.1:4.7 - Collections, Collection-As-Whole, And Acting Collectives
 

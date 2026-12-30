@@ -6,12 +6,12 @@ section_id: "E.8.ML:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.8.ML/E.8.ML__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.8.ML — Construct a Pattern Language for Connected Methods"
   - "E.8.ML:4 — Solution"
-line_start: 121505
-line_end: 121599
+line_start: 121925
+line_end: 122019
 dependencies:
   - "A.3.2.DE"
   - "B.1.5"
@@ -43,7 +43,7 @@ Build the language around the questions it must answer and which results each an
 5. **Assign the contributions to bodies.** Give each body its own recognizable problem, useful move, grounding under E.7 and stop. Explain the shared conditions and the reasons for the selected combination in the profile's account of the whole. For each inherited answer, point readers to where the contributing body gives that answer.
 6. **Name the material relations.** State in ordinary language which result another use consumes, what condition enables that use, what is an alternative, what conflicts and where a failed or missing result returns. Apply the defining FPF relation when a stronger relation claim is needed.
 7. **Provide direct reader entries.** A reader should reach the relevant full body from a problem question without reading the complete production account. The explanation of the whole remains available to readers choosing, combining or adapting the language.
-8. **Challenge the proposed arrangement.** Use F.0.2.RC to attempt reconstruction and a changed-source return. Use C.37.CF only when a material claim about content or representation advantage remains. Keep a direct-description or smaller-language answer when it is sufficient.
+8. **Challenge the proposed arrangement.** Use F.0.2.RC to attempt reconstruction and a changed-source return. Use C.37.CF only when a material claim about content or representation advantage remains. Keep a direct description or a smaller language when it serves the required uses. Test proposed omissions together (§4.3.1). To claim a smallest arrangement, say what you are minimising and why no smaller eligible arrangement serves those uses. Otherwise report the reduction you can justify.
 
 The list is an authoring aid. It does not prescribe the order of every user's Work.
 
@@ -70,7 +70,7 @@ Use the relation on which the commissioned action, explanation or construction d
 | Result dependency | This review of the description needs the qualification of these claims. If it is missing, return to the work of qualifying them. |
 | Alternative | Either representation can serve this action under its stated loss limits; choosing one does not prove the other false. |
 | Source support | This assertion relies on this recovered passage for the named use. If that basis changes or becomes unavailable, reopen the decision to rely on it. |
-| Conflict | These candidate conditions cannot both govern the same selected use; retain the conflict for the owning decision. |
+| Conflict | These proposals call for incompatible actions in the same situation. State what each would have the practitioner do and on what grounds. Keep the conflict open for those entitled to decide which proposal to adopt. |
 | Reuse or specialization | This profile reuses the general action and adds this source-specific condition. |
 | Method composition | This independently admitted Method is a part of that whole under the B.1.5 result. |
 | Publication grouping | These bodies are shown together to help discovery; their display order makes no stronger relation claim. |

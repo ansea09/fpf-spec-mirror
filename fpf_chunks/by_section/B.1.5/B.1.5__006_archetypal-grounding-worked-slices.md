@@ -6,12 +6,12 @@ section_id: "B.1.5:5"
 section_title: "Archetypal Grounding — Worked Slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5/B.1.5__006_archetypal-grounding-worked-slices.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.1.5 — Gamma_method - Order-Sensitive Method Composition and Work Enactment"
   - "B.1.5:5 — Archetypal Grounding — Worked Slices"
-line_start: 48022
-line_end: 48099
+line_start: 48075
+line_end: 48152
 dependencies:
   - "A.1"
   - "A.15"
@@ -64,13 +64,13 @@ keywords:
 
 Every already admitted connector-adapter alternative may stand in `methodPartOf` simultaneously; one Work occurrence selecting an alternative does not toggle those atemporal occurrences. Removing a contribution from the construction rule, adding a new admitted alternative, or changing a required order, join, whole result, or boundary outside the declared variations identifies another whole Method.
 
-For this use, say: the installed motor must provide the harness-installed condition required by functional test; when the supplier connector does not provide it, `AdaptMotorConnector` must provide the conversion before test; adapter failure stops the whole before test.
+Here the functional test starts only with the installed motor connected to the test harness. Compare the supplier’s connector with the harness connection the test uses. If the motor cannot connect to this harness directly, use `AdaptMotorConnector` before the test. If the adapter fails, stop the build before testing.
 
 In this one use, `PumpInstallBeforeTest` and `PumpConnectorAdapterJoin` are labels for local compound claim content in the `PumpBuildCompositionDescription-v1 : U.MethodDescription` episteme under A.3.2 and C.2.1, not relation-kind names or occurrence designators. Naming the order `precedesInMethod` would still leave the author to establish what the installed motor must supply for the test ([§4.2](https://fpf.tools/B.1.5:4.2)).
 
 If several pump-family uses need the same parameterized rule, A.6.RCD can identify a reusable predicate-definition episteme. Only a later named receiver that needs stable occurrences can justify evaluating a derived-kind candidate under E.24 and E.24.UK.
 
-The composite qualification additionally requires the candidate's generic participants, applicability, preconditions, accepted inputs, final effect, preserved conditions, exposed start and abort interactions, encapsulated calibration interaction, failure routes, and reidentification rule. A list of the five names or an arrow diagram establishes none of these facts.
+The composite qualification additionally requires the candidate's generic participants, applicability, preconditions, accepted inputs, final effect, what must continue during the test or hold afterwards (for instance, whether the motor must stay connected throughout the functional test or remain connected for delivery), exposed start and abort interactions, encapsulated calibration interaction, failure routes, and reidentification rule. A list of the five names or an arrow diagram establishes none of these facts.
 
 `PumpUnitBuildWork-2026-07-29` may enact the whole through one `enactsMethod` occurrence without four corresponding work parts. If a separately admitted `MotorInstallationWorkPart-2026-07-29` exists, it enacts `InstallMotor` only through its `enactsMethod` occurrence. Resource use, test telemetry, the produced pump unit, acceptance, and evidence remain under their subject patterns.
 
@@ -106,7 +106,7 @@ Without a transformation-composition governor, retain the three transformations 
 
 `CollectDatasets`, `NormalizeSchemas`, `EstimateModel`, `CrossValidate`, `DraftManuscript`, and `EvidenceSynthesisAndPublication-v3` must first be A.3.1 Methods. B.1.5 can qualify the last as composite only when every claimed `methodPartOf` occurrence obtains and its whole-forming claims and constraints pass A.6.RCD's lightest sufficient disposition.
 
-In ordinary language, the intended result of `NormalizeSchemas` must satisfy the admitted input meaning of `EstimateModel`; legacy datasets may require adapter Methods; `CrossValidate` may be a critical cutset for later assurance; and a provenance condition may be a precondition of `DraftManuscript` before publication Work begins.
+`NormalizeSchemas` must produce data that `EstimateModel` can use as specified. With legacy datasets the team may need adapter Methods. `CrossValidate` may be a critical cutset for later assurance. Suppose the team admits a dataset to `DraftManuscript` only after tracing the observations to their sources. In that case, check the trace for each dataset before drafting, even when publication Work has yet to begin.
 
 A paper draft, workflow diagram, repository, or notebook may be a claim-bearing episteme, a representation, or a carrier; its form does not make it the Method. Publication Work is `U.Work`. Compute, storage, reviewer time, artifact production, release, and acceptance stay with their subject patterns.
 
@@ -122,7 +122,7 @@ A music-and-dance performance can contain both kinds of fact. Venue setup, safet
 
 During the performance, dancing, music making, sound mixing, lighting, and stage coordination may contribute at the same time. If the project identifies one performance Work whole, it may enact several Methods through separate relations. If it identifies several Work occurrences, state which overlap. Do not rewrite these contributions as five stages merely because a production plan or review lists them one by one. Conversely, do not erase setup, cue, or handoff order merely because the overall performance is simultaneous.
 
-The same two-way check applies elsewhere. In engineering Work, a lifecycle or product order does not prove that architecture, realization, integration, assurance, and feedback form one sequence. In operating Work, a workflow line does not serialize queues, commitments, resources, measures, and improvement. In capability development, preparation Work may precede the target Work while several target Methods contribute together during the transfer check. Preserve every continuation condition, but do not invent order among concurrent contributions.
+For each contribution, establish what must already hold when it begins and what must hold while it continues (§4.2). Preserve every continuation condition, but do not invent order among concurrent contributions.
 
 #### B.1.5:5.6 - Which operations must the recipient repeat?
 

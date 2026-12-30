@@ -6,12 +6,12 @@ section_id: "A.2.8.RT:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.8.RT/A.2.8.RT__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.8.RT — Establish Who Can Require or Change What"
   - "A.2.8.RT:4 — Solution"
-line_start: 9976
-line_end: 10001
+line_start: 10074
+line_end: 10099
 dependencies:
   - "A.2.8"
   - "A.2.8.PER"
@@ -37,7 +37,7 @@ Use the opposing party as a check. Can one have a duty to enable an act without 
 
 For each appointment, consent, waiver, assignment, instruction, withdrawal or expiry that could change an answer, establish which rule gives it effect. Who holds the position, who acts, in whose name, and who must join? Distinguish carrying a message, choosing for another, exercising a right, passing it on and altering who holds it. Check whether a purported representative can appoint a substitute. A mandate can cover only one of these operations.
 
-Order the acts by when each takes effect under its own rule. Check necessary communication, receipt, concurrence and any continuing conditions. Reconstruct the parties' positions immediately before each change and apply only changes then available to those actors. For an uncertain order try each admissible one. Separate a result common to all orders from one requiring better evidence. Revisit the outcome if a competent decision later changes the effect of an earlier act.
+Order the acts by when each takes effect under its own rule. Check necessary communication, receipt, concurrence and any continuing conditions. Check each actor’s power at the time the rule requires, which may be when they acted, even if the change takes effect later. Reconstruct the parties’ positions immediately before each change and give each act the effect those rules establish. If several acts take effect together, apply the governing rule for their combined effect. For example, if an appointment and an approval have the same effective time, check whether the appointee had to hold office beforehand. For an uncertain order try each admissible one, including simultaneous effect where allowed. Separate a result common to all orders from one requiring better evidence. Revisit the outcome if a competent decision later changes the effect of an earlier act.
 
 Trace each surviving claim to its current counterpart. A replacement performer might help discharge a duty without taking it over. Find what remains owed for earlier conduct and what can still be demanded for the future. After a breach, identify separately who can seek what remedy, before whom and by when. A right to complain need not carry a power to suspend the contested action.
 

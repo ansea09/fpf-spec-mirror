@@ -6,12 +6,12 @@ section_id: "A.2.6:11"
 section_title: "Archetypal Grounding - Worked Examples"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.6/A.2.6__012_archetypal-grounding-worked-examples.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.6 — Unified Scope Mechanism (USM): Test Scope Membership and Combine Scopes"
   - "A.2.6:11 — Archetypal Grounding - Worked Examples"
-line_start: 8333
-line_end: 8413
+line_start: 8431
+line_end: 8511
 dependencies:
   - "A.1.1"
   - "A.15.1"
@@ -110,5 +110,5 @@ Can an evaluation made in one setting support a decision in another? Identify wh
   * **Window and stop:** the 180-day window runs from `2026-07-25` up to but excluding `2027-01-21` and closes earlier if pipeline `P` or `P-prime`, either feature-sense edition, or the tested mapped subset changes. If a record, carrier, or edge is missing or stale, the window closes, or a named dependency changes, stop before translation and reopen the check. Proceed only with A.10 `RelianceDisposition=pass` for this bounded use.
   * **Boundary:** the path supports neither feature-kind substitution, a target outside the tested subset, material release or assurance, nor a claim that deployment occurred. No assurance claim is made; a material release use stays with its direct release rule, and an actual assurance claim uses B.3.
 * **Guard:** bind `translatedScope := deriveTranslatedScope(G, B-training-device-feature, C-device-feature-scope-translation, ProductReferenceScheme)`, then evaluate `evaluateMembership(TargetSlice, translatedScope, InterpretationBasis)`; separately require the chosen formality predicate. The translated scope covers only the tested mapped subset.
-* **Outcome:** admit only a target slice in the returned subset after checking every relevant selector, including the pipeline. A justified mapping from `Training.F` to `Device.F-prime` establishes only the feature part. If the claim requires pipeline P and P-prime falls outside that condition, the target is outside the translated scope. If the question is whether P-prime also attains the performance bound, look for grounds that it preserves the relevant scoring behavior on the specified cohort or for an evaluation of P-prime. Until those grounds are available, the training result leaves that performance question open.
+* **Outcome:** admit only a target slice in the returned subset after checking every relevant selector, including the pipeline. A justified mapping from `Training.F` to `Device.F-prime` establishes only the feature part. If the claim requires pipeline P and P-prime falls outside that condition, the target is outside the translated scope. If the question is whether P-prime also attains the performance bound, look for grounds that it preserves the relevant scoring behavior on the specified cohort or for an evaluation of P-prime. For ordinary empirical binary ROC AUC, use the same labelled cases and finite nonnegative weights, with positive total weight in each class. Compare each positive case with each negative one. Count 1 if the positive scores higher, ½ for a tie and 0 otherwise. AUC is the mean of those values weighted by the product of the two case weights. If both pipelines give the same comparison for every pair, they give the same AUC. If any change, recompute or bound the mean and compare it with 0.92. Until grounds for the bound are available, the training result leaves that performance question open.
 

@@ -6,12 +6,12 @@ section_id: "F.16:8"
 section_title: "Worked micro-example"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__009_worked-micro-example.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:8 — Worked micro-example"
-line_start: 150825
-line_end: 150882
+line_start: 151252
+line_end: 151309
 dependencies:
   - "A.10"
   - "A.15"
@@ -52,7 +52,7 @@ keywords:
 
 #### F.16:8.0 - A complete constructed availability case
 
-**Question and gain.** To teach how a promise determines what to observe, compare a promise about a whole period with one about each of its parts. First ask when different histories count as equally good under the rule. If only total available time matters, rearranging outages within the period leaves the verdict unchanged. If every day is judged separately, the distribution among days can decide the outcome. In this service example the period is June. What can the evaluator establish from a single monthly total?
+**Question and gain.** To teach how a promise determines what to observe, compare a promise about a whole period with one about each of its parts. First ask when different histories count as equally good under the rule. If only total available time matters, rearranging outages within the period leaves the verdict unchanged. If every day is judged separately, the distribution among days can decide the outcome. In this service example the period is June. What can the evaluator establish from a single monthly total? Give the June rule below and the total of 40 minutes unavailable out of 43,200 fully observed minutes. Ask for the conclusion and its grounds before showing when the outages occurred. Then use the complete trace to check the answer.
 
 **Inputs and direct rules.** This is a constructed case, not a report of observed service performance. Take as independently admitted inputs the service-delivery Work `Delivery-June` and evaluation Work `Evaluation-July-1`, with their performers' A.13 cores and A.15.1 admissions already established.
 
@@ -62,7 +62,7 @@ The exact A.2.3 promise clause `Availability-June` concerns the delivery Work's 
 
 The observation's subject, characteristic, window, unit and complete coverage are premises of this case; an alarm log without that measurement basis could not replace it. No distinct indicator relation or F.9 correspondence is needed.
 
-**Application and result.** During `Evaluation-July-1`, the evaluator enacts the declared evaluation Method through the A.6.1 application `Availability-Application-June` with `availableMinutes=43160`, `totalMinutes=43200` and `threshold=0.999`. The application calculates `43160/43200 = 0.999074074...`, compares it with `0.999`, and returns `Met` on the declared acceptance scale.
+**Application and result.** The evaluator’s Work `Evaluation-July-1` enacts the declared evaluation Method through the A.6.1 application `Availability-Application-June` with `availableMinutes=43160`, `totalMinutes=43200` and `threshold=0.999`. The application calculates `43160/43200 = 0.999074074...`, compares it with `0.999`, and returns `Met` on the declared acceptance scale.
 
 If a separately recovered F.10 rule maps `Met` to `ClauseStatus=Satisfied` for this clause and window, that status can be reported; the application result alone is already the worked conclusion.
 
@@ -76,7 +76,7 @@ With 40 confirmed minutes lost and four unobserved, the rest available, both ver
 
 **Change only the acceptance rule.** Suppose it counts every unobserved minute as downtime. The calculation now counts 44 minutes and returns `NotMet`. The total time the service was actually unavailable is still uncertain. If the provider also promised to deliver a complete trace, check delivery of that trace separately. For the author, varying the rule while keeping the observations fixed lets the reader see which conclusion came from the agreement.
 
-**Which histories bring out a missing distinction?** For a daily promise of 99.9%, each 1,440-minute day allows 1.44 minutes lost. Find a total too large for one day but small enough to spread over all thirty. In whole minutes each day can lose one. Forty already force a daily failure. Any total from two to thirty permits both verdicts. Pick thirty. Losing them on one day fails the daily test, one a day passes. Both meet the monthly rule. For continuous durations even forty minutes can fit if distributed evenly. Each day would lose 1⅓ minutes, within the 1.44-minute limit. Thus total loss can leave the daily verdict open. A sufficient bound on the worst day can settle it. To let readers choose what to retain, give them the promise and records before showing the grouping.
+**Which histories bring out a missing distinction?** For a daily promise of 99.9%, each 1,440-minute day allows 1.44 minutes lost. Find a total too large for one day but small enough to spread over all thirty. In whole minutes each day can lose one. Forty already force a daily failure. Any total from two to thirty permits both verdicts. Pick thirty. Losing them on one day fails the daily test, one a day passes. Both meet the monthly rule. For continuous durations even forty minutes can fit if distributed evenly. Each day would lose 1⅓ minutes, within the 1.44-minute limit. Thus total loss can leave the daily verdict open. A sufficient bound on the worst day can settle it. To let readers choose what to retain, give them the promise and original records before showing this comparison or asking about the distribution by day.
 
 #### F.16:8.1 - Applying the canvas to a multi-source availability case
 
@@ -98,7 +98,7 @@ If alarms indicate a distinct characteristic, recover the rule relating the two,
 
 If the case uses an indicator, apply E.13 only when that indicator is optimized or drives a target, incentive, gate, release argument, reputation signal, repair, or decision. Use F.9 when the claim depends on whether the local meanings of *alarm state* and *unavailable service* correspond.
 
-**Result.** A System performs evaluation Work, enacts the evaluation Method, and applies the declared availability rule to June's in-scope observations. The A.6.1 application binds those inputs and returns a result on the declared acceptance scale.
+**Result.** The evaluating System applies the declared availability rule to June's in-scope observations. That evaluation Work enacts the evaluation Method. The A.6.1 application binds those inputs and returns a result on the declared acceptance scale.
 
 Map the result to `ClauseStatus=Satisfied` or `ClauseStatus=Violated` only through the exact F.10 rule. When the available evidence permits both threshold outcomes, state what remains open. Report `EvidenceStatus=Inconclusive` or `ClauseStatus=Pending` only when the corresponding F.10 rule supports that status. Preserve any result the local acceptance scale prescribes.
 

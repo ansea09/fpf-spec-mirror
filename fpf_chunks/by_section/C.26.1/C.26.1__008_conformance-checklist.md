@@ -6,12 +6,12 @@ section_id: "C.26.1:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.1/C.26.1__008_conformance-checklist.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.26.1 — Probe-Coupled Boundary Interaction"
   - "C.26.1:7 — Conformance Checklist"
-line_start: 74649
-line_end: 74669
+line_start: 74803
+line_end: 74823
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -21,6 +21,7 @@ dependencies:
   - "A.6.P"
   - "B.3"
   - "C.16"
+  - "C.16.MR"
   - "C.25"
   - "C.26"
   - "C.26.2"

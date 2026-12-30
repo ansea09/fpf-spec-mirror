@@ -6,12 +6,12 @@ section_id: "A.3.1:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1/A.3.1__007_bias-annotation.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.1 — U.Method: Reusable Way of Doing with Explicit Applicability"
   - "A.3.1:6 — Bias-Annotation"
-line_start: 11116
-line_end: 11129
+line_start: 11231
+line_end: 11245
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -49,7 +49,8 @@ The following biases obscure method identity:
 * **software-notation bias**: code, algorithm, workflow, or programming-paradigm language becomes the default ontology for every method;
 * **mechanism-overread bias**: law-governed mechanism or formal-substrate material is treated as if it already selected the project method;
 * **holder-as-method bias**: a team, system, supplier, or capability holder becomes the method name;
-* **semio-bias**: the discussion shifts to wording, a document, publication, or evidence face before the reusable action and its boundary have been stated.
+* semio-bias: the discussion shifts to wording, a document, publication, or evidence face before the reusable action and its boundary have been stated.
+* The form supplies the words but leaves the work open. For a field headed “intended result”, recover what the performer will act on, the effect or answer sought and how to tell when the work has succeeded. Try an interruption or a different operation with the same final result (§4.1).
 
-Use one concrete test in every case: can the reader state the reusable action, its participants, applicability, intended result, and stop? If yes, identify the `U.Method`; apply A.3.2 when a method-description membership claim is needed and A.15.2 when planned Work is being described; and state only those enactment, evidence, or other relations that obtain. If not, keep the source phrase unresolved or use the subject pattern shown in §4.
+Try stating the reusable action, the kinds of participants, the conditions of use, what the performer must do or avoid, the limits during the work, the intended result and when to stop. For an existing method, show what in the source or the work supports that reading. For a new design, show how the proposed action would produce the result and what would keep the work within the stated limits and rules (§4.1). If the account suffices, identify the `U.Method`. Apply A.3.2 to a claim of method-description membership and A.15.2 to a description of planned Work. State only those enactment, evidence or other relations that obtain. If the account falls short, keep the source phrase unresolved or use the subject pattern shown in §4.
 

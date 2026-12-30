@@ -6,12 +6,12 @@ section_id: "E.14:6"
 section_title: "Archetypal Grounding (System and Episteme cases)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.14/E.14__009_archetypal-grounding-system-and-episteme-cases.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.14 — Human-Centric Working-Model: Readable Claims and Recoverable Assurance"
   - "E.14:6 — Archetypal Grounding (System and Episteme cases)"
-line_start: 130480
-line_end: 130533
+line_start: 130901
+line_end: 130954
 dependencies:
   - "B.3.5"
   - "C.13"
@@ -38,7 +38,7 @@ keywords:
 
 #### E.14:6.2 - `U.Episteme` - Working-Model first; Logical, Mapping, and exact empirical support as appropriate
 
-* **Publication (Working-Model).** Does the inspection chart represent the measured vibration? The same curve could show a limit. Its legend may settle the intended meaning. For correspondence to actual measurements recover the series and how it was plotted. Peak and root mean square can differ even for the same channel, units and interval.
+* **Publication (Working-Model).** Does the inspection chart represent the measured vibration? The same curve could show a limit. Its legend may settle the intended meaning. For correspondence to actual measurements recover the series and how it was plotted. Peak and root mean square can differ even for the same channel, units and interval. Check the calculation used for the chart against the quantity the inspection rule calls for. To rely on the readings for a particular pump, also check which sensor was connected to that channel then and which pump it was measuring.
 * **Assurance (downward grounding).** If interpretation alone suffices, stop there. Use Mapping for the channel names and Logical support for the rule relating chart values to readings where needed.
 
   When observation supplies the needed basis, retain the target claim, supported result, scope and temporal qualification required by the use.
@@ -52,7 +52,7 @@ keywords:
 
 #### E.14:6.3 - Pump-vibration measurement: short recognition, exact assurance underneath
 
-**Recognition text.** `Pump-37 vibration at 09:00 was 2.1 mm/s with stated uncertainty 0.2 mm/s under the current inspection method.` This answers a request for the stated reading at 09:00. If the reader must decide whether maintenance is due, find the applicable criterion, its operating conditions and whether the reading resolves it given the uncertainty. A decision about starting work also depends on the authority and other conditions required for that action.
+**Recognition text.** `Pump-37 vibration at 09:00 was 2.1 mm/s with stated uncertainty 0.2 mm/s under the current inspection method.` This answers a request for the stated reading at 09:00. If the reader must decide whether maintenance is due, find the applicable criterion, its operating conditions and how that criterion treats uncertainty. Look up how the inspection method defines the reported 0.2 mm/s before using it. A standard uncertainty alone supplies no hard bound on the error. Apply the decision rule to the reading under the observed conditions. If that leaves the maintenance question open, say which further observation or rule is needed. A decision about starting work also depends on the authority and other conditions required for that action.
 
 **Assurance text.** Suppose we need empirical grounds for attributing the measurement to the station.
 

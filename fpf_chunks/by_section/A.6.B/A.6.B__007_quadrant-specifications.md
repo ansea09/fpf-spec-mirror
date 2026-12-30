@@ -6,12 +6,12 @@ section_id: "A.6.B:5"
 section_title: "Quadrant specifications"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.B/A.6.B__007_quadrant-specifications.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.B — Boundary Norm Square (Laws / Admissibility / Deontics / Work‑Effects)"
   - "A.6.B:5 — Quadrant specifications"
-line_start: 16943
-line_end: 17065
+line_start: 17063
+line_end: 17185
 dependencies:
   - "A.10"
   - "A.2.3"
@@ -59,18 +59,19 @@ keywords:
   - "direct obtaining conditions"
   - "entry predicates"
   - "evaluated findings"
-  - "evaluation"
+  - "finding"
   - "individual institution"
   - "laws"
   - "not a duty.)"
   - "observable effects and evidence"
+  - "observed condition or support relation it reports"
   - "or (iii) assert evidence existence or measurement outcomes (those are E-*)"
   - "or (iii) assign responsibility or enforcement (that is D-*)"
   - "or MAY) as operators inside the law or definition itself"
-  - "or observation that settles it and any evidence used for reliance"
   - "responsibility"
   - "then establish the E result under its own predicate"
   - "they report adjudicable results rather than obligations"
+  - "what establishes it and any evidence used for reliance"
   - "”) used as operators inside L- or A- predicates (should be D- that references L-/A-)"
 ---
 
@@ -106,7 +107,7 @@ EntityOfConcern need not itself be a description and may be Work.
 
 **Adjudication.** Inspect the declared entry rule and its inputs to establish the A claim. Evaluating that predicate establishes whether the condition holds for the named action or application. To report an entry decision in E, establish the result of the applicable decision rule for that action and window. The predicate evaluation can suffice when the rule makes it the decision.
 
-**Canonical form.** State the predicate in words or symbols.
+**Canonical form.** State the predicate in words or symbols. Check the entry rule in each direction. Could it admit a case without this condition, perhaps by another route? If it excludes every such case, write “admissible only if …”. Could it refuse a case that meets the condition, perhaps because another prerequisite fails? If it admits every case meeting the condition, write “admissible if …”. Use the following forms when both directions hold.
 
 * “A request is admissible iff …”
 * `admissible(x) iff P(x)` (conceptual form; no particular syntax is required)
@@ -167,14 +168,14 @@ The assertion states and supports a claim about the relation. Fields, publicatio
 
 #### A.6.B:5.4 — Quadrant E: Work‑Effects & Evidence
 
-**Intent.** State an actual occurrence, evaluated finding, observed condition or evidence-support claim. Settle it from the actual work, evaluation, observation, or carrier conditions required by its predicate.
+**Intent.** State an actual occurrence, evaluated finding, observed condition or evidence-support claim.
 
-**Adjudication.** From actual work, evaluation or observation under the claim’s subject predicate. A record can support that judgment through its evidence relation; its presence alone does not settle the claim.
+**Adjudication.** Establish the facts the subject predicate requires. For an actual change apply A.3.4. For Work, an evaluation or an observation, establish the occurrence that the claim needs. When the claim concerns a record itself, check its existence or the condition asserted of it. For a claim about what the record reports, establish how the record supports that judgement.
 
 **Canonical form.** Write the ordinary result first, then make recoverable only what settles it:
 
 1. the predicate and object that the claim concerns;
-2. the participants, work or evaluation occurrence, scope/window, comparison frame, and other conditions required by that predicate; and
+2. the participants, occurrence (including Work or evaluation when applicable), scope/window, comparison frame, and other conditions required by that predicate; and
 3. the evidence or source-use relation when the receiving use needs that support; identify the supporting carrier only when carrier identity matters to that use. A carrier may support the claim but does not create the work, effect, or finding.
 
 When permission wording is current, use the branch in §4.5 for the occurrence or finding, its failure test, predicate, and subject-pattern locator; do not repeat that subject-question catalogue here.
@@ -189,7 +190,7 @@ When permission wording is current, use the branch in §4.5 for the occurrence o
 
   If the attribution finding questions a premise consumed by Work admission, recheck that premise and the dependent claims. If a duty or commitment is also claimed, express it separately in `D-*`.
 
-**A.7 EntityOfConcern binding.** An `E-*` claim episteme concerns the work effect, evaluated finding, evidence relation, or carrier condition named by its predicate. A record or carrier is a separate object and becomes the concern only when its existence or condition is itself the claim.
+**A.7 EntityOfConcern binding.** An `E-*` claim episteme concerns the occurrence, work effect, observed condition, evaluated finding, evidence relation, or carrier condition named by its predicate. A record or carrier is a separate object and becomes the concern only when its existence or condition is itself the claim.
 
 **Required references.**
 

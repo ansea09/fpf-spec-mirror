@@ -6,12 +6,12 @@ section_id: "B.5.MPC.IC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC.IC/B.5.MPC.IC__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.MPC.IC — Choose Indications and Commands for a Required Physical Effect"
   - "B.5.MPC.IC:5 — Archetypal Grounding"
-line_start: 53963
-line_end: 54000
+line_start: 54023
+line_end: 54060
 dependencies:
   - "B.5.MPC"
   - "B.5.MPC.R"
@@ -58,5 +58,5 @@ Suppose the attendant has to stop admitting from the second queue at a **specifi
 
 Instead give the attendant two tickets for the second queue. Admit one person per ticket and collect the ticket. Now the total will be `24 + 4 + 2` however the groups interleave. The [balance](https://fpf.tools/C.29.BB:4.3) rests on the commitment of all four to enter and on exclusive use of the tickets. A count of four invitations would not suffice.
 
-Change one requirement. At most 29 people may be inside until the demonstrator takes up a post. Even two valid tickets could let the thirtieth person in too early. Hold back the second ticket until the post is occupied. This works if the demonstrator arrives in time to complete admission and the attendant can tell when to release the ticket. If a different helper brings each ticket, who knows which one to hold? Return to §4.1 before allowing the attendants to act independently.
+Now suppose the gallery adds a rule for admission during setup. At most 29 visitors may be inside until the demonstrator takes up a post. Even two valid tickets could let the thirtieth person in too early. Hold back the second ticket until the post is occupied. This works if the demonstrator arrives in time to complete admission and the attendant can tell when to release the ticket. If a different helper brings each ticket, who knows which one to hold? Return to §4.1 before allowing the attendants to act independently.
 

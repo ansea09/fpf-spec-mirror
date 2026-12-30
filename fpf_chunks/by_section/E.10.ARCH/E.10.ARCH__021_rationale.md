@@ -6,12 +6,12 @@ section_id: "E.10.ARCH:13"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.ARCH/E.10.ARCH__021_rationale.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.10.ARCH — Architecture for Recovering Ontological Meaning in Wording"
   - "E.10.ARCH:13 — Rationale"
-line_start: 125985
-line_end: 126018
+line_start: 126414
+line_end: 126447
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -80,13 +80,13 @@ The workable split is whole-span repair in `F.19`, compact recognition and routi
 
 **Alternative or default.** A central preferred-word list makes labels consistent but cannot establish obtaining relations, actual participants, claim-bearing epistemes, or direct rule ownership. Copied local warning tables stay close to each subject but duplicate recognition, drift independently, and displace the subject pattern's working problem. The selected line keeps the useful locality of direct owners and the reuse of one shared entry.
 
-**Bounded comparison and accepted trade-off.** Take the section 0 case in which `MethodDescription_NormalizeCustomer` says “input x is CustomerRow_17” beside `normalize(x)`. Give each distribution the same source sentence, formula, and one applicable recovery entry. A preferred-word list can standardize the label `input`, but that alone leaves open whether it names an argument representation or a declared participant slot. Both a correct subject-local table and the shared architecture can recover `Arg_x` and its correspondence to `CustomerRow_17`, then state the recovered representation relation.
+**Bounded comparison and accepted trade-off.** The explicit interpretation of the argument in §0 settles that use under either arrangement. Retain C.29 for a separate mathematical representation or transfer question.
 
-They yield the same sentence: “In the worked formula `normalize(x)`, argument `x` represents `CustomerRow_17`.” Because that use is already clear here, both approaches can stop at the sentence; C.29 is needed only if a separate mathematical representation or transfer question remains.
+For the disputed choice, take recurring passages that still leave the interpretation open. For each passage, give readers the same starting material and task under both arrangements. Try reaching the rule and acting on it with a local cue and the shared entry. Compare with keeping the rule beside each passage. Which differences in the questions, participants or grounds would a common instruction erase? What separate copies of the same decision would need to change together?
 
 For an unresolved recurrence, a local table offers a nearby lookup; the shared entry may require a cross-reference. In return, the shared distribution keeps the recognition and recovery rule in one maintained place, while copied tables require their copies to be kept consistent.
 
-**Adopt the shared entry with direct-known-rule bypass**, accepting that possible extra lookup to avoid duplicated rule maintenance. Preserve a local realization when its stable field set and remaining use justify it. This qualitative comparison establishes the distribution choice for the stated recurring case; it claims neither measured speed nor a benefit from centralizing the subject rules themselves.
+**Adopt the shared entry with direct-known-rule bypass**, accepting that possible extra lookup to avoid duplicated rule maintenance. Preserve a local realization when its stable field set and remaining use justify it. Use the shared entry where the same recovery still works, readers can reach it in time and the avoided duplication warrants the lookup (§6). This comparison establishes neither measured speed nor a benefit from centralizing the subject rules themselves.
 
 | Source or practice line | Source role and contribution used | Limit | Smallest reopen condition |
 | --- | --- | --- | --- |

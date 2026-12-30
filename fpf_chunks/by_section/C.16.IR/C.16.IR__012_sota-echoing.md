@@ -6,12 +6,12 @@ section_id: "C.16.IR:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.IR/C.16.IR__012_sota-echoing.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.16.IR — Determine What a Measurement Indication Can Resolve"
   - "C.16.IR:11 — SoTA-Echoing"
-line_start: 66756
-line_end: 66771
+line_start: 66916
+line_end: 66931
 dependencies:
   - "A.3.3.PI"
   - "B.5.MPC.R"
@@ -27,7 +27,7 @@ keywords:
 
 **Practice question.** What does an indication determine when an available relation has influential unknowns, lost distinctions or consequential input uncertainty?
 
-Prefer an adequate calibration or estimate with uncertainty. Otherwise use compatible cases or bounds. In §5.1 a 5 V reading gives the open-circuit voltage for one source and hides 10 V for the other. Even for changing voltage a bound on the change can suffice. In §5.2 a measurement settles a threshold question while the exact value remains open.
+Prefer an adequate calibration or estimate with uncertainty. Otherwise use compatible cases or bounds. A bound on the change between observations can suffice to answer a question about the earlier state (§5.1). A threshold can be settled while the exact value remains open (§5.2).
 
 **Measurement-model contribution.** [JCGM GUM-6:2020, §11.4 and §§13.5–13.6](https://www.bipm.org/documents/20126/2071204/JCGM_GUM_6_2020.pdf) distinguishes calibration and analysis functions, permits directly estimating an analysis function, and retains implicit measurement models under a stated local-uniqueness assumption. **Adapt** that direction distinction in :4.1–4.3. When uniqueness is unavailable, :4.4 returns the alternatives needed by the question. The document supplies quantitative measurement-model practice.
 

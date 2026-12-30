@@ -6,12 +6,12 @@ section_id: "B.5.FM:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.FM/B.5.FM__012_sota-echoing.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.FM — Construct a Model for the Question"
   - "B.5.FM:11 — SoTA-Echoing"
-line_start: 55149
-line_end: 55172
+line_start: 55223
+line_end: 55248
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -28,7 +28,9 @@ keywords:
 
 **Construction as a reasoning contribution.** Adapt Nersessian's [2025 account, §3](https://onlinelibrary.wiley.com/doi/10.1111/tops.12777): a useful analogy may have to be built, with its correspondence revised during use. The present method applies that contribution in :4.2–:4.4: select distinctions through a needed consequence, build compatible relations and use a small case to revise the correspondence.
 
-Reusing a calibrated domain model is cheaper when it expresses the proposed change. Constructing another account becomes worthwhile when the available model cannot express a consequential interaction or operation; the vessel and prefix cases show those failures.
+Reusing a calibrated domain model can save work when it expresses the proposed change. Constructing another account becomes worthwhile when the available model cannot express an interaction or operation that matters to the answer. See the vessel and prefix cases.
+
+**Reasoning with a material model.** Frigg and Nguyen, [The turn of the valve](https://d-nb.info/1142693937/34#page=13), §§5–7, distinguish properties exhibited by the model, how they are related to properties attributed to the target, and whether the attribution is correct. In §4.3 use that distinction to work out what to test. [NASA’s similarity parameters](https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/similarity-parameters/) explain the roles of Reynolds and Mach numbers. [Langston, Winski and Rivers](https://ntrs.nasa.gov/citations/20240013900) report how they varied the flow conditions in tests of a high-lift model. Their findings concern those configurations. To use a test for a different wing or flight condition, establish the correspondence for that use.
 
 **Qualitative consequences and application.** The [ISLE explanation by Etkina and Brookes](https://www.islephysics.net/why-isle.html) connects observation, proposed explanation, predicted consequence, testing and application, first qualitatively and then quantitatively. Use that progression in :4.4–:4.6 when a physical prediction needs examination and application. A formal construction can instead proceed from its formation rules and a derivation, as in :5.3.
 

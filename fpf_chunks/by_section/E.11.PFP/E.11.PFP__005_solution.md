@@ -6,12 +6,12 @@ section_id: "E.11.PFP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.PFP/E.11.PFP__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.11.PFP — Framework Publication Form Profile for Markdown"
   - "E.11.PFP:4 — Solution"
-line_start: 129056
-line_end: 129146
+line_start: 129477
+line_end: 129567
 dependencies:
   - "A.3.2"
   - "C.29"
@@ -111,7 +111,7 @@ When the Readme offers selectable examples, start its body with `## Practical en
 
 The Readme explains what its selected examples help the reader do. In the opening, invite the reader to start from the work and question they bring. Apply E.11:4.1 when showing how to use an entry, including one that sounds familiar but answers only part of the question. Keep the index, direct patterns or another finding aid available. Use F.19:4.4 when the reader also needs help interpreting the scope of the catalogue.
 
-Tell readers that they can ask an assisting agent for an explanation or comments in ordinary language. For example, a reader commissioning a method could ask, “I need to decide who will design this way of working. Explain how the method helps me make that decision and which choices the worked case has already made.” Adapt the wording to the reader’s own question and work under F.19.
+Tell readers that they can ask an assisting agent for an explanation or comments in ordinary language. For example, a reader commissioning a method could ask, “I need to decide who will design this way of working. Explain how the method helps me make that decision and how to make any choices the worked case has already made for me.” Adapt the wording to the reader’s own question and work under F.19.
 
 Choose the form by what the reader needs to recover (E.11:4.1). Use either or both as warranted.
 

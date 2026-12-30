@@ -6,12 +6,12 @@ section_id: "C.11:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11/C.11__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.11 — Decision Theory (Decsn-CAL)"
   - "C.11:1 — Problem frame"
-line_start: 63898
-line_end: 63924
+line_start: 64056
+line_end: 64082
 dependencies:
   - "A.10"
   - "A.13"
@@ -69,7 +69,7 @@ When a choice is still open, give the recipient the comparison available now, th
 - What could another observation or calculation change about the choice or its warranted use? What could we still do after getting the answer?
 - Is this still local choice, or has the question moved to a neighboring problem—for example, search, pool policy, selector-result declaration, publication availability, or enactment?
 
-**When advice still hides the decision.** Use `C.11.DUA` when a recommendation or evidence demand still needs its receiving question, demanded work or requirement merits recovered. Return here when a current chooser and options support a local choice. An already adequate choice uses this pattern directly.
+**When advice still hides the decision.** For advice or a request for evidence, use `C.11.DUA` to establish what question it serves, what work it calls for and what is already owed. For optional work, weigh what it could add against its cost. If you already know who can choose now and which options they can consider, use this pattern directly.
 
 **Typical reroutes.** For candidate construction or development, use `C.38`–`C.40` as specified in §4.4; that section also distinguishes pool policy, selected-set publication and enactment. Use `A.13` when agency itself is at issue, or `A.18`/`A.19` when Scale bindings or a declared CharacteristicSpace or reusable predicate are the unresolved question.
 

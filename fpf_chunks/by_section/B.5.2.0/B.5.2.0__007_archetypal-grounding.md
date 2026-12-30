@@ -6,12 +6,12 @@ section_id: "B.5.2.0:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2.0/B.5.2.0__007_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.2.0 — Question Form for Entering Abduction (U.AbductivePrompt)"
   - "B.5.2.0:5 — Archetypal Grounding"
-line_start: 56828
-line_end: 56834
+line_start: 56914
+line_end: 56920
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -42,5 +42,5 @@ A reason to seek an explanation can be a surprise, a possible improvement or an 
 
 A control observation may raise competing explanations of an apparent response improvement without being framed as an anomaly. The abductive result qualifies those explanations; choosing a discriminating probe is a separate C.11 decision.
 
-Suppose a revised theory appears to account for two previously separate results. An opportunity-style prompt asks what could explain this apparent gain in explanatory reach.
+A revised theory appears to explain two earlier findings by one argument. The apparent gain suggests an `OpportunityCuePrompt`: what could explain this increase in reach? Trace each derivation to the premises and the step the findings now seem to share. If the step is common, what lets it account for both findings under their respective conditions? If only the wording is common, the gain in explanatory reach is still open. Compare the change of question in §13.5.
 

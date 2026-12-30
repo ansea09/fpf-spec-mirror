@@ -6,12 +6,12 @@ section_id: "D.6:End"
 section_title: "D.6:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.6/D.6__014_d-6-end.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "D.6 — Multiscale Ethics — Choosing Ends, Means and Your Part in the Work"
   - "D.6:End — D.6:End"
-line_start: 114698
-line_end: 114699
+line_start: 115082
+line_end: 115083
 dependencies:
   - "A.1.CSD"
   - "C.11.CRC"

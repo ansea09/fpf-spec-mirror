@@ -6,12 +6,12 @@ section_id: "C.40.CU:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.CU/C.40.CU__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.40.CU — Develop a Useful and Reproducible Use of a Construct"
   - "C.40.CU:5 — Archetypal Grounding"
-line_start: 104849
-line_end: 104900
+line_start: 105209
+line_end: 105260
 dependencies:
   - "B.1.5.EW"
   - "B.1.5.RS"
@@ -58,7 +58,7 @@ The whole's operating Method includes preparing and inspecting the guide, confir
 
 Apply [§4.5](https://fpf.tools/C.40.CU:4.5). Under a seventy-second limit only four seconds remain for handling after preflight and travel. If handling needs ten seconds, travel can take at most 54 seconds, allowing at most 27 metres at the same speed. Engineering must still establish a suitable path or faster handling. No further route-update comparison can supply either.
 
-A later route branching requirement reopens the removed route-choice operation. B is no longer an adequate way merely because its guide worked on the old path. The developer can retain the fixed-route use while constructing and qualifying the new branch. This is a change in the encompassing application, not proof that the platform lost a previously established general planning capability.
+If later deliveries call for branching routes, establish when the crew or controller can tell which path to take. A route fixed before dispatch may permit advance setup. A choice first possible in motion reopens the route selection that B removed. Success with the guide on the old path leaves the choice in motion untested. The developer can retain the fixed-route use while constructing and qualifying the new branch. This is a change in the encompassing application, not proof that the platform lost a previously established general planning capability.
 
 **Who adapted the service (§4.6)?** The dispatcher saw a closure notice and selected the east branch. The schedule already suggested east for this delivery. The dispatcher could take either branch until the closure. Even a record of the dispatcher reading the notice before choosing leaves open whether it influenced the choice. A time-stamped proposal to take the west branch, followed on receipt of the notice by a message explaining a switch to east because the west branch had closed, would support that explanation. Check who made the proposal and whether the supervisor had already supplied the reason. A different exercise can test whether the dispatcher can find and act on a closure unaided today.
 

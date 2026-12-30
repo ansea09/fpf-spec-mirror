@@ -6,12 +6,12 @@ section_id: "F.15:11"
 section_title: "Regression and stability rules"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.15/F.15__013_regression-and-stability-rules.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.15 — Static and Regression Conformance Harness for Naming and Semantic Unification"
   - "F.15:11 — Regression and stability rules"
-line_start: 150451
-line_end: 150509
+line_start: 150878
+line_end: 150936
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -108,7 +108,7 @@ A later equivalence claim requires an exact Equivalence profile, true predicate,
 Compare the exact status family and value definitions, target, scope, window, source condition, and intended use at `@t0` and `@t1`. Changed time, scale, confidence, or edition does not create a new family or preserve an old result automatically.
 
 **RSCR-F15-E12 (System-role-kind relation stability).**
-Preserve, retire, or restate each exact incompatibility, monotonic kind order, residual qualification, bundle, requirement, or selected `SystemRoleKindRelationStructure` before using it in a naming, assignment, or Work claim. No later description or fused label substitutes for the relation occurrence.
+Preserve, retire, or restate each entry rule and each distinct admission substitution, incompatibility, monotonic kind order, residual qualification, joint-admission bundle or selected `SystemRoleKindRelationStructure` before using it in a naming, assignment, or Work claim. No later description or fused label substitutes for the relation occurrence.
 
 #### F.15:11.7 - Public naming, publication, and currentness
 

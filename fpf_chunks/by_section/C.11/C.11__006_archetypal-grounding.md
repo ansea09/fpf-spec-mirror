@@ -6,12 +6,12 @@ section_id: "C.11:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11/C.11__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.11 — Decision Theory (Decsn-CAL)"
   - "C.11:5 — Archetypal Grounding"
-line_start: 64318
-line_end: 64388
+line_start: 64478
+line_end: 64548
 dependencies:
   - "A.10"
   - "A.13"
@@ -83,7 +83,7 @@ A planning team has three models for predicting restart delays. It needs one for
 
 **Comparison.** Under the agreed mix of shifts the three models miss restart time by 6, 3 and 5 minutes on average. All three can supply the forecast in time. The current comparison supports model 2. Choosing it for staffing does not establish which mechanism caused the delays.
 
-**When another comparison matters.** Suppose tomorrow’s roster includes a previously unrepresented shift. Applying all three models to the same set of comparable logged shifts could change their order. Check whether those logs can be obtained before the roster is fixed and whether the resulting change in staffing would justify the effort.
+**When another comparison matters.** Suppose tomorrow’s roster includes a previously unrepresented shift. What is different about the new shift? Look for logs of shifts with those staffing and operating conditions. Before commissioning a comparison, check whether the logs can be obtained, assessed and used before the roster is fixed and what change in staffing could justify the effort. For a feasible comparison, recover the inputs that would have been known at forecast time and the actual restart times. Use the same comparable held-out cases and revised mix for all three models. If the new shift lacks observations, compare the models in pairs. Multiply the shift’s share by justified lower and upper bounds on the difference in their mean absolute errors there. Add that range to the difference on covered shifts, weighting those shifts by their shares of the new mix. For example, suppose the old mix still describes four fifths of tomorrow’s work. Model 2’s two-minute advantage over model 3 there contributes 1.6 minutes. A disadvantage of eight minutes on the new fifth would just cancel it. A bound strictly below eight on that disadvantage suffices to rank these two. If the needed bounds are unavailable or leave the order open, retain that uncertainty.
 
 **Result.** For the original mix, choose model 2 on its lower error. For the changed mix, return `probe again` if the log comparison is feasible and worth doing. If the logs are unavailable and the previous order cannot be supported for the new mix, report that limit to the planner.
 
@@ -93,7 +93,7 @@ This pattern governs neither open-ended hypothesis generation nor operational ro
 
 A clinical board must decide whether to escalate a patient now or order one more test. It is the board that must choose. In this case its judgement shifts when it considers prognosis before risk or risk before prognosis. Before using either ranking, distinguish a new fact elicited by the discussion from a change of ranking on the same information. Which comparison can support the decision in time, and would another examination change what the board should do?
 
-Identify who will decide at the scale of the decision: the board is the `DecisionSubject`, and `DecisionSubjectGranularity` records that collective scope. For the available actions in the `OptionSet`, distinguish the board’s current information (`BeliefState`) from the expected consequences (`OutcomeModel`). A proposed test belongs in the `ProbeActionSet` when the information could improve the decision enough to justify its `CostToProbe`.
+Identify who will decide at the scale of the decision: the board is the `DecisionSubject`, and `DecisionSubjectGranularity` records that collective scope. For the available actions in the `OptionSet`, distinguish the board’s current information (`BeliefState`) from the expected consequences (`OutcomeModel`). Include available tests in the `ProbeActionSet` while they could inform the choice. For an optional test, compare acting now with what the board could still do by the deadline under each possible report, including no timely report if that can happen. Recommend the test only if that gain warrants its full `CostToProbe` (§4.2.2).
 
 Changes in the patient or the board’s information can change which actions remain available and what to expect. Where the records permit, reconstruct the order, premises and timing of each judgement. Compare orders with equivalent information and account for carry-over from earlier judgements. A difference alone cannot identify its cause or establish a need for active-inference or quantum-like models.
 
@@ -107,7 +107,7 @@ Depending on what the board establishes, it might record
 
 Record which comparison the board used, its conclusion and whether the board acted on it. When the ranking still depends on an unresolved framing choice, retain that uncertainty.
 
-**Whose agreement counts?** A member’s ranking and a board decision can differ. A witnessed vote can establish the decision when the board’s rule gives that vote effect. A rule requiring a signed record adds that condition. The board can decide for itself or act for a larger organization within a mandate. Compare a concert that requires two independently managed orchestras to agree. Establish what each orchestra decided. Their agreement can settle whether the concert will go ahead while leaving them two separate choosers (§§4.2, 4.5.1).
+**Whose agreement counts?** A member’s ranking and a board decision can differ. A witnessed vote can establish the decision when the board’s rule gives that vote effect. A rule requiring a signed record adds that condition. The board can decide for itself or act for a larger organization within a mandate. If a further decision by an independent body is required, establish what each body decided and how the two decisions take effect together. Agreement on a course can leave the bodies separate choosers (§§4.2, 4.5.2).
 
 #### C.11:5.4 - Is the set settled before we place an order?
 

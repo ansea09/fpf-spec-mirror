@@ -6,12 +6,12 @@ section_id: "C.40.CD:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.CD/C.40.CD__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.40.CD — Develop Problems and Ways of Solving Them Together"
   - "C.40.CD:5 — Archetypal Grounding"
-line_start: 104560
-line_end: 104626
+line_start: 104920
+line_end: 104986
 dependencies:
   - "B.5.MPC"
   - "B.5.MPC.R"
@@ -67,7 +67,7 @@ A new conflict A-C creates the triangle A-B-C. Applying two-coloring now exposes
 
 That result supports the next mathematical question: what is the least number of sessions? The triangle requires at least three. The assignment A=1, B=2, C=3, D=1 satisfies every edge, so three suffice and are minimal. The obstruction and construction together answer the new question.
 
-If the receiving project has only two sessions, the new mathematical answer identifies a resource mismatch. Receiving work must change a real conflict condition, obtain another session or accept that the stated assignment cannot be supplied. Merely asking the easier resource question has not removed that requirement.
+If the receiving project has only two sessions, the new mathematical answer identifies a resource mismatch. Check why each pair cannot meet in one session. For a shared instructor, compare the times they are actually needed and whether another instructor can take over. If A, B and C really must each occupy one of the two sessions and none of the three pairs can share one, change a real conflict condition, obtain another session or report that the stated assignment cannot be supplied. Finding the minimum number of sessions answers the resource question. It does not itself give the project a third session.
 
 The successful three-session construction opens a further question when more conflicts are expected: which additions remain compatible with three sessions? Adding A-D invalidates the old assignment because A and D both use session 1. Retain A=1, B=2 and C=3, and move D to session 2. This changed construction satisfies all five conflicts.
 
@@ -85,7 +85,7 @@ After a correct dose the level is `15 − 40/10 = 11 cm`. Conversely, reaching 1
 
 The volume balance supplies a control rule under these assumptions. To build the dispenser, check when the level can actually be read (C.16) and how the controller produces and delivers the intended command (C.29.3). For a missing calculation use C.29.2. If flow continues while the valve closes, [work back from the dose](https://fpf.tools/B.5.MPC.IC:4.1). If another `d` cm³ will pass after the signal, give it at `11 + d/10` cm, provided that level is reached and the valve can respond as assumed. If two different amounts could pass after the same signal at the same level, that setting cannot guarantee exactly 40 cm³.
 
-Suppose the dispenser must also finish within eight seconds. A supplied bound `q(t) ≥ 5 cm³/s` until the target level makes the accumulated outflow at least `5t`, so 40 cm³ is reached within eight seconds under the same ideal model. If no such flow support is available, keep the deadline unresolved or change the physical arrangement. Return to §4.3 if either reaching the level or stopping there comes into doubt.
+Suppose the dispenser must also finish within eight seconds. A supplied bound `q(t) ≥ 5 cm³/s` until the target level makes the accumulated outflow at least `5t`, so 40 cm³ is reached within eight seconds under the same ideal model. A lower bound of 5 at every instant is sufficient. A pause can still leave enough time. Work forward to the deadline. Divide those eight seconds into intervals. For each, take a flow rate you can guarantee as long as the dose is unfinished and multiply by the interval length, counting zero during pauses. Add the volumes. Under ideal shutoff a sum reaching 40 cm³ by the deadline guarantees completion. For example, a pause of up to three seconds still leaves enough time at 8 cm³/s throughout the rest. If shutoff takes time, include that delay and its outflow as above. If the evidence allows both a late and a timely dose, keep the deadline unresolved or change the physical arrangement. Return to §4.3 if either reaching the level or stopping there comes into doubt.
 
 **What can the dispenser measure?** Keep the times as well as the levels. Under the same balance, divide the volume lost between two readings by the elapsed time. The dose and its duration now give the mean flow. Could we tell whether the flow slowed down? First ask whether the **mean** flow was lower in the last second of a two-second dose than in the first. Read the level at the boundary between them. A steady 20 cm³/s and a first second at 30 followed by a second at 10 both deliver 40 cm³ in two seconds. At one second the levels would be 13 and 12 cm respectively. If only these two histories are possible, any exact reading strictly between the start and finish distinguishes them. Their levels differ most at one second. Even there, a possible error of half a centimetre either way would allow a reading of 12.5 cm for both.
 

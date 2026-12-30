@@ -6,12 +6,12 @@ section_id: "A.3.3:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3/A.3.3__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.3 — U.Dynamics: State-Space and Transition-Law Episteme"
   - "A.3.3:5 — Archetypal Grounding"
-line_start: 13886
-line_end: 13967
+line_start: 14010
+line_end: 14091
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -51,7 +51,7 @@ keywords:
 
 Which future change must the model predict? Start with the quantity the decision concerns, then ask what other conditions can change its trajectory even at the same current reading. For example, a reactor team models temperature and concentration with a nonlinear ODE and disturbances. Identify the reactor as the changing subject, specify the two state coordinates, and declare the ODE, disturbances and applicable operating region. The resulting episteme meets :4.1 when those state-space and law claims are present under its reference scheme.
 
-For a thermocouple comparison, the observation relation selects temperature from the modeled state. Align the observed and predicted temperatures over the comparison window, then use the tolerance and validation conditions required by :4.6.
+For a thermocouple comparison, the observation relation can simply select temperature if the thermocouple tracks that temperature closely enough there and then. Check its location, calibration and response time. If the lag matters, account for it before attributing a discrepancy to the reactor model. Align the observed and predicted temperatures over the comparison window, then use the tolerance and validation conditions required by :4.6.
 
 Suppose the controller can use a temperature forecast to set the next input. Under one rule the controller calculates the setting from the forecast. Under another it holds the previous setting. Both rules can produce the same commands throughout a run, even when the controller uses the forecast on every cycle. To tell the rules apart, find an operating condition where the first rule would call for a different setting. Calculate the response under each rule, taking account of when the controller would receive the forecast. Include the response to a late reading if that delay is possible.
 
@@ -69,7 +69,7 @@ An architecture group tracks latency, coupling, operational cost, and change lea
 
 #### A.3.3:5.4 - Knowledge dynamics
 
-A claim portfolio uses belief, evidence weight, source currentness, and contestability as state coordinates. An episteme declaring a Bayesian or likelihood update as the transition law over that claim-state space is `U.Dynamics`. Identify which incoming observation changes a belief coordinate under the update rule. Name the source content used to support or challenge the specified claim for that update.
+For a continuing portfolio of claims, specify what identifies the same portfolio through updates. Trace an incoming observation to the claim it bears on and identify the source content that supports or challenges the claim. A Bayesian rule may update its degree of belief while leaving the next evidence weight, source currentness and contestability unspecified. If you retain those coordinates, say how each may change or why it stays fixed. For a prediction about belief alone, check whether any omitted distinction could change the update (§4.4). An episteme with this portfolio as its `EntityOfConcern` qualifies as `U.Dynamics` when its `ClaimGraph` declares both the state space and the transition law for it (§4.1). Distinguish it from the portfolio it describes.
 
 #### A.3.3:5.5 - Natural physical evolution
 
@@ -109,11 +109,11 @@ Consider a three-state Markov model with this transition matrix. A readout repor
 
 A present readout of 0 merges states with next-1 probabilities 0.1 and 0.7. The readout alone therefore leaves predictive information unresolved. The stationary distribution is `(19/54,13/54,22/54)`.
 
-At stationarity, after readouts `1,0`, the current A/B weights are `2/5,3/5`, so the next-1 probability is `23/50`. After `0,0`, those weights are `73/105,32/105`, giving `99/350`.
+Start from the stationary distribution. For these deterministic readouts, update the weights after each observation. Keep the states that could give that readout and divide their weights by their sum. A zero sum would call the model or observation into question. Use the matrix to predict the next weights before taking in the next observation (A.3.3.PI §5.2). A 1 identifies C. The C row gives weights 0.2 and 0.3 for A and B. After a 0, divide both by their sum, 0.5. The history `1,0` therefore gives current A/B weights `2/5,3/5`. Weight the chances of going to C by these to get `(2/5) × 0.1 + (3/5) × 0.7 = 23/50`. After `0,0`, those weights are `73/105,32/105`, giving `99/350`.
 
 A decision that changes above probability 0.4 takes different actions after these histories. Keeping only the present 0 and the stationary A/B mixture gives `11/32` and loses that difference.
 
-Condition on the available history or retain the resulting predictive distribution. With no information beyond the current 0, the range `[0.1,0.7]` may already answer a weaker question.
+Condition on the available history or retain the resulting predictive distribution. If all you know of the state is the current 0 and you have no grounds for the stationary mixture or narrower weights, the range `[0.1,0.7]` may already answer a weaker question.
 
 The full finite chain is irreducible and aperiodic, and its long-run proportion of readout 1 converges to `22/54`. That long-run result leaves the history-dependent prediction above intact. The finite-chain results are given in [Cambridge's Markov Chains notes, §§9-10](https://www.statslab.cam.ac.uk/~rrw1/markov/M.pdf); the matrix and conditional calculations here are an authored example.
 

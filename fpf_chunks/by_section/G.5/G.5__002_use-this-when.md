@@ -6,12 +6,12 @@ section_id: "G.5:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.5/G.5__002_use-this-when.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.5 — Method-Family Registry, Dispatch and Selected-Set Result Declaration"
   - "G.5:0 — Use this when"
-line_start: 156587
-line_end: 156698
+line_start: 157087
+line_end: 157198
 dependencies:
   - "A.19.SelectorMechanism"
   - "C.11"
@@ -57,13 +57,13 @@ keywords:
 ---
 
 ### G.5:0 - Use this when
-Use `G.5` to declare a selector-facing result to say which candidates remain for later choice, which members are all included for one named use, or why selection stopped (§4.4b). Identify the members of any set returned. The criteria can leave just one candidate, or even none. The members may be method candidates or other identified objects, such as framework editions; the applicable branch below preserves that distinction. State the outcome kind, ordering status, applicable use, basis pins and next use. Give the details for that outcome (§4.4c). The declaration does not prove that any member improved, that work occurred, that a local choice has been made, or that the result is available to an audience.
+Start with what the recipient needs to find out or do. If at least one member is listed, try leaving it out of the proposed use. Check what the rule or agreement requires. Does it leave a choice, include every member in that use or require you to report the full list of eligible alternatives? If you only have a problem and need a method, [look for one](https://fpf.tools/E.11.FIND:4) or [develop one](https://fpf.tools/C.39:4) first. Use `G.5` to tell the recipient which candidates remain for later choice, which members are all included for one named use, or why selection stopped (§4.4b). Identify the members of any set returned. The criteria can leave just one candidate, or even none. The members may be method candidates or other identified objects, such as framework editions; the applicable branch below preserves that distinction. State the outcome kind, ordering status, applicable use, basis pins and next use. Give the details for that outcome (§4.4c). The declaration does not prove that any member improved, that work occurred, that a local choice has been made, or that the result is available to an audience.
 
 Use `Shortlist` or `RankedShortlist` for alternatives retained for later choice. Use `JointUseSet` only when every named member is included for one bounded use. This joint-use branch consumes exact member identities under their own rules; it does not require `MethodRef`, a method-family registry row, or Method classification for framework editions or other non-Method values.
 
 When an earlier choice or another current inclusion basis has fixed the members, use `G.5-6 DeclareSetResult`. Supply their exact refs, named use for `JointUseSet`, inclusion or selection conditions, ordering, next use and sufficient basis pins. Declaring the set neither registers method families nor runs `G.5-3 Select`. For a `JointUseSet` over non-Method members, it is the required branch (CC-G5.46).
 
-For ordinary method-family dispatch, open `G.5` when two or more already admitted Methods are live under grounded selector rows for the same declared task and the current question is the selector-facing set result: which candidates remain admissible, whether the admitted comparison orders them, and whether the result must be a shortlist, narrowed handoff, abstention, or escalation. If the live question is still one local choice among available options, first constitute the exact C.11 choice assertion under its predicate. Reuse existing grounded method-family rows. Create a new reusable row only when the grouping itself must recur, carry family-level policy, be versioned, or be published. Use the crossing, evidence/reliance, assurance, stable public identity and publication branches when their conditions apply.
+For ordinary method-family dispatch, open `G.5` when two or more already admitted Methods are live under grounded selector rows for the same declared task and the current question is the selector-facing set result: which candidates remain admissible, whether the admitted comparison orders them, and whether the result must be a shortlist, narrowed handoff, abstention, or escalation. For one local choice among available options, first identify the chooser and apply the choice rule (C.11 §4.2). State what that rule warrants, including what remains open if it cannot settle a single choice. Reuse existing grounded method-family rows. Create a new reusable row only when the grouping itself must recur, carry family-level policy, be versioned, or be published. Use the crossing, evidence/reliance, assurance, stable public identity and publication branches when their conditions apply.
 
 
 For Method dispatch, resolve each exact A.3.1 Method and the row's independent grouping basis under S1 (§4.2). For generator dispatch, resolve each generator under its subject pattern and the row's grouping basis and signature under S1′. An unresolved member or grouping basis blocks its row. For actual selection, use S3 to recover the application and its bindings. Apply its Work-admission conditions when the account asserts dated Work or the receiving contract requires it. A result declaration alone establishes neither occurrence. S5 governs any separately needed result episteme, public identity and publication claim.
@@ -88,11 +88,11 @@ Registry and dispatch remain the primary concern. A set declaration can communic
 
 #### G.5:0.3 - First-minute questions
 
-- Which decision must the grouping support? Which members and inclusion grounds have already been settled for that use?
-- Which decisions will each recipient make? Are the listed members alternatives for a later choice, or are all designated for one named use?
-- Does the declared comparison justify ordering them?
-- Which eligibility and evidence conditions apply? If promising a feasible combination or menu, what joint choices are allowed and what shared limits affect them?
-- What result can be handed over, and what prevents a complete result?
+- Start with the work the grouping will serve. Check any request or prior decision. Identify which members, if any, are already fixed for this use and what establishes their inclusion.
+- Check what each recipient may still decide under the applicable rule or agreement. Are the listed members alternatives for a later choice, or are all designated for one named use?
+- Locate the comparisons that warrant putting one alternative ahead of another. Leave pairs unordered where no such comparison warrants a ranking.
+- For a new selection apply the eligibility and evidence rules for the task (§4.2 S3). For an established set check the basis for its membership (§4.4b). For a promised menu or combination, try the choices the recipients can make together against the resources and time they share (§4.4b).
+- Use §4.4c to state the result you can hand over. Compare what the recipient can recover with what §4.4c calls for in this outcome. Supply any omitted content already established. For a conclusion or choice still open, trace it back to the comparison, evidence or permission it needs.
 - Does the current question additionally claim actual selection, composition, a relation between meanings, public identity or publication? Open only the applicable branch in §4.2.
 
 #### G.5:0.4 - First output

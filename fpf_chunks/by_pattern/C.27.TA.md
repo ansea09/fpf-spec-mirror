@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.27.TA.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.27.TA — Temporal Aspect: Time Windows, Rhythm, Cadence, and Currentness"
-line_start: 76103
-line_end: 76358
+line_start: 76257
+line_end: 76512
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -187,7 +187,7 @@ A rule may independently require a particular edition, a current authorization o
 
 #### C.27.TA:4.6 - Recovery, Stabilization, Inertia, And Effort Over Time
 
-Which condition counts as recovery? Distinguish return to service from sustained service. For a required stay of duration `h`, find the times from which the condition holds throughout the next `h`. Keep the earliest such time if there is one. If the interval of eligible starts excludes its lower endpoint, give the bound and say whether any proposed start works. A later loss within the required stay rules out a start. With a record ending too soon, return may have occurred while persistence remains open (C.27 §3.5). For total disruption, measure the union of the intervals when the service failed its condition. Establish these intervals from what the parts could supply together. Overlapping local losses can cause a single interruption or leave enough service throughout ([§5.3](https://fpf.tools/C.27.TA:5.3)).
+To establish recovery in use, identify the work a disruption would interrupt and what service would let it resume. For recovery under a service agreement, use its criterion. State which condition you are timing. Distinguish return to service from sustained service. For a required stay of duration `h`, find the times from which the condition holds throughout the next `h`. Keep the earliest such time if there is one. If the interval of eligible starts excludes its lower endpoint, give the bound and say whether any proposed start works. A later loss within the required stay rules out a start. With a record ending too soon, return may have occurred while persistence remains open (C.27 §3.5). For total disruption, measure the union of the intervals when the service failed its condition. Establish these intervals from what the parts could supply together. Overlapping local losses can cause a single interruption or leave enough service throughout ([§5.3](https://fpf.tools/C.27.TA:5.3)).
 
 For effort or inertia, identify when the input could first change the work. Which commitments made earlier still govern what follows? Keep them in the account of actual performance. To assess the effect of changing a rule, compare the courses it could still alter (C.27 §3.3, C.28).
 
@@ -197,7 +197,7 @@ For effort or inertia, identify when the input could first change the work. Whic
 
 “Run a review every Friday while this plan applies” states the intended workshop rhythm. To establish what actually happened, find the relevant dates and occurrences. Apply [§4.4](https://fpf.tools/C.27.TA:4.4) to a release cadence.
 
-Suppose R14 comprises four full reporting weeks, Monday through Sunday. Operations needs at least one release in each week. Four dated release events, one in each week, establish that requirement for R14. A total of four alone establishes an average of one per week and leaves their distribution open. A week with no releases defeats the weekly requirement. A blank in a log establishes that absence when the log covers every release in the week.
+Suppose R14 comprises four full reporting weeks, Monday through Sunday. Operations needs at least one release in each week. Four dated release events, one in each week, show that Operations got that cadence in R14. A total of four alone establishes an average of one per week and leaves their distribution open. A week with no releases defeats the weekly requirement. A blank in a log establishes that absence when the log covers every release in the week.
 
 A support agreement might instead limit the elapsed time between releases to seven days. Consecutive releases on Monday of one week and Sunday of the next meet the one-per-week requirement for those two weeks while leaving thirteen days between releases at the same hour. Two log entries thirteen days apart leave room for intervening releases. To report a breach, establish an interval longer than seven days with no release. A series of confirmed releases spaced at most seven days apart can show coverage even if additional releases went unrecorded. Include releases on either side of R14 when the agreement covers gaps crossing those boundaries.
 
@@ -215,7 +215,7 @@ Identify what each report needs to be current about for the comparison, the rele
 
 For an architectural change, distinguish the time allowed for recovery from the evidence that recovery occurred. In a pump station each maintenance team can meet its own service target by taking its pump offline on demand. Overlapping outages can leave the station short of capacity. The operations service expects a new rule for authorizing outages to reduce hours below required capacity during overlapping outages in R15 compared with the last full cycle under the old rule.
 
-Identify the arrangement in the station independently of its description (A.22, C.30). Compare cycles of equal duration and comparable demand and maintenance load. When could the new rule first change an outage decision? Outages committed earlier can still affect the total. Apply §4.2. A.3.4 concerns the change itself. The following example keeps the questions separate.
+Identify the arrangement in the station independently of its description (A.22, C.30). Compare cycles of equal duration and comparable demand and maintenance load. For the forecast, take the requests for maintenance and work out which outages the new rule could allow together. Include existing commitments. Put the resulting outages on a common time axis. To establish the actual duration of shortfalls, use the recorded or otherwise established outages. During overlaps, compare what the remaining pumps could deliver together with the required capacity. Count each period of shortfall once (§4.6). When could the new rule first change an outage decision? Outages committed earlier can still affect the total. Apply §4.2. A.3.4 concerns the change itself. The following example keeps the questions separate.
 
 ```text
 TemporalAspectStatementClaimContent:
@@ -224,14 +224,14 @@ TemporalAspectStatementClaimContent:
   sourceOrUseBoundaryRef?: the C.30 architecture claim supplying this expected recovery-timing assertion.
   claimOrWorkScopeRef?: A.2.6 claim scope for the pump-station operations service in the two comparison cycles.
   aspectPredicate: recoveryTiming. Total time below capacity during overlaps. Fewer hours below required capacity during overlapping outages in R15 than in the last full cycle under the old rule.
-  temporalReference: release train cycle.
+  temporalReference: the station’s maintenance cycles, timed from the start of each cycle.
   windowOrInterval: all of R15 and the last full cycle under the old rule. Record separately when the new rule first applied to outage decisions.
   measuredReadingRef?: hours below required capacity during overlapping outages in each cycle, including the last full cycle under the old rule, if measured under C.16.
   directRelationDeclarationRef?: A.3.4 transformation declaration, if that relation is current.
   obtainingRelationOccurrenceRef?: omitted here; the expected reduction is not an obtaining transformation occurrence.
   receivingUseRulePatternCitation: A.3.4 for bounded transformation, C.30 for selected architecture structure, and the evidence/result pattern for an observed effect.
-  validityOrCurrentnessCondition?: valid only while the same selected structure, release train, and conflict indicator remain in force.
-  refreshOrReopenCondition?: reopen if the conflict indicator worsens, the release train changes, or the selected structure changes before R15 close.
+  validityOrCurrentnessCondition?: forecast for the specified authorisation arrangement, demand, available capacity and maintenance load.
+  refreshOrReopenCondition?: reassess the forecast if those conditions, the outage commitments or the applicable rule change before R15 closes.
   blockedLocalOverread: compare shortfalls under comparable demand. To attribute a difference to the rule, establish which decisions it could affect and what would have happened under the alternative (C.28).
 ```
 
@@ -239,7 +239,7 @@ TemporalAspectStatementClaimContent:
 
 “Each approval follows its corresponding review” states relative order even without a calendar date ([§4.1](https://fpf.tools/C.27.TA:4.1)). A deadline adds a different constraint.
 
-A review service promises a final answer within two elapsed days of submission. Two reviewers work in sequence. To state the service's timing claim, follow the same request from submission through receipt, handoff and delivery of the final answer. Even if each reviewer answers within two days of receiving it, the final answer can arrive four days after submission. Suppose the first reviewer receives the request at submission, each reviewer finishes within one elapsed day of receiving it, and the transfers to the second reviewer and to the final recipient are immediate. The two one-day bounds then cover the entire promised interval. Waiting before the first stage or after the second has to fit that same interval. For a completed review, the agreed submission and delivery times can give the duration directly.
+A review service promises a final answer within two elapsed days of submission. Two reviewers work in sequence. To state the service's timing claim, follow the same request from submission through receipt, handoff and delivery of the final answer. Even if each reviewer answers within two days of receiving it, the final answer can arrive four days after submission. Suppose the first reviewer receives the request at submission, each reviewer finishes within one elapsed day of receiving it, and the transfers to the second reviewer and to the final recipient are immediate. The two one-day bounds then cover the entire promised interval. Waiting before the first stage or after the second has to fit that same interval. For a completed review, the times established for actual submission and delivery can give the duration directly.
 
 A turnaround commitment allows irregular arrivals and deliveries. If the question concerns the rhythm of the work, identify the events meant to recur and the relation their timing must preserve. For example, a second review scheduled before the next publication depends on the phase of the first handoff within each publication cycle. Check that relation over the cycles covered by the claim.
 

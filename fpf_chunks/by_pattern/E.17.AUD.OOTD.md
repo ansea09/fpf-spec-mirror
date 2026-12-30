@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.17.AUD.OOTD.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.17.AUD.OOTD — Clarify the Primary Subject of a Publication Unit (PublicationUnit Primary-Subject Discipline)"
-line_start: 135211
-line_end: 135591
+line_start: 135624
+line_end: 135998
 dependencies:
   - "A.10"
   - "A.15"
@@ -120,15 +120,9 @@ Without a named publication-unit discipline:
 >
 > It becomes necessary when local repair is no longer enough and the publication unit still shifts among subject, concern, description, carrier, process, or downstream use while sounding unchanged.
 
-First recover what the reader needed to understand, choose or do before this text was written. Ask where the property or relation in that question could arise. The reader may need an account of how a practice repeatedly produces a result, while the draft explains one participant’s choice. Trace what that choice establishes about the practice. Keep the incident as the subject when the request concerns that incident. When the wider question remains, recover the organization or rule that connects the pertinent cases and show the reader how to use it (C.39.QR:4.1, C.39.SA:4).
+Start with what the reader needs to understand, choose or do. Use the request and the work in which the reader will consult the unit. When reusing an earlier text, compare this need with the one it originally served. Ask where the property or relation in that question could arise. The reader may need an account of how a practice repeatedly produces a result, while the draft explains one participant’s choice. Trace what that choice establishes about the practice. Keep the incident as the subject when the request concerns that incident. When the wider question remains, recover the organization or rule that connects the pertinent cases and show the reader how to use it (C.39.QR:4.1, C.39.SA:4).
 
-Examples of statements that clarify a unit’s scope include:
-- `this memo is about the architecture boundary, not yet about the rollout plan`;
-- `this review note is about the incident episode and the observed contrast, not yet a production-action recommendation`;
-- `this comparison sheet is about the options under review, not yet about approval or the downstream decision`;
-- `this semio note is about one pattern section or publication form, not the wider architecture policy around it`.
-
-If that is the clarification you need, start here.
+Check the reach of the proposed answer. A single covered failure can refute the claim that every member meets a requirement. To establish compliance for all, give grounds that cover every member under the stated conditions (§5.1). If a passage only raises a question, identify the part of the reader’s work that calls for that question. Keep the enquiry distinct from its eventual finding (§5.4). Use §4.3 for a short scope declaration.
 If the problem is still confined to one vague local lexical head, start with `E.17.AUD.LHR` (`Local Head Restoration`).
 
 #### E.17.AUD.OOTD:4.1.a - Plain working terms
@@ -186,9 +180,9 @@ Consider how the reader could consult this material:
 | **Retain one unit with one declared primary subject** | one question explains why the reader needs the connected subjects and moves together | the umbrella is a vague label hiding unrelated subjects or uses |
 | **Declare an explicit transition inside one short unit** | the same reader and bounded use need a small ordered shift, and naming the from/to subject, concern, or move costs less than a split | the transition leaves a change of use unclear, especially in an extract |
 | **Retain one multi-subject unit with marked sections** | the sections have clear local headings and moves, their dependency or shared decision question makes joint reading useful, and one scope/non-scope declaration prevents overread | section boundaries still leave audience, claim, or permitted-use changes hidden |
-| **Split into separate units** | a split permits needed reuse, access or approval that a combined unit would prevent or make too costly | the combined unit meets all requirements and the split adds cost without sufficient benefit |
+| **Split into separate units** | a split permits needed reuse, access or approval that a combined unit would prevent or make too costly | the combined unit already serves the readers’ purposes, including any necessary reuse, access and approval, and the split adds cost without sufficient benefit |
 
-Compare the work and risk of feasible arrangements serving the intended uses. Independent reuse or approval may require a separate section within the same publication. When the decision turns on a relation between two subjects, keep the comparison and its grounds available together in one passage or in connected, marked sections. Where there is no truthful umbrella subject or joint use, treat the material as separate units or split it. Give connected subjects their own headings when that helps the reader follow the relation. Expected savings in reading effort can guide a design choice. To report what particular readers actually understood, use evidence from their reading.
+Compare the work and risk of feasible arrangements serving the intended uses. For independent reuse, follow a reader’s intended inference or action with just the proposed extract and what that reader can obtain in time. Restore a missing premise or its accessible source before relying on the extract for that use (§5.3). Independent reuse or approval may require a separate section within the same publication. When the decision turns on a relation between two subjects, keep the comparison and its grounds available together in one passage or in connected, marked sections. Where there is no truthful umbrella subject or joint use, treat the material as separate units or split it. Give connected subjects their own headings when that helps the reader follow the relation. Expected savings in reading effort can guide a design choice. To report what particular readers actually understood, use evidence from their reading.
 
 #### E.17.AUD.OOTD:4.3 - Ordinary declaration and optional diagnostic
 
@@ -276,7 +270,7 @@ Either finding can guide an interface decision. Where a broader assessment also 
 An incident note begins as a comparative review of timing variance and operator context.
 It ends as if it already recommends a production action.
 
-The incident may stay the primary subject while the move changes from comparison to recommendation. Mark the change if the reader needs both. To communicate an existing approval, cite its authoritative outcome and scope. For a status inquiry, identify the pending approval and who holds the authority. Take the proposal and its grounds to that authority when the commission or a duty requires it.
+The incident may stay the primary subject while the move changes from comparison to recommendation. Mark the change if the reader needs both. To communicate an existing approval, cite its authoritative outcome and scope. For a status inquiry, check what the applicable rule and the available decisions establish. Was approval required, granted, deferred, refused or still pending? If a decision is outstanding, identify who can make it. Take the proposal and its grounds to that authority when the commission or a duty requires it.
 
 Use `C.11` if the new text chooses among already available actions. If an actual approving communication and an instituted permission matter, keep the `A.2.9` communicative Work and the `A.2.8.PER` grant relation separate. Use `A.21` only when a current `OperationalGate(profile)` publishes a gate decision.
 
@@ -294,10 +288,10 @@ If the commissioned question is the packaging strategy itself, inspect what the 
 #### E.17.AUD.OOTD:5.4 - Unit stabilizes and bounded comparison becomes primary
 
 A review note first shifts between the selected interface boundary, the move it is making over the current evidence, and the rollout implications around that boundary.
-Suppose the incident log records the catalogue sending an update and checkout rejecting it. The reviewer narrows the note to the interface question the incident raises:
-`The catalogue sent an update and checkout rejected it. Which of the two proposed interfaces would tell the shop operator that checkout rejected the update? Trace a rejection through each interface to what the shop operator can see.`
+Suppose the incident evidence establishes that the catalogue sent an update and checkout rejected that same update. The review group asks for a question to put to the designers before selecting an interface. The reviewer opens the note with its scope. “The operator needs to recognise rejection in time to respond. We are asking how to compare the two proposals for this purpose. Rollout remains outside this enquiry.”
+`The catalogue sent an update and checkout rejected it. Which of the two proposed interfaces would tell the shop operator that checkout rejected the update? Trace a rejection through each interface to what the shop operator can see. Could a timeout with no rejection give the operator the same message? Trace other possible outcomes to what the operator could learn from the reply or a permitted status lookup. Include a late or missing reply where possible. Can the operator recognise rejection of this particular update when the answer is needed?`
 
-At that point the same unit already holds one stable primary subject, one carried comparison move, and one outside-work boundary.
+The note now frames a comparison of the two interfaces for one use. Readers can see why recognition matters and what remains to be established. The note makes no finding about either design.
 `PublicationUnit Primary-Subject Discipline` has done its job.
 If the remaining question is now one bounded comparison between the already pinned options over the same evidence, use `E.17.ID.CR` for that contrast. The unit needs no further stabilization for this purpose.
 
@@ -322,7 +316,7 @@ A release-readiness group needs one packet for one meeting. The packet contains 
 2. **Incident evidence** — summarizes the observations that discriminate between those alternatives.
 3. **Rollout constraints** — states constraints the later approval decision must respect, without assigning work or granting approval.
 
-The local one-subject heuristic does not force three documents. The packet has one umbrella subject that fits all three sections—`the evidence and constraints needed to review the interface-boundary choice`—and one bounded use: inform the review, not approve rollout. Keeping the three section-level subjects together avoids navigation and synchronization cost, and the headings distinguish each section’s move from the others.
+The local one-subject heuristic does not force three documents. The packet has one umbrella subject that fits all three sections—`the evidence and constraints needed to review the interface-boundary choice`—and one bounded use: inform the review, not approve rollout. The headings distinguish the three moves. Compare the work of locating and keeping separate accounts in step with the work of finding and updating the relevant sections in one packet.
 
 An unsectioned version is rejected because readers cannot see the subject and move changes. A short narrative with only one small shift may instead declare that transition. Reconsider separate publication when the rollout section starts assigning responsibility, serves another audience, needs independent reuse, or becomes an approval input with its own reliance boundary. Split if a section in the packet cannot meet those needs or the split saves enough work or risk to justify maintaining the connection.
 
@@ -349,7 +343,7 @@ To counter that bias, name the primary subject, concern, carried move, downstrea
 7. **CC-OOTD-7 - Neighboring-pattern boundary is explicit.**
    If an entityOfConcernRef-preserving transform, explanation, bridge, comparative-review, ontology, gate, approval, or execution claim becomes primary, use the neighboring pattern that defines or constrains that claim.
 8. **CC-OOTD-8 - Claim-bearing lens is stated when needed.**
-   If a claim or downstream use materially depends on a minimal modeling lens, `C.2.1` projection, or downstream-decision policy, state that lens, projection, or policy.
+   If a claim or downstream use materially depends on a minimal modeling lens, `C.2.1` projection, or downstream-decision policy, state the part the reader needs. When using a model, show how to identify what it describes and how the modeled relation bears on this claim (E.17.AUD §4.8). For the projection, identify the same entity on both sides (§4.1.b). For a policy, show which provision applies and why.
 9. **CC-OOTD-9 - Choose a suitable unit architecture at justified cost.**
    Retaining one unit, declaring a transition, keeping a sectioned multi-subject unit, or splitting is chosen from the current reader, use, reuse, dependencies, authority requirements, risks of misreading and costs. The author does not split to satisfy a count and does not retain a vague umbrella to avoid a necessary split.
 

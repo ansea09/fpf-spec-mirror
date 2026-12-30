@@ -6,12 +6,12 @@ section_id: "A.1.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.1/A.1.1__007_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.1.1 — Bounded Model-Use Structure: Applicability, Use and Expression Coherence (DDD Bounded Context)"
   - "A.1.1:5 — Archetypal Grounding"
-line_start: 4014
-line_end: 4128
+line_start: 4105
+line_end: 4221
 dependencies:
   - "A.1"
   - "A.14"
@@ -55,7 +55,7 @@ Section 0 introduces the press-control case. Suppose someone reports that the pr
    - **Evaluation Work.** `Evaluator-2 : U.System` performs `CoherenceEvaluationWork-23 : U.Work` under `CoherenceEvaluatorAssignment-5` by `CoherenceEvaluationMethod-4`. Apply the same A.13, A.15.1 and F.6 reasoning as in step 5 to these participants. State any needed operation application through its A.6.1 binding.
    - **Result:** C.2.1 separately identifies result episteme `CoherenceEvaluation-23`, which asserts whether the coherence predicate holds; only an exact A.15.PROD inception basis may relate that episteme's first existence to the evaluation Work. The result's assertion, evidence-use relation, and provenance remain distinct.
    - **Next tuple:** Because `PressControllerCode-18` has different claim content, it forms another participant tuple with `PressControlModel-5`; predicate truth for that tuple decides whether another coherence occurrence obtains. Maintenance, method enactment, changed referent, evaluation, result, evidence, and provenance neither substitute for that truth nor enter the relation's participant set or identity.
-7. **Crossing stop.** If a diagnostics crossing matters, first retain the independently identified source and target structures, then record direction, required fit, permitted loss, and claim scope. F.9 governs correspondence between local senses. Omit the proposed crossing from any positive cross-structure member and return `missing CROSS-LOCALITY-BRIDGE governor`. The already governed endpoint relations remain available for their own selections.
+7. **Crossing stop.** If a diagnostics crossing matters, first retain the independently identified source and target structures, then record direction, required fit, permitted loss, and claim scope. F.9 governs correspondence between local senses. Suppose no rule defines the crossing. Omit the proposed crossing from any positive cross-structure member and return `missing CROSS-LOCALITY-BRIDGE governor` (§4.2). The already governed endpoint relations remain available for their own selections.
 
 **Filled A.22 basis for the baseline press-control structure.**
 
@@ -114,9 +114,11 @@ One spanning structure is available only when one exact constituent plurality, r
 
 **Who determines a category?** In [Evans’s Domain Navigator](https://www.domainlanguage.com/articles/context-mapping-an-ai-based-component/) the application takes categories from NAICS, passes a selection to the language model and checks membership of the returned categories. The service’s choice can be on that list and still be wrong for the material. The application also takes up the service’s notion of confidence. Trace the two distinctions separately (§4.6). Keeping the category list fixed while changing services leaves the meaning and use of confidence to be checked. Evans considers a separate classification component. That is a possible redesign.
 
-**Another use of the published model.** Consider a separate example. The published NAICS model is an episteme. F.6 `performedUnderAssignment(ClassificationWork-4, ClassificationAssignment-3)` and actual use of that model content concerning an organization supply the use branch. A positive `NAICSClassificationModelUseStructure` additionally needs exact applicability with `ClassificationClaimScope` as that relation's scope participant, fixed-content coherence with the classification expression, exact applied constraint claims stating which edition and classification distinctions the judgment must preserve, and `NAICSClassificationFrame`: ask which NAICS edition and distinctions govern this classification; use the complete organization for the classification claim; without the complete basis, stop at publication availability or the direct relation that actually obtains. The bare scope or one membership result is not an applied constraint.
+**Another use of the published model.** Consider a separate example. Suppose the organization consists of one establishment. The [2022 US NAICS manual, p. 21](https://www.census.gov/naics/reference_files_tools/2022_NAICS_Manual.pdf#page=21) classifies establishments by primary activity. A company with several establishments can span industries. [Classify each establishment by its own activity](https://www.census.gov/naics/reference_files_tools/2022_NAICS_Manual.pdf#page=75).
 
-When a proposed directional dependency is called *Conformist*, retain its source, target, direction, required fit, permitted loss, and claim scope. Return `missing CROSS-LOCALITY-BRIDGE governor` until a compatible direct relation exists.
+The published NAICS model is an episteme. F.6 `performedUnderAssignment(ClassificationWork-4, ClassificationAssignment-3)` and actual use of that model content to classify this establishment supply the use branch. To establish the full `NAICSClassificationModelUseStructure`, check applicability with `ClassificationClaimScope` as the scope participant of that relation. Compare the classification expression with the fixed model content for coherence. Identify the applied constraints specifying which edition to use and which activities to distinguish. In `NAICSClassificationFrame` the reviewer must consider applicability, assigned use and coherence together to judge the classification of this establishment. With only some of these grounds, report publication availability or the direct relations you can establish. The bare scope or one membership result is not an applied constraint.
+
+When a proposed directional dependency is called *Conformist*, retain its source, target, direction, required fit, permitted loss, and claim scope. Return `missing CROSS-LOCALITY-BRIDGE governor` if no rule defines the crossing. Otherwise test the proposed dependency under that rule and report any failure or lack of evidence separately (§4.2).
 
 **Stale description.** An already recognized Context Map view is six months old while the same already governed applicability, actual-use, and model-expression-coherence relations continue. Its currentness claim can become obsolete; revising the `U.View` episteme or publishing another rendering changes those epistemic and publication objects only. Reidentify each structure using all four discriminators and the continuity rule in section 4.3.
 

@@ -6,12 +6,12 @@ section_id: "B.5.2.0:13"
 section_title: "Worked Prompt Species"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2.0/B.5.2.0__015_worked-prompt-species.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.2.0 — Question Form for Entering Abduction (U.AbductivePrompt)"
   - "B.5.2.0:13 — Worked Prompt Species"
-line_start: 56870
-line_end: 56895
+line_start: 56956
+line_end: 56981
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -46,7 +46,7 @@ In a constructed service case, latency rises from 8 ms to 40 ms under the same d
 An opportunity cue may raise an explanatory question about an indicated advantage without a failure. For example, an unexpectedly stable response in one operating range invites rival explanations of that stability. Whether to exploit the opportunity is a separate action choice.
 
 #### B.5.2.0:13.3 - Probe-style prompt
-A probe-related observation may prompt an explanatory question: which rival explanations predict the measured contrast under the stated perturbation? A comparison of costs or discriminating power can stand on its own. For a decision among available probes use C.11. Neither question requires an abductive prompt.
+A probe-related observation may prompt an explanatory question: which rival explanations predict the measured contrast under the stated perturbation? Comparing the costs or discriminating power of given probes and deciding which to run are separate tasks. Use C.11 for the decision. Neither task by itself requires an abductive prompt.
 
 #### B.5.2.0:13.4 - Specialization-sensitive prompt set
 Use a specialization-sensitive species for its explanatory question in §4.1.1. For example, a measured performance contrast can prompt rival explanations tied to a declared task family and budget. Acquiring a specialist Method or competence bundle instead requires the applicable option or alternative-development decision. Retain task family, threshold, budget and cue provenance in whichever receiving use needs them; prompt publication does not select the acquisition.

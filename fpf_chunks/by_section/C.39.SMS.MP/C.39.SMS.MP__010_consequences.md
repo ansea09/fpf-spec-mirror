@@ -6,12 +6,12 @@ section_id: "C.39.SMS.MP:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS.MP/C.39.SMS.MP__010_consequences.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.SMS.MP — Decide Which Models to Supply and Whom to Teach"
   - "C.39.SMS.MP:9 — Consequences"
-line_start: 99123
-line_end: 99126
+line_start: 99471
+line_end: 99474
 dependencies:
   - "C.22.1"
   - "C.3.3"

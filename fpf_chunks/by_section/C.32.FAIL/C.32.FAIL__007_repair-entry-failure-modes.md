@@ -6,12 +6,12 @@ section_id: "C.32.FAIL:6"
 section_title: "Repair-Entry Failure Modes"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.FAIL/C.32.FAIL__007_repair-entry-failure-modes.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.FAIL — Architecture Failure Recognition and Repair"
   - "C.32.FAIL:6 — Repair-Entry Failure Modes"
-line_start: 92295
-line_end: 92310
+line_start: 92488
+line_end: 92503
 dependencies:
   - "A.10"
   - "A.13"
@@ -70,7 +70,7 @@ keywords:
 | **Evidence collection without a repair question** | Name the affected object and the uncertainty that evidence could settle. Obtain evidence or assurance through its subject pattern when needed; use that result to choose or revise the architecture repair. |
 | **Decision jump** | A repair cue does not select an architecture. Recover adequate candidate or residual information for the intended use. Build what is missing; retain a sufficient existing result. Publication, selection and decision keep their own conditions. |
 | **Source expression substitutes for architecture object** | Use a source term, method word, benchmark result, or generated output as a cue to recover selected structures and characteristics; the applicable subject pattern defines or constrains the architecture claim. |
-| **Software-source overfit** | Software and AI sources can supply repair actions, but the action must be translated to selected structures of the described holon. |
+| **Software-source overfit** | Find what went wrong in the software or AI example, what the repair changed and why it worked. Look for the same dependence by tracing what the local parts supply to one another. Check which local facts support the explanation. If it fails, use §4 to look for another cause. Trace what the proposed repair would supply under local operating conditions. Check whether the recipient could then complete the affected work and whether the repair respects the applicable limits and commitments. Use evidence from that work for any claim that the repair succeeded there. |
 | **Description carrier substitutes for repair** | Architecture descriptions and publication faces can make the problem visible; the repair cue must name the selected architecture object under stress and the repair action. |
 | **Function and characteristic collapse** | Keep user functions and architecture characteristics distinct where they change the repair or comparison; separate record fields are optional. |
 | **Function without bearer** | A functional architecture can remain a provisional candidate while feasibility is unresolved. Claim feasible use only when the required bearers and constraints support it. |

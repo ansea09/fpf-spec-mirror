@@ -6,12 +6,12 @@ section_id: "C.41.SR:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.SR/C.41.SR__007_bias-annotation.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.41.SR — Reconcile Checklist Results Across Shared Work"
   - "C.41.SR:6 — Bias-Annotation"
-line_start: 109194
-line_end: 109199
+line_start: 109554
+line_end: 109559
 dependencies:
   - "A.10"
   - "B.1.5"

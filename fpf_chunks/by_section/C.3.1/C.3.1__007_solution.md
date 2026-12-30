@@ -6,12 +6,12 @@ section_id: "C.3.1:5"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.1/C.3.1__007_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.3.1 — Kind Identity and Subkind Relations (U.Kind and U.SubkindOf)"
   - "C.3.1:5 — Solution"
-line_start: 62407
-line_end: 62427
+line_start: 62557
+line_end: 62577
 dependencies:
   - "A.1"
   - "A.11"
@@ -46,7 +46,7 @@ keywords:
 
 1. **Recover each kind before comparing it.** For each kind, state the candidate domain, membership condition, intended member/non-member contrast, and continuity rule. Use practice/source provenance to locate the declaration, not to decide identity.
 2. **Check admissibility first.** Compare only candidates admissible under both aligned declarations and the stated applicability. `not-applicable` forms no C.3.2 judgment.
-3. **Select a branch (§4.1).** For rule entailment try to satisfy the first criterion while violating the second. For requirements with implications and prohibitions see [C.29.PO §4.2.4](https://fpf.tools/C.29.PO:4.2.4). Check that a proposed exception can occur. Failure to find one proves nothing by itself. Use exhaustive evaluation only for a deliberately closed finite domain. State the branch and where it applies.
+3. **Select a branch (§4.1).** For rule entailment try to satisfy the first criterion while violating the second. For membership criteria built from properties with implications and forbidden combinations see [C.29.PO §4.2.4](https://fpf.tools/C.29.PO:4.2.4). Check that a proposed exception can occur. Failure to find one proves nothing by itself. Use exhaustive evaluation only for a deliberately closed finite domain. State the branch and where it applies.
 4. **Keep observations in their proper role.** A non-exhaustive sample, test run, or extension can support the subkind assertion and expose a counterexample. It cannot close an open-domain obtaining claim.
 5. **Use transitivity within one alignment.** If A implies B at one plant and B implies C at another, where do both implications hold together? Within common applicability inclusion is reflexive and transitive. Mutual inclusion gives classification equivalence. Order the groups if useful, retaining kind identities.
 6. **Separate relation, predicate, and assertion.** Use the readable relation sentence first. Add `R_sub`, a C.2.1 assertion, evidence, or publication only when a named receiver consumes that object.
@@ -61,5 +61,5 @@ keywords:
 
 These two searches suffice. If A can only shrink and B can only grow, both are empty. Cover newly applicable cases separately. Include changes of state as well as changes of rules. Use change lists that cover every possible exception, counting what it takes to obtain them. An item missing from both lists of confirmed members might have qualified for the first time without anyone checking (C.3.2 §7).
 
-For example, one key opened every cabinet due for inspection. The supervisor brings some inspections forward and replaces the key. Try the new key on cabinets now due that were due later under the old schedule. For locks that the old key opened and the new one cannot, check which cabinets are due now. Without a reliable way to locate those locks it may cost less to try every cabinet now due.
+If establishing the change lists would cost more than checking every member of the new A against the new B, use that exhaustive check. See the two changes in §7.
 

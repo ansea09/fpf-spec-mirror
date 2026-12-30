@@ -6,12 +6,12 @@ section_id: "E.10.ARCH:0.3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.ARCH/E.10.ARCH__005_forces.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.10.ARCH — Architecture for Recovering Ontological Meaning in Wording"
   - "E.10.ARCH:0.3 — Forces"
-line_start: 125633
-line_end: 125642
+line_start: 126062
+line_end: 126071
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -68,7 +68,7 @@ keywords:
 | Force | Tension |
 | --- | --- |
 | Shared repair vs subject-pattern focus | FPF needs recurring trigger recognition, but each subject pattern must stay centered on its own EntityOfConcern. |
-| Ontology-first repair vs lexical cleanup | The repair must recover the exact governed object, direct relation and actual participants, or claim-bearing episteme before choosing wording. |
+| Reader’s task and choice of words | Before choosing terms, try the work. Establish exactly which object, relation and participants or which claim the reader needs to distinguish. |
 | Known rule vs restoration detour | Use the rule that defines, constrains, or tests an already recovered object or claim; do not route it through another restoration pass. |
 | Local cue vs duplicated doctrine | A local cue exposes the unresolved question while the recovery method stays with its shared owner. |
 | Semantic area vs placement nest | A semantic area, ontological neighborhood, and pattern nest are different objects. |

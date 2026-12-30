@@ -6,12 +6,12 @@ section_id: "B.5.TC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TC/B.5.TC__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.TC — Compare Theoretical Accounts for a Question"
   - "B.5.TC:4 — Solution"
-line_start: 55635
-line_end: 55709
+line_start: 55719
+line_end: 55793
 dependencies:
   - "B.5.RA"
   - "B.5.RR"
@@ -43,15 +43,15 @@ For rival answers, identify the shared question. Accounts answering different qu
 
 For each account, recover the objects and relations used, what is supplied or assumed, the operation that obtains the answer, and how that answer is interpreted. Follow the reasoning far enough to reproduce the step on which the comparison turns. B.5.TU, B.5.RC and B.5.RA supply application, construction and argument recovery when needed.
 
-Preserve the source's distinctions during this work. If two accounts use *state* differently, explain which information each state retains and what continuation it determines. If a symbol has no counterpart, say what the account does with it before proposing a correspondence. Translate the required objects and operations; a word-to-word substitution alone cannot settle their relation.
+Identify what each source lets you tell apart and why the distinction matters there. If two accounts use *state* differently, recover what information each state retains and which continuations it allows. Try assigning a permitted situation to a state in each account. Where a feature is omitted, vary it within the allowed combinations and compare what can happen under the same action. For an observed case, trace the observations into each account. To infer the actual state, check that some history could have produced the record and give what follows across all such histories. If a symbol has no counterpart, say what the account does with it before proposing a correspondence. Translate the required objects and operations; a word-to-word substitution alone cannot settle their relation.
 
-An account may need information the work lacks. Separate a supplied premise, a proposed premise and a derived result in the explanation. Continue conditionally when that is useful: “Under this independence assumption the minimum is 3; if continuations depend on the incoming route, we must retain that dependency.”
+An account may need information the work lacks. Separate a supplied premise, a proposed premise and a derived result in the explanation. Continue conditionally when that is useful. If the contributions may depend on one another, distinguish a result that requires a particular combination from a bound that holds without it (§4.3).
 
 If you use a collaborator’s proof or a tool’s calculation, recover the interpretation and conditions needed here. Learn or request the decisive operation if it remains unclear.
 
 #### B.5.TC:4.3 - Relate the contributions to the same question
 
-Give competing accounts corresponding inputs and interpret their results in the terms of the question. To find a difference, hold fixed everything one account uses and vary the inputs used only by the other, together where necessary, within the possible combinations. If the required answer changes, the first account alone cannot determine it. If an input is unavailable, identify what it prevents you from deriving and what the other account already supplies.
+Give competing accounts corresponding inputs and interpret their results in the terms of the question. When both use the same inputs, compare the rules step by step. At a difference, derive what each rule gives and follow both results forward. If you can vary a common input that affects this step, try that too, respecting any constraints on combinations. To test for missing information, hold fixed everything one account uses and vary the inputs used only by the other, together where necessary, within the possible combinations. If the required answer changes, the first account alone cannot determine it. If an input is unavailable, identify what it prevents you from deriving and what the other account already supplies.
 
 **Can we combine the contributions?** Derive the answer for the whole before discarding distinctions within the parts. Which combinations and their premises are jointly possible? How does each combination give a result? Which choice among them does the question require? If we replace each part by its answer first, can we recover that result?
 
@@ -73,11 +73,11 @@ For rival answers, follow each back to the first step where the applications cea
 | An approximation or execution | Compare the mathematical result with the implemented procedure and its error under the relevant conditions. |
 | The proposed physical or causal account | Derive a consequence on which the accounts disagree. Can we already observe it? For a proposed intervention, express how it changes the targeted mechanism in each account. Work forward through what depends on it, including any responses to the intervention itself. If the answers differ while both accounts fit all available observations, seek evidence about the disputed link or an observation under conditions that separate their predictions (C.28). |
 
-Aligning one premise may expose another difference. A correspondence may be missing or impossible. Keep the uncertainty explicit. Return separate answers where no comparison is warranted. Meet any evidence requirements. For an open question try an available derivation, counterexample, observation or established result first. Weigh further inquiry against what it could add to the answer or its grounds (C.11.DUA).
+Aligning one premise may expose another difference. A correspondence may be missing or impossible. Keep the uncertainty explicit. Return separate answers where no comparison is warranted. Establish how far the available evidence supports the conclusion. Supply any evidence you owe under the commission or an applicable rule. If you cannot, identify what remains due and report the gap. For an open question try an available derivation, counterexample, observation or established result first. Weigh further inquiry against what it could add to the answer or its grounds (C.11.DUA).
 
 **What exactly did we rule out?** If both accounts require a property the proposed method loses, express that property as a condition on the missing step. What could the step do to satisfy it? For a quantity both accounts conserve, express its change across the proposed step in terms of the unknown outputs. Require zero change. Solve this relation together with what the step must accomplish. It may suggest how to make competing effects cancel. Check what else the application requires, including errors that can accumulate while that quantity stays fixed (§5.2).
 
-If available operations preserve a property incompatible with every acceptable output, trace its preservation through all permitted constructions (B.5.TU §4.3). To obtain an alternative, take a solution of the subject relations and work back from its first unavailable operation. Can preparation supply its result? Who chose the operation, who supplied its result and who can change the choice? What must be supplied again when the input changes? [C.39.INV §4.4.1](https://fpf.tools/C.39.INV:4.4.1) develops the search for the missing operation.
+If you have a solution of the subject relations, work back from its first unavailable operation. Otherwise compare what the available rules can produce with what the next step needs. Trace one feature of a required result that the starting objects lack. Test each permitted rule on inputs without that feature. If no rule can introduce it, no finite sequence of those steps can supply it (B.5.TU §4.3). Work back to the preparation or outside contribution that could introduce it. To rule out reaching the goal by those steps, check that every acceptable result requires the feature. If the comparison is inconclusive, try constructing the missing step directly (B.5.RC §4.3). If the construction relies on a prepared result, show how the recipient can use it and what must be supplied again when the input changes. For attribution, establish who chose the operation and who supplied its result. To arrange a change, find out who can make that choice. [C.39.INV §4.4.1](https://fpf.tools/C.39.INV:4.4.1) develops the search for the missing operation.
 
 #### B.5.TC:4.5 - Choose the use and preserve the reason
 

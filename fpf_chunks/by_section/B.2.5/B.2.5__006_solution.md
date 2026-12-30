@@ -6,12 +6,12 @@ section_id: "B.2.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.5/B.2.5__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.2.5 — Supervisor-Subholon Feedback Relation"
   - "B.2.5:4 — Solution"
-line_start: 50433
-line_end: 50521
+line_start: 50486
+line_end: 50574
 dependencies:
   - "A.1"
   - "A.10"
@@ -52,7 +52,7 @@ The forecast can lead the planner to revise the proposal without anything yet re
 For a nonempty set H and each h in H, recover three propositions under their domain definitions:
 
 1. **Observation:** which state of h is observed or reported to the controller, through which obtaining observation, report, publication or source relation.
-2. **Return:** which influence from the controller reaches h, under the applicable command, constraint, objective, mode or Work predicate.
+2. **Return:** which influence from the controller reaches h, under the applicable command, constraint, objective, mode or Work predicate. Check that the return predicate can hold of that kind of holon. For an episteme, identify what the intervention governed and check the episteme’s identity under C.2.1. A constraint on its users, a change to its carrier and a revision yielding a different episteme each need their own account (§5.2).
 3. **Coupling:** which rule applies to this observation and return, and which facts establish that this return depends on that observation under the rule.
 
 The compound claim is true exactly when all three propositions hold for every member of H under common applicability: the named use, participants, scope and temporal qualification. This is logical conjunction of those propositions, not a combination of probability scores or assurance results.
@@ -108,11 +108,11 @@ The supervising participant is an admitted acting system. When local classificat
 
 When feedback is drawn as planner, controller, observer, plant and supervisor structure, B.2.5 states the compound claim and `C.30.LCA` governs the control-structure view. The view can cite both the assertion and the independently obtaining base relations. Its arrows alone establish neither their obtaining nor the coupling.
 
-**Design both directions together.** Start with the last decision that can still secure the result. Allow time for the response to reach its recipient and take effect. Which commitments could close that opportunity while the work is still being planned? [Work back through the delays](https://fpf.tools/C.43:4.5.1) from that point, then follow what each participant could know and do in time.
+**Design both directions together.** Start with the time by which the response must take effect. Work back through delivery and action to a decision that can still secure the result. If the effect must precede the limit, allow for that strict deadline even when there is no last possible decision (C.43.CT §4.5). Which commitments could close that opportunity while the work is still being planned? [Work back through the delays](https://fpf.tools/C.43:4.5.1) from that point, then follow what each participant could know and do in time.
 
 Group the situations by what the supervisor can tell when a response is due. Include a missing or late report wherever possible and use the other evidence then available. What would have to change in each situation to secure the result? Work back from that change to what the supervisor can adjust or ask someone else to do. Trace the effect of each proposed response. Can those who must act bring about that change in time with the means and authority they have? For a promised proportion or chance of success, test one policy against that promise across the cases it covers, including any guarantees to individuals ([B.1.2 §4.3](https://fpf.tools/B.1.2:4.3)). For a guarantee in every case, retain only responses that secure the result throughout the group. A bound on their effects can settle this without enumerating situations. If one situation admits no response even when identified, change the means, timing or authority, or limit the promise.
 
-If every case requires success and each admits a response but the group has none in common, take a proposed response. In which situations would it fail? Compare a case where the response would work with one where it would fail. Which condition does it need? Who could observe whether that condition holds and get the information to the supervisor before the response is due? Would that rule out the failures? Try the resulting distinctions on every group the revised report can leave open. A decision about the whole may need only a total. Directing a particular member may require knowing which contribution is missing. Use [C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4) when evidence or decisions are divided, and C.40:4.2.4 when several findings could trigger the same revision to a selection rule.
+If every case requires success and each admits a response but the group has none in common, take a response that works in one case. Compare it with a case in the group where that response fails. Follow the same response in both cases. Where the effects first differ, compare what reaches each participant and what they can do with it. If the effects match, check what counts as success in each case. Look for a sign of that difference in the work and for someone who could report it. If it cannot be observed in time, try another sign, another response or a change to the arrangement. Allow for reporting time and check which failures each possible report would exclude. Try the resulting distinctions on every group the revised report can leave open. A decision about the whole may need only a total. Directing a particular member may require knowing which contribution is missing. Use [C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4) when evidence or decisions are divided, and C.40:4.2.4 when several findings could trigger the same revision to a selection rule.
 
 Check that one policy can supply suitable responses across the groups, including any preparation or authority they must share. For repeated choices include the effect of the response on subsequent reports ([C.43 §4.3](https://fpf.tools/C.43:4.3)). Specify the participants, observation, return and coupling for the required uses. This conditional result can complete a design commission. An assertion about an actual interval still uses :4.1.
 

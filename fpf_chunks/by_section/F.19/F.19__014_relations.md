@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "F.19"
-pattern_title: "Ontology-First Plain Technical Rewriting"
+pattern_title: "Rewrite Technical Prose So Readers Can Use It"
 section_id: "F.19:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__014_relations.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
-  - "F.19 — Ontology-First Plain Technical Rewriting"
+  - "F.19 — Rewrite Technical Prose So Readers Can Use It"
   - "F.19:12 — Relations"
-line_start: 153792
-line_end: 153810
+line_start: 154270
+line_end: 154288
 dependencies:
   - "A.19.SPR"
   - "A.6.P"

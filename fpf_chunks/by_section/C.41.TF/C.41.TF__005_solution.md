@@ -6,12 +6,12 @@ section_id: "C.41.TF:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.TF/C.41.TF__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.41.TF — Construct a Checklist Template That Preserves Its Questions"
   - "C.41.TF:4 — Solution"
-line_start: 108572
-line_end: 108625
+line_start: 108932
+line_end: 108985
 dependencies:
   - "C.37"
   - "C.41"
@@ -28,7 +28,7 @@ C.37 selects a representation for one receiving use. Here the construction binds
 
 Take the selected questions and coverage from C.41 or another adequate source. Which subjects, criteria and references do several questions share? State each shared condition where users can see which entries it governs. Keep other conditions with their questions.
 
-Adapt the subjects, conditions and questions to the work as well as using the words its practitioners know. Which things do they follow? What change in each would call for action, and by whom? A local distinction can require splitting a question. A change in what counts as satisfactory calls for reconsidering the criterion before carrying an answer across. Where the meaning remains uncertain, try the question with its intended recipient and ask what they would do with the answer. Explain just the distinction they need.
+Adapt the subjects, conditions and questions to the work as well as using the words its practitioners know. Which things do they follow? What change in each would call for action, and by whom? A local distinction can require splitting a question. A change in what counts as satisfactory calls for reconsidering the criterion before carrying an answer across. Where the meaning remains uncertain, try the question with its intended recipient and ask what they take the answer to establish and what, if anything, they would do with it. Where interpretations differ, trace each back to the work. Show which observation or rule warrants the intended reading and how to find it. If that takes a longer explanation, put the relevant instruction within reach of the user.
 
 **Resolve a heading from the decision it serves.** What relation to the work does the recipient need to know? For a participant, distinguish who may act, who was assigned, who can perform and who actually did the work. If the form requests a name, say which relation that name is meant to establish (§5). For a document, distinguish an input to the work from a basis for judging its result. Recover the intended relation from the governing terms and the work. Where those leave it open, consult a knowledgeable participant. If one person’s interpretation matters, obtain it from that person. If the participants must agree what to follow and who will act, obtain that agreement. Being able to predict their answers does not settle whether they agreed. If the assignment itself must change, return to the practice that can change it.
 
@@ -66,7 +66,7 @@ A direct construction is to move the answer with its references, or carry a refe
 
 Keep one form where it serves. Make the applicable question set and template edition clear. For multiple views, compare preparation, lookup and the cost of keeping copies current. Derive them from shared content where that saves work. Otherwise arrange for affected copies to be updated or withdrawn. Preserve the applicable edition of the question and its comparison basis for earlier answers.
 
-Before combining actions in one control, find out what entering an answer does in the chosen tool. What else does it initiate? Who will rely on the effect or be committed by it? Make that consequence apparent. Use separate controls when recording the answer and authorising what follows need separate decisions (§5).
+Before combining actions in one control, find out what entering an answer does in the chosen tool. Follow a proposed entry through the tool’s rules to any further effects, including notifications, releases, assignments and changes to earlier entries. Check who would rely on that change or become committed by it. Make the consequence apparent before entry. Use separate controls when recording the answer and authorising what follows need separate decisions (§5).
 
 One answer can contribute to several decisions. Follow each use from the answer to what the recipient must do. Where an outline would hide one connection, expose it with a cross-reference or relation table.
 

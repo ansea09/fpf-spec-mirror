@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.6.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.6 — Didactic Architecture of the FPF Specification"
-line_start: 120142
-line_end: 120227
+line_start: 120527
+line_end: 120612
 dependencies:
   - "E.2"
 keywords:
@@ -46,7 +46,7 @@ The document's macro-order organizes explanation. It does not prescribe one prac
 
 After the Table of Contents, the Readme offers recognizable working questions and direct entries. The Architectural Reference explains the whole pattern language, its cross-cutting ideas, connections and architectural choices, including introductory explanation.
 
-Choose the opening from the reader’s question. What are they trying to understand, do or construct? Which whole, constituent or relation is the question about, and what must the model let them distinguish? Begin where the reader can obtain the first grounds or perform the first operation they need. Follow its contribution to the promised result across Parts when necessary. Use E.11.FIND when you are looking for help with a task. Use E.11 to help readers choose among entries that would lead to different work.
+Choose the opening from the reader’s question. If you have only a topic, look in the practice for an instruction, a request or an account of work on that subject. What was someone trying to do? If you have a finding, trace what it concerns to a task in which it might help. Try that task. Compare what the available account settles with what the next step needs. Vary a part or connection that step depends on and see whether the same advice would still work (FPF.Reference §16.1). What are they trying to understand, do or construct? Which whole, constituent or relation is the question about, and what must the model let them distinguish? Begin where the reader can obtain the first grounds or perform the first operation they need. Follow its contribution to the promised result across Parts when necessary. Use E.11.FIND when you are looking for help with a task. Use E.11 to help readers choose among entries that would lead to different work.
 
 Keep the main explanatory sequence recoverable:
 
@@ -65,14 +65,14 @@ This publication order does not require readers to traverse every Part. Practica
 
 ### E.6:5 - Archetypal Grounding (System / Episteme)
 
-An author preparing a reading route first needs to know what the reader will use the conclusion for. In FPF.Reference:16.1 a team wants to know whether it can rely on a proposed report-review arrangement. The early trial timed extraction. The author leads the reader from that finding to the work still required for checking and final review. For the specified weekly workload, the three activities are estimated to require 15 hours from an engineer with 10 available. If the checker must be independent of the extractor, another five hours for the extractor cannot supply that checker. Those relations explain why improving extraction alone cannot settle the team's question.
+An author preparing a reading route first needs to know what the reader will use the conclusion for. In FPF.Reference:16.1 a team wants to know whether it can rely on a proposed report-review arrangement. The early trial found that engineers selected passages sooner with the local assistant. What work would remain even if selection took no time? The proposal allows three hours a week for selection, eight for source checks and four for final review. No hour serves twice. Of the fifteen hours, twelve would still be needed. The engineer has ten. If the checker must be independent of the extractor, another five hours for the extractor cannot supply that checker. Those relations explain why improving extraction alone cannot settle the team's question.
 
 For a question about constituents, choose the definition and application that let the reader reach the needed conclusion.
 
 | Reader’s question | Where to obtain the distinction | What the reader can decide with it |
 |---|---|---|
-| What belongs to the pump skid being aggregated? | A.1:4.4 gives the System criterion. B.1.2:5.1 distinguishes installed parts from dependencies across the skid boundary. | The pump can enter the skid inventory. The external supply can matter to operation even when it is outside that inventory. For a conclusion about operation the reader must also account for this dependency. |
-| What guidance does a bundle of studies support? | A.1:4.5 gives the Episteme criterion. B.1.3:5.1 shows how study claims and their conditions enter a synthesis. | The reader can qualify the guidance where the results apply under different conditions or conflict. A count of the studies alone cannot establish which conclusion holds. Use C.2.2 when the grounds for reliance on a claim need separate assessment. |
+| What belongs to the pump skid being aggregated? | A.1:4.4 gives the System criterion. Use [B.1.2 §4.1](https://fpf.tools/B.1.2:4.1) to establish assembly and distinguish a crossing relation. B.1.2:5.1 distinguishes installed parts from dependencies across the skid boundary. | The pump can enter the skid inventory. The external supply can matter to operation even when it is outside that inventory. For a conclusion about operation the reader must also account for this dependency. |
+| What guidance does a bundle of studies support? | A.1:4.5 gives the Episteme criterion. Use [B.1.3 §4.4](https://fpf.tools/B.1.3:4.4) to identify what each source supports, where their scopes meet and which conclusions survive disagreement. B.1.3:5.1 shows how study claims and their conditions enter a synthesis. | The reader can qualify the guidance where the results apply under different conditions or conflict. A count of the studies alone cannot establish which conclusion holds. Use C.2.2 when the grounds for reliance on a claim need separate assessment. |
 
 A direct entry suffices when the question ends with the distinction it gives. For a question about relying on the whole, carry the result back to that decision and follow any still-missing dependency.
 

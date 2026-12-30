@@ -6,12 +6,12 @@ section_id: "C.42:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.42/C.42__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.42 — Reduce Work While Preserving the Needed Result"
   - "C.42:5 — Archetypal Grounding"
-line_start: 109668
-line_end: 109755
+line_start: 110032
+line_end: 110119
 dependencies:
   - "A.11.OP"
   - "A.3.1.MI"
@@ -72,7 +72,7 @@ Including recovery brings the four-week total to 370 minutes. To estimate the sa
 
 On this evidence the group can provisionally continue within the supported conditions while monitoring performance. The estimate alone does not warrant making the change permanent under the criterion in [§4.7](https://fpf.tools/C.42:4.7).
 
-Suppose a reviewer chooses packets at month end and the slides alone explain exclusions. Apply [§4.1](https://fpf.tools/C.42:4.1). Since any packet can be chosen, keep its reasons recoverable. If the agreement allows a different form, record the reasons in the authoritative table for that edition. Once the reviewer can retrieve them there and no other use needs the slides, the slides can go. Include recording and retrieving the reasons in the revised comparison. If the reviewer chooses in time to prepare the reasons before access closes and the only use for slides is that review, prepare the slides for the selected packets alone.
+Suppose a reviewer chooses packets at month end and the slides alone explain exclusions. Apply [§4.1](https://fpf.tools/C.42:4.1). Since any packet can be chosen, keep its reasons recoverable. If the reviewer needs the grounds actually used at exclusion, keep evidence of them when the decisions are made, even if you prepare the slides later. A fresh analysis can justify the same exclusions on different grounds. If the agreement allows a different form, record the reasons in the authoritative table for that edition. Once the reviewer can retrieve them there and no other use needs the slides, you can stop producing those slides. Include recording and retrieving the reasons in the revised comparison. If the slides are still needed and the reviewer chooses in time to prepare the reasons before access closes and the only use for slides is that review, prepare the slides for the selected packets alone.
 
 If correction persists because some supposedly matching identifiers have different meanings, the original prevention premise fails for those rows. Under [§4.7](https://fpf.tools/C.42:4.7) the group reopens that interpretation. It can still omit the presentation for packets where the presentation serves no further use.
 
@@ -86,7 +86,7 @@ Count the original 300 minutes when explaining the effort the undertaking has co
 
 #### C.42:5.2 - A service delay is not its processing time
 
-**Example of finding what limits delivery time.** Use [§4.2](https://fpf.tools/C.42:4.2). A translation service spends two hours preparing and checking a document, but completed requests wait three days for an authorized release decision. A proposed tool saves twenty minutes of preparation. For the request at issue, the next available authorized release slot is three days away. Twenty minutes less preparation does not create an earlier slot, so this change alone cannot provide next-day delivery.
+**Example of finding what limits delivery time.** Use [§4.2](https://fpf.tools/C.42:4.2). A translation service spends two hours preparing and checking a document, but completed requests wait three days for an authorized release decision. A proposed tool saves twenty minutes of preparation. For the request at issue, the next available authorized release slot is three days away even if preparation finishes twenty minutes earlier. Twenty minutes less preparation does not create an earlier slot, so this change alone cannot provide next-day delivery.
 
 Under the service’s release policy, an authorized reviewer must approve the document before delivery. Only one reviewer currently has that authority and a weekly slot. The team can keep the arrangement, seek an earlier appointment with that reviewer or arrange for another reviewer to qualify and obtain authorization. Here the team can reschedule appointments. Only the service director can change the rule about approval.
 

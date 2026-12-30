@@ -6,12 +6,12 @@ section_id: "C.3.A:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.A/C.3.A__011_rationale.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.3.A — Typed Guard Macros for Kinds + USM (Annex)"
   - "C.3.A:10 — Rationale"
-line_start: 63607
-line_end: 63885
+line_start: 63765
+line_end: 64043
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -91,11 +91,11 @@ Use §4.2 from the authority claim to the named local candidate, substituting §
 
 **Age criteria across jurisdictions.** In this example the authority’s `AdultPerson@RegY` threshold is 18 and the hospital’s `AdultPatient` threshold is 21. Apply the age comparison of C.3.3 §9.3 with these local kinds and the dated formulary. For admissible P-44, suppose the bridge preserves age on that date. A source pass on the same date alone leaves the target age condition `unknown`. Refuse a use requiring positive classification. A supported lower bound of 21 would settle that condition.
 
-**GDPR and CCPA.** Two source kinds relate to independently identified product-context kinds through separate bridges/assertions. Each policy has its own jurisdiction/time Scope. For the data item, establish classification under the applicable target criterion. A table of corresponding names leaves differences in membership conditions open.
+**Data policies in two jurisdictions.** Check which policies apply to this use of the data item at this date. Compare each applicable category with the local definition. If two distinct correspondences are needed, justify each separately. The very same item may need two classification judgements even when the table uses one name.
 
 **Product classification and shipping.** Evaluate the product against its category in the target signature edition. The shipping policy uses that judgement together with the particular shipment, destination, intended use and date. Establish the kind correspondence or scope translation where each is needed. If the shipment exceeds the policy’s residual-risk threshold for automatic release, the policy may call for manual review even when the product classification is settled.
 
-**IFRS and US GAAP Lease.** Each authority kind and local corporate kind remains independently identified. The bridge assertion records the short-term-exception loss. Test planning targets boundary candidates under pinned target declarations rather than treating one shared label as truth.
+**Lease exceptions.** Suppose a local register records leases but omits the term needed to check a short-term exception. Could two leases with the same entry on the fields used for classification fall on opposite sides of that exception? Check the applicable definitions. If the term changes membership in the target category, record the lost distinction in the correspondence and check the candidate under the applicable target definition once you have the missing evidence. If it changes only the obligation, preserve the lease classification and obtain the term before applying that rule.
 
 
 
@@ -222,7 +222,7 @@ Both checks can use direct inputs or accessible exact references.
 
 Plant A proves a braking claim under its pinned `PassengerCar` declaration and Scope. Its dry and wet tests identify the VINs, judgments, instrument version and measurements covered by its qualification.
 
-For Plant B check the meanings of the measured quantities separately. Apply EA-5, including any required bridges and R consequences, then the [evidence guards](https://fpf.tools/C.3.A:B.7) for each target candidate. If B also receives a newly qualifying subkind, which of A's proofs or trials covers it (EA-2)?
+For Plant B trace each measured quantity from the test procedure through the instrument and calculation to the reported value. Check units, reference points and operating conditions against what B’s claim requires. Apply EA-5, including any required bridges and R consequences, then the [evidence guards](https://fpf.tools/C.3.A:B.7) for each target candidate. If B also receives a newly qualifying subkind, which of A's proofs or trials covers it (EA-2)?
 
 #### C.3.A:Annex C - ESG and Method–Work guards
 
@@ -259,16 +259,16 @@ During planning, use §4.3 to project what the proposed execution would require 
 
 A conforming Method–Work check SHALL:
 
-1. recover the required inputs and outputs, their quantities, timing and dependencies. Pin the expected kinds and signature editions;
+1. recover from the method and job what each input must supply and which outputs must be obtained from which inputs, in what quantities and at what times. Include their dependencies and any terms governing acceptance. Pin the expected kinds and signature editions;
 2. for cross-context candidates, compare kind identity and recover target declarations and any required bridges;
 3. require the capability's governed Work scope to cover exact JobSlice with explicit time;
 4. for every actual input candidate and, after execution, every actual output candidate relied on, check admissibility and evaluate the four-input judgment under its pinned expected declaration only when admissible, preserving all three values;
 5. use exact local use declarations and, where applicable, judgements under them (§4.4) when procedural tailoring is used;
 6. apply any justified bridge consequence to R, then check capability measures, qualification/currentness, and fit as separately governed predicates before deciding entry or acceptance;
 7. for prospective entry, return only the entry disposition for the proposed execution and keep W absent. Account separately for the forecast and any work already done.
-8. after execution, establish which outputs W actually delivered for these inputs. Before acceptance match them to all obligations in step 1, including any required input-to-result relation. A check confined to submitted outputs can pass even when a required result is absent (§4.3);
+8. after execution, establish which outputs W actually delivered for these inputs. Before acceptance match them to what was due under step 1, including any required input-to-result relation. For a calculated result, identify the inputs used and recover what the order allows for the required inputs. Where a rule fixes the result, compare with that result or use a valid verification. Where a range or several combinations are allowed, check the delivered values against all the applicable limits together. If the procedure itself is prescribed, establish which rule and version were actually applied and check that they meet that obligation too (§C.4). A check confined to submitted outputs can pass even when a required result is absent (§4.3);
 9. keep W, inputs, outputs, JobSlice, capability, plan, logs, and assertions distinct; and
-10. refuse the affected use when a requirement fails or remains unestablished. Preserve the actual finding (E-04).
+10. refuse the affected use when a prerequisite for that entry or acceptance fails or remains unestablished. Preserve the actual finding (E-04).
 
 
 
@@ -292,7 +292,7 @@ For VIN-17, apply §9 E1 in this slice. If missing brake-configuration data leav
 
 **Risk-score Work entry and occurrence.** For `ComputeRiskScore` in JobSlice `api-v2.3/eu-west/t-204`, suppose the missing grounds in §9 E3 are now available and establish that `req-884` meets the pinned `AuthenticatedRequest` criterion. With the other entry conditions met, allow execution. This still leaves performance open.
 
-After execution, actual `W = RiskScoreRun-2026-07-22T10:03Z-884 : U.Work` is independently grounded as the dated world-side occurrence. `RiskScoreRunLog-884` is a separate episteme designating W. The output score value is a separate candidate evaluated under its declared output kind and signature edition. To accept this run establish that the required score was produced for `req-884` under the prescribed scoring rule and within any required window. A valid score from another request could pass the type check.
+After execution, actual `W = RiskScoreRun-2026-07-22T10:03Z-884 : U.Work` is independently grounded as the dated world-side occurrence. `RiskScoreRunLog-884` is a separate episteme designating W. The output score value is a separate candidate evaluated under its declared output kind and signature edition. Trace `req-884` from receipt through the inputs used by this run to the score it returned. Check what linked the records, which rule version the service applied and when it produced the score. For the value itself, compare it with what the prescribed rule gives on those inputs or use an applicable verification of the computation. Accept only if the required score was produced for this request under the prescribed rule and within any required window. A valid score from another request could pass the type check.
 
 **Cross-context plant use.** The source claim and source kind cross via separate Scope and KindBridge channels. Plant-B recovers its own target declaration and evaluates TransportUnit candidate TU-9. Bridge assertions affect R; they do not classify TU-9 or create the later Work occurrence.
 

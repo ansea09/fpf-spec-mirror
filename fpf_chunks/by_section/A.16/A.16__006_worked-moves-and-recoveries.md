@@ -6,12 +6,12 @@ section_id: "A.16:5"
 section_title: "Worked moves and recoveries"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16/A.16__006_worked-moves-and-recoveries.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.16 — Language-State Moves: Choose the Next Publication and Use of a Cue or Claim"
   - "A.16:5 — Worked moves and recoveries"
-line_start: 39102
-line_end: 39139
+line_start: 39141
+line_end: 39178
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -59,7 +59,7 @@ keywords:
 
 #### A.16:5.1 - Incident-control line
 
-A vibration alarm on pump P reads 9 mm/s. The plant’s rule calls for a controlled stop when a second instrument at the same bearing confirms a reading above 8 mm/s. Preserve the first reading with its time, bearing and unit. If the second instrument reads 9 mm/s under the same conditions, the operator has the confirmation needed to start the controlled stop. If it reads 3 mm/s, pass both readings to the team investigating the discrepancy. To report that the pump stopped, consult the operating record.
+Suppose a vibration alarm on pump P reads 9 mm/s. The plant’s rule calls for a controlled stop when a second instrument at the same bearing confirms a reading above 8 mm/s. With `v` the speed reading in compatible units, `v > 8 mm/s` expresses “above 8 mm/s”. Writing `≥` would also admit exactly 8. Trace the alarm channel through the instrument assignment in force at that time to the bearing it monitored. Keep the reading, unit, time and bearing, with a way to recover which instrument produced it and the operating circumstances the rule needs. Before comparing values, verify that the second reading came from a different instrument on that bearing under the specified circumstances. If the second instrument reads 9 mm/s under the same conditions, the operator has the confirmation needed to start the controlled stop. If it reads 3 mm/s, pass both readings to the team investigating the discrepancy. To report that the pump stopped, consult the operating record.
 
 #### A.16:5.2 - Inquiry and admissible retreat
 
@@ -79,7 +79,7 @@ A `RoutedCueSet` may keep evaluative and abductive routes live. If review later 
 
 #### A.16:5.5 - Premature endpoint capture
 
-`notice -> gate decision` is not admissible merely because the cue sounds urgent. Recover the contributions required by the applicable endpoint test; stabilize or publish a route when that test or the receiving use needs it. Reopen an over-committing requirement label and publish the earlier safe form.
+`notice -> gate decision` is not admissible merely because the cue sounds urgent. Recover the contributions required by the applicable endpoint test; stabilize or publish a route when that test or the receiving use needs it. If someone has presented a proposed response as mandatory, look for a rule or commitment that would make it so. Where the evidence supports only the observation or proposal, reconsider the stronger claim and publish only what the evidence supports.
 
 #### A.16:5.6 - Silent route drift into Work planning
 
@@ -91,5 +91,5 @@ If an evaluative note starts guiding Work planning, keep the same edition if the
 
 #### A.16:5.8 - Short compound histories
 
-`notice -> stabilize -> route -> projection` and `endpoint admission -> reopen -> sketchBackoff -> route` can be summarized only when each intermediate move, changed rule, loss, and independent status claim remains reconstructible. Retreat preserves the earlier endpoint result in the history. When comparing histories, do not treat `route -> projection` and an unsupported `cue -> requirement` leap as one “formalization speed”; compare the moves, forms, applicable rules, and independent status claims.
+`notice -> stabilize -> route -> projection` and `endpoint admission -> reopen -> sketchBackoff -> route` can be summarized only when each intermediate move, changed rule, loss, and independent status claim remains reconstructible. Retreat preserves the earlier endpoint result in the history. When comparing histories, do not treat `route -> projection` and an unsupported leap from a cue to a claim that someone requested or mandated a response as one “formalization speed”; compare the moves, forms, applicable rules, and independent status claims.
 

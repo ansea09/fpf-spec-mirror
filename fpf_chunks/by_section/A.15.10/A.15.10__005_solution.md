@@ -6,12 +6,12 @@ section_id: "A.15.10:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.10/A.15.10__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.15.10 — Resume Work"
   - "A.15.10:4 — Solution"
-line_start: 37895
-line_end: 37960
+line_start: 37936
+line_end: 38001
 dependencies:
   - "A.15"
   - "A.15.5"
@@ -39,7 +39,7 @@ Leave cheap reconstruction until you return. Prepare now where loss or recovery 
 
 **What might we have to decide by then?** Look back at a choice already made. Which change of purpose or premise would reopen it? Go back to the point where you ruled something out. If the reason no longer held, what would the next performer have to recover to decide again? What can they still obtain in time and what must you keep now (§5.2)? [One acceptable result](https://fpf.tools/A.15.9:4.3) can require less than restoring the whole choice.
 
-Group the possible courses of the earlier work by what the returning performer will be able to tell from the record and everything else they learn in time. If they must tell what they owe, does the obligation agree throughout each group? If they need a way to proceed, can they choose one that works throughout the group? A continuation may depend on what they learn later. Where the required answer or common way is missing, preserve the missing distinction, make a common continuation possible or ask whoever can change the commitment whether it can be narrowed. Until it changes, the existing commitment stands. When you cannot name the next question yet, look for [connections a later report could make decisive](https://fpf.tools/B.5.WN:4.4).
+Group the possible courses of the earlier work by what the returning performer will be able to tell from the record and everything else they learn in time. If they must tell what they owe, does the obligation agree throughout each group? If they need a way to proceed, can they choose one that works throughout the group? Follow a proposed continuation up to the next choice. Bring together all histories that the next decision maker cannot tell apart in time, even those in different groups at the earlier choice. Check that the earlier moves leave a feasible response throughout each new group and repeat through to the promised result (A.15 §4). Where the required answer or common way is missing, arrange to pass on what the next performer must be able to tell apart, make a common continuation possible or ask whoever can change the commitment whether it can be narrowed. Until it changes, the existing commitment stands. When you cannot name the next question yet, look for [connections a later report could make decisive](https://fpf.tools/B.5.WN:4.4).
 
 #### A.15.10:4.2 - Leave a usable return when preparation helps
 
@@ -61,7 +61,7 @@ When possible pause where you can distinguish completed from unfinished work. So
 
 #### A.15.10:4.3 - Reconstruct the working question and method
 
-Recover the purpose and ask whether it still applies. Open the working material, including the operative part of the method if the bookmark or summary omitted it (§5.1). When in doubt, try completing this thought for yourself or a colleague.
+Return to the original request or the problem that prompted the work. Read later instructions in order. Establish which ones amended the task, for which part and on whose authority. Compare what each would leave the recipient able to do. A request for an explanation along the way may leave the original job pending. Check which purpose still applies. Open the working material, including the operative part of the method if the bookmark or summary omitted it (§5.1). When in doubt, try completing this thought for yourself or a colleague.
 
 > We need this result. Here is the open question and the rule for proceeding. We established this much. This part is still pending.
 

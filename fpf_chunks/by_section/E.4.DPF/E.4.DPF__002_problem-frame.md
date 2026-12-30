@@ -6,12 +6,12 @@ section_id: "E.4.DPF:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.DPF/E.4.DPF__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.4.DPF — Domain and Local Principle Frameworks: Whether and How to Author and Publish"
   - "E.4.DPF:1 — Problem frame"
-line_start: 117473
-line_end: 117480
+line_start: 117859
+line_end: 117866
 dependencies:
   - "A.1.1"
   - "A.13"
@@ -61,7 +61,7 @@ keywords:
 
 Use this pattern when you need to create a domain principle framework or local practice framework grounded in FPF: for example a hydroponic-cucumber framework, a neural-network architecture framework, or a Codex-process framework.
 
-This pattern explains how to author or revise an FPF-grounded framework. Start by writing one paragraph that names the intended reader, the domain or local situation, the first useful action, and the ordinary stop or wrong-turn return. Add a non-use boundary only when an independently grounded competing use is plausible for that reader and changes action. That paragraph is enough to enter the first-hour route before the framework architecture, durable names, or publication package are settled.
+This pattern explains how to author or revise an FPF-grounded framework. If you have only a practice or a source, follow a task it describes or enables. If the task is still missing, try an operation it offers. A definition may let you classify something and a formula may let you rule out a proposal (B.5.TU §4.1). Look for work that requires that judgement and check the fit with a practitioner or their materials. Compare the result someone needs with what they can obtain using the means at hand (§4, steps 1–3). Try the first step still in doubt and check whether it gives them what the next step or the final answer requires. Write one paragraph that names the intended reader, the domain or local situation, the first useful action, and the ordinary stop or wrong-turn return. Add a non-use boundary only when an independently grounded competing use is plausible for that reader and changes action. That paragraph is enough to enter the first-hour route before the framework architecture, durable names, or publication package are settled.
 
 If only the route changes, can readers or agents find the needed passage (`E.11`), recover its claims from the presentation (`E.17`) and obtain the right edition (`E.24.PUB`)?
 

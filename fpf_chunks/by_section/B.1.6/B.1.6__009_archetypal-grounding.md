@@ -6,12 +6,12 @@ section_id: "B.1.6:6"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.6/B.1.6__009_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.1.6 — Work-Resource Aggregation"
   - "B.1.6:6 — Archetypal Grounding"
-line_start: 49013
-line_end: 49026
+line_start: 49062
+line_end: 49077
 dependencies:
   - "A.1"
   - "A.10"
@@ -53,5 +53,7 @@ Dated aggregation Work applies `ProgrammeResourcePolicy-v3`, which allocates war
 
 **Manufacturing cell.** Welding and painting are two dated Work occurrences. Electricity, gas, consumables and labor time are separate resource Characteristics with measurement-result epistemes. Recover what each component includes: the same fan-energy contribution or operator-time contribution must not be counted twice. For a combined cell total, count a shared contribution once; if the question allocates it to individual jobs, apply a justified allocation rule. Distinct, disjoint uses of the same fan or operator remain separately countable. The resource ledger represents those facts. Establish any separately claimed Work-part relation or frame transformation through its pattern.
 
-**Model training.** Epoch labels alone do not establish work parts. Ground the training work and slices, then recover C.16 measurements for compute energy, storage traffic, and operator time. Aggregation work applies an edition-pinned policy to those result epistemes. The training Method, any algorithm text that qualifies as its MethodDescription, and the dated training Work remain distinct; trained-model identity, fairness result, provenance, assurance, and deployment decision stay with their subject patterns.
+**Reuse and repetition.** Selection and acceptance each use the same trial. The test consumes six machine-hours, including two for setup. The two reviews use no further machine time. Count six machine-hours. A required repeat with the same setup adds four, or six if the rig must be reset. Allocating some of that charge to acceptance leaves the total unchanged.
+
+**Model training.** An epoch label alone does not establish a work part. Recover the training runs and their actual parts. Match the energy, storage traffic and operator time measurements to those runs and intervals before applying the selected aggregation policy (§§4–5). The training method and its description can stay the same across runs. The resource totals alone do not decide whether the trained model is suitable for deployment.
 

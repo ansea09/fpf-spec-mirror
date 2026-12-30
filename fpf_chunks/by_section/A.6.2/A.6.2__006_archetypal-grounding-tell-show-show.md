@@ -6,12 +6,12 @@ section_id: "A.6.2:5"
 section_title: "Archetypal Grounding (Tell–Show–Show)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.2/A.6.2__006_archetypal-grounding-tell-show-show.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.2 — Effect-Free Episteme Morphing: Laws for Mathematical Relations Between Epistemes"
   - "A.6.2:5 — Archetypal Grounding (Tell–Show–Show)"
-line_start: 21113
-line_end: 21209
+line_start: 21235
+line_end: 21331
 dependencies:
   - "A.6.0"
   - "A.6.1"
@@ -45,7 +45,7 @@ The examples below show how EFEM is intended to be used across the EntityOfConce
 * Domain: episteme `X : U.MethodDescription` with `entityOfConcernRef(X) : U.MethodRef`, its complete content `content_D = content(X)`, and effective rules `scheme_D = referenceScheme(X)`; when the named engineering validation use selects viewpoint P, identify that selection separately.
 * Codomain: episteme Y concerning the same Method and admitted for the named specification use, with `content_S = content(Y)` and `scheme_S = referenceScheme(Y)`. Recover whether the effective rules stay the same or change; writing an existing rule more explicitly does not itself change it. If the same named validation use continues, it preserves its selected viewpoint P separately.
 
-The suffixes D and S distinguish these endpoint values. They declare no constituent kinds. Judge endpoint admissibility under the relevant description and specification-use criteria, compare complete identity under C.2.1, and test P2 separately. A checkable new requirement can satisfy the receiving specification-use conditions while changing the episteme and failing conservativity.
+The suffixes D and S distinguish these endpoint values. They declare no constituent kinds. Judge endpoint admissibility under the relevant description and specification-use criteria, compare complete identity under C.2.1, and test P2 separately. A testable limit on the Method’s result can make Y suitable for the intended check. If the limit adds an unsupported claim, the content changes and the proposed arrow fails P2.
 
 `Specify_DescEp_SpecDesc` is a species of EFEM only when all of these hold:
 
@@ -54,7 +54,7 @@ The suffixes D and S distinguish these endpoint values. They declare no constitu
 * P2 — conservative: every assertion in Y, including behavioral claims, constraints, and test obligations, traces to claims in X, an additional named source episteme, or an independently current fact under its named relation and effective scheme.
 * P3-P5 — category structure and scope: the declared arrows compose only when their endpoints and P3 mappings agree. P5 includes the named engineering scope, operating conditions, effective scheme, or selected viewpoint in the formal domain only insofar as the arrow law depends on them. Keep separately any such condition or viewpoint that changes the named validation or receiving-use claim.
 
-If an author introduces a threshold, acceptance condition, test harness obligation or other commitment without support in the admitted sources and facts, the proposed arrow fails P2. Identify the unsupported assertion in Y. To establish where it came from, identify the application or Work that introduced it and the production relation when these are known. To decide whether the new test is stricter, compare the cases that pass. A stricter test rejects some cases that passed before and admits no new ones. A replacement can also change decisions in both directions.
+Check the basis of each threshold and acceptance rule the author adds. If Y also says someone must provide a test harness, check the source of that duty separately. Any assertion without support in the admitted sources and facts defeats P2. Identify the unsupported assertion in Y. To establish where it came from, identify the application or Work that introduced it and the production relation when these are known. To decide whether the new test is stricter, compare the cases that pass. A stricter test rejects some cases that passed before and admits no new ones. A replacement can also change decisions in both directions.
 
 **Example of a restriction supplied by another part of the method.** Consider the design check in C.40 §4.2.1. Under X a drawing for a light load passes with standard or high-rated fittings. For a heavy load it passes with high-rated fittings and fails with standard ones. Suppose the generator offers the same drawing for light loads alone. Two authors specify the check on these offers differently. Their rules are “Pass every drawing” and “Pass exactly the drawings for light loads.” Both give the required decisions on this input range. To justify either rule from X on these offers, include the restriction on the generator among the premises. Which new cases would require a change if the next developer applied the same wording to a wider range?
 
@@ -85,7 +85,7 @@ The EFEM `NormalizeView : X→Y`:
 * has `entityOfConcernChangeMode(NormalizeView) = preserve`;
 * has a source-to-receiving ClaimGraph difference consisting only of the declared normalization. If an `EpistemeEditionRelation` or another neighboring relation matters, name its predicate and participants on each side and compare the endpoint facts; `NormalizeView` does not change that occurrence. An assertion such as “normalised at edition E” is part of Y's ClaimGraph and must pass P2;
 * is effect-free. A repeat check uses the next normalization arrow `n_Y : Y -> Z` under the fixed scheme and normalization rules. It must establish `Z = Y` under C.2.1 and `compose(n_Y, NormalizeView) ≃ NormalizeView` under the substrate's declared arrow equivalence, with a fixture for these arrows or a proof. In the identity fixture, the rule leaves already normalized Y unchanged and uses `n_Y = id_Y`; P3 then gives `compose(n_Y, NormalizeView) = NormalizeView`. The arrow `NormalizeView : X -> Y` is self-composable only when X = Y (P3-P4);
-* is conservative (P2): no new claims, only re‑expression.
+* is conservative (P2). To justify the stronger claim that the meaning is unchanged, recover the old assertions from the new ones as well. Before sorting, check whether position determined priority. When rewriting an equation, check both for allowed values lost and for extra solutions. Squaring both sides of x = 2 admits −2 unless you retain the sign condition.
 
 MVPK can reuse the EFEM laws for these normalization arrows. Claim the relevant category and functor only when their mappings, unit laws, associativity and composition conditions are established under P3 and the selected MVPK profile.
 
@@ -104,7 +104,7 @@ The details belong to A.6.4 and E.18; EFEM provides the generic discipline.
 #### A.6.2:5.4 - Worked endpoint-value and relation-read profile (engineering SystemDescription episteme kind)
 *(informative)*
 
-Suppose an engineer must decide whether two descriptions concern the same system and whether the second merely makes the first more precise. Establish what each description refers to under its own designation rules, then compare what each asserts. The same system can be described under different rules, and a new requirement about that system can add a claim. The comparison below uses an engineering episteme of a dependent system-description kind whose EntityOfConcern is one `U.System`:
+Suppose an engineer must decide whether two descriptions concern the same system and whether the second merely makes the first more precise. Establish what each description refers to under its own designation rules, then compare what each asserts. Two descriptions can identify the same system under different rules. If the second sets a limit on its behaviour, check whether that limit follows from the admitted sources and facts or adds an unsupported claim. The comparison below uses an engineering episteme of a dependent system-description kind whose EntityOfConcern is one `U.System`:
 
 | Value named by the EFEM species | How it is identified | Use |
 | --- | --- | --- |

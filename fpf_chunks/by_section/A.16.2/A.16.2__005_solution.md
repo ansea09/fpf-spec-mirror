@@ -6,12 +6,12 @@ section_id: "A.16.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16.2/A.16.2__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.16.2 — Reopen, SketchBackoff, Respecify, or Retire a Language-State Publication"
   - "A.16.2:4 — Solution"
-line_start: 39744
-line_end: 39777
+line_start: 39783
+line_end: 39816
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -36,7 +36,7 @@ keywords:
 ### A.16.2:4 - Solution
 This pattern defines the retreat, reframing, and retirement side of the `A.16` move family.
 
-Identify the claim or question being reconsidered, its subject, the intended next use, the alternatives and the current grounds for closure. State which of those commitments remain supported. Choose a move by what must change: closure, the publication form, the framing or route specification, or current use. Apply A.16:4.3 to any resulting episteme-identity change.
+Identify the claim or question being reconsidered, its subject, the intended next use, the alternatives and the current grounds for closure. Try making the same inference without any of the disputed premises. Check whether the new evidence also undermines an earlier inference. Which alternatives now lack sufficient grounds for exclusion? If you have none yet, compare what could produce the outcome with what could produce the report of it. A missing reply, for instance, could come from a failure in delivery even after successful execution. State which commitments remain supported. Choose a move by what must change: closure, the publication form, the framing or route specification, or current use. Apply A.16:4.3 to any resulting episteme-identity change.
 
 #### A.16.2:4.1 - Move family
 | Move | When to use it | What remains stable | What may change |
@@ -46,7 +46,7 @@ Identify the claim or question being reconsidered, its subject, the intended nex
 | `respecify` | the inquiry or intended use remains appropriate, but the framing, route specification, or facet-profile reading is wrong | the supported inquiry or intended use and relevant witnesses | framing, route specification, facet-profile reading |
 | `retire` | a named use of the cue, publication, episteme or branch has ended, been superseded or lost its grounds | recorded history and any cited witnesses that still matter | current-use or retirement status, successor information, and any separately established relation change |
 
-One revision can both restore alternatives and replace a framing or route specification. State both `reopen` and `respecify`, with the grounds for each change. These names describe what changed; they prescribe no fixed order. Reopening alternatives alone leaves the framing in place, while replacing a framing does not establish its conclusions.
+One revision can both restore alternatives and replace a framing or route specification. State both `reopen` and `respecify`, with the grounds for each change. These names describe what changed; they prescribe no fixed order. Reopening alternatives alone leaves the framing in place, while replacing a framing does not establish its conclusions. To replace a route, find the step the previous approach could not support. Trace what would establish it to an available source or method. Check that the new route could supply that contribution to the same inquiry (§18.3).
 
 `respecify` is narrower than epistemic precision repair. Slot-explicit epistemic precision restoration, bearer repair, or endpoint-local lexical precision remains with governing patterns such as `A.6.P`, `C.16.Q`, and `A.6.A`.
 

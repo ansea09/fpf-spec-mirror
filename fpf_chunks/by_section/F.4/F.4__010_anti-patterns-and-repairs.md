@@ -6,12 +6,12 @@ section_id: "F.4:8"
 section_title: "Anti-Patterns and Repairs"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.4/F.4__010_anti-patterns-and-repairs.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.4 — SystemRoleKindDescription — Describing an Exact System-Role Kind"
   - "F.4:8 — Anti-Patterns and Repairs"
-line_start: 146211
-line_end: 146225
+line_start: 146643
+line_end: 146657
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -52,7 +52,7 @@ keywords:
 | Description as kind admission | A card is treated as if it constituted the local kind. | Establish the kind under A.2 with C.3; keep F.4 for its description. |
 | Description as classification | “The card lists Alice, so Alice is a reviewer.” | Test Alice in this situation against the applicable `KindSignature`. If it requires actual review, establish that performance. |
 | Description as assignment | “The inspector is assigned” appears without an exact holder, kind, direct species, and assignment occurrence. | Use A.2.1; keep F.4 for description of the kind. |
-| Description as capability proof | “ReviewerSystemRole can verify formal models.” | Put capability under A.2.2; F.4 may cite the requirement. |
+| Description as capability proof | “ReviewerSystemRole can verify formal models.” | Use A.2.2 to assess the holder. The description in F.4 may cite the ability needed for the work. |
 | Description as Method | The description of who qualifies substitutes for an account of how to do the work. | Explain the procedure under its Method or MethodDescription. Keep any membership condition that requires using it. |
 | Description as Work evidence | A card is cited as proof that review occurred. | Recover the exact `U.Work` occurrence and evidence relation. |
 | Episteme as system-role holder | A report, standard, dataset, theorem, dashboard or publication is treated as a holder because of its use as an episteme. | Recover the particular use. For a system such as a deployed display, check classification and any assignment separately. |

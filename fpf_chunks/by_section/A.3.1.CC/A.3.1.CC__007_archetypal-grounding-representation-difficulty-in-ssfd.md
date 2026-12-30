@@ -6,12 +6,12 @@ section_id: "A.3.1.CC:5"
 section_title: "Archetypal Grounding - Representation Difficulty in SSFD"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.CC/A.3.1.CC__007_archetypal-grounding-representation-difficulty-in-ssfd.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.1.CC — Check the Coherence of a Method Claim"
   - "A.3.1.CC:5 — Archetypal Grounding - Representation Difficulty in SSFD"
-line_start: 12293
-line_end: 12344
+line_start: 12412
+line_end: 12463
 dependencies:
   - "A.10"
   - "A.15.8.MS"
@@ -25,7 +25,7 @@ keywords:
 
 In the [industrial study in A.3.1.FT §11](https://fpf.tools/A.3.1.FT:11), practitioners in Project 32 found states and functions useful in analysing possible failures. They also had difficulty showing how a controller responds to a sensor. Both reports can stand. The question for correction is what the System State Flow Diagram (SSFD) was supposed to let them recover.
 
-Take the [constructed timing question](https://fpf.tools/A.3.1.FT:5) separately. If readers must learn which reading triggers the pulse from the diagram alone, two timings consistent with it defeat that claim. Suppose the source description gives the timing and only the diagram omits it. Restore the link in that view and try reading the two steps again (§4.4). If the diagram was offered only to identify possible failures, the same omission need not contradict its claim.
+Take the [constructed timing question](https://fpf.tools/A.3.1.FT:5) separately. If the diagram must tell readers when the pulse is due, follow the same change from low to high under two interpretations. In the constructed trial in A.3.1.FT §5, the current reading calls for a pulse on that step and the preceding low reading does not. If the diagram admits both rules, it leaves the timing open. If readers need only know which signal level calls for a pulse, both rules can tell them that it is the high one. Suppose the source description gives the timing and only the diagram omits it. Restore the link in that view and try reading the two steps again (§4.4). If the diagram was offered only to identify possible failures, the same omission need not contradict its claim.
 
 For Project 32, recover the claim and its intended use before locating any defect (§4.1, steps 3 and 6). Check the selection of the representation at C.37 where the use depends on it. If several uses are meant to work together, recover the complete C.37.MP profile. Which use and which connections depend on the disputed representation? The project report leaves that open.
 
@@ -55,9 +55,9 @@ Return `CORR-C37-UR-1` to the owner of the flow representation and its use row. 
 
 | If the observed defect were instead... | Owner to reconsider | Result not to change automatically |
 | --- | --- | --- |
-| The admitted construction omitted any normalization requirement while the named problem required one. | The affected B.1.5.CM construction or requirement result. | A.3.2.DE and every affected direct C.37 use row or complete C.37.MP profile until their own action claims and dependent cross-use relations are checked against the changed construction. |
+| The problem called for normalization, but the admitted construction omitted it. | The B.1.5.CM account of what the whole must deliver or of how its parts deliver it, wherever the omission occurred. | A.3.2.DE and every affected direct C.37 use row or complete C.37.MP profile until their own action claims and dependent cross-use relations are checked against the changed construction. |
 | MethodDescription edition 4 reversed the declared operation order while construction and Work supported the original order. | The affected A.3.2.DE description claim and edition. | Method identity and the Work occurrence. |
-| The retrieved conversion table used a stale scale while construction, description, and representation were correct. | The affected A.15.8.MS edition, retrieval, or named-user task result. | B.1.5.CM construction and every unaffected direct C.37 use row or complete C.37.MP profile. |
+| The reviewer retrieved a superseded table with an incorrect conversion offset, while construction, description and representation were correct. | The affected A.15.8.MS edition, retrieval, or named-user task result. | B.1.5.CM construction and every unaffected direct C.37 use row or complete C.37.MP profile. |
 | The sources are known but the evidence cannot distinguish these faults. | Return `missing-information` and name the comparison needed. | Keep the sources intact. Suspend conclusions that require the unresolved comparison. |
 | The disputed assertion survives only as a quotation with no traceable source. | Return `owner-not-recoverable`. | Preserve maintained results until the source can be identified. |
 

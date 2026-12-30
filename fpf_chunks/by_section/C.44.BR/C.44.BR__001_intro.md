@@ -6,12 +6,12 @@ section_id: "C.44.BR:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44.BR/C.44.BR__001_intro.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.44.BR — Decide What Can Wait Until You Return"
   - "C.44.BR:intro — Intro"
-line_start: 111563
-line_end: 111568
+line_start: 111933
+line_end: 111938
 dependencies:
   - "A.15.10"
   - "A.15.7"
@@ -24,6 +24,6 @@ keywords:
 ## C.44.BR - Decide What Can Wait Until You Return
 
 > **Type:** Method pattern
-> **Status:** Draft
+> **Status:** Stable
 > **Normativity:** Guidance within the stated applicability
 

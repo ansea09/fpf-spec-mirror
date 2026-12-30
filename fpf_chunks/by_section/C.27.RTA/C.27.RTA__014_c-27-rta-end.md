@@ -6,12 +6,12 @@ section_id: "C.27.RTA:End"
 section_title: "C.27.RTA:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27.RTA/C.27.RTA__014_c-27-rta-end.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.27.RTA — Relate the Timing of Work across a System and Its Creators"
   - "C.27.RTA:End — C.27.RTA:End"
-line_start: 76636
-line_end: 76637
+line_start: 76790
+line_end: 76791
 dependencies:
   - "A.1.STM"
   - "A.15.8"

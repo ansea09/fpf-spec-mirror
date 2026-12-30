@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.7.CP.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.7.CP — Constructive-Premise Compact and Reasoning-Basis Use"
-line_start: 30794
-line_end: 31004
+line_start: 30929
+line_end: 31139
 dependencies:
   - "A.7"
   - "A.7.1"
@@ -91,7 +91,7 @@ The compact carries these stable claim contents:
 9. **`A7CP-09 Structure and wholeness`.** A description of structure is not the structure; not every construction is mereology, and `C.13` alone defines constructional mereology.
 10. **`A7CP-10 Time, identity, and currentness`.** World-side temporal qualification, occurrence identity, claim/publication currentness, and source supersession are separate questions.
 11. **`A7CP-11 Subject-pattern separation`.** Capability, state, architecture, role, method, work, evidence, permission, and relation families retain their subject patterns even when an ontology method diagnoses a conflict among them.
-12. **`A7CP-12 Formal projection non-reversal`.** CT2R and formalization may preserve, collapse, or omit structure. Logical validity or representation form alone establishes no unique world construction.
+12. **`A7CP-12 Formal projection non-reversal`.** With CT2R and formalization, several participants can appear as one. Two different relations can receive the same sign or one can disappear. To find out which you can still tell apart, check how the representation was made. Trace the intended conclusion to its premises. Which must hold whenever this representation is obtained? Vary what the representation leaves open and establish any remaining premises independently for the intended subject. Logical validity or representation form alone establishes no unique world construction.
 
 The twelve IDs form a stable closed compact in this pattern. They are not steps, completeness criteria for every ontology use, or twelve intrinsic premise kinds.
 
@@ -160,13 +160,13 @@ The same claim can have different postures in different Work or for different re
 3. For the same Work, distinguish uses by basis claim and receiving result (including editions), posture, any difference in use scope and maximal continuous interval of reliance.
 4. Name `reasoningUseScope` wherever the scope differs from the receiving claim’s. Add `modelUseStructureRef` only for an independently selected structure that changes interpretation.
 5. Keep evidence, currentness, source use, kind admission, subject construction, work method, and result governance with their subject patterns.
-6. Stop when every load-bearing receiving result points to its premise-use occurrences. Do not inspect unused compact entries.
+6. Stop when every load-bearing receiving result points to its premise-use occurrences. If the history cannot be recovered, say which use remains in doubt and what that prevents you from claiming (§4.2). Do not inspect unused compact entries.
 
 ### A.7.CP:5 - Archetypal Grounding
 
 **Relation-occurrence inquiry.** Ontology-analysis work returns `SupportOccurrenceInquiryDecision-17`: the receiving claim requires an occurrence distinction, but the applicable subject rule does not yet establish whether removal and reinstallation identify one occurrence or two. The result relies on `A7CP-01` and `A7CP-10` to keep the represented relation, its obtaining, occurrence identity, and currentness separate; it returns the missing subject rule instead of inventing that rule. Two reasoning-basis occurrences name the same work and receiving result but different basis claims. The other ten claims stay latent.
 
-**Role/chart reconciliation.** Reconciliation work returns `AssignmentConstitutionDecision-42`, which distinguishes assignment constitution from a chart that evidences the assignment. Three reliance occurrences connect that decision to `A7CP-01`, `A7CP-03` and `A7CP-05`. A further claim about who performed the work could rely on `A7CP-06`. Source-use and evidence relations stay under their subject patterns.
+**Role/chart reconciliation.** Reconciliation work returns `AssignmentConstitutionDecision-42`, which distinguishes assignment constitution from a chart that evidences the assignment. Suppose the record shows the following reasoning. Publication alone did not institute the assignment (`A7CP-01`). The applicable rule distinguishes the act that institutes it from its description (`A7CP-03`). The chart’s form did not establish that the act occurred (`A7CP-05`). These are three uses for one result. Recover posture, edition and interval for each under §4.4. A further claim about who performed the work could rely on `A7CP-06`. Source-use and evidence relations stay under their subject patterns.
 
 **Same-work selective reopen.** `ReasoningWork-19` returns `WarrantyClaimAnalysis-19` and `AlternativeOntologyComparison-19`. Each has its own relation occurrence to `A7CP-10`.
 

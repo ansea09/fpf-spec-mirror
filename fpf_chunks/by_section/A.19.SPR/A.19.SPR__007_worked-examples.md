@@ -6,12 +6,12 @@ section_id: "A.19.SPR:5"
 section_title: "Worked examples"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SPR/A.19.SPR__007_worked-examples.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.19.SPR — Repair State and Status Wording"
   - "A.19.SPR:5 — Worked examples"
-line_start: 41084
-line_end: 41119
+line_start: 41129
+line_end: 41164
 dependencies:
   - "A.10"
   - "A.16"
@@ -45,7 +45,7 @@ keywords:
 
 ### A.19.SPR:5 - Worked examples
 
-Each example starts with wording for the stated use; §4 determines which further details are needed.
+Each example starts with wording for the stated use; §4 determines which further details are needed. The opening words alone do not supply the facts in the revised sentences. Assume here that the writer has recovered them from the applicable criteria and records (§4.1).
 
 #### A.19.SPR:5.1 - Physical-system state
 
@@ -67,7 +67,7 @@ For replay, make the plan, item, intended performance, criterion, input facts, r
 
 **Before:** “The source posture is good.”
 
-**After:** “We need to qualify a TS-2 cold start at −15 °C. The ordinary compensation range in edition E2 included that temperature. The current E3 range starts at −10 °C. For this release, check whether the particular unit has evidence from the new calibration method at −15 °C.” A.10.1:5.1 shows which units already have that evidence.
+**After:** “We need to qualify a TS-2 cold start at −15 °C. Edition E2 supported a sensor error bound of 0.8 °C at that temperature. Under E3 the range for that bound starts at −10 °C. For this release, check whether the particular unit has evidence from the new calibration method at −15 °C.” A.10.1:5.1 shows which units already have that evidence.
 
 When the decision relies on the earlier claim from E2, assess that claim’s currentness under B.3.4 using the premises and time limits that matter to this use. Preserve source and result identities when the receiving operation depends on them.
 
@@ -75,7 +75,7 @@ When the decision relies on the earlier claim from E2, assess that claim’s cur
 
 - **Evidence.** Reliance on claim C remains unestablished because the required calibration basis is missing. If the recipient needs to decide now whether that basis is established, this can settle the question. When further work depends on relying on C, establish who can supply the basis and assess it when available. Add evidence and currentness references when the receiving decision uses them.
 - **Publication.** Replace “publication posture allows decision input” with “This publication exposes candidate input X for the decision; the decision rule still evaluates X.”
-- **Mathematical lens.** Keep `LensUseBoundaryValue` in C.29 when its possible values and intended lens use are defined. State what the value permits for the intended lens use under C.29.
+- **Mathematical lens.** Keep `LensUseBoundaryValue` in C.29 when its possible values and intended lens use are defined. State the use that the value permits and where it must stop under C.29. For a calculation, trace its assumptions and result back to the work (C.29 §4.1). For example, a total of six available technician hours can rule out work requiring seven in that period. Six hours may still fall short for a three-hour test requiring two technicians together. Check their overlap before promising the test.
 - **Temporal claim.** For a C.27 classification, name the temporal claim and its Dyn0, Dyn1 or Dyn2 reading. State the supported use; add the intervention account only when the claim is intervention-sensitive.
 - **Project-side state.** Keep current framework-development status in its project record. Retain reusable guidance and worked examples that help the reader handle project status in the pattern’s stated practice.
 

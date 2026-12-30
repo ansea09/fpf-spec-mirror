@@ -6,12 +6,12 @@ section_id: "C.29.1:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.1/C.29.1__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.29.1 — Mathematical Result Transfer"
   - "C.29.1:1 — Problem frame"
-line_start: 79348
-line_end: 79363
+line_start: 79526
+line_end: 79541
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -23,9 +23,9 @@ keywords:
 
 ### C.29.1:1 - Problem frame
 
-**Use this when** you have two mathematical accounts of a working situation, or a proposed change of representation, and want to carry a result from one to the other. The difficulty is whether the correspondence preserves the operation, distinction or condition on which that result depends. Before losing the original inputs, decide what to keep for the next calculation or the next person who may change it.
+**Use this when** you have two mathematical accounts of a working situation, or a proposed change of representation, and want to carry a result from one to the other. For example, an inventory total may give the number of items recorded as on hand. To tell whether you can reserve another item, you may also need to know how many have been promised. Check which operations you can perform in the new account and which conclusions you can still justify. Before losing the original inputs, decide what to keep for the next calculation or the next person who may change it.
 
-Mathematical Lens Use, C.29, covers choosing a mathematical account and returning its consequence to a working question. Within that broader use, this pattern develops transfer of a mathematical result: construct the correspondence, compare the relevant operations, and obtain a consequence that survives the change. The work is to establish when a result obtained in one account can serve as an answer or premise in the other.
+Mathematical Lens Use, C.29, covers choosing a mathematical account and returning its consequence to a working question. Within that broader use, this pattern develops transfer of a mathematical result: construct the correspondence and compare the operations to establish which results of one account can serve as answers or premises in the other.
 
 **What changes in practice.** Identify what the inputs to a familiar formula represent and check whether its conclusion still holds after the change. A first useful result can be an equality, a sufficient bound or two allowed cases that look the same in the new account yet give different answers. If each case requires its own exact answer, you have to tell them apart. If any one of several actions will do, try finding one that works in both. To guarantee success, it must work in every case the performer still cannot distinguish (§4.4). How much more would you need to know? A single comparison may suffice. You may also be able to answer a narrower question with the information you have.
 

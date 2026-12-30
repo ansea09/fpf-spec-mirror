@@ -6,12 +6,12 @@ section_id: "E.4.FPF:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.FPF/E.4.FPF__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.4.FPF — FPF Edition Assembly: Publication Forms, Carriers and Access Routes"
   - "E.4.FPF:4 — Solution"
-line_start: 116627
-line_end: 116810
+line_start: 117011
+line_end: 117194
 dependencies:
   - "C.33"
   - "C.34"
@@ -120,7 +120,7 @@ Four related questions can be recovered without a separate selectable entry for 
 
 `CONSEQUENCE-BEARERS` starts with the bounded consequence account under `A.1.CSD`. Its ordinary explanation retains the boundary challenge, conditional systemhood check, separate obtaining and modal paths, each bearer's changes and uncertainty, and the return when the receiving use changes.
 
-`ACTUAL-TEMPORAL-STRUCTURE` starts with what the temporal claim concerns. Its ordinary explanation distinguishes actual subjects and obtaining relations, a selected structure and its account, and future specifications or representations. A coordination trial follows only when it can change the decision and warrants its burden; otherwise the reader stops at the supported answer or missing basis.
+`ACTUAL-TEMPORAL-STRUCTURE` starts with what the temporal claim concerns. Its ordinary explanation distinguishes actual subjects and obtaining relations, a selected structure and its account, and future specifications or representations. Carry out a fresh coordination trial when required. For an optional trial, compare what the observation could change in the answer, its grounds or the action with what obtaining it would cost, delay or displace. Run it only if the gain warrants that burden and the result can still be used. Otherwise give the supported answer and say what remains unknown.
 
 `PUBLICATION-FORM` and `DPF-SUITE-REFERENCE` point readers to `E.11.PFP` and `E.11.DSG` without adding selected examples. Those patterns supply the detailed content. The Readme carries only the recognition, cross-pattern dependency, and return needed for discoverability.
 
@@ -158,7 +158,7 @@ FPFEditionRebuildabilityRecord:
 
 Use E.24.PUB to distinguish each expression from the reusable form whose rules it follows. Recovering the expression from the independently identified carrier supplies the basis for the expression-bearing claim. A continuing file, an immutable snapshot value and an individual copy have different identity rules. A route or filename alone settles none of them.
 
-A form-mediated expression or bearing claim retains its existential expression witness, and combined availability requires the same witness.
+To show that an edition is expressed in a given form, identify an expression that conveys it and conforms to the form. To show that a carrier bears the form, identify a conforming expression it yields. Availability through that carrier in that form requires the same expression to do both jobs. Check this on each route you rely on. Readers may use different expressions where the job allows it (E.24.PUB §4.2.1).
 
 For assembly or republication, use the steps below to produce the edition and its rebuildability record. For access to an existing edition or an evaluation, take the identity, availability and other facts the commissioned use requires from the edition and its records. Carry out a rebuild when the commission or a missing result requires it.
 
@@ -218,7 +218,7 @@ Choose the pattern for your question:
 
 For instance, this pattern directs authors to a way to divide a release. A Reference can point to the same method from the question of moving an explanation. A reader with that entry and an older Core lacking the method needs a compatible Core, an accessible equivalent or a way to recover both from one identified edition. The new Core can serve an author who starts here before the Reference changes. If discovery from the Reference is part of the promise, supply that entry as well.
 
-One assembled Core can carry several independently useful changes. Conversely a Core and a separate Reference published together can reach an agent through different snapshots. Check the combinations the access routes actually expose, including retained copies when supported. Preserve an earlier entry through the transition, identify the compatible sources together or limit the claim to the combinations provided. Check from each affected entry in the resulting edition that the reader can still reach and justify the intended result.
+One assembled Core can carry several independently useful changes. Conversely a Core and a separate Reference published together can reach an agent through different snapshots. From each entry follow the reader’s links and searches. Which edition can they get at each step? Include retained copies where supported. If an update can reach one source first, try the new entry with the old destination and the old entry with the new destination wherever those pairings are possible. Check the combinations the routes can actually supply. Preserve an earlier entry through the transition, identify the compatible sources together or limit the claim to the combinations provided. Check from each affected entry in the resulting edition that the reader can still reach and justify the intended result.
 
 Use [C.32.MWA §4.3.1](https://fpf.tools/C.32.MWA:4.3.1) to compare a staged transition with a joint release. Include the use gained before the next change and the burden of supporting each intermediate edition. Keep a correction urgent for its own readers eligible for early release. The rebuildability record identifies what an edition contains. The reason to issue that much together comes from the use it enables and the alternatives forgone.
 

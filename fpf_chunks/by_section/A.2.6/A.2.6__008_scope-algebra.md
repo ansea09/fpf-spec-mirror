@@ -6,12 +6,12 @@ section_id: "A.2.6:7"
 section_title: "Scope Algebra"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.6/A.2.6__008_scope-algebra.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.6 — Unified Scope Mechanism (USM): Test Scope Membership and Combine Scopes"
   - "A.2.6:7 — Scope Algebra"
-line_start: 8093
-line_end: 8213
+line_start: 8189
+line_end: 8311
 dependencies:
   - "A.1.1"
   - "A.15.1"
@@ -59,7 +59,7 @@ Membership evaluation work, its inputs and A.6.1 bindings, an optional C.2.1 res
 Scope_serial = ⋂_{i=1..k} Scope(Ci)
 ```
 
-When a stage takes the preceding stage’s output as its input, trace the reachable intermediate outcomes for the original slice. To establish conditional compatibility, show that the downstream stage can use the outputs covered by the claim. To establish feasibility, show that an allowed execution can reach the promised result. To guarantee delivery, justify a way of operating the whole chain that the responsible participants can follow with their authority and the information available at each choice. Under that way of operating, every history allowed by the stated conditions must reach the required result, by the deadline if there is one. Include admissible waits, failures and retries. A chain can produce compatible data whenever it finishes and still fail to finish on time. If the order and choices are prescribed, test that order directly. An empty input scope supplies no slice for using the chain.
+When a stage takes the preceding stage’s output as its input, trace the reachable intermediate outcomes for the original slice. To establish conditional compatibility, show that the downstream stage can use the outputs covered by the claim. To establish feasibility, show that an allowed execution can reach the promised result. To guarantee delivery, justify a way of operating the whole chain that the responsible participants can follow with their authority and the information available at each choice. Under that way of operating, every history allowed by the stated conditions must reach the required result, by the deadline if there is one. To devise such a way, work back from the required result. At each choice, group the histories the person or system making it cannot yet tell apart. Seek one permitted move for that group that leaves a workable continuation for every possible response, including silence if a timely reply is uncertain. At the next choice regroup all histories still possible under those moves by what the next performer can tell in time. Check the resulting rules together. If no continuation works across a group, reconsider earlier moves. Include admissible waits, failures and retries. If the rules can keep a permitted execution waiting or retrying forever without delivering, they cannot guarantee delivery. A chain can produce compatible data whenever it finishes and still fail to finish on time. If the order and choices are prescribed, test that order directly. An empty input scope supplies no slice for using the chain.
 
 **Monotonicity.** Adding a necessary condition to the same chain and expressing it on the same original slices can only narrow the scope or leave it unchanged. Inserting a stage that transforms an intermediate result changes the chain. Recompute which original slices can now reach the promised result and under what conditions. A converter may admit an input that the original chain could not handle.
 
@@ -86,7 +86,7 @@ Scope_published = SpanUnion({S_i})  =  ⋃_{i=1..n} S_i
 Under **USM**, `U.ClaimScope` is a **set‑valued** **USM scope object** over `U.ContextSlice`. The only well‑typed primitives are **membership** and **set operations** (`⊆`, `∩`, `⋃`). Imposing ordinal “levels” such as **G0…Gk** violates the type discipline and produces non‑invariant behavior (the **same set** could be “rated” with different numbers under different heuristics). (See also LEX‑CHR‑STRICT.)
 
 **2) G is a set of slices.**
-USM already fixes composition: intersect requirements on common slices, including conditions traced back through intermediate outcomes. Coverage by cases requires grounds throughout the covered areas. Across independently supported lines the publisher may use **SpanUnion**. None of these operations relies on (or preserves) any linear order. An ordinal “G ladder” invites people to take **minimums/averages**, which is **incorrect** for sets and breaks the established algebra.
+USM already fixes composition: for claims that must hold together, intersect their scopes on the same original slices. Trace downstream applicability back through the possible intermediate outcomes (§7.2). Coverage by cases requires grounds throughout the covered areas. Across independently supported lines the publisher may use **SpanUnion**. Two scopes can each cover jobs the other misses. Choosing either scope by its rating then includes jobs outside the intersection. For scopes nested by inclusion, intersecting two does give the smaller scope, but nesting must first be established. Neither operation calls for averaging ratings.
 
 **3) Identify what an abstraction level compares.**
 C.3.5's optional `KindAT` facet describes how a particular kind is intended to be used. Its anchors run from instance-oriented use, such as cataloguing a particular cohort, to treating structures up to isomorphism. To compare the levels of abstraction or refinement of two models, use B.5.MR. To establish where an assertion holds, identify the context slices in its `U.ClaimScope (G)`. These judgements can change independently.
@@ -116,6 +116,8 @@ An A.10 `pass`, or a B.3 `AssuranceResult` with `disposition=supported-for-use`,
 Observed mismatch, calibration error, and counterexamples are evidence about the use claim. The permitted loss is the tolerance inside that claim. If the rule and tolerance permit translation only for part of the source scope, identify that part and return its target image. Neither the Bridge nor the claim supplies direct support for adding a slice, and neither makes membership true. The exact `deriveTranslatedScope` application remains an A.6.1 operation application; the claim and reliance basis do not prove that it occurred.
 
 **Which receiving conditions keep a guarantee?** Start with a proposed receiving slice. Under the supported correspondence, recover all source slices that could account for it. Keep dependencies between selectors. If no source slice corresponds, seek other grounds. If the receiving rule requires the guarantee in every compatible case, exclude the receiving slice as soon as one compatible source slice falls outside the supported scope. To include it on these grounds, establish coverage of the entire nonempty set. An unresolved correspondence can leave the decision open.
+
+If the receiving process changes, check whether the translated scope covers it. To establish performance separately, trace the reported result back to the quantities and comparisons that determine it. Establish which of them the new process preserves under the receiving conditions. For any that may change, check whether their combined effect can change the decision at the required bound, including equality. A bound that settles the decision can suffice even if the reported value changes.
 
 For a closed source interval `[L,U]`, suppose the source values compatible with reading `t` fill `[t−a,t+b]`, with fixed nonnegative allowances. The lower end must reach at least `L` and the upper end at most `U`. Thus keep exactly `L+a ≤ t ≤ U−b` within the calibrated domain, holding the other conditions fixed. If `a+b > U−L`, no reading qualifies by this rule. If the supplied interval merely encloses the possibilities, fitting it inside the limits suffices. An overhang alone then leaves failure unproved.
 

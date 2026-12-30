@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__008_bias-annotation.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:6 — Bias-Annotation"
-line_start: 91719
-line_end: 91738
+line_start: 91912
+line_end: 91931
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -26,7 +26,7 @@ keywords:
 | Recurring bias | Likely drift | Repair |
 | --- | --- | --- |
 | universal-stack bias | Method, Work, support, allocation, description, and culture become one level sequence. | Name each selected structure and direct relation separately. |
-| visual-representation bias | A diagram or mathematical graph is treated as the architecture. | State the structure and relation semantics first; choose a representation only for a named use. |
+| visual-representation bias | A diagram or mathematical graph is treated as the architecture. | State which relationship the work depends on. For a supply, trace the contribution from provider to user. If you draw a link, explain how the reader can tell whether it shows an offer, permission or delivery. Choose a representation for the use at hand. |
 | concurrency bias | Overlap erases result-use, evidence, configuration, or authority guards. | Identify first–then conditions. |
 | local-efficiency bias | Reduced effort in one role hides burden moved to another role or interval. | Show combined peak and total burdens with receiving scopes. |
 | trial-as-reality bias | A selected possible-future synthesis is reported as obtaining practice. | Keep decision, implementation Work, trial Work, observations, and relation truth distinct. |

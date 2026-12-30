@@ -6,12 +6,12 @@ section_id: "C.32.MWA:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA/C.32.MWA__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.MWA — Synthesize an Architecture Account of Methods and Their Use"
   - "C.32.MWA:1 — Problem frame"
-line_start: 90448
-line_end: 90477
+line_start: 90639
+line_end: 90668
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -47,7 +47,7 @@ The primary working reader is an architect, methodologist, practice designer, or
 
 **What has to change together?** If you are deciding how to divide a method, which changes to introduce together or how large a release to make, start with [the choices to leave to practitioners](https://fpf.tools/C.32.MWA:4.3.1). To choose what to offer first and what can wait, [compare the possible releases and their continuations](https://fpf.tools/C.32.MWA.RL:4).
 
-**First useful move.** Decide what you need to establish about the arrangement. What provision is already secured, and on what terms? To describe how a job was actually done, recover that performance. For a proposed arrangement, establish what would make its contributions available together. Different parts of one account can have different status. Select the structures that matter to the finding or decision.
+**First useful move.** Start with what you need to establish or arrange. Follow a required or reported result back to the operations that could supply it. Check what means, help and rights the performers have secured, when and on what terms. For an account of a past job look for evidence of who actually did each part and how the contributions came together. For a proposed arrangement, establish what would make its contributions available together. Different parts of one account can have different status. Select the structures that matter to the finding or decision.
 
 **What goes wrong if missed.** A source layout is mistaken for the arrangement it describes. A list becomes levels, a procedure becomes a hierarchy, overlapping activities become a sequence, a model becomes the thing modeled, or a future design acquires fictitious performed Work. A local repair may also look successful only because its unresolved burden moved to another structure or scope.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.2.4.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.2.4 — Do Capability or Functioning Changes Require Whole Reidentification?"
-line_start: 50208
-line_end: 50378
+line_start: 50261
+line_end: 50431
 dependencies:
   - "A.10"
   - "A.15"
@@ -44,7 +44,7 @@ keywords:
 
 Use this pattern when a claim about capability, functioning or transformation flow raises a consequential question about the identity of the whole. The question may concern an existing bearer or the organization a proposed bearer would need.
 
-First establish what the recipient must decide about the ability, its exercise or the identity of its holder. A supported account of one performance may settle a question about that occasion. For a promise or a design, identify the conditions under which the holder must be able to deliver. When that decision depends on keeping or changing a whole, compare what the existing arrangement can support under its identity rule. Use B.2 for the remaining identity question, including one whose deciding grounds are unresolved.
+First establish what the recipient must decide about the ability, its exercise or the identity of its holder. A supported account of one performance may settle a question about that occasion. For a promise, identify who undertook to deliver what, in which situations and with what help. For a design, trace the intended use to the point where a change of load, timing or support could leave the recipient unable to continue. Check the proposed ability there, even if nobody has asked for a change. When that decision depends on keeping or changing a whole, compare what the existing arrangement can support under its identity rule. Use B.2 for the remaining identity question, including one whose deciding grounds are unresolved.
 
 Evidence and measurement support, challenge, or leave unresolved the claims about those facts. Use the supported facts in B.2's comparison of the existing and candidate wholes.
 
@@ -88,10 +88,10 @@ Use the capability and functioning facts to decide whether B.2 whole reidentific
 
 #### B.2.4:4.1 - Start From Facts, Claims, And Support
 
-1. Start from the required result and scope. Whose ability or work matters, under which conditions, and what would a different answer change? For a whole-identity question, identify the relevant holder and the conditions for its continuity.
+1. Start with the use at issue. Trace a result back to whoever would have to supply it and the help they could count on in time. Compare this with any promise to supply it, including the situations the promise covers. Establish whose ability or actual work matters and what a different answer would change. For a whole-identity question, identify the relevant holder and the conditions for its continuity.
 2. Trace the needed functioning back to the systems that provide it, the operations that compose the Method, and any Work whose performances the claim concerns. Choose the extent of each from its contribution to the required result. Vary which participant supplies an operation while the output stays fixed, then ask what the same participant could supply under a different arrangement. Keep distinctions that change the recipient's decision or its grounds. Establish each capability, functioning relation or in-life transformation-flow structure under its subject pattern. A design specifies what would have to hold.
 3. State the claim made about those facts. For any relied-on evidence or measurement result, identify whether and how it supports or challenges that claim, retaining any unresolved conclusion. Keep the measurement and its result distinct from the evidence-use relation.
-4. Perform B.2's ordinary existing-whole comparison. Better measurement, component improvement, Method or Work repair, allocation repair, or architecture-view repair can leave the same whole in place. If the practitioner is asked to develop an arrangement, work from a missing contribution to a feasible change in the Method, allocation, external support or assembly. Test whether the contributions can be obtained together under the required conditions. A justified limit may decide feasibility. An order for one workable arrangement can finish with the first supported one.
+4. Perform B.2's ordinary existing-whole comparison. Better measurement, component improvement, Method or Work repair, allocation repair, or architecture-view repair can leave the same whole in place. If the practitioner is asked to develop an arrangement, work from a missing contribution to a feasible change in the Method, allocation, external support or assembly. Check whether the contributions can be obtained together with the time, help and access available in the intended use. Check the arrangements against any promises on their own terms. A justified limit may decide feasibility. An order for one workable arrangement can finish with the first supported one.
 5. Use B.2 for a remaining whole-reidentification question, including an unresolved deciding ground. When the comparison establishes that the existing whole is insufficient, B.2 identifies a candidate new whole, applies the A.1 and kind-specific criteria, and tests whether it meets the receiving use before claiming whole reidentification.
 
 If a receiving use needs a durable account, use B.2's optional C.2.1 epistemes to state the facts, comparison, and supported conclusion.
@@ -117,17 +117,17 @@ Perform B.2:4.2's ordinary existing-whole comparison for the named receiving cla
 
 **Who gained the ability to revise a method?** A supplier may have changed both the service and what the team may do with it. Compare the two services under the same permissions, then vary the permissions on one service. Keep the task, time and other help comparable. Include only feasible comparisons. If the old service could have delivered under the new terms, access alone may explain the gain. If the two changes are inseparable, qualify the gain for the arrangement you can establish.
 
-Who diagnosed the failure, chose the revision and put it to work? To test the team's choice, retain the evidence without giving away the supplier's answer (A.2.2:2.1). To judge improvement, establish the earlier ability too (C.40.JD:4.3). A team might still need permission to install a rule it can devise. To decide which permissions to secure before knowing the next requirement, use C.40:4.2.3.
+Who diagnosed the failure, chose the revision and put it to work? To test the team's choice, retain the evidence without giving away the supplier's answer (A.2.2:2.1). To judge improvement, establish the earlier ability too (C.40.JD:4.3). A team might still need permission to install a rule it can devise. To decide which permissions to secure before knowing what the next job will call for, use C.40:4.2.3.
 
 **Can separate abilities support a joint promise?** Start with the results that can be required together. For each, find what would count as delivery and who is entitled to use it. Which contributions could one performance supply to several recipients on those terms? Count it once wherever the same performance and result suffice. Keep separate demands where the content, timing or permission differs in a way that requires another performance.
 
 Work back to the time and means needed by the remaining contributions. If even their least joint demand exceeds the available capacity in a required interval, that arrangement fails. A total below capacity may still hide a conflict. Show how the contributions fit the actual windows, dependencies and commitments ([B.1.6](https://fpf.tools/B.1.6)). If future requests determine what can be shared, find a preparation possible before those requests are known that will support one rule for responding to all allowed combinations on the information available at each decision ([C.43 §4.3](https://fpf.tools/C.43:4.3)). Report incompatible demands as soon as the proposals reveal them, while the participants can still change what they promise.
 
-If a different allocation or better coordination lets the same holder meet the requirement within its identity rule, that can settle whether the same holder could do the job. To establish what happened, recover who actually supplied each required contribution and check continuity under that rule (B.2 §4.2). Better measurement, a clearer account of the flow or a new MethodDescription may leave the ability unchanged. A binding provision for help and a suitable arrangement may support a conditional promise before the next performance. For a promise without that help, [go back to the first contribution that would be missing](https://fpf.tools/C.46:4.2).
+If a different allocation or better coordination lets the same holder deliver the result while retaining its identity under the applicable rule, that can settle whether the same holder could do the job. To establish what happened, recover who actually supplied each required contribution and check continuity under that rule (B.2 §4.2). Better measurement, a clearer account of the flow or a new MethodDescription may leave the ability unchanged. A binding provision for help and a suitable arrangement may support a conditional promise before the next performance. For a promise without that help, [go back to the first contribution that would be missing](https://fpf.tools/C.46:4.2).
 
 #### B.2.4:4.4 - When B.2.4 Requires B.2
 
-Can the existing whole provide the required contributions together while preserving its identity? Which contribution or combination defeats that arrangement? For example, an operating cell may need coordination and external commitments beyond what the old aggregate can provide. A platform can have commitments that no one service can carry. For a team and its toolchain, trace who can change the enacted Methods. For a theory, test what its interpreted claims can explain.
+Can the existing whole provide the required contributions together while preserving its identity? Which contribution or combination defeats that arrangement? For a System, trace any obstacle to the means, help or authority available to the holder. If the proposal or claim depends on changing the Methods in use, establish who can make and authorise that change. For an episteme, could the recipient derive the required explanation from its existing claims under the same interpretation? Use B.2.3 §4.1 to find what would have to change.
 
 Use B.2 for the remaining comparison and, when required, the test of a candidate new whole. When needed, preserve the comparison in its optional result episteme or an established new whole in its reidentification record.
 
@@ -158,7 +158,7 @@ This does not assign an A.2.2 capability to the episteme. B.2.3 tests the candid
 | Capability as emergence | A new capability label or supporting report declares a new whole. | Recover the capability facts and pattern, separate their evidence, and perform B.2's ordinary existing-whole comparison. |
 | Function as part | A function block or functioning relation becomes physical or organizational parthood. | Separate functioning relation, bearer allocation, selected structure, and part-whole claims. |
 | Method chain as whole | A sequence of methods or work stages is called a new holon. | Keep method, method description, work plan, and work occurrence with subject patterns. |
-| Diagram as flow structure | A diagram or graph is treated as the in-life transformation-flow structure. | Recover the described flow and distinguish it from its representation. Use description, publication or mathematical-lens guidance for a question about those subjects; use E.18 for the selected structure and B.2 for a remaining whole-reidentification question. |
+| Diagram as flow structure | A diagram or graph is treated as the in-life transformation-flow structure. | Start where the result in question is used. Trace what each operation receives and does with it. Check the connections the claim depends on, including any feedback, against the design or actual operation as appropriate. Use description, publication or mathematical-lens guidance for a question about those subjects; use E.18 for the selected structure and B.2 for a remaining whole-reidentification question. |
 | Metric jump as MHT | A benchmark, KPI, robustness, or threshold gain declares whole reidentification. | Recover the characteristic/value claim and its grounds, then perform B.2's existing-whole comparison. Use A.10 when a replayable source-to-use account is needed. |
 
 ### B.2.4:6 - Conformance Checklist

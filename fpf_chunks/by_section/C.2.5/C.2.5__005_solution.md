@@ -6,12 +6,12 @@ section_id: "C.2.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.5/C.2.5__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2.5 — Language-State Closure Degree — How Fixed Is the Current Candidate Space?"
   - "C.2.5:4 — Solution"
-line_start: 60937
-line_end: 60985
+line_start: 61069
+line_end: 61117
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -44,7 +44,7 @@ A closure assessment states the fixity and its grounds. Claims about a binding r
 
 #### C.2.5:4.5 - Recover the choice before assigning a level
 
-Which choice matters? To establish narrowing, show what reduced a wider field. Two named alternatives alone cannot do that. Recover the live alternatives, any selection, why it holds and what would reopen it (§16.2). If all explanations call for the same action, the action may be settled while the cause stays open. Before extending the conclusion beyond a list, establish coverage or give an argument that applies to omitted alternatives.
+Which choice matters? To establish narrowing, show what reduced a wider field. Two named alternatives alone cannot do that. Read what the note or applicable rule permits now. For a claim of narrowing, recover the wider possibilities from the earlier terms or from the options available before applying the restriction. Apply each stated reason for dropping an option. Which options does the account still allow? Check for a selection, its grounds and what would reopen it (§16.2). A newly imagined alternative can challenge the choice without showing what the author considered. If all explanations call for the same action, the action may be settled while the cause stays open. Before extending the conclusion beyond a list, establish coverage or give an argument that applies to omitted alternatives.
 
 An ordinary answer can suffice. For a comparison, chart position or threshold match the narrowing and reopening conditions to §4.2. Keep uncertain readings open. Greater fixity can help execution and impede inquiry. Retain the alternatives and reasons behind the level.
 

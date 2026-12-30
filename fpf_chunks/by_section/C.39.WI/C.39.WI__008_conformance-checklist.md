@@ -6,12 +6,12 @@ section_id: "C.39.WI:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WI/C.39.WI__008_conformance-checklist.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
   - "C.39.WI:7 — Conformance Checklist"
-line_start: 101273
-line_end: 101285
+line_start: 101629
+line_end: 101641
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"
@@ -28,7 +28,7 @@ keywords:
 - The comparison follows local change into encompassing work, including constraint, payment, capacity, human and future-use consequences that matter.
 - Overlapping effort and already counted foregone contributions are not added twice.
 - The remedy distinguishes a missing Method or connection, explanation, access, provision and execution as the evidence warrants.
-- When a failure survives correction, the repair addresses the supported conditions of production, checking and the earlier intervention, reaches the working forms, and restores dependent results and reopens choices that may have lost an option before consideration. Preserve independent grounds.
+- When a failure survives correction, trace where it could have entered the work, which checks could have caught it and what the correction actually reached. Where you can, make a correction justified under every explanation still supported. If the remedies conflict, seek evidence that distinguishes them (§4.4.1). Check that the correction reaches the performer in the form they use. Repair dependent results. Compare what the work called for with what was considered. Which options never came up? Reopen the affected choices within your authority or bring the options to those who can decide in time. Identify any opportunity already lost. Preserve independent grounds.
 - A source-based adequacy conclusion covers the assigned source and practitioner scope; successful examples do not redefine it.
 - The decision follows from a comparison of feasible alternatives, including their implementation and continuing burdens. A selected undertaking has an attainable next action. A deferred decision identifies when to reconsider. A conclusive appraisal gives the recipient the grounds for closing the question.
 - Recognition, execution and useful effect receive their own supported conclusions.

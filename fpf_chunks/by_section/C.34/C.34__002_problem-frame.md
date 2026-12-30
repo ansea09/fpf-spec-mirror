@@ -6,12 +6,12 @@ section_id: "C.34:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.34/C.34__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.34 — Assess Structural Correspondence for Architecture Use (Equivalence and Morphisms)"
   - "C.34:1 — Problem frame"
-line_start: 93520
-line_end: 93572
+line_start: 93723
+line_end: 93775
 dependencies:
   - "A.22"
   - "A.6.3.NAR"
@@ -46,7 +46,7 @@ keywords:
 
 ### C.34:1 - Problem frame
 
-Use this pattern when you need to establish for architecture work which conclusions about one structure hold for another. Two diagrams can show the same links even though only one shows who can authorize a change. What does the match preserve, what does it lose and which uses does it support?
+Use this pattern when you need to establish for architecture work which conclusions about one structure hold for another. Two diagrams can show the same links even though only one shows who can authorize a change. For each conclusion or action you would base on the first diagram, work out which facts it requires and what the second diagram establishes about them. For a change, who could still make it and on what authority?
 
 Use this comparison when relating views, descriptions, source models, generated graphs, candidate architectures, realized structures, abstraction levels, coarsened models, or transformed models.
 
@@ -61,7 +61,7 @@ Typical entry phrases:
 "The narrative order preserves the architecture trade-off; what selected source structure is still same enough for this use?"
 ```
 
-The first useful result explains which correspondence supports the intended architecture use. An ordinary account can suffice; reuse an adequate existing account. `StructuralPreservationAdequacyNote@Context` is an optional working form:
+The first useful result explains which conclusion you can draw about the second arrangement from what you know about the first, and why. In `preservedRelationsOrConstraints`, name the participants on each side. Say what connects them or which combinations of their actions or arrangements are ruled out. In `directionality`, say which way you can use the match. For example, every permitted delivery may appear as a route on a map, even if some routes require permits you cannot get. An ordinary account can suffice; reuse an adequate existing account. `StructuralPreservationAdequacyNote@Context` is an optional working form:
 
 ```text
 StructuralPreservationAdequacyNote@Context:
@@ -89,11 +89,11 @@ StructuralPreservationAdequacyNote@Context:
   receivingClaimKind?:
 ```
 
-After using C.34, another practitioner can recover the claimed correspondence, preserved structure, direction and scope, any loss or uncertainty that limits reliance, and the use it supports.
+Tell the next architect what you matched and why. State where the comparison applies, what you could establish in each direction, which decisions or conclusions that supports and what an omission or uncertainty still leaves open.
 
-What C.34 buys in practice: the practitioner can say "same enough for this use" without implying stronger equivalence. The pattern makes sameness conditional on preserved relation, declared loss, and receiving use.
+Two accounts can agree on where a message goes but differ on who may send it. The first agreement can settle a question about destinations even while permission remains in doubt.
 
-Name the conclusion you want to carry from one model to the other. Identify what makes it true in the first. Look for that relation, or a rule from which it follows, in the second.
+To start without a proposed match, try the work that led you to consult the two accounts. Trace one step to what it needs. Find what plays that part on each side and check how it got there (§4). If a match is already proposed, start with the conclusion you hope to draw from it.
 
 For a current claim limited to mathematical-lens use, generic bridge translation, measurement, structural view adequacy, architecture-description correspondence, candidate synthesis, decision, evidence, assurance, gate, release, or work authorization, use the pattern that defines or tests it. Use C.34 only for the architecture-specific preservation claim.
 

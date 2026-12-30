@@ -6,12 +6,12 @@ section_id: "C.29.PO:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.PO/C.29.PO__012_sota-echoing.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.29.PO — Establish What an Order Allows You to Conclude"
   - "C.29.PO:11 — SoTA-Echoing"
-line_start: 81497
-line_end: 81506
+line_start: 81677
+line_end: 81686
 dependencies:
   - "A.18"
   - "A.19"
@@ -40,7 +40,7 @@ Order theory supplies the pairwise laws and the distinction between maximal and 
 
 In OSI the model distinguishes the layer, the entities within it and the service across its boundary. An actual interface can have several lower interfaces. In N-tier design logical layers and physical deployment tiers can be allocated separately. These practices inform §4.3.1’s distinction between naming an arrangement, assigning a member and following a relation across arrangements. [ITU-T X.200, §5.2](https://www.itu.int/rec/T-REC-X.200-199407-I/en) · [IETF RFC 8343](https://www.rfc-editor.org/rfc/rfc8343.html) · [Azure N-tier architecture](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/n-tier)
 
-[Kappé et al., Definition 3.3](https://www.cs.cornell.edu/courses/cs6861/2024sp/Papers/CKA-Kappe.pdf#page=5) compare labelled orders by a bijection preserving labels and order. [Kourani et al., §4.2](https://arxiv.org/pdf/2608.20211#page=7) restrict a trace to selected events and explain why repeated visits may require a different projection. In §4.2.2 the correspondence is given and the question concerns all sequences allowed by two sets of requirements. A recorded trace alone cannot establish those requirements.
+[Kappé et al., Definition 3.3](https://www.cs.cornell.edu/courses/cs6861/2024sp/Papers/CKA-Kappe.pdf#page=5) compare labelled orders by a bijection preserving labels and order. [Kourani et al., §4.2](https://arxiv.org/pdf/2608.20211#page=7) restrict a trace to selected events and explain why repeated visits may require a different projection. In §4.2.2 the correspondence is given and the question concerns all sequences allowed by two sets of precedence rules. A recorded trace alone cannot establish those rules.
 
 For [Dilworth’s theorem](https://www.math.cmu.edu/~af1p/Teaching/Combinatorics/F03/Class14.pdf), §4.2.3 constructs both chains and an antichain. [Cáceres, §1](https://doi.org/10.4230/LIPIcs.ICALP.2023.31) reviews Fulkerson’s matching construction for transitive graphs and gives faster methods for large directed acyclic graphs. In §4.2.3 the order itself may be expensive to obtain. [Arias, Balcázar and Tîrnăucă](https://arxiv.org/pdf/1503.09025#page=7) describe forward chaining for definite Horn implications. Section 4.2.4 uses its least closure and separately checks the forbidden sets. The lower bound depends on which observations the supplier offers.
 

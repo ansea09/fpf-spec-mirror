@@ -6,12 +6,12 @@ section_id: "A.3.2.DE:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.2.DE/A.3.2.DE__012_rationale.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.2.DE — Describe a Method for Its Intended Use"
   - "A.3.2.DE:10 — Rationale"
-line_start: 13681
-line_end: 13686
+line_start: 13805
+line_end: 13810
 dependencies:
   - "A.3.2"
   - "C.37"

@@ -6,12 +6,12 @@ section_id: "C.22.2:21"
 section_title: "Machine-Assisted Drafting Boundary"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.2/C.22.2__022_machine-assisted-drafting-boundary.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.22.2 — ProblemCard"
   - "C.22.2:21 — Machine-Assisted Drafting Boundary"
-line_start: 72554
-line_end: 72561
+line_start: 72706
+line_end: 72713
 dependencies:
   - "A.10"
   - "A.15"
@@ -60,7 +60,7 @@ keywords:
 
 A person, an automated service, or a team using such a service may formulate and maintain a `ProblemCard`. For P2W or selector-facing use, establish what the card says, what supports its claims and which subject-pattern cues bear on that use. For a claim about who recognized the problem, selected its subject, checked the evidence or issued the card, identify the contribution actually made. Retain personal review or approval when the commission calls for it.
 
-Check the Thin content in §2.1 against the available source material. A substantiated finding may be used directly regardless of who expressed it. Preserve unsupported candidates as proposals and apply the same record budget to human and machine contributions.
+Check the Thin content in §2.1 against the available source material. Start also from the original concern. Suppose every test in the draft passes. Follow the result to what the people affected could then do or establish. Compare that with the original difficulty, any request and what the work now calls for. Recover any missing task or evidence from that comparison. A substantiated finding may be used directly regardless of who expressed it. Preserve unsupported candidates as proposals and apply the same record budget to human and machine contributions.
 
 Check problem-formulation follow-up reason, validation boundary, freshness or expiry, unknown handling, source-set reference, representation or retargeting relation, and outside-pattern cues only when that content is current for the chosen next use. Omit a non-current field; do not invent a value or write `unknown` merely because the drafting aid exposes that field.
 

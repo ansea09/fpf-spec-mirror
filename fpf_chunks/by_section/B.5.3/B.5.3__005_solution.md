@@ -6,12 +6,12 @@ section_id: "B.5.3:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.3/B.5.3__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.3 — Interpret Domain Vocabulary for an FPF Claim (Domain-Concept Bridge)"
   - "B.5.3:4 — Solution"
-line_start: 57230
-line_end: 57240
+line_start: 57316
+line_end: 57326
 dependencies:
   - "A.13"
   - "A.15"
@@ -46,8 +46,8 @@ keywords:
 
 1. Start from the expression, source, edition and passage. Recover the source-local claim (F.0.1). What did the author include? For an exchange, locate both ends relative to the chosen boundary. An exchange crossing one boundary can be internal to a larger whole. For a duration, recover the events that start and end it. Would the proposed reading change what the investigator would need to explain?
 
-   Find a possible account of the observation. Can you vary the contribution in question while keeping that observation fixed? Where a total is the sum of that contribution and the rest, subtract the change in the rest from the change in the total. A rise in the total establishes a rise in the contribution if every compatible increase in the rest falls short of the total rise. If the rest could account for the whole rise, the term used for the total cannot settle the issue. Seek the missing distinction ([B.5.QD §4.2](https://fpf.tools/B.5.QD:4.2)). Recover the investigator’s own question before crediting them with that choice.
-2. If the local claim suffices, stop. For an FPF claim, identify the value or relation needed and use the pattern that defines it. For example, “sensor” might lead to a claim about a System, measurement capability, publication or system-role assignment.
+   When the claim interprets an observation, try reconstructing it from the events and measurement rule. Can any account fit the observation and the other known conditions together? If none can, revisit those premises before drawing an inference. Can you vary the contribution in question while keeping that observation fixed? Where a total is the sum of that contribution and the rest, subtract the change in the rest from the change in the total. A rise in the total establishes a rise in the contribution if every compatible increase in the rest falls short of the total rise. If the rest could account for the whole rise, the term used for the total cannot settle the issue. Seek the missing distinction ([B.5.QD §4.2](https://fpf.tools/B.5.QD:4.2)). Recover the investigator’s own question before crediting them with that choice.
+2. If the local claim suffices, stop. For an FPF claim, read the expression with what the source says was done, could be done or had to hold. Trace a reported effect to the participants and the link they need. For a definition, check what the source classifies. For a statement about how something should work, find the behaviour at issue and whose work depends on it. Check what the source proposes, predicts or prescribes, what each claim concerns and how it is used. Use these distinctions to find the defining pattern and check the proposed reading (B.5.4 §4).
 3. For a kind, recover the candidate domain and membership distinction (C.3). Use E.24.UK for another durable public FPF U-kind. When *role* matters, distinguish a local system-role kind, classification, assignment, participation, responsibility or ordinary language (E.10.ROLE, A.2).
 4. Recover any F.17 cell the claim needs and test its basis relation. For two expressions of one local meaning under the same scheme, check designation and scope. To relate distinct local meanings, test the proposed Bridge between their cells ([F.9 §4](https://fpf.tools/F.9:4)). Check the named use separately under F.9:4.2, including direction, rule of correspondence, tolerated loss, polarity and what change would reopen it. Evidence reliance needs the A.10 path, obtaining relations and local RelianceDisposition for that use. Apply B.3 for a named assurance claim.
 

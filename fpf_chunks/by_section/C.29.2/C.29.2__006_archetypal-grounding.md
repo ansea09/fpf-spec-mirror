@@ -6,12 +6,12 @@ section_id: "C.29.2:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.2/C.29.2__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.29.2 — Computational Formulation"
   - "C.29.2:5 — Archetypal Grounding"
-line_start: 80401
-line_end: 80556
+line_start: 80579
+line_end: 80734
 dependencies:
   - "A.10"
   - "A.3.1"
@@ -87,7 +87,7 @@ while u - l > 2*epsilon:
 return (l + u)/2
 ```
 
-**Meaning and argument.** The preserved statement is `1 <= l <= sqrt(2) <= u <= 2`. The square comparison preserves it, and every iteration halves the interval width. After `k` iterations that width is `2^(-k)`. The returned midpoint therefore differs from the root by at most `2^(-k-1)`. Choosing the first `k` for which this is at most `epsilon` supplies both the stopping rule and a finite bound on the iteration count for every positive requested tolerance.
+**Meaning and argument.** We want the midpoint to approximate the root, so keep the root between the endpoints. Initially `1 <= l <= sqrt(2) <= u <= 2`. If the midpoint squared is less than 2, the root is above the midpoint. Otherwise the root is at or below it. Each update therefore leaves the root in the new interval and halves its width. After `k` iterations that width is `2^(-k)`. The returned midpoint therefore differs from the root by at most `2^(-k-1)`. Choosing the first `k` for which this is at most `epsilon` supplies both the stopping rule and a finite bound on the iteration count for every positive requested tolerance.
 
 | Halvings | Retained interval |
 | --- | --- |
@@ -168,7 +168,7 @@ For a larger differential-algebraic model, obtain the needed consistent-initiali
 
 **State and procedure.** Retain two integer counters: observations read j and ones observed s, initially zero. For each observation x, set s = s+x and j = j+1. After the selected n observations, return p_hat = s/n. The invariant is that s counts the ones in the first j observations. Thus the counters obtain the sample mean without retaining every observation.
 
-**Choose n from the guarantee.** For a binary observation, E[X]=p and Var(X)=p\*(1-p) ≤ 1/4. Independence gives E[p_hat]=p and Var(p_hat) ≤ 1/(4\*n). On the event |p_hat-p| ≥ epsilon, the squared error is at least epsilon². Therefore
+**Choose n from the guarantee.** For a binary observation, E[X]=p and Var(X)=p\*(1-p) ≤ 1/4. Averaging the expectations gives E[p_hat]=p. To bound the variance we use independence. The variances add for the sum, and division by n divides the variance by n², giving Var(p_hat) ≤ 1/(4\*n). On the event |p_hat-p| ≥ epsilon, the squared error is at least epsilon². Therefore
 
 ~~~text
 epsilon² * P(|p_hat-p| ≥ epsilon)

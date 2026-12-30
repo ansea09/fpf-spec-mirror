@@ -6,12 +6,12 @@ section_id: "F.6:7"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.6/F.6__009_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.6 — SystemRoleAssignment and Performed-Work Attribution Check"
   - "F.6:7 — Archetypal Grounding"
-line_start: 146854
-line_end: 146910
+line_start: 147282
+line_end: 147338
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -78,9 +78,9 @@ If the available facts say only that Alice performed review Work while both appo
 
 #### F.6:7.3 - Reviewer and Review Report
 
-`CommissionReviewAssignment` is a declared species. It declares three participant positions: holder, local reviewer kind, and commission. Its rule applies to admitted review commissions and says that the fixed holder is appointed under the identified commission to supply the review contribution; one occurrence is the maximal uninterrupted interval for which that rule stays true. `ReviewAssignment-82` is its occurrence for Alice and `Commission-82`, and it covers `ReviewWork-82`. The case identifies this as the assignment under which Alice performed that Work.
+Return to Commission A (§7.2). Suppose Alice reports that she compared the alternatives for that commission. Check what her report says against the evidence linking her work to her appointment.
 
-`ReviewReport-82` is a separate `U.Episteme`; it may state the attribution, and evidence may support reliance on that statement, but neither creates the Work–assignment fact. Use A.15.PROD only for a current report-inception claim. The report is neither the performer nor the attribution.
+Her report (`ReviewReport-82`) is a separate `U.Episteme`; it may state the attribution, and evidence may support reliance on that statement, but neither creates the Work–assignment fact. Use A.15.PROD only for a current report-inception claim. The report is neither the performer nor the attribution.
 
 #### F.6:7.4 - Standard Used during Safety Work
 
@@ -92,7 +92,7 @@ A safety engineer or tool System can separately hold a covering safety-analysis 
 
 An access directory says Alice has `DB-Admin`. That entry describes an access or policy relation under its own scheme; the entry alone does not establish an `ApproverSystemRole` assignment.
 
-`ApprovalCommissionAssignment` is a declared species. It declares three participant positions: holder, local approver kind, and `ApprovalScopeSlot`. Its rule applies to admitted release scopes and says that the fixed holder is commissioned to supply approval within the identified scope; one occurrence is the maximal uninterrupted interval for which that rule stays true. `ApprovalAssignment-481` is its occurrence for Alice and the current release scope. If A.15.1 admits `ApprovalWork-481`, Alice meets the A.13 conditions for this action through `ApprovalAssignment-481`, the assignment covers the Work and the case identifies it as the assignment under which Alice performed that Work, the attribution is grounded. The directory entry may support a separate authorization claim but cannot substitute for the assignment or its link to the Work.
+To attribute the approval, establish Alice’s contribution under A.13 and the approval Work under A.15.1. Which appointment covered that release and was in force throughout the work attributed to her? Trace her undertaking and performance of this approval to that same appointment (§4.2). The directory entry may support a separate authorization claim.
 
 #### F.6:7.6 - Distributed Performers and Child Work
 

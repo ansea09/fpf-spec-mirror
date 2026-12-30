@@ -6,12 +6,12 @@ section_id: "E.18.2:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.2/E.18.2__001_intro.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.18.2 — Transformation Flow Mathematical Description"
   - "E.18.2:intro — Intro"
-line_start: 137036
-line_end: 137046
+line_start: 137446
+line_end: 137456
 dependencies:
   - "A.10"
   - "A.15"
@@ -45,5 +45,5 @@ keywords:
 > **Normativity:** Normative unless marked informative
 > **Placement:** Part E -> E.18 child pattern
 > **Builds on:** `E.18` Transformation Flow Structure, `E.18.NET` Network of Transformation-Flow Structures, `C.29` Mathematical Lens Use, `C.2.1` `U.Episteme`, `E.17` publication machinery, `A.3.4` `U.Transformation`, `A.6.0` `U.Signature`, `A.6.5` slot discipline, `A.15` work family, `A.20`, `A.21`, and `C.30` architecture family.
-> **Purpose:** record how a mathematical expression describes exactly one selected `TransformationFlowStructure` or `TransformationFlowStructureNetwork@Context`: what it represents, what it preserves, what it loses, which declared use it serves, and which relation a stronger project claim asserts and how to test that claim.
+> **Purpose:** record how a mathematical expression describes exactly one selected `TransformationFlowStructure` or `TransformationFlowStructureNetwork@Context`: how positions and relations in the work appear in the expression, which use it serves, what the reader can infer or do, which distinctions and operations are no longer available, and which relation a stronger project claim asserts and how to test that claim.
 

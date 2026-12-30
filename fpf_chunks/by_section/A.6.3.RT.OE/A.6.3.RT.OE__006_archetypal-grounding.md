@@ -6,12 +6,12 @@ section_id: "A.6.3.RT.OE:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT.OE/A.6.3.RT.OE__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.3.RT.OE — Construct an Operative Expression"
   - "A.6.3.RT.OE:5 — Archetypal Grounding"
-line_start: 23059
-line_end: 23264
+line_start: 23181
+line_end: 23386
 dependencies:
   - "A.6.3.RT"
   - "B.5.RA"
@@ -28,7 +28,7 @@ keywords:
 
 #### A.6.3.RT.OE:5.1 - Keep a segment available in different geometric groupings
 
-The subject task is to construct an equilateral triangle on a nonzero segment AB in the Euclidean plane. The geometric Method permits a circle centered at A through B, another centered at B through A, an intersection C and the joins AC and BC. The subject premises and construction justify those objects, including the intersection.
+The subject task is to construct an equilateral triangle on a nonzero segment AB in the Euclidean plane. Where could the third vertex C lie? It must be as far from A as B is, and as far from B as A is. The first condition suggests drawing the circle centered at A through B, the second the circle centered at B through A. The distance between the centres lies strictly between the difference and the sum of the radii, so the Euclidean circle intersection criterion gives two possible intersections. Choose either and join AC and BC.
 
 Prepare a diagram in which the same A, B and C retain their labels and the segments can be examined in these groupings:
 

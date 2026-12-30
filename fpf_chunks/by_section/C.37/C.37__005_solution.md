@@ -6,12 +6,12 @@ section_id: "C.37:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37/C.37__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.37 — Select and Use Representations for One Action"
   - "C.37:4 — Solution"
-line_start: 94615
-line_end: 94764
+line_start: 94829
+line_end: 94980
 dependencies:
   - "A.10"
   - "A.2.4"
@@ -47,35 +47,35 @@ Work back from one action, then apply what the representations tell you.
 5. Combine the claims needed for the action. Check that their subjects and conditions fit. What can the receiver now establish?
 6. For each proposed use, decide whether to `select`, `decline` or leave it `unresolved`. Say what would reopen that judgement.
 
-**Local mantra.** *Who must act? What could change the decision or its required grounds? What would show it? What do the sources establish together? What remains open? When should we decide again?*
+**Local mantra.** *Who needs to establish, explain or do what? Try a change that could affect the answer or its grounds. Where would it show up? Check what the sources establish together. What remains open? When should we check again?*
 
-Use the questions to recall what to check. The governing decision or authorization rule determines the receiving result.
+Use this reminder when deciding what an account can establish. For a decision or authorization, apply the rule in force for that use.
 
 #### C.37:4.1 - Fix the receiving use before inspecting candidates
 
 Write one sentence:
 
 ```text
-<receiving System> must <take this action or make this decision>.
+<receiving System> must <establish or explain this result, take this action or make this decision>.
 ```
 
-Use the rule in force at the time of the decision. Which alternatives meet its mandatory conditions? If several remain, what decides among them? Recover the grounds for proposing a change separately when needed. They can explain why an alternative is on offer without telling you which to choose. To develop a rule, [find the differences it must respond to](https://fpf.tools/C.39:4.3.5). If you are still looking for the question, start with A.6.3.RT.OE §4.1.1.
+For a factual answer, start with what would establish or rule out the claim. For a decision, identify what the person or system choosing needs to achieve and any rule in force at the time of choice. Check what each alternative would make possible and whether the applicable rules and commitments allow it. If several remain, apply the stated preferences or identify the choice still left to the person or system entitled to make it. Recover the grounds for proposing a change separately when needed. They can explain why an alternative is on offer without telling you which to choose. To develop a rule, [find the differences it must respond to](https://fpf.tools/C.39:4.3.5). If you are still looking for the question, start with A.6.3.RT.OE §4.1.1.
 
 **Which information is missing?** Take the situations that fit everything the receiver can establish in time. Account for linked facts together. If none fit, locate the conflict (§4.6). To establish an exact answer, try changing it while keeping all that information fixed. If several actions could work, [try to defeat each of them](https://fpf.tools/C.39:4.3.5) within the same group of situations. A common action can settle the practical question even though the exact answer varies. Include any grounds the receiver must also give.
 
-**Which sources would suffice?** If no action on a complete finite list works throughout, take each action in turn and keep one situation in which it fails. What could distinguish the situations behind those objections? Follow the production of the account back to where that difference was still visible. Look for another record of it or an independent way to establish it. Check what can be matched across records and what the receiver can actually read.
+**Which sources would suffice?** For a question about a fact, keep any answer already established. If several answers remain possible, trace them back to differences in the subject. Imagine obtaining the same reports from those sources in two situations that call for different answers. To rely on the sources for an exact answer, rule out every such pair and show how to recover the answer from the reports. For a choice, if no action on a complete finite list works throughout, take each action in turn and keep one situation in which it fails. What could distinguish the situations behind those objections? Follow the production of the account back to where that difference was still visible. Look for another record of it or an independent way to establish it. Check what can be matched across records and what the receiver can actually read.
 
 To choose what to provide in advance, ask what success requires. For a promised share or chance of success, test one feasible rule against that condition and any individual guarantees ([B.1.2 §4.3](https://fpf.tools/B.1.2:4.3)). To guarantee success in every case, take the reports the proposed sources could give together. For each possible combination, repeat the test on the situations still possible. Choose one action that works throughout each group. This gives a usable rule if the receiver can identify the group and carry out that action. If a group leaves no common action, no decision based on that information alone can guarantee success. Any further material meant to supply the missing distinction must prevent those conflicting situations from still giving one common report. Even sources of little use separately can do this together. Check every remaining group. If nothing works in one possible situation, better information alone cannot secure that guarantee.
 
 Try dropping a source and merging the situations that the receiver could then confuse. Test proposed omissions **together**. Retain independent corroboration or specific authority when the rule requires it. If obtaining a report can change what the receiver can still do, [include that change](https://fpf.tools/C.39:4.3.4.12).
 
-Keep each account to one receiver and action. Selecting a Method edition and later adapting it from the same diagram are different uses. Reuse facts that carry over. When a direct pattern already settles the choice and its limits, use it.
+Consider one recipient and one use at a time. Selecting a Method edition and later adapting it from the same diagram are different uses. Reuse facts that carry over. When a direct pattern already settles the choice and its limits, use it.
 
-#### C.37:4.2 - Recover each row through five separate layers
+#### C.37:4.2 - Distinguish five questions about a source and its use
 
-Open only the layers required by the attempted use.
+Suppose a team is about to issue a permit on the strength of a report. Check what the report establishes about the work. How is the team proposing to use that finding? Look for the grounds for relying on it here and the rule under which the team could act. Find out which edition they have if that could change the answer. Use only the questions below that matter for this use.
 
-| Layer | What must be recoverable | What it does not establish |
+| Question | What must be recoverable | What it does not establish |
 | --- | --- | --- |
 | Direct subject result | The candidate's independently governed kind or result, its subject, and any representation, conformance, correspondence, transition, structure, collection, mathematical, plan, Work, or domain relation on which the selected claim depends. | Intended evidence use, reliance, receiving decision, permission, gate passage, or authorization. |
 | Optional A.2.4 first-use classification | When the candidate episteme is being used as evidence or as a status carrier, the episteme, target claim or status, polarity or value, intended use, and any scope or window that changes that use. | Provenance, sufficiency, `RelianceDisposition`, assurance, permission, or receiving action. |
@@ -91,9 +91,9 @@ Use ready qualified inputs in the receiving comparison or construction; an unfin
 
 For each candidate record what affects the choice, its grounds or permission to act.
 
-* What does the representation reveal, emphasise or preserve? What does it withhold, transform or leave uncertain? A [demonstration sorted by the editor](https://fpf.tools/Library.Reference:9.3.2.2) can show the selected answer. With no original positions retained, decline it as evidence that the author always chose the first alternative. To study the effect on a learner, the edited order may itself be what you need.
+* Follow a fact or operation that matters here from the work or source account into what the recipient sees. Try recovering it there. Change the order, grouping or selection if the source permits it. Which differences stand out, which are no longer visible and which could alter the answer? A [demonstration sorted by the editor](https://fpf.tools/Library.Reference:9.3.2.2) can show the selected answer. With no original positions retained, decline it as evidence that the author always chose the first alternative. To study the effect on a learner, the edited order may itself be what you need.
 * For which claim? Identify the direct result and grounds for reliance, including the A.10 disposition where needed.
-* What would send you back to the source or reopen the choice?
+* To decide when to look again, trace the claim to its premises. Try changing them separately where possible and in combination, or changing the receiving rule. For changes that matter, find what the recipient could notice in time. If no warning would arrive, check before relying again or limit that use.
 
 Use exactly these ordinary row dispositions:
 
@@ -118,14 +118,14 @@ Use-bounded representation-selection account:
       Claim used:
       Intended first evidence use, if at issue:
       A.10 path, direct use relation, and RelianceDisposition, if at issue:
-      Exposed or preserved:
-      Withheld, lost, transformed, or uncertain:
+      What stands out, what the recipient can still establish or do and how:
+      What is concealed, omitted, changed or uncertain and how that affects this use:
       Disposition: select | decline | unresolved
       Return or reconsideration trigger:
   Action supported, declined, or blocked under the combined limits:
 ```
 
-C.37 may use a single row when it still adds a needed layer separation. If the pattern governing the candidate already supplies the same complete one-result/one-use answer, use that result instead.
+C.37 may use a single row when the reader needs to distinguish, for example, what one source establishes from the conditions for relying on it. If the pattern governing the candidate already supplies the same complete one-result/one-use answer, use that result instead.
 
 This is a logical claim group, not a universal record kind, `U.Representation`, `RepresentationOf` relation, taxonomy, manifest, view family, collection, or structure. Do not give it another schema merely because several domains use the same questions.
 
@@ -153,7 +153,9 @@ Keep the distinctions in §§4.2–4.4 wherever the use requires them, even in a
 
 A receiver **co-uses** representations when they rely on claims from two or more of them for one action. Show how the claims supply different premises, identify a common subject or independently corroborate a premise. For a match that the representations leave open, try each admissible correspondence. What would follow if the same entries referred to different occurrences or editions? Keep a conclusion that holds throughout if it answers the question. To choose between conflicting matches, find a designation, date or other property on which they disagree and establish it from a qualified source. Each source retains its limits and conditions for reconsideration. Use [C.37.MM §4.2](https://fpf.tools/C.37.MM:4.2) for a joint inference.
 
-**Which way does a bound work?** To guarantee meeting a ceiling, exhibit a permitted plan whose upper bound meets it. To rule all plans out, establish a lower bound above it for all of them. An upper bound above the ceiling settles neither. Check what the figure covers. A rule comparing estimates can be applied to estimates. To promise a deadline, account for start times, availability, order and waits.
+If no interpretation fits all the reports, first check what each one describes and how its terms, times and units were assigned. Compare a disputed entry with its source. To isolate an inconsistency in a finite set of premises, try omitting each premise in turn. If the remainder is still inconsistent, leave that premise out of this test set. Otherwise put it back. With fixed meanings and a conclusive check at each step this leaves a conflict that needs each remaining premise. Once omission of a premise admits an interpretation, deleting still more premises cannot exclude that interpretation. It need not be the only conflict, and a further inquiry is needed to decide what, if anything, to reject. Use independently adequate grounds where possible.
+
+**Which way does a bound work?** To guarantee meeting a ceiling, exhibit a permitted plan whose upper bound meets it. To rule all plans out, show that every permitted plan exceeds the ceiling. A common lower bound strictly above it suffices. If the bound equals an inclusive ceiling, test whether any permitted plan attains that value. All plans can exceed the ceiling with no common positive margin. If a job must start after noon and takes at least one hour, it cannot finish by one, even if the start can be arbitrarily close to noon. The strict starting condition rules out equality. No common later finish bound follows from these premises alone. An upper bound above the ceiling alone leaves open whether the plan meets it. Check what the figure covers. A rule comparing estimates can be applied to estimates. To promise a deadline, account for start times, availability, order and waits.
 
 Co-use does not establish:
 

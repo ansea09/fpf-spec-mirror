@@ -6,12 +6,12 @@ section_id: "A.6.3:5"
 section_title: "Worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3/A.6.3__006_worked-cases.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.3 — Episteme viewing - EntityOfConcern-preserving episteme construction"
   - "A.6.3:5 — Worked cases"
-line_start: 21484
-line_end: 21517
+line_start: 21606
+line_end: 21639
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -34,7 +34,7 @@ keywords:
 
 #### A.6.3:5.1 - Safety-focused system description
 
-The reviewer of plant S needs to know which hazards have a documented mitigation for the configuration under review. The source description X covers several configurations. Construct Y by selecting the hazards for the requested configuration and tracing each proposed mitigation to the conditions under which X links it to that hazard. A mitigation listed solely for another configuration leaves support open in this one. Y can report that gap. Both epistemes concern plant S. The selection rule and its conditions explain what the resulting account establishes. If the reviewer also commissions a `U.View` under safety viewpoint P, resolve P and establish `EpistemeViewpointConformanceRelation(Y,P)`.
+The reviewer of plant S needs to know which hazards have a documented mitigation for the configuration under review. The source description X covers several configurations. Construct Y by selecting the hazards for the requested configuration and tracing each proposed mitigation to the conditions under which X links it to that hazard. A mitigation listed solely for another configuration leaves support open in this one. In Y keep the hazard and qualify what can be claimed about its mitigation. To report an absence in X itself, check all relevant parts of X and state the scope searched. That finding concerns the source and need not imply that the plant lacks protection. Both epistemes concern plant S. The selection rule and its conditions explain what the resulting account establishes. If the reviewer also commissions a `U.View` under safety viewpoint P, resolve P and establish `EpistemeViewpointConformanceRelation(Y,P)`.
 
 #### A.6.3:5.2 - Directly authored view
 
@@ -52,13 +52,13 @@ A later publication occurrence makes Y available through a TechCard form. Y is c
 
 #### A.6.3:5.5 - Cross-model coverage
 
-Requirements episteme R and design episteme D concern system S. Realization relations connect requirements to design elements. A correspondence assertion episteme states those occurrences.
+Episteme R states criteria for the intended behaviour of system S. Episteme D describes its design. Realization relations connect the criteria to design elements. A correspondence assertion episteme states those occurrences.
 
-Receiving episteme Y selects only requirements with an obtaining realization relation. A.6.3 records the correspondence-mediated construction from the sources to Y; the assertion episteme and matrix representation remain separate from the realization occurrences.
+Receiving episteme Y selects only criteria with an obtaining realization relation. A.6.3 records the correspondence-mediated construction from the sources to Y; the assertion episteme and matrix representation remain separate from the realization occurrences.
 
-**What can a successor choose from the list?** Y lists A, B and C. The same list could come from three configurations, each meeting a different requirement and no others. In fact P meets just A and B, Q just B and C, and T just A and C. These are all the configurations. Checking those links once lets us promise any listed pair when we can select after learning the pair (§4.5). To supply the matching configuration, keep or recover which one meets each pair.
+**What can a successor choose from the list?** Y lists A, B and C. The same list could come from three configurations, each meeting a different criterion and no others. Suppose the only available configurations are P, Q and T and we have checked all three as complete systems under the same operating conditions. P meets just A and B, Q just B and C, and T just A and C. On that basis we can promise any listed pair if we can select after learning the pair (§4.5). To supply the matching configuration, keep or recover which one meets each pair.
 
-Now a user asks for all three. Only P meets both A and B. It fails C. The list would be identical if P also met C. Can we make P meet C while retaining A and B? If the next proposal names P, who selected it? A tool may have done so before presenting the task. Compare the alternatives the developer saw, the developer’s first proposal and what the tool submitted (§4.6).
+Now a user asks for all three. Only P meets both A and B. It fails C. The list would be identical if P also met C. Can we make P meet C while retaining A and B? If the next proposal names P, who selected it? A tool may have done so before presenting the task. Compare the alternatives the developer saw, the developer’s first proposal and what the tool submitted (§4.6 and A.6.1 §4.5.1).
 
 #### A.6.3:5.6 - Retargeting boundary
 

@@ -6,12 +6,12 @@ section_id: "A.15.PROD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.PROD/A.15.PROD__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.15.PROD — Production Work, Entity-Identity Inception, and Production Completion Recovery"
   - "A.15.PROD:4 — Solution"
-line_start: 38427
-line_end: 38643
+line_start: 38468
+line_end: 38682
 dependencies:
   - "A.1"
   - "A.10"
@@ -70,7 +70,7 @@ The practitioner **MUST** use only objects needed by the selected branch:
 | `actualTransformation` | one or more independently identified `U.Transformation` occurrences under A.3.4 | names what changed without becoming the work or the produced entity |
 | work-to-change basis | one named domain predicate with Work and transformation participants and obtaining case facts, or one filled local compound claim selected under A.6.RCD disposition 2 | establishes that selected changes are effects of work; coincidence is insufficient |
 | `completionSubject` | the state-bearing entity or continuing referent judged by the completion criterion | keeps the criterion's subject explicit instead of applying a product-state test to Work |
-| `productionCompletionCriterion` | one C.2.1 predicate-definition episteme whose subject pattern states the state-satisfaction rule; any continuing-edition relation to another criterion episteme is stated separately | states what state of `completionSubject` counts as satisfying the production requirement at the candidate boundary |
+| `productionCompletionCriterion` | one C.2.1 predicate-definition episteme whose subject pattern states the state-satisfaction rule; any continuing-edition relation to another criterion episteme is stated separately | specifies which state of `completionSubject` counts as complete under that rule at the candidate boundary |
 | production-work closure governor | one declared subject predicate or one filled local A.6.RCD claim that connects criterion satisfaction for `completionSubject` to closure of `productionWork` at the boundary | states why the Work is complete; criterion satisfaction alone does not supply this link |
 | local assertion | one C.2.1 episteme | states one answer, including a separate claim for state satisfaction and another for Work completion when both matter |
 
@@ -98,7 +98,7 @@ The two branches can support different bounded uses. A nut-fastening occurrence 
 
 #### A.15.PROD:4.4 - Ground actual effects without inventing transformation composition
 
-The practitioner **MUST** first recover every transformation independently through A.3.4: changed referent, exact extent or formal boundary, boundary conditions, before/during/after facts, and continuity or reidentification rule. The practitioner **MUST** then name the declared domain predicate for each Work-to-transformation pair, state its participant order, and show the case facts that make it obtain.
+The practitioner **MUST** first recover every transformation independently through A.3.4: changed referent, exact extent or formal boundary, boundary conditions, before/during/after facts, and continuity or reidentification rule. For each direct link claimed, the practitioner **MUST** then name the declared domain predicate for the Work and transformation, state its participant order and show which facts establish that link.
 
 If no one direct predicate suffices, use a local compound claim selected under A.6.RCD disposition 2 only when its constructor, governed base predicates, participants, and case facts are recoverable.
 
@@ -118,11 +118,9 @@ If the selected production claim uses only independently identified transformati
 
 Plain: **when this entity first exists**. `inceptionBoundary` is a case-local boundary designator, not a second technical term, claim kind, or relation kind.
 
-**When did it first exist?** Find the boundaries where the identity rule applied and held for this candidate. A first boundary must itself qualify and precede every other qualifying boundary under the declared order. In a partial order several minimal boundaries may be incomparable. If the order gives no first member, report what it does establish. If the earliest evidence only shows existence at a particular time, say “by then”. A complete state history can settle the time even if the worker is unknown.
+**When did it first exist?** Read the identity rule for this candidate. Trace each required condition to what could establish or end it, including a change in the rule’s applicability. Look for the relevant events in the production history. Where the list may be incomplete, test whether an earlier qualifying state could have come and gone between observations. A first boundary must itself qualify and precede every other qualifying boundary under the declared order. In a partial order several minimal boundaries may be incomparable. If the order gives no first member, report what it does establish. If the earliest evidence only shows existence at a particular time, say “by then”. A complete state history can settle the time even if the worker is unknown.
 
-**When must several conditions hold together?** Use the rule for the same candidate throughout. For example, suppose a bilingual issue first exists when both approved versions of the same edition are available together. Match the edition before comparing dates. If approval for the first version expired before the other appeared, the later release date alone tells you too little. Check for renewed approval.
-
-For each condition, collect all the times it holds, including renewals. Intersect these sets for the conditions required together, including applicability. For instance, if each condition holds on a single interval `[sᵢ, eᵢ)` on the same timeline, take `s = max sᵢ` and `e = min eᵢ` over the finite, nonempty list. The joint times are exactly those at least `s` and below `e`. The first is `s` if `s < e`. Otherwise there is no common time. If alternatives qualify, take the union of the results for the compatible combinations before finding the first time. Check coverage of every possible earlier boundary (§4.7).
+**When must several conditions hold together?** Match the candidate, the applicable rule and the versions to which the conditions refer. Within each admissible history intersect the times when all required conditions hold, including renewals and the rule’s own applicability. A time possible for each condition in different histories need never be possible for all of them together. For instance, if each condition holds on a single interval `[sᵢ, eᵢ)` on the same timeline, take `s = max sᵢ` and `e = min eᵢ` over the finite, nonempty list. The joint times are exactly those at least `s` and below `e`. The first is `s` if `s < e`. Otherwise there is no common time. If alternatives qualify, take the union of the results for the compatible combinations before finding the first time. Check coverage of every possible earlier boundary (§4.7).
 
 **Which Work brought it about?**
 
@@ -144,13 +142,13 @@ Without that relation assess applicability independently. Reject continuity only
 
 If applicability changes, qualify a new claim or identify its blocker. Preserve the earlier indexed claim.
 
-In the bilingual example, establish what each publisher released. If the two releases jointly met the rule, you can credit both even when you lack grounds for treating their works as parts of a single Work. Keep incomparable minimal work composites separate unless a selection rule applies.
+If separately established contributions together first meet the rule, credit each on the evidence for its effect, even when the works have not been shown to form one composite Work (§5.3). Keep incomparable minimal work composites separate unless a selection rule applies.
 
 **Regulated-identification boundary.** Identifier allocation and entity inception are separate claims. If the applicable subject-identity rule makes allocation constitutive, apply that rule. When a practice keeps allocation at build or registration separate from entity status, the identifier helps identify the candidate again. Establish continuity separately. First existence then requires a separate applicable identity rule; its absence yields the identity-governor blocker.
 
 #### A.15.PROD:4.6 - Recover state satisfaction and historically indexed production completion
 
-Completion wording often hides two claims. First ask whether the state-bearing subject satisfied the applicable criterion. Then ask whether the subject practice makes that satisfaction sufficient to close the production Work.
+Completion wording often hides two claims. Find the rule for counting this product as complete at the time in question. Establish what state the product was in then and any history the rule calls for. Use observations from that time or other evidence that establishes those facts. Apply the rule to that state and history. Then check the order or closure procedure for what the producer still owed. A build can make a file available at 09:11 and still have to keep it accessible for a full minute (§5.9). Check whether the rule for closing that Work makes the product’s state and history sufficient. If it calls for anything else, establish that separately. Where no such rule is available, retain the finding about the product and leave closure open.
 
 The **state-satisfaction claim** names:
 

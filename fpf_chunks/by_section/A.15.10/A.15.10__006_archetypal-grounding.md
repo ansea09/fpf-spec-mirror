@@ -6,12 +6,12 @@ section_id: "A.15.10:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.10/A.15.10__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.15.10 — Resume Work"
   - "A.15.10:5 — Archetypal Grounding"
-line_start: 37961
-line_end: 37992
+line_start: 38002
+line_end: 38033
 dependencies:
   - "A.15"
   - "A.15.5"
@@ -47,7 +47,7 @@ With the other selection conditions unchanged, B is now the cheaper option. If a
 
 Here one changed condition settles which part to recalculate. What if the outgoing colleague had written “check the reuse credit”? A recipient following that instruction could produce the same calculation. To establish who first identified the credit as decisive, recover the comparison made before the hint (§4.6).
 
-**What if the service discards rejected offers during the pause (§4.1)?** Its shortlist gives the correct answer to the original query. Suppose it keeps only A. Learning that A has lost the credit now leaves the recipient unable to compare it with B. If instead B had quoted 720, A would still have won. Both quotes for B fit what remains. A colleague who can supply B’s firm quote in time lets the recipient decide with the shorter record. To place the order, the recipient also needs a way to take up the winning offer.
+**What if the service discards rejected offers during the pause (§4.1)?** Its shortlist gives the correct answer to the original query. Suppose only A survives and the earlier working sheet with B’s quote is no longer available. Learning that A has lost the credit now leaves the recipient unable to compare it with B. If instead B had quoted 720, A would still have won. Both quotes for B fit what remains. A colleague who can supply B’s firm quote in time lets the recipient decide with the shorter record. To place the order, the recipient also needs a way to take up the winning offer.
 
 Suppose the colleague is to improve the selection method. Before seeing any advice about credits, she asks which terms could change with a revision. On finding the condition on A’s quote, she proposes comparing the two offers both with and without the credit. This reveals a reason to keep B until the specification is settled. Had the service retained B in a list headed “alternatives if the credit lapses”, she could have used the same calculation without devising that test (§4.6).
 

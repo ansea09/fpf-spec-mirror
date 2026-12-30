@@ -6,12 +6,12 @@ section_id: "C.29.PO:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.PO/C.29.PO__004_forces.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.29.PO — Establish What an Order Allows You to Conclude"
   - "C.29.PO:3 — Forces"
-line_start: 81287
-line_end: 81290
+line_start: 81465
+line_end: 81468
 dependencies:
   - "A.18"
   - "A.19"
@@ -36,5 +36,5 @@ keywords:
 
 ### C.29.PO:3 - Forces
 
-A common label can make a useful distinction easy to recall. A number can also make two profiles look comparable when each preserves something the other lacks. Building an entire hierarchy costs work when one inclusion already settles the decision.
+A common label can make a useful distinction easy to recall. A number can also make two profiles look comparable when each authorizes work the other excludes. Building an entire hierarchy costs work when one inclusion already settles the decision.
 

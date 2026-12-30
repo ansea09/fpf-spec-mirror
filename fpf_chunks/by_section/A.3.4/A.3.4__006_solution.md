@@ -6,12 +6,12 @@ section_id: "A.3.4:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.4/A.3.4__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.4 — U.Transformation: Actual Bounded Change Under Conditions"
   - "A.3.4:4 — Solution"
-line_start: 14957
-line_end: 15144
+line_start: 15081
+line_end: 15268
 dependencies:
   - "A.1"
   - "A.10"
@@ -60,7 +60,7 @@ An instance of `U.Transformation` is one actual bounded change. To decide whethe
 
 1. **Changed subject.** Name the continuing entity, selected structure, presentation carrier, constituent organization, characteristic-bearing referent, or formal object and apply its identity rule. If an episteme's claim content differs across the boundary, identify two C.2.1 epistemes and test their `EpistemeEditionRelation` when historical continuation is claimed; do not call either one the continuing changed subject. Use A.3.4 only for another continuing subject, or use `A.15.PROD` when revision `U.Work` first constitutes the later episteme.
 2. **Extent and boundary.** State the temporal extent of the change, including only gaps admitted by its continuity rule, or state the ordering boundary in a declared formal substrate.
-3. **Boundary conditions.** State the conditions that delimit this change from adjacent persistence, work, or change occurrences.
+3. **Boundary conditions.** Identify the facts that would mark the start, end or recurrence of the change under the rule used in this practice. Check the observations or formal steps for those facts. Distinguish the change from a state that persists, from the work and from adjacent changes. If an unobserved interval could contain a new occurrence, keep that possibility open.
 4. **Actual change facts.** Write the characteristic-state facts and relations that hold before, during, and after the boundary.
 5. **Continuity or reidentification.** If the subject varies internally, the change pauses, or several intervals are proposed, state the rule that says the subject and this occurrence continue across that variation.
 
@@ -84,13 +84,13 @@ Treat a possible, desired, planned, predicted, modeled, asserted, or published c
 
 **Can you still find out?** Take two surviving histories with different answers. What difference between them could you still observe? You may be able to reveal it by changing the system. Choose a test you can perform in every remaining case. Could any two histories with different answers still give the same report by the deadline, including silence? If so, the test might settle this case, but it cannot guarantee an answer. Otherwise each possible report identifies the answer. For a sequence of tests, see A.3.1.WT §4.1.1.
 
+In general, ask which part of the arrangement still carries evidence of the past. It may be possible to alter one part to read another. If you also need to establish who issued a command and how it brought about a change, use §4.2.4 and A.3.4.P §4.4.1.
+
 **Example of testing the instrument after a change.** A technician has reconnected the position indicator of a sorting gate. The two leads may be reversed, so the indicator would show A for B and B for A. Assume it works correctly in all other respects. The gate starts in position A. During one cycle it can stay there or move once to B. The indicator reports B at the end of the cycle. With the correct connections the gate moved. With reversed connections it stayed at A.
 
 Leave the leads as they were. For the test, put the same gate at a stop independently known to be A. A reading of A now establishes that the indicator was wired correctly, so the gate moved to B during the earlier cycle. A reading of B establishes that the leads were reversed, so the gate stayed at A during that cycle. The test works even though it can undo the movement under investigation.
 
 Now suppose the technician reconnects the leads correctly before testing, without recording their earlier positions. Both histories give A. To find out whether the gate moved, look for evidence that survived the reconnection. For future cycles, arrange the check before anyone can erase the difference.
-
-In general, ask which part of the arrangement still carries evidence of the past. It may be possible to alter one part to read another. If you also need to establish who issued a command and how it brought about a change, use §4.2.4 and A.3.4.P §4.4.1.
 
 #### A.3.4:4.2 - First-use transformation basis
 
@@ -104,7 +104,7 @@ Use these questions to identify the occurrence and any additional claim the use 
 | What delimits one occurrence? | boundary conditions and continuity or reidentification rule | split or leave identity unresolved when the rule does not cover the gap |
 | Which later claim or use, if any, relies on this change? | name that claim and apply its pattern: for example dated `U.Work`, a safety evaluation, a publication assertion, or no neighboring use | write only the relation needed by that branch; if no later use is being claimed, add nothing |
 
-**Worked first use.** For a reactor cooling loop, identify the cooling loop as the continuing changed subject, the thermal-power step and stabilization interval as the boundary, the measured temperature-profile facts before, during and after it, and the operating conditions that delimit the episode. These facts ground `CoolingLoopTransformation-7 : U.Transformation`. The revised operating method, control-law episteme, measurements, safety evaluation, and release decision remain separate objects. This short case identifies no dated adjustment `U.Work` occurrence.
+**Worked first use.** Suppose the same reactor cooling loop is tracked throughout under stated operating conditions. Count one response from a thermal-power step until the temperature profile first meets the stated stability criterion again, provided no further step intervenes. Suppose the record establishes the initial stable profile, its change and that first return to stability with no intervening step. Call that response `CoolingLoopTransformation-7 : U.Transformation`. The revised operating method, control-law episteme, measurements, safety evaluation, and release decision remain separate objects. This short case identifies no dated adjustment `U.Work` occurrence.
 
 Choose only the next claim that the use needs:
 
@@ -212,7 +212,7 @@ Use the pattern for the represented claim or publication: for example `A.3.2` fo
 
 A morphism, constructive proof, or formal state transition can correspond to an actual transformation of a formal object within the selected formal substrate. The formula, morphism, or proof term is its C.29 representation.
 
-For a physical, clinical, organizational, architectural, documentary, or epistemic change, a formal expression may specify, predict, constrain, or compare the change. First identify the changed subject, boundary, and before/during/after facts. If a later claim says that dated `U.Work` caused, realized, or participated in that transformation, apply the routes and stops in `4.2.4` to the named pair.
+For a physical, clinical, organizational, architectural, documentary, or epistemic change, a formal expression may specify, predict, constrain, or compare the change. Use the definitions to find what a variable represents. It may describe a whole, a relation between parts or a requested setting. For a command to move a part, check what the part did and how that response was recorded. For an actual change, identify the continuing subject and boundary and establish what held before, during and after it (§4.1). If a later claim says that dated `U.Work` caused, realized, or participated in that transformation, apply the routes and stops in `4.2.4` to the named pair.
 
 #### A.3.4:4.8 - Multi-reading source phrase
 

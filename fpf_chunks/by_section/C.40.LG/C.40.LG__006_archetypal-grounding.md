@@ -6,12 +6,12 @@ section_id: "C.40.LG:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.LG/C.40.LG__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.40.LG — Establish What Learning Would Add"
   - "C.40.LG:5 — Archetypal Grounding"
-line_start: 107897
-line_end: 107920
+line_start: 108257
+line_end: 108280
 dependencies:
   - "C.40"
   - "C.40.JD"
@@ -26,7 +26,7 @@ A designer sends artwork for a label. One shop prints it a millimetre to the lef
 
 The first shop's corrected file puts the mark two millimetres out at the second shop. Sending the rule “shift by the opposite of the measured offset” leaves a local measurement to make. With an accurate trial sheet and enough stock to print again, the shop can apply that rule to every layout in the run. It has acquired the local value. There is no need to discover the correction law again.
 
-Now take a new installation. Either offset is possible and only one sheet remains for the order. Using it to discover the offset would leave none for delivery. Can the operator recover the signed offset from a previous sheet on the same press under the same conditions? A report that the first attempt missed by one millimetre hides the direction. Either setting could give that report, yet their allowable corrections are disjoint. With no other clue, the operator cannot guarantee the order. A retained sheet showing the original register mark and its target can settle the choice. Establish that the setting still holds. Teaching the calculation cannot replace the missing observation. Return to §4.3 for a different design or §4.4 for what to preserve before the trial.
+Now take a new installation. Either offset is possible and only one sheet remains for the order. Using it to discover the offset would leave none for delivery. Can the operator recover the signed offset from a previous sheet on the same press under the same conditions? Suppose the first attempt used unadjusted artwork. A report that it missed by one millimetre hides the direction. Either setting could give that report, yet their allowable corrections are disjoint. With no other clue, the operator cannot guarantee the order. A retained sheet showing the printed mark and its target can settle the choice if we know the adjustment already applied to its artwork. Subtract that signed adjustment from the printed error to recover the press offset. Establish that the setting still holds. Teaching the calculation cannot replace the missing observation. Return to §4.3 for a different design or §4.4 for what to preserve before the trial.
 
 #### C.40.LG:5.2 - Did the program infer the relation?
 

@@ -6,12 +6,12 @@ section_id: "A.21.AU:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.21.AU/A.21.AU__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.21.AU — Put Authority Checks Where They Can Still Govern Action"
   - "A.21.AU:5 — Archetypal Grounding"
-line_start: 45550
-line_end: 45557
+line_start: 45601
+line_end: 45608
 dependencies:
   - "A.2.8.RT"
   - "A.21"
@@ -25,5 +25,5 @@ Four theatres must each learn whether they may start a reading. All four request
 
 If the same licence determination covers all four and the rules allow it, one assessment followed by simultaneous delivery may suffice. Now suppose the licence allows one reading in total. Every theatre can learn in time that the licence is valid and still be unable to start on that basis. Reserve the exercise for a specified theatre under a valid allocation, or have one decision settle which request consumes it. Check any obligation to the other theatres again.
 
-Return to the licence covering all four readings. Suppose withdrawal bars new starts but preserves readings already begun. A withdrawal after the common answer and before one start matters for that theatre. The others need evidence of when they began. If withdrawal also ends ongoing use, there must instead be a timely means to end it under the rule.
+Return to the licence covering all four readings. Suppose withdrawal bars new starts but preserves readings already begun. A withdrawal after the common answer and before one start matters for that theatre. For a theatre relying on an earlier start, compare evidence of that start with the effective withdrawal. If both records give only the same minute, look for a common event log. Check how each entry was made. Could a delayed notice put an earlier start after the withdrawal in the log? Use the log order only if it establishes the order that governs the reading. If the order remains open, apply §4.2. If withdrawal also ends ongoing use, there must instead be a timely means to end it under the rule.
 

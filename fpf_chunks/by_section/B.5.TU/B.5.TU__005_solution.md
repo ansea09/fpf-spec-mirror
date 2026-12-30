@@ -6,12 +6,12 @@ section_id: "B.5.TU:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TU/B.5.TU__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.TU — Construct a Use of an Unfamiliar Theory"
   - "B.5.TU:4 — Solution"
-line_start: 55412
-line_end: 55486
+line_start: 55496
+line_end: 55570
 dependencies:
   - "A.15.9"
   - "A.6.3.RT"
@@ -54,7 +54,7 @@ When a step is obscure, look up the terms in the source and read the step again.
 
 #### B.5.TU:4.2 - Recover what the theory lets you work with
 
-For this application, identify the objects, relations, given information, permitted constructions and inferential rules. Read a definition together with an operation that uses it. Ask what can be supplied as an input, what can be produced, and which property or conclusion the rule establishes.
+For this application, identify the objects, relations, given information, permitted constructions and inferential rules. Read a definition with an operation that uses it. If none is given, try applying the defining conditions to a proposed instance, or work out what the conditions imply together (§4.1). Ask what can be supplied as an input, what can be produced, and which property or conclusion the rule establishes.
 
 Follow the needed result backward to its prerequisites. Keep shared prerequisites and jointly required inputs visible. When a description names a construction without showing how to perform it, B.5.RC recovers its producing operations. When an inference remains unclear, B.5.RA recovers the reason and transitions needed by the receiving use.
 
@@ -88,7 +88,7 @@ Read the answer back in the terms of the intended use. For a construction, estab
 
 For a maximum, a valid upper bound over a wider range still holds for all eligible choices. If the allowed values are discrete, tighten the bound to the greatest allowed value at or below it when one exists. A feasible choice reaching the bound proves optimality. A target above it is excluded even if the calculation produced no usable choice (§5.3).
 
-Examine the correspondence where it matters to the required answer or action. Does a feasible mathematical answer violate a receiving condition? Could the formulation merge cases that need different answers or admit no single workable action across the group? If so, restore the distinction, change the formulation, or keep a weaker answer that remains useful.
+Examine the correspondence where it matters to the required answer or action. For a solution the theory permits, trace on paper how you would carry it out. Compare what each step would use and produce with what the job allows and the recipient could use. For a bound or an impossibility claim, check that the model covers every case to which you apply the conclusion. Could the formulation merge cases that need different answers or admit no single workable action across the group? If so, restore the distinction, change the formulation, or keep a weaker answer that remains useful.
 
 For a new physical reliance, address the model assumptions whose failure could change that use. Reuse adequate knowledge and observations. Choose further checking or acquisition under C.11.DUA when their benefit and burden are the live decision; an unresolved stronger claim need not displace a sufficient conditional answer.
 

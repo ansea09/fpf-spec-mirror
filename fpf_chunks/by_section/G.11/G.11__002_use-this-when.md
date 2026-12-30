@@ -6,12 +6,12 @@ section_id: "G.11:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.11/G.11__002_use-this-when.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.11 — Decide Whether and How to Refresh SoTA Packs and Related Results (Telemetry and Decay)"
   - "G.11:0 — Use this when"
-line_start: 159676
-line_end: 159705
+line_start: 160162
+line_end: 160191
 dependencies:
   - "A.10.1"
   - "A.6.RCD"
@@ -64,7 +64,7 @@ Use `B.3.4` to check what earlier evidence still supports. Use `G.11` to decide 
 
 #### G.11:0.3 - First output
 
-Identify the object whose currentness matters. For example, a change to a benchmark can affect a comparison while leaving a source pack intact. The object may be a source pack, evaluator, benchmark, harness or workflow edition, pattern seed, PFAD/PFR dependency, selected set, archive, front or publication carrier. When a loop, harness, workflow store or DPF seed uses a structured line, it can state currentness, source decay, edition change, telemetry and scoped refresh refs. The subject pattern determines whether the artifact improved.
+Start with what the recipient wants to rely on now. Trace the grounds for that reliance back to the work, rules or sources that supplied them. If you know only what changed, start there and look for affected uses (§4.3.2). Compare the conditions there with the conditions of the intended use (B.3.4 §4.1). Identify the object whose currentness matters. For example, a change to a benchmark can affect a comparison while leaving a source pack intact. The object may be a source pack, evaluator, benchmark, harness or workflow edition, pattern seed, PFAD/PFR dependency, selected set, archive, front or publication carrier. When a loop, harness, workflow store or DPF seed uses a structured line, it can state currentness, source decay, edition change, telemetry and scoped refresh refs. The subject pattern determines whether the artifact improved.
 
 Check whether the available evidence supports the claim for its intended use. If it does, retain the result. Check separately whether the terms call for another review or a new run. If nothing else is due, reuse by itself calls for no new currentness line, WorkPlan, waiver or certificate explaining why work was skipped.
 

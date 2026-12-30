@@ -6,12 +6,12 @@ section_id: "A.2.9:5"
 section_title: "Worked Communication Uses"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.9/A.2.9__008_worked-communication-uses.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.9 — U.SpeechAct — Communicative Work and Its Intended Use"
   - "A.2.9:5 — Worked Communication Uses"
-line_start: 10290
-line_end: 10391
+line_start: 10388
+line_end: 10489
 dependencies:
   - "A.10"
   - "A.13"
@@ -57,7 +57,7 @@ When governance or gating depends on a particular communicative act, first ident
 
 **When the engineer returns.** Why 20? Requesting review with five places left and requesting it at four fifths of capacity both give 20. For a capacity of 40, the first rule gives 35 and the second 32. Someone who can repeat the old instruction may still have to invent a rule for the new queue.
 
-Look for the decision the engineer used when setting the threshold. A link added later might lead to a calculation that merely fits the value 20. Suppose the engineer recorded the reason when choosing 20. Up to five more jobs could arrive between the request and the start of the review, so the engineer subtracted five from the capacity to reserve those places. For capacity 40, check the count when review can actually be requested. If a batch can jump from 34 to 37, a threshold of 35 may leave only three places. Allow for overshoot and subsequent arrivals. If only 20 survives, a fresh calculation can justify a new setting while the earlier reason remains unknown.
+Look for the decision the engineer used when setting the threshold. A link added later might lead to a calculation that merely fits the value 20. Suppose the engineer recorded the reason when choosing 20. Up to five more jobs could arrive between the request and the start of the review, so the engineer subtracted five from the capacity to reserve those places. For capacity 40, check the count when review can actually be requested. If a batch can jump from 34 to 37, a threshold of 35 may leave only three places. Suppose the queue starts empty, each batch adds at most three jobs and the limit of five arrivals after the request still holds. Before the triggering batch, allow at most 40 − 5 − 3 = 32 jobs. Request review on first reaching or exceeding 33. The triggering batch brings the count to at most 35. If at most two more jobs can arrive before the request goes out, trigger at 31 instead. Then 30 + 3 + 2 + 5 = 40. Check the starting count and revisit both arrival bounds if the timing changes. If only 20 survives, a fresh calculation can justify a new setting while the earlier reason remains unknown.
 
 To make later recovery possible, give the engineer a way from the threshold entry to the decision behind that change. Try following it from the entry the engineer will actually see.
 

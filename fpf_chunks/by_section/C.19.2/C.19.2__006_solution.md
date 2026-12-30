@@ -6,12 +6,12 @@ section_id: "C.19.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19.2/C.19.2__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.19.2 — Use-Bounded Apparatus Application"
   - "C.19.2:4 — Solution"
-line_start: 70026
-line_end: 70091
+line_start: 70180
+line_end: 70245
 dependencies:
   - "A.15.1"
   - "A.15.2"
@@ -54,7 +54,7 @@ A person or an AI system can read these instructions and also perform the work. 
 
 **Decide what earlier work can supply.** Identify the result needed now. For a conclusion, trace it back to the quantities, observations or assumptions that support it. Which of them could have changed since the earlier application? Use the method to determine how the change could affect the conclusion. For a decision at a threshold, for example, current bounds may place all the values on the same side of the threshold even when the earlier estimate is out of date. That can settle the decision. A request for a new estimate would still call for a value with the stated precision.
 
-When only part of the result is known, try two possible inputs that agree on the available evidence. Could they call for different answers? If so, changing how that evidence is displayed cannot settle the question. Look for an observation whose possible readings separate the inputs at the available precision (C.16.IR §4). Can it still be made? To settle the whole question, check that the available observations together separate all cases that require different answers. If the required distinction is already recorded, expose it through the existing apparatus and check that the recipient can use it.
+When only part of the result is known, vary what the evidence leaves open. For example, try changing who approved a record while keeping its submitter fixed (§5). If incompatible answers still fit, changing the display cannot settle the question. Trace the difference to the input, assumption or act it depends on. Look for evidence or a timely observation that distinguishes the cases at the available precision (C.16.IR §4). To guarantee an exact answer, check that the available evidence together separates all cases requiring different answers. To guarantee a usable response, find one acceptable response for each entire group the recipient still cannot distinguish. Pairwise agreement can fall short. If the required distinction is already recorded, expose it through the existing apparatus and check that the recipient can use it.
 
 **Check what was commissioned.** An agreement can specify a result, an operation or both. An independent repeat, for example, can supply evidence about reproducibility. Use the earlier result for comparison and perform the repeat as agreed. Where a different procedure would serve the purpose, check whether the terms allow it and who can agree to a change (A.11.OP §4.4).
 

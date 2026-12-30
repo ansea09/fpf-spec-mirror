@@ -6,12 +6,12 @@ section_id: "C.40.EV:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.EV/C.40.EV__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.40.EV — Explain and Shape Evolvability"
   - "C.40.EV:5 — Archetypal Grounding"
-line_start: 108093
-line_end: 108113
+line_start: 108453
+line_end: 108473
 dependencies:
   - "C.18"
   - "C.19"
@@ -27,7 +27,7 @@ keywords:
 
 A print shop selects page templates by the proof sheets printed after each designer has adjusted the margins. Its new training helps designers correct more layouts before the deadline. Templates they could not have finished earlier can now win a place in the next collection. To find out whether that happened, look for the earlier files, the corrections, the admission decisions and the actual copies. Final proofs alone leave the question open (§4.2).
 
-Suppose two templates print the same proof. One has independent settings for the inner and outer margins. The other has one setting for both. The next designer may change settings but may not rewrite the template. A thicker binding requires a wider inner margin with the outer margin unchanged. Only the first template supports that change. If the shop transfers a fixed page image, neither adjustment travels. If it transfers the selected template but resets the settings, training can have affected which adjustment reaches the next designer even though none of the corrected values travels.
+Suppose two templates print the same proof. One lets the designer adjust either margin, inner or outer, across the required range independently. The other shifts both margins together by the same amount. The next designer may change settings but may not rewrite the template. A thicker binding requires a wider inner margin with the outer margin unchanged. Only the first template supports that change. If the shop transfers a fixed page image, neither adjustment travels. If it transfers the selected template but resets the settings, training can have affected which adjustment reaches the next designer even though none of the corrected values travels.
 
 To keep the choice, require the ability to change one margin on the **delivered copy** while holding the other fixed. Test whether that copy opens with the controls still separate and the recipient has permission to use them. If recipient software merges the settings, changing the ranking at the first shop alone will not restore the adjustment. Change the handover or enable the next designer to recreate the controls. Return to §4.6 and follow the replacement through the same handover.
 

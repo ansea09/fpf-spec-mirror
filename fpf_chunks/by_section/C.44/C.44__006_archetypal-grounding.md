@@ -6,12 +6,12 @@ section_id: "C.44:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44/C.44__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.44 — Engineer Attention Control for Work with Multiple Demands"
   - "C.44:5 — Archetypal Grounding"
-line_start: 111412
-line_end: 111503
+line_start: 111782
+line_end: 111873
 dependencies:
   - "A.15.8"
   - "C.27.RTA"
@@ -49,7 +49,7 @@ If the coordinator had already planned to check, try a separate rehearsal. Leave
 
 **Back to the design.** Identify the choice you need to observe before deciding which help to retain. The same reminder can help you observe the use of evidence and prevent you from finding out who would initiate the check.
 
-**Example of keeping the choice to skip a check.** In [C.39:4.3.4](https://fpf.tools/C.39:4.3.4) a writer marks the right reading. A reader can inspect a pair containing it, 1 and 2 or 2 and 3. Either can be right. Without seeing the pair the writer needs to distinguish 2 from both neighbours. With two marks, one reveals 2. Vary the pair under the shared mark. Observe when the reader checks under **both** marks. If the writer too sees the pair, marking the position in ascending order leaves inspection necessary after either mark.
+**Example of keeping the choice to skip a check.** In [C.39:4.3.4](https://fpf.tools/C.39:4.3.4) a writer marks the right reading. A reader can inspect a pair containing it, 1 and 2 or 2 and 3. Either can be right. Without seeing the pair the writer needs to distinguish 2 from both neighbours. With two marks, one reveals 2. With the shared mark the pair 1 and 2 requires answer 1, the pair 2 and 3 requires answer 3. Vary the pair under that mark. With the mark reserved for 2 the pair need never be opened to identify the answer. Observe whether the reader checks or skips under **each** mark. If the writer too sees the pair, marking the position in ascending order leaves inspection necessary after either mark.
 
 **Example of giving necessary help during a rehearsal.** An agent sorting parcels has time to inspect one stamp before sending each parcel to the left or right bay. On one shift a star goes left and a dot goes right. On the other shift the assignments reverse. Either stamp can occur on either shift. The agent knows both rules but cannot tell the shift. Choose the shift and stamp afresh in each trial. The service knows the shift and stamp. The service and the agent agree in advance on a fixed rule for sending one of two notices at the same point before inspection. No other clues are available.
 
@@ -87,7 +87,7 @@ Suppose you need to know who owns each open case and when it is due. Begin with 
 
 From the original list, “For those same cases, add the owners” marks a move to a more informative view. Switching from one view to the other gains one answer and loses another. “Keep the same cases. Now check deadlines. Bring the owners back before assigning follow-up” marks the switch and the return. Try it after discarding the first view. If you can still recover the owners by case number, allow time to do so. If only a total remains and the correspondence is gone, a stronger reminder cannot recover it.
 
-**Who chose where to look?** An agent consults an original order before revising a date. Did it spot a conflict? A service might have [prompted it](https://fpf.tools/A.15.11:4.1). The agent could itself have set up the prompt earlier, devised the repair or done both. Separate choosing what to preserve, noticing the occasion and using the reply. Before mentioning dates, find out whether the original due date survives replacement. If it would disappear, give the agent a way to retain it and see who notices the need. Section 4.4 concerns what can be recovered. Section 4.6 concerns who recognised the occasion.
+**Who chose where to look?** An agent consults an original order before revising a date. Did it spot a conflict? A service might have [prompted it](https://fpf.tools/A.15.11:4.1). The agent could itself have set up the prompt earlier, devised the repair or done both. Separate choosing what to preserve, noticing the occasion and using the reply. Before mentioning dates, find out whether the original due date survives replacement. If it would disappear, make sure the agent has ordinary means of keeping earlier material. Observe whether the agent notices the need before drawing attention to that option. Section 4.4 concerns what can be recovered. Section 4.6 concerns who recognised the occasion.
 
 **Were the requests a good guide to the need?** Follow the handovers on a shift, including those that prompted no request. Could a new dispatcher have used help at the handover? A request log would miss the dispatcher who did not know the inspection was due (§4.6).
 

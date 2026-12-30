@@ -6,12 +6,12 @@ section_id: "B.1.5:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5/B.1.5__007_bias-annotation.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.1.5 — Gamma_method - Order-Sensitive Method Composition and Work Enactment"
   - "B.1.5:6 — Bias-Annotation"
-line_start: 48100
-line_end: 48111
+line_start: 48153
+line_end: 48164
 dependencies:
   - "A.1"
   - "A.15"
@@ -64,7 +64,7 @@ The following risks concern cross-domain order-sensitive composition of already 
 - **Arch:** the whole is qualified from part Methods and construction facts; order aggregation, a selected A.22 Structure, and a separate claim about the identity of the whole remain distinct architectural objects.
 - **Onto/Epist:** Methods and obtaining relation occurrences remain distinct from MethodDescription claims, boundary-account presentation, carriers, publication Work, and publication occurrences.
 - **Prag:** ordinary use may stop at local claims; reusable definitions, relation kinds, declarations, publication, and assurance are added only when a named receiving use needs them.
-- **Did:** the manufacturing, emergency-intake, learned-pipeline, evidence-synthesis, performance, sampling and handover cases show positive composition, useful non-composite stopping results, and the difference between order and simultaneous contribution across domains.
+- **Did:** the manufacturing instructions establish which operations the rule admits and when the connector must be adapted (§5.1). Full qualification still needs the boundary and identity conditions in §4.2. A local choice can be settled sooner (§§5.2–5.3). Section 5.5 distinguishes order from simultaneous contribution.
 
 Construction and boundary accounts are useful when a join or outside reliance depends on them. Keep a local claim when it supplies the needed result, and use another pattern for a different object or relation.
 

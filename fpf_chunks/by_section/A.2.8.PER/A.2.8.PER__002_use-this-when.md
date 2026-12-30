@@ -6,12 +6,12 @@ section_id: "A.2.8.PER:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.8.PER/A.2.8.PER__002_use-this-when.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.8.PER — Granted Permission, Exercise, and Non-Prohibition"
   - "A.2.8.PER:0 — Use this when"
-line_start: 9625
-line_end: 9640
+line_start: 9723
+line_end: 9738
 dependencies:
   - "A.10"
   - "A.13"
@@ -43,7 +43,7 @@ Use this pattern to establish a right under a standing rule or a grant, and to d
 - whether checked actual work supports a `NonViolationFinding@Context`; and
 - whether an incompatible current grant and norm require `PermissionNormConflictFinding@Context`.
 
-**May this beneficiary act here and now?** Identify the rights needed together. A standing rule and the facts it requires can confer a right directly. An existing grant to a class can cover a qualifying member. For a joint right test the parties’ action together (§4.2). Check incompatible norms over the actual overlap, including narrower prohibitions. Use §§4.3–4.6 for findings, grants and their exercise.
+**May this beneficiary act here and now?** Follow the proposed work from preparation through use of the result. Who would do what, where, with whose equipment or material and on whose behalf? Check the rules for each of those actions. Identify the rights needed together. A standing rule and the facts it requires can confer a right directly. An existing grant to a class can cover a qualifying member. For a joint right test the parties’ action together (§4.2). Check incompatible norms over the actual overlap, including narrower prohibitions. Use §§4.3–4.6 for findings, grants and their exercise.
 
 **Not this pattern when.** Use `A.2.8` for one actual bearer's obligation, recommendation-as-duty, or prohibition; `A.2.9` for the communicative work that institutes or revokes a grant; `A.6.B` for L/A/D/E classification; `A.15.5` for work-entry readiness; `A.21` for gate decisions; and `A.15.1` for the identity and result of performed work.
 

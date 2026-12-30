@@ -6,12 +6,12 @@ section_id: "C.19.1:7"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19.1/C.19.1__010_relations.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.19.1 — Bitter‑Lesson Preference (BLP)"
   - "C.19.1:7 — Relations"
-line_start: 69966
-line_end: 69985
+line_start: 70118
+line_end: 70139
 dependencies:
   - "A.0"
   - "A.10"
@@ -54,11 +54,13 @@ BLP neither selects the architecture nor turns method-family, practice, role-sid
 
 #### C.19.1:7.2 - C.29 mathematical-lens use relation
 
-When a mathematical lens is chosen over a general, scale-amenable bearer because it is elegant, specialized, or theoretically prestigious, and a scale-advantage or declared generality-policy claim is current, `C.19.1` governs the scale-advantage and preference claim. A `C.29` application may state `CandidateMathObject`, `LensMappingMode`, `PreservedStructure`, `LostStructure`, `LensUseBoundaryValue`, `declaredLensUse`, and `StopCondition`, with optional `blockedLensOverread?` for an overread that passes F.19's plausible-reader test; it does not supply BLP compatibility, scale dominance, or waiver evidence.
+If you prefer one mathematical approach to another, say why. For a claim that one approach makes better use of increasing resources or a preference based on a generality policy, apply `C.19.1`. The elegance or standing of the mathematics leaves this comparison open. Work back from the claimed gain. If faster selection depends on comparing a fixed list, trace how the program gets that list. To isolate the effect of a selection rule, give each rule the same lists in the same order, the same facts and the same opportunities to obtain more information within each matched budget. Compare what each rule actually does with those opportunities. Match other conditions that could affect the result or account for the differences (§2).
 
-If scale advantage or a declared generality policy is live, start with the cheap probe and cite the resulting bounded comparison, risk-selected `Scale-Audit`, or applicable `BLP-waiver`. If neither is live, keep the mathematical lens local and bounded by its `C.29` stop condition.
+For a claim about the whole search, include the work of preparing and delivering the lists. At each budget check which proposals reach the chooser, which comparisons finish by the deadline and what the resulting choice achieves (§2). A `C.29` application may state `CandidateMathObject`, `LensMappingMode`, `PreservedStructure`, `LostStructure`, `LensUseBoundaryValue`, `declaredLensUse`, and `StopCondition`, with optional `blockedLensOverread?` for an overread that passes F.19's plausible-reader test; it does not supply BLP compatibility, scale dominance, or waiver evidence.
+
+For a claim of scale advantage or a declared generality policy, start from §0.4. Report the missing basis if the claim remains unsupported. Identify any policy that decides the choice. Select further checks under §2 and cite a bounded comparison, `Scale-Audit` or `BLP-waiver` where applicable. If neither issue arises, apply `C.29` within the stated use and stop where its grounds run out.
 
 > *Memory hook.* **Test what scales; label policy when evidence does not decide.**
 
-When choosing between a general adaptive loop, a specialized object-family cycle, or a mixed operation-family set for an `E.23` use, `C.19.1` applies only when the decision relies on scale advantage or a declared generality policy. Start with the cheap probe. Compare the declared characteristic values for material resources, tools and instruments, adaptation attempts, skilled attention, rework or delay, risk exposure, and avoided loss on their admitted scales. Keep the components separate. Enforce the binding conditions for this result before excluding an option on grounds of dominance. Its rival must be eligible for the same work. Use the declared project policy to choose or hold among the nondominated alternatives. Net-cost arithmetic is permitted only after every term has been converted to one declared unit through an admissible conversion whose basis, uncertainty, and scope remain visible. Repeated automation alone does not satisfy BLP; the record names the object under improvement, evaluation, protected trade-offs, bounded cost and risk condition, and stop or switch condition. If neither a scale claim nor a declared generality policy is current, `E.23` proceeds without a BLP audit or waiver.
+When choosing between a general adaptive loop, a specialized object-family cycle, or a mixed operation-family set for an `E.23` use, `C.19.1` applies only when the decision relies on scale advantage or a declared generality policy. Start with the available evidence and choose any further probe under §2. Compare the declared characteristic values for material resources, tools and instruments, adaptation attempts, skilled attention, rework or delay, risk exposure, and avoided loss on their admitted scales. Keep the components separate. Enforce the binding conditions for this result before excluding an option on grounds of dominance. Its rival must be eligible for the same work. Use the declared project policy to choose or hold among the nondominated alternatives. Net-cost arithmetic is permitted only after every term has been converted to one declared unit through an admissible conversion whose basis, uncertainty, and scope remain visible. Repeated automation alone does not satisfy BLP; the record names the object under improvement, evaluation, protected trade-offs, bounded cost and risk condition, and stop or switch condition. If neither a scale claim nor a declared generality policy is current, `E.23` proceeds without a BLP audit or waiver.
 

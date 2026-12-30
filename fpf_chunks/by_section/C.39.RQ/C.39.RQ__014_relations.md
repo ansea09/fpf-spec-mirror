@@ -6,12 +6,12 @@ section_id: "C.39.RQ:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__014_relations.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.RQ — Derive Criteria for a Method in Use"
   - "C.39.RQ:12 — Relations"
-line_start: 101899
-line_end: 101907
+line_start: 102255
+line_end: 102263
 dependencies:
   - "A.3.1"
   - "C.11"

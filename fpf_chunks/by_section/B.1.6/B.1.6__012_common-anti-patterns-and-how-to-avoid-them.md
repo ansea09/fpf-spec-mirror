@@ -6,12 +6,12 @@ section_id: "B.1.6:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.6/B.1.6__012_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.1.6 — Work-Resource Aggregation"
   - "B.1.6:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 49050
-line_end: 49059
+line_start: 49101
+line_end: 49110
 dependencies:
   - "A.1"
   - "A.10"
@@ -49,5 +49,5 @@ keywords:
 | A work plan is treated as measured work. | Use `A.15.2` for the plan and `A.15.1` for performed work evidence. |
 | A phase label or timeline is treated as a resource ledger or as proof of a Work relation. | Recover the subject first: A.15.1 for Work temporal parts or occurrences, the carrier's identity pattern plus A.14 for proper non-Work `PhaseOf`, and B.1.4 only for bounded aggregation of already recovered temporal relations. Add B.1.6 only when typed resource values are being aggregated. |
 | A resource gain is treated as emergence. | Use measurement and evidence-use patterns first; use `B.2` when whole identity remains the question; use `B.2.P` for unresolved emergence-family wording. |
-| A ledger, dashboard or report total is relied on without the grounds its use requires. | Identify what establishes the value for the required boundary and period. A warranted whole-boundary reading can settle a total. Recover component records, relations and combining rules where the result or its required explanation depends on them. Preserve an adequate account; obtain only missing grounds under §§4–5. An asserted dated aggregation Work or a needed replayable provenance account retains its requirements. |
+| A ledger, dashboard or report total is relied on without the grounds its use requires. | Identify what establishes the value for the required boundary and period. A warranted whole-boundary reading can settle a total. Recover component records, relations and combining rules where the result or its required explanation depends on them. Preserve an adequate account; obtain only missing grounds under §§4–5. To establish that someone actually combined the values, trace the calculation to their work on that occasion. To enable a replay, retain the inputs and their origins, the rule applied and the choices that affected the result. |
 

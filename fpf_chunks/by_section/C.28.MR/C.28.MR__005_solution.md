@@ -6,12 +6,12 @@ section_id: "C.28.MR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.MR/C.28.MR__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.28.MR — Derive an Intervention Consequence by Mechanism Replacement"
   - "C.28.MR:4 — Solution"
-line_start: 77925
-line_end: 77988
+line_start: 78079
+line_end: 78142
 dependencies:
   - "A.3.3.TR"
   - "B.5.MPC"
@@ -79,7 +79,7 @@ For a difference, subtracting an independent upper bound on the second outcome f
 
 #### C.28.MR:4.6 - Return the result and reopen only what changes it
 
-Return the consequence with its replacement, assumptions, comparison and horizon as needed. Equations may suffice. Use C.28 for a referenced conclusion.
+Return the consequence with its replacement, assumptions, comparison and horizon as needed. Equations may suffice for a question about the model. For a question about the work, explain what the replacement means there, what follows for the result in question and under what conditions. To act on it, establish who can make the change and how. Use C.28 for a referenced conclusion.
 
 For a device or organization, match action to replacement and check omitted interactions that could change the answer. B.5.MPC connects physical account, mathematics, computation and observations. Seek evidence where it could change the use.
 

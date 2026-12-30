@@ -6,12 +6,12 @@ section_id: "A.21:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.21/A.21__002_use-this-when.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.21 — Gate Decisions from Independent Check Results"
   - "A.21:0 — Use this when"
-line_start: 45204
-line_end: 45227
+line_start: 45257
+line_end: 45278
 dependencies:
   - "A.10"
   - "A.15.5"
@@ -38,9 +38,7 @@ Use A.21 to decide whether a bounded action or transition may proceed under a na
 
 **First useful move.** Identify the action and profile. Establish the subject and criterion of each check the profile uses. Apply it to each result or absence. With consistent inputs one `block` settles the worst value even with a check outstanding (§4.5). Before starting, check what the rule authorizes and which other entry conditions apply.
 
-**Quick worked case.** `WorkshopEntryGate-4` decides whether `CalibrationCycle-17` may start before 16:00. `WorkshopEntryProfile-E5` requires a current calibration certificate for the wrench and a closed enclosure. Both checks are performed and satisfied. Both results map to `pass`, so the gate returns `pass` (§5.1). If the operating rule already authorizes the operator to start the cycle on this pass and all its other conditions hold, the operator may start. An outstanding permit would leave the gate result usable while the start waits. Recheck if the instrument, certificate edition, enclosure state, profile edition, or time window changes.
-
-If the state of `WorkshopEnclosure-2` is unknown, that check remains `unknown`. `WorkshopEntryProfile-E5` maps the uncertainty to `block`, not to `abstain`, so the cycle stays on hold until the enclosure is checked. A different policy may accept a bounded uncertainty only through an explicit rule that names the subject, tolerance, consequence, and validity window.
+An unknown outcome needs the profile’s explicit mapping. A pass may complete an operator’s authority to start or leave a separate permit outstanding (§§5.1–5.2). A policy may accept a bounded uncertainty only through an explicit rule that names the subject, tolerance, consequence, and validity window.
 
 **Short boundary.** A gate decision is neither work-entry readiness nor performed Work. Use `A.15.5` for the ordinary readiness question. An asserted later Work uses the independent admission grounds in §4.9. The gate, plan item and prospective claim do not identify that later Work.
 

@@ -6,12 +6,12 @@ section_id: "A.15.9:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.9/A.15.9__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.15.9 — Use or Request a Bounded Result from Another Practice"
   - "A.15.9:5 — Archetypal Grounding"
-line_start: 37743
-line_end: 37790
+line_start: 37784
+line_end: 37831
 dependencies:
   - "A.10"
   - "A.13"
@@ -55,7 +55,7 @@ An engineering team is choosing a compressor operating region. It already has a 
 
 Suppose the existing qualified operating region remains available, but the proposed region could meet an important capacity need before the controller choice. The acoustics team can answer the configuration-specific question in that window using an available test setup; the expected gain over keeping the existing region warrants the preparation, test, interpretation, and delay together. This case premise selects acquisition; a general rating or merely cheap test would not do so.
 
-The team asks for the observed tonal-noise limits for this compressor, mounting, room and speed range, with the tested conditions and unsupported region. For vibration limits, check for a separate requirement. If optional, add them only if the expected further gain warrants the extra cost and time while the choice is still open. A supported limit, objection or missing-test finding can inform the controller decision.
+The team asks for the observed tonal-noise limits for this compressor, mounting, room and speed range, with the tested conditions and unsupported region. Check whether the order or an applicable rule also calls for vibration limits. If those limits are optional, add them only if the expected further gain warrants the extra cost and time while the choice is still open. A supported limit, objection or missing-test finding can inform the controller decision.
 
 The request could read “For the controller choice, please report the observed tonal-noise limits for this compressor, mounting, room and speed range before we fix the controller. Give the tested conditions and identify the region for which we lack support.” The team supplies the identifiers and the decision date with the request (§4.2). The acoustics practice keeps its Method and evidence rules; the engineering team keeps the architecture decision.
 
@@ -77,5 +77,5 @@ A supplier says it forwards every test report to the release officer. It also ch
 
 For each required test compare an independent record of runs and results with what the supplier actually sent and what the officer received by the deadline. If the record covers every run through the deadline and contains no run of that test, the test did not run by then. A recorded result missing from the material sent calls for examining how that material was selected. If it was sent in time but arrived late, investigate delivery. If it was dispatched too late, trace the delay back through preparation and testing. A missing report alone need not tell us which happened.
 
-Suppose the release officer has each report the supplier sent. The independent record shows no run of one required test. Does the record cover runs by a subcontractor? If the supplier could have used that route unrecorded, the gap leaves both an omitted test and an unreported result possible (§4.1, step 8). Ask for the subcontractor’s evidence while there is still time to act. Apply the rule for missing results until the requirement is met.
+Suppose the release officer has each report the supplier sent. The independent record shows no run of one required test. Does the record cover runs by a subcontractor? If the supplier could have used that route unrecorded, the gap leaves both an omitted test and an unreported result possible (§4.1, step 8). Ask for the subcontractor’s evidence while there is still time to act. Apply the rule for missing results. Even conclusive evidence that the test never ran leaves its result missing. Check whether anyone still owes a test or a report, by when and who can change those terms.
 

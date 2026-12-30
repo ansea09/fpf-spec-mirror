@@ -6,12 +6,12 @@ section_id: "E.17.ID.CR:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.ID.CR/E.17.ID.CR__008_conformance-checklist.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.17.ID.CR — Compare Sources Within a Shared Review Frame (ComparativeReviewUnit)"
   - "E.17.ID.CR:7 — Conformance Checklist"
-line_start: 134486
-line_end: 134530
+line_start: 134904
+line_end: 134948
 dependencies:
   - "A.15"
   - "A.15.2"
@@ -41,7 +41,7 @@ keywords:
 
 ### E.17.ID.CR:7 - Conformance Checklist
 
-A conformance check is retained only if it changes the next bounded use of the comparative review unit, blocks a concrete overclaim, or preserves a source reference or reopen condition needed for the declared bounded use.
+Keep checks required by the commission or profile. Retain additional checks where they can change what the reader establishes, why or how the comparison can be used, prevent an overclaim or preserve a needed reference or return condition.
 
 Use ID.CR-Core for ordinary comparison notes. Conditional rows apply only when the note touches neighboring-pattern relation, bridge declaration, or reader-fit fields. For a fuller reading of a mixed case, use this checklist with the applicable neighboring pattern and the boundary conditions below.
 

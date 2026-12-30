@@ -6,12 +6,12 @@ section_id: "F.1:4"
 section_title: "Solution — find inspectable material and select by answer-changing role"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.1/F.1__005_solution-find-inspectable-material-and-select-by-answer-changing-role.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.1 — Find and Select Sources for a Current Question"
   - "F.1:4 — Solution — find inspectable material and select by answer-changing role"
-line_start: 145071
-line_end: 145243
+line_start: 145503
+line_end: 145675
 dependencies:
   - "A.10"
   - "A.7"
@@ -57,7 +57,7 @@ Say who needs the answer and what it will let them conclude or do. Where the que
 Use identified sources whose relevant claims can be inspected. A discipline or domain-family label may help discovery but is not a source.
 
 **Step 3 — Inspect the answer-changing role of each candidate.**
-Ask what claim or limit from that edition can change the answer. A qualified contributor may already have inspected the passage and justified its selection. If the commission entrusts the selection to a particular participant, distinguish the candidate list, excerpts or recommended choices supplied from the judgement that participant actually made. Use F.0.1's ordinary branch only when that role depends on a disputed expression. Pause selection just long enough to name the exact source, edition, and passage, and say in plain language what the expression means there. Then return to source selection. Look deliberately for intended-use contributions, rival explanations, action-changing counterexamples, transfer limits, and material non-fit. One source may serve several roles.
+Compare what the question requires with what you can establish without this passage, even if you have no other source yet. Use the candidate passage to supply or challenge a premise, expose a limit or suggest an alternative. Keep the grounds it adds even when the practical answer stays the same. A qualified contributor may already have inspected the passage and justified its selection. If the commission entrusts the selection to a particular participant, distinguish the candidate list, excerpts or recommended choices supplied from the judgement that participant actually made. Use F.0.1's ordinary branch only when that role depends on a disputed expression. Pause selection just long enough to name the exact source, edition, and passage, and say in plain language what the expression means there. Then return to source selection. Look deliberately for intended-use contributions, rival explanations, action-changing counterexamples, transfer limits, and material non-fit. One source may serve several roles.
 
 **Step 4 — Keep a sufficient set and test proposed omissions.**
 Use the sources together. One passage may identify the item to which another supplies an applicable condition. Try removing a source. Can you still justify the answer, identify the relevant alternatives and recover the limits? Test the next removal against what remains. Two accounts may each be replaceable by the other. If the task requires the cheapest adequate set, specify whose costs matter and rule out a cheaper adequate selection on that basis or report the gap.

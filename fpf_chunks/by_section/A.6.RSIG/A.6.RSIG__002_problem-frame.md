@@ -6,12 +6,12 @@ section_id: "A.6.RSIG:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RSIG/A.6.RSIG__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.RSIG — Recognition Signatures: Find the Defining Episteme for a Description"
   - "A.6.RSIG:1 — Problem frame"
-line_start: 16445
-line_end: 16453
+line_start: 16565
+line_end: 16573
 dependencies:
   - "A.6"
   - "A.6.P"
@@ -23,7 +23,7 @@ keywords:
 ### A.6.RSIG:1 - Problem frame
 
 **Use this when** an encountered description leaves it unclear which defining account to inspect. A boundary clause, method note, interface excerpt or pattern opening can identify a useful next reading if its purpose, applicability and defining source are recoverable.
-**First useful move.** State what the encountered description is for and identify its defining `U.Episteme`, using `definitionEpistemeRef` when a reference is needed. If a fragment could point to several accounts, use §4.2.2 to find what would tell them apart. Include an exclusion or rejected neighboring reading only when it changes recognition or use under §4.1.
+**First useful move.** What would you try to do on the strength of this description? Look in the surrounding material for the operation, its subject and any reference to the account that defines it. Distinguish what the description was meant for from what you hope to do with it. Identify the defining `U.Episteme` where you can, using `definitionEpistemeRef` when a reference is needed. If the reference is missing or disputed, or several accounts fit, use §4.2.2. Include an exclusion or rejected neighboring reading only when it changes recognition or use under §4.1.
 
 This gives the reader a description to inspect before broader comparison or a decision to apply its contents. A summary or excerpt can guide that choice, while its source reference allows the reader to check the defining account.
 

@@ -6,12 +6,12 @@ section_id: "C.32:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32/C.32__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32 — Architecture Candidate Synthesis"
   - "C.32:1 — Problem frame"
-line_start: 87175
-line_end: 87303
+line_start: 87369
+line_end: 87491
 dependencies:
   - "A.10"
   - "A.15"
@@ -63,7 +63,7 @@ keywords:
 
 ### C.32:1 - Problem frame
 
-Use this pattern to develop structurally different arrangements for one architecture question grounded in C.30. You may be designing a new whole, changing an existing one or considering a substitute that could meet the same requirements. Build the configurations before comparison, archive or front-policy work, selected-set result declaration, publication or decision. Keep any obtaining C.30 `ArchitectureRelation` occurrences, the selected `U.Structure` values they relate to the holon, and any candidate, required, desired, or expected structures named only in an `ArchitectureClaim` distinct throughout the synthesis.
+Use this pattern to develop structurally different arrangements for one architecture question grounded in C.30. You may be designing a new whole, changing an existing one or considering a substitute that could support the same uses within the same limits and commitments. Build the configurations before comparison, archive or front-policy work, selected-set result declaration, publication or decision. Throughout the work distinguish how the whole is organised now from what someone proposes, requires, desires or expects. In C.30 terms, identify any actual `ArchitectureRelation` occurrences you rely on and the `U.Structure` values they relate to the whole. A proposal or expectation in an `ArchitectureClaim` can describe connections that have never existed.
 
 Primary working reader: an architect or architecture-responsible practitioner preparing alternatives for one architecture question before comparison, selection, selected-set result declaration, publication, local choice, or project decision.
 
@@ -77,13 +77,7 @@ Typical entry phrases:
 "The architecture of the team or tool that changes the target holon no longer fits the target architecture."
 ```
 
-**First-minute use slice.** A regulated product-family team has a C.30-grounded architecture question for one field-device-family holon. The question names its current obtaining `ArchitectureRelation` occurrences and their selected structures separately from candidate or expected structures stated only in the current `ArchitectureClaim`.
-
-The work question is synthesis: how should required functions, constructive modules, field placement, control responsibility, and certification evidence be coordinated so maintainability, substitutability, latency, and evidence reuse stay acceptable?
-
-Follow one field replacement through removal, fitting and acceptance. Keeping a common module can save the field team a replacement procedure if the common qualification covers the installed interfaces. Splitting the family can simplify each interface while requiring two sets of spares and evidence. Keeping the existing split and securing qualified local approval can suffice for an exceptional site. These are different configurations because they change what must fit, who can accept the replacement or what the field team must stock.
-
-The team can describe these candidates before any field unit has been changed. To decide which to carry forward, establish which sites each can serve and compare the work left to the field team.
+**First useful move.** Which connection in the present design is the recipient relying on? Try changing who supplies that contribution or what the next step needs. If there is no design yet, start with the effect sought in use (§4, step 4). Compare what each proposal leaves for the recipient to do. See §5 for a product family.
 
 The primary `EntityOfConcern` is the candidate architecture palette for one C.30-grounded synthesis question. For each configuration identify the holon it describes, any obtaining `ArchitectureRelation` occurrences and their selected `U.Structure` participants, and any candidate, required, desired, or expected structures stated only in an `ArchitectureClaim`.
 
@@ -97,7 +91,7 @@ What goes wrong if C.32 is missed: the team optimizes one visible structure, suc
 
 What C.32 buys in practice: a practitioner can build a small set of candidate architecture configurations, each grounded in selected structure changes, architecture characteristics, known losses, and patterns for the next questions.
 
-Ordinary working move: name the selected structures and architecture characteristics that make the question consequential, then construct the structurally different configurations needed by the comparison, with expected gains, relevant preservation or loss, and next receiving use. A supported account that already settles the question can finish without constructing another option.
+Start with what someone needs to obtain, find out or keep working. Work back to what could produce or maintain it. Sketch a first arrangement if needed, then try a different way to connect the parts or arrange the work (§4, step 4). For each design, explain how the connections affect the characteristics that matter in use. Give expected gains, known losses, what people could still do and what the next comparison needs. Stop if the existing account already settles the question.
 
 A completed comparative palette makes at least two structurally different configurations recoverable, with their selected-structure changes, relevant characteristics, expected gains, known losses and next use. Count across the whole comparison. Two eligible wholes can supply one configuration each if their structures differ in a way that matters to the question. Different names or identities alone supply no structural difference. A single configuration can be the starting point for that construction; it is not yet the comparative palette. Preserve a source-return condition when omitted detail can change the receiving use.
 
@@ -117,7 +111,7 @@ Common exits by claim kind:
 
 The first useful output is the small candidate palette. An adequate ordinary account can carry it; `CandidateArchitecturePalette@Project` is an optional working record. Its name introduces no new `U.*` kind, and the record does not establish selection, publication, evidence, assurance or decision authority.
 
-When several wholes are eligible, use one description per whole and group them under the common question, requirements and intended use. If you use the form below, fill it once for each described holon. Keep its configurations, current relations and proposed changes together under its `describedHolonRef`. Refer to the linked descriptions as one palette. In an ordinary table you can instead name the whole in each row.
+When several wholes are eligible, use one description per whole and group them by the question, the result sought in use and any limits that apply to all of them (§4, step 1). If you use the form below, fill it once for each described holon. Keep its configurations, current relations and proposed changes together under its `describedHolonRef`. Refer to the linked descriptions as one palette. In an ordinary table you can instead name the whole in each row.
 
 For a first pass, identify:
 
@@ -127,7 +121,7 @@ For a first pass, identify:
 - the configurations; and
 - the sufficient stop.
 
-Add ClaimScope or a bounded model-use structure only when it changes synthesis; add optional references only when they change the next use:
+Use `preservedStructure` and `lostOrHiddenStructure` to answer two questions (§4, step 5). Which connections would still work in this design and which ones would change or disappear? Which of them can someone reconstruct from this description? For example, a drawing may omit an approval step that still binds the installer. Include ClaimScope or a bounded model-use structure only when it affects synthesis. Add optional references only where they affect the next use.
 
 ```text
 CandidateArchitecturePalette@Project:

@@ -6,12 +6,12 @@ section_id: "A.19.UINDM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.UINDM/A.19.UINDM__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.19.UINDM — Indicatorization: Select Indicators Under a Declared Policy"
   - "A.19.UINDM:4 — Solution"
-line_start: 43442
-line_end: 43544
+line_start: 43493
+line_end: 43597
 dependencies:
 keywords:
   - "CHR suite stage indicatorize"
@@ -26,7 +26,7 @@ keywords:
 
 Resolve the indicator policy against the characteristic-space basis and return the selected positions with their Characteristic, Scale and original relative order. Keep their values unchanged. If the policy is absent or an unresolved choice could change the set of returned positions, apply the declared abstain behavior. An evidence-gated policy also needs its CG-Spec and effective MinimalEvidence.
 
-Use the operation and guard declarations below for eligibility and bindings. Audit keeps the selected editions and the bearer, scope/window, evidence basis and intended use needed for replay. A receiving use adds relation references only for relations it relies on. Gate decisions, publication and telemetry follow their own patterns; methods for choosing indicators can be supplied through G.2 and extension declarations.
+Use the operation and guard declarations below for eligibility and bindings. Audit keeps the selected editions and the bearer, scope/window, evidence basis and intended use needed for replay. A receiving use adds relation references only for relations it relies on. Gate decisions, publication and telemetry follow their own patterns; methods for choosing indicators can be supplied through G.2 and extension declarations. To propose a policy, start with the judgements and reports required of the recipient. For each judgement, trace the conclusion to the facts it depends on. Vary those facts as the work permits, together where necessary. Which differences must the recipient detect to justify the conclusion? For a report, follow each entry back to the observations that would warrant it. Match these needs to positions and scales. Check which observations can be obtained in time and what to do if some are missing. Try omitting positions together (§4.2). If no combination suffices, identify what even the full profile cannot tell you. Obtain a declared policy before applying the operation.
 
 #### A.19.UINDM:4.1 - Operation declaration (normative)
 
@@ -83,7 +83,7 @@ A.6.1 identifies each binding by the application, local declaration, value and c
 
 **ApplicationExtentRule.** Indicatorize extends from taking up the basis/policy for selection through return of S or termination without S; IndicatorizeEligibility extends from taking up the proposal for assessment through judgment or termination. An unfinished episode has an open extent and no unreturned result binding. These are the calculation extents, which can differ from the selected data window. An invocation reference designates that episode only when its identity is established; no U.Work claim follows from ordinary selection or projection mathematics.
 
-For example, select Celsius temperature twice from CS7 under the same policy in §5.4. Each completed selection returns {i1}, but the two operand-to-return episodes and their result bindings are distinct. An audit record copied from the first episode can describe its result; it cannot establish a result binding for the second without the second return. Re-reading the first record also creates no new selection application.
+
 
 * **LawSet** (CHR‑lawful indicatorization):
 
@@ -115,6 +115,8 @@ For example, select Celsius temperature twice from CS7 under the same policy in 
   * When evidence‑gated, MUST record the following when resolved: `CGSpecRef.edition` and effective MinimalEvidence (`MinimalEvidenceRef` when provided; otherwise `CGSpecSlot.MinimalEvidence`).
   * SHOULD record: the realized `GuardDecision` (`pass|degrade|abstain`) and, when non‑`pass`, the policy‑bound failure behavior reference that justified it.
   * SHOULD record: a stable description of `IndicatorSetSlot` (or an id reference to a **citable** indicator-set publication unit), plus any F.9 Bridge, kind relation, or plane relation only when the result or receiving use relies on it.
+
+When attribution matters, trace the policy choice to the instruction, setting or act that selected it. Check any required approval separately and compare both with what was applied. The result alone need not identify the chooser (§5).
 
 #### A.19.UINDM:4.2 - Interpretation notes (informative)
 

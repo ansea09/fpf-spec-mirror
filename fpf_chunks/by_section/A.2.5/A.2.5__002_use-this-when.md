@@ -6,12 +6,12 @@ section_id: "A.2.5:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.5/A.2.5__002_use-this-when.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.5 — SystemRoleAssignmentStateRelation - Assignment-State Recognition for Work Admission"
   - "A.2.5:0 — Use This When"
-line_start: 7388
-line_end: 7413
+line_start: 7484
+line_end: 7509
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -38,7 +38,7 @@ keywords:
 
 **Can an assignment remain in force while readiness lapses?** Establish what keeps the assignment in force and what makes the holder ready for this operation. A change in one can leave the other intact. Identify each uninterrupted period in which the condition holds for that assignment. The terms may permit reserving work before its holder is named.
 
-**When must the condition hold, and what decision is due now?** For a prospective arrangement, derive the holder, state and timing requirements from the receiving work. State what can be arranged now and when the outstanding conditions must be secured or checked (§4.5). For a claim about an actual assignment, identify it and establish whether the specified `SystemRoleAssignmentStateRelation` obtains in the relevant window. An unresolved determination can identify the evidence still needed. Add an assertion and evidence-use relation when a later decision must rely on that result.
+**When must the condition hold, and what decision is due now?** For a prospective arrangement, trace the receiving work to the action that depends on the assignment. Identify who could perform it and what state the assignment would have to be in at that time. State what can be arranged now and when the outstanding conditions must be secured or checked (§4.5). For a claim about an actual assignment, identify it and establish whether the specified `SystemRoleAssignmentStateRelation` obtains in the relevant window. An unresolved determination can identify the evidence still needed. Add an assertion and evidence-use relation when a later decision must rely on that result.
 
 Typical working moments include these:
 

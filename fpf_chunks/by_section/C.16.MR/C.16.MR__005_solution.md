@@ -6,12 +6,12 @@ section_id: "C.16.MR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.MR/C.16.MR__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.16.MR — Construct a Measurement Relation"
   - "C.16.MR:4 — Solution"
-line_start: 66327
-line_end: 66393
+line_start: 66487
+line_end: 66553
 dependencies:
   - "A.3.3"
   - "B.5.FM"
@@ -19,6 +19,8 @@ dependencies:
   - "B.5.RC"
   - "C.11.DUA"
   - "C.16"
+  - "C.26"
+  - "C.26.1"
   - "C.29.2"
 keywords:
 ---
@@ -76,7 +78,7 @@ When both conditions hold, apply the same threshold to the later count. When eve
 
 **Could we inspect just some items early?** If a single gain or loss across the threshold is possible, which item could change? Work out whether two earlier states that differ on that item alone could leave the same later evidence. If so, what [must we still check before the change](https://fpf.tools/C.16.RM:4.3)? What if the user chooses the threshold after the change? For an exact guarantee at all integer thresholds consider two different original counts. Use the larger count as the threshold. The verdicts differ. So the evidence must determine the original count. Conversely the count answers all those questions. What can we [leave for the later observer to resolve](https://fpf.tools/C.28.IE:4.5)?
 
-A repeating display poses a different problem. If one unit is added per event and the display repeats every `m` increments through distinct positions with no other changes, number the positions from `0` to `m − 1` in the order of advance. Subtract the initial position number from the final one. Add multiples of `m` to that difference and keep the sums in the admissible range of event counts. Every full period leaves the same display. With no other constraints, all remaining counts fit. To distinguish them, obtain a tighter bound or count the transitions from position `m − 1` to `0` (§5.3).
+A repeating display poses a different problem. If one unit is added per event and the display repeats every `m` increments through distinct positions with no other changes, number the positions from `0` to `m − 1` in the order of advance. Subtract the initial position number from the final one. Add multiples of `m` to that difference and keep the sums in the admissible range of event counts. Every full period leaves the same display. With no other constraints, all remaining counts fit. To distinguish them, obtain a tighter bound or count the transitions from position `m − 1` to `0`. At a wrap the displayed change is `1 − m` instead of `1`, so the signed difference falls short of the event count by `m` for each wrap. Add `m` per transition to the signed difference (final position minus initial position), even if the shortest possible run already crosses zero. To infer a different quantity from the count, derive the relation for the interval actually observed, including what lies between its boundaries and the counted events (§5.3).
 
 Carry uncertainty that can change the conclusion. C.16:5.4 gives its interpretation requirements; the mathematical propagation Method depends on the relation. Algebraic solvability alone does not determine whether a near-threshold decision is resolved.
 

@@ -6,12 +6,12 @@ section_id: "A.3.1.FT:5"
 section_title: "Archetypal Grounding - SSFD Situation Boundaries"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.FT/A.3.1.FT__007_archetypal-grounding-ssfd-situation-boundaries.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.1.FT — Qualify Method Fit and Transfer"
   - "A.3.1.FT:5 — Archetypal Grounding - SSFD Situation Boundaries"
-line_start: 12535
-line_end: 12599
+line_start: 12654
+line_end: 12718
 dependencies:
   - "A.3.1"
   - "A.3.1.QM"
@@ -54,7 +54,7 @@ Use §4.4 with the [trial in A.3.1.WT §5.4](https://fpf.tools/A.3.1.WT:5.4) for
 
 `W-Rep-1` and `W-Disc-1` are Work occurrences in `Calibration-Team-A` with the same reviewer, `CAP-R17-1` (`QR-R17-1`), edition 4 and manual table. Check the acceptance against the same-unit readings and tolerance. In `S-Disc-1` a change of unit label leaves the displayed numbers equal. The reviewer converts, finds a difference beyond tolerance and stops release. Both decisions meet the rule. Use the corrected `C37-UR-Flow-4` and `REP-UR-Flow-4` from [A.3.1.CC §5.2](https://fpf.tools/A.3.1.CC:5.2) when relying on the representation of normalization.
 
-Return `fit-within[Reviewer-17, S-Rep-1 and S-Disc-1 as observed, edition 4, manual conversion table]` for the two reviews under the recorded conditions. The qualification record reports detection of all four seeded unit cases with edition 4. The qualification remains current through D30 under its own criterion. To extend the result to every eligible report through D30, establish what those reports may contain, how the reviewer can recognise and handle each relevant case by the release decision, and whether the necessary support will be available then.
+Return `fit-within[Reviewer-17, S-Rep-1 and S-Disc-1 as observed, edition 4, manual conversion table]` for the two reviews under the recorded conditions. The qualification record reports detection of all four seeded unit cases with edition 4. The qualification remains current through D30 under its own criterion. To extend the result to every eligible report through D30, establish what those reports may contain, how the reviewer can recognise and handle each relevant case by the release decision, and whether the necessary support will be available then. For a promise to handle the whole workload, compare possible arrival times with how many reports the reviewer and any shared helpers can deal with before each deadline (A.2.2 §3).
 
 For example, a missing unit label may require information that arrives too late. If the method permits timely referral and the commission allows a report to be held, a justified hold can be the right outcome. A promise to clear every report by a deadline needs grounds for clearance as well. Where the trial and other grounds leave one of these conditions open, report that limit on the through-D30 claim. Transfer to another reviewer, product family or support route also depends on the conditions of that use. A claim of causal superiority or practical worth would require its own comparison.
 

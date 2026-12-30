@@ -6,12 +6,12 @@ section_id: "A.6.1:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.1/A.6.1__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.1 — U.Mechanism - Reusable Law-Governed Operation Declaration"
   - "A.6.1:1 — Problem frame"
-line_start: 20202
-line_end: 20229
+line_start: 20324
+line_end: 20351
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -64,7 +64,7 @@ The episteme and the declared operation family remain distinct: the episteme car
 
 **Primary working reader and concern.** When reusing or comparing an operation declaration, identify what the declaration itself fixes. The method that uses it, the entity that realizes it, the work that evaluates it and a publication that presents it each support different claims.
 
-The first useful move is to name the declared operation family, its `SubjectKind`, and its family-level `RangedValueKind`, then state its `OperationAlgebra`, `LawSet`, `AdmissibilityConditions`, and Applicability. Add a family-level `ResultKind` only when one distinct result kind is current.
+To find a common operation, trace what each caller can supply and what each needs to establish or do with the result. Vary the proposed response or effect, including refusal. Where a use would fail, work back to the condition it requires. Compare the proposal with the declaration if one exists (§§4.2, 4.6). Name the declared operation family, its `SubjectKind`, and its family-level `RangedValueKind`, then state its `OperationAlgebra`, `LawSet`, `AdmissibilityConditions`, and Applicability. Add a family-level `ResultKind` only when one distinct result kind is current.
 
 For each reused operation, point to the argument or result meaning that carries the `SubjectKind`, `RangedValueKind`, or `ResultKind` meaning, then declare every additional argument and result meaning and ValueKind. Also state the operation's `ApplicationPredicate`, `ApplicationExtentRule`, and `ApplicationIdentityRule`. `ApplicationExtentRule` maps the facts at one independently grounded application locus to the semantically relevant boundary or interval over which that operation's predicate obtains; it is not the signature-level `ExtentRule` that determines kind membership at a selected context slice.
 

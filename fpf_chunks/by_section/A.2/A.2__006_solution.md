@@ -6,12 +6,12 @@ section_id: "A.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2/A.2__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2 — System-Role Kinds and Assignments"
   - "A.2:4 — Solution"
-line_start: 5393
-line_end: 5533
+line_start: 5485
+line_end: 5625
 dependencies:
   - "A.1"
   - "A.15"
@@ -37,7 +37,7 @@ keywords:
 
 ### A.2:4 - Solution
 
-Use a local `U.Kind` when `U.System` candidates need one stable, assignable, work-facing membership distinction. Recover the kind through the candidate domain, operative condition, useful member/non-member boundary, and continuity rule. Keep practice or source provenance as a locator and comparison cue. Give a live technical name the `SystemRole` head, such as `ReviewerSystemRole` or `CoolingCirculatorSystemRole`. Do not introduce `U.SystemRole`; the concrete value is already a local `U.Kind` under C.3.
+Use a local `U.Kind` when `U.System` candidates need one stable, assignable, work-facing membership distinction. Start with a contribution the work calls for. Compare a system that is meant to qualify with one that lacks a feature the recipient might need. Trace how the missing feature would affect that contribution. You can vary that feature in a proposed case. Check the proposed distinction against the local definition or propose it as a criterion (§5.1). Recover the kind through the candidate domain, operative condition, useful member/non-member boundary, and continuity rule. Keep practice or source provenance as a locator and comparison cue. Give a live technical name the `SystemRole` head, such as `ReviewerSystemRole` or `CoolingCirculatorSystemRole`. Do not introduce `U.SystemRole`; the concrete value is already a local `U.Kind` under C.3.
 
 Then keep four moves separate:
 
@@ -113,7 +113,7 @@ A direct assignment species uses that local domain as the `ValueKind` of its dec
 
 A simple species can declare only the holder and assigned-kind participant meanings. A stronger appointment, authorization, or work arrangement can declare another participant meaning when its actual value changes occurrence identity. The specialized occurrence itself remains a `U.SystemRoleAssignment`; do not keep a second generic occurrence beside it merely for projection.
 
-An assignment occurrence begins when its predicate starts obtaining for the fixed participants, continues over the maximal uninterrupted predicate-true interval, and ends when a participant changes or the predicate ceases to obtain. A taxonomy episteme, reference scheme, `KindSignature`, assertion, or interval description can interpret or describe the claim without becoming another world-side participant.
+Use the rule for that appointment, commission or installation to establish when it took effect. Count one assignment for the full time it remains in force without a break for the same participants. The occurrence ends when a participant changes or the rule no longer applies that assignment to those participants. Reinstatement after a break begins another, even with the same participants (A.2.1 §4.3). A taxonomy episteme, reference scheme, `KindSignature`, assertion, or interval description can interpret or describe the claim without becoming another world-side participant.
 
 Assignment does not prove classification unless the kind's signature uses that independently obtaining relation as a feature. Classification does not create an assignment. Neither one proves capability, agency, responsibility, authority, commitment, permission, functioning, method enactment, or performed Work.
 
@@ -154,7 +154,7 @@ A system-role-vocabulary or taxonomy episteme may state local kind names, declar
 
 Use `A.2.7` to state one selected `SystemRoleKindRelationStructure` over exact local system-role kinds and admitted relations among them. A receiving use can cite an assertion about substitution, incompatibility, bundle, qualification, or another residual relation alongside separately stated assignments, state, capability, and Work. Systems and assignments are not participants of the kind-relation structure.
 
-Algebraic, graph, matrix, embedding, or neural representations are mathematical lenses over that selected structure when a project declares the lens use. They neither create the kinds nor make a relation obtain.
+Algebraic, graph, matrix, embedding, or neural representations are mathematical lenses over that selected structure when a project declares the lens use. They neither create the kinds nor make a relation obtain. Find out what an edge or a short distance represents. If it suggests that an assignment under one kind would count for admission where an assignment under the other kind is normally needed, test that direction under the applicable rule (A.2.7). For a proposed change of holder, check the candidate’s ability, the assignments and the permissions needed for the change.
 
 | System-role kind | Recognition case | Boundary |
 | --- | --- | --- |

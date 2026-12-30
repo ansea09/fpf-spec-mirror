@@ -6,12 +6,12 @@ section_id: "C.2.8:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.8/C.2.8__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2.8 — ExtractableStructuralInformation — Structure This Reader Can Recover"
   - "C.2.8:1 — Problem frame"
-line_start: 61519
-line_end: 61532
+line_start: 61653
+line_end: 61666
 dependencies:
   - "A.17"
   - "A.18"
@@ -38,7 +38,7 @@ keywords:
 
 Use this pattern when an explanation, pattern text, architecture account or another expressed description must make selected structure recoverable by a reader or observing system. You may be comparing two forms of the same account, deciding whether an added explanation exposes a missing dependency, or checking what an observer can extract with the available preparation and time.
 
-**First useful move.** Name the relation or distinction the reader needs, identify the available account and its expression, and state the preparation, source access and budget that can change recovery. Compare what the reader can correctly recover under those conditions. A useful result can be two sentences: “Both accounts expose the dependency on a durable write. Only the second account exposes why the reporting replica was chosen; this is an author estimate for readers familiar with replication, with the same source access and three-minute budget.”
+**First useful move.** If the relation is still unclear, try the reader’s job. Trace a step or conclusion back to what warrants it. Try changing the order of two events or the direction of a dependency. Which assurance, answer or choice would change? Name the relation or distinction the reader needs, identify the available account and its expression, and state the preparation, source access and budget that can change recovery. Compare what the reader can correctly recover under those conditions. A short account can identify what both expressions already give and what gain you predict for whom (§5.1).
 
 The primary subject is **extractable structural information**: how much selected structure this reader or observer can correctly extract from this episteme through this expression under the stated conditions. Here an *episteme* is the claim-bearing account; its *expression* is the arrangement of signs conveying those claims. A reusable *form* supplies rules that different expressions can follow. Two texts can follow the same form and arrange the same claims differently.
 

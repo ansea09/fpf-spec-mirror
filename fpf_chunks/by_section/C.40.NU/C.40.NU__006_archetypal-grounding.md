@@ -6,12 +6,12 @@ section_id: "C.40.NU:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NU/C.40.NU__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.40.NU — Search Neighboring Uses and Means"
   - "C.40.NU:5 — Archetypal Grounding"
-line_start: 105928
-line_end: 105963
+line_start: 106288
+line_end: 106323
 dependencies:
   - "C.17"
   - "C.18"
@@ -35,7 +35,7 @@ This constructed case stipulates an engineering-services unit's ninety-day inqui
 
 A first search finds three products with similar advertised functions. To look for a different use, trace an item in a long record to whoever might need it next. An acceptance engineer may need to find the test for a claim. The next shift may need to find an unresolved exception. Now vary the support. Could an index help the engineer? Could the outgoing shift change how it hands over unresolved work?
 
-The announcement establishes neither need. Ask the engineer which claims are hard to check and who may access the records. Ask shift staff which exceptions they miss and what support and attention they can count on.
+The announcement establishes neither need. Ask the engineer which claims are hard to check and who may access the records. After their first attempt, ask the incoming staff which exceptions they noticed before showing them a list. Compare their account and what their first actions reveal with exceptions still open at shift change. Look for those in a permitted source independent of the handoff, or ask who could supply one. Leave unobserved recognition open. Ask the staff what help and time they can count on. Their recollection alone can miss the very exceptions at issue.
 
 Before discussing products, the engineer and the shift lead each try the aims separately (§4.2). To recover evidence quickly the engineer proposes an index of claims. To keep review independent, the shift lead suggests letting reviewers follow the original records even if the index fails. Can the unit give reviewers that access without exposing other clients’ records? A restricted set of original reports might be enough if it includes every relevant test. Check its coverage before relying on the combination.
 

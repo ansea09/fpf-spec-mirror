@@ -6,12 +6,12 @@ section_id: "C.26.3.OR:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.3.OR/C.26.3.OR__012_sota-echoing.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.26.3.OR — Choose Observations and Responses within a Shared Reserve"
   - "C.26.3.OR:11 — SoTA-Echoing"
-line_start: 75703
-line_end: 75712
+line_start: 75857
+line_end: 75866
 dependencies:
   - "C.26.3"
   - "C.27.RTA"

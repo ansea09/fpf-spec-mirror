@@ -6,12 +6,12 @@ section_id: "A.2.6:18"
 section_title: "Extended FAQ (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.6/A.2.6__019_extended-faq-informative.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.6 — Unified Scope Mechanism (USM): Test Scope Membership and Combine Scopes"
   - "A.2.6:18 — Extended FAQ (informative)"
-line_start: 8546
-line_end: 8577
+line_start: 8644
+line_end: 8675
 dependencies:
   - "A.1.1"
   - "A.15.1"
@@ -58,7 +58,7 @@ First resolve whether the designations refer to the same values under the effect
 Use `KindAT` (C.3.5) for the intended treatment of one local kind, and `Detail (D)` for the chosen detail or resolution. Use B.5.MR when comparing the assertions of two models at different levels of abstraction. Use the set of applicable context slices for Claim scope or Work scope.
 
 **Q9. Can a capability’s Work scope be broader than a predecessor claim’s Claim scope on a dependency path?**
-Claim scope bounds where a claim holds. Work scope bounds the work conditions of a qualified ability claim. Express both requirements on the original slice before taking their intersection. If one stage supplies a later stage’s input, use §7.2 to carry the later requirement back to the relevant reachable outputs and examine completion when delivery is promised. The extension of one local scope alone leaves the other requirement open.
+Claim scope bounds where a claim holds. Work scope bounds the work conditions of a qualified ability claim. Express both scopes in terms of the same original slices before taking their intersection. If one stage supplies a later stage’s input, use §7.2 to check which reachable outputs the later stage can use and examine completion when delivery is promised. The extension of one local scope alone leaves the other stage’s applicability open.
 
 **Q10. When does an empty scope make sense?**
 No slice satisfies the declared predicate, so the receiving guard stops. This may occur during early drafting or after a refutation.

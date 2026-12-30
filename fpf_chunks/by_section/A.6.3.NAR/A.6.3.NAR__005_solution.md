@@ -6,12 +6,12 @@ section_id: "A.6.3.NAR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.NAR/A.6.3.NAR__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.3.NAR — Structure-to-Narrative Rendering"
   - "A.6.3.NAR:4 — Solution"
-line_start: 23645
-line_end: 23858
+line_start: 23777
+line_end: 23990
 dependencies:
   - "A.10"
   - "A.22.CGUS"
@@ -48,7 +48,7 @@ Build the account from the reader’s question. To assess or repair an existing 
 | What to decide | How to develop or check the account |
 | --- | --- |
 | Reader or listener and use | What should they understand, reconstruct, predict, discuss or do? |
-| Source material and selected structures | Locate the claims. Which relations must readers recover, and why? Give the time perspective or mediation when it affects order or reliance. |
+| Source material and selected structures | Which source relations will readers need, and why? Trace a conclusion to its grounds or a sequence to the order the source gives or requires. Try reversing two passages. For work, trace what each operation needs from the others and when. Reversing the telling may be possible even if reversing the work is not. Give the time perspective or mediation when it affects order or reliance. |
 | Ordering and connections | Will you follow events, causes, discovery, learning, tension, a traversal or another order (§4.3)? Which links come from the source? Which ones will you add to explain it? |
 | Telling | Write from the problem through the selected structure to the conclusion. Track the reasoning (C.39:4.3.5), signal changes where needed (§4.3.1) and apply F.19 to technical prose. |
 | Preservation and loss | Compare with the source. What can readers still recover? What did you foreground, rearrange, defer, omit or weaken? Which additions lack support? |
@@ -95,9 +95,9 @@ StructureToNarrativeRenderingCase:
   readerInterestOrUseHypothesis?:
   intendedReaderOrListenerUse:
   orderingRationaleOrTraversalRule:
-  preservedStructure:
-  foregroundedStructure:
-  coarsenedOrLostStructure:
+  preservedStructure: // which source relations the reader can recover, and how the account conveys them
+  foregroundedStructure: // which relations the ordering or emphasis makes conspicuous
+  coarsenedOrLostStructure: // which alternatives or distinctions the account groups or omits and what that prevents the reader from inferring
   unsupportedStrengtheningBlocked:
   epiplexityOrStructuralInformationRef?:
   recoverabilityClassOrSourceBasisReturnCondition:
@@ -132,8 +132,8 @@ NarrativeUnfoldingStructureBlock:
   narrativeOrderingStructureRef:
   readerActSequenceHypothesis?:
   receivingNarrativeEpistemeRef: Y
-  preservedStructure:
-  lostOrCoarsenedStructure:
+  preservedStructure: // which dependencies or options the reader can reconstruct from the telling and on what grounds
+  lostOrCoarsenedStructure: // which branches, constraints or other distinctions the reader must return to the source to check
   narrativeStructureUseReturnCondition: return to source episteme X, then through its designation relations to the selected source structure when an omitted branch or exact order matters; apply the relevant pattern for any stronger claim
   blockedOverread?: optional explanatory guard under F.19:4's plausible-reader test
 ```
@@ -208,7 +208,7 @@ If you are devising a method, [check what you carried over from an earlier step]
 
 When one operation needs a result from another, locate the dependency within each operation. When does the result become available to the recipient? If it arrives late, which parts of the work can still begin? Which have to wait, and at what point? Trace each use separately when several activities need the result. Could the result reach the recipient while the operation that produces it is still under way? Tell the reader what has to be available by which point. When work recurs, distinguish successive occurrences.
 
-Name the points you are comparing (C.29.PO:4.1–4.2). Distinguish the order of starts, the order of finishes and a requirement to finish one operation before another starts. A feasible overlap of operations of positive duration rules out both requirements to finish one before starting the other. To offer either successive arrangement, show that the work can finish in that arrangement too (§5.7).
+Name the points you are comparing (C.29.PO:4.1–4.2). Distinguish the order of starts, the order of finishes and a requirement to finish one operation before another starts. A permitted overlap of positive duration rules out both requirements to finish one operation before starting the other. A physically possible or observed overlap alone leaves the terms open. To offer either successive arrangement, show that the work can finish in that arrangement too (§5.7).
 
 Show how to finish under the arrangements you offer. One argument can cover many schedules. Bound simultaneous demand on each resource and show that each required result reaches its user in time and remains available and valid at every dependent step. Check that the same allocation satisfies all those bounds. To offer overlap, compare what the operations need together with what is available throughout the proposed overlap. Look for a resource either operation might occupy exclusively (B.1.5:4.2, A.22.CGUS:4.1.1).
 

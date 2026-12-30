@@ -6,12 +6,12 @@ section_id: "E.10.MOVE:5"
 section_title: "Archetypal Grounding - Worked Slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.MOVE/E.10.MOVE__006_archetypal-grounding-worked-slices.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.10.MOVE — Clarify Wording About Moves, Readiness and Trajectories"
   - "E.10.MOVE:5 — Archetypal Grounding - Worked Slices"
-line_start: 125398
-line_end: 125504
+line_start: 125827
+line_end: 125933
 dependencies:
   - "A.1.STM"
   - "A.10"
@@ -94,7 +94,7 @@ Source sentence: "The next FPF move is to check architecture."
 
 If this is a project-local recommendation, recover its applicability, expected result, worth and boundary under E.11.PUR, and identify the architecture pattern being recommended. Materialize PatternUseRecommendation@Context only when a named later use needs the recommendation addressable.
 
-With this sentence alone, the architecture, check question, and expected result remain unspecified. Return the blocker: "Specify which architecture is to be checked, which question the check must answer, and which result is required."
+With this sentence alone, the architecture, check question, and expected result remain unspecified. Look for a request to establish a fact, a decision the check should inform or a difficulty that prompted it. Trace the requested property or result to the parts and connections it depends on. Try varying one such connection. Distinguish the check that would help from the one actually requested. If the intended check is still unclear, ask: "Specify which architecture is to be checked, which question the check must answer, and which result is required."
 
 Once those are known, the recommendation may say "next useful pattern use" and name the operation on that architecture and its expected result.
 
@@ -140,7 +140,7 @@ Initial sentence: "The next mantra move is: name the thing."
 
 An initial repair classified the phrase as `boundedDemonstratedContinuation`. Inspection then shows that the enclosing text is A.6.P's local RPR mantra: a short rendering of the A.6.P Solution. It has no qualifying wider `ConstraintGovernedUnfoldingStructure@Context`, no post-qualification slice of an independently qualified CGUS, and no E.11.PUA practice-continuation description with the required proposed use, expected result, pattern, condition, and disposition.
 
-That evidence overturns the initial disposition. Remove the demonstrated-continuation claim, retain the local RPR mantra as Plain didactic wording, use the A.6.P Solution and its direct relation-recovery guidance, and write: "Apply the first clause of the local RPR mantra: name the thing; then recover the relation or comparison."
+The source offers a reminder. Withdraw the claim about a demonstrated continuation and use A.6.P for the full explanation. The local RPR mantra opens with “Name the referents. State the direct relation or comparison with its participants and use the pattern that defines it.”
 
 The `A.6.P` locator and Solution establish neither a `U.Method` nor a `U.MethodDescription`. Establish a separate `U.Method`, a qualifying `U.MethodDescription` episteme, and any Method-use relation only if A.3.1 and A.3.2 independently admit them and the receiving claim depends on those identities.
 
@@ -154,7 +154,7 @@ Read the sentence through `F.19` first. If it means only that the team expects t
 
 When an FPF inference relies on the trajectory claim, recover the exact architecture or system subject, the changing constraints and reference window, whether the sentence concerns actual changes to the architecture, editions of its description, a proposed evolution policy, or a modelled sequence, and the direct architecture, transformation, or model owner.
 
-For a C.29 curve or ordered rendering, name its correspondence to the architecture and the losses allowed by that use; establish transformation and evidence claims under their direct owners.
+For a C.29 curve or ordered rendering, show which arrangement and time each point represents, how the points are ordered and which differences between arrangements or times matter for the intended use. Check whether you can recover those differences from the points. Suppose the points count available links. Replace the only link to the reserve unit with a second link to the main unit, with all other links unchanged. The counts before and after agree. They leave open a temporary drop between readings. To judge whether the reserve was reachable, recover which units each link joined and was able to serve at the time, and check for a working path to the reserve. Establish transformation and evidence claims under their direct rules.
 
 Overlap example: `The development trajectory improved.` Start with `E.10.DEV` to recover the developed subject and the basis of *improved*. Open this branch only when a separately relied-on ordered path, model, plan, or representation remains. Stop when the recovered direct claim answers the question.
 

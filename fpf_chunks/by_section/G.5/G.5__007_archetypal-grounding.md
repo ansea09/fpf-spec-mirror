@@ -6,12 +6,12 @@ section_id: "G.5:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.5/G.5__007_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.5 — Method-Family Registry, Dispatch and Selected-Set Result Declaration"
   - "G.5:5 — Archetypal Grounding"
-line_start: 157176
-line_end: 157228
+line_start: 157644
+line_end: 157708
 dependencies:
   - "A.19.SelectorMechanism"
   - "C.11"
@@ -63,12 +63,7 @@ keywords:
 - A catalyst-search team is choosing among three method families for the same declared `TaskSignature` and `C.22.1` adaptation signature.
 - For each of the first two families the team tests a research setup using the member it would choose for each task. The setups start below the common threshold, with comparable prior exposure, the same check schedule and budget, and the same assistance available in testing and in the intended work. By the first scheduled check, the first setup passes and the second still falls short. The second passes at a later check. On the adjacent tasks the second setup performs better under the same test conditions.
 - The first two pass the gates. The third fails `MinimalEvidence`. The project values passing the first scheduled check and higher performance on adjacent tasks. Under Pareto dominance each eligible family gains on one criterion and loses on the other. This triage keeps both in an unordered `Shortlist`. Record the trade-off in the DRR and SCR. For attribution of transfer to training see C.22.1:8.
-- **Who made that selection?** For `CatalystFamilySelectionAction-17`, A.13 identifies `CatalystSelectorSystem-17 : U.System`. `CatalystSelectorBoundary-17` includes the deployed runtime, effective policy state and registry/evidence interfaces. The rows, `TaskMap`, result records, assignment and containing team are outside. The system applied the selector to the three families in `CatalystFamilySelectionClaimScope-17`, `CatalystSearchSelectionSituation-17`, 2026-07-30 from 10:00 to 10:08 UTC. Recover `CatalystTaskSignature-17`, row and map editions, evidence, comparison policy and adaptation signature.
-- A.2 membership in the local agential kind `CatalystMethodSelectorSystemRole` requires stable family selection regulated under `CatalystSelectionAdmissibilityNorm-17`. Apply current gates, retain eligible non-dominated alternatives and abstain or escalate when none qualify. `CatalystSelectorDecisionTrace-17` records the exclusion, retained pair and absence of a scalar winner. Boundary and runtime records establish how the selector responds as conditions change. Together they ground the system’s classification independently of the assignment or Work (A.10).
-- `CatalystSelectorAssignment` is a direct species of `U.SystemRoleAssignment` with a predicate relating holder, assigned kind and task signature. For the three values above, `CatalystSelectorAssignment-17` holds throughout the stated scope, situation and window within its maximal uninterrupted interval.
-- With that performer established, A.15.1 admits `CatalystSelectionWork-17 : U.Work` from the action history, enacted `CatalystFamilySelectionMethod`, time extent and containing relation to the independently identified `CatalystSearchTeamSystem`. Recover the candidate, criteria and A.19 `SelectionSlot` bindings of `CatalystSelectApplication-17` separately.
-- For F.6 attribution, the selection record directly links this Work to that assignment. The holder matches and the assignment covers the Work. Another assignment covering the same period for this holder would need its own link.
-- A persisted shortlist assertion is a separate C.2.1 episteme; its DRR or SCR references do not by themselves prove the exclusion facts, warrant the result, authorize downstream action, or make that episteme available to an audience.
+- **Who made that selection?** The same pair might have come from a different rule. Recover the task and adaptation signatures, candidate rows, gate findings, map, policy state and comparisons used in that run (§4.4a). Check which system actually excluded the third candidate and retained the other two. Use its boundary and decision trace to establish its ability to regulate selection under the rule (A.2). Establish the appointment covering that task and period (A.13 and A.2.1) and the work it performed (A.15.1) on their own grounds. Check the actual criteria and candidate bindings (S3, A.19). To credit this selection to that appointment, follow the task instruction to the run (F.6, G.4 §5). Overlapping appointments could cover the same time. The stored shortlist alone establishes none of this and grants no authority to act.
 
 **Which declaration completes the work (§4.4d)?**
 
@@ -97,6 +92,23 @@ The failed gates block selection. Report the blocking pins and the next downstre
 **When the task needs all the named editions together.**
 A training cohort needs `FPF@C`, `Domain@D`, and `Local@L` together. The editions are already identified under their own edition rules; they are not Method candidates or registry rows. An accepted cohort decision supplies the exact members and basis. `G.5-6 DeclareSetResult` emits one unordered `JointUseSet` with one keyed entry per edition, the named cohort-review use, inclusion conditions, and sufficient top-level basis pins. Direct dependencies and pairwise compatibility claims remain with E.4.PFR; publication and access remain with E.17/E.24.PUB and the applicable access-carrier pattern. The G.5 result declares membership but does not perform the choice, make those neighboring claims obtain, or create a contribution relation.
 
+```text
+SelectorOutcome(
+  selectorOutcomeKind = SetResultOutcome,
+  setResultFamily = JointUseSet,
+  namedUse = cohort_review,
+  memberEntries = [
+    { memberRef = FPF@C },
+    { memberRef = Domain@D },
+    { memberRef = Local@L }
+  ],
+  ordering = unordered,
+  inclusionConditions = [all_three_editions_required_for_cohort_review],
+  basisPins = [choice_result_12, edition_basis_7],
+  nextUse = cohort_review
+)
+```
+
 **When additional evidence conditions determine a Method’s eligibility.**
 
 Keep the exact admitted Methods, row editions, and grouping basis from §0.5. In a gated variant, the matching G.4 task map makes `AC_InputConditionGate-E1` from G.4 §5 applicable to `ThresholdTrendReviewMethod-E2`. Consume that clause's value and threshold rather than define either in G.5. For the two-condition case there, the returned `fail` excludes that row from the assurance-gated set. Replacing its joint probability with minimum would wrongly retain it. Suppose triage keeps all rows with positive eligibility findings and requires at least one. Retain any others that qualify. If none do, report the stop as in §4.4b.
@@ -105,7 +117,7 @@ At the same 0.85 threshold with only the two marginals, both outcomes are possib
 
 **Why the same correspondence can serve one use and fail another.**
 
-Use the `VehicleTransportOrder` row constructed in [G.7 §5](https://fpf.tools/G.7:5) from the two correspondences in [C.3.3 §9.1](https://fpf.tools/C.3.3:9.1) to select among independently admitted Methods for a transport review. The task's applicability comparison uses only the preserved transport/passenger order and explicitly ignores propulsion. When receiving admissibility, classification of the vehicles under the current receiving criterion, the bounded comparison conditions and matching reliance pass, that row can support Method eligibility under the task's other rules. Keep those premises with the result.
+Use the `VehicleTransportOrder` row constructed in [G.7 §5](https://fpf.tools/G.7:5) from the two correspondences in [C.3.3 §9.1](https://fpf.tools/C.3.3:9.1) to select among independently admitted Methods for a transport review. For this comparison every passenger car counts as a vehicle in the original catalogue. In the receiving catalogue every passenger transport unit counts as a transport unit. That inclusion is all the task needs from the correspondence. The comparison explicitly ignores propulsion. When receiving admissibility, classification of the vehicles under the current receiving criterion, the bounded comparison conditions and matching reliance pass, that row can support Method eligibility under the task's other rules. Keep those premises with the result.
 
-For a second task that requires battery-health evidence, the same row loses the necessary EV distinction and cannot support that criterion. Return the missing battery premise through the existing unknown/abstain or evidence-request branch. Raising a scalar summary or citing a waiver does not restore that distinction. G.7 reports the correspondence; the exact TaskSignature and receiving rules decide each selection use.
+For a battery-health review, the imported category can describe either a battery-electric car or one with only a combustion engine. Even identifying the electric car leaves its battery’s condition open. Look for a test of the battery installed in that car at the relevant time (C.3.3 §9.1). Return the missing battery premise through the existing unknown/abstain or evidence-request branch. Raising a scalar summary or citing a waiver does not restore that distinction. G.7 reports the correspondence; the exact TaskSignature and receiving rules decide each selection use.
 

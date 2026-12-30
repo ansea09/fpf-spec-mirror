@@ -6,12 +6,12 @@ section_id: "C.11:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11/C.11__012_sota-echoing.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.11 — Decision Theory (Decsn-CAL)"
   - "C.11:11 — SoTA-Echoing"
-line_start: 64462
-line_end: 64490
+line_start: 64622
+line_end: 64650
 dependencies:
   - "A.10"
   - "A.13"
@@ -70,7 +70,7 @@ Practical reading of this alignment:
 - For ordinary predictions start with the classical evidential comparison. Apply §4.2.4 under the shared `BeliefState` and `OutcomeModel`. Where no result follows, return the supported comparison and what is missing.
 - Failure of a simple Bayesian or passive-read-like model is not yet evidence that QL is necessary. Try richer classical, causal, performative, instrument, active-sensing, or representation-abstraction rivals before keeping the QL branch as load-bearing.
 
-- If intervention structure changes the survivor relation, state that explicitly and switch to causal comparison rather than treating it as a correlational comparison.
+- Would choosing the option change the outcome? What would seeing someone choose it tell you about the outcome? Both effects can matter. To compare the effects of acting, trace what each option could change under the same starting conditions (§4.3.2). Say which options still qualify and why.
 - If predictor-coupling or structurally linked choice procedures remain load-bearing, keep the subjunctive layer visible and say what linked structure could still reverse the current result.
 - If another measurement, comparison pass, or search pass is being considered, treat its value and cost as part of the current decision doctrine rather than assigning them only to later planning.
 - If the chooser is embodied, online, and socially coupled, or if context and order effects change the comparison state, keep those repaired limitations visible by naming the observation, social-expectation clarification, order stabilization, response-replicability check, or measurement-class clarification that could still change the current `ChoiceResult`.

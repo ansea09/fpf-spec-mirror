@@ -6,12 +6,12 @@ section_id: "C.22.2:10"
 section_title: "Structure Cue That Improves Formulation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.2/C.22.2__011_structure-cue-that-improves-formulation.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.22.2 — ProblemCard"
   - "C.22.2:10 — Structure Cue That Improves Formulation"
-line_start: 72313
-line_end: 72334
+line_start: 72465
+line_end: 72486
 dependencies:
   - "A.10"
   - "A.15"
@@ -66,7 +66,7 @@ The problem card may ask whether a first-principles or mathematical structure he
 
 The practitioner-facing use is:
 
-> If the structure is unclear, follow a proposed or attempted operation from what it needs to what it can produce. Which connections does it require, or what prevents it from working? Use that cue to propose a structure (C.29 §§4.2b, 4.1). Derive its consequence and say how that changes the formulation. When the inference relies on a representation or transfer, explain the correspondence, assumptions and omitted distinctions that bound its use.
+> If the structure is unclear and you have only a record, trace how it was made and what anyone could do with it. Try to find two histories that would leave the same record but call for different action. Trace the difference to evidence that could still be obtained (§20.1a). For a proposed or attempted operation, follow it from what it needs to what it can produce. Which connections does it require, or what prevents it from working? Use that cue to propose a structure (C.29 §§4.2b, 4.1). Derive its consequence and say how that changes the formulation. When the inference relies on a representation or transfer, explain the correspondence, assumptions and omitted distinctions that bound its use.
 
 Distribution by principles:
 

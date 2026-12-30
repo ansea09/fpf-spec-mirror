@@ -6,12 +6,12 @@ section_id: "C.29.BB:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.BB/C.29.BB__012_sota-echoing.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.29.BB — Construct a Balance across a Boundary"
   - "C.29.BB:11 — SoTA-Echoing"
-line_start: 81246
-line_end: 81259
+line_start: 81424
+line_end: 81437
 dependencies:
   - "A.3.3.TR"
   - "C.11.DUA"
@@ -23,7 +23,7 @@ keywords:
 
 ### C.29.BB:11 - SoTA-Echoing
 
-[OpenStax, University Physics Volume 1, §14.5](https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics) derives fluid continuity from mass flow and uses constant density to pass to volume flow. We **adopt** that condition in §4.1 and **adapt** the equal-flow calculation by retaining any change in storage (§5.1).
+[OpenStax, University Physics Volume 1, §14.5](https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics) derives fluid continuity from mass flow and uses constant density to pass to volume flow. In §5.1 one constant density makes volume proportional to mass throughout. Retain any change in storage when comparing the two flows (§§4.1–4.3).
 
 [Sonin, On Choosing and Using Control Volumes (2001), Methods 1–6](https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/1657c64b3737c8d35e5905ea21702c6b_MIT2_25F13_On_Choo_and_Usi.pdf) compares fixed and moving boundaries for the same piston-driven flow. The constructions obtain the same exit speed while changing accumulation and crossing terms. A boundary through the piston makes one formulation require a density-discontinuity treatment. We **adopt** the relative normal speed for advection in §4.3. For the mass of one species, [MIT, Transport Processes in the Environment, §2, equation 4](https://ocw.mit.edu/courses/1-061-transport-processes-in-the-environment-fall-2008/5536a0bf7f3bd0b21fde2169b93a4b5a_lec_02.pdf#page=4) separates advection and diffusion. On moving the control surface, adjust the velocity in the first term. The second still measures transport relative to the fluid. When the available data are transfers over an interval, the finite sum also works for counts and computational updates.
 

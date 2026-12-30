@@ -6,12 +6,12 @@ section_id: "G.1:5"
 section_title: "Archetypal Grounding — Tell–Show–Show (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.1/G.1__006_archetypal-grounding-tell-show-show-informative.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.1 — Author a Reusable CG-Frame Generator and Selector Kit"
   - "G.1:5 — Archetypal Grounding — Tell–Show–Show (informative)"
-line_start: 155018
-line_end: 155040
+line_start: 155506
+line_end: 155522
 dependencies:
   - "A.10"
   - "A.15.2"
@@ -54,24 +54,18 @@ keywords:
 
 ### G.1:5 - Archetypal Grounding — Tell–Show–Show (informative)
 
-Start with the work the kit must support on its next use. Which conditions will the new user supply, and which selection rules can the kit carry across commissions? The six cards describe a reusable design. Reconstruct a particular decision from its actual inputs, candidates and selection. The manifest identifies the cards of the kit edition.
+Start with the work the kit must support on its next use. Try the same procedure on a different job. Check which rules still apply and which depend on local terms. Look for a change in the work that affects eligibility under an unchanged rule. That can reveal a fact the new user will have to supply. The six cards describe a reusable design. Reconstruct a particular decision from its actual inputs, candidates and selection. The manifest identifies the cards of the kit edition.
 
-**Which procedures can be used to digitize these originals?** A consortium wants a kit for deciding which imaging procedures a collection may use. In the first job the sheets are robust, and both a feeder and contactless photography satisfy all the job’s requirements, including page count and deadline. A second job differs only in the fragility of the originals. Under the applicable handling rule the feeder is forbidden on fragile sheets, while contactless photography remains admissible. The first job admits both procedures and the second only the contactless one. The author can now see which input the kit must obtain from the custodian and how it affects selection.
+**Which procedures can be used to digitize these originals?** A consortium wants a kit for deciding which imaging procedures a collection may use. In the first job the sheets are robust, and both a feeder and contactless photography can capture every page by the deadline under the collection’s handling rules and other agreed terms. A second job differs only in the fragility of the originals. Under the applicable handling rule the feeder is forbidden on fragile sheets, while contactless photography remains admissible. The first job admits both procedures and the second only the contactless one. To list all eligible procedures the kit needs to distinguish these jobs. The custodian’s assessment can supply that distinction.
 
 * **M1:** state the decision, the physical collection under consideration, the deadline and the local information the selection requires, including the relevant handling condition. Pin the comparison specifications and reference plane.
 * **M2:** maintain the qualified handling rule and the sources that support each procedure’s claimed capabilities. Record the edition and applicability of each source in the SoTA set under `G.2`.
-* **M3:** retain the procedures in the candidate pool with their provenance. When only the feeder is proposed for fragile sheets, look for what it contributes and another way to deliver it (C.40.NU). Here photography can acquire the images without feeding the sheets. Test it against the whole job. Record generator policy for generated candidates and inclusion grounds for imported ones. If QD is used, follow `G.1:Ext.NQD` for descriptor and distance editions.
-* **M4:** combine the job’s handling condition with the acceptance predicates from `G.4` and the selection specified in `G.5`. A fragile collection excludes feeding under this rule. Photography works for either condition. Suppose these are the only two procedures in scope. To list all eligible procedures, find out whether feeding is allowed. For a request for just one workable procedure, the handling rule and the other findings already justify photography. The outcome for this job belongs with its decision.
+* **M3:** retain the procedures in the candidate pool with their provenance. When only the feeder is proposed for fragile sheets, look for what it contributes and another way to deliver it (C.40.NU). Follow one sheet through the feeder. Moving it past a sensor lets the sensor capture its surface. Try holding the sheet still and exposing its surface to the camera instead. This gives a candidate that avoids the feeding operation. Test it against the whole job. Record generator policy for generated candidates and inclusion grounds for imported ones. If QD is used, follow `G.1:Ext.NQD` for descriptor and distance editions.
+* **M4:** where the answer depends on fragility, use the custodian’s assessment of these sheets or equivalent accepted evidence to check which procedures the handling rule permits. Apply that condition along with the other acceptance clauses from `G.4` and use the selection specified in `G.5`. A fragile collection excludes feeding under this rule. Photography works for either condition. Suppose these are the only two procedures in scope. To list all eligible procedures, find out whether feeding is allowed. For a request for just one workable procedure, the handling rule and the other findings already justify photography. The outcome for this job belongs with its decision.
 * **M5:** index the reusable CHR/CAL/LOG and UTS contributions and the tests that depend on them.
-* **M6:** identify which selections to revisit if the handling rule changes or a procedure gains a qualified new capability. Identify the causes under `G.Core` §4.3 and connect them to the reassessment in `G.11`.
+* **M6:** if a procedure gains a qualified new capability, find jobs on which it had been ruled out for lacking that capability. Check also which earlier comparisons relied on its former performance. If the handling rule changes, trace it to uses that relied on it, including jobs no one could start under the old rule. Identify the causes under `G.Core` §4.3 and connect them to the reassessment in `G.11`.
 
 **Which protocols meet this ward’s evidence rule?**
 
-Which candidate protocols may the clinical team shortlist for review under the stated evidence rule? Suppose two candidates meet the other eligibility requirements. The rule requires validation with the kind of measurement available on this ward. Only A has documented validation of that kind. B has evidence for another measure only. Shortlist A. Keep B in the candidate pool, pending further validation or a transfer accepted under the rule.
-
-* **M1:** scope the frame to deciding which candidate protocols qualify for review. Specify the applicable ward, measurement and validation requirement.
-* **M2:** harvest SoTA models and safety constraints as a reconstructible set (governed by `G.2`).
-* **M3:** keep both proposals with the source, applicable edition and evidence for each. For any generated proposal include its emitter and policy under §4.2.3.
-* **M4:** return the shortlisted protocols as a set, which may have one member. Choosing one from a shortlist of several requires an explicit decision policy.
-* **M5/M6:** publish and wire refresh (decay events, policy changes, and evidence updates retrigger along the P2W path).
+Suppose two protocols in the pool meet the other eligibility requirements. Only A has documented validation for the measure available on this ward. Under a rule requiring that evidence for review, shortlist A and retain B in the pool with its own validation record for a different measure. New validation or a transfer accepted under the rule can reopen eligibility without generating a new protocol. Track that trigger in M6. Match the new evidence to the proposal and edition in M3 (§4.2.3), retain its source and any generator and policy used, and revisit the affected shortlist in M4. If both qualify, choosing one requires a further decision rule.
 

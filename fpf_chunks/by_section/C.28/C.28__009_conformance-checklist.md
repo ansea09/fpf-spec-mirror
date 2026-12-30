@@ -6,12 +6,12 @@ section_id: "C.28:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28/C.28__009_conformance-checklist.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.28 — CausalUse-CAL: Causal-Use Questions, Identification, and Realizability"
   - "C.28:7 — Conformance Checklist"
-line_start: 77441
-line_end: 77461
+line_start: 77595
+line_end: 77615
 dependencies:
   - "A.10"
   - "A.15"
@@ -55,7 +55,7 @@ keywords:
 1. The outcome, intervention or offered claim and the causal question it raises remain identifiable through to the supported answer and its limits.
 2. Every reference required by the current use resolves to the exact question, target or result defined at :4.0; a sentence-level triage can finish without such references.
 3. Data regime, identification, estimate, sampling realizability, performed sampling evidence, simulation, and transport remain distinct and may be combined.
-4. A downstream decision uses the causal-support result within its stated limits and checks its remaining conditions under the receiving pattern, as required by :4.9.
+4. Those using a causal-support result for a decision stay within its stated limits. They use the receiving pattern to check what else the decision needs and who may act (:4.9).
 5. For identification (§4.4), give the identifying expression or derivation, the bound on possible values or the obstruction to identification, as applicable. For a narrower supported use (§4.9), state what the evidence supports and what remains open.
 6. A causal estimate cites an identification or explicit design-based result. Method-family details appear only when that Method is selected.
 7. Resolve each relevant threat from available grounds or restrict the affected conclusion (§4.3).

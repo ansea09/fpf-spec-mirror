@@ -6,12 +6,12 @@ section_id: "A.6.RO:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RO/A.6.RO__012_sota-echoing.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.RO — Choose Which Reporting Options to Offer Together"
   - "A.6.RO:11 — SoTA-Echoing"
-line_start: 19125
-line_end: 19132
+line_start: 19247
+line_end: 19254
 dependencies:
   - "A.4"
   - "A.6"

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.4.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.4 — FPF Ecosystem Architecture: Framework Families, Products and DPF Suites"
-line_start: 115661
-line_end: 116067
+line_start: 116045
+line_end: 116451
 dependencies:
   - "C.20"
   - "C.33"
@@ -90,7 +90,7 @@ A principle framework edition renders a selected architecture in pattern-languag
 
 Start with the smallest route that answers the current question:
 
-1. Name the ecosystem question and who needs the answer.
+1. Name the ecosystem question and who needs the answer. For a difficulty, follow the attempt to the first step the reader could not take. Before a first attempt, work back from what the reader needs to establish or do. Try the step with what that reader will have. Use E.11.FIND to seek missing guidance. If it works, check how the reader could find and open the passage. Otherwise look for a missing explanation or a missing way to do the work (§4.3).
 2. Classify the likely case: a framework-family boundary, an adjacent result or service, a publication carrier, access-facing presentation carrier, or access route, a DPF-suite question, or another relation that an existing pattern addresses.
 
 3. Point to the pattern that addresses the case and state the next useful move, or stop with the missing distinction.
@@ -190,7 +190,7 @@ DRRs, build manifests, quality runs, digests, logs, and campaign state remain de
 
 Use these tests in order:
 
-1. Name the intended managed boundary and ordinary use.
+1. Name the ordinary use and sketch what you might manage together. If all you have is the material, look for instructions to cite, obtain or update part of it while the framework edition stays fixed (§6).
 2. Identify every subject the decision makes a claim about, its kind and the identity or current-state relation the decision uses for that subject.
 3. Group only publication units that share the framework edition, readers, access and change rule.
 4. Test a proposed adjacent subject for a need to identify, cite or change it independently of its containing edition.
@@ -300,7 +300,7 @@ For a durable ecosystem-architecture answer, use the following operations as the
 10. Settle names using `F.18`.
 11. Ground source-use claims in the relevant source content. Apply `E.8:11` to a SoTA comparison. Reuse a sufficient direct source answer; use `G.2` when a broad `CG-Frame` source pack and its downstream handoffs are needed.
 12. State currentness, refresh, and edition-change claims using `G.11`, the exact edition values, and their source/currentness assertions.
-13. Before using a carrier or transformed or generated view as evidence, state the exact source-return or preservation assertion under the predicate defined in `C.33`, `C.34`, or `C.35`.
+13. Before using a carrier or transformed or generated view as evidence, state the exact source-return or preservation assertion under the predicate defined in `C.33`, `C.34`, or `C.35`. To check a dependency, trace an input or a reason for a step to the passage that supplies it. Did the account use it? Try leaving it out. Can readers still perform and justify the step, perhaps using another source? For an apparent omission in a generated graph, check both the argument and what the graph builder included.
 14. Evaluate whole-FPF adequacy through `E.2.DA`, DPF or local-framework package adequacy through `E.4.DPF.DA`, individual pattern quality through `E.21`, improve through `E.23`, and use `E.19` for a selected admission, refresh, or return-for-repair question.
 
 When placing a foundational contribution, identify what would settle a disagreement about it. Give a Core rule the premises its users need. If several Core definitions depend on one commitment and their separate passages cannot reliably keep it consistent, state it once in Core and refer to it from those definitions. Put a method of deriving those premises or testing their physical interpretation with the discipline that can correct it. A separate edition earns its place when independent consumers must adopt the same commitments and check compatibility as they change. A reading order can be supplied in the Reference. Use B.5.MR when the claim concerns refinement or abstraction between models.
@@ -316,7 +316,7 @@ Use this routing table when a proposed change is ambiguous. Its rows are common 
 | A distinction or rule is intended to constrain ordinary FPF use across many domains and downstream frameworks depend on it. | An accepted FPF Core amendment decision under `E.9`, followed by the subject patterns whose assertions change. | Core admission requires the transdomain constraint and accepted amendment decision; local and domain guidance stays in its framework edition. |
 | A reusable principle supports FPF-grounded work but is outside the scope of general Core rules. | Give the foundational principle pattern set or other named framework edition its own identity. State its dependency directly. Add a record under `E.4.PFR` only when a named maintenance task needs one. | The framework edition and dependency boundary stay visible outside the Core table of contents. |
 | A source tradition or professional domain needs FPF-shaped patterns. | Develop the domain explanation under `E.4.DPF`. Compare sources with F.1 and F.0.2. Use `G.2` for a broad, refreshable review feeding G.3–G.5, `E.4.PFAD` when a choice of maintained framework is at issue, and `E.4.PFR` for a named maintenance use. | A practitioner can address a recurring domain problem using the operations, grounds and conditions recovered from the source practice. |
-| One bounded local practice setting—for example a project, organization, workflow, tool, practitioner position, or audience—needs guidance. | Local practice framework through `E.4.DPF`; keep local source, publication, quality, and refresh records, and state separately any direct relation used for maintenance, responsibility, authority, assignment, or contact. For a consequential owner label identify the actual relation. Seek missing facts. Use `missing-governor` when the required rule is missing. | The named local setting bounds the guidance; a general FPF rule requires its own Core-amendment grounds. |
+| One bounded local practice setting—for example a project, organization, workflow, tool, practitioner position, or audience—needs guidance. | Try the available guidance on the local job. Look for a step where local equipment, permissions or working conditions change what the reader can do. If one local instruction suffices, supply it. For a proposed local framework test the scale under `E.4.DPF:4.0`. For that framework keep local source, publication, quality, and refresh records, and state separately any direct relation used for maintenance, responsibility, authority, assignment, or contact. For a consequential owner label identify the actual relation. Seek missing facts. Use `missing-governor` when the required rule is missing. | The named local setting bounds the guidance; a general FPF rule requires its own Core-amendment grounds. |
 | Material needed for ordinary framework use shares the framework edition, readers, access, and change rule. | Keep it as a named support publication unit of that framework edition and expose it through the edition's carrier route. | Another managed product needs an independent use or change rule. |
 | A registry, guide, evidence package, service, programme, or other result needs its own identity, edition or current state for independent citation, change or use. | Name its direct subject and the relevant relation, keep it as a separate product, and point to the edition or current state being used; any embedded snapshot returns to that source. State maintenance only when it separately obtains. | Keep direct subjects separate under shared use, co-location, or one outer carrier; an unresolved kind remains a proposed product and an open question. |
 | One carrier exposes several managed products. | Keep the outer carrier neutral and retain each subject's form, identity, access, change rule, and any separately established maintenance relation. Use `E.11.PFP` only for FPF, DPF, or LPF constituents. | The neutral carrier exposes those subjects; framework-family fields apply only to framework constituents. |
@@ -327,7 +327,7 @@ Use this routing table when a proposed change is ambiguous. Its rows are common 
 | A source, search result, transformed view, or generated carrier supplies candidate material. | `G.2`, `C.33`, `C.34`, or `C.35` before architecture use. | Use the admitted source or preservation claim as authority for the declared contribution. |
 | Whole-FPF adequacy, DPF package adequacy, individual pattern quality, repeated improvement, admission gating, or currentness is the live problem. | `E.2.DA`, `E.4.DPF.DA`, `E.21`, `E.23`, `E.19`, and `G.11` according to the claim. | Use the evaluation or refresh route for the live question; package and whole-FPF conclusions remain distinct from aggregated pattern scores. |
 
-This pattern should leave the reader able to state the architecture directly. Name the family member and selected pattern-language architecture, then state its dependency editions, publication or access carriers, preserved structures, and each neighboring claim under its exact predicate with the subject pattern as locator.
+This pattern should leave the reader able to state the architecture directly. Name the family member and selected pattern-language architecture, then state which editions it relies on and how the reader can obtain it. If the publication promises to support a use of the source, trace the original inference or action to the connections it needs. Show how the reader can recover and check them in the publication. Identify which parts, dependencies or alternatives remain available and which the reader has to recover elsewhere. Cover the other uses included in the claim, by the same argument where it applies. Identify the carriers used for publication or access and give each neighbouring claim under its exact predicate with the subject pattern as locator.
 
 ### E.4:5 - Archetypal Grounding
 
@@ -356,7 +356,7 @@ Mini-example:
 
 **Local practice.** A Codex-process local practice framework may depend on FPF Core and selected architecture-domain patterns. Its handoff patterns, prelanding patterns, and process runbooks are local framework material. A Core-amendment decision under `E.9` remains the route for changing FPF Core.
 
-**Generated relation graph.** A graph over pattern names can help inspect missing relation assertions. After `C.35` admits the generated result for its intended architecture use, state each supported relation directly. Open a reusable `E.4.PFR` row only when a named maintenance consumer requires it.
+**Generated relation graph.** Suppose the graph omits the dependency on A.3.1:4.3. Check where the grower’s guide distinguishes the comparison procedure from the work done at 08:00 and what the graph builder included. Another source could justify the distinction even though the guide used A.3.1. After `C.35` admits the generated result for its intended architecture use, state each supported relation directly. Open a reusable `E.4.PFR` row only when a named maintenance consumer requires it.
 
 **Shared carrier.** In the cucumber DPF, the Readme, table of contents, pattern collection, and coverage account share one framework edition, reader use, access route, and change rule, so they remain publication units of one product. A greenhouse-calibration source registry has its own edition rule and is reused by another crop DPF, so its current registry edition is a separate episteme. One web carrier may expose both while preserving their identities and direct relations.
 

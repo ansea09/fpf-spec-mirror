@@ -6,12 +6,12 @@ section_id: "D.5:3"
 section_title: "Bias and Fairness Recognition"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.5/D.5__006_bias-and-fairness-recognition.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "D.5 — Bias Audit and Ethical Assurance"
   - "D.5:3 — Bias and Fairness Recognition"
-line_start: 114318
-line_end: 114366
+line_start: 114696
+line_end: 114744
 dependencies:
   - "A.10"
   - "B.3"
@@ -32,11 +32,11 @@ keywords:
 
 | Claim | What to establish for this use | Neighboring owner |
 | --- | --- | --- |
-| "This metric shows the system is fair." | Distinguish metric disparity, proxy choice, subgroup impact, and intended use. | `C.16` for metric construction |
-| "This intervention makes outcomes fair." | Declare the causal fairness use, C.28 support components and causal-use support result. | `C.28` |
+| "This metric shows the system is fair." | Compare the outcomes the claim concerns with what the indicator actually counts. Identify any proxy and why it was chosen. Establish the difference the metric actually shows for this use. Check who could lose in a subgroup despite a good overall comparison (§2.1). | `C.16` for metric construction |
+| "This intervention makes outcomes fair." | Compare what would happen under this intervention and its alternative for the population at issue. Specify the fairness criterion. Use §4 and C.28 to identify the causal claim, its supporting evidence and assumptions. Report which conclusion, if any, they warrant for this use and the limits of that support. | `C.28` |
 | "The model is unbiased." | From the decision that uses the model, trace who encounters its consequences in access, treatment or the outcome at issue, and who can be screened out before a record exists. Select the comparisons that bear on the claimed protection and establish whose outcomes their records actually cover. Records of applications can suffice for a claim about those applications. | `C.16`, `D.5`, and `A.10` when a source-to-use account is needed |
 | "The release is ethically assured." | Separate audit findings, mitigations, accepted residuals, and the assurance or evidence relation. | `B.3`, `D.5` |
-| "The policy is acceptable because it helps the whole." | Who bears the costs, and which ethical claims might conflict? | `D.2`, `D.3`, `D.4` |
+| "The policy is acceptable because it helps the whole." | Trace who would need to do, pay for or forgo what to produce that gain. Look for a competing claim even if those bearing the loss have not objected. | `D.2`, `D.3`, `D.4` |
 
 #### D.5:3.1 - Optional Audit Records And Depth
 
@@ -75,5 +75,5 @@ When exposure, repetition, automation, publication or a change of population aff
 | MET | Measurement and comparison. | What does the metric count, hide, compare, or turn into a pass or fail claim? |
 | LNG | Language, naming, category, definition, group label, or claim wording. | Which words change what can be asserted, counted, blamed, or done? |
 
-The codes are only concern locators. They do not replace the governed object, affected parties, intended use, evidence, mitigation, or accepted residual.
+One incident can suggest several inquiries. For a change of wording (LNG), trace a case through each definition. If someone disappears from a count, check whose treatment the comparison still covers (REP, MET). If the count stays the same, try using each name to decide who is entitled to the service. A name suggesting that an application was refused can hide the fact that the person could never submit it. Check what the reader is shown (VIS) and what the rule actually does (ALG). The codes help locate a concern. Identify the audited object, affected parties, intended use, evidence and any mitigation or accepted risk separately.
 

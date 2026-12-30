@@ -6,12 +6,12 @@ section_id: "C.20:4"
 section_title: "Solution - recover the whole from direct construction"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.20/C.20__006_solution-recover-the-whole-from-direct-construction.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.20 — Composition of U.Discipline (Discipline-CAL)"
   - "C.20:4 — Solution - recover the whole from direct construction"
-line_start: 70245
-line_end: 70423
+line_start: 70399
+line_end: 70577
 dependencies:
   - "A.1"
   - "A.14"
@@ -48,7 +48,7 @@ Recover six constructive components for the same candidate:
 3. **Constructive part relations and assembly.** Recover each obtaining `disciplinePartOf(part, candidate)` occurrence and every other exact whole-forming claim needed by the assembly. A list, co-use, adjacency, or common publisher supplies none of them.
 4. **Identity and reidentification rule.** State which constituent, relation, boundary, or coupling changes preserve this candidate and which identify another whole or end the current one.
 5. **Composition-grounded whole characteristic.** State at least one exact A.17-governed Characteristic whose value or state is produced or sustained by the practice-and-knowledge composition and is not attributable to one constituent alone. Use A.18 for Scale legality. Apply C.16 when the work calls for designing a measurement or interpreting a measured value.
-6. **Larger-assembly compatibility.** State the candidate boundary, exposed practice-and-knowledge interfaces, relevant whole characteristics, and identity-preservation conditions that make it admissible as a possible constituent under at least one governed larger field assembly. This establishes possibility, not an actual larger-discipline part relation.
+6. **Larger-assembly compatibility.** State the candidate boundary, exposed practice-and-knowledge interfaces, relevant whole characteristics, and identity-preservation conditions that make it admissible as a possible constituent under at least one governed larger field assembly. Follow one such assembly through the connections that would have to work together (§4.2). Can the other constituents supply their contributions under the same conditions while the candidate retains its identity? Exhibit a possible fit or show that the conditions you have established suffice under the assembly rule (§5.1). Actual inclusion needs its own grounds.
 
 The candidate is recognized as `U.Discipline` only when all six components and the C.20-specific practice-and-knowledge condition hold. Check the conditions together on each account consistent with the evidence (A.1 §§4.2–4.2.1). Resolve conflicting premises first. If no remaining account meets them all, the answer is negative. For condition 6, each account may admit a different larger assembly. A materialized classification assertion is a separate C.2.1 episteme about the candidate. Evidence can support that assertion and receiving work can rely on it, but neither creates the discipline.
 
@@ -160,7 +160,7 @@ Any entity in this table can become an actual part only when it is independently
 
 #### C.20:4.7 - Optional bounded-model-use structure
 
-Discipline work can use an independently selected `BoundedModelUseStructure` when the selected organization of exact relations changes how a named model is interpreted or used in that work. State the exact model, direct relation occurrences, selection basis, receiving work or claim, and the organization that matters. A.22 is the pattern for the structure and A.15.1 is the pattern for the dated work.
+Discipline work can use an independently selected `BoundedModelUseStructure` when the selected organization of exact relations changes how a named model is interpreted or used in that work. Trace how the practitioner uses the model to answer a question. Trace the relations used in the answer back to what establishes them. If they concern reports, check what the reporting procedure lets you infer about their subjects, allowing for any uncertainty that could change the answer (§5.1). State the exact model, direct relation occurrences, selection basis, receiving work or claim, and the organization that matters. A.22 is the pattern for the structure and A.15.1 is the pattern for the dated work.
 
 Selection establishes neither discipline parthood nor discipline identity; use the C.20 construction test for those claims.
 
@@ -174,9 +174,9 @@ Applied, multidisciplinary, transdisciplinary, tradition, lineage, and school la
 - A tradition, lineage, school, variant, edition, or provenance claim identifies its exact subject and the exact historical-continuation, source-use, method, similarity, edition, derivation, or provenance relation under that relation's subject pattern. Tradition or lineage can organize variants or editions within or across disciplines as an ordinary auxiliary value or a C.3 project-local kind; none is a discipline part, subkind, or public U-kind by label. A public kind requires its own direct governor, identity and use rule, and E.24.UK admission.
 - An applied classification states what application-facing criterion is satisfied. Method use, one project, one organization, or one selected structure does not establish it by itself.
 
-**Has a synthesis changed the field?** Start with a judgement that practitioners of one school can now make using a contribution from another. Could they reach and revise it with any service supplying the same result on the agreed terms? If so, the field can use that result while leaving its production outside. If a change in how the result was obtained could reverse the judgement, recover the missing condition. Try making it explicit in the terms of supply. This can settle the use without incorporating the other practice.
+**Has a synthesis changed the field?** Take an inquiry the combined practice makes possible. What part of the question could practitioners pose, pursue or answer before the combination? Trace a judgement or a newly possible step back to what another school supplied. Even if the answer stands, compare how practitioners could reach or challenge it. Could they do the same work with any service supplying the same result on the agreed terms? If so, the field can use that result while leaving its production outside. Hold the reported result fixed and vary how it was obtained. If the judgement could reverse, trace it to the step that relied on the original procedure. Try specifying in the terms of supply what the provider would have to do or show for that step to hold. This can settle the use without incorporating the other practice.
 
-Now follow a finding back. What question can practitioners pose for the first time? Who can investigate it, change the shared explanation and revise what counts as a warranted answer in each practice? Use [C.39.SMS §§4.3–4.6](https://fpf.tools/C.39.SMS:4.3) to derive the connected revisions. If the field must now sustain that investigation and its return to practice, compare the required contributions with the replacements the present field admits (§§4.2–4.4). The change can add a method within the field, reorganize its practice around a different question, or warrant examining another candidate under §4.1. A proposed connection still needs evidence of operation for a claim about an existing field.
+Now follow a finding back. What can practitioners now question or investigate differently? Try using the other practice’s contribution to derive a premise, challenge it or test it by a different method. Who can investigate it, change the shared explanation and revise what counts as a warranted answer in each practice? Use [C.39.SMS §§4.3–4.6](https://fpf.tools/C.39.SMS:4.3) to derive the connected revisions. If the field must now sustain that investigation and its return to practice, compare the required contributions with the replacements the present field admits (§§4.2–4.4). The change can add a method within the field, reorganize its practice around a different question, or warrant examining another candidate under §4.1. A proposed connection still needs evidence of operation for a claim about an existing field.
 
 A practitioner can already face a recurring choice to use the combined Method as a whole. For its own pattern and the reasoning to recall at that choice, use [E.4.CM §4.5](https://fpf.tools/E.4.CM:4.5). This use can arise within one discipline even when every constituent is familiar.
 

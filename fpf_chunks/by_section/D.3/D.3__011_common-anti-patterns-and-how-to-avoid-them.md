@@ -6,12 +6,12 @@ section_id: "D.3:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.3/D.3__011_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "D.3 — Describe the Claims and Grounds of an Ethical Conflict"
   - "D.3:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 113837
-line_end: 113847
+line_start: 114215
+line_end: 114225
 dependencies:
   - "A.1"
   - "A.10"
@@ -45,7 +45,7 @@ keywords:
 | --- | --- | --- |
 | Political label as structure | The conflict is named by a slogan such as society versus innovation. | Write the sides, affected entities, scopes, value frames, consequences, and horizon. |
 | Flat inventory | The map lists values, entities, evidence, and relations without showing which belong together. | Use side rows and one tension statement. |
-| Actor by plural noun | A collection is made responsible because its name is plural or institutional. | Recover the subject and the responsibility predicate with the basis for the claim; retain a negative result or unresolved condition when warranted. |
+| Actor by plural noun | A collection is made responsible because its name is plural or institutional. | Trace the act to its performers and the duty to its bearers. State what would make the named party responsible and what supports, rules out or leaves open that attribution. |
 | Description-only conflict | The case becomes only a wording problem about a report, model, or standard. | Keep episteme identity and publication with their patterns while D.3 describes the affected systems, decisions, and ethical tension. |
 | Mediation inside map | The description chooses the compromise. | Stop at the tension and next-use question; use D.4 for mediation or decision use. |
 | Ontology as prose tax | Every simple concern is expanded into specialist relation language. | State the ordinary side first; add a formal identity only when another use relies on the distinction. |

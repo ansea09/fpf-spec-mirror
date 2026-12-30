@@ -6,12 +6,12 @@ section_id: "F.16:3"
 section_title: "Core idea (didactic)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__004_core-idea-didactic.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:3 — Core idea (didactic)"
-line_start: 150740
-line_end: 150758
+line_start: 151167
+line_end: 151185
 dependencies:
   - "A.10"
   - "A.15"
@@ -50,9 +50,9 @@ keywords:
 
 ### F.16:3 - Core idea (didactic)
 
-**Design the example around the choice the reader faces.** Begin before the choice has been made. Which relation would let the practitioner answer the question? Use it to decide what to look for. Then show how the practitioner recognizes the participants in that relation in the language of the field. [Whose understanding needs the example](https://fpf.tools/E.7:4.1)? Keep details that help that reader see how to make the judgement, test it or understand its limits.
+**Design the example around the choice the reader faces.** Begin before the choice has been made. Try to answer the reader’s question with the facts available then. If the reader has to devise a way of working, start from a result it must produce. Try obtaining it with familiar operations (E.8 §4.2). At a step you cannot yet justify, trace what you need back to something the practitioner could observe, derive or change. Keep the known facts fixed and vary only what they leave open, such as who supplied a result. Where the answer, action or necessary grounds change, show how to look for the difference. Where one answer holds throughout, explain what warrants it. Show how the practitioner recognizes the participants in the decisive relation in the language of the field. [Whose understanding needs the example](https://fpf.tools/E.7:4.1)? Keep details that help that reader see how to make the judgement, test it or understand its limits.
 
-For example, to teach how to judge evidence for a claim, choose a case in which the source of the evidence matters. In an archive, an editor wants to attribute a spelling to the writer of a letter. Ask who could have seen the original and how the spelling reached each transcription. Suppose the first copyist transcribed the letter and the second copied that transcription. Their agreement is evidence about the transmission of that reading. For the claim about the writer’s spelling the editor still has just one reading of the original. A legible photograph of the relevant line in that letter would let the editor check the reading directly. Here tracing the source determines which claim the evidence supports and where to look next. The same inquiry applies to reports that may share an observer.
+For example, to teach how to judge evidence for a claim, choose a case in which the source of the evidence matters. In an archive, an editor wants to attribute a spelling to the writer of a letter. Ask who could have seen the original and how the spelling reached each transcription. Suppose the first copyist transcribed the letter and the second copied that transcription. Their agreement is evidence about the transmission of that reading. For the claim about the writer’s spelling the editor still has just one reading of the original. A legible photograph of the original line would let the editor check the reading. To attribute the spelling to the writer, establish who chose the spelling on the original. A secretary could have regularized the spelling. Here tracing the source determines which claim the evidence supports and where to look next. The same inquiry applies to reports that may share an observer.
 
 A compact worked example can make these nine contributions visible:
 

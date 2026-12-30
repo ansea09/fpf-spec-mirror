@@ -6,12 +6,12 @@ section_id: "E.2.DA:5"
 section_title: "Worked slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.2.DA/E.2.DA__006_worked-slices.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.2.DA — Evaluate How FPF Realizes Its Pillars (Pillar-Adequacy CharacteristicSpace)"
   - "E.2.DA:5 — Worked slices"
-line_start: 115374
-line_end: 115387
+line_start: 115758
+line_end: 115771
 dependencies:
   - "A.19.ECS"
   - "E.10"
@@ -34,7 +34,7 @@ Suppose a maintenance pattern used to say that today's repair record is evidence
 
 **Ontic architecture repair.** A campaign adds `E.24.CD`, `E.24.PUB`, or a new ontic host. Follow what the change enables in each evaluated use. A new distinction can let readers settle a previously unresolved question even when no competing definition existed. Removing duplicate definitions can ease maintenance while leaving an already well-supported practitioner decision intact. Assess each Pillar on the effect that its coordinate measures. For extra terminology or publication apparatus, follow the resulting change to the affected uses before assigning values to `P1`, `P2`, `P5`, `P6`, and `P7`.
 
-**Cleanup that removes useful content.** A corpus pass removes repeated guards, instructions, references or architecture-placement prose, but leaves several patterns with less positive ontology, method, norm or worked action than before. Trace the missing contribution to the recognition, use or later revision that depended on it. Reassess the affected coordinates on those grounds.
+**Deleting a repeated distinction.** Suppose the full instructions and a short entry both distinguish the record from the repair. Keep the time shown and omit that distinction from the short entry. Can someone starting there still tell whether the time refers to the end of the repair or to completion of the entry? Check what that reader can learn before using the time. Try removing both occurrences together (§4.4, P1). Trace a loss to the recognition, use or later revision that depended on the distinction. Reassess the affected coordinates on those grounds.
 
 **Projection repair.** README scenarios, ToC rows, `E.11` entry-distribution loci and worked comparisons improve search but can become separately maintained sources of pattern rules. A second source of authority can lower `P5`. Reassess `P9` where it also makes the governing state, edition, change or effective window harder to establish. The repair places each authored definition, constraint, or test in the pattern body that supplies it and preserves the public aid's E.11 function. A locator remains a locator; an ordinary entry or Practical-Use Card retains its source-linked first-use guidance, including the first useful result or blocker and stop or wrong-turn return.
 

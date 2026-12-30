@@ -6,12 +6,12 @@ section_id: "C.3.3:9"
 section_title: "Worked Examples (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.3/C.3.3__010_worked-examples-informative.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.3.3 — KindBridge and CL^k — Correspondence between Distinct Kinds"
   - "C.3.3:9 — Worked Examples (informative)"
-line_start: 62939
-line_end: 62962
+line_start: 63095
+line_end: 63118
 dependencies:
   - "A.2.6"
   - "A.6.REL"
@@ -41,7 +41,7 @@ Request R and D for 4. Match duplicates by unit and test. Can we spend less? R�
 
 #### C.3.3:9.2 - Same AuthenticatedRequest kind across services — no bridge
 
-The frontend and gateway use the same request domain, signature-validity condition and membership distinction. A trusted earlier judgment suffices for the same request if it covers the gateway’s criterion and validity window. A requirement for the gateway's own check still stands. The name `x-auth` may need a C.3.4 vocabulary binding. Use F.9 only for distinct local senses. Neither spelling nor the service boundary creates a kind or bridge.
+The frontend and gateway use the same request domain, signature-validity condition and membership distinction. A trusted earlier judgment suffices for the same request if it covers the gateway’s criterion and validity window. If a rule or a separate commission calls for the gateway to verify the request itself, that check is still due (§5). The name `x-auth` may need a C.3.4 vocabulary binding. Use F.9 only for distinct local senses. Neither spelling nor the service boundary creates a kind or bridge.
 
 #### C.3.3:9.3 - AdultPatient across jurisdictions (clinical)
 

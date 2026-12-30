@@ -6,12 +6,12 @@ section_id: "A.19.SelectorMechanism:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SelectorMechanism/A.19.SelectorMechanism__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.19.SelectorMechanism — Selection Kernel"
   - "A.19.SelectorMechanism:4 — Solution"
-line_start: 44605
-line_end: 44775
+line_start: 44658
+line_end: 44828
 dependencies:
   - "A.19.CHR"
   - "A.19.CN"
@@ -38,7 +38,7 @@ keywords:
 
 ### A.19.SelectorMechanism:4 - Solution
 
-Identify the candidates, criteria and effective policy. Recover the required CPM comparisons. Which decisions do the results support? Use §4.2 to work this out and §4.1 for eligibility and selection. For developing a candidate see §5.1.
+Identify the candidates, criteria and effective policy. Recover the required CPM comparisons. Which decisions do the results support? Use §4.2 to work this out and §4.1 for eligibility and selection. If selection is meant to enable further development, trace the alternatives from those available to the supplier to those the developer can obtain and change in time. Check which permitted changes remain possible after selection (C.18 §4.4.3, §5.1 below).
 
 Method semantics and SoTA algorithm families do not live inside the kernel: they connect via `G.2` SoTA packs and wiring modules, and via declared specializations subject to the local restrictions in CC‑A19SelectorMechanism‑10. A claimed refinement, conservative extension or equivalence uses its own comparison test in `A.6.1 §4.8`; the labels `⊑` and `⊑⁺` do not supply that test.
 
@@ -117,7 +117,7 @@ A.6.1 governs each binding's identity and continuous extent within the applicati
 
 The selection-evaluation window qualifies the use and does not determine these calculation intervals. A trace designates an established episode; ordinary set-selection mathematics asserts no dated U.Work.
 
-For example, use the admitted incomparable supplier pair from A.19.CPM §4.1 and the declared criterion “retain every nondominated candidate.” With complete required coverage and the CPM token binding, two separately performed selections can each return {A,B}. Their Select occurrences and result bindings differ even when they reuse the same CPM producer application. A copied {A,B} without a corresponding selection return establishes no fresh binding. A copied comparison token whose producing CPM return is unestablished fails tokenProvenance and causes abstain; it cannot enter the basis merely because its text matches.
+Two selections may use the same comparison return (A.19.CPM §5.1). For each selection establish its own return and trace each comparison token used to its producer. Copying a selection result establishes no second selection. A token whose producing CPM return is unestablished fails `tokenProvenance` and requires `abstain`.
 
 * **LawSet** (minimum): the selection kernel is set-returning and policy-bound
 
@@ -186,7 +186,7 @@ For example, use the admitted incomparable supplier pair from A.19.CPM §4.1 and
 
    The selection application binds binary CPM applications separately and supplies `ComparisonResultSlot` only as the union of their justified outputs. If two comparisons both report “left wins”, read each result with its own pair. A union containing those words once cannot identify the two winners. The kernel MUST NOT perform normalization (UNM), indicatorization (UINDM), scoring (USCM), folding (ULSAM), comparison (CPM), batch-result fabrication, or missing-pair completion inside `Select`. If a scalar “overall score” is desired, it must be declared upstream as an admissible scoring or comparator choice, not invented inside selection.
 
-   **Are we choosing one member or a combination?** When the result depends on several members, derive eligible combinations before selection. For each required use, which members can cover it together under the same constraints? Include the means to recognise the occasion and call on them in time. A better member in isolation can duplicate a contribution already available. To discard a member from every combination on grounds of substitution, show how to replace it in every relevant combination while preserving eligibility and the required comparison. Must we preserve the best value, a way to attain it or [every winning combination by identity](https://fpf.tools/C.18:4.4.3)? [Compare the resulting alternatives](https://fpf.tools/C.18:4.4.1) on that basis.
+   **Are we choosing one member or a combination?** When the result depends on several members, derive eligible combinations before selection. Trace each required use to the contributions it needs. Try a member or group that supplies one and add partners to cover what remains. Check shared resources, compatibility and the means to recognise the occasion and call on the members in time. If you must reserve a resource before you can tell which use will arise, look for one reservation that permits completion in every case still possible. At each later choice check again with what the person or system deciding then can know. Failure of one combination leaves the others open. A better member in isolation can duplicate a contribution already available. To discard a member from every combination on grounds of substitution, show how to replace it in every relevant combination while preserving eligibility and the required comparison. Must we preserve the best value, a way to attain it or [every winning combination by identity](https://fpf.tools/C.18:4.4.3)? [Compare the resulting alternatives](https://fpf.tools/C.18:4.4.1) on that basis.
 
    **Do the results settle the selection?** For the full nondominated set among eligible candidates, first apply the independent eligibility rules. A survivor needs every possible dominator ruled out. Each candidate excluded for dominance must have a dominator. With uncertainty, establish the same front throughout the jointly possible outcomes supported by the comparisons. Require at least one such outcome. The dominator of an excluded candidate can vary (C.18 §4.4). Use the relations that the policy and comparison results warrant. If a remaining uncertainty could change the selection, restrict the use as §4.1 permits or abstain.
 

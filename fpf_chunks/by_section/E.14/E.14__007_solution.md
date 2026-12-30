@@ -6,12 +6,12 @@ section_id: "E.14:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.14/E.14__007_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.14 — Human-Centric Working-Model: Readable Claims and Recoverable Assurance"
   - "E.14:4 — Solution"
-line_start: 130305
-line_end: 130383
+line_start: 130726
+line_end: 130804
 dependencies:
   - "B.3.5"
   - "C.13"
@@ -49,7 +49,7 @@ Where episteme-publication-heavy or transform-heavy patterns need a compact onto
 - the modeling substrate or mathematical lens when one is load-bearing;
 - the publication face or working text by which the claim is presented.
 
-Put the working explanation first. Show when a reader must check the grounds before deciding, and where to find them. Keep the assurance account available for inspection.
+Put the working explanation first. Start with what the practitioner can inspect, derive or try. Trace each term of the claim to the thing it denotes, using the local names, definitions, drawings or records available to the practitioner. Show how the rule for connecting them applies there and what the practitioner can infer from it. Keep that reasoning in reach even if the formal proof belongs in the assurance account. Show when a reader must check the grounds before deciding, and where to find them. Keep the assurance account available for inspection.
 
 When empirical evaluation is current, put the ordinary subject claim first. Keep a proposed evaluation distinct from completed performance; use `U.WorkPlan` when the receiving question requires coordination of future Work, and retain the actual Method and any relied-on MethodDescription edition.
 

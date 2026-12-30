@@ -6,12 +6,12 @@ section_id: "A.6.H:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.H/A.6.H__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.H — Wholeness Language Unpacking — RPR-WHOLE"
   - "A.6.H:5 — Archetypal Grounding"
-line_start: 29848
-line_end: 29894
+line_start: 29983
+line_end: 30029
 dependencies:
   - "A.1"
   - "A.10"
@@ -83,7 +83,7 @@ Ask which result the recipient is to obtain and what decision depends on “owns
 
 - for an offered procedure, establish its reusable action under A.3.1. If its composition matters, use B.1.5 to establish which contributions have to work together and what their combination supplies to the recipient.
 - if a document is offered, identify the episteme under C.2.1. It is a `U.MethodDescription` under A.3.2 when its EntityOfConcern is an admitted Method and it makes a substantive claim about that Method as a way of doing.
-- for “turnkey”, establish the promised scope when the question is what the recipient may expect. Determine the specification, capability, Work or evidence coverage where the decision also depends on it (§4.5);
+- for “turnkey”, establish the promised scope when the question is what the recipient may expect. If the promise includes interpreting a result, try an output or work back from the answer needed to the readings, units and reference it would require. Check their availability across the promised range, even when every listed item has been installed. Determine the specification, capability, Work or evidence coverage where the decision also depends on it (§4.5);
 - for “owns”, use §4.6. If the chemist now keeps the instrument, could disposal still require the laboratory’s decision? If no applicable rule defines the claim, use A.6.RCD `missing-governor[...]` with the proposed predicate, participants, affected use and missing definition.
 - For a claim about a particular laboratory run, identify the Work using §4.2.
 

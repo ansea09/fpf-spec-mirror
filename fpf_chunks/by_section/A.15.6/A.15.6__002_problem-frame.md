@@ -6,12 +6,12 @@ section_id: "A.15.6:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.6/A.15.6__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.15.6 — Recover What Project, Process, or Case Wording Refers To"
   - "A.15.6:1 — Problem frame"
-line_start: 36122
-line_end: 36159
+line_start: 36167
+line_end: 36204
 dependencies:
   - "A.1"
   - "A.1.STM"
@@ -50,12 +50,12 @@ Use it also when **project system-of-interest** wording leaves unclear whether t
 
 A claim of locality to one actual project requires a direct relation to its performed project Work, as section 4.5 states; an `@Project` name supplies only a label.
 
-**First useful move.** If the project focus is unresolved, follow the work to those who use its result and to others it affects. What would each need to obtain, preserve or avoid? State who needs which effect, how the project result would be used, the conditions for comparison and acceptance, and who needs to choose what on that basis. If the problem or options still need developing, follow §4.0a before choosing. To develop different ways of achieving the same result, try changing who supplies a necessary contribution and when (C.38 §4.1). Include any conflicting interests, evidence horizon or uncertainty that can change the choice or qualify its use. Compare candidate project subjects and materially different solution forms before designating a project system-of-interest or Method-of-interest.
+**First useful move.** If the project focus is unresolved, follow the work to those who use its result and to others it affects. What would each need to obtain, preserve or avoid? State who needs which effect and how the project result would be used. For each alternative, compare what those affected could gain or lose and when. Identify who can choose among them, whose preferences count and which limits a choice must respect. If the problem or options still need developing, follow §4.0a before choosing. To develop different ways of achieving the same result, try changing who supplies a necessary contribution and when (C.38 §4.1). Include any conflicting interests, evidence horizon or uncertainty that can change the choice or qualify its use. Compare candidate project subjects and materially different solution forms before designating a project system-of-interest or Method-of-interest.
 
-Otherwise ask what the next decision is about: the Work that happened, the reusable way of doing, the organization of Method-side objects and relations, a TransformationFlowStructure, the referent being changed, or the System whose change or later use organizes the project.
+Otherwise start with what someone needs to establish or decide. A request to describe how a team investigated a failure may call for the history even when nobody has to choose a response. Identify the subject: the Work that happened, the reusable way of doing, the organization of Method-side objects and relations, a TransformationFlowStructure, the referent being changed, or the System whose change or later use organizes the project.
 
 
-In the process branch, identify whether the question concerns `U.Method`, a `U.Structure` selected under `A.22`, or `TransformationFlowStructure`. Then choose any representation needed for that question.
+For a process question, identify what the claim is about (§4.2). It may concern a reusable `U.Method`, a `U.Structure` selected under `A.22` or a `TransformationFlowStructure`. A question about particular performances or their measurement can stay with those subjects. Choose a representation if the question needs one.
 
 In the system branch, distinguish the project's system-of-interest from the current subject of inquiry or local work, and an actual holder from a future description. Keep designation, the participants' working agreement, technical classification and assignment as separate claims.
 

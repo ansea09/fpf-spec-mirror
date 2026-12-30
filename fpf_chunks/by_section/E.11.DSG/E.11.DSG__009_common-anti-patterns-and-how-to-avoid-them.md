@@ -6,12 +6,12 @@ section_id: "E.11.DSG:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.DSG/E.11.DSG__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.11.DSG — Architectural Reference"
   - "E.11.DSG:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 129770
-line_end: 129783
+line_start: 130191
+line_end: 130204
 dependencies:
   - "C.2.1"
   - "C.2.P"
@@ -39,7 +39,7 @@ keywords:
 | --- | --- | --- |
 | Unnoticed architectural account | The file and its links work, but the entrance never tells readers that the language’s arrangement is explained or why that explanation matters. | Offer the architectural question and its direct answer at the point of choosing a reading route; test recognition from that entrance, not only retrieval by a supplied title. |
 | DPF list as Reference answer | Titles do not say whether an entry returns an available result, a MethodDescription, source evidence, or a missing result, nor what it contributes. | State the question, classify each return, name its direct contribution or blocker, and stop or return. |
-| Reference hides an unwritten Method | A short answer or application supplies a Solution without a recognizable problem, construction, conditions and cases. | Use E.4.CM §4.5 to complete an existing account or develop a distinct pattern. Keep the shared reasoning and a direct return to the Method here. |
+| Reference hides an unwritten Method | A short answer or application supplies a Solution but leaves readers to infer a needed construction, its conditions or the problem it solves from a particular outcome alone. | Use E.4.CM §4.5 to complete an existing account or develop a distinct pattern. Keep the shared reasoning and a direct return to the Method here. |
 | Reference performs lookup | Publication content is mistaken for dated Work or an operation application. | When a direct claim needs lookup Work, use A.13 to identify its actual performer and A.15.1 to admit the dated occurrence independently. If the claim must also identify the assignment under which the lookup was performed, check that relation separately through F.6. Keep the Method and any A.6.1 application bindings separate. |
 | Disciplinary composition from navigation | Co-listing makes outside suppliers appear to be subdisciplines, or an open link is treated as proof that its answer remains usable. | Return to the C.20-grounded Suite architecture for composition and to the supplying contribution for applicability and currentness. |
 | Mandatory answer record | Every conversation produces a lookup-result object. | Keep ordinary answers in prose; persist only for named review, reuse, publication, or reliance. |

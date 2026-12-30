@@ -6,12 +6,12 @@ section_id: "C.39.MF:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MF/C.39.MF__004_problem.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.MF — Choose and Reopen a Method Development Focus"
   - "C.39.MF:2 — Problem"
-line_start: 100770
-line_end: 100775
+line_start: 101126
+line_end: 101131
 dependencies:
   - "A.15.6"
   - "A.3.1"

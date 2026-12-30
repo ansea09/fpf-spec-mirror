@@ -6,12 +6,12 @@ section_id: "C.16.P:7"
 section_title: "Archetypal Grounding - Worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.P/C.16.P__009_archetypal-grounding-worked-cases.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.16.P — Restore Precision to Characteristic and Scale Wording"
   - "C.16.P:7 — Archetypal Grounding - Worked cases"
-line_start: 67210
-line_end: 67224
+line_start: 67370
+line_end: 67384
 dependencies:
   - "A.17"
   - "A.18"
@@ -36,7 +36,7 @@ keywords:
 | "This pattern is stronger." | Recover which claim is meant, including any characteristic and scale it uses. If the sentence means pattern-quality evaluation, use `E.21`; if a relation is still unclear, use `A.6.P` before assessing its strength; if the claimed degree has no basis, state the supported narrower gain or leave that degree unresolved. |
 | "Architecture score improved." | Recover whether this is a score on a declared scale, pattern-quality coordinate, grounded architecture adequacy value, selected-structure characteristic value, Q-bundle value, benchmark result, gate threshold, or ordinary comparison. Repair the wording only while the intended comparison remains unclear; use the recovered score construction directly. |
 | "The metric supports launch." | Which launch condition could the value settle? What was measured, computed or assigned and how? Recover the scale, any scoring rule, the applicable limit or reference and the remaining launch conditions. For an actual launch, establish what part, if any, the result played in the decision. |
-| "The model has robust quality." | Recover robustness perturbation and scale, quality-term or evaluative characterization under `C.16.Q`, Q-bundle under `C.25`, or mathematical-lens use under `C.29`. |
+| "The model has robust quality." | Look for a change the model was meant to withstand (§5). Identify a prediction or action the recipient relies on. For example, vary an input within its specified limits and check whether the prediction stays within the agreed error or the action still achieves its purpose. If the limits are missing, qualify the claim by the changes actually examined and the results you could still obtain. Recover the quality-term or evaluative characterization under `C.16.Q`, Q-bundle under `C.25`, or mathematical-lens use under `C.29`. |
 | "Latent axis explains behavior." | Recover the coordinate, factor, characteristic or local meaning of `axis`. Which behaviours does it separate or help predict, under what comparison? Establish any causal role separately (C.28). Use C.29 where the mathematical representation remains in question. |
 | "The benchmark proves the method is better." | Recover the benchmark, conditions of testing, comparison set, characteristic and scale. What does the evidence support? Check any statistical inference and use in a decision. Use the patterns governing the evidence, decision and work claims as needed. |
 

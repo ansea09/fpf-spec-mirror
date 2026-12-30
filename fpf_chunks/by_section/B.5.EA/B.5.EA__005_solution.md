@@ -6,12 +6,12 @@ section_id: "B.5.EA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.EA/B.5.EA__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.EA — Articulate a Distinction from Experience"
   - "B.5.EA:4 — Solution"
-line_start: 52620
-line_end: 52669
+line_start: 52678
+line_end: 52727
 dependencies:
   - "B.5"
   - "B.5.4"
@@ -57,7 +57,7 @@ If a second occasion comes to mind, let its details suggest a relation of their 
 
 1. **Does that say what I meant?** Try continuing the account. What would you keep or correct?
 2. **What did the recipient understand?** When it matters, ask them to use the distinction. What would they now examine or change, and why?
-3. **Is the account right about the work?** A phrase can fit an experience even when the diagnosis is mistaken. Use the grounds the claim requires. C.11.DUA helps decide what is worth finding out. If a new observation defeats a premise, revise the affected reasoning (B.5.RR).
+3. **Is the account right about the work?** A phrase can fit an experience even when the diagnosis is mistaken. Try describing the action in the participant’s words. Vary how it could have happened while keeping that description true. Where the accounts diverge, look for grounds that could distinguish them. A rule may settle what was permitted. For what happened, seek a witness, a surviving trace or a record. If a suggestion could have supplied the answer, seek evidence from before it. Keep the participant’s meaning even if the diagnosis remains open. C.11.DUA helps decide what is worth finding out. If a new observation defeats a premise, revise the affected reasoning (B.5.RR).
 
 #### B.5.EA:4.5 - Carry the contribution into the work
 
@@ -67,7 +67,7 @@ For help with wording, a phrase the participant can use and correct may suffice.
 
 **When will I need this distinction again?** Find what you relied on to tell the cases apart. What did the available help supply? Separate access to a fact, noticing its relevance and drawing the conclusion. Keep the fact available while leaving the choice in question to the participant. If the choice has already been supplied, use another occasion to examine recognition. The later response cannot settle who made the earlier choice.
 
-If the evidence was out of reach when you had to act, [find where you can still obtain it or change when you decide](https://fpf.tools/C.39.INV:4.3.1). When the evidence is available but easily missed, compare an occasion where the usual advice works with one where it misses the point. How could you recognize the relation when the familiar signs change? See B.5:4.5 and A.15.11:4.5.
+If the evidence was out of reach when you had to act, [find where you can still obtain it or change when you decide](https://fpf.tools/C.39.INV:4.3.1). When the evidence is available but easily missed, compare an occasion where the usual advice works with one where it misses the point. If you have only one occasion, keep the familiar sign and imagine changing what the participant could do or learn there (§4.3). Would the same response still help? How could you recognize the relation when the familiar signs change? See B.5:4.5 and A.15.11:4.5.
 
 Stop when the contribution is usable or further articulation cannot help. If the participant cannot recover enough to continue, say what remains open. Locating the question more precisely can itself help.
 

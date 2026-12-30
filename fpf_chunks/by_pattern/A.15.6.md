@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.6.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.15.6 — Recover What Project, Process, or Case Wording Refers To"
-line_start: 36114
-line_end: 36587
+line_start: 36159
+line_end: 36632
 dependencies:
   - "A.1"
   - "A.1.STM"
@@ -57,12 +57,12 @@ Use it also when **project system-of-interest** wording leaves unclear whether t
 
 A claim of locality to one actual project requires a direct relation to its performed project Work, as section 4.5 states; an `@Project` name supplies only a label.
 
-**First useful move.** If the project focus is unresolved, follow the work to those who use its result and to others it affects. What would each need to obtain, preserve or avoid? State who needs which effect, how the project result would be used, the conditions for comparison and acceptance, and who needs to choose what on that basis. If the problem or options still need developing, follow §4.0a before choosing. To develop different ways of achieving the same result, try changing who supplies a necessary contribution and when (C.38 §4.1). Include any conflicting interests, evidence horizon or uncertainty that can change the choice or qualify its use. Compare candidate project subjects and materially different solution forms before designating a project system-of-interest or Method-of-interest.
+**First useful move.** If the project focus is unresolved, follow the work to those who use its result and to others it affects. What would each need to obtain, preserve or avoid? State who needs which effect and how the project result would be used. For each alternative, compare what those affected could gain or lose and when. Identify who can choose among them, whose preferences count and which limits a choice must respect. If the problem or options still need developing, follow §4.0a before choosing. To develop different ways of achieving the same result, try changing who supplies a necessary contribution and when (C.38 §4.1). Include any conflicting interests, evidence horizon or uncertainty that can change the choice or qualify its use. Compare candidate project subjects and materially different solution forms before designating a project system-of-interest or Method-of-interest.
 
-Otherwise ask what the next decision is about: the Work that happened, the reusable way of doing, the organization of Method-side objects and relations, a TransformationFlowStructure, the referent being changed, or the System whose change or later use organizes the project.
+Otherwise start with what someone needs to establish or decide. A request to describe how a team investigated a failure may call for the history even when nobody has to choose a response. Identify the subject: the Work that happened, the reusable way of doing, the organization of Method-side objects and relations, a TransformationFlowStructure, the referent being changed, or the System whose change or later use organizes the project.
 
 
-In the process branch, identify whether the question concerns `U.Method`, a `U.Structure` selected under `A.22`, or `TransformationFlowStructure`. Then choose any representation needed for that question.
+For a process question, identify what the claim is about (§4.2). It may concern a reusable `U.Method`, a `U.Structure` selected under `A.22` or a `TransformationFlowStructure`. A question about particular performances or their measurement can stay with those subjects. Choose a representation if the question needs one.
 
 In the system branch, distinguish the project's system-of-interest from the current subject of inquiry or local work, and an actual holder from a future description. Keep designation, the participants' working agreement, technical classification and assignment as separate claims.
 
@@ -111,7 +111,7 @@ Recover the subject selected by the working concern. Use the pattern whose `Solu
 
 #### A.15.6:4.0 - Recover the subject before adding management detail
 
-1. Read the working question, not the management label. Ask whether it is about one performed Work whole, a reusable way, an organization of already identified things and relations, a transformation flow, or a named subject or claim being followed to closure.
+1. Read the working question, not the management label. Ask whether it is about one performed Work whole, a reusable way, an organization of already identified things and relations, a transformation flow, or a named subject or claim being followed to closure. For a reported situation, separate what happened or is proposed from what the account says. Follow the claim to the participants, change, action or conclusion it concerns. A gap in an argument can make the argument itself the subject (§5).
 2. Name that subject in ordinary language. Use `A.15.1` for Work, `A.3.1` for a Method, `A.22` for a selected `U.Structure`, `E.18` for a transformation-flow structure, or the applicable rule for another subject or claim.
 3. Add only the plan, system, assignment, change, result, description, evidence, or publication relations needed by the question, using their governing predicates and obtaining facts.
 4. Stop when the subject and the claim needed now are clear. Continue to section 4.1 for actual-project qualification, 4.2 for a process concern, or 4.3 for case closure only when that further question remains current. If a needed rule is absent, return the participants and that `missing-governor`; a sufficient local rule needs no dedicated pattern.
@@ -120,7 +120,7 @@ Recover the subject selected by the working concern. Use the pattern whose `Solu
 
 Use this branch only while the next decision depends on selecting or reopening the problem, project subject, solution form, Method relation, or development-platform contribution. If one already identified Work, Method, System, transformation, structure, episteme, capability, population, relation, or other subject answers the current question, use its pattern and stop rather than completing a project template.
 
-**Project-focus decision** is Plain wording for one C.11 `ChoiceResult` over a current `OptionSet`. If options are still being invented, expanded, or reframed, complete that work under the Method that governs the project question. If the rows are only labels or fragments and the question is several complete ways to obtain the same result, stop here and apply `C.38`. Use `C.18` when candidate retention or a comparison front is the unresolved question. Return when a current `OptionSet` exists.
+**Project-focus decision** is Plain wording for one C.11 `ChoiceResult` over a current `OptionSet`. If options are still being invented, expanded, or reframed, use the Method that governs the project question. To propose a problem, compare what a participant is trying to do or might want to try with what the present arrangement allows. Follow any mismatch to what is missing (see “Proceed by logical dependency” below, steps 1–3). If the rows are only labels or fragments and the question is several complete ways to obtain the same result, stop here and apply `C.38`. Use `C.18` when candidate retention or a comparison front is the unresolved question. Return when a current `OptionSet` exists.
 
 When the result needs a reference, identify its C.2.1 episteme through all three discriminators. Preserve a durable representation when later access requires it:
 
@@ -158,7 +158,7 @@ Shared chooser, performers, organization, budget source, label, or calendar alon
 
 Proceed by logical dependency, not by a compulsory Work sequence:
 
-1. problematize the situation and comparison basis. B.5.PI can expose a consequential question through an ordinary work occasion or a suitable mantra before a difficulty is felt;
+1. compare what a participant is trying to do with what the present arrangement lets them do. At a mismatch, trace the operation to what is missing and propose a change the participant could recognize as overcoming the difficulty. Test the comparison too. For whose work would the proposed improvement count, against which feasible alternative and under what conditions? For instance, a late report might prevent a repair before restart. Check whether the team would still have time for the repair if the report arrived earlier. B.5.PI can expose a consequential question through an ordinary work occasion or a suitable mantra before a difficulty is felt;
 2. recover the result or use that makes the decision matter. For a systemic project question, A.1.STM first follows intended receiving changes at the operating time, including a possible future use, and moves from the system boundary to the larger whole and the joint functioning of its parts. A non-system or non-project question retains its own subject and grounds;
 3. compare candidate subjects for the current decision. Distinguish the common product SoI from a local system-in-hand, including an organization being engineered. Distinct usable product supplies can have their own SoIs under A.1.STM:4.1; a separate organizational project retains the product-use basis. Then investigate construction and creation using that basis. Keep functioning, behaviour, interaction, causal participation, intended Work, actual Work, and Method enactment under their own governors;
 4. compare materially different solution forms, which may be Systems, Methods, epistemes, arrangements, or combinations;
@@ -169,7 +169,7 @@ Inspect the account through the lightest optional view that changes the decision
 
 | View | Working question | First useful result | Boundary |
 | --- | --- | --- | --- |
-| Problem factory | Which problem merits attention and resources, for whom, and under what comparison and acceptance conditions? | A lawful C.11 `ChoiceResult` over bounded problem options. | A lawful problem choice may leave its later direct subject unresolved. |
+| Problem factory | Which problem merits attention and resources given the effects on those concerned, the alternatives, the limits on the choice and the rule for weighing those effects? | A lawful C.11 `ChoiceResult` over bounded problem options. | A lawful problem choice may leave its later direct subject unresolved. |
 | Solution factory | Which materially different System, Method, episteme, arrangement, or combined candidates should remain, be selected, or be rejected? | A `ChoiceResult` with the current alternatives and the grounds supporting the result; include evidence needs and a reopen condition when the choice or its receiving use requires them. | The result records the choice. Candidate realization, an actual selecting Work occurrence, and any Method claim each need their own grounds. |
 | Factory of factories | Which provider Systems, Methods, capabilities, tools, assignments, organization arrangements, and cultural practices enable or distort the first two views? | One bounded platform or organization-change `ChoiceResult` and its receiving contribution claim. | A platform improvement is not project success without receiving contribution and outside consequence. |
 
@@ -226,7 +226,7 @@ When the System is only intended, agree the SoI role, required holder characteri
 
 After inception, relate the actual System to the earlier description through the applicable reference or identity claim, then test project designation, participation, local system-role classification, and any assignment at their own times.
 
-For a series or family, keep the common requirements and the later individual holders distinct; a specification or collection does not become one System. A.1.STM:4.2 develops this case.
+For a series or family, distinguish the properties specified for all members from the individual holders that may later exist. A specification or a collection does not by itself constitute one System. A.1.STM:4.2 develops this case.
 
 Project designation, local system-role classification, and system-role assignment are separate claims. The ordinary explanation is sufficient while participants only need to understand the system's place in the cooperation. When classification matters, identify the local system-role kind and its feature criterion under A.2, then test the actual System against it. A local `SystemOfInterestSystemRole` using this Library meaning must express the named extended enterprise, its agreements for the product's creation, change, sustaining in use or retirement, the intended use or withdrawal from use and designation grounds under A.1.STM:4.1. A criterion selecting whatever an observer investigates or engineers answers a different question. Calling an organization that kind does not replace the product SoI in organizational work.
 
@@ -266,13 +266,13 @@ For a method-side `U.Structure`, identify the constituents, the selected obtaini
 
 A Work occurrence supports only facts grounded in its history and relations. For Method enactment, establish A.15.1 `enactsMethod` for that Work and Method. For an operation application, identify its A.6.1 declaration, application and argument/result bindings. A trace or record may supply evidence; a shared label, compatible result or record presence alone establishes neither predicate and does not retype Work as a Method or structure.
 
-Do not force multi-object event data into one preselected case key or one flattened sequence. Preserve the relevant object and event relations, then select a process execution, grouping, query, or constraint only when the use needs it. The selection is a modeling decision.
+Do not force multi-object event data into one preselected case key or one flattened sequence. Preserve the relevant object and event relations, then select a process execution, grouping, query, or constraint only when the use needs it. Work back from the question to the links that would settle it. To check which pumps a test covered, follow the test to each unit it included. To count tests, follow the links back and count the same test once, even if the log gives it one row per unit. Check which tests could be missing, including runs with no recorded unit (A.15.1 §12). A list without test identities may conceal whether the units were tested together.
 
 Identify any selection-result episteme under C.2.1 from what its claim-bearing whole concerns: observed material, a selected structure, a rule or another independently identified subject. Its use as evidence requires an obtaining evidence-use relation. Method identity retains its own grounds. Stop when the reusable way, selected organization, or transformation-flow question has been answered.
 
 #### A.15.6:4.3 - Recover a case concern through one named subject or claim
 
-A case label is a cue to read the closure question. Recover:
+If all you have is a case label, trace it to the request, incident or rule that opened the case. Check what would discharge the undertaking or settle the question and for whom. Where the terms leave that open, trace what the recipient still needs from the case. Propose a result and evidence that would meet that need. Check who may set the rule for closure and obtain any agreement it calls for. If you can settle the question yourself, state your grounds. Recover:
 
 1. the named subject or claim and the rule that identifies or defines it;
 2. only the Work, changes, conditions, measurements, evidence, decisions, and references used by this closure question;
@@ -351,7 +351,7 @@ Stop when the subject, the required relation or claim, and its basis are clear. 
 
 The following constructed cases illustrate the distinctions with stipulated admission and relation facts; they are not field observations. Whenever a case stipulates an admitted Work, that premise includes the full A.15.1:4.1 test for that occurrence, including its independently grounded A.1:4.2 common construction and complete-occurrence containment facts under a declared local rule. The Work-specific facts highlighted below explain the case; they are not a replacement admission test.
 
-**Integrated pump-modernization case: one project, several subjects.** When someone asks whether the project is finished, find out what their next decision depends on. The contractor may need to account for the work it completed. The operator may need to know whether the pump can go back into service. These questions direct you to different subjects and grounds even when both parties quote the same project number. Before performance, `PumpUpgradePlan-7 : U.WorkPlan` describes intended upgrade Work, the existing `PumpUnit-3`, a proposed replacement controller, and expected later pumping use. At this point there is no actual project Work, no replacement-controller System, and no achieved vibration reduction.
+**Integrated pump-modernization case: one project, several subjects.** When someone asks whether the project is finished, find out what they need to establish and whether a further decision depends on it. The contractor may need to account for the work it completed. The operator may need to know whether the pump can go back into service. These questions direct you to different subjects and grounds even when both parties quote the same project number. Before performance, `PumpUpgradePlan-7 : U.WorkPlan` describes intended upgrade Work, the existing `PumpUnit-3`, a proposed replacement controller, and expected later pumping use. At this point there is no actual project Work, no replacement-controller System, and no achieved vibration reduction.
 
 The stipulated upgrade history runs from 08:00 UTC on 2026-07-20 to 16:00 UTC on 2026-07-23. The candidate composite occurrence has an independently established A.1:4.2 common construction. Its performers, `MaintenanceTeam-4` and `ControllerAssemblyCell-2`, are independently admitted Systems. The local `UpgradeCoordinatorRole` and `ControllerProductionPerformerRole` criteria require respectively goal-directed upgrade coordination and condition-sensitive controller production; observations support those classifications. The declared `UpgradeCoordinationAssignment` and `ControllerProductionAssignment` species assign those kinds when the project designation and relevant control connection obtain. The stipulated designations and connections establish `RA-Upgrade-Team4` and `RA-Controller-Cell2` for the stated scope and window.
 
@@ -377,14 +377,14 @@ Suppose the operator starts `PumpingRunWork-8` after `PumpUpgradeWork-7` has end
 
 **Try the same questions in four other settings.** Which finite undertaking did the participants carry out? Which way of working could they use again? What must they follow to close this case?
 
-In each example assume the finite effort qualifies as project Work under §4.1, with independently admitted parts and established Work parthood. Start the process inquiry with the reusable Method. When its organization matters, use §4.2 to select a method-side structure under A.22 or a transformation-flow structure, according to the question. For each observation of practice, establish actual enactment under A.15.1 or the declared operation and typed application bindings under A.6.1, as the claim requires.
+In each example assume the finite effort qualifies as project Work under §4.1, with independently admitted parts and established Work parthood. To identify a way of working the participants could use again, start with the Method. For questions about organization, identify the relations and use §4.2 to decide whether to select a structure. For a question about the observations themselves, follow the events to the subjects they concern. For a claim that someone followed a Method, establish enactment under A.15.1. For a result of applying an operation, recover the declaration and actual bindings under A.6.1.
 
 * **Construction.** Vasya builds a wall by laying bricks. The plan, resources and completion criterion guide the job. To account for a defect, ask whether an existing brick changed, something went wrong in production or the wall changed later. Use A.3.4 for a change to a continuing object. Establish when the wall first existed before attributing changes to it. Completion needs its own grounds.
 * **Medicine.** A hospital introduces and evaluates a care arrangement. The clinical pathway describes a way to deliver care across many episodes. To close one case, follow the patient's condition if that is what the question concerns. A diagnosis, the treatment performed and the decision made on the evidence answer different questions. The improvement plan, care team and patient record have their own identities.
-* **Learning.** A team redesigns a course. Compare the teaching Method across cohorts. To judge one learner's mastery, follow that learner. What the learner could read in the syllabus, progress card or dashboard depends on the content and publications available (C.2.1, E.24.PUB). Establish what the learner actually mastered separately.
+* **Learning.** A team redesigns a course. Compare the teaching Method across cohorts. To judge one learner's mastery, follow that learner. What the learner could read in the syllabus, progress card or dashboard depends on the content and publications available (C.2.1, E.24.PUB). Establish what the learner can do from their own work under the conditions in question. For an independent choice of Method, look at what the learner tried on a fresh task before anyone suggested how to proceed. Check the help already available. A completed exercise that named the Method can leave that choice untested.
 * **Research.** A materials team prepares alloy specimens, performs load tests and analyses measurements. Follow each specimen through preparation and testing. The same experimental Method may survive a revision of the protocol. Apply A.3.2 before treating that episteme as its MethodDescription. Distinguish the hypothesis, preregistered claims and measurement results (C.2.1) from their publication in an article (E.24.PUB). A specimen can be much stronger than expected. Is that a Problem? Establish the condition and the criterion’s applicability, then check whether the value falls on its adverse side (C.22.PFR:4.3). A sound rejection of the hypothesis can satisfy the research commission while leaving product fitness or a creator's capability to be established.
 
-**Return to the claim.** Finishing the project, improving the Method and closing the case can come apart. Which one does the next decision require?
+**Return to the claim.** Finishing the project, improving the Method and closing the case can come apart. Which of these does the recipient need, and how would it bear on any decision they must make?
 
 **Situation-wording contrast.** The Plain word *situation* does not select one common kind.
 
@@ -407,14 +407,14 @@ It has a 4D work-occurrence bias for actual projects. The guard has an order: fi
 
 A temporary organization, plan, Transformation, product, dashboard, or time-contained occurrence remains a neighboring object unless the admission and qualification facts establish the composite Work and the claim is about it.
 
-The examples include engineering, medicine, and learning to resist software-document bias. **Working product** is Plain recognition wording. Recover the entity under the pattern that defines or constrains it, then state the production-work, entity-identity-inception, changed-referent, measurement, evaluation, delivery, acceptance, or later-use claim that the decision needs. Keep the Plain wording only while the needed relation or claim remains recoverable.
+To check whether a record has displaced its subject, hold the record fixed. Which different performances, changes or results could it still describe? **Working product** is Plain recognition wording. Recover the entity under the pattern that defines or constrains it, then state the production-work, entity-identity-inception, changed-referent, measurement, evaluation, delivery, acceptance, or later-use claim that the decision needs. Keep the Plain wording only while the needed relation or claim remains recoverable.
 
 ### A.15.6:7 - Conformance Checklist
 
 1. Start with section 4.0: read the claim and name the subject it concerns rather than interpreting the management label as a kind.
 2. For an actual project, apply A.15.1 to the composite `U.Work`, then the five project qualifications in section 4.1. Planning material remains content of its `U.WorkPlan` after performance too.
 3. Use obtaining Work-part relations and A.15.1 identity rules; apply a continuity policy only for the boundary question the receiving use needs. A time interval, team, charter, repository, policy or label establishes neither parthood nor continuity.
-4. For a process concern, choose among `U.Method`, an A.22-selected `U.Structure`, and `TransformationFlowStructure` as section 4.2 states. Ground each evidence use in the claim it supports: Method enactment needs the A.15.1 relation; an operation-application result needs its A.6.1 declaration, application and bindings; a timing, cost or condition claim needs its own relevant evidence. A report of admitted Work keeps its full admission basis recoverable under A.15.1:4.4 without repeating all of it in each narrow claim.
+4. For a process concern, use §4.2 to distinguish `U.Method`, an A.22-selected `U.Structure` and `TransformationFlowStructure`. Retain the measure, evaluation, relation, event collection or dated Work as the subject when that is what the claim concerns. Ground each evidence use in the claim it supports: Method enactment needs the A.15.1 relation; an operation-application result needs its A.6.1 declaration, application and bindings; a timing, cost or condition claim needs its own relevant evidence. A report of admitted Work keeps its full admission basis recoverable under A.15.1:4.4 without repeating all of it in each narrow claim.
 5. Preserve multi-object evidence until the current use selects a grouping, query, or constraint. State omitted information when it limits that use or could mislead its reader. Identify the selection result from its claims under C.2.1; it can be a case subject when its independent identity and the closure question warrant that use. Method and Work claims retain their own admission grounds.
 6. For a case concern, name the subject or claim, the references used by closure and the closure basis. Distinguish any downstream use from evidence it must supply for closure. Keep any case-record episteme under its own identity.
 7. Recover each description's claim content, EntityOfConcern, and effective scheme under C.2.1. Treat notation readability or simulation support as a representation-use question, not as subject identity, claim truth, case closure, or performed Work.

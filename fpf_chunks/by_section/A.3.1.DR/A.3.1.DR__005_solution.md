@@ -6,12 +6,12 @@ section_id: "A.3.1.DR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.DR/A.3.1.DR__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.1.DR — Recover Method Contributions from Documentary Sources"
   - "A.3.1.DR:4 — Solution"
-line_start: 11506
-line_end: 11572
+line_start: 11623
+line_end: 11689
 dependencies:
   - "A.3.1.MR"
   - "A.3.1.QM"
@@ -48,13 +48,13 @@ For an ordinary package, inspect the source claims and dependencies that could c
 | SoTA-first | Current alternatives can change which contributions the question or decision calls for. | Establish the relevant current comparison through C.39.RP or the direct source route, then recover its decision-bearing claims. “Recent” alone is not a qualification. |
 | Full source-local | An accepted maintained synthesis must remain reconstructable within a named scope. | Recover every decision-bearing contribution in that scope before later filtering. Preserve unsupported or non-selected material through source returns; do not import the source ontology or every chapter as a Method. |
 | Gap-only | An exact earlier source/supplier comparison and its affected gap or delta are recoverable. | Recover that gap and its dependencies. Widen or stop if the baseline, scope, or source meaning has changed. A missing keyword is not a gap definition. |
-| Mixed | The bounded corpus contains sources with different roles or recovery needs. | Apply the appropriate profile separately to each documentary source. Route occurrence evidence separately and retain the limits of any returned candidate account, specialist dossier, or lower result. |
+| Mixed | The bounded corpus contains sources with different roles or recovery needs. | Apply the appropriate profile separately to each documentary source. Examine evidence of what happened separately. Keep the limits of any proposed account or specialist report, including what the records establish when no reusable way can be identified (A.3.1.MR §4.2). |
 
 “Full” is not an instruction to extract all possible knowledge from a source. What you must establish or decide sets the boundary, including any promise to preserve a synthesis within a stated scope. A change from source-local recovery to cross-source reconciliation is a new question, not the final step of A.3.1.DR.
 
 ##### A.3.1.DR:4.1.2 - What has the author already chosen?
 
-Stop where an instruction first names a particular item. **Could you have picked it out from what you had so far?** Look for the rule that selects it, the input somebody agreed to supply or the assumption that introduced it in a worked case. Try a different case within the stated scope. If the named item disappears, try to select its replacement from what the author gave you. You may recover a rule, discover that the method starts with a choice already made, or have to devise the rule yourself.
+Try the work up to the first choice the author made for you. Look for a name in the instruction, a marked part in a drawing, a term already substituted into a formula or a step the example takes without discussion. Trace the choice back to the task in the source. What evidence identifies how the author made it? You may be able to justify a choice now without knowing how they found it. For transfer, look for what the next step needs from it, then for something in your job that could supply that. **Could you have picked it out from what you had so far?** Look for the rule that selects it, the input somebody agreed to supply or the assumption that introduced it in a worked case. Try a different case within the stated scope. If the named item disappears, try to select its replacement from what the author gave you. You may recover a rule, discover that the method starts with a choice already made, or have to devise the rule yourself.
 
 Follow a choice through the description. Where must the same selection serve several purposes? Where can you choose afresh? Try a case where each purpose has a suitable option but none serves them all (A.6.3.RT.OE:4.1). Check the author's rule and what the intended use requires separately. Identify the part you supplied, even when you are revisiting your own notes. To establish who did what in an earlier job, look for records of the work (A.15.1). To infer a reusable way of choosing from the work, check who could still choose at each step (A.3.1.MR:4.2.1).
 

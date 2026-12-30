@@ -6,12 +6,12 @@ section_id: "C.38:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.38/C.38__004_forces.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.38 — Construct Comparable Ways to Obtain One Result"
   - "C.38:3 — Forces"
-line_start: 95768
-line_end: 95779
+line_start: 96008
+line_end: 96019
 dependencies:
   - "A.10"
   - "A.15.9"
@@ -35,7 +35,7 @@ keywords:
 | --- | --- |
 | Familiar labels versus comparable contents | Short labels help search, but they hide unlike relations and burdens. |
 | Completeness versus proportionality | Every way must be complete enough for the requested appraisal or decision without becoming a universal arrangement description. |
-| Shared basis versus material difference | Rows need the same result and parity questions while preserving the differences that could change the appraisal, the choice or its grounds. |
+| Shared basis versus material difference | Ask what each proposal would deliver on the same terms. Spell out where the work, evidence, risks or costs differ enough to affect the appraisal, choice or reasons for it. |
 | Possible future versus current fact | A useful candidate describes what could be arranged without asserting that capability, authority, Work, provision, or acceptance already obtains. |
 | Comparability versus forced total order | Some ways remain incomparable, gated, or tied; one scalar can erase protected conditions and decision-reversing uncertainty. |
 | Common Method versus domain ownership | Result-first formation transfers across domains, while specialist criteria, architecture, contracting, realization, and acceptance remain local. |

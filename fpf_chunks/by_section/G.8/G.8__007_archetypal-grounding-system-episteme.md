@@ -6,12 +6,12 @@ section_id: "G.8:6"
 section_title: "Archetypal Grounding (System / Episteme)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.8/G.8__007_archetypal-grounding-system-episteme.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.8 — Package Method-Family Admissibility Rules and Evidence (SoS-LOG)"
   - "G.8:6 — Archetypal Grounding (System / Episteme)"
-line_start: 158525
-line_end: 158543
+line_start: 159009
+line_end: 159029
 dependencies:
   - "A.10"
   - "A.21"
@@ -47,10 +47,12 @@ keywords:
 **Which alternatives survive when two criteria favour different choices?**
 Suppose two admitted policy families pass the required safety test on the same workload. One misses four designated cases and runs in ten minutes; the other misses six and runs in five. Suppose these are the only eligible alternatives and the rule retains all non-dominated families on missed cases and running time, both to be minimized. Neither dominates the other. A receiving team that needs one family must add its actual decision criterion. A CG‑Frame carries multiple offline/robust decision families (for example, conservative offline RL and transformer-based policy models). The bundle cites `SoSLogRuleId[]` (SoS‑LOG semantics in `C.23`) and cites `AcceptanceClauseId[]` for any floors (governed by `G.4`). The run‑time `AdmissibilityLedger` cites `PathId` for an applicable whole path or `PathSliceId` for the relevant slice (for path-addressable evidence) for each `pass/degrade/abstain`. `G.5` uses the ledger to return a **selected set** under the declared partial order. A scalar winner would discard alternatives that order leaves unresolved.
 
-**Which archive supplies a qualifying design?**
-A workshop admits a run if it produced a handle meeting both the dimensional and load requirements. Production records link one handle to run B. Both passing results concern that handle. Admit B. A’s archive fills more shape cells. An inherited entry could account for a cell. To admit A, establish that A produced at least one handle meeting both requirements.
+**Which run qualifies, and what can the archives establish?**
+A workshop admits a run if it produced at least one handle within the specified dimensions and capable of carrying the specified load. Suppose the workshop accepts a pass on each of its two tests as evidence of the corresponding property. Production records establish that run B produced a particular handle. Both passes concern that handle. Admit B. A’s archive fills more shape cells. An inherited entry could account for a cell. To admit A, establish both properties for at least one handle A produced. Look for the item identifier in each test and check how it was attached. A lot number alone may leave the question open. Check what each test covered. If every handle in the lot passed the load test, a confirmed dimensional pass on one member suffices to show that at least one handle in that lot passed both tests.
 
-To find gaps in B’s coverage relative to A, identify cells occupied in A and empty in B under a common partition or a correspondence preserving those distinctions. To check for a particular shape, inspect the designs themselves. Identify how designs were assigned to shape cells and how entries were generated and retained. The bundle identifies `DescriptorMapRef.edition`, `DistanceDefRef.edition` and the insertion and emitter policies. Here the illumination metric describes the coverage of A and B. Eligibility depends on a design meeting the load and dimensional requirements. Use an illumination metric for dominance only when the CAL policy explicitly gives it that role and the admissibility trace identifies that policy.
+To compare the retained designs, use the archives. To compare what the runs produced, check the origin of the entries and recover discarded designs from the production records where possible. For the population you can establish, take a shape cell occupied in A. In another comparison A might have none. Then there is no occupied cell of A to look for in B. Use the same shape measurements and cell boundaries in B or establish which B entries would fall in that A cell. If a B cell straddles the boundary, inspect the measurements of its entries. Mere occupancy of that B cell can leave coverage of the A cell open. Report a gap only after excluding every B entry from the A cell. Repeat for the other occupied A cells.
+
+To check for a particular shape, inspect the designs themselves. Identify how designs were assigned to shape cells and how entries were generated and retained. The bundle identifies `DescriptorMapRef.edition`, `DistanceDefRef.edition` and the insertion and emitter policies. Here the illumination metric describes the coverage of A and B. For run eligibility, check what the workshop accepts as evidence of the dimensions and load capacity of a single handle. If the two test results suffice under that rule, establish that both passes concern the same handle and that the run produced it. For a claim about performance in use, check that the tests cover the conditions of that use. Use an illumination metric for dominance only when the CAL policy explicitly gives it that role and the admissibility trace identifies that policy.
 
 **Which test result can be used on a changed task?**
 A puzzle generator has supplied two evaluation mazes. Assume the fixed solver has been tested successfully on the doorless one; the new maze adds a locked door and has not been tested. For a demonstration on the tested layout, use the successful run if the demonstration rule permits it. For an order that specifies the locked-door layout, report the result for that layout as unevaluated. Offer the doorless demonstration if the narrower use is available under the order.

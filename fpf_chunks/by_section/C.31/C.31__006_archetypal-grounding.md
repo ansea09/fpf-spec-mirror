@@ -6,12 +6,12 @@ section_id: "C.31:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31/C.31__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.31 — Modularity and Reusable Structure Characteristics"
   - "C.31:5 — Archetypal Grounding"
-line_start: 85964
-line_end: 86030
+line_start: 86156
+line_end: 86222
 dependencies:
   - "A.10"
   - "A.17"
@@ -54,7 +54,7 @@ Suppose the second field replacement took half as long. That can settle a questi
 
 A DSM or dependency graph can substantiate a modularity interpretation, but the graph does not by itself say which dependency kind matters, what scale applies, whether the interpretation is comparable, or what action follows.
 
-Holon and episteme: C.31 characterizes selected module-interface and other architecture-relevant structures of described holons for named architecture questions and uses; the described holon may be an admitted system, organization-as-system, episteme, work occurrence, discipline, or another admitted holon kind.
+For the architecture question at hand, identify the module interfaces or other structures of the holon to be characterised. The holon may be a system (including an organisation), an episteme, a work occurrence, a discipline or another admitted kind. Try the test for a hidden decision (§4.1.1) on a safety argument. Vary the justification for a claim while preserving its stated conclusion. Does a later inference rely on an assumption about independence buried in the old justification? If so, expose that assumption or revisit the inference.
 
 Publication-family material uses the episteme and publication patterns. A MethodDescription is an episteme; a Method uses A.3.1, and any relation asserted for it uses the pattern that defines that relation.
 
@@ -97,17 +97,17 @@ ModularityVectorLite:
 
 Excluding an unqualified board leaves its actual performance outside the rating open. Would changing the interface save field service costs? Compare the adapter, migration, service and qualification work on **both** sides for the same required service (§4.1). Greater standardization can increase service costs.
 
-Suppose the maker also reports the fraction of field interfaces that conform. In [§4.3](https://fpf.tools/C.31:4.3) count each installed interface once, take all installed interfaces in the tested fleet at the inspection date as the population and divide the number passing the specified conformance tests by the size of that nonempty population. State the specification, how the tests establish conformance and the limits of that evidence. If another edition counts a partial pass as conformance, go back to the results and apply the same rule to both fleets before comparing the shares. Neither share tells the buyer whether board B qualifies for the hottest enclosure.
+Suppose the maker also reports the fraction of field interfaces that conform. In [§4.3](https://fpf.tools/C.31:4.3) count each installed interface once, take all installed interfaces in the tested fleet at the inspection date as the population and divide the number passing the specified conformance tests by the size of that nonempty population. This gives the conformance share if the tests classify every interface correctly. With some untested and all tested cases classified correctly, count confirmed passes for a lower bound and add the untested interfaces for an upper bound. Divide both counts by the same total. State the specification, how the tests establish conformance and the limits of that evidence. If another edition counts a partial pass as conformance, go back to the results and apply the same rule to both fleets before comparing the shares. Neither share tells the buyer whether board B qualifies for the hottest enclosure.
 
 **Who would consider changing the plug?** Suppose the wiring group chooses the pin assignments and sends them straight to production. The board designers may propose only boards that work with that wiring. They can make different boards interchangeable by hiding the internal layout behind a common pin assignment and signal specification. A different assignment that would eliminate an adapter lies outside their brief. The wiring group may already be free to propose it. Could they discover the saving on the board side? For the next design, suppose the chief engineer extends the brief so either group may propose a different pin assignment. Before fixing the wiring, let the two groups compare proposals against the field variants still in use. It might cost more to rewire the installed pumps than to keep the adapter.
 
 The field crew finds that electricians call the board designer before connecting a replacement. What do they ask? If they must discover which unmarked pin carries the return signal, two boards can pass the same documented tests yet require different wiring. Restore that distinction to the specification or make the wiring independent of it. If the call merely books an inspection, investigate the wait separately. [§4.1.1](https://fpf.tools/C.31:4.1.1) distinguishes finding a design from changing a board within it.
 
-**Can a second crew halve a replacement time?** The field job requires twelve minutes for isolation and restart outside the replacement tasks. Those tasks take eighteen minutes for one technician. Two equally fast technicians working on separate modules would still need at least nine minutes between isolation and restart. Even with a perfect split and no extra checks, the job would take at least twenty-one minutes. To promise fifteen, the team needs a change beyond that split. The adapter kit might reduce the work itself. Measure it again before using [§4.5](https://fpf.tools/C.31:4.5).
+**Can a second crew halve a replacement time?** The field job requires twelve minutes for isolation and restart outside the replacement tasks. Those tasks take eighteen minutes for one technician. Two equally fast technicians working on separate modules would still need at least nine minutes between isolation and restart. Even with a perfect split and no extra checks, the job would take at least twenty-one minutes. To promise fifteen, the team needs a change beyond that split. The adapter kit might reduce the work itself. Establish the revised work and rates before using [§4.5](https://fpf.tools/C.31:4.5).
 
 #### C.31:5.2 - Can the next shift choose its own inspection procedure?
 
 A repair shop accepts a job after a wiring inspection and a signal test. When only one check remains, the next shift may perform it and finish in four minutes. It may instead redo the previous check in two minutes. If it does, the shop requires the other check to be the last, so the crew can still finish in six minutes. The foreman proposes to let each shift make that choice anew, including after a handover.
 
-Apply [§4.1.1](https://fpf.tools/C.31:4.1.1). Under that proposal repeating the previous check leaves the **same** check due and allows another repeat. The shifts can keep doing this indefinitely. A promise to finish within six minutes depended on a commitment about the next step. Work orders that distinguish “repeat still available” from “finish now” can enforce that commitment: on a repeat the first changes to the second, whoever takes over. Allow six minutes in the first situation and four in the second. To leave both choices open under a shorter deadline, the shop has to shorten the repeat or the remaining work, or start earlier when the due time is fixed by the clock. If the inheriting shift cannot tell which order it has, finishing directly serves both but leaves no such freedom.
+Apply [§4.1.1](https://fpf.tools/C.31:4.1.1). Under that proposal repeating the previous check leaves the **same** check due and allows another repeat. The shifts can keep doing this indefinitely. A promise to finish within six minutes depended on a commitment about the next step. Work orders that distinguish “repeat still available” from “finish now” can enforce that commitment: on a repeat the first changes to the second, whoever takes over. Allow six minutes in the first situation and four in the second. These times assume no further delay. If a repeat requires handing the job over, add that time before making the promise. To leave both choices open under a shorter deadline, the shop has to shorten the repeat or the remaining work, or start earlier when the due time is fixed by the clock. If the inheriting shift cannot tell which order it has, finishing directly serves both but leaves no such freedom.
 

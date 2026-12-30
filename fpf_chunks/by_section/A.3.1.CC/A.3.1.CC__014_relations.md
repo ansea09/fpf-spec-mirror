@@ -6,12 +6,12 @@ section_id: "A.3.1.CC:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.CC/A.3.1.CC__014_relations.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.1.CC — Check the Coherence of a Method Claim"
   - "A.3.1.CC:12 — Relations"
-line_start: 12398
-line_end: 12405
+line_start: 12517
+line_end: 12524
 dependencies:
   - "A.10"
   - "A.15.8.MS"
@@ -23,7 +23,7 @@ keywords:
 
 ### A.3.1.CC:12 - Relations
 
-- B.1.5.CM supplies construction commitments and obtaining-relation results; A.3.2.DE supplies MethodDescription claims and use coverage; C.37 supplies one-action representation-use results; C.37.MP supplies complete Method representation profiles for several unlike Method-related actions, with their action rows and separate cross-use result; A.15.8.MS supplies task, support, collection, edition, publication, relation, test, and reliance results. Each remains the owner of its own claim, while a lower representation result remains with its direct FPF governor.
+- B.1.5.CM supplies construction commitments and obtaining-relation results; A.3.2.DE supplies MethodDescription claims and use coverage; C.37 supplies one-action representation-use results; C.37.MP supplies complete Method representation profiles for several unlike Method-related actions, with their action rows and separate cross-use result; A.15.8.MS supplies task, support, collection, edition, publication, relation, test, and reliance results. Each governs its own claim. Test any claim that the representation qualifies as a view, supports a calculation or has been published under the FPF pattern for that claim (§4.1, step 6).
 - A.3.1.WT supplies occurrence-level observations and gaps. It neither identifies the correction owner automatically nor establishes coherence.
 - A.3.1.FT consumes coherent-enough claims and situation evidence for fit or transfer. C.11.MV consumes results and evidence limits for practical worth. Neither conclusion is returned by A.3.1.CC.
 - `A.3.1` governs Method admission; `A.10` governs claim-bound evidence use; `C.2.1` governs episteme and edition identity; `E.17.0` governs view conformance; `A.22` governs selected structures. Cite the direct governor for every other predicate checked.

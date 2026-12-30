@@ -6,12 +6,12 @@ section_id: "A.3.1.MV:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MV/A.3.1.MV__002_use-this-when.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.1.MV — Construct and Maintain a Method Variant"
   - "A.3.1.MV:0 — Use This When"
-line_start: 12672
-line_end: 12697
+line_start: 12791
+line_end: 12816
 dependencies:
   - "A.3.1"
   - "A.3.1.MI"
@@ -23,7 +23,7 @@ keywords:
 
 ### A.3.1.MV:0 - Use This When
 
-Use this pattern when a Method has been adapted, branched, recombined, or revised and future users must know whether they face the same Method, a reusable variant, a candidate proposal, or only a changed description, representation, tool, prompt, publication, support result, or local Work occurrence. Begin with the reusable way of doing that may have changed: which operation, dependency, participant condition, entry or stop rule, or other reusable Method semantic is different?
+Use this pattern when you need to propose a change (§4.1, step 5) or a Method has been adapted, branched, recombined, or revised and future users must know whether they face the same Method, a reusable variant, a candidate proposal, or only a changed description, representation, tool, prompt, publication, support result, or local Work occurrence. For a proposal, begin with what the present way of working leaves you wanting (§4.1, step 5). For a change already made, identify any difference in the reusable operations, dependencies, participant conditions, rules for starting, acting or stopping, intended results, conditions to maintain during the work or limits on use.
 
 For a first pass, state what reusable way of doing changed, if any. If none did, name the changed object, the maintained result, the affected claim or edition, and what to maintain, reconsider, or stop. Use the fuller account only when later selection, reuse, comparison, or retirement needs it.
 

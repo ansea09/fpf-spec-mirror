@@ -6,12 +6,12 @@ section_id: "A.15.8:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8/A.15.8__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.15.8 — Work-Performance Configuration and Recovery Testing"
   - "A.15.8:1 — Problem frame"
-line_start: 36874
-line_end: 36896
+line_start: 36915
+line_end: 36937
 dependencies:
   - "A.1"
   - "A.10"
@@ -43,16 +43,16 @@ keywords:
 
 **When the difficulty is remembering**, go directly to §4.2.1. What can you recall about the past? What help will you need to remember an intention while you are busy with something else? Use that branch on its own, including when work has continued uninterrupted. You can check your recollection, arrange to recover past information later or make it easier to act on an intention in time.
 
-**Use this when.** A recipient needs a service to continue or recover after interruption, handoff, delay, support loss or replacement. To design its arrangements, begin with the service due, the allowed disruptions and the time for recovery. Work back to the contributions, access and state needed under those conditions (§4.2). This can yield a reusable design before a particular shift has a plan. To assess an arrangement for a particular performance, choose the relevant branch:
+**Use this when.** A recipient needs a service to continue or recover after interruption, handoff, delay, support loss or replacement. To design the support, trace the recipient’s next operation to what they need and how long they can wait. Find which interruptions the arrangement should withstand. Include any promises about continuity or recovery time. Work back to the contributions, access and state needed through those disruptions (§4.2). This can yield a reusable design before a particular shift has a plan. To assess an arrangement for a particular performance, choose the relevant branch:
 
 - **Actual-Work branch:** start from one dated `U.Work` occurrence already admitted under `A.15.1`. Name actual performers, assignments, and attribution only where the rules governing those claims pass. If the only starting point is a reminder, a service call or a report, first use A.15 §4 to establish what happened and who used what. A reminder of intended work may still belong with the plan.
 - **Present-WorkPlan branch:** start from one present `U.WorkPlan` under `A.15.2`. Intended performers and intended performance remain declaration-local plan content; they are not an existing future `U.Work`, obtaining assignment, or actual attribution.
 
 For an assessment, say who performed the Work or whom the plan names, what supports the performance and how to recover what the next performer needs. Give the grounds for proceeding, revising the arrangement or stopping (§4.3).
 
-**What to return.** For a design, describe an arrangement that can maintain or restore the promised service, the conditions it covers and what it needs. If the design relies on a handoff, explain how the next performer can take up the work in time. For a particular Work or WorkPlan, identify the performers or intended performers, supports and continuation state relevant to the decision. Return the supported conclusion and the conditions that remain open.
+**What to return.** For a design, describe an arrangement that can maintain or restore the proposed or promised service. State which disruptions it can withstand, how soon it can restore service and what it depends on. If the design relies on a handoff, explain how the next performer can take up the work in time. For a particular Work or WorkPlan, identify the performers or intended performers, supports and continuation state relevant to the decision. State what the arrangement can support. Identify any remaining uncertainty about the disruption, the means of recovery or what the recipient can still do.
 
-**What changes in practice.** A team can choose the support and state its service needs, identify a loss that defeats the promise or justify continued service under the allowed changes. It can then retain or repair the configuration, investigate an unresolved condition or stop the affected use.
+**What changes in practice.** A team can choose which resources to provide and which state to retain, identify a loss that would prevent the intended or promised service or justify continued service under the allowed changes. It can then retain or repair the configuration, find out whether support will be available in time or stop the affected use.
 
 **Cheap non-use.** Do not use this pattern merely because Work uses a tool, a person takes notes, software has state, a bacterium responds to its environment, or several Systems participate.
 

@@ -6,12 +6,12 @@ section_id: "C.41.QC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.QC/C.41.QC__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.41.QC — Qualify Checklist Criteria and Checking Means"
   - "C.41.QC:5 — Archetypal Grounding"
-line_start: 109342
-line_end: 109369
+line_start: 109702
+line_end: 109729
 dependencies:
   - "A.10"
   - "C.41"
@@ -30,9 +30,9 @@ For the three properties in the description, a proposed check reports only that 
 
 | Case | Distinction to establish | Observation capable of supporting it |
 | --- | --- | --- |
-| Valid catalogue with identifier A17 | Original identifier retained in the agreed field. | Compare the input identifier with `catalogue_id` on the corresponding stored item. |
+| Valid catalogue with identifier A17 | Original identifier retained in the agreed field. | Match the input item to the stored one by independent evidence, such as a distinct test description known to carry through. Compare its input identifier with `catalogue_id`. If the match itself is uncertain, report that limit. |
 | Two records with the same identifier | The described duplicate report occurs for that input. | Inspect the returned report and its association with the duplicate records. |
-| Malformed input with a known prior catalogue | Parse failure leaves the prior catalogue intact. | Observe the failure and compare the relevant catalogue state before and after it. |
+| Malformed input with a known prior catalogue | Parse failure leaves the prior catalogue intact. | Observe the failure and compare the relevant catalogue state immediately before and after the run. Isolate or account for other writers. If the catalogue itself must stay intact throughout, trace every change or establish why none can affect it. If readers must be protected, check what they could read during the run. |
 
 Lookup requires its own observation. Retrieve the item using the earlier order and check which item came back. For storage, an exit code would suffice only if every route to that code ensured the required stored value. For a failed parse, an applicable rollback guarantee can settle what happened to the earlier catalogue even if the comparison tool failed. Without that comparison or other grounds the state remains open. A correct parser can still be part of an import that damaged the catalogue ([C.41.SR §4.2](https://fpf.tools/C.41.SR:4.2)).
 

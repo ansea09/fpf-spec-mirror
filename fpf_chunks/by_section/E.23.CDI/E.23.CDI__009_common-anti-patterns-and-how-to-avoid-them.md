@@ -6,12 +6,12 @@ section_id: "E.23.CDI:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23.CDI/E.23.CDI__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.23.CDI — Developing Capability for a Named Work Family"
   - "E.23.CDI:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 141668
-line_end: 141679
+line_start: 142096
+line_end: 142107
 dependencies:
   - "A.15.1"
   - "A.2.2"
@@ -31,7 +31,7 @@ keywords:
 | Training completed, capability changed | Keep the training or exercise result, then check the admitted holder's capability and transfer in representative Work. |
 | Group label as holder | Identify the System whose capability is claimed; keep member capabilities separate unless the whole is admitted for that claim. |
 | Provider success as holder success | Record the provider contribution separately and test whether the holder can perform the named Work. |
-| Exercise as transfer | Assess what the exercise evidence supports under the receiving conditions. Reuse a sufficient representative-Work check; obtain the missing performance evidence when the exercise does not supply it. |
+| Exercise as transfer | Assess what the exercise evidence supports under the receiving conditions. Reuse a sufficient representative-Work check; obtain the missing performance evidence when the exercise does not supply it. Keep any separate commitment to a fresh performance. |
 | Balanced means equal scores | Name the limiting contribution and protected conditions; do not invent a universal scale or equal target. |
 | Cultural spread as capability | Use `C.36` for distributed cultural change and keep capability with the admitted holder System. |
 | Human training as the universal intervention. Practice, coaching, or credential language is copied into a technical, organizational, AI, collective, equipped, or hybrid case without identifying which contribution limits the holder’s performance of the target Work. | Recover the holder-specific limitation and domain Methods, choose the intervention that addresses it, and test the declared target in representative Work. |

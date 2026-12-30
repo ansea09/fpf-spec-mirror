@@ -6,12 +6,12 @@ section_id: "A.14:12"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.14/A.14__013_consequences.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.14 — Mereology: Components, Portions, Aspects & Phases"
   - "A.14:12 — Consequences"
-line_start: 33549
-line_end: 33564
+line_start: 33678
+line_end: 33693
 dependencies:
   - "A.1"
   - "A.15"
@@ -65,6 +65,6 @@ keywords:
 
 - **More distinctions.** Authors must name a measure for PortionOf, a facet and identity rule for AspectOf, or a proper interval and holon identity for PhaseOf. The decision table and practitioner checklist organize that first relation choice.
 - **Aspect judgement.** Distinguishing a structural aspect from a Characteristic, view, projection, or temporal claim requires judgement; neighboring patterns provide the stop and route.
-- **Optional assurance effort.** `sum`, `slice`, and `set` traces are added only when B.3.5 or another named current requirement elects them.
+- **Optional assurance effort.** Add a `sum`, `slice` or `set` trace where the selected B.3.5 branch, an applicable rule or an agreement calls for it. Elsewhere an author may still use a trace to explain the construction (C.13 §1).
 - **Escalation discipline.** When the holon's identity rule fails, use the direct reidentification pattern rather than preserving an AspectOf or PhaseOf occurrence by label.
 

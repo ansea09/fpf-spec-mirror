@@ -6,12 +6,12 @@ section_id: "B.5.MPC.R:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC.R/B.5.MPC.R__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.MPC.R — Repair a Physical-Mathematical-Computational Connection"
   - "B.5.MPC.R:5 — Archetypal Grounding"
-line_start: 53698
-line_end: 53766
+line_start: 53756
+line_end: 53824
 dependencies:
   - "A.15.9"
   - "A.3.3"
@@ -38,7 +38,7 @@ These are constructed cases under stated models. They demonstrate different repa
 
 Suppose the requester chooses 8 s. The controller applies `u = 0.625`, giving 0.125 m/s, counts eight seconds of active program execution and issues stop. During diagnosis a debugger freezes the program and its timer for three seconds. The output stays active. Motion lasts eleven seconds and covers `0.125 × 11 = 1.375` m.
 
-Write the stopping rule as “while running, issue stop when `elapsed()` reaches eight seconds”. Which clock supplies `elapsed()`? Even with a clock that keeps time, can the frozen program issue stop? The calculation predicted travel during eight seconds of motion. The measurement covers eleven. Comparing them as if the intervals agreed would send us back to the wrong calculation. If pauses can occur in service, what can still stop the motor? For example, start an independent timer with the command. If it keeps running through the pause and cuts off the command after eight seconds of physical time, the robot travels `0.125 × 8 = 1` m even with that pause. Without such a means, obtain a different control arrangement or revisit the requirement.
+Write the stopping rule as “while running, issue stop when `elapsed()` reaches eight seconds”. Which clock supplies `elapsed()`? Even with a clock that keeps time, can the frozen program issue stop? The calculation predicted travel during eight seconds of motion. The measurement covers eleven. Comparing them as if the intervals agreed would send us back to the wrong calculation. If pauses can occur in service, what can still stop the motor? For example, start an independent timer with the command. If it keeps running through the pause and cuts off the command after eight seconds of physical time, the robot travels `0.125 × 8 = 1` m even with that pause. If control can fail during a pause, try another way to stop the drive in time. If the trip would have to change, find out from the requester what depends on the distance and arrival time and who can agree to a revision.
 
 For actual operation check the applicable timing and displacement, including uninterrupted operation when claimed. A stopping delay or speed transient would change the prediction. Acknowledging stop does not measure displacement. Reconsider the relation in §4.1 if the time in motion differs from the time commanded.
 
@@ -67,7 +67,7 @@ V_mid=10\*0.5/(1+0.5)=10/3 V.
 
 The indicated value can agree with the connected-circuit model. Comparing it directly with the unloaded prediction had omitted the meter's interaction. Here the instrument obeys its own model. It is the assumed circuit during observation that must change (§4.1).
 
-One repair is inferential: with these resistor, source and meter models, recover the unloaded value from the model, keeping its conditional status. Another is experimental: choose a measurement arrangement whose loading is small enough for the wanted use and account for its remaining effect. Repeating the same connection alone preserves the load.
+One repair is inferential: with these resistor, source and meter models, recover the unloaded value from the model, keeping its conditional status. Another is experimental: try increasing the meter’s input resistance. For a meter whose input resistance in MΩ is the number `R`, the lower branch now has resistance `R/(1 + R)` in MΩ. Substituting it in the divider gives `10R/(1 + 2R)` volts. The shortfall from 5 V is `5/(1 + 2R)` volts. Compare the predicted departure from 5 V with the error the use permits, allowing for the meter’s own uncertainty. For instance, if loading alone may cost at most 0.1 V, solve `5/(1 + 2R) ≤ 0.1`. This requires `R ≥ 24.5`, so the meter must present at least 24.5 MΩ. Merely repeating the reading leaves the same load connected.
 
 The result tells the practitioner which voltage was observed and how the wanted voltage can be obtained. A different observed value may require revisiting the assumed source, resistor or instrument behavior through their subject methods. Use §4.3 to separate the earlier state from the one that produced the reading.
 

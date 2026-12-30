@@ -6,12 +6,12 @@ section_id: "E.23.CAE:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23.CAE/E.23.CAE__012_sota-echoing.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.23.CAE — Capability Access and Expression Differential Probe"
   - "E.23.CAE:11 — SoTA-Echoing"
-line_start: 141996
-line_end: 142014
+line_start: 142424
+line_end: 142442
 dependencies:
   - "A.15.7"
   - "A.15.8"
@@ -28,7 +28,7 @@ keywords:
 
 **Practice question.** When prior performance, failed transfer, or unstable expression leaves several live explanations, what is the smallest current defensible move that distinguishes an envelope or configuration failure, applicability or access failure, context-dependent expression, adaptation or enactment failure, and actual capability change without yet choosing development or repair Work?
 
-**Selected best-known line and serious alternatives.** **Adopt** an observation-first differential: bind the capability claim, hold development or updating fixed where safe, return to a qualified reference condition, vary the smallest decision-bearing condition, separate the observable failure positions, and retain genuine-change and unresolved exits. Two alternatives are to infer capability loss and begin development immediately, or to treat a latent-context or COIN-style account as the common explanation.
+**Selected best-known line and serious alternatives.** **Adopt** an observation-first differential: bind the capability claim, hold development or updating fixed where safe, use observations under a qualified reference condition and vary the smallest condition that can affect the requested finding or decision, preserving the first uncued attempt where it matters, separate the observable failure positions, and retain genuine-change and unresolved exits. Two alternatives are to infer capability loss and begin development immediately, or to treat a latent-context or COIN-style account as the common explanation.
 
 At comparable first-decision effort, the selected line can be as small as one safe reference return and one discriminating contrast. It supplies a discriminating observation that the immediate-loss default omits, while retaining genuine-change and unresolved outcomes. Its affordability depends on the qualified contrast and the alternative work it can avoid. The extra contrast needs a qualified basis, may contaminate or endanger the case, and may return `unresolvedDifferential`.
 

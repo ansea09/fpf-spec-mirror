@@ -6,12 +6,12 @@ section_id: "D.4:6"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.4/D.4__010_conformance-checklist.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "D.4 — Ethical Mediation and Decision Use"
   - "D.4:6 — Conformance Checklist"
-line_start: 114145
-line_end: 114153
+line_start: 114523
+line_end: 114531
 dependencies:
   - "A.1.CSD"
   - "A.10"
@@ -41,5 +41,5 @@ keywords:
 | CC-D4-1 | The conflict and its sides are recoverable through D.3; add a stable conflict-description reference when the receiving use needs to cite or revise it. | Keeps the decision connected to the tension without requiring a separate record for a short answer. |
 | CC-D4-2 | The recommendation or decision connects the affected concerns, value premises, feasible alternatives and comparison to its intended use. Identify who bears any remaining risk and the grounds for any claim that it has been accepted. Retain differing orderings when they change the conclusion. Add scope, qualification window and reference detail when that use needs them. | Makes the chosen continuation follow from its basis instead of merely listing decision fields. |
 | CC-D4-3 | Evidence, causality, assurance, architecture, and decision claims use their subject patterns. | Prevents D.4 from becoming universal decision authority. |
-| CC-D4-4 | When proceeding under residual harm, keep the consequential residual, affected parties and justified decision basis recoverable. Add local kinds, classification assertions, plans, proposed assignments and relation identities only where their distinctions change this use. Every responsibility, authority, permission or commitment claim retains its predicate, polarity or modality and factual basis or unresolved condition; an affirmative occurrence claim requires its obtaining basis. For a Work occurrence, establish the A.13 basis for each claimed performer at the scale of the work and independently admit the Work under A.15.1. Use F.6 when identifying it under a precise assignment. | Keeps bounded decision use reviewable without deriving responsibility or performance from an assignment or decision. |
+| CC-D4-4 | When proceeding under residual harm, keep the consequential residual, affected parties and justified decision basis recoverable. Add local kinds, classification assertions, plans, proposed assignments and relation identities only where their distinctions change this use. For each responsibility, authority, permission or commitment say who bears it, for which act and in relation to whom. Distinguish what holds, is excluded, might hold or is required (D.3 §6). Give the factual basis for the claim or identify the unresolved condition. For any of these relations claimed to hold, establish what brought it into force and why it applies here. For a Work occurrence, establish the A.13 basis for each claimed performer at the scale of the work and independently admit the Work under A.15.1. Use F.6 when identifying it under a precise assignment. | Keeps bounded decision use reviewable without deriving responsibility or performance from an assignment or decision. |
 

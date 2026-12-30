@@ -6,12 +6,12 @@ section_id: "C.2.P.DR:5"
 section_title: "Worked slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.P.DR/C.2.P.DR__007_worked-slices.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2.P.DR — Repair Claims Based on Declarative Form Alone (Declarative Representation Precision Restoration)"
   - "C.2.P.DR:5 — Worked slices"
-line_start: 62008
-line_end: 62108
+line_start: 62158
+line_end: 62258
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -129,7 +129,7 @@ DeclarativeRepresentationRepair:
 
 Wording: "The guide-selection table approves the edit."
 
-A reader faces the same problem with a ranked list of library acquisitions. Two libraries can have the same rankings and different purchasing decisions. To report the ranking, inspect the comparison. To report which item was approved, establish which decision was made or which applicable rule gave the ranking that effect. Read the table below with the claimed conclusion in view.
+To report the ranking, inspect the comparison. For approval, establish which decision was made or which applicable rule gave the ranking that effect. Check whether its conditions held (§4).
 
 Repair:
 

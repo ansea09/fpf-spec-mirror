@@ -6,12 +6,12 @@ section_id: "A.16.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16.1/A.16.1__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.16.1 — PreArticulationCuePack: Preserve an Early Cue Before Choosing Its Use"
   - "A.16.1:4 — Solution"
-line_start: 39532
-line_end: 39590
+line_start: 39571
+line_end: 39629
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -70,7 +70,7 @@ Require `cueNucleus` and a recoverable reason to preserve it. Use `preservationR
 
 `cueNucleus` names what is being kept visible. When several sources contribute, state what unifies their traces, tensions or contrasts into this cue; a collection of unrelated fragments supplies no common nucleus. Distinguish supplying the observation, recognizing its significance and passing on the cue. Identify the contributions that the requested attribution depends on. A participant’s own response can establish recognition even when the later intermediary is unknown. To credit independent recognition, use grounds from an occasion when the choice of distinction was left to the participant.
 
-To find a contrast, group observations of the same subject by a condition that might matter. Where could you find such a condition? Follow a result into its next use. Where did someone have to intervene? Compare what preceded that intervention with what happened when the work could continue unaided ([B.5.PI §4.1](https://fpf.tools/B.5.PI:4.1)). Which difference would be worth investigating?
+To find a contrast, group observations of the same subject by a condition that might matter. Where could you find such a condition? Follow a result into its next use. Where did someone have to intervene? If possible, compare what preceded the intervention with what happened when the work could continue unaided. If no such pair is available, compare what the next operation needs with what reached it. With no known use yet, take an event you noticed and look at the same subject just before and after it ([B.5.PI §4.1](https://fpf.tools/B.5.PI:4.1)). Which difference would be worth investigating?
 
 **Which observations belong together?** If the contrast depends on what happened under which condition, keep the observations and conditions fixed and try another possible pairing. Could the contrast disappear or reverse? If so, preserve enough of the correspondence to rule that out, or keep a way to recover it in time. If every admissible pairing supports the same contrast, the two lists and the constraints on their pairing can suffice for that question. Keep the scope and witnesses needed to see the contrast again, as in [the operator example](#a161131---operator-cue-pack). Its cause can remain open.
 

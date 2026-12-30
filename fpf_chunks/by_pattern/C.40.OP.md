@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.OP.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.40.OP — Maintain Opportunities and Stepping Stones"
-line_start: 106708
-line_end: 106997
+line_start: 107068
+line_end: 107357
 dependencies:
   - "A.15.9"
   - "C.11.CRC"
@@ -64,7 +64,7 @@ A current ranking can conceal the only way to continue under changed conditions.
 
 **What do we want to keep possible, for whom and for how long?** Use the horizon of each opportunity. Separate horizons where the consequences differ. State the protected conditions. What did the opportunity grow out of, what can we rely on today and who could use what it adds? Compare keeping it available with letting it lapse. Which use or opportunity to learn would justify the work and other choices it would displace? Keep that reason with the source of the proposal and the conditions on which it rests.
 
-Work back from the intended use. When could you still recover a missing contribution? Allow for renewal, preparation, permission and delivery. Could the person responsible learn of the need and restore it in time? If so, keeping the means to recover it may suffice. Otherwise consider maintaining readiness or arranging an earlier warning. Who has undertaken to maintain or recover it, on what terms? Who will reconsider it, when and on what evidence? If nobody has agreed, which part of the offer remains conditional? A pointer can preserve a reason or a source (§5.2). It can leave access, equipment or competence unavailable.
+Work back from the intended use. When could you still recover a missing contribution? Allow for renewal, preparation, permission and delivery. Could the person responsible learn of the need and restore it in time? If so, keeping the means to recover it may suffice. Otherwise consider maintaining readiness or arranging an earlier warning. Check any undertaking for who will maintain or recover it and on what terms. Identify who is to reconsider it, when and on what evidence. If this is still open, propose an occasion before the option could lapse. Leave continuation conditional wherever the required work is still unassigned. A pointer can preserve a reason or a source (§5.2). It can leave access, equipment or competence unavailable.
 
 #### C.40.OP:4.2 - Make each stepping-stone claim testable
 
@@ -90,7 +90,7 @@ In human capability development, use programme design to compose and compare pro
 
 Retain distinct directions, conditions and a useful baseline while their grounds hold. Record why you ruled a candidate out of this use. It may still serve another.
 
-**Did we reject the part or the combination?** Start with an available part absent from every complete solution. Recover its own qualification from the requirements of its job. If it qualifies, what other requirement kept it out? Remove that obstacle in the proposed revision and try completing the arrangement again. A record of previous solutions alone can look exactly the same whether the unused part qualified or failed. Preserve the part’s own grounds if the revision could turn on them ([C.32.MWA.PP §4.7.1](https://fpf.tools/C.32.MWA.PP:4.7.1), §5.5 below).
+**Did we reject the part or the combination?** For one job, look for an available part or performer left out of that job in every solution you know. Check whether the part or performer qualifies for that job. If so, try making that assignment and completing the other jobs under the original conditions. Where the combination fails, trace how the parts interact. Look for obstacles such as jobs competing for the same slot or an interface supplying data the other cannot use. To rule out the pairing in every complete solution, show why no permitted arrangement with it works. Then try the proposed revision and check whether the obstacle remains. The previous solutions can look exactly the same whether the part or performer qualified for that job or failed to qualify. Keep the evidence for or against that qualification if the revision could turn on it ([C.32.MWA.PP §4.7.1](https://fpf.tools/C.32.MWA.PP:4.7.1), §5.5 below).
 
 **Test what you plan to keep.** Could the same record conceal opposite answers about a proposed change? Recover the distinction while you can. Even if a change is always possible, can a successor make one arrangement that works throughout, or learn enough to choose in time ([C.39 §4.3.4](https://fpf.tools/C.39:4.3.4))?
 
@@ -122,7 +122,7 @@ If only some lists are permitted, consider the permitted extensions of each cove
 
 **Calculating a guarantee against joint failures.** Suppose we know before dispatch which means of observation and action we have lost. The situation we face can still be uncertain. In a fixed finite table a loss can remove a reading or means of execution. It leaves the possible rows and the surviving readings unchanged. For each plan and proposed use, we know all minimal sets of items that enable it. The plan works exactly when at least one survives. Extra items can be ignored and plans for different reports can coexist. For any nonempty selection of rows `G`, consider two forms of protection.
 
-* **Tell the disruptions apart.** `D(G)` lists the items whose timely readings differ somewhere in G. Keep any one to split G. Include permanent distinctions among the readings. No allowed loss removes them.
+* **Tell the disruptions apart.** `D(G)` lists each item that gives different readings on at least two rows of G in time for dispatch. Keep any one to split G. Include permanent distinctions among the readings. No allowed loss removes them.
 * **Handle them alike.** `S(G)` lists the alternative sets of items sufficient to execute a single plan across G. Keep one complete set. An empty set of prerequisites is immune to loss. An item can serve both purposes.
 
 Why consider all such selections? Once the reports agree across G, the dispatcher needs one plan for G. Conversely, the rows actually giving the same report cannot be split further. Protecting them this way supplies their plan. Apply the [fault tree calculation](https://fpf.tools/B.5.RR:4.3.1) to the single items in `D(G)` and the sets in `S(G)`. Lost items `L` defeat the guarantee exactly when some G has
@@ -201,7 +201,7 @@ The table is not a Pareto-improvement claim: maintenance demand increases and th
 
 If the index cannot support retrieval, retire that reason for keeping it (§4.2). If the connection remains unknown, the team can investigate it. Either way, the index could still merit upkeep for manual review. Comparing the two changes requires the starting point of each (§4.3).
 
-Suppose retrieval designers can use the index only if the index team changes how it records disagreements. Could a trial still change that design? If the index team learns of the requirement after it commits to an unalterable format, keeping the finished index alone buys no such option. The designers can instead try the proposed representation before that commitment and send back the distinctions they cannot recover. If a revision still fits the time and maintenance budget, test it for manual use as well. What one team must learn from the other changes which work to start first (§4.3).
+Suppose retrieval designers can use the index only if the index team changes how it records disagreements. Could a trial still change that design? If the index team learns which disagreements the retrieval designers need to distinguish only after the format has been fixed for good, keeping the finished index alone buys no such option. The designers can instead try the proposed representation before that commitment and send back the distinctions they cannot recover. If a revision still fits the time and maintenance budget, test it for manual use as well. What one team must learn from the other changes which work to start first (§4.3).
 
 #### C.40.OP:5.2 - A retained question can cease to be a stepping stone
 

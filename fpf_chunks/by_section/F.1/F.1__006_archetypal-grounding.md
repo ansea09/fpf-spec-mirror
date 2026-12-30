@@ -6,12 +6,12 @@ section_id: "F.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.1/F.1__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.1 — Find and Select Sources for a Current Question"
   - "F.1:5 — Archetypal Grounding"
-line_start: 145244
-line_end: 145371
+line_start: 145676
+line_end: 145803
 dependencies:
   - "A.10"
   - "A.7"
@@ -44,7 +44,7 @@ The cut keeps false friends visible: a BPMN participant is not an RBAC role; a P
 
 ##### F.1:5.1.2 - Methods, types, and measurement
 
-Which sources would help decide whether two reported durations can be compared? Recover which intervals the reports measured and what their units mean. Inspect the relevant measurement and quantity accounts, such as SOSA/SSN and ISO 80000-1, where they supply one of those premises. A shared unit can leave the events that start and end each interval unsettled. A different question about a Method and its description can call for SPEM 2.0 or ISO 24744, and a question about how the sources distinguish kinds can call for OWL 2 or formal concept analysis. Select each source by the distinction the receiving inference requires.
+Which sources would help decide whether two reported durations can be compared? Trace each reported duration back to the events that start and stop the clock and the rule for counting pauses. Check the units. A dispatch log may stop at sending, while the user’s clock runs until receipt. Inspect the relevant measurement and quantity accounts, such as SOSA/SSN and ISO 80000-1, where they supply one of those premises. A shared unit can leave the events that start and end each interval unsettled. A different question about a Method and its description can call for SPEM 2.0 or ISO 24744, and a question about how the sources distinguish kinds can call for OWL 2 or formal concept analysis. Select each source by the distinction the receiving inference requires.
 
 ##### F.1:5.1.3 - Control, actuation, and services
 
@@ -121,7 +121,7 @@ The result is that inspected note, its drawing and edition address, why the inte
 
 Change the question to “Which condition for sharing the bench changed between editions?” The reader obtains the available D-14 edition 1 note and compares it with edition 2 around the exception. Both passages become candidates. If the later comparison needs a justified two-edition basis, :4.2 selects their roles and returns a SourceCutNote. Change the question instead to “What word do these drawings use for the cooling interval?” The inspected wording can answer directly; further source selection adds nothing to that use.
 
-The first failed route mattered because its catalogue vocabulary excluded the older name. The complementary route recovered source wording. This construction works with paper and ordinary reading; it requires no index engineering or automated ranking.
+The catalogue lists current equipment names. The reader searched for an interval. The drawing legend supplied a term the register could use. This construction works with paper and ordinary reading; it requires no index engineering or automated ranking.
 
 #### F.1:5.7 - An uncertain method-library vocabulary
 
@@ -129,7 +129,7 @@ A project reader asks, “Two proposed pattern uses each fit our concern, but bo
 
 The first lookup, “suitable methods”, yields only general fit cues. The reader preserves the shared-instrument condition and tries variants such as “coordination”, “shared constraint” and “precedence”. A contents row points to E.11.PUR. The reader opens the complete pattern, including :4.3–:4.4 and :5.5, rather than treating the row as an applicable Method.
 
-The returned material explains why exclusion alone establishes conflict without selecting A-before-B. An applicable schedule or priority rule can supply a direction; when it is unknown, the direction remains unresolved. The reader returns that passage and the missing-rule question. The later judgement uses E.11.PUR; a work schedule or performed work claim belongs to A.15. Finding the passage creates neither kind of judgement.
+The returned material explains why exclusion alone establishes conflict without selecting A-before-B. In this example the only conflict is the shared instrument. An applicable schedule or priority rule can supply a direction. If it is unknown, that conflict alone leaves the order open. Check separately whether one use needs a result of the other or would remove a condition the other needs. Where order matters, check whether the proposed sequence preserves both uses (§§4.4 and 5.4 of E.11.PUR). The reader returns that passage and the missing-rule question. The later judgement uses E.11.PUR; a work schedule or performed work claim belongs to A.15. Finding the passage creates neither kind of judgement.
 
 A title-only service that cannot search or return those body conditions would require another accessible route or return its limit. If the reader already has a current adequate coordination judgement, finding can stop there. The example's useful search terms are variants for this concern, not fixed names every corpus must use.
 
@@ -156,7 +156,7 @@ The catalogue points to a note about equipment labels. Reading it reveals that a
 
 The equipment register explains how current identifiers distinguish the pumps. Further guides found through different terms give more identification examples, but leave the preparation-state question unanswered. A reference in the register gives a route to H-2. The next search opens its completion condition in section 5, with the definition of the reported state and interval. The new contribution is that condition, not merely a new document.
 
-R-4:2 gives the equipment identification rule and H-2:5 the condition for reporting completed preparation. Can the receiver distinguish the pumps on shift? Repeating a shared label leaves that question open. A guide can connect a visible difference or a fixed location to the right pump. Unique labels or a usable register might already supply that distinction. Where staff must learn to use them, R-4 and H-2 give requirements for the materials. Now recover the materials and evidence about errors with and without their use under comparable working conditions. Without that evidence keep the original question open. Use C.39 if the work itself still lacks a way to produce the required handover.
+R-4:2 gives the equipment identification rule and H-2:5 the condition for reporting completed preparation. Follow a handover from what the receiver gets on shift. Can they use it to identify just one pump from a mark, location or available record? Check whether the state report covers that pump and interval. Apply H-2:5 to the evidence available to the receiver. If identification or evidence is missing, look for what the incoming shift can check directly and when. Distinguish evidence of incomplete preparation from an unresolved state. Repeating a shared label leaves that question open. A guide can connect a visible difference or a fixed location to the right pump. Unique labels or a usable register might already supply that distinction. Where staff must learn to use them, use R-4 and H-2 to decide what the materials should teach about identifying the pump and establishing its preparation state for the interval in question. Now recover the materials and evidence about errors with and without their use under comparable working conditions. Without that evidence keep the original question open. Use C.39 if the work itself still lacks a way to produce the required handover.
 
 If the procedure is inaccessible, return the inspected identification passage and the missing preparation-condition source. More identification guides do not close that gap. If both passages were already known and sufficient, open them directly. No additional route or SourceCutNote is needed for that use.
 

@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__003_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:1 — Problem Frame"
-line_start: 90905
-line_end: 90914
+line_start: 91098
+line_end: 91107
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -23,7 +23,7 @@ keywords:
 
 ### C.32.MWA.PP:1 - Problem Frame
 
-The practitioner receives identified Methods or candidate accounts, their intended effects and any qualified connections. An ordinary practice account or transformation-flow network may explain them. The practitioner uses them to design how the work will be performed and supported, preserving their conditions and unresolved gaps. A decision between arrangements requires grounds for comparing them.
+The practitioner receives identified Methods or candidate accounts, their intended effects and any qualified connections. An ordinary practice account or transformation-flow network may explain them. The practitioner uses them to design how the work will be performed and supported, checking when each method applies, what each performer needs and which contributions remain unaccounted for. A decision between arrangements requires grounds for comparing them.
 
 The pattern considers Methods, Work, descriptions, capability, tools, variants and simultaneous contributions at several scales. Recover the subject of each project, process or case account under `A.15.6` before comparing structures. Several useful structures and descriptions can be connected without sharing a subject or aligning one-for-one.
 

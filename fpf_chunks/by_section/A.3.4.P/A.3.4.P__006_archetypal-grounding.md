@@ -6,12 +6,12 @@ section_id: "A.3.4.P:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.4.P/A.3.4.P__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.4.P — Transformation Wording Repair: Recover Objects and Claims"
   - "A.3.4.P:5 — Archetypal Grounding"
-line_start: 15420
-line_end: 15462
+line_start: 15542
+line_end: 15584
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -62,7 +62,7 @@ keywords:
 
 A design reader wants to trace the connections on a single-stage vapour-compression schematic. Its arrows show the refrigerant path. Its caption says, “The refrigeration circuit moves heat through the cycle.” An operator may read the same words while asking whether heat actually left the compartment during a particular interval.
 
-For the design reader, identify the compressor, condenser, expansion and evaporator loci and their connections in the selected `TransformationFlowStructure`. The same schematic can describe a unit that stood idle throughout the operator’s interval. For the operating question, establish the relevant heat transfer over that interval from the operating conditions and evidence that can distinguish the answer. Where the use of the caption is unknown, retain those readings until the surrounding account or the recipient identifies the intended claim.
+For the design reader, identify the compressor, condenser, expansion and evaporator loci and their connections in the selected `TransformationFlowStructure`. The same schematic can describe a unit that stood idle throughout the operator’s interval. To relate the schematic to the installation, check what the arrowheads mean in the drawing and follow the actual connections at the evaporator. In normal operation the refrigerant circulates. Heat can enter it there from the compartment and leave it at the condenser. For the operating question, establish whether heat left the compartment during that interval. To credit the circuit, check the transfer from the compartment to the evaporator (§5.5). Where the use of the caption is unknown, retain those readings until the surrounding account or the recipient identifies the intended claim.
 
 #### A.3.4.P:5.2 - Neural-network block
 
@@ -97,5 +97,5 @@ TransformationWordingRepair:
   RemainingReaderUse: use `E.18` for `RefrigeratorHeatTransferFlowStructure-1`; open the applicable subject pattern when an additional claim is needed.
 ```
 
-For the designer, the repaired caption reads “Follow the refrigerant from the compressor to the condenser, through the expansion device to the evaporator, and back to the compressor.” If the supplied drawing shows only the four positions, identify them and obtain the connections before claiming a path. To determine whether heat left the compartment during the operator’s interval, use observations of heat transfer or an applicable account relating the observed conditions to heat transfer. A compressor can run with the evaporator out of thermal contact with the compartment. Its motor log alone leaves the operator’s question open.
+For the designer, the repaired caption reads “Follow the refrigerant from the compressor to the condenser, through the expansion device to the evaporator, and back to the compressor.” If the supplied drawing shows only the four positions, identify them and obtain the connections before claiming a path. To decide whether the evaporator removed heat over the interval, use a directional measurement or a model connecting the observed conditions to that transfer. An energy balance on the compartment can give the net transfer to the evaporator if the change in stored energy and all other transfers are known. To detect a shorter episode of removal even if a reverse flow could cancel it, look for observations within the interval. For example, if the only transfers are a known heat gain and heat leaving through the evaporator, subtract the increase in stored energy from the gain. Check for other transfers, such as warm goods brought in. A steady temperature alone can be consistent with removal balancing a heat gain. A compressor can run with the evaporator out of thermal contact with the compartment. Its motor log alone leaves the operator’s question open.
 

@@ -6,12 +6,12 @@ section_id: "A.2.7:5"
 section_title: "Worked Slices and Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.7/A.2.7__007_worked-slices-and-archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.7 — SystemRoleKindRelationStructure - Relations among System-Role Kinds"
   - "A.2.7:5 — Worked Slices and Archetypal Grounding"
-line_start: 9052
-line_end: 9184
+line_start: 9150
+line_end: 9282
 dependencies:
   - "A.2"
   - "A.2.1"
@@ -161,5 +161,5 @@ Under the aligned `KindSignature` editions and effective reference-scheme editio
 
 A known robotics-engineer `true` with engineer `false` refutes the relation. A missing broader dependency can leave an individual judgment `unknown`. It leaves the proposed order unresolved when that gap could conceal a counterexample and the aligned criteria do not already establish inclusion. A restriction concerning only one Method family, project phase, or allocation condition that fails monotonicity uses a residual qualification relation instead.
 
-Vasya may separately hold assignments to `RoboticsEngineerSystemRole` and `MusicianSystemRole`. Those assignment identities and extents remain under A.2.1. Robot-engineering Work, music-performance Work, and teaching-robots-music Work remain A.15 occurrences. Establish capability and admission substitution separately when the receiving use needs them.
+Vasya may separately hold assignments to `RoboticsEngineerSystemRole` and `MusicianSystemRole`. Check each assignment and its extent under A.2.1. Neither assignment establishes what work Vasya performed (A.15). Establish capability and admission substitution separately when the receiving use needs them.
 

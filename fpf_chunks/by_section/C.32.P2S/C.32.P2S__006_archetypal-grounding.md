@@ -6,12 +6,12 @@ section_id: "C.32.P2S:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.P2S/C.32.P2S__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.P2S — Problem-to-Structure Architecturing Unfolding"
   - "C.32.P2S:5 — Archetypal Grounding"
-line_start: 88707
-line_end: 88754
+line_start: 88895
+line_end: 88942
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -41,7 +41,7 @@ The approved layout requires output from station B to bypass the shared fixture.
 
 A short P2S account can therefore record a production-cell performance question first. Record `actualStructureDivergesFromExpectedStructure` for the inspected conveyor once its actual connection has been compared with the binding layout. Keep the shift data and any still unidentified bottleneck separately recoverable. Use C.32 to develop changes to the connections implicated in the shortfall. The output record alone supplies no particular buffer design.
 
-**Lens-use slice.** If the plant team builds a DSM or epiplexity-style model over stations, buffers and routing events, P2S retains the architecture inference and its grounds: the dependency or learnable structural content preserved, any consequential flow distinction omitted, and the structures the result can inform. Use C.29 when choosing or transferring that representation, or relying on its result, remains unresolved; an adequate domain treatment needs no additional lens account. Establish any architecture-adequacy, eval or decision conclusion separately.
+**What could the plant learn from a model?** Suppose the team marks a design structure matrix (DSM) with each station, including the one at the shared fixture, in a row as receiver and a column as supplier. Mark a cell when a direct transfer route connects the two. Follow the row for the shared fixture to the stations that feed it. If the marks record only who supplies whom, the same marks allow arrivals together or hours apart. Consult the routing records and times before relying on a claim about the wait. Even the exact epiplexity of the record source gives the length of a program selected under a time bound. It tells us neither which stations the marks denote nor how they are connected. For the selection criterion and what a comparison of a few programs establishes, see [C.2.8 §4.6](https://fpf.tools/C.2.8:4.6) and Finzi et al., §3, Definitions 7–8, cited in §11. For discrete records, a model that gives zero probability to a record of positive source probability incurs infinite expected data length. That record has [infinite surprisal](https://fpf.tools/E.10.INT:4.2) and contributes with positive weight. To tell whether B feeds the fixture, check the connection itself. State which proposed change the model helps assess, what can be inferred and which omitted differences still matter. Use C.29 for unresolved questions of choosing, transferring or relying on the representation. An adequate domain treatment can suffice. Establish architecture adequacy, evaluation results and decisions separately.
 
 **Built asset and technical system.** A clinic needs shorter instrument turnaround while preserving separation of sterile and contaminated flows. Trace a tray from release to reuse. Where do the flows meet? Where does a tray wait? Which connections in the room layout, equipment, tray interfaces or maintenance arrangements could explain the delay? Check these across ordinary and peak demand.
 
@@ -49,7 +49,7 @@ If trays wait on transport, compare a centralized autoclave bay with distributed
 
 If responsible for operation, monitor turnaround, contamination events and maintenance burden. For a shortfall, compare operating conditions and the actual connections with the design before choosing a repair (step 11).
 
-**Method, organization and Work.** Inspection work catches ontological errors late. Recover what the source's "review practice" names before choosing the described holon. When the question concerns how source recovery, judgement and repair connect, the bearer can be the Method itself under A.3.1; candidate alternatives can change that sequence or its feedback.
+**Method, organization and Work.** Reviewers notice only at release that an instruction treats a supplier’s offer as a delivery. This is an ontological error even if everything offered does arrive. To find how early they could have caught this kind of error, look back through the drafts for the first inference that an offer establishes delivery. Find when the reviewer could read that inference and test it. Could a supplier have made the offer without delivering? For the argument in the draft itself, inspect the step from offer to delivery. Does the justification use an independent observation of receipt or rely on the offer alone? To settle what happened on this occasion, check the offer and delivery records. Recover what the source's "review practice" names before choosing the described holon. When the question concerns how source recovery, judgement and repair connect, the bearer can be the Method itself under A.3.1; candidate alternatives can change that sequence or its feedback.
 
 When staffing or coordination among performers is the problem, recover the review organization-as-system and its relevant structures.
 

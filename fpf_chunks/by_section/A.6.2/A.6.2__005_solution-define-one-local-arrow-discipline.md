@@ -6,12 +6,12 @@ section_id: "A.6.2:4"
 section_title: "Solution — define one local arrow discipline"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.2/A.6.2__005_solution-define-one-local-arrow-discipline.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.2 — Effect-Free Episteme Morphing: Laws for Mathematical Relations Between Epistemes"
   - "A.6.2:4 — Solution — define one local arrow discipline"
-line_start: 20918
-line_end: 21112
+line_start: 21040
+line_end: 21234
 dependencies:
   - "A.6.0"
   - "A.6.1"
@@ -60,7 +60,7 @@ The ordinary FPF objects remain separate:
 
 The A.6.3 viewing branch has endpoint epistemes about the same EntityOfConcern. The A.6.4 retargeting branch has endpoints about independently different entities. A receiving-use claim adds the separate bounded-use assertion `q`; a judgement about a current case tests its facts against `q`.
 
-When the endpoint epistemes serve as models, use B.5.MR for a refinement or abstraction claim. Recover the assertions and admitted answers at each endpoint, and establish the interpretation used to compare them. More formal or checkable wording alone does not establish that one model is more concrete.
+When the endpoint epistemes serve as models, use B.5.MR for a refinement or abstraction claim. Recover the assertions and admitted answers at each endpoint, and establish the interpretation used to compare them. Try a completion allowed by the earlier account and check it against the new constraints. If it fails, look for another completion giving the same answer. Strict refinement requires that an earlier answer be impossible now, that some completion remains and that every remaining completion satisfies the earlier assertions under the interpretation (B.5.MR §4.2). Making the wording formal or easier to check can leave all answers unchanged.
 
 #### A.6.2:4.2 - Direct signature components (A.6.0 alignment)
 
@@ -150,11 +150,11 @@ Let `content_X = content(X)` and `content_Y = content(Y)`, with their effective 
 
 > Every assertion in `content_Y` must be recoverable as a logical consequence, conservative re-expression, selection, or declared aggregation of the identified source ClaimGraphs and admitted facts under the named schemes. This includes assertions about an episteme's edition, source, status, witness, provenance, or evidence. Calling an assertion metadata does not exempt it from P2.
 
-An EFEM arrow may omit claims or conservatively reorganize and re-express them. It may not introduce an unsupported atomic commitment, silently widen claim scope, or cross a ReferencePlane without the relation required for that move.
+An EFEM arrow may omit claims or conservatively reorganize and re-express them. To find an unsupported assertion, try to satisfy the admitted premises while denying that assertion under the proposed interpretation. A possible case refutes entailment. Where the argument rests on additional facts, identify which step uses them. For the receiving use, try also to recover what the recipient needs from Y alone or with the other grounds available there. An omission can pass P2 and still defeat that use. The arrow may not introduce an unsupported atomic commitment, silently widen claim scope, or cross a ReferencePlane without the relation required for that move.
 
 **When does a rewrite preserve a decision?** Suppose X and Y describe the same check and each gives a definite pass or fail for every case under discussion. Try to construct a case that passes under Y and fails under X. Then look for a case that passes under X and fails under Y. The two rules agree on a range exactly when that range excludes both kinds of disagreement. For the narrower promise that every case passing under Y would pass under X, only the first kind defeats the promise.
 
-Does the description in X rule out those cases, or do you rely on a restriction elsewhere? Establish what enforces the restriction for the intended use. Even if the descriptions stay the same, a different generator may send a case that the original generator excluded (§5.1). For execution, ask separately what the checker can observe. If the checker will receive less information, look for cases that now look alike to the checker but require opposite decisions (C.29.1 §4.4). For several acceptable responses, [derive what the recipient must still be able to choose](https://fpf.tools/A.6.3:4.1).
+Does the description in X rule out those cases, or do you rely on a restriction elsewhere? Establish what enforces the restriction for the intended use. Even if the descriptions stay the same, a different generator may send a case that the original generator excluded (§5.1). For execution, ask separately what the checker can observe. If the checker will receive less information, look for cases that now look alike to the checker but require opposite decisions (C.29.1 §4.4). For several acceptable responses, [distinguish one acceptable action from preserving every available choice](https://fpf.tools/A.6.3:4.1).
 
 A separately obtaining edition, provenance, evidence, or status relation remains outside episteme identity. If the arrow family compares such a relation across X and Y, name the predicate and participants on each side. The arrow records that comparison; it does not create or update the relation. If Y asserts the relation, that assertion is identity-bearing `content_Y` and must pass the same source-to-result trace as every other assertion.
 
@@ -176,7 +176,7 @@ On objects, `α(X)` is the EntityOfConcern resolved through `entityOfConcernRef(
 
 Thus a preserve-mode arrow maps to the base identity even when f is not an identity arrow in Ep, while a retarget-mode arrow maps to the unique formal arrow between its different endpoint entities. `α` intentionally forgets the rule that distinguishes two Ep arrows with the same endpoint entities.
 
-**Practitioner check.** Point to X, Y, and f; resolve both EntitiesOfConcern; and identify the resulting endpoint arrow. For a proposed composition, point to the middle episteme and the admitted composite, then check P0-P2 for that composite. For the family apply the laws below.
+**Practitioner check.** Point to X, Y, and f; resolve both EntitiesOfConcern; and identify the resulting endpoint arrow. For a proposed composition, check whether both arrows use the same middle episteme under C.2.1. Follow each final assertion back through the intermediate account to its sources, carrying forward any further premises and their conditions. Use the substrate’s composition rule to form the candidate and check P0-P2 for it. For the family apply the laws below.
 
 1. **Identities.** For each admitted episteme X, Ep contains `id_X : X -> X`. For every `f : X -> Y`:
 

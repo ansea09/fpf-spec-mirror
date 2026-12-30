@@ -6,12 +6,12 @@ section_id: "C.32.ACE:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ACE/C.32.ACE__012_sota-echoing.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.ACE — Architecture Characteristic Eval Programs"
   - "C.32.ACE:11 — SoTA-Echoing"
-line_start: 89615
-line_end: 89632
+line_start: 89803
+line_end: 89820
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -65,5 +65,5 @@ keywords:
 | Goodhart and proxy-risk line, plus current FPF `E.13` | Optimized proxies can detach from the declared architecture concern. | Keep proxy repair in E.13 while ACE records the risk before result use. | An eval result cannot replace the declared architecture concern. |
 | Current FPF `C.16`, `C.25`, `E.23`, `A.19.CPM`, `A.19.SelectorMechanism`, `G.5`, `E.17`, `E.24.PUB`, and `C.11` | Existing patterns for the next questions for measurement, Q-Bundles, repeated improvement, comparison, selection, selected-set result declaration, publication, and local choice. | Keep ACE as the eval-program framing and typed-result dispatch boundary. | ACE does not validate measurement, define every eval result, define Q-Bundles, compare, select, declare a selected-set result under G.5, publish it to an audience, choose, or decide. |
 
-**Reopen the comparison** if a new use, change in traffic or way of observing can invalidate the inference, or if a source revision changes the practice relied on. An earlier, cheaper check can replace a later one where the same conclusion follows under the conditions that matter.
+**Reopen the comparison** if a new use, change in traffic or way of observing can invalidate the inference, or if a source revision changes the practice relied on. An earlier, cheaper check can replace a later one if it warrants the same conclusion under the conditions that matter and the later check is not itself required.
 

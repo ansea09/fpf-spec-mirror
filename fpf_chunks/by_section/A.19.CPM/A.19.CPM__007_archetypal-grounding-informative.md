@@ -6,12 +6,12 @@ section_id: "A.19.CPM:5"
 section_title: "Archetypal Grounding — informative"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CPM/A.19.CPM__007_archetypal-grounding-informative.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.19.CPM — Compare Admitted Profiles under a Declared Comparator"
   - "A.19.CPM:5 — Archetypal Grounding — informative"
-line_start: 44438
-line_end: 44473
+line_start: 44491
+line_end: 44526
 dependencies:
 keywords:
   - "ComparatorSet"
@@ -35,7 +35,7 @@ Return to the rule the recipient needs. If evidence is missing, ask whether the 
 
 The `Compare` result is a set of relation tokens. It can express a tie, an ordering, incomparability or the partial result allowed by the rule under uncertainty. Preserve its connection to the application so another team can repeat the comparison. To decide which options to retain, use the selection rule. To act on that choice, establish the applicable authority.
 
-**Which invocation returned the result ([§4.1](https://fpf.tools/A.19.CPM:4.1))?** In an admitted Pareto comparison, supplier A costs 10 with quality 0.8 and B costs 12 with quality 0.9. Lower cost and higher quality are better. Each supplier wins on one criterion. Two runs for the same procurement interval can therefore return the same incomparability tokens. Each run has its own result binding. To count two runs we need evidence of two invocations. For what a return can tell us about the rule used on the workloads above, see [A.15.3 §5.4](https://fpf.tools/A.15.3:5.4).
+**Which invocation returned the result ([§4.1](https://fpf.tools/A.19.CPM:4.1))?** Two invocations on the same workloads can return the same comparison. To attribute the result, establish what each invocation returned. A copy of one return does not establish a second invocation. For what a return can tell us about the rule used on the workloads above, see [A.15.3 §5.4](https://fpf.tools/A.15.3:5.4).
 
 #### A.19.CPM:5.2 - Show (U.System) — comparing two supplier options without faking a total order
 
@@ -48,7 +48,7 @@ The `Compare` result is a set of relation tokens. It can express a tie, an order
 
   * Suppose the comparable figures show that A costs less and B has a lower defect rate. Both advantages count under the Pareto comparator. The team lacks assurance evidence.
   * For a preliminary comparison, suppose the evidence policy admits the cost and defect figures for that limited use. `CompareEligibility` returns `degrade`. A cannot dominate B because B has the lower defect rate. B cannot dominate A because A costs less. `ComparisonResultSlot` can record incomparability on these grounds. For a comparison that needs the missing evidence and permits no narrower use, the answer from `CompareEligibility` is `abstain`.
-* Consider a shortlist for further investigation. Suppose the selection policy accepts the restricted comparison for that purpose, excludes neither supplier and retains all nondominated candidates. With the pair covered and the other checks satisfied, `Select` retains both suppliers. If `CompareEligibility` returns `abstain` for this required pair, `SelectEligibility` also returns `abstain`. There is then no shortlist from this selection. The buyer still needs a purchasing decision under the rules for placing an order.
+* Consider a shortlist for further investigation. Suppose the selection policy accepts the restricted comparison for that purpose, excludes neither supplier and retains all nondominated candidates. With the pair covered and the other checks satisfied, `Select` retains both suppliers. If `CompareEligibility` returns `abstain` and no other admissible comparison covers this required pair, `SelectEligibility` also returns `abstain`. There is then no shortlist from this selection. The buyer still needs a purchasing decision under the rules for placing an order.
 
 #### A.19.CPM:5.3 - Show (U.Episteme) — uncertainty‑aware comparison with set‑valued outcomes
 

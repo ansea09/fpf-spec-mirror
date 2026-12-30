@@ -6,12 +6,12 @@ section_id: "A.22:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.22/A.22__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.22 — Structure and Structural Views"
   - "A.22:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 46041
-line_end: 46051
+line_start: 46092
+line_end: 46102
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -73,8 +73,8 @@ keywords:
 | --- | --- | --- |
 | **Structure-as-document** | A diagram, table, dashboard, relation graph, or prose section is called the structure. | Recover publication, publication-form, description, or view relation; name the structure separately only when selected organization is being claimed. |
 | **Reliance-interpretation-as-structure** | A trace used as source basis, benchmark, lens output, model, or simulation is treated as the structure. | Name the A.6.6, source-description, evidence, or lens relation and its definition or test; state the validation and stop conditions required by that relation or intended use, and add a structure-use return condition when §4.5 requires it. Use F.19:4 for any optional explanatory guard. |
-| **Loss-free extraction** | An extracted or coarsened account hides a loss that changes the receiving use. | State what is preserved and lost, the supported use and any required validation boundary. Add a structure-use return condition under §4.5 or narrow the use so the hidden distinction is not relied on. |
+| **Loss-free extraction** | An extracted or coarsened account hides a loss that changes the receiving use. | Trace a needed connection through extraction (§4.4). Show how it can be recovered or which arrangements the output leaves indistinguishable. State the supported use and any required validation boundary. Add a structure-use return condition under §4.5 or narrow the use so the hidden distinction is not relied on. |
 | **Architecture root-kind rebound** | Structure work reintroduces `U.Architecture` or treats architecture as parallel to structure. | Use `ArchitectureRelation` and C.30; keep A.22 as the upstream selected-structure EntityOfConcern. |
-| **Lens ontology import** | A mathematical lens output becomes the imported ontology. | Use C.29 for the lens, cite it through C.29 lens-use result, preserved structure, lost structure, and stop-condition discipline. |
+| **Lens ontology import** | A mathematical lens output becomes the imported ontology. | Apply C.29. Cite the result, show what it establishes about the arrangement and specify which further inference would need an omitted distinction or other grounds (§4.4). |
 | **Sterile precision rewrite** | The text removes overread but no longer tells the practitioner what to do. | Restore the information and any action still needed for the practitioner's receiving question. |
 

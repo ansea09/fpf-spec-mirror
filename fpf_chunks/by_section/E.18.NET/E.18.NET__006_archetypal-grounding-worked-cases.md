@@ -6,12 +6,12 @@ section_id: "E.18.NET:5"
 section_title: "Archetypal Grounding — worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.NET/E.18.NET__006_archetypal-grounding-worked-cases.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.18.NET — Network of Transformation-Flow Structures"
   - "E.18.NET:5 — Archetypal Grounding — worked cases"
-line_start: 138190
-line_end: 138307
+line_start: 138610
+line_end: 138727
 dependencies:
   - "A.1.STM"
   - "A.12"
@@ -118,7 +118,7 @@ The same joint-selection question recurs for a builder system: select the TFS in
 
 Shared identity creates no edge; use obtaining production, inception, participation, application, use, or other relation occurrences and their endpoint bindings.
 
-For this trace `CompilerRealizationNetwork` exposes `ExecutableCompilerResult` to identify the compiler used in the application build. `ApplicationCompilerUseNetwork` exposes that position for the evaluation’s build history and `ReleaseAssuranceNetwork` for tracing the deployed build. These exposures allow `DeliveryOperationNetwork` to locate the executable along one finite member path. To establish the history, also trace the links inside each member. Was the deployed release the evaluated build or an established transformation of it? Which build run produced that result, which compiler ran and which bootstrap build produced it? If the service evaluated X but released Y, the boundary links alone can leave this history open.
+For this trace `CompilerRealizationNetwork` exposes `ExecutableCompilerResult` to identify the compiler used in the application build. `ApplicationCompilerUseNetwork` exposes that position for the evaluation’s build history and `ReleaseAssuranceNetwork` for tracing the deployed build. These exposures allow `DeliveryOperationNetwork` to locate the executable along one finite member path. To establish the history, also trace the links inside each member. Match the deployed release to the evaluated build, tracing any intervening transformation. Follow the build record to the file produced, then to the compiler invoked for that file and the bootstrap build that produced the compiler. Where a cached file could have been reused, follow its origin. A compiler listed in the current job may never have processed that source. If the service evaluated X but released Y, the boundary links alone can leave this history open.
 
 ```text
 ExposedFlowPositionRef:
@@ -141,7 +141,7 @@ Once the network is admitted, a separate A.22.CGUS demonstrative slice may trave
 
 #### E.18.NET:5.3 - N-ary relation and feedback cycle
 
-A manufacturing release relation has three participants defined by one admitted domain relation pattern: one product-definition position in a TFS selected to answer the development question, one equipment-readiness position in a TFS selected to follow the changes that establish equipment readiness, and one release-condition position in a TFS selected for assurance. Keep the three participants in predicate order in one network row. Three unlabeled arrows would lose the ternary relation.
+A manufacturing release relation has three participants defined by one admitted domain relation pattern: one product-definition position in a TFS selected to answer the development question, one equipment-readiness position in a TFS selected to follow the changes that establish equipment readiness, and one release-condition position in a TFS selected for assurance. Keep the three participants in predicate order in one network row. Check that the equipment was ready for that product definition under those release conditions. Equipment cleared for an older revision and a new design approved on another line could each appear in a list of approvals. Three unlabeled arrows would lose the required combination.
 
 Later, an observation from use reaches a development position. If admitted cross-member relations also lead from that position to the operating position, these connections form a directed cycle. To establish operating feedback, trace the observation into a subsequent development decision that governs operation. For example, the engineer used the reported failure rate to retain the current setting under the applicable rule. A rate merely stored in a log establishes receipt or storage. The network can retain its directed cycle while the decision follows an independent schedule. Direct-member nesting remains acyclic.
 

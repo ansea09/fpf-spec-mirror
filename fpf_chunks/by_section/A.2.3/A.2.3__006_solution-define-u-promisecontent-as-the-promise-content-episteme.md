@@ -6,12 +6,12 @@ section_id: "A.2.3:4"
 section_title: "Solution - Define U.PromiseContent as the promise-content episteme"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.3/A.2.3__006_solution-define-u-promisecontent-as-the-promise-content-episteme.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.3 — U.PromiseContent — Promised Outcomes and Acceptance Criteria"
   - "A.2.3:4 — Solution - Define U.PromiseContent as the promise-content episteme"
-line_start: 6582
-line_end: 6790
+line_start: 6676
+line_end: 6884
 dependencies:
   - "A.2.2"
   - "A.2.8"
@@ -45,7 +45,7 @@ Species-level identity follows C.2.1:
 ```text
 PromiseContentIdentity = <
   content,
-  promisedOutcomeSpecRef,
+  resolve(promisedOutcomeSpecRef),
   effectiveReferenceScheme
 >
 ```

@@ -6,12 +6,12 @@ section_id: "A.6.0:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.0/A.6.0__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.0 — U.Signature - Reusable Law-Governed Declaration Episteme"
   - "A.6.0:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 20112
-line_end: 20124
+line_start: 20234
+line_end: 20246
 dependencies:
   - "A.15.1"
   - "A.17"
@@ -47,8 +47,8 @@ keywords:
 |---|---|---|
 | Signature as publication template | Visual rows and publication metadata become signature identity. | Recover the declaration content and C.2.1 identity; govern publication separately. |
 | Relation signature as relation occurrence | Declaring participant meanings and laws is treated as evidence that the relation obtains. | Evaluate the direct predicate for the participants, state affirmative or negative assertion polarity under the direct claim family, keep supported, refuted, or unresolved reliance with `A.10` or the receiving evaluation, and use A.6.REL when a count or a particular occurrence matters. |
-| Applicability as context label | One undefined context word hides reference scheme, claim scope, time, selected `CHR:ReferencePlane`, and model use. | Recover each current qualifier under its direct kind or relation. |
-| Citation as declaration dependency | A bibliography entry, shared term, or manifest row is treated as proof that one declaration depends on another. | Remove the candidate provider: if the consumer can still interpret every required term and replay every stated law, keep a citation rather than an import. Otherwise name the provider, exact term or law, direct dependency predicate, and named dependent use. |
+| Applicability as context label | One undefined context word hides reference scheme, claim scope, time, selected `CHR:ReferencePlane`, and model use. | Try applying the law where one condition differs. Which assumption, reading of a term or measurement basis would you lose? Recover each relevant qualifier under its direct kind or relation (§§4.2, 4.6). |
+| Citation as declaration dependency | A bibliography entry, shared term, or manifest row is treated as proof that one declaration depends on another. | Try removing the candidate provider, then all the providers you propose to omit together (§4.5). A citation alone suffices if the dependent declaration can still interpret every required term and justify every law it states. Otherwise name the provider, exact term or law, direct dependency predicate, and named dependent use. |
 | Mandatory maximum form | Every sentence receives SlotSpecs, dependencies, editions, and occurrence records. | Name the receiving use and include only the declaration or occurrence-identity objects it needs. |
 | Mnemonic as executable sequence | Imperative wording is treated as a runnable continuation structure. | Keep mnemonic wording as Plain recall. Use A.22.CGUS's ordinary branch to clarify continuation conditions; continue to formal qualification only when the receiving use needs structure identity or replayable results. |
 | PrincipleFrame as admission verdict | A postulate, invariant, measurement threshold, or comparator result is treated as permission for an operation, run, or gate to proceed. | Keep the postulate and observable distinction in the PrincipleFrame; cite any measurement or comparison declaration needed for that distinction; use A.6.1 for operation admission and A.21 for gate passage. Use C.11 for a separate choice among available options. |

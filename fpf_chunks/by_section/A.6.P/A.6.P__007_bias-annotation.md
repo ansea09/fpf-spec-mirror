@@ -6,12 +6,12 @@ section_id: "A.6.P:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P/A.6.P__007_bias-annotation.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.P — Relational Precision Restoration - Recovering Direct Relations from Under-Specified Claims"
   - "A.6.P:6 — Bias-Annotation"
-line_start: 24750
-line_end: 24757
+line_start: 24882
+line_end: 24889
 dependencies:
   - "A.1.SCR"
   - "A.1.STM"
@@ -38,7 +38,7 @@ keywords:
 
 ### A.6.P:6 - Bias-Annotation
 
-This pattern favors ontology-first recovery, direct relation sentences, and the lightest explicit form that serves the named receiving use. That bias counters record-first and vocabulary-first repair.
+Start from what the reader needs to establish or do. Use that work to choose the objects and relations to explain. State the relation with its participants before deciding which terms or record would help the reader most. Use the simplest expression that serves that purpose.
 
 The counter-risk is under-specification: an engineer may stop before a load-bearing participant, applicability condition, occurrence identity, or reference is exposed. The receiving-use test, hidden-arity check, three-way relation-dependent wording distinction, and explicit conditions for applying neighboring patterns provide the counterweight.
 

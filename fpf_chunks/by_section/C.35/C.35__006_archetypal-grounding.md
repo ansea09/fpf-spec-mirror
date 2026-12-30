@@ -6,12 +6,12 @@ section_id: "C.35:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.35/C.35__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.35 — Assess Generated or Discovered Results for Architecture Use"
   - "C.35:5 — Archetypal Grounding"
-line_start: 93927
-line_end: 93960
+line_start: 94132
+line_end: 94165
 dependencies:
   - "A.22"
   - "A.6.M"
@@ -64,7 +64,7 @@ Limit and return: before relying on feasibility, establish the applicable constr
 
 This is enough for the immediate candidate-use boundary. Add the generative-proposal branch only if the receiver relies on its constraints, omissions, or validation needs.
 
-Treat `MedicalDeviceDiagram-7` as a separate representation when graphical correspondence matters, using C.30.AD or C.30.ASV for its architecture description or view and C.29 when a mathematical-representation choice, transfer, or reliance question remains. A question about which requirements the designer used can arise in a new design. A claim to preserve the organization of an earlier design requires a baseline.
+Treat `MedicalDeviceDiagram-7` as a separate representation when graphical correspondence matters, using C.30.AD or C.30.ASV for its architecture description or view and C.29 when a mathematical-representation choice, transfer, or reliance question remains. Even for a first design, a reader may need to know what guided the designer. Trace a choice to the brief, instructions or comparison used at the time. Distinguish the intended use, any prescribed arrangement and the designer’s proposal. The output alone can fit several such accounts. A claim to preserve the organization of an earlier design requires a baseline.
 
 **DSM and MDM clustering.** A team groups the rows of a dependency matrix using co-change observations and interface data. Check whether the reported groups satisfy the grouping rule on that matrix. If the rule allows several groupings, the saved output identifies the one returned by this run. Reproduction also suffices when the procedure and its inputs determine the same choice, including any tie-breaking or random choices that mattered. To infer that the corresponding components perform one function, the team must relate the observed dependencies to that function and check what the matrix omits. A different decision is to reorganize the components into those groups. That proposal needs a reason the new allocation would serve the design. Use the discovery or proposal branch for the claim actually made.
 
@@ -77,7 +77,7 @@ The graph represents the proposal; C.29 applies when a separate mathematical-rep
 
 `C.32` may consume the proposal as candidate input; `C.32.ACE` handles evaluation results.
 
-**Graph grammar or model transformation.** A graph-grammar Method is applied in dated generation Work and returns a claim-bearing result plus a graph representation for a product-line model. This is the transformation branch: C.35 names the Method, Work when performed-work reliance is current, source and result objects, rules, preserved interfaces, lost manufacturing constraints, and transformation trace. Restore and check the manufacturing constraints before treating the output as a buildable design.
+**Graph grammar or model transformation.** A designer applies a graph grammar to a product-line model. The new graph shows parts with matching connectors. The source also specifies the clearance a tool needs to reach each connector during assembly. Follow the replacements from source to result. The rule matched the connector types and omitted the clearances. Two layouts can fit this graph even though only one leaves room for the tool. Recover the dimensions and check access in the intended assembly order before relying on buildability. This is the transformation branch. Identify both models, the Method, rules and trace and, when the particular run matters, the dated Work. State the claim the resulting graph supports.
 
 If the resulting organization is only proposed, it remains modal content in an architecture claim and the graph remains a representation of that proposal, with C.29 used for an unresolved mathematical-representation choice, transfer, or reliance question. Source or result A.22 structures are cited only when their four discriminators independently resolve.
 

@@ -6,12 +6,12 @@ section_id: "C.35:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.35/C.35__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.35 — Assess Generated or Discovered Results for Architecture Use"
   - "C.35:1 — Problem frame"
-line_start: 93739
-line_end: 93855
+line_start: 93944
+line_end: 94060
 dependencies:
   - "A.22"
   - "A.6.M"
@@ -67,7 +67,7 @@ Typical entry phrases:
 
 **Primary working object.** The generated or discovered result on which the next architecture use would rely.
 
-**First useful move.** [Which designs qualify, and what did the generator return on that occasion?](https://fpf.tools/C.35:4) Identify the result and the organization it concerns, then state its supported next use and any condition or limitation that affects reliance. Distinguish supported, refuted and unestablished claims about existing organization from proposals for a possible organization. Keep a proposal modal; add C.30 claim identity when the receiving use needs independent reidentification.
+**First useful move.** Point to what the tool or investigator returned. Identify the arrangement or property the result concerns. For a search, check what the tool or investigator considered and what counted as a match, even if the search returned nothing. If you have no use in mind yet, take a connection or limit from the result or from the question the search was meant to answer. Trace what would become possible or fail if you made, removed or changed it. Consider what this might help someone design, check or explain. For a search, [distinguish which designs qualify from what a particular run returned](https://fpf.tools/C.35:4). State the use you can support and any limits on it. Distinguish supported, refuted and unestablished claims about existing organization from proposals for a possible organization. Keep a proposal modal; add C.30 claim identity when the receiving use needs independent reidentification.
 
 Keep a representation distinct from its represented object when correspondence or representation operations matter. Use `C.30.AD` or `C.30.ASV` for architecture descriptions or views, and `C.29` for a remaining mathematical-representation choice, transfer, or reliance question. Publication detail enters only when availability or form changes the use.
 
@@ -138,7 +138,7 @@ StructuralSynthesisDiscoveryAdequacyNote@Project:
   nextClaimOrRuleRef?:
   receivingClaimKind?:
 ~~~
-The note retains the result, organization, next use and any material limit or return; its fields are included when the selected branch or receiving use needs them. Its EntityOfConcern is the result designated by `resultRef`, not the reference value, representation, publication occurrence, form, or carrier used to reach it.
+Use the longer form for the same four facts and just the further details the recipient needs. For a comparison, use `preservedStructure` for the connections, operations or limits shown to carry over and explain why. In `lostStructure` say what a person could establish or do with the source and can no longer establish or do with the result. Report uncertainty separately (§4). The note’s EntityOfConcern is the result designated by `resultRef`, not the reference value, representation, publication occurrence, form, or carrier used to reach it.
 
 When publication detail is relied on, `publicationFormRef`, `publicationOccurrenceRef`, and `presentationCarrierRef` refer to the form, occurrence, and carrier, respectively; omit every one that the receiving use does not need.
 
@@ -162,7 +162,7 @@ A proposal records a possible or intended organization. To say that this organiz
 
 **What C.35 buys in practice.** The practitioner can keep a useful generated or discovered result without treating it as authority for architecture claims. Architecture use attaches to the result; changing a rendering or file does not silently change the admitted claim, and admitting a carrier does not silently admit claim content.
 
-**Ordinary working move.** Explain the organization concerned, its actual or proposed status, what remains unestablished, and the use the result supports. Stop when the next move and any material limit or return are clear. Claim an obtaining A.22 structure only when its four identity discriminators resolve. Preserve an unestablished claim about existing organization as unresolved and a proposal as modal. Add claim identity, representation, branch, Method, Work, bearer, publication or evaluation detail when the intended use depends on it; use C.29 for an unresolved mathematical-representation choice, transfer, or reliance question.
+**Ordinary working move.** Explain the organization concerned, its actual or proposed status, what remains unestablished, and the use the result supports. Stop when the next move and any material limit or return are clear. Before claiming an existing A.22 structure, identify its constituents, their actual relationships, the constraints that apply and the use under consideration. Say when evidence leaves the present arrangement uncertain. Describe a proposal as what someone could or intends to build. Add claim identity, representation, branch, Method, Work, bearer, publication or evaluation detail when the intended use depends on it; use C.29 for an unresolved mathematical-representation choice, transfer, or reliance question.
 
 **Not this pattern when.** If the current question is how to search, choose, measure, decide, authorize, publish, govern a reusable generator, govern a cultural-evolution case, or run the work itself, use the pattern that defines or decides that question first, including `C.36` for the cultural-evolution relation bundle. Use C.35 only when a generated or discovered result must be admitted or rejected before another architecture claim relies on it.
 

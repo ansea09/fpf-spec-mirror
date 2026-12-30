@@ -6,12 +6,12 @@ section_id: "D.2:5"
 section_title: "Archetypal Grounding (Worked Slice)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.2/D.2__008_archetypal-grounding-worked-slice.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "D.2 — Identify Who May Benefit or Bear Harm"
   - "D.2:5 — Archetypal Grounding (Worked Slice)"
-line_start: 113582
-line_end: 113589
+line_start: 113960
+line_end: 113967
 dependencies:
   - "A.1"
   - "A.15"
@@ -35,5 +35,5 @@ A product team wants to reduce service cost by making a medical device harder to
 
 This is a possible consequence of the restriction, with its likelihood and extent still to be established. The next question is which service restriction, if any, addresses the hazard without imposing avoidable access harm. That question and the connected sides complete the present `D.2` recognition; `D.3` can describe their tension from this account.
 
-If a decision on the restriction follows, compare its expected protective contribution with the possible harm to people who rely on local repair. Consider an alternative that preserves a qualified local service. If the claims conflict, use `D.4` to compare responses and identify who may change the restriction or accept any remaining harm. Use `C.11.DUA` if the contribution, feasibility or burden of a proposed inquiry or protective requirement remains in question. If asked only who could be affected, the team can already report the parties and the uncertainty about delayed access.
+If a decision on the restriction follows, compare its expected protective contribution with the possible harm to people who rely on local repair. Trace the hazard the team wants to reduce to the repair steps that could cause it or catch it. Take one such operation that the proposed restriction would change. Investigate whether a local provider could qualify for it or whether only that part of the service would have to move. Check what each arrangement would require of those who rely on the service. If the claims conflict, use `D.4` to compare responses and identify who may change the restriction or accept any remaining harm. Use `C.11.DUA` if the contribution, feasibility or burden of a proposed inquiry or a measure to protect those at risk remains in question. If asked only who could be affected, the team can already report the parties and the uncertainty about delayed access.
 

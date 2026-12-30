@@ -6,12 +6,12 @@ section_id: "E.17.1:13"
 section_title: "Bundle Anatomy and Member Discipline"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.1/E.17.1__014_bundle-anatomy-and-member-discipline.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.17.1 — Viewpoint Bundle Library - Reusable Viewpoint Reference Bundles"
   - "E.17.1:13 — Bundle Anatomy and Member Discipline"
-line_start: 132061
-line_end: 132100
+line_start: 132478
+line_end: 132517
 dependencies:
   - "A.16.0"
   - "A.22"
@@ -61,7 +61,7 @@ A shared prefix does not make a coherent bundle. A coherent bundle should answer
 - *which governance perspectives are required for a service review?*
 - *which research-method viewpoints recur across inquiry reports?*
 
-If the member viewpoints do not share that family-level purpose, the result is not one bundle but an uncurated catalogue fragment.
+Compare the questions to be answered on successive uses. Which distinctions recur, which viewpoints supply them and when can one stand in for another? Use §4.3 to test their compatibility and §17.2 when earlier lists are available. If the member viewpoints do not share that family-level purpose, the result is not one bundle but an uncurated catalogue fragment.
 
 #### E.17.1:13.3 - Thin bundles, rich annexes
 

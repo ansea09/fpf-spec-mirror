@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.15.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.15 — Pattern Change, Edition Continuity, and Impact Analysis"
-line_start: 130688
-line_end: 130940
+line_start: 131109
+line_end: 131361
 dependencies:
   - "C.18"
   - "C.19"
@@ -45,7 +45,7 @@ Use this pattern when an existing FPF pattern is being corrected, clarified, reo
 
 The primary `EntityOfConcern`—the thing being changed—is one existing FPF pattern edition. The candidate is its proposed successor. For a proposed replacement, give the candidate with a bounded account of what changed, which uses it affects, which predecessor contributions remain and what has been checked. When asked to assess the effects of someone else’s candidate, return that account on the proposed editions. Put that account in the decision, review, campaign, or landing result that needs it; this pattern does not require a separate trace object.
 
-**First useful move.** For a replacement still to be developed, identify what the recipient needs to retain or gain from the change and use that to construct the candidate. Where there are consequentially different possible repairs, compare them for that use. When assessing an actual candidate, put it beside its predecessor and state what changes for the reader.
+**First useful move.** For a replacement still to be developed, identify what the recipient needs to retain or gain from the change. Try the old explanation under the new conditions, starting with what the reader has. Find the first claim or operation that now lacks support, if any (§4.5). Try supplying that premise, changing the operation or making an existing explanation reachable there (E.8 §4.2). If the content already suffices, try the direct repair under §4.4. Where there are consequentially different possible repairs, compare them for that use. When assessing an actual candidate, put it beside its predecessor and state what changes for the reader.
 
 > A reader or user who relied on `<predecessor passage>` may now read, do, check, or conclude `<difference>`.
 
@@ -125,7 +125,7 @@ Keep hard constraints separate from quality comparisons. A failed identity rule,
 
 #### E.15:4.5 - Preserve the predecessor by independent probes
 
-For a material rewrite, derive a predecessor-use inventory from the predecessor before relying on the author's preservation map. Include each distinct working situation, first move, input, condition, warrant, result, prohibition, example function, consequence, source-derived contribution, and consumer-facing promise that the predecessor carried.
+For a material rewrite, derive a predecessor-use inventory from the predecessor before relying on the author's preservation map. Include each distinct working situation, first move, input, condition, warrant, result, prohibition, example function, consequence, source-derived contribution, and consumer-facing promise that the predecessor carried. For a method, try it from the material the reader would have before seeing the answer. Which inputs and operations did the reader have to find or devise? Follow how the text helped them obtain each one, including any move supplied only in a diagram or example.
 
 Then test each probe against the candidate:
 
@@ -185,7 +185,7 @@ An identifier is spelled correctly everywhere except one explanatory sentence. T
 
 A relation passage is ontologically exact but has grown into two pages of qualifications that hide the first action. The candidate restores one readable explanation and keeps the exact relation test in the assurance section.
 
-Because a substantial rewrite can lose ideas, the author independently inventories the predecessor's entry, action, grounds, conditions, examples, and prohibitions, then reads the whole candidate for what an intended user can recover from its public explanation. If every semantic function remains, the result may be Δ-1 or Δ-2 depending on whether a normative clarification also occurred; the word count does not decide.
+Because a substantial rewrite can lose ideas, the author independently inventories the predecessor's entry, action, grounds, conditions, examples, and prohibitions, then reads the whole candidate for what an intended user can recover from its public explanation. To see whether the split works, try the first choice without the full test. Can the reader recognise when the test is needed and reach it before committing? If every semantic function remains, the result may be Δ-1 or Δ-2 depending on whether a normative clarification also occurred; the word count does not decide.
 
 #### E.15:5.3 - One-word semantic change with dependent consumers
 

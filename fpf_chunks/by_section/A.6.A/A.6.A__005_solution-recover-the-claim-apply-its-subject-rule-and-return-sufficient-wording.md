@@ -6,12 +6,12 @@ section_id: "A.6.A:4"
 section_title: "Solution - Recover the claim, apply its subject rule and return sufficient wording"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.A/A.6.A__005_solution-recover-the-claim-apply-its-subject-rule-and-return-sufficient-wording.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.A — Affordance and Action-Invitation Precision Restoration (ACT-INV)"
   - "A.6.A:4 — Solution - Recover the claim, apply its subject rule and return sufficient wording"
-line_start: 26356
-line_end: 26656
+line_start: 26488
+line_end: 26790
 dependencies:
   - "A.15"
   - "A.16"
@@ -62,8 +62,8 @@ Use A.6.A when the intended claim or question remains unclear for the receiving 
 #### A.6.A:4.0a - Operational repair sequence
 
 1. **Recover the statement and receiving use.** Read the sentence with its source context. State which interpretation, decision or action the reader needs it for.
-2. **Compare the live interpretations.** Consider a physical opportunity, its detection, an operator prompt, a social response, a candidate inquiry, a proposed clarification, a learned policy tendency or a control option. Also consider an actual evaluation, ability, commitment or Work claim when the sentence supports that reading. Use §4.3 as a menu, not a required classification.
-3. **Select what the grounds support.** State the intended interpretation and why a consequential rival is excluded. If the grounds do not choose, preserve the rival meanings and return the fact or question that would distinguish them. A short note is useful when a later decision needs those grounds; it is not a prerequisite to every repair.
+2. **Compare the live interpretations.** Ask what someone could do or find out here. Change the prospective actor or the site. Keep them fixed and change who detects the cue, or what the instruction says, where these changes are possible. Which change would matter to what the sentence asserts? Consider a physical opportunity, its detection, an operator prompt, a social response, a candidate inquiry, a proposed clarification, a learned policy tendency or a control option. Also consider an actual evaluation, ability, commitment or Work claim when the sentence supports that reading. Use §4.3 as a menu, not a required classification.
+3. **Select what the grounds support.** Look at the surrounding instructions, what the speaker refers to next or what they can clarify. State each supported interpretation. Exclude a consequential rival only on the grounds that rule it out. If the grounds do not choose, preserve the rival meanings and return the fact or question that would distinguish them. A short note is useful when a later decision needs those grounds; it is not a prerequisite to every repair.
 4. **Recover the subject and relevant conditions.** Name the site, would-be actor, action and other participants only to the extent that they determine the claim. For an obtaining relation, recover its direct predicate and any needed occurrence identity under A.6.REL. For an inquiry, state the question and what an answer would resolve. A menu label supplies neither result.
 5. **Express the first useful result.** Return a sufficient ordinary sentence, supported bounded claim, explicit question or missing basis. Use one of §4.5's optional forms only when the receiving use needs it. Separate a detector, viewpoint, source or representation when that distinction changes the result.
 6. **Continue from that result.** Apply the subject pattern for a needed evaluation, Method selection, WorkPlan, actual Work, authority, gate or evidence claim. Use A.6.B for the actual boundary-bearing claim. Stop when the receiving question is answered; wording recovery creates no extra invitation occurrence to establish first.
@@ -154,9 +154,11 @@ Consider these candidate meanings and any source-local alternative that can chan
 
 * In **ecological and embodied** contexts, consider the physical-opportunity reading, while checking whether the claim instead concerns its perception or detection.
 * In **operator-interface, alarm, or operator-panel** contexts, consider the interface-prompt and control-option readings, retaining both only when the sentence makes both claims. If the wording instead claims module interface, functional port, API, protocol, signature, interface specification, or service-access compatibility, use `A.6.RSIR`, `A.6.M`, `A.6.F`, or `A.6.0` according to the recovered EoC rather than treating the cue as an action invitation.
-* In **epistemic exploration** contexts, "this suggests probing, formalizing, or reframing" can mean an inquiry question, candidate investigation or proposed clarification. Recover that result directly.
+* In **epistemic exploration** contexts, "this suggests probing, formalizing, or reframing" can mean an inquiry question, candidate investigation or proposed clarification. Recover any question or proposal the source already gives. To propose one, try the step the draft leaves open. Which readings would lead to different answers, and what would distinguish them? For a proposed formalization, try expressing each reading and interpreting it back in the original scope. Compare the choices left open (A.6.3.RT.OE.LR §4.4.1). For an unexpected observation, compare a change in the subject with a change in how it was observed. Look for a prediction on which the accounts differ. Keep your proposed question distinct from one the source posed.
 * In **learned world-model, active-inference, or policy** contexts, consider a learned policy tendency and a control option as different readings. A model state does not by itself establish a control decision, duty or performed action.
 * If the difficulty is what **better, worse, fit, or merit** means in the judgement, use **C.16.Q**.
+
+For a claim that someone can act in time, trace the steps from the present state and work back from each deadline. Check whether the proposed steps fit together with the performers and means available. For a guarantee, each choice must work with what the actor can know by then (A.3.2.DE §4.1.1).
 
 #### A.6.A:4.4 - Recover details that change the result
 

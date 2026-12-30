@@ -6,12 +6,12 @@ section_id: "E.17.AUD.OOTD:5"
 section_title: "Archetypal grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.AUD.OOTD/E.17.AUD.OOTD__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.17.AUD.OOTD — Clarify the Primary Subject of a Publication Unit (PublicationUnit Primary-Subject Discipline)"
   - "E.17.AUD.OOTD:5 — Archetypal grounding"
-line_start: 135426
-line_end: 135498
+line_start: 135833
+line_end: 135905
 dependencies:
   - "A.10"
   - "A.15"
@@ -62,7 +62,7 @@ Either finding can guide an interface decision. Where a broader assessment also 
 An incident note begins as a comparative review of timing variance and operator context.
 It ends as if it already recommends a production action.
 
-The incident may stay the primary subject while the move changes from comparison to recommendation. Mark the change if the reader needs both. To communicate an existing approval, cite its authoritative outcome and scope. For a status inquiry, identify the pending approval and who holds the authority. Take the proposal and its grounds to that authority when the commission or a duty requires it.
+The incident may stay the primary subject while the move changes from comparison to recommendation. Mark the change if the reader needs both. To communicate an existing approval, cite its authoritative outcome and scope. For a status inquiry, check what the applicable rule and the available decisions establish. Was approval required, granted, deferred, refused or still pending? If a decision is outstanding, identify who can make it. Take the proposal and its grounds to that authority when the commission or a duty requires it.
 
 Use `C.11` if the new text chooses among already available actions. If an actual approving communication and an instituted permission matter, keep the `A.2.9` communicative Work and the `A.2.8.PER` grant relation separate. Use `A.21` only when a current `OperationalGate(profile)` publishes a gate decision.
 
@@ -80,10 +80,10 @@ If the commissioned question is the packaging strategy itself, inspect what the 
 #### E.17.AUD.OOTD:5.4 - Unit stabilizes and bounded comparison becomes primary
 
 A review note first shifts between the selected interface boundary, the move it is making over the current evidence, and the rollout implications around that boundary.
-Suppose the incident log records the catalogue sending an update and checkout rejecting it. The reviewer narrows the note to the interface question the incident raises:
-`The catalogue sent an update and checkout rejected it. Which of the two proposed interfaces would tell the shop operator that checkout rejected the update? Trace a rejection through each interface to what the shop operator can see.`
+Suppose the incident evidence establishes that the catalogue sent an update and checkout rejected that same update. The review group asks for a question to put to the designers before selecting an interface. The reviewer opens the note with its scope. “The operator needs to recognise rejection in time to respond. We are asking how to compare the two proposals for this purpose. Rollout remains outside this enquiry.”
+`The catalogue sent an update and checkout rejected it. Which of the two proposed interfaces would tell the shop operator that checkout rejected the update? Trace a rejection through each interface to what the shop operator can see. Could a timeout with no rejection give the operator the same message? Trace other possible outcomes to what the operator could learn from the reply or a permitted status lookup. Include a late or missing reply where possible. Can the operator recognise rejection of this particular update when the answer is needed?`
 
-At that point the same unit already holds one stable primary subject, one carried comparison move, and one outside-work boundary.
+The note now frames a comparison of the two interfaces for one use. Readers can see why recognition matters and what remains to be established. The note makes no finding about either design.
 `PublicationUnit Primary-Subject Discipline` has done its job.
 If the remaining question is now one bounded comparison between the already pinned options over the same evidence, use `E.17.ID.CR` for that contrast. The unit needs no further stabilization for this purpose.
 
@@ -108,7 +108,7 @@ A release-readiness group needs one packet for one meeting. The packet contains 
 2. **Incident evidence** — summarizes the observations that discriminate between those alternatives.
 3. **Rollout constraints** — states constraints the later approval decision must respect, without assigning work or granting approval.
 
-The local one-subject heuristic does not force three documents. The packet has one umbrella subject that fits all three sections—`the evidence and constraints needed to review the interface-boundary choice`—and one bounded use: inform the review, not approve rollout. Keeping the three section-level subjects together avoids navigation and synchronization cost, and the headings distinguish each section’s move from the others.
+The local one-subject heuristic does not force three documents. The packet has one umbrella subject that fits all three sections—`the evidence and constraints needed to review the interface-boundary choice`—and one bounded use: inform the review, not approve rollout. The headings distinguish the three moves. Compare the work of locating and keeping separate accounts in step with the work of finding and updating the relevant sections in one packet.
 
 An unsectioned version is rejected because readers cannot see the subject and move changes. A short narrative with only one small shift may instead declare that transition. Reconsider separate publication when the rollout section starts assigning responsibility, serves another audience, needs independent reuse, or becomes an approval input with its own reliance boundary. Split if a section in the packet cannot meet those needs or the split saves enough work or risk to justify maintaining the connection.
 

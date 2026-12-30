@@ -6,12 +6,12 @@ section_id: "G.Core:8"
 section_title: "Common anti-patterns and how to avoid them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.Core/G.Core__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.Core — Discipline SoTA Kit Invariants, Defaults and Refresh Triggers (Part G)"
   - "G.Core:8 — Common anti-patterns and how to avoid them"
-line_start: 154180
-line_end: 154202
+line_start: 154662
+line_end: 154684
 dependencies:
   - "A.15.3"
   - "A.19"
@@ -35,23 +35,23 @@ keywords:
 ### G.Core:8 - Common anti-patterns and how to avoid them
 
 * **Anti-pattern:** Restating CN‑Spec/CG‑Spec rules inside a `G.x` “for convenience”.
-  **Avoid:** cite the applicable specification (`A.19.CN`, `G.0` or both) through `CC‑GCORE‑CN‑CG‑1`.
+  **Repair.** Cite the applicable specification (`A.19.CN`, `G.0` or both) through `CC‑GCORE‑CN‑CG‑1`.
 
 * **Anti-pattern:** Adding a fourth guard status (“unknown”, “maybe”, “probe-only”) as a separate decision value.
-  **Avoid:** keep guard domain tri‑state; express “probe-only” as policy/branching and record via pins/audit.
+  **Repair.** Use `pass`, `degrade` or `abstain`. When an input is unknown, apply the rule for this case in the specified policy (§4.1). Missing information alone gives no permission to proceed. Where only a probe is permitted, record which rule and branch apply in the audit record.
 
 * **Anti-pattern:** Treating mandatory invariants as “defaults” to centralize them.
-  **Avoid:** Cite mandatory invariants through their `CC‑GCORE‑*` items and governing definitions. Reserve the Default Governing Definition Index for defaults, including constants and conditional default rules.
+  **Repair.** Cite mandatory invariants through their `CC‑GCORE‑*` items and governing definitions. Reserve the Default Governing Definition Index for defaults, including constants and conditional default rules.
 
 * **Anti-pattern:** Turning partial orders into scalar ranks silently.
-  **Avoid:** report what the declared comparator established about its operands. To obtain a frontier, apply the dominance rule to the candidate domain (C.18). Use G.5-3 to select candidates or G.5-6 to declare members already fixed for this use. Use an explicit policy for a total order. To rank by a scalar summary, establish that the comparator is admitted for this use (CC‑GCORE‑SET‑1).
+  **Repair.** Report what the declared comparator established about its operands. To obtain a frontier, apply the dominance rule to the candidate domain (C.18). Use G.5-3 to select candidates or G.5-6 to declare members already fixed for this use. Use an explicit policy for a total order. To rank by a scalar summary, establish that the comparator is admitted for this use (CC‑GCORE‑SET‑1).
 
 * **Anti-pattern:** Competing defaults scattered across multiple patterns.
-  **Avoid:** Default Governing Definition Index; delegate duplicate statements to the one governing definition.
+  **Repair.** Use the Default Governing Definition Index. Refer each duplicate to the one governing definition.
 
 * **Anti-pattern:** Local trigger tokens without canonical mapping.
-  **Avoid:** provide/cite a `TriggerAliasMap` with namespace‑qualified aliases.
+  **Repair.** Supply or cite a `TriggerAliasMap` with namespace‑qualified aliases.
 
 * **Anti-pattern:** Breaking public CC ids during dedup.
-  **Avoid:** convert to delegation items; preserve IDs.
+  **Repair.** Keep each public CC ID. Make its entry point to every `CC‑GCORE‑…` item that governs the check (§4.5).
 

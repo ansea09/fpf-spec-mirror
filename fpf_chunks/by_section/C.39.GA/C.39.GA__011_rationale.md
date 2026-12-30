@@ -6,12 +6,12 @@ section_id: "C.39.GA:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.GA/C.39.GA__011_rationale.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.GA — Restore a Missing General Argument"
   - "C.39.GA:10 — Rationale"
-line_start: 100201
-line_end: 100204
+line_start: 100553
+line_end: 100556
 dependencies:
   - "C.39.RO"
   - "C.39.SA"

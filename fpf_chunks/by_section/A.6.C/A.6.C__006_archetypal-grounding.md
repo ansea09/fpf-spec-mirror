@@ -6,12 +6,12 @@ section_id: "A.6.C:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.C/A.6.C__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.C — Contract Unpacking for Boundaries"
   - "A.6.C:5 — Archetypal Grounding"
-line_start: 17936
-line_end: 18113
+line_start: 18056
+line_end: 18235
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -121,6 +121,8 @@ The draft leaves open whether “Devices must not exceed 20V” is a device-beha
 
 **(B-PER) Compact permission replay (only when the permission branch is live)**
 
+The identifiers below are local to this example. No identity of participants or occurrences with A.6 §5.8 is assumed.
+
 *Situation:* “`ReleaseAuthoritySystem`, acting as release grantor under assignment `ReleaseGrantor-A`, approved `DeploymentAgent-A`, acting under assignment `Operator-A`, to deploy `Release-4711` after preflight.”
 
 **Unpack + classify:**
@@ -167,7 +169,7 @@ The progress guarantee needs its semantic or operational meaning. For the illust
 
      For a disputed interaction, an A.10 path links this result to `MessageTrace-42`, `ConformanceRunRecord-T1`, and `ProtocolAuditRecord-42` carriers.
 
-Suppose the writer takes “progress” to mean that a waiting buyer will receive some message. A status message can meet that condition on every enquiry while the buyer never receives a decision. To promise a decision, change the condition being tested. Can the supplier keep sending status updates forever? Even if it cannot, establish separately what bounds the wait. Completion of `Trace-42` does not settle either question (§4.3). [Follow the request even through retries](https://fpf.tools/A.6:5.2).
+Suppose the writer takes “progress” to mean that a waiting buyer will receive some message. A status message can meet that condition on every enquiry while the buyer never receives a decision. A promise to deliver a decision needs its own terms (§4.1). To check what the protocol ensures, look for a permitted run in which a covered enquiry never brings the buyer a decision, even if status updates continue forever. Even if every covered enquiry eventually brings a decision, check separately whether the wait has a common upper bound. Completion of `Trace-42` does not settle either question (§4.3). [Follow the request even through retries](https://fpf.tools/A.6:5.2).
 
 **(D) Socio-technical “SLA + audit trail” boundary**
 
@@ -178,7 +180,7 @@ Suppose the writer takes “progress” to mean that a waiting buyer will receiv
 
 * **Promise content (service promise clause, when present):** a responsiveness promise for a defined incident class and window is separate from the SLA's generic prescription.
 * **Description/publication:** SLA publication (and its views for different audiences).
-* **Scope from the source:** the promise covers only Severity-1 incidents. The scope definition remains L. A separate rule that uses it as a condition for entering or continuing a named application gives an A claim.
+* **Scope from the source:** the four-hour clause covers only Severity-1 incidents. If the provider made that promise on these terms, it has the same scope. The scope definition remains L. A separate rule that uses it as a condition for entering or continuing a named application gives an A claim.
 * **D:** the SLA clause generically requires the covered Provider to respond within 4 hours for Severity-1 incidents; only Severity-1 is covered. Claim that actual provider `ProviderSystem-A` bears the four-hour duty only after the SLA's individualizing rule and required actual basis establish one A.2.8 commitment; otherwise keep the clause generic.
 * **Evidence source clause:** the draft names ticket logs as evidence; it supplies no measured response interval.
 * **E — additional hypothetical response evaluation:** suppose admitted system `SLAEvaluator-A` performed `ResponseEvaluation-Ticket-17 : U.Work` over Severity-1 ticket `Ticket-17` under the declared clock and measurement method.
@@ -195,7 +197,7 @@ Suppose the writer takes “progress” to mean that a waiting buyer will receiv
 
 A buyer asks for a repair proposal. The supplier counters with an offer to deliver an assessment. Without evidence of the governing terms, neither document alone tells us what the supplier owes. Suppose the supplier agrees to develop the requested proposal. The supplier hires an expert. Under §4.1, trace separately what the supplier promised the expert and what the expert promised in return. The supplier may need the opinion for its chosen approach while remaining free to prepare the proposal another way.
 
-Now vary the buyer's terms. Requiring an opinion before accepting a proposal makes that opinion a prerequisite. Ordering a consultation obliges the supplier to arrange the consultation itself. The same supplier may face both demands. In neither case need the expert be authorised to accept the proposal for the buyer. And if the parties adopted the counteroffer instead, even an adverse assessment can complete the order for an assessment.
+Now vary the terms the parties adopt. If the buyer can accept a proposal only with an expert opinion, the opinion is a prerequisite for acceptance. If the supplier undertakes to arrange a consultation, it must arrange it even if the buyer can accept the proposal without the opinion. Both clauses can apply together. In neither case need the expert be authorised to accept the proposal for the buyer. And if the parties adopted the counteroffer instead, even an adverse assessment can complete the order for an assessment.
 
 Suppose the expert is to warn the supplier in time to change its plans. An early forecast can discharge that undertaking while the outcome remains unknown. Check what was still open to the supplier when the forecast arrived (§4.1). A warning delivered after the last chance to revise comes too late. Ignoring a timely warning does not make it late.
 

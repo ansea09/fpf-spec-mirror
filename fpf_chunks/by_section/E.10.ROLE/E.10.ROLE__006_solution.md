@@ -6,12 +6,12 @@ section_id: "E.10.ROLE:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.ROLE/E.10.ROLE__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.10.ROLE — Recover What “Role” Means in This Claim"
   - "E.10.ROLE:4 — Solution"
-line_start: 126102
-line_end: 126147
+line_start: 126531
+line_end: 126568
 dependencies:
   - "A.2"
   - "A.2.1"
@@ -43,7 +43,7 @@ Use the sentence's intended claim, not the trigger word, to select the result.
 4. Apply the selected pattern only as far as the receiving claim needs. Add a Tech designation, occurrence identity, predicate, assertion, reference, evidence, or assurance only when omitting it would change truth, action, reuse, or reliance.
 5. For one recovered claim, stop when you have selected its particular object or relation and the applicable pattern. Otherwise identify the claim that lacks a governing rule (`missing-governor`), state what information is missing, or return the quote-only or ordinary-non-use result.
 
-The same phrase can carry several claims. Give each its direct rule and keep the connection the reader needs. “Alice reviewed the manuscript under her assignment” depends on the work and the assignment being hers for this manuscript. Ambiguity alone leaves it open which claim is meant.
+The same phrase can carry several claims. Give each its direct rule and keep the connection the reader needs. For a claim of work under an assignment, check that the assignment covers that performer, task and occasion ([§5.1](https://fpf.tools/E.10.ROLE:5.1)). Ambiguity alone leaves it open which claim is meant.
 
 Use A.6.C **Contract Unpacking for Boundaries** only when its contract-like boundary-language trigger holds; otherwise apply the direct rule for each recovered claim. Do not create a multi-claim record or an umbrella role object.
 
@@ -67,15 +67,7 @@ If the recovered claim leaves a direct-participation, reusable-declaration, inte
 
 #### E.10.ROLE:4.2 - The Ordinary Wording as a Result
 
-Ordinary repaired wording is enough. This example assumes that the source establishes the stated evidence use. Include `blocked overread` only when independent local evidence makes that rejected reading plausible and the boundary changes the receiving use:
-
-```text
-source sentence: the report played a role in approval
-recovered sentence: reviewers used Report-R as evidence for ApprovalClaim-C
-applicable rule: the established evidence-use relation; A.10 only if its source-to-use account remains implicit or must be replayed
-blocked overread: Report-R has no system-role assignment by this claim
-stop: ApprovalClaim-C remains the current question
-```
+Use ordinary wording as soon as it conveys the supported claim. For a use of an episteme, recover the relation at issue (§4). If someone is said to have relied on it, establish which content they used, for what purpose and whose use the evidence supports. A statement that someone relied on a claim leaves open whether its grounds were adequate ([§5.2](https://fpf.tools/E.10.ROLE:5.2)). Include a `blocked overread` only when independent local evidence makes that reading plausible and the boundary changes the receiving use.
 
 No separate repair record is required unless another named use must inspect or reuse the decision.
 

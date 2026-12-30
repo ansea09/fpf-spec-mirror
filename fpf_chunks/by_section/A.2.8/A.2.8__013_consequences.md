@@ -6,12 +6,12 @@ section_id: "A.2.8:10"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.8/A.2.8__013_consequences.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.8 — U.Commitment — Individual Duties to Act or Refrain"
   - "A.2.8:10 — Consequences"
-line_start: 9581
-line_end: 9596
+line_start: 9679
+line_end: 9694
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -44,7 +44,7 @@ keywords:
 **Benefits**
 
 - Generic policy content and actual duty no longer collapse.
-- Actual bearers are directly recoverable.
+- Practitioners can trace a duty to the actual bearer where the rule and facts identify one.
 - The reader can identify the modality, scope, referents and validity.
 - Assignment and responsibility independence is explicit.
 - Assurance is added for a named claim that needs it.

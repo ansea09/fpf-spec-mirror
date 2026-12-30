@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.13.IP.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.13.IP — Infer an Agent’s Policy or Aim from Its Actions"
-line_start: 33121
-line_end: 33231
+line_start: 33250
+line_end: 33360
 dependencies:
   - "A.13"
   - "A.6.CO"
@@ -29,7 +29,7 @@ keywords:
 ## A.13.IP - Infer an Agent’s Policy or Aim from Its Actions
 
 **Type:** Method
-**Status:** Draft
+**Status:** Stable
 
 ### A.13.IP:1 - Problem frame
 
@@ -51,7 +51,7 @@ Several aims can favour the same move. An option you can see may never have been
 
 Choose the occasion before the action became inevitable. [Who could change the course of events](https://fpf.tools/A.13:4.1)? Separate the agent’s proposal, another party’s selection, execution, the result and what you learnt about it. Follow the result back through possible substitutions. If the agent had no choice at that step, look earlier or elsewhere for the decision. You may still have learnt a constraint.
 
-Recover what the agent could do, what it could tell then, what it considered and what consequences it could anticipate. Include continuing as before, asking, waiting and declining where possible. For a group, find the local choices and how they combined. Compare agents acting on different information before assuming the group pursued one aim. Distinguish what an agent was allowed to do from what it could actually do.
+Use the rules, available resources and time to reconstruct what the agent could do. What could the agent observe directly, recall or learn from others by then? For a message, distinguish what was sent from what the agent could see. Look for an inquiry, a draft or a recorded comparison before the choice to find what it considered and what consequences it anticipated. If those traces are missing, keep alternative accounts of what it noticed and could foresee. Include continuing as before, asking, waiting and declining where possible. For a group, find the local choices and how they combined. Compare agents acting on different information before assuming the group pursued one aim. Distinguish what an agent was allowed to do from what it could actually do.
 
 #### A.13.IP:4.2 - Construct rival accounts
 
@@ -67,7 +67,7 @@ Keep the same rule across the occasions on which you claim it held. If it could 
 
 For a common weighted sum of comparable scores, subtract each rival’s scores from the chosen scores. Weight the differences and require the sum to be nonnegative. Use the same weights in all those inequalities, with the restrictions warranted for that agent. Solve them together. With uncertain consideration sets, repeat for each jointly possible history and keep each fit with the history that permits it. A set of weights remains possible if it fits at least one history. With one strict order and no numerical scores, [test the ranking directly](https://fpf.tools/C.40:4.8.4).
 
-**If actions have probabilities.** For each account find how likely it makes the observed record, including any selection. For a finite set of paths, add the joint probabilities of each path and the record. Multiply the probability of each step by that of the next given what came before. For continuous observations use ranges or comparable densities. To [update relative support](https://fpf.tools/MMP.13:4), multiply each prior weight by its likelihood and divide by the sum of the products if finite and positive. Justify the initial weights and the model of observation. If two accounts give identical probabilities for all records the arrangement can produce, those observations cannot change their relative support. For an evolving hidden condition, [predict the next state before updating on the next reading](https://fpf.tools/A.3.3.PI:4.4) under the appropriate order of action and observation.
+**If actions have probabilities.** For each account find how likely it makes the observed record, including any selection. For a finite set of possibilities, divide the histories into mutually exclusive paths covering them all. For example, a route can be closed and a dispatcher can intervene on the same trip. Count that combination once. For each path, multiply the successive probabilities conditional on what came before, including the probability of obtaining this record on that path. Add the products. For data conditional on having been selected, use the distribution in the selected sample. If selection itself is evidence, calculate the joint probability of selection and the record, counting selection once. For continuous observations use ranges or comparable densities. To [update relative support](https://fpf.tools/MMP.13:4), multiply each prior weight by its likelihood and divide by the sum of the products if finite and positive. Justify the initial weights and the model of observation. If two accounts give identical probabilities for all records the arrangement can produce, those observations cannot change their relative support. For an evolving hidden condition, [predict the next state before updating on the next reading](https://fpf.tools/A.3.3.PI:4.4) under the appropriate order of action and observation.
 
 **If an action buys a later opportunity.** How much of the attraction lies in the immediate reward and how much in the situation the action brings about? Even a complete rule for choosing can leave that split open. Suppose the agent maximises the expected discounted sum of bounded rewards. Keep the same feasible policies, expectations about transitions and rule for breaking ties. Check that the agent can still make exactly the same distinctions before each choice. A reward observed along the way can itself reveal which action to take.
 

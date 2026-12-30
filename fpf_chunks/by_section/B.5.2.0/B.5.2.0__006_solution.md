@@ -6,12 +6,12 @@ section_id: "B.5.2.0:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2.0/B.5.2.0__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.2.0 — Question Form for Entering Abduction (U.AbductivePrompt)"
   - "B.5.2.0:4 — Solution"
-line_start: 56755
-line_end: 56827
+line_start: 56841
+line_end: 56913
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -43,7 +43,7 @@ keywords:
 #### B.5.2.0:4.1 - Starter canonical species and conditional extension species
 - starter canonical species:
   - `AnomalyStatement` asks how a failure, contradiction or surprising departure from the current model arose.
-  - `ProblemCuePrompt` asks what sustains a difficulty in obtaining an intended result.
+  - `ProblemCuePrompt` can ask what sustains a difficulty in obtaining an intended result. The difficulty may instead be a gap in our account of an ordinary success. Start with the success to be explained. Trace the work back to an effect you cannot account for and ask how it arose. Explain how that effect contributes to the success if the original question calls for the connection (§17).
   - `OpportunityCuePrompt` asks what explains an indicated advantage.
   - `ProbeCuePrompt` asks for explanations of an observation or predicted contrast associated with a stated probe.
 - conditional extension species:
@@ -76,7 +76,7 @@ Resolve the terms against their intended referents and interpretation. These thr
 
 For a forecast, recover the proposal and conditions it concerned. Did reporting it change the plan ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1))? A difference between forecast and outcome can arise even if the forecast was sound for the original proposal. Decide whether to explain the predicted consequence, the revision or what actually followed. Keep their connection when that is what the inquiry asks about.
 
-When you may choose the scope, vary a condition the initiating observation held fixed. Would an explanation adequate for one occurrence still answer the commissioned question? Use C.39.SA:4 when the relevant composition scales or model distinctions are unclear.
+When you may choose the scope, trace how the work and the report came about. Try changing a feature the first observation left fixed, such as who could take part or which events were counted. Would an explanation adequate for one occurrence still answer the commissioned question? Use C.39.SA:4 when the relevant composition scales or model distinctions are unclear.
 
 Distinguish making an existing condition explicit from changing that condition. Use the earlier expression and its recoverable context to establish which happened. If a table drops an essential condition, first restore the damaged expression. When the earlier question cannot be recovered, leave its continuity unresolved; do not carry an earlier answer across the gap as an answer to the new formulation.
 

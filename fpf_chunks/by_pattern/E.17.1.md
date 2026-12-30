@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.17.1.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.17.1 — Viewpoint Bundle Library - Reusable Viewpoint Reference Bundles"
-line_start: 131806
-line_end: 132272
+line_start: 132227
+line_end: 132689
 dependencies:
   - "A.16.0"
   - "A.22"
@@ -157,7 +157,7 @@ A bundle declaration is a bounded claim block inside `G_L`. It states one finite
 Its minimum claim content is:
 
 - one ordinary `familyDesignator`, unique within `G_L` under `R_L`;
-- one target-kind compatibility condition: either the by-value criterion used for this family or a reference that resolves to the ClaimGraph defining or constraining the admitted target kind. If member viewpoints use different fixed target-kind criteria, the declaration states the compatibility rule rather than inventing a common superclass token;
+- one target-kind compatibility condition: either the by-value criterion used for this family or a reference that resolves to the ClaimGraph defining or constraining the admitted target kind. If member viewpoints use different fixed target-kind criteria, compare them against the work the family is to serve. Use the intended questions to distinguish viewpoints needed together from alternatives. For each combination needed together, must one subject meet all its criteria, or will separate accounts concern related subjects? In the latter case state the needed connection. State the compatibility rule rather than inventing a common superclass token;
 - `viewpointRefs`, one finite non-empty set of `U.ViewpointRef` values;
 - optional references that resolve under their applicable schemes to archetypal-grounding examples or sections, with their intended recognition use stated;
 - optional alignment claims naming the source and relation when a correspondence is asserted; and
@@ -213,13 +213,9 @@ An existing catalogue or rendering can already serve the reader. If the question
 ### E.17.1:5 - Archetypal Grounding
 
 
-In FPF, an author can instruct a project to use an already defined viewpoint family without confusing that family with the views or publication faces the project uses later.
+**Importing an existing family (§4.4).** For the difference between template positions and importable references, see §§15.1–15.3.
 
-**System description: hypothetical template instance.** E.17.2 can guide one project to bind local references `r_functional`, `r_procedural`, `r_allocation`, and `r_module` to project P editions inside one constituted catalogue L. Until those bindings and their resolution under `R_L` exist, these names are variables and no reusable TEVB family value is present.
-
-**Governance account: hypothetical family shape.** A project could bind local references for risk, control, compliance, and operations viewpoints in one catalogue declaration. The labels alone are not references or P editions. This example becomes reusable only after that project supplies complete `<G_L, K_L, R_L>`, bindings, and one ordinary family designator.
-
-**Example of importing an existing family in a different field.** Now consider equipment maintenance. Two writers need the same rules for describing a skid. Can the second writer recover the viewpoints the first one used? The first writer cites the admitted catalogue edition S2, the family `S2-Maintenance` and the member reference used for each account. The second writer retrieves that declaration in S2. Under its resolution rule, the reference for the parts account identifies the viewpoint edition for identifying equipment. The reference for the connections account identifies the edition for tracing service connections. Both apply to this kind of equipment. The second writer can import both references and use each for the corresponding account.
+Two writers need the same rules for describing a skid. Can the second writer recover the viewpoints the first one used? The first writer cites the admitted catalogue edition S2, the family `S2-Maintenance` and the member reference used for each account. The second writer retrieves that declaration in S2. Under its resolution rule, the reference for the parts account identifies the viewpoint edition for identifying equipment. The reference for the connections account identifies the edition for tracing service connections. Both apply to this kind of equipment. The second writer can import both references and use each for the corresponding account.
 
 A neighbouring plant uses the same headings, but its connections viewpoint covers electrical feeds only. Copying the headings would leave the rest of the service connections unspecified.
 
@@ -240,7 +236,7 @@ After a recurring family-level use is established, the pattern favours reusing t
 - `CC-VBL-6` Changes to member references, targets, family meaning, or compatibility constraints create another catalogue edition carrying the revised or new family declaration; publication or annex-only change does not reidentify unchanged P.
 - `CC-VBL-7` Multi-bundle imports preserve catalogue provenance. A comparison identifies its predicate, participants, scope and operative interpretation and applies the subject method. A cross-local-sense use additionally retains the F.17 endpoints, obtaining F.9 Bridge and separate `<u,d,r,t>` claim; affirmative reliance needs the same-use A.10 provenance and the applicable ordinary-reliance or named-assurance result under F.9:4.2. Keep only the conclusion supported by these grounds.
 - `CC-VBL-8` E.24.PUB expression, bearing, publication, recurrence, rendering work, and mathematical representation under C.29 remain distinct, grant no viewpoint or view membership, and make no represented world-side relation obtain.
-- `CC-VBL-9` A bundle intended for non-expert reuse should provide references that resolve under their applicable schemes to archetypal-grounding examples or sections for its member viewpoints. Grounding aids recognition but grants no membership.
+- `CC-VBL-9` For non-expert reuse, identify what readers need to recognise to choose or use the members. Where they need help, point to the section or worked contrast that makes the distinction clear. Check that the references resolve under the applicable schemes. Grounding aids recognition but grants no membership.
 
 ### E.17.1:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -315,7 +311,7 @@ A shared prefix does not make a coherent bundle. A coherent bundle should answer
 - *which governance perspectives are required for a service review?*
 - *which research-method viewpoints recur across inquiry reports?*
 
-If the member viewpoints do not share that family-level purpose, the result is not one bundle but an uncurated catalogue fragment.
+Compare the questions to be answered on successive uses. Which distinctions recur, which viewpoints supply them and when can one stand in for another? Use §4.3 to test their compatibility and §17.2 when earlier lists are available. If the member viewpoints do not share that family-level purpose, the result is not one bundle but an uncurated catalogue fragment.
 
 #### E.17.1:13.3 - Thin bundles, rich annexes
 
@@ -400,13 +396,13 @@ This is an example of a possible declaration shape, not a current family. Each l
 
 #### E.17.1:15.3 - Hypothetical research-method shape
 
-A project may likewise consider local variables `r_theory`, `r_experiment`, `r_inference`, `r_limitations`, and, where appropriate, `r_reproducibility`. This list teaches a candidate family shape only. A local inquiry note can import a subset only after the project has constituted L, declared the family with all positions bound, resolved each retained variable to a reference and P, and made omitted members visible in one declaration claim block.
+A project may likewise consider local variables `r_theory`, `r_experiment`, `r_inference`, `r_limitations`, and, where appropriate, `r_reproducibility`. This list teaches a candidate family shape only. Once the project has constituted L and declared the family with all positions bound, the inquiry author can import a subset. Resolve the retained references to their P editions. Identify the source and the omissions in the local subset declaration, leaving the source declaration intact (§§14.1–14.2).
 
 #### E.17.1:15.4 - Cross-family description relation positions
 
 A project may use one materialized local TEVB instance for its design family, another local governance family for program oversight, and another local publication-oriented family for publication faces and forms. `E.17.1` keeps these relation positions reviewable by preserving which catalogue and declaration each viewpoint came from and by preventing a final publication face or form from masquerading as the catalogue itself.
 
-Suppose the pump project publishes two views labelled ‘operations’. The design view describes the order in which the pump is brought into service. The governance view identifies which office can authorize a date change under the project rule. Read the sequence in the design account and the rescheduling rule in the governance account or its cited source. Use each catalogue to recover the conventions for that account. On a page presenting both views, cite the design declaration beside the sequence and the governance declaration beside the rescheduling rule.
+Suppose the pump project publishes two views labelled ‘operations’. The design view describes the order in which the pump is brought into service. The governance view identifies which office can authorize a date change under the project rule. Read the sequence in the design account and the rescheduling rule in the governance account or its cited source. Use each catalogue to recover the conventions for that account. To assess a proposed change, match the operation to be moved with the operation covered by the rule. Check which dates that office may change. Place the operation at the proposed time. Could its prerequisites be met by then? Can the people and equipment still cover the affected work together within the required windows? Check what the accounts establish and seek any missing durations or availability in the schedule and allocations. On a page presenting both views, cite the design declaration beside the sequence and the governance declaration beside the rescheduling rule.
 
 ### E.17.1:16 - Authoring and Review Guidance
 
@@ -450,7 +446,7 @@ Renaming an external alias can leave L unchanged. Changing a family designator i
 
 For a legacy `MultiViewDescribing` list, migrate the groupings worth reusing:
 
-1. Identify the recurring viewpoints and recover their selection grounds and exceptions.
+1. Start with the recurring references in the lists. Compare their coverage rules, the questions the authors intended them to serve and, where available, the questions and grounds in earlier uses. Which viewpoints were selected together, which did the work require and why? Trace exceptions back to the conditions that made a different choice possible or necessary.
 2. To constitute a family, establish every member’s admitted viewpoint edition, their collection and the catalogue declaration.
 3. On import resolve the referenced editions you need. Name any omitted positions in a partial import. Keep earlier references resolvable and preserve exceptions and selection grounds.
 

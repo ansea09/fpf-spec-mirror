@@ -6,12 +6,12 @@ section_id: "B.5.RA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RA/B.5.RA__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.RA — Recover an Argument for Use"
   - "B.5.RA:5 — Archetypal Grounding"
-line_start: 54452
-line_end: 54582
+line_start: 54512
+line_end: 54642
 dependencies:
   - "B.5"
   - "B.5.MPC"
@@ -47,7 +47,7 @@ For the sum of n odd terms beginning at 3, remove the first term from the longer
 
 Mark zero, n and each intermediate position at which the square total is required. The sets forced at consecutive marks tell us exactly which terms go between them. Permute those terms freely. Every resulting order works and every valid order arises this way. A block of length d allows `d!` orders (d choices, then d−1, down to one), so multiply the factorials of the block lengths. For example, with n = 4, requiring 4 after two steps and 16 after four allows `2! × 2! = 4` orders, including 3, 1, 7, 5. Requiring the square at every step forces increasing order.
 
-**Back to the argument.** The extra requirement did the forcing. If only the recorded totals at positions two and four survive, even perfect agreement there cannot establish which order the procedure used. Was the incoming list already sorted, did the procedure sort it, or did someone sort the record later? Compare the input and the emitted order before any editing. If the input was already sorted, matching output leaves open whether a sorting step ran. That claim needs evidence of the step itself.
+**Back to the argument.** It was the square total at every step that forced the order. If only the recorded totals at positions two and four survive, even perfect agreement there cannot establish which order the procedure used. Was the incoming list already sorted, did the procedure sort it, or did someone sort the record later? Compare the input and the emitted order before any editing. If the input was already sorted, matching output leaves open whether a sorting step ran. That claim needs evidence of the step itself.
 
 #### B.5.RA:5.2 - Understanding a drawing-recovery argument
 
@@ -59,7 +59,7 @@ Suppose the key is unavailable. The backup count leaves the decoding route incom
 
 Now suppose a separate plaintext copy in a readable format is available. That gives a different route to the drawing and permits the team to continue without recovering the encryption key for this use. The original encrypted route remains conditional.
 
-The result is a usable recovery choice or a focused request for a missing contribution. A later claim that the opened drawing describes the present equipment requires its own comparison; the file-opening argument answers the immediate recovery question.
+The result is a usable recovery choice or a focused request for a missing contribution. A later claim that the opened drawing describes the present equipment requires identifying the installation and date, then comparing the features relied on in the drawing with the fitted parts and their actual connections. If these cannot be checked, keep that claim open. For now, the file-opening argument answers the immediate recovery question.
 
 #### B.5.RA:5.3 - A projection argument with two grounds and one shared condition
 
@@ -74,7 +74,7 @@ The following outline is an argument map. Braces group premises used together; a
 ```text
 R1: {Dana has relevant expertise; Dana says the rehearsal configuration can display this PDF at 1080p; S}
     --expert-opinion inference--> C
-R2: {the organizer observed the current PDF displayed correctly on P/L/D; S}
+R2: {the organizer saw every page of this PDF displayed correctly at 1080p on P/L/D; the technical assessment accepts that trial as adequate for this use; S}
     --applicable rehearsal result--> C
 ```
 
@@ -126,11 +126,11 @@ A provisional structure makes the missing intermediate result and grounds visibl
     --practical inference--> C: use the hall for this rehearsal
 ```
 
-A is not the premise about the required hours, and F is not another independent reason alongside Noor's report. F depends on the availability claim and the stronger conditional. D is an exposed need for evidence, not a fact extracted from “waste”. The practical argument remains conditional on it and on the other requirements in F. The map therefore recovers both the plausible offered reasoning and what it has not supplied.
+A is not the premise about the required hours, and F is not another independent reason alongside Noor's report. F depends on the availability claim and the stronger conditional. D is an exposed need for evidence, not a fact extracted from “waste”. To justify the recommendation, the group would need grounds for the comparison D, for the feasibility of the full rehearsal F and for using the suggested preference V in this choice. The map therefore recovers both the plausible offered reasoning and what it has not supplied.
 
 **Use the structure to ask the next question.** The availability claim affects every later step, so ask Noor for the interval before making a booking. She replies: “The hall is unbooked from 18:00 to 20:00; another group has it after that.” The actors need 18:00 to 21:00 for the complete run. Preserve Noor's narrower claim; do not revise it into a false claim that the hall is occupied all evening. Replace A's uncertain scope with the two-hour interval. That interval does not supply the required three-hour premise, so the route to F and C fails for the intended session. It is unnecessary to settle the cost comparison to reach this result.
 
-B.5.RR follows that affected route while retaining the usable booking information and last week's explanation. A shorter rehearsal, a different time or the studio can become alternatives, but each changes a condition or opens another argument. The source has not justified any of them merely by losing its first recommendation. If the group changes the task to a two-hour scene rehearsal, reassess the conditional's remaining requirements and the practical comparison for that new use.
+B.5.RR follows that affected route while retaining the usable booking information and last week's explanation. Moving the rehearsal changes the time. Hiring the studio calls for evidence of its availability, suitability and cost. If the group agrees to rehearse a scene for two hours instead, the slot Noor reported is long enough. Check whether the group could actually use the hall for that scene and whether the studio would offer anything worth paying for. The loss of the first recommendation alone settles none of these choices.
 
 **Separate reconstruction from a repair.** Suppose the reader checks room capacity, access for every actor and both venues' charges. Those findings may help construct a better choice argument. They are new grounds obtained by the reader. They do not make the original message complete or turn its ambiguous “free” into a statement about price.
 
@@ -152,5 +152,5 @@ Ask, “Did Noah receive or see this parcel, or infer its arrival from the troll
 
 Noah can be a credible witness to the trolley while the inference about the parcel lacks support. Ask what else moves the trolley and whether this delivery was due to use it. Suppose today's dispatch record explains the trolley’s return after an outgoing delivery. If a witness had seen the parcel and we doubted the report, we would have to examine the testimony. Here the observation stands. The disputed step is from trolley position to arrival.
 
-For a question about what Noah saw, his report suffices. For arrival, seek a receiving record or inspect the parcel. Receipt can settle readiness for collection if it makes the parts available immediately and they stay available. If the parts may have been issued, held or moved, check current availability, for example in the collection record.
+If the report is credible for that observation, it can settle what Noah saw. It can establish what he reported even if you still doubt the observation. For arrival, seek a receiving record or inspect the parcel. Receipt can settle readiness for collection if it makes the parts available immediately and they stay available. If the parts may have been issued, held or moved, check current availability, for example in the collection record.
 

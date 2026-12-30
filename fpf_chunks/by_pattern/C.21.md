@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.21.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.21 — Field Health & Structure (Discipline-CHR)"
-line_start: 70610
-line_end: 70893
+line_start: 70764
+line_end: 71047
 dependencies:
   - "A.10"
   - "A.17-A.18"
@@ -60,7 +60,7 @@ Use this pattern when you need to characterize the health, maturity, or structur
 
 **What this buys.** The practitioner can state and interpret a bounded health claim, compare compatible readings and identify what additional measurement or correspondence a proposed use needs.
 
-**First useful move.** Start with the question about the field and what the recipient will do with the answer. Which practitioners, claims or occasions does the answer concern? Take a condition the recipient must establish and find a Characteristic that bears on it (§4.1). Hold the proposed reading fixed. Could a change in who did what, which cases were observed or when the work took place change the answer or its grounds? If so, recover the missing distinction. State the population or corpus and period covered. If the recipient needs several conditions to hold together, establish which must hold for the same units or at the same time. Report the supported answer. A single reading or a bound can settle the question. Complete any further check or explanation due.
+**First useful move.** Start with the question about the field and what the recipient will do with the answer. Which practitioners, claims or occasions does the answer concern? Try two possible answers. Trace what you would observe about the work in each case. Look for a Characteristic whose values would distinguish the answers (§4.1). Hold the proposed reading fixed. Could a change in who did what, which cases were observed or when the work took place change the answer or its grounds? If so, recover the missing distinction. State the population or corpus and period covered. If the recipient needs several conditions to hold together, establish which must hold for the same units or at the same time. Report the supported answer. A single reading or a bound can settle the question. Complete any further check or explanation due.
 
 **Not this pattern when.** Use C.20 to decide whether the candidate is a discipline, C.16 to construct a measurement, A.19 for comparison or aggregation work, F.9 only when the use relates distinct local senses, E.24.PUB for audience availability, G.12 for a reusable dashboard view, and G.4 for a selected formal acceptance interface. C.21 supplies none of those results merely by naming a health Characteristic.
 
@@ -127,7 +127,7 @@ Every persisted, compared, aggregated or published C.16 measurement coordinate m
 
 Each bullet below names one exact Characteristic and Scale family. A DHC use selects only the coordinates needed by its question.
 
-1. **ReproducibilityRate** — ratio in `[0,1]`, Unit `replicated_claims/tested_claims`, for a nonempty tested population. Identify which claims were actually tested and how they entered the denominator. If several teams tried the same claim, say which results suffice to count it once. Declare the protocol, independent-team condition, source corpus or cohort and time window. A higher ratio means a greater share replicated among the claims tested. An estimate for a wider population also needs grounds for extending the result to the untested claims. To assess the ability to reproduce a body of work, turn the question around. Hold the team fixed across the claims, with the preparation and help its proposed work allows. Count the teams meeting the joint requirement. If only the success count per claim survives, [C.2.2 §4.3.1](https://fpf.tools/C.2.2:4.3.1) gives the possible and guaranteed numbers meeting a threshold and the further information needed to nominate a team. That calculation requires a common set of teams and tests with binary outcomes. An unattempted replication can leave the outcome open.
+1. **ReproducibilityRate** — ratio in `[0,1]`, Unit `replicated_claims/tested_claims`, for a nonempty tested population. Identify which claims were actually tested and how they entered the denominator. If several teams tried the same claim, say which results suffice to count it once. Declare the protocol, independent-team condition, source corpus or cohort and time window. A higher ratio means a greater share replicated among the claims tested. An estimate for a wider population also needs grounds for extending the result to the untested claims. To assess the ability to reproduce a body of work, turn the question around. Hold the team fixed across the claims, with the preparation and help its proposed work allows. For each team apply the stated replication test across the claims, then count the teams that pass it for the body of work. If only the success count per claim survives, [C.2.2 §4.3.1](https://fpf.tools/C.2.2:4.3.1) gives the possible and guaranteed numbers meeting a threshold and the further information needed to nominate a team. That calculation requires a common set of teams and tests with binary outcomes. An unattempted replication can leave the outcome open.
 
 2. **FormalRecognitionStatus** — nominal by default. Values such as `none`, `draft`, `approved`, `withdrawn`, or another lifecycle vocabulary belong to one named standards body and exact status scheme. Use an ordinal only when that scheme itself supplies a lawful order. There is no general `de facto < de jure` ladder and no default health polarity.
 
@@ -141,7 +141,7 @@ Each bullet below names one exact Characteristic and Scale family. A DHC use sel
 
 7. **ClaimsPerArtifact** — ratio; Unit `claims/artifact`, with exact claim segmentation and nonempty artifact population. It measures claim breadth or packing, not support density. Declare a target band when the use needs one; no universal monotone health polarity applies.
 
-8. **SupportAnchorsPerClaim** — ratio; Unit `anchors/claim`, with exact anchor admissibility and segmentation into a nonempty set of claims. It measures support-anchor density, not claim size. It has no universal monotone health polarity.
+8. **SupportAnchorsPerClaim** — ratio; Unit `anchors/claim`, with exact anchor admissibility and segmentation into a nonempty set of claims. It measures support-anchor density, not claim size. For coverage of a finite set, count the distinct claims in scope reached by admissible anchors. Every claim has at least one if and only if that count equals the number of claims in scope. Extra anchors on one claim can raise the average while leaving others without any (§6.2). It has no universal monotone health polarity.
 
 9. **TraditionShareEntropy** — How uncertain is the tradition of one randomly selected contribution? For mutually exclusive, exhaustive categories with shares `pᵢ`, average the information `−log₂ pᵢ` over the draw. This gives Shannon entropy `−Σ pᵢ log₂ pᵢ` bits over positive shares. For a fraction of the maximum divide by `log₂ K` for a fixed set of `K > 1` categories. Hold the population definition, categories, log base and normalization fixed. Higher entropy means greater dispersion on that scale.
 
@@ -153,9 +153,9 @@ Each bullet below names one exact Characteristic and Scale family. A DHC use sel
 
 A discipline-health use may add these coordinates when its question needs them. They do not become evidence, assurance, gate, release, Work, or project-authority results.
 
-11. **EngineeringClaimJustificationRecoverability** — ordinal, polarity higher-is-more-recoverable. It asks whether the exact construction, source, model, lens, or relation carrying an engineering claim's force can be recovered for the intended use. The reading cites the direct pattern and rule that define or constrain that force.
+11. **EngineeringClaimJustificationRecoverability** — ordinal, polarity higher-is-more-recoverable. It asks whether the exact construction, source, model, lens, or relation carrying an engineering claim's force can be recovered for the intended use. Start with what the engineer has to establish. Trace the stated justification in the material available to the intended reader. Try the inference. Which premises and steps can the reader recover there or from their professional knowledge? Identify any you had to add. A different argument can justify the same conclusion without recovering the one under review. Cite the direct pattern and rule and say how much of the argument that reader could recover.
 
-12. **SemioSubstitutionPressure** — ordinal or ratio as separately declared, polarity lower-is-less-substitution-pressure. It asks how often a representation, fluent wording, record, dashboard, view, or source chain is mistaken for its engineering subject, relation, or claim.
+12. **SemioSubstitutionPressure** — ordinal or ratio as separately declared, polarity lower-is-less-substitution-pressure. It asks how often a representation, fluent wording, record, dashboard, view or source chain is mistaken for its engineering subject, relation or claim. Choose occasions independently of reported mistakes. For each occasion, compare what the representation establishes with the inference actually drawn. To assess unaided judgement, recover the response before any hint. For ordinary use include the help available then. Check the grounds the practitioner actually used, including independent sources. For a rate, count established substitutions under the declared rule and give the denominator. Keep unclear cases unresolved (§4.1, item 3). Wording alone can show a risk.
 
 When either extension is active, explain the claim kind or use boundary and the direct pattern or rule that supports the reading. Include a limit, prohibited use or reopen condition when it changes how the result may be used.
 
@@ -184,7 +184,7 @@ If the decision concerns the field as it now operates, retain the effect of the 
 
 #### C.21:5.1 - Minimal readable health claim
 
-State the discipline, intended use, one Characteristic, the ClaimScope, comparison or observation basis, time stance, and ordinary result. Name the support relied on. Stop when this answers the working question. Do not require an EvidenceGraph, UTS row, registry, dashboard, definition set, series, or publication occurrence.
+State the discipline, intended use, one Characteristic, the ClaimScope, comparison or observation basis, time stance, and ordinary result. Name the support relied on. Stop when this answers the working question and any separately required check or explanation is complete. Do not require an EvidenceGraph, UTS row, registry, dashboard, definition set, series, or publication occurrence.
 
 #### C.21:5.2 - Measurement, comparison, or aggregation
 
@@ -210,7 +210,7 @@ For example, count a claim as replicated if at least one independent team reprod
 
 #### C.21:6.2 - Biomedicine: evidence resolution without ratio substitution
 
-An editor asks whether the corpus lets a reviewer locate support for each biomedical claim and how much support is cited. Choose the unit and the relation before asking for a count. `EvidenceUnitResolution = claim` under `ClinicalClaimSegmentation-3` says where support can be attached. `SupportAnchorsPerClaim = 2.4 anchors/claim` gives an average across the declared corpus. The same average can occur when some claims have no anchor, so inspect the claim-to-anchor links if coverage of every claim matters. Counting claims per artifact answers a question about documents. For replication, choose the tested claims, independent cohorts and 36-month window used by `ReproducibilityRate`.
+An editor asks whether the corpus lets a reviewer locate support for each biomedical claim and how much support is cited. Choose the unit and the relation before asking for a count. `EvidenceUnitResolution = claim` under `ClinicalClaimSegmentation-3` says where support can be attached. `SupportAnchorsPerClaim = 2.4 anchors/claim` gives an average across the declared corpus. The same average can occur when some claims have no anchor, so inspect the claim-to-anchor links if coverage of every claim matters. Counting claims per artifact answers a question about documents.
 
 #### C.21:6.3 - Software performance engineering: explicit cross-local use
 
@@ -228,15 +228,15 @@ For two independent selections of work, the chance of encountering different tra
 
 #### C.21:6.5 - Evolutionary architecture: banded disruption
 
-`DisruptionBalance` is computed over one declared corpus and method edition. The result is interpreted against an explicit target band and distance rule; a higher raw value is not automatically healthier. Architecture decision records and fitness tests remain inputs or neighboring objects, not evidence that the field itself is healthy.
+`DisruptionBalance` is computed over one declared corpus and method edition. Suppose the receiving policy prefers smaller distance to a target band, measured by the gap to its nearest edge outside the band and zero inside it. A rise that leaves the reading below the band improves its standing. The same rise starting above the band makes it worse. Use the band's actual distance rule (§4.2). Architecture decision records and fitness tests remain inputs or neighboring objects, not evidence that the field itself is healthy.
 
 ### C.21:7 - Making a health claim
 
 1. State the question about the field and what result the recipient needs.
 2. Identify the discipline under C.20. Select the Characteristics and Scales that distinguish the answers that matter for this use. Test the selection by varying the cases behind the same reading (§0).
 3. State the ClaimScope, observation or comparison basis and period for each reading. If several conditions must hold for the same cases, identify the relation among the observations or a bound sufficient for that conclusion. Counts over separate groups can be accurate while leaving their overlap open.
-4. For an ordinary claim, give the answer with its grounds (§5.1). Stop when it answers the question.
-5. For a measurement, comparison or aggregate, apply §5.2 before using that result. Give the claim with these grounds. Continue only for further uses requested.
+4. For an ordinary claim, give the answer with its grounds (§5.1). Stop when it answers the question and any separately required check or explanation is complete.
+5. For a measurement, comparison or aggregate, apply §5.2 before using that result. Give the claim with these grounds. Complete any checks or explanations still due. Continue to other uses only as required.
 6. If the recipient needs an ordered account across windows, construct a series episteme from exact result refs. A local comparison or view can use the refs directly (§§5.2–5.3, G.12 §4.2).
 7. Use G.12 when the needed dashboard represents measured DHC coordinate results.
 8. If audience availability matters, establish E.24.PUB publication separately.

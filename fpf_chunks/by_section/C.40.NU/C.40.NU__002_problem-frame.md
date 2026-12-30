@@ -6,12 +6,12 @@ section_id: "C.40.NU:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NU/C.40.NU__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.40.NU — Search Neighboring Uses and Means"
   - "C.40.NU:1 — Problem Frame"
-line_start: 105840
-line_end: 105847
+line_start: 106200
+line_end: 106207
 dependencies:
   - "C.17"
   - "C.18"
@@ -33,5 +33,5 @@ keywords:
 
 Start with a subject, a question, a horizon, what must be protected and an effort limit. You may know the work someone needs done, or only what you can now do. Even the problem can change during the search. A *lead* suggests where to look and why. Whether someone needs the contribution and whether you can supply it may still be open.
 
-**When to stop or start elsewhere.** Reuse an adequate set. A useful local result can suffice. For a settled decision that requires a finite set of alternatives, use the applicable decision practice. For a search entirely within an established practice use its method. For the merits of a requirement alone, use C.11.DUA with the relevant specialist.
+**When to stop or start elsewhere.** Reuse an adequate set. A useful local result can suffice. For a settled decision that requires a finite set of alternatives, use the applicable decision practice. For a search entirely within an established practice use its method. To assess a disputed criterion or safeguard on its own, use C.11.DUA §4.3 with the relevant specialist.
 

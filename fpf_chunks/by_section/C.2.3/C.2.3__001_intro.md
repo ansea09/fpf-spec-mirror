@@ -6,12 +6,12 @@ section_id: "C.2.3:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.3/C.2.3__001_intro.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2.3 — Formality of an Episteme"
   - "C.2.3:intro — Intro"
-line_start: 60092
-line_end: 60101
+line_start: 60198
+line_end: 60207
 dependencies:
   - "A.16"
   - "A.18"
@@ -43,5 +43,5 @@ keywords:
 
 **Plain-name.** Formality assessment.
 
-**One-line summary.** Formality concerns how explicitly and precisely an episteme's content is expressed. Select the needed properties of terms, constraints, operations and inferences. A profile preserves their separate meanings.
+**One-line summary.** To assess formality, try interpreting, computing with or checking an expression. Establish which parts of that work its terms and rules specify precisely and which you still have to supply.
 

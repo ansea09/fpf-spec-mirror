@@ -6,12 +6,12 @@ section_id: "C.39.PAR:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.PAR/C.39.PAR__012_sota-echoing.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.PAR — Change How You Devise Methods"
   - "C.39.PAR:11 — SoTA-Echoing"
-line_start: 98015
-line_end: 98026
+line_start: 98307
+line_end: 98318
 dependencies:
   - "B.5.QD"
   - "C.39"
@@ -31,7 +31,7 @@ keywords:
 
 **What changed in the search?** In §4.1 we adopt the separation of admissibility, search and evaluation in [Wiggins, §§4–5](https://doi.org/10.1016/j.knosys.2006.04.009). [Schapiro, Black and Varshney](https://arxiv.org/abs/2504.18687) (2025, Definition 3) count what depends on a proposition in a model of scientific change. We adapt the search for dependants to find an earlier choice to reopen. Counting them cannot tell us which conclusions would change or which changes would be useful. When the old search used the judgement to omit a proposal, judging the survivors again misses it.
 
-**From a test to a change.** [Dijkstra, §§3.1–3.2 and 4](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html) derives preconditions by substitution and composition. In deriving a maximum he takes one of the values the specification allows him to try and derives when to assign it. For guarded choice at least one alternative must be enabled and all enabled alternatives must meet the demand. We adapt this in §4.2 and ask which choice the practitioner can control. For a physical process, the account of its effects and the ability to realise the derived change need independent grounds. [Mayer, Kunčak and Chugh, §§2.2–2.3](https://arxiv.org/pdf/1809.04209#page=6) let a designer inspect competing program updates. We use the differences between their effects to discover a question about the requirement itself. Where later edits have to respect the same choice, making it part of the editor can save repeated inspection at the cost of excluding other repairs.
+**From a test to a change.** [Dijkstra, §§3.1–3.2 and 4](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html) derives preconditions by substitution and composition. His “formal requirement” for the maximum relates the answer to the two input values. He takes one of the values the specification allows him to try and derives when to assign it. For guarded choice at least one alternative must be enabled and every enabled alternative must give a permitted result and terminate. We adapt this in §4.2 and ask which choice the practitioner can control. For a physical process, the account of its effects and the ability to realise the derived change need independent grounds. [Mayer, Kunčak and Chugh, §§2.2–2.3](https://arxiv.org/pdf/1809.04209#page=6) let a designer inspect competing program updates. We use a difference elsewhere to discover what the user could gain or lose. The user may already know which effect they want. We also consider the case in which the trial helps them decide for the first time. Where later edits have to respect the same choice, making it part of the editor can save repeated inspection at the cost of excluding other repairs. In [engineering design](https://fpf.tools/SYSE.2:4.0) we may have to revise the test itself after seeing what the user can do.
 
 **From one success to another.** Adopt [Nishimura’s reconfiguration graph](https://doi.org/10.3390/a11040052) for §4.3. Vary the allowed moves to discover a useful new one. [Tassa, Theorem 2.2](https://arxiv.org/pdf/1107.4711#page=3) supplies the cycle criterion in §4.3.1. Searching for a return path avoids listing complete timetables. We use its length to minimise the number of reassignments, then work back from several missing paths to one addition that would make each possible. A feasible new pairing can still require a change in how assignments are carried out (§5).
 

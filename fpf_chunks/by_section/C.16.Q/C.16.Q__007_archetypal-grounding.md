@@ -6,12 +6,12 @@ section_id: "C.16.Q:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.Q/C.16.Q__007_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.16.Q — Quality-Term Precision Restoration"
   - "C.16.Q:5 — Archetypal Grounding"
-line_start: 67725
-line_end: 67937
+line_start: 67884
+line_end: 68096
 dependencies:
   - "A.10"
   - "A.16"
@@ -220,7 +220,7 @@ qualityTermAscription(
 
 `DescriptionFitnessDefinitionSource_AD12` cites the supplied definition of the description-side Bundle, including decision-question coverage and correspondence soundness. C.25 supplies a Q-Bundle only when its engineering-quality conditions apply; the architecture-description and viewpoint patterns supply their own checks.
 
-The shared evaluator does not collapse the two repairs: their bearers, schemes, probe/model frames, scopes, viewpoint references, result claims, and evidence paths differ.
+What did the board test? Members could use the description to trace which payment requests depend on a service and still lack observations of how the service handled those requests during an outage. Match incoming requests to outcomes in the service records for that interval. Check what could have gone unrecorded during the outage before drawing conclusions about all those requests. The two readings differ even with the same board, since their bearers, schemes, probe/model frames, scopes, viewpoint references, result claims, and evidence paths differ.
 
 #### C.16.Q:5.4 - Show (QD or selector lane)
 

@@ -6,12 +6,12 @@ section_id: "D.4:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.4/D.4__011_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "D.4 — Ethical Mediation and Decision Use"
   - "D.4:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 114154
-line_end: 114163
+line_start: 114532
+line_end: 114541
 dependencies:
   - "A.1.CSD"
   - "A.10"
@@ -42,5 +42,5 @@ keywords:
 | Automatic priority | The interests of a whole automatically override those of its constituents. | Recover the affected sides through D.3 and compare their consequences and value premises through :2.1; a larger scale alone supplies no priority. |
 | Unsupported stronger use | A decision or recommendation relies on a claim whose needed support is missing. | Qualify that claim and obtain the required basis for its use, or select a supported narrower continuation through C.11.DUA. An accepted residual does not make the missing claim true. |
 | Permission by assurance | A passed assurance relation is treated as moral authorization. | Keep B.3 assurance and D.4 ethical use distinct. |
-| Silence counts as protection | The new arrangement receives fewer objections because some people can no longer object. | When could a remedy still reach those at risk? Include those who never reached the complaint procedure (§2.1.1). |
+| Silence counts as protection | The new arrangement receives fewer objections because some people can no longer object. | Compare service records with complaints. To find people missing from both, work out from the terms and independent records who was entitled to service. Look for independent evidence of what they received or lost. Check access to a remedy for everyone who could be missing from the complaints, including people in the service records. Allow time for notice, review and correction before a remedy would cease to help (§2.1.1). |
 

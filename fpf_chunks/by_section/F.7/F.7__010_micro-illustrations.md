@@ -6,12 +6,12 @@ section_id: "F.7:9"
 section_title: "Micro-illustrations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.7/F.7__010_micro-illustrations.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.7 — Display Source-Local Comparisons in a Concept-Set Table"
   - "F.7:9 — Micro-illustrations"
-line_start: 147113
-line_end: 147145
+line_start: 147541
+line_end: 147573
 dependencies:
   - "A.6.9"
   - "B.3"
@@ -59,7 +59,7 @@ Can the service owner use the monitoring report to accept this hour of service? 
 
 | Comparison or use | Exact source-local entries | Obtaining relations | Loss and boundary | Basis | Conclusion |
 | --- | --- | --- | --- | --- | --- |
-| Does the hour meet its target? | Agreement and monitoring report | Compare the population, start and stop events, hour, statistic and treatment of timeouts. Convert seconds to milliseconds. | A median can conceal long waits. | The agreed mean on the same completed requests | 180 ms meets 200 ms. For the three requests the same median allows both verdicts. |
+| Does the hour meet its target? | Agreement and monitoring report | Compare the population, start and stop events, hour, statistic and treatment of timeouts. Convert seconds to milliseconds. | A median can conceal long waits. | The agreed mean on the same completed requests | An exact mean of 180 ms meets the 200 ms limit. For the three requests the same median allows both verdicts. |
 
 
 
@@ -68,5 +68,5 @@ Can the service owner use the monitoring report to accept this hour of service? 
 
 | Comparison or use | Exact source-local entries | Obtaining relations | Loss and boundary | Basis | Conclusion |
 | --- | --- | --- | --- | --- | --- |
-| Prevent homonym collapse | BPMN workflow graph; PROV time-bounded activity; thermodynamic trajectory | **None asserted by this row** | Design structure, occurrence, and trajectory are different subjects | F.0.1, F.3, and direct source passages | Keep distinct. A later claim about their relation needs its own grounds. |
+| Prevent homonym collapse | BPMN Process (flow elements describing how activities proceed); PROV time-bounded activity; thermodynamic trajectory | **None asserted by this row** | Process definition, occurrence and trajectory answer different questions | F.0.1, F.3, and direct source passages | Keep distinct. A later claim about their relation needs its own grounds. |
 

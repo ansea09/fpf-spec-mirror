@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.17.ID.CR.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.17.ID.CR — Compare Sources Within a Shared Review Frame (ComparativeReviewUnit)"
-line_start: 133872
-line_end: 134599
+line_start: 134295
+line_end: 135017
 dependencies:
   - "A.15"
   - "A.15.2"
@@ -120,7 +120,7 @@ Make one bounded comparison from the claims the reviewed sources support. Start 
 
 ##### E.17.ID.CR:4.1.1 - Obtain the comparison from the available material
 
-**Recover the question and its criterion.** Identify what the receiving review needs to distinguish and why: for example, the restoration time a release plan can guarantee, the populations covered by two studies, or the conditions under which two Methods can be used. Read the request, applicable requirement and surrounding review context for the object, situation and consequence that make a difference relevant.
+**Recover the question and its criterion.** Identify what the receiving review needs to distinguish and why: for example, the restoration time a release plan can guarantee, the populations covered by two studies, or the conditions under which two Methods can be used. Trace the comparison to what someone is trying to establish or do and what would change for them. Use the review brief where available. Distinguish the comparisons someone has asked for from those a rule or agreement calls for.
 
 Turn the difference into a question you can put to each source. For a comparison of the accounts themselves, you can ask what each covers or emphasises. State what you are comparing. Look for any required conditions or priorities in the request and the rules that apply.
 
@@ -136,7 +136,7 @@ When a source is silent, report the missing coverage. Infer absence only when an
 
 Recover a missing interpretation from the source's definitions or cited basis. Use the subject's comparison Method for the claim being compared: C.16 for measurement conditions, for example, or F.9 when a required semantic correspondence connects distinct local senses. If the correspondence or required fact remains unavailable, split the contrast into what each source establishes and state the exact missing basis for the stronger comparison. Different conditions can themselves be the useful contrast.
 
-If the sources concern different constituents or give models at different levels of abstraction, recover what each establishes for the same review question. To judge whether their results hold together, identify the shared conditions or the relation under which one result constrains the other (C.37.MM:4.1.1). One source can supply sufficient grounds for the whole contrast when it compares both alternatives under that criterion. A claim about one alternative can also settle a request for one eligible option.
+If the sources concern different constituents or give models at different levels of abstraction, recover what each establishes for the same review question. To judge whether their results hold together, identify the shared conditions or the relation under which one result constrains the other (C.37.MM:4.1.1). Before settling for separate findings, check how they can fit together. Hold the reported facts fixed and try to satisfy them together. If no combination fits, revisit the premises. Otherwise derive what follows across the possible combinations (C.37.MM §4.2). A bound may answer the question even when the exact joint result is missing (§12a). One source can supply sufficient grounds for the whole contrast when it compares both alternatives under that criterion. A claim about one alternative can also settle a request for one eligible option.
 
 **Derive and bound the result.** State what follows from the aligned claims and show the reason that connects them. For textual emphasis, identify the content or allocation of discussion that warrants the contrast; this alone says nothing about the described alternatives' actual performance.
 
@@ -148,18 +148,13 @@ For a claim about the subject, preserve its applicable comparison rule and evide
 
 The resulting note can say: “A states an upper bound of ten minutes at L; B reports six minutes once at 0.2L. Neither statement establishes the required eight-minute production bound. A may have a tighter supported bound; B needs support for a bound at L. These notes do not establish which rollback is faster in production.”
 
-The comparison identifies the next inquiry: inspect A's bound derivation for an applicable tighter result, or obtain B's qualified bound at L from its validation or analysis. Select further testing only if the available support cannot answer the receiving question and that answer is still needed.
+The comparison identifies the next inquiry: inspect A's bound derivation for an applicable tighter result, or obtain B's qualified bound at L from its validation or analysis. Consider optional further testing only for a question still open and worth settling. A separately required trial remains due.
 
 Now suppose B supplies a qualified seven-minute upper bound at L with the same restoration endpoint and applicable conditions. The comparison can establish that B supplies a bound meeting the eight-minute requirement while A's stated bound does not establish that fit. If the brief asks for one plan with an established bound, this result supports putting B forward. Choosing B under a standing rule to use the first plan with a demonstrated bound meeting that requirement needs that rule, which may already be in the brief. Ranking actual execution times would require different evidence.
 
 If B instead says nothing about restoration time, the result is a source-coverage gap. The same construction applies to non-numerical sources: align the claims and their conditions, then state only the contrast that those claims support.
 
-In plain working terms, this pattern is for a review unit that says something like:
-- `this option write-up foregrounds integration pressure more than that one`;
-- `these two available source epistemes or source publications are useful together, but their equivalence remains open`;
-- `this dashboard view helps triage one contrastive question, but it is not yet a release decision or a root-cause claim`;
-- `this research synthesis foregrounds uncertainty more than that one, but it is not yet a method choice`;
-- `this program brief foregrounds continuity risk more than that one, but it is not yet a funding decision`.
+For comparisons of emphasis, point to the claims each account develops, merely mentions or leaves out. A change in the subject can leave this textual contrast intact while changing a conclusion that relied on the earlier facts (§5.4.6.c).
 
 If your review needs this kind of comparison, keep the ordinary minimum recoverable. If the first move is no longer bounded comparison over pinned sources, name the crossed claim and let its governing pattern carry that claim before this unit is used.
 
@@ -289,7 +284,7 @@ If the first question is what the review unit is about, what move it carries, an
 
 #### E.17.ID.CR:4.3.c - Fuller Declaration Extension Guidance
 
-A fuller declaration record becomes warranted only when a local condition changes the first action: reader fit changes how the comparison can be used, overread risk is high, a mixed case depends on `A.6.3.*` or `E.17.EFP`, or a bridge-mediated relation is live. Resolve remaining subject or move instability through `E.17.AUD.OOTD` before choosing the declaration weight, as below.
+A fuller declaration record becomes warranted when the receiving use requires it or a local condition changes the comparison, its grounds or how the reader can use it: reader fit changes how the comparison can be used, overread risk is high, a mixed case depends on `A.6.3.*` or `E.17.EFP`, or a bridge-mediated relation is live. Resolve remaining subject or move instability through `E.17.AUD.OOTD` before choosing the declaration weight, as below.
 
 The fuller declaration extension can inherit already-declared case ids, source pins, and provenance references instead of restating them inline. When recorded as a claim-bearing review unit, that extension normally captures the ordinary minimum block plus only the neighboring-pattern fields that govern the mixed case.
 
@@ -323,7 +318,7 @@ The `sameEntityComparisonClass` value is a special case for comparisons where th
 
 A positive proposed use requires affirmative polarity; when A.10 or B.3 is triggered, current reliance must support that use. After a downgrade retain only the use still supported. Negative, abstaining, reopened, evidence-needed, blocked, or mismatched results stop this bridge-mediated use.
 
-The pattern that directly constrains the proposed comparison decides authorization, and evidence of the comparative-review Work says whether it occurred.
+When the comparison requires authorization, check whether a standing rule permits this reviewer to make this comparison for this use. Where a separate grant is required, identify who may give it and check its extent and effect. To establish that the review took place, trace the relevant comparison to the sources examined and what the reviewer did with them (A.15.1).
 
 A `bridgeCardRef` remains optional packaging. A `bridgeStanceRef` is also optional and is admissible only when it resolves a separate F.9.1 episteme whose `EntityOfConcern` is that same bounded-use claim. None of these references can substitute for another.
 Use the main comparison question and the neighboring patterns’ boundaries to select the FPF pattern or project-side FPF kind and reference by value.
@@ -436,7 +431,7 @@ If the result cannot yet be obtained, return the missing source, interpretation,
 
 ### E.17.ID.CR:5 - Archetypal grounding
 
-**Worked-slice note.** The system case, episteme case and worked boundary examples cover different situations. Choose the example that fits the case; their order does not prescribe a progression.
+**Worked-slice note.** Locate the inference you need to check. Compare what the records establish about an episode (§§5.2–5.3) with what a comparison can establish about the accounts themselves (§§5.4.3 and 5.4.6.c). Use the boundary examples for the claim that goes beyond that contrast.
 They show different bounded outcomes for the same governing pattern: some comparisons stay small and stop, some also need a neighboring pattern, and others reopen or need another governing pattern when new observations from outside the review, environmental changes or downstream constraints change what the comparison can support.
 
 Make the ordinary minimum recoverable for the current comparison unit; if the boundary trigger fires, stop here or apply the governing pattern for the crossed claim.
@@ -488,7 +483,7 @@ Why it stays under `F.9.1`:
 Why the case uses both patterns:
 - `A.6.3.RT` still governs the base representation shift;
 - bounded comparison is secondary and adds only the bounded contrast;
-- most restrictive forbidden-use constraint wins, so no new ontology or gate claim is licensed.
+- retain each restriction for the claims that depend on the corresponding representation or comparison. A conclusion using both must satisfy both sets of conditions. Neither supplies a new ontology or gate decision.
 
 ##### E.17.ID.CR:5.4.3 - Mixed primary-pattern composition with `E.17.EFP`
 
@@ -530,7 +525,7 @@ Note A states: `Rollback uses the existing adapter, which must first be modified
 
 **Source slice.** A researcher is preparing a replication of a study of musicians’ timing. Two syntheses discuss the same takes by the same players. The first reports a pooled spread in entry times and says its analysis did not separate differences between players from differences between takes by one player. The second gives the starting cue, tempo and rule for locating the first note on the common recording.
 
-**Comparative review unit.** The researcher can use the first figure for the spread across all entries and the second synthesis to locate entries in the new takes. To estimate how much the players differ from one another, keep the repeated takes grouped by player under comparable cue and tempo conditions so that variation within one player can be estimated separately.
+**Comparative review unit.** The first figure describes spread across all entries. The second synthesis supplies the timing convention, which the researcher can use where the new takes support the same cue and onset rule. Neither account as given separates differences between players from variation within one player. For that estimate, group repeated takes by player under comparable cue and tempo conditions. Compare entries within each player separately from differences between players. Use an existing analysis that preserves this distinction when it suffices.
 
 
 
@@ -568,7 +563,7 @@ This note helps the reader find the grounds for review. Return to the sources fo
 
 **Source slice.** A functional description of a pumping skid specifies filtered flow to the outlet while either cartridge is being cleaned. The construction description lists two installed filter housings and their isolation valves. It gives no pipe connections.
 
-**Comparative review unit.** Take the cleaning duty from the functional description and the housings and valves from the construction description. Establish which cartridges are installed. For each cartridge find a permitted arrangement that maintains filtered flow to the outlet throughout cleaning. Recover the missing connections and check flow and bypasses under operating conditions.
+**Comparative review unit.** The functional account calls for filtered flow while either cartridge is being cleaned. The construction account lists housings and valves. The list fits both parallel paths that can be isolated separately and a single path through both cartridges in series. Isolating one can leave another filtered path open in the first arrangement and cut the only path in the second. The two accounts leave the delivery claim open. To pursue it, identify the installed cartridges and trace the connections that can carry filtered flow with each one isolated. Try a permitted valve sequence, allowing for parallel paths. Check for bypasses and compare the filtered flow available under the stated loads with what is due, including during switches (E.17.2 §§4.3, 4.6). Use the drawing or installed connections and the relevant calculations or observations. Report any missing minimum or timing condition that could change the answer. Choosing a switching rule that works with the indications available in time is a further task (C.43 §4.3).
 
 Why it stays here:
 - both source publications keep source references and remain inspectable;
@@ -637,7 +632,7 @@ Why it is invalid here:
 - bridge-mediated comparison is being implied without identifying an obtaining Bridge and its bounded-use claim;
 - the invitation to use either wording implies substitution and authority that the comparison does not establish.
 
-**Minimal repair.** `Bridge B-12 relates the pinned local senses in SN-12 and RN-12. UC-12 concerns B-12 as its EntityOfConcern and affirms that B-12 suits comparison from SN-12 to RN-12 for operator timing here. Compare elapsed time from alarm to first response. Loss of completion time is acceptable for that question. A current A.10 reliance finding supports reliance on UC-12 for this use. Keep SN-12 for completion. This correspondence leaves substitution unproved. Check authorization and any actual review Work separately. Card BC-12 is optional.`
+**Minimal repair.** Check where the two sources start and stop the clock. For example, does *first response* mean acknowledging the alarm in both, or beginning the intervention in one? For this example suppose the definitions and records support the same endpoints, and the reviewer has verified the following correspondence, use claim and reliance finding under F.9 and A.10. `Bridge B-12 relates the pinned local senses in SN-12 and RN-12. UC-12 concerns B-12 as its EntityOfConcern and affirms that B-12 suits comparison from SN-12 to RN-12 for operator timing here. Compare elapsed time from alarm to first response. Loss of completion time is acceptable for that question. A current A.10 reliance finding supports reliance on UC-12 for this use. Keep SN-12 for completion. This correspondence leaves substitution unproved. Check authorization and any actual review Work separately. Card BC-12 is optional.`
 
 What the repair does:
 - restores the source references and verifies `bridgeOccurrenceRef`, the bounded-use claim's `EntityOfConcern`, its use/direction/rule/loss/polarity tuple, and current A.10 reliance for that positive use, while keeping any `bridgeCardRef` optional;
@@ -654,7 +649,7 @@ Fluent comparison can hide a stronger use. Make reader fit, interaction mode and
 
 ### E.17.ID.CR:7 - Conformance Checklist
 
-A conformance check is retained only if it changes the next bounded use of the comparative review unit, blocks a concrete overclaim, or preserves a source reference or reopen condition needed for the declared bounded use.
+Keep checks required by the commission or profile. Retain additional checks where they can change what the reader establishes, why or how the comparison can be used, prevent an overclaim or preserve a needed reference or return condition.
 
 Use ID.CR-Core for ordinary comparison notes. Conditional rows apply only when the note touches neighboring-pattern relation, bridge declaration, or reader-fit fields. For a fuller reading of a mixed case, use this checklist with the applicable neighboring pattern and the boundary conditions below.
 
@@ -760,7 +755,7 @@ Where applicable, the **Downstream-use limit** and **World-contact limit** rows 
 >
 > The applicable `C.29` output for the stated use can be cited only for the mathematical-lens use. If that output is `MathLensUse.LensCandidateNote`, retain its first-candidate recognition use and next lens-use action and output; `CandidateMathObject?` remains optional.
 >
-> When citing an output for a claim-bearing mathematical-lens use, use the exact `MathLensUse.OneLine`, `MathLensUse.MiniCard`, or `MathLensUse.FullCard` result required by C.29 and keep recoverable its candidate mathematical object, lens mapping mode, preserved and lost structure, and stop condition, plus `LensUseBoundaryValue` and `declaredLensUse` where C.29 requires them; include `blockedLensOverread?` only when it passes F.19's plausible-reader test.
+> When citing an output for a claim-bearing mathematical-lens use, use the exact `MathLensUse.OneLine`, `MathLensUse.MiniCard`, or `MathLensUse.FullCard` result required by C.29 and keep recoverable its candidate mathematical object, lens mapping mode, and stop condition. Work back from the comparison to the quantities or relations it needs and show how each source supplies them. Identify the connections the reader can recover from the representation. Vary what it leaves open and derive what the comparison can still establish. For two counts `a` and `b` of distinct members meeting the respective criteria in the same finite population of size `n`, at most `n − b` of the first group can be outside the second. The intersection therefore contains at least `max(0, a + b − n)` members and at most `min(a, b)`. With only these counts fixed, placing as many of the first group as possible outside the second or inside it attains the respective limits (§5.4.6.b). Further restrictions on joint membership may narrow the range. Keep these limits of the representation recoverable, plus `LensUseBoundaryValue` and `declaredLensUse` where C.29 requires them; include `blockedLensOverread?` only when it passes F.19's plausible-reader test.
 >
 > Keep the review unit's bounded use explicit. State a downstream limit where the reader needs it. The C.29 output does not create the comparison record, adjudicate rival publications, or authorize bridge, evidence, selector, or benchmark claims outside the comparative-review-unit record.
 

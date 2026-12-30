@@ -6,12 +6,12 @@ section_id: "A.3.1.DR:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.DR/A.3.1.DR__007_bias-annotation.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.1.DR — Recover Method Contributions from Documentary Sources"
   - "A.3.1.DR:6 — Bias-Annotation"
-line_start: 11627
-line_end: 11635
+line_start: 11744
+line_end: 11752
 dependencies:
   - "A.3.1.MR"
   - "A.3.1.QM"
@@ -25,7 +25,7 @@ keywords:
 | Bias | Likely drift | Repair |
 | --- | --- | --- |
 | source-taxonomy bias | Goal, procedure, rationale, framing, mindset, representation, role, or tool becomes a universal Method component kind. | Use those terms as source questions and place each returned claim with its subject. |
-| diagram-containment bias | A box or lane is read as composition or parthood. | Require the direct relation and its evidence independently. |
+| diagram-containment bias | A box or lane is read as composition or parthood. | Check how the author used the box. Did the lines separate teams or show how one operation supplies the next? Find the rule for drawing them and the description of the work. For a claim about parts, establish how the whole uses the operation and whether it includes doing that work or only receives its result (§4.1, step 6). Give the grounds for that relation. |
 | package-authority bias | Institutional or standards status becomes Method identity, fit, or effectiveness. | Separate source authority from the receiving claim and evidence. |
 | procedure-only bias | A reusable action is extracted without rationale, applicability, input/result, support, or authority. | Recover the grounds the recipient needs to judge the Method under the intended conditions. |
 

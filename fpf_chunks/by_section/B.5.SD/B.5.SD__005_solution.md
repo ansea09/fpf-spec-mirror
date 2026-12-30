@@ -6,12 +6,12 @@ section_id: "B.5.SD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.SD/B.5.SD__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.SD — Construct an Answer through Substantive Discussion"
   - "B.5.SD:4 — Solution"
-line_start: 57698
-line_end: 57772
+line_start: 57784
+line_end: 57858
 dependencies:
   - "A.3.1"
   - "B.5.RA"
@@ -28,15 +28,15 @@ Identify who will use the result and what they need to settle or do. Ask for the
 
 Distinguish the result required. An explanation relates what is known and why; a proposal states what could be done and on which grounds; an inquiry proposal identifies an unresolved question and a way to answer it; an agreement records accepted contributions. A discussion can produce more than one, but one does not substitute for another. Use LDR.2 when the unresolved result is acceptance of contributions rather than subject understanding.
 
-Set a completion condition. For a configuration review, the receiver may need to know which claim is supported for the configuration, which remains unsupported and which observation would settle the gap. “Everyone understands the issue” is not enough if the receiver still cannot distinguish those claims.
+Set a completion condition. Try using a plausible answer in the recipient’s work. If nobody has one yet, take the first conclusion or action the recipient would need and work back to what would support it (§4.2). At the first unsupported conclusion or blocked choice, identify the missing premise or means. Include what would establish it in the condition for finishing. For a configuration review, the receiver may need to know which claim is supported for the configuration, which remains unsupported and which observation would settle the gap. “Everyone understands the issue” is not enough if the receiver still cannot distinguish those claims.
 
 Recover an adequate existing answer before assembling new work. Use the explanation the model already supplies under current conditions. That can complete an order for an answer. If the commission also promises someone an opportunity to question the result, a new discussion or an authorized decision, put the existing reasoning to use in that work. If the receiving use differs, identify the difference that changes the inference instead of rejecting the whole earlier result.
 
 #### B.5.SD:4.2 - Select the construction and its capable performers
 
-Ask what operations produce the required answer in this subject. An engineering comparison may need requirements, models of alternatives, consequence estimates and an applicability judgement. A source-supported argument may need interpretation of the original claim, its evidence and the receiving use. A causal question needs an appropriate causal method, not an attractive sequence of events.
+Ask what operations produce the required answer in this subject. An engineering comparison may need proposed uses, agreed limits, models of alternatives, consequence estimates and an applicability judgement. A source-supported argument may need interpretation of the original claim, its evidence and the receiving use. A causal question needs an appropriate causal method, not an attractive sequence of events.
 
-Work back from the conclusion to the first inference the group cannot yet make. Give a potential contributor the grounds on hand and the conclusion or decision that turns on the missing step. Can they establish the connection, find where it fails or say which information would settle it? Separate a missing fact from a missing way to use the facts. If the work calls for an operation nobody can yet supply, use [C.39.INV](https://fpf.tools/C.39.INV:4.3) to relate the effect required at this step to effects the participants already know how to produce. Return a question for development if the connection is still missing.
+Work back from the conclusion or, before an answer is known, from what the recipient needs to establish. Try the available material at each step. Stop at the first missing input, choice or reason. Give a potential contributor the grounds on hand and the conclusion or decision that turns on the missing step. Can they establish the connection, find where it fails or say which information would settle it? Separate a missing fact from a missing way to use the facts. If the work calls for an operation nobody can yet supply, use [C.39.INV](https://fpf.tools/C.39.INV:4.3) to relate the effect required at this step to effects the participants already know how to produce. Return a question for development if the connection is still missing.
 
 Arrange integration as work. Someone must connect the contributions into the answer the receiver needs. This may be a subject expert, a capable facilitator with the necessary subject knowledge, an AI system qualified for the task, or several participants whose contributions fit. The label “facilitator” neither guarantees nor rules out that competence.
 
@@ -44,7 +44,7 @@ Keep necessary roles distinct. A process facilitator can preserve questions, par
 
 When the discussion forms part of a decision-support inquiry, obtain the engagement conditions for participation, representation, consent, usable channels, confidentiality and faithful return. Establish whose concerns and contributions can be represented, what participants have accepted, which disclosures are permitted and where the result must return. A facilitation Method can supply adequate subject integration when the performer is capable.
 
-In other practices, obtain the required participation and authority conditions from their owners. A joint mathematical proof, for example, can require capable integration and protected participation without a decision-support engagement. The construction here remains the warranted connection between the claims and the receiving answer; it does not supply professional permission or replace protected participation.
+In other practices, check what the participants would need to contribute and what would let them take part. Check the rules of that practice and any agreements to establish who may speak for whom, what they may share and who may decide. A joint mathematical proof, for example, can require capable integration and protected participation without a decision-support engagement. The construction here remains the warranted connection between the claims and the receiving answer; it does not supply professional permission or replace protected participation.
 
 
 #### B.5.SD:4.3 - Make the proposed reasoning inspectable
@@ -57,7 +57,7 @@ Then connect the claims. Use B.5.RA:4.4a to recover an argument implicit in pros
 
 For a joint service, find when each contribution is needed. Allow for handovers and secure any required overlap for its full duration. To promise it, establish whose undertaking or scheduling authority can secure that coverage. For an assembly, compare the loads and interactions at each interface with the conditions under which the adjoining components were shown to work. In learning design, distinguish what instruction supplies from what the learner will later have to do.
 
-Use the form best suited to the subject: a calculation, diagram, connected prose, prototype, table with explained relations or another working product. Choose a form that exposes the reasoning. A canvas or checklist can also help notice an omitted concern.
+Use the form best suited to the subject: a calculation, diagram, connected prose, prototype, table with explained relations or another working product. Try a form on the step that participants need to examine together. Can they recover how the contributions together support the answer? Where relevant, can they trace a disputed claim back to its grounds or change a proposal and see what else would have to change? Keep a form that serves the examination they need. A canvas or checklist can also help notice an omitted concern.
 
 At intervals, have the receiver or another capable participant trace a consequential question through the developing answer. Which conclusion follows? From which grounds? What action does it permit? A break in that trace locates more useful work than another general round of opinions.
 

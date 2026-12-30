@@ -6,12 +6,12 @@ section_id: "F.8:7"
 section_title: "Archetypal Grounding - worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.8/F.8__009_archetypal-grounding-worked-cases.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.8 — Mint-or-Reuse Decision for a Name"
   - "F.8:7 — Archetypal Grounding - worked cases"
-line_start: 147543
-line_end: 147601
+line_start: 147971
+line_end: 148029
 dependencies:
   - "A.11"
   - "A.15"
@@ -79,7 +79,7 @@ For the designation, its local use and the reasons to reopen it, see [§7.6](htt
 
 #### F.8:7.2 - Actor Across BPMN and PROV
 
-A manager wants one word, "actor", for a BPMN participant and a PROV agent in a diagram. First recover the two local senses under their ReferenceSchemes. If an obtaining F.9 Bridge relates the named cells and an F.17 row admits naming-only use, F.8 returns `reuseAdmittedTermRow` for prose and diagram labels only. This supports no governed-value identity, substitution, system-role assignment, or Work.
+A manager wants one word, "actor", for a BPMN participant and a PROV agent in a diagram. First recover the two local senses under their ReferenceSchemes. Suppose an admitted F.17 row already offers ‘actor’ for these two entries as a diagram heading, preserving both local explanations. Reuse that heading within its stated scope (`reuseAdmittedTermRow`). Check an F.9 Bridge if the use also depends on a relation between the meanings. This supports no governed-value identity, substitution, system-role assignment, or Work.
 
 If the project later needs a local system-role kind under one scheme, it first recovers the kind through A.2 and C.3. F.5 then governs any new designation, with F.18 only for durable reuse; F.4 is added only if a separate description episteme is needed.
 
@@ -107,13 +107,13 @@ If the expression still hides the governed object—for example, whether it is a
 
 The `ReviewerRole` case closes with one readable result. The recovered kind is a local `U.Kind` for `U.System` candidates, distinguished by its stable review contribution and tested by its `KindSignature`; any assignment remains separate. The result is:
 
-> Under `PatternReviewReferenceScheme-2026`, use `ReviewerRole` as the Plain designation of `ReviewerSystemRole` for local review-method prose. Independent authors must keep the designation stable across review manuals. No existing name or alias serves, so select `openDurableNamingSettlement`: A.2 and C.3 continue to govern the kind, F.5 governs its designation, and F.18 supplies the durable settlement. Reopen it if the proposed use becomes evidential, status-bearing, access-related, source-facing, published, or cross-local, or if another change of use or audience exceeds this local settlement's scope.
+> Under `PatternReviewReferenceScheme-2026`, start from the expression `ReviewerRole`. For the local review manuals propose **reviewer (system role)** [`ReviewerSystemRole`]. Under the criterion in F.4 §7.2 the system compares the pattern claims with each selected scale and returns a reasoned judgement. Independent authors must keep the designation stable across review manuals. The local description already uses this spelling (F.4 §7.2), but suppose no prior settlement or alias covers its use across those manuals, so select `openDurableNamingSettlement`: A.2 and C.3 continue to govern the kind, F.5 governs its designation, and F.18 supplies the durable settlement. Reopen it if the proposed use becomes evidential, status-bearing, access-related, source-facing, published, or cross-local, or if another change of use or audience exceeds this local settlement's scope.
 
 This naming result needs no decision occurrence or result episteme. If a later claim must cite, replay, or assign accountability to the decision, use §4.5. No naming-decision governor is available in this case, so that branch returns `missing-governor` rather than inventing `ReviewerSystemRoleNamingDecision-2026-07-31`.
 
 C.11 applies only to a genuine local choice among available options. To identify who made a naming decision, establish the deciding System or the participants who jointly made it at the scale of the claim. Use A.13 for the performers, A.15.1 for the dated decision Work and F.6 for any precise attribution of a contribution to its performer's assignment.
 
-`EvidenceRole` stops earlier and does not enter F.8. The known subject is `ReviewReport-82 : U.Episteme`, proposed for evidence use concerning an adequacy claim. Still missing are the target claim and polarity, the evidence-use relation and relation kind, the provenance and any assurance or reliance use, including a validity window when that use depends on it, and one subject pattern that defines the relation. Apply that pattern and keep the wording local until those facts are recovered.
+`EvidenceRole` stops earlier and does not enter F.8. The known subject is `ReviewReport-82 : U.Episteme`, proposed for evidence use concerning an adequacy claim. Still missing are the target claim and polarity, the evidence-use relation and relation kind, the provenance and any assurance or reliance use, including a validity window when that use depends on it, and one subject pattern that defines the relation. Look in the request and the passage citing the report for the conclusion at issue. If you are proposing a use, find a judgement the reviewer made and propose a claim about the subject they assessed, within the scope of their comparison. Check separately whether anyone offered the report for that claim. Trace what in the report could support or challenge it, and under which conditions (F.5 §5.3, A.2.4). Apply the relevant pattern and keep the wording local until the required facts are recovered.
 
 `PatternReviewReferenceScheme-2026` may interpret the source wording, but the review label creates no evidence relation, system-role kind, description, assignment, authority, or publication. No `SchemeSenseCell`, `LocalSenseBasisRelation`, or selected Structure is needed merely to record this stop.
 

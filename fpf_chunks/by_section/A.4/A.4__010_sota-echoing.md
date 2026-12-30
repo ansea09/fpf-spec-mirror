@@ -6,12 +6,12 @@ section_id: "A.4:9"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.4/A.4__010_sota-echoing.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.4 — Compare a System's Intended Design with Its Operating Conditions"
   - "A.4:9 — SoTA-Echoing"
-line_start: 15694
-line_end: 15709
+line_start: 15816
+line_end: 15831
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -30,7 +30,7 @@ keywords:
 
 ### A.4:9 - SoTA-Echoing
 
-**Practice question.** How can an operating observation answer a design question while preserving the selected requirement, comparable conditions and a separate decision about what to change?
+**Practice question.** How can an operating observation answer a design question while keeping the original criterion or prediction clear, matching the operating conditions and leaving any change for a separate decision?
 
 **Which comparison can settle the question of use?** The NASA *Systems Engineering Handbook*, Rev. 2, NASA/SP-2016-6105, [§2.4](https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/) distinguishes verification against specified requirements from validation in the intended environment. Retain the two questions. Knowing which comparison a test passed still leaves open what that pass predicts for the enclosing System. Adapt the approach in A. Levenchuk, *Systems Engineering*, R8, chs. 3 and 8. In §4, step 1, link the tests across scales from the start. This costs an observation of the whole in use where the inference from the local test is in doubt. It can expose a mistaken expectation even when the supplier has met every commitment.
 

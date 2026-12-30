@@ -6,12 +6,12 @@ section_id: "C.33:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.33/C.33__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.33 — Assess Structural Information for Architecture Use"
   - "C.33:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 93461
-line_end: 93471
+line_start: 93664
+line_end: 93674
 dependencies:
   - "A.22"
   - "A.6.3.NAR"
@@ -59,5 +59,5 @@ keywords:
 | Narrative as complete architecture | A narrative can preserve a route through selected structures while hiding placement, alternatives, measurements, interfaces, or realized structure. | Use `A.6.3.NAR` for the structure-to-narrative rendering relation and C.33 for captured and lost selected structure before architecture reuse. |
 | Code-agent graph as safe-change authority | A graph can expose observed and inferred relations while leaving unknown regions and hidden invariants. | Add observation class, confidence, unexplored regions, and non-admissible use. Use the patterns that define the safe-change, assurance, gate, and release checks when those claims are current. |
 | Metric as structural adequacy | A score, entropy value, epiplexity estimate, benchmark trace, or dependency F1 supports only the conclusion established by its calculation, measurement or evaluation conditions. | Retain the mathematical model and correspondence needed by a computed value; use `C.16` when measurement is claimed, `C.25` for a current Q-bundle claim, and `C.32.ACE` for architecture evaluation. Use `C.29` for an unresolved mathematical-representation choice, transfer, or reliance question. |
-| Neural label import | Terms such as attention, SSM, router, expert, cache, pruning, distillation, and NAS can hide several structure kinds and characteristics. | Recover the selected structure kind, relation, bearer, affected characteristic, preserved structure, and lost structure needed by the architecture claim, and identify the next claim plus the rule or test it needs before relying on the label for that use. |
+| Neural label import | Terms such as attention, SSM, router, expert, cache, pruning, distillation, and NAS can hide several structure kinds and characteristics. | Follow the input through the operation the source describes. Trace who or what selects each path and where state is stored. Identify the arrangement and any characteristic at issue. Distinguish what can happen from what was observed. For a change compare these on both sides, including what was kept and lost (§5). Identify what remains unknown and any further claim and test the intended use needs. |
 

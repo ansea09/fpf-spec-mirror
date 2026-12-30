@@ -6,12 +6,12 @@ section_id: "B.5.3:6"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.3/B.5.3__007_consequences.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.3 — Interpret Domain Vocabulary for an FPF Claim (Domain-Concept Bridge)"
   - "B.5.3:6 — Consequences"
-line_start: 57281
-line_end: 57288
+line_start: 57367
+line_end: 57374
 dependencies:
   - "A.13"
   - "A.15"
@@ -46,7 +46,7 @@ keywords:
 
 | Benefits | Trade-offs / Mitigations |
 | :--- | :--- |
-| **Domain language stays usable.** Experts can keep familiar words. | Recover the local claim and the FPF value at each consequential use, including in views, requirements and simulations. |
+| **Domain language stays usable.** Experts can keep familiar words. | Recover the local claim and the FPF value at each consequential use, including in views, design proposals, acceptance rules and simulations. |
 | **Kind claims have grounds.** | Split different values hidden by one word before using them. |
 | **Cross-document clarity:** Accounts can be compared while keeping their represented values and uses distinct. | **Need for a use boundary:** Do not reuse a source-local claim or semantic relation in another project, scheme, scope, or action without checking the changed values, tolerated loss, and reliance basis. |
 

@@ -6,12 +6,12 @@ section_id: "E.4.DPF:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.DPF/E.4.DPF__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.4.DPF — Domain and Local Principle Frameworks: Whether and How to Author and Publish"
   - "E.4.DPF:5 — Archetypal Grounding"
-line_start: 118094
-line_end: 118197
+line_start: 118480
+line_end: 118583
 dependencies:
   - "A.1.1"
   - "A.13"
@@ -82,16 +82,16 @@ Enterprise local-practice slice:
 | Migration | What changes after a relied-on FPF or domain-framework edition changes, a relied-on Core claim changes materially, a policy changes, or local misuse recurs? |
 | Adoption telemetry | Which reader errors, skipped relation records, stale source packs, or quality regressions trigger `G.11` refresh? |
 
-Replayable authoring slice:
+Illustrative choices for a candidate framework
 
 | Authoring output | Filled slice |
 | --- | --- |
-| Domain or local use-frame declaration | `GreenhouseCropDomain` with its effective scheme, ClaimScope and qualification window. The grower must decide whether to change a root-zone setting. The framework author chooses which explanations will enable that decision. The crop-system architect uses the same grounds to determine which monitoring conditions the design must provide. Identify the stop or return for each commissioned use. |
+| Domain or local use-frame declaration | `GreenhouseCropDomain` with its effective scheme, ClaimScope and qualification window. The grower must decide whether to change a root-zone setting. The framework author chooses which explanations will enable that decision. The crop-system architect works back from the values the grower needs to distinguish to the range and accuracy the monitoring system would have to provide. Identify the stop or return for each commissioned use. |
 | Selected source basis and synthesis route | `G.2` pack selected because the four-pattern framework needs a broad, refreshable `CG-Frame` comparison for G.3–G.5 covering greenhouse climate-control sources, crop nutrition sources, and local production logs; rejected source: generic gardening advice without controlled-environment evidence |
 | Architecture answer | One `E.9` DRR guided by `E.4.PFAD` records the field promised by the public name, the connected problem families and selected problem-family pattern sets, four candidate first patterns and their material relations, one representative application, the omissions and their source returns, and the one-way dependency on `FPF@C1` for the two claims and uses named in the relation-and-edition row below; no PFAD relation or mandatory PFR row is created. |
 | Framework-scale boundary | The four patterns count as a candidate first-edition language only if their coverage map, material relations, representative application, and edition, change, and refresh boundary make a new DPF edition more useful than contributing them to an existing framework, using FPF and the sources directly, publishing a guide, or adding no new maintained product now. One useful pattern would trigger the same test and would usually remain a seed or contribution. |
 | Several-structure synthesis | Greenhouse Work, control Methods, crop and equipment subjects, descriptions and models, provider capabilities, and production-practice change do not line up one-for-one. `C.32.MWA` therefore supplies one architecture synthesis for those Methods and their use without choosing whether to create a DPF or another result. `E.23.CDI` is used only if the selected architecture includes capability development for a named Work family. |
-| First-use closure | Every selected Hydroponic Cucumber pattern and same-framework prerequisite needed to interpret the measurement, justify the grower’s decision and establish the architect’s monitoring conditions is included. The selected FPF edition and relied-on Core content remain external and are named with their use, direction, reason, refresh condition, and any required availability or compatibility result. A missing required result blocks first use. |
+| First-use closure | Trace the reading to the values it still permits. What can the grower do across that range, and when is another observation needed (§5.2)? If the draft gives only the stage limits, the grower still needs a way to interpret the reading. Trace calibration and error bounds to an accessible source. Check that the rule covers this use. Work back from the values the grower must distinguish to the monitoring range and accuracy the designer must provide. Check that all selected patterns and internal prerequisites for both decisions are included. The selected FPF edition and relied-on Core content remain external and are named with their use, direction, reason, refresh condition, and any required availability or compatibility result. A missing required result blocks first use. |
 | Contribution destinations and claim strength | Each adopted or rejected source contribution has one stated outcome: it enters a DPF pattern, returns to an existing FPF or DPF, stays in a maintained guide or source result, is used directly from its source, or is deliberately not maintained together with an observation that would reopen the choice. Semantic synthesis can support a proposed architecture claim. In methodological synthesis, derive the methods of several schools from shared distinctions, operations and vocabulary. Neither is reported as demonstrated effectiveness or transfer. |
 | Naming route | provisional `HydroponicCucumberPrincipleFramework`; the public abbreviation remains provisional until an `F.18` NameCard is current |
 | First pattern draft | `HC.NutrientMonitoring` drafted with `E.8`: problem frame, solution, worked greenhouse slice, SoTA row, conformance checks |
@@ -157,7 +157,7 @@ A publication carrier is missing but retained for later use, so its position has
 #### E.4.DPF:5.7 - Framework-evolution slice
 
 
-A new controlled-environment study changes the admissible nutrient range used only by `HC.NutrientMonitoring`. Since the authors chose a broad, refreshable `G.2` pack, first revise that pack and preserve the displaced source reading. Use `E.4.PFR` to identify the nutrient pattern, its source-reuse relation, the grower’s thresholds, the architect’s monitoring conditions and their applications as the affected set; use `E.21` to evaluate the revised pattern body; use `E.23` for repeated improvement of that pattern edition; and use `G.11` for currentness, telemetry, and deprecation or supersession of exposed editions.
+A new controlled-environment study changes the admissible nutrient range used only by `HC.NutrientMonitoring`. Since the authors chose a broad, refreshable `G.2` pack, first revise that pack and preserve the displaced source reading. Use `E.4.PFR` to identify the nutrient pattern, its source-reuse relation, the grower’s thresholds, the range and accuracy derived for monitoring and their applications as the affected set; use `E.21` to evaluate the revised pattern body; use `E.23` for repeated improvement of that pattern edition; and use `G.11` for currentness, telemetry, and deprecation or supersession of exposed editions.
 
 Unaffected climate-control and harvest-feedback patterns remain current. `E.4.PFAD` stays closed while framework family, pattern split, relation structure, publication-form, presentation-carrier or access-route architecture, and dependency boundary remain unchanged; a change to one of those decisions makes PFAD current again.
 

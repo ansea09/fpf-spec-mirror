@@ -6,12 +6,12 @@ section_id: "A.22.CGUS:5"
 section_title: "Complete Worked Case"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.22.CGUS/A.22.CGUS__007_complete-worked-case.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.22.CGUS — Which Continuations Are Available? — Constraint-Governed Unfolding Structure (CGUS)"
   - "A.22.CGUS:5 — Complete Worked Case"
-line_start: 46302
-line_end: 46393
+line_start: 46348
+line_end: 46446
 dependencies:
   - "A.10"
   - "A.15"
@@ -45,7 +45,14 @@ keywords:
 
 ### A.22.CGUS:5 - Complete Worked Case
 
-Return to the design review in §4.1. Suppose the team has now established that the proposal concerns this design. Will a new edition of the rules change the qualified structure?
+For example, suppose the rules of a design review permit exactly two review outcomes, acceptance and repair. The team wants the current status of both. Enable acceptance exactly when both checks pass. Enable repair exactly when at least one fails and the repair proposal concerns this design.
+
+| Alternative | Present facts | Result shown on the card |
+| --- | --- | --- |
+| Accept the design | Thermal check failed; service check passed. | `blocked — thermal check failed` |
+| Repair the design | A check failed and a repair proposal exists, but the proposal-to-design relation has not been established. | `unknown — proposal target not established` |
+
+Suppose the team has now established that the proposal concerns this design. Will a new edition of the rules change the qualified structure?
 
 ```text
 selectedCGUSRef: DesignReviewAlternatives@DR-27

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.2.DA.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.2.DA — Evaluate How FPF Realizes Its Pillars (Pillar-Adequacy CharacteristicSpace)"
-line_start: 115193
-line_end: 115471
+line_start: 115577
+line_end: 115855
 dependencies:
   - "A.19.ECS"
   - "E.10"
@@ -127,12 +127,12 @@ The values are ordinal content evaluations. They are not an aggregate scalar sco
 
 | Pillar coordinate | Evaluation question | Good state |
 |---|---|---|
-| `P1CognitiveEleganceAdequacy` | Does the object expose decisive structure without ornamental formalism? | The reader sees the smallest structure that changes the action. |
+| `P1CognitiveEleganceAdequacy` | Does the object expose decisive structure without ornamental formalism? | The reader can see the essential facts and connections without having to sort through inessential detail. Try leaving out a proposed detail. What could the reader then miss, assume or have to work out again? Try proposed omissions together. |
 | `P2DidacticPrimacyAdequacy` | Does human comprehension stay ahead of formal, tooling, or review purity? | The working situation, reason for acting, first move and payoff are intelligible to the intended human reader. A claim about what readers can do draws on their work with the support available in that use. |
-| `P3ScalableFormalityAdequacy` | Can formality strengthen as the use requires while preserving meaning and grounds, with an explicit rewrite or branch when meaning changes? | Staged strengthening is usable; a semantic change remains identifiable and its affected uses are reconsidered. |
+| `P3ScalableFormalityAdequacy` | Can formality strengthen as the use requires while preserving meaning and grounds, with an explicit rewrite or branch when meaning changes? | At each rewrite, identify what the rules for reading or using the expression now settle. Try both accounts on the same question or job. Can the practitioner still recover and justify the same conclusions, recognise when to act, obtain the inputs and make the same choices? Where the answer changes, identify which rule or assertion changed the meaning and reconsider the affected uses (C.2.3, B.5.MR). |
 | `P4OpenEndedKernelAdequacy` | Do kernel concepts stay meta-level while domain knowledge stays in patterns? | New content extends FPF without smuggling domain doctrine into the kernel. |
 | `P5FPFLayeringAdequacy` | Do modular pattern layering and neighbour authority stay intact? | Patterns can be added, replaced, or removed without shadow authority. |
-| `P6LexicalStratificationAdequacy` | Are Plain, Tech, Formal, and mathematical registers recoverable for the declared use? | Decision-governing wording maps to fields named by value, kinds, lenses, or neighbours. |
+| `P6LexicalStratificationAdequacy` | Are Plain, Tech, Formal, and mathematical registers recoverable for the declared use? | Follow the wording into the relevant field, kind, mathematical representation or neighbouring pattern and back. What does the reader now look for in the work? Does that refer to the same thing as the original instruction, with the same conditions on its use? |
 | `P7PragmaticUtilityAdequacy` | Do proofs, measures, models, and reviews supply a useful result for the declared work? | The object supports an explanation, prediction, judgement, decision, diagnosis, design, repair, stop, or assignment on relevant grounds. |
 | `P8CrossScaleConsistencyAdequacy` | Which kinds of whole and constituent matter to this use, and what warrants a conclusion within or between their composition scales? | Follow the relevant relations for each kind. For a conclusion about combined contributions, establish their joint conditions. Use a lens or algebraic representation when the inference depends on it. |
 | `P9StateExplicitnessAdequacy` | Are the states, transitions, currentness, editions and qualification windows that affect the declared use explicit? | Readers can identify the usable version and state, the conditions that change them, and relevant transition cost and risk. |
@@ -141,7 +141,7 @@ The values are ordinal content evaluations. They are not an aggregate scalar sco
 
 #### E.2.DA:4.5 - Evidence and coordinate separation
 
-Follow the practitioner’s work from its ordinary entry to the decision or explanation that uses the result. Establish what each contribution supplies and whether the receiving work can use it directly or with a warranted transfer to its own conditions. One argument can cover the declared range. If a permitted difference could change the conclusion, examine it or bound its effect. A single source can support several coordinates when the grounds for each value are clear. The following distinctions carry most repairs:
+Follow the practitioner’s work from its ordinary entry to the result requested. Which expression told the practitioner what to inspect or do? What did you have to supply from experience? If another reading fits, try it and check the grounds for choosing between them. Follow the result into any further decision or explanation the task calls for. Establish what each contribution supplies and whether the receiving work can use it directly or with a warranted transfer to its own conditions. One argument can cover the declared range. If a permitted difference could change the conclusion, examine it or bound its effect. A single source can support several coordinates when the grounds for each value are clear. The following distinctions carry most repairs:
 
 | Distinction | Use |
 |---|---|
@@ -214,7 +214,7 @@ Suppose a maintenance pattern used to say that today's repair record is evidence
 
 **Ontic architecture repair.** A campaign adds `E.24.CD`, `E.24.PUB`, or a new ontic host. Follow what the change enables in each evaluated use. A new distinction can let readers settle a previously unresolved question even when no competing definition existed. Removing duplicate definitions can ease maintenance while leaving an already well-supported practitioner decision intact. Assess each Pillar on the effect that its coordinate measures. For extra terminology or publication apparatus, follow the resulting change to the affected uses before assigning values to `P1`, `P2`, `P5`, `P6`, and `P7`.
 
-**Cleanup that removes useful content.** A corpus pass removes repeated guards, instructions, references or architecture-placement prose, but leaves several patterns with less positive ontology, method, norm or worked action than before. Trace the missing contribution to the recognition, use or later revision that depended on it. Reassess the affected coordinates on those grounds.
+**Deleting a repeated distinction.** Suppose the full instructions and a short entry both distinguish the record from the repair. Keep the time shown and omit that distinction from the short entry. Can someone starting there still tell whether the time refers to the end of the repair or to completion of the entry? Check what that reader can learn before using the time. Try removing both occurrences together (§4.4, P1). Trace a loss to the recognition, use or later revision that depended on the distinction. Reassess the affected coordinates on those grounds.
 
 **Projection repair.** README scenarios, ToC rows, `E.11` entry-distribution loci and worked comparisons improve search but can become separately maintained sources of pattern rules. A second source of authority can lower `P5`. Reassess `P9` where it also makes the governing state, edition, change or effective window harder to establish. The repair places each authored definition, constraint, or test in the pattern body that supplies it and preserves the public aid's E.11 function. A locator remains a locator; an ordinary entry or Practical-Use Card retains its source-linked first-use guidance, including the first useful result or blocker and stop or wrong-turn return.
 

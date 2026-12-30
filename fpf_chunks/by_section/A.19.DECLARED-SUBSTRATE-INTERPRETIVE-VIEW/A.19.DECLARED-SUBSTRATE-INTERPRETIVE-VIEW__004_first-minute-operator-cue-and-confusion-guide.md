@@ -6,12 +6,12 @@ section_id: "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:0.b"
 section_title: "First-minute operator cue and confusion guide"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW/A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW__004_first-minute-operator-cue-and-confusion-guide.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW — Interpretive Views of Declared Source Sets and Search/Outcome Spaces"
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:0.b — First-minute operator cue and confusion guide"
-line_start: 41626
-line_end: 41648
+line_start: 41671
+line_end: 41693
 dependencies:
   - "A.0"
   - "A.19"
@@ -45,7 +45,7 @@ Start with a declared substrate, identified directly or recoverable through a de
 When the commission calls for constructing or repairing the view, begin with these choices.
 
 1. Cite the base substrate or the source-set entry point or set-result entry point that stays recoverable with it.
-2. State the inspection question in one sentence.
+2. If you have just a request for a clearer view, ask the reader to show what they want to find out. Try using the existing account for that task. If you cannot ask, look at what was selected and the outcomes recorded for it. State a possible use as your own proposal. Turn the point at which you need to look something up or make a guess into a question about the sources or outcomes. State the inspection question in one sentence.
 3. Start with the subject of the question and follow the declared relations to the entries and conditions that bear on the answer. Use thin interpretation for a direct explanation. Choose atlas interpretation when readers need to see how several views, spaces, maps or qualifications fit together (§4.4).
 4. Keep the active source set and any active set result recoverable.
 5. Show what follows from those entries under those conditions, or check the existing view against them. If cases that look alike warrant different answers, restore the distinction or narrow the conclusion. Keep only the qualifications readers need to justify the reading. Distinguish limits of the declared relation from those introduced by the presentation (§§4.5, 4.9).

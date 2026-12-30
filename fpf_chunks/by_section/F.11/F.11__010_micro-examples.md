@@ -6,12 +6,12 @@ section_id: "F.11:9"
 section_title: "Micro-examples"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.11/F.11__010_micro-examples.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.11 — Distinguish Method, MethodDescription, Work and Outputs"
   - "F.11:9 — Micro-examples"
-line_start: 149048
-line_end: 149055
+line_start: 149476
+line_end: 149483
 dependencies:
   - "A.13"
   - "A.15"
@@ -48,6 +48,6 @@ keywords:
 For each dated Work named here and in §11, take independent A.13/A.15.1 admission as a case premise. Its actual performers and obtaining assignments are recovered through that basis. Add F.6 only when a case also needs precise assignment-bound attribution.
 
 1. **Data pipeline deployment.** Method: delta-load transformation. MethodDescription: the account of this transformation expressed by `etl_delta.py@v3` and its documented rules. Work: the nightly run on 2025-07-14. No control output is material. Approval of the description and measured rows processed are separate claims.
-2. **Valve control.** To judge settling time, look for temperature observations. To establish tuning, look for the work of choosing the gains (§11.2).
+2. **Valve control.** To judge settling time, match the temperature history to the change, allowed band and persistence criterion. To establish tuning, look for the work of choosing the gains (§11.2).
 3. **Clinical assay.** Robot commands are outputs. The batch verdict needs assay observations (§11.3).
 

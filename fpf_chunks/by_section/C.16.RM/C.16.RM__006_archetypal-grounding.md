@@ -6,12 +6,12 @@ section_id: "C.16.RM:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.RM/C.16.RM__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.16.RM — Repair a Measurement Model or Arrangement"
   - "C.16.RM:5 — Archetypal Grounding"
-line_start: 66930
-line_end: 67016
+line_start: 67090
+line_end: 67176
 dependencies:
   - "B.5.MPC.R"
   - "B.5.RR"
@@ -80,7 +80,7 @@ Suppose a 100 MΩ meter in range reads 9.9 V. With the same model and resistance
 
 Thus 9.9792 ≤ E ≤ 10.0188 V. With a reading error bounded by ±0.1 V, the bounds become 9.8 × 1.008 = 9.8784 V and 10.0 × 1.012 = 10.12 V. The second reading settles the question **at its own time**. For a limit of 10.1 V the error matters.
 
-**Back to the first moment.** Even if the source changed, proof that the voltage fell by at most 0.38 V since then gives the required upper bound of 10.5 V. Without any link, the first reading still allows 11 V. If voltage and resistance both stayed fixed, use [both readings together](https://fpf.tools/C.16.IR:5.1). Must we restrict the fall that tightly? With independent choices of resistance at the two times the bound is sharp if every combination is possible. If the resistance stayed fixed, the first reading constrains it at the same time as it constrains the voltage. [Using both constraints together](https://fpf.tools/Library.Reference:1.4.26) allows a fall of 0.39 V (§4.3).
+**Back to the first moment.** Even if the source changed, proof that the voltage fell by at most 0.38 V since then gives the required upper bound of 10.5 V. Without any link, the first reading still allows 11 V. If voltage and resistance both stayed fixed, use [both readings together](https://fpf.tools/C.16.IR:5.1). Must we restrict the fall that tightly? With independent choices of resistance at the two times the bound is sharp if every combination is possible. If the resistance stayed fixed, the first reading constrains it at the same time as it constrains the voltage. [Using both constraints together](https://fpf.tools/Library.Reference:1.4.26) allows a fall of 0.39 V (§4.3). Write the shared resistance as r in MΩ and the voltages in volts. The first voltage was 5(1 + r) and the later one is at most 10(1 + r/100). A violation at the first reading requires r > 1.1. The fall would then be at least 4.9r − 5, strictly more than 0.39.
 
 **Could we promise a verdict before switching meters?** Even with E and the resistance fixed throughout each trial, consider two sources that would both give the first reading. With 10.5 V and 1.10 MΩ the new meter would ideally read about 10.386 V. With 10.6 V and 1.12 MΩ it would read about 10.483 V. If every error within ±0.1 V is possible, either can show 10.4 V. Only the first source meets the limit.
 

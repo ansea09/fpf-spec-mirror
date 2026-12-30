@@ -6,12 +6,12 @@ section_id: "E.17.AUD.LHR:5"
 section_title: "Worked slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.AUD.LHR/E.17.AUD.LHR__006_worked-slices.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.17.AUD.LHR — Restore the Local Meaning of an Overloaded Word or Phrase (Local Head Restoration)"
   - "E.17.AUD.LHR:5 — Worked slices"
-line_start: 135044
-line_end: 135151
+line_start: 135462
+line_end: 135564
 dependencies:
   - "A.10"
   - "A.15"
@@ -58,7 +58,7 @@ If the request was to report the release boundary for the service, the note can 
 A paragraph says:
 `This text is the policy.`
 
-The intended claim is that this published text describes the policy.
+Suppose the issuing record identifies a separately adopted policy and calls this passage an account of it. That gives us grounds for the intended reading. If issuing the passage itself adopts the policy under the governing rule, preserve that different claim (E.17.AUD §5.5).
 
 The intended subject is the policy. `Text` names the expression through which readers learn about it. Approving the policy, giving it effect and arranging rollout each require their own grounds.
 
@@ -73,16 +73,11 @@ The repair changes the predicate too. Calling the text ‘published’ alone wou
 A semio note says:
 `This interpretation clarifies the package.`
 
-But the same paragraph is about one bounded comparison over one review unit, not about `InterpretationDiscipline` as a whole and not about the whole package.
+The paragraph compares two parts of the package in one review unit. That narrows the subject but still leaves open whether `interpretation` names the unit, the comparison it presents or a conclusion drawn from it.
 
-Local repair:
-- overloaded local lexical head = `interpretation`;
-- restored lexical-head kind = bounded comparative review unit inside one episteme-publication-heavy paragraph;
-- active local comparison = bounded comparison, not wider-family package explanation;
-- primary entity/relation = comparative review unit;
-- restored relation set = family `InterpretationDiscipline`, governing pattern `ComparativeReviewUnit`;
-- move = bounded comparison;
-- outside work = wider architecture strategy.
+If the local definition identifies the unit, write “This review unit compares the two parts” and identify them. If it names the comparison, say which parts are compared and by what criterion. If it identifies the conclusion, state what the comparison establishes about those parts. Without that distinction the reader can still recover the comparison where the paragraph supplies it. Retain only what the source supports.
+
+Here `ComparativeReviewUnit` governs the comparison. Neither the family name `InterpretationDiscipline` nor the comparison settles the wider architecture strategy.
 
 The repaired paragraph can answer a request for that comparison. If the reader asked how the whole package works, retain the comparison as a contribution and supply the connection between the compared parts and the organization of the package (C.39.GA:4).
 

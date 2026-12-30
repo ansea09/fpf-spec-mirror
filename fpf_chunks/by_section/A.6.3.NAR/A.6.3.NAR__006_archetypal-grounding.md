@@ -6,12 +6,12 @@ section_id: "A.6.3.NAR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.NAR/A.6.3.NAR__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.3.NAR — Structure-to-Narrative Rendering"
   - "A.6.3.NAR:5 — Archetypal Grounding"
-line_start: 23859
-line_end: 23948
+line_start: 23991
+line_end: 24080
 dependencies:
   - "A.10"
   - "A.22.CGUS"
@@ -49,7 +49,7 @@ These examples show how to choose an order for a particular reader. Follow what 
 
 A chemistry paper has calculations, candidate mechanisms, failed synthesis attempts and unresolved tension between theory and experiment. If the sources establish the discovery history, an internal explanation can follow it: failed attempts, structural clue, revised mechanism, new experiment, remaining uncertainty. Its note identifies the preserved claims and deferred calculations; any connective added to explain the sequence is distinguished from a source assertion. A mechanism-proof question returns to the calculations and experiment record.
 
-Suppose two candidate mechanisms gave the same prediction under a shared assumption and the measurement falls outside that prediction. Which mechanism failed? The discrepancy alone cannot choose between them. Before naming a replacement, recover what supported the assumption and seek a condition under which the mechanisms predict different observations (§4.4). If the records establish only the finished comparison, present this order as a way of examining the question. Establishing what prompted the scientists to try it requires evidence from before their choice (§4.3.1).
+Suppose two candidate mechanisms gave the same prediction under a shared assumption and the measurement falls outside that prediction. Which mechanism failed? The discrepancy alone cannot choose between them. Before naming a replacement, recover what supported the assumption and check how the measurement was made. Where do the proposed mechanisms differ? Trace that difference to a possible observation. Try changing an input or a condition that could expose it. If both accounts still give the same observable consequences, leave the choice open (§4.4). If the records establish only the finished comparison, present this order as a way of examining the question. Establishing what prompted the scientists to try it requires evidence from before their choice (§4.3.1).
 
 When a receiving use needs exact preservation of this account, identify source episteme `ChemistryMechanism-X` and narrative episteme `ChemistryDiscovery-Y` about the same reaction case. `DiscoveryNarrativization : X -> Y` states the selection, scheme relation, discovery order, preserved and lost claims, any grounded proof-use exclusion, and source return. The calculation files express source content; the paper form and carrier express the narrative. Their file labels alone identify neither episteme.
 
@@ -97,7 +97,7 @@ For an exact same-entity continuity account, identify the source episteme descri
 
 #### A.6.3.NAR:5.5 - Homotopy-theory explanation boundary
 
-A lecturer wants students to move a loop from one base point to another in the same path component. Start with a loop at x and a path p from y to x. Let the students follow p, traverse the loop and return along p in reverse. They can now locate the beginning and end of the new loop at y. This order gives them a reason for introducing a connecting path before the formal statement about changing base points. One such path suffices to construct an isomorphism between the fundamental groups. When students calculate the image of a particular loop class, specify which path defines the isomorphism. Ask them to carry out the construction if their performance is the question.
+A lecturer wants students to move a loop from one base point to another in the same path component. Give them a loop at x and the new base point y in that component. If they must devise the connection, let them try before asking how to reach x and get back. To explain the construction, point out that the given loop starts and ends at x. A journey from y that uses this loop still needs a way there and back. The shared path component ensures a path p from y to x. Let the students follow p, traverse the loop and return along p in reverse. They can now locate the beginning and end of the new loop at y. This order gives them a reason for introducing a connecting path before the formal statement about changing base points. One such path suffices to construct an isomorphism between the fundamental groups. When students calculate the image of a particular loop class, specify which path defines the isomorphism. Ask them to carry out the construction if their performance is the question.
 
 When a mathematical use needs exact preservation, identify `HomotopySource-X` and `HomotopyNarrative-Y` about the same mathematical EntityOfConcern and state the construction, ordering and loss. Mathematical-lens, proof, source-use, publication and teaching-evaluation claims retain their applicable tests.
 

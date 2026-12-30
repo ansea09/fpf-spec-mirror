@@ -6,12 +6,12 @@ section_id: "C.29.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.2/C.29.2__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.29.2 — Computational Formulation"
   - "C.29.2:4 — Solution"
-line_start: 80308
-line_end: 80400
+line_start: 80486
+line_end: 80578
 dependencies:
   - "A.10"
   - "A.3.1"
@@ -37,20 +37,20 @@ Establish how the computation obtains the requested result and why that result h
 
 #### C.29.2:4.1 - Specify the answer before selecting its representation
 
-Which inputs are allowed? What answer does the receiver need? Distinguish the condition on the answer from the calculation that obtains it.
+Locate the step that needs the answer, starting from the request if there is one. Work back from that step and any applicable acceptance rule to the properties the output needs. Where possible, try varying one output value. If the recipient can use one but must reject the other, express the reason in terms of the inputs and output. Check the task for the full range of inputs, the operations it permits and what else the recipient must receive, such as grounds for rejecting a candidate. This gives you a test for a proposed answer. You still need a way to obtain one.
 
-* **Value, bound or witness.** How will you calculate the value or construct and test a witness? What excludes every candidate if none works? A search can find a witness whenever one exists yet run forever when none does.
+* **Value, bound or witness.** Work back from a result you could recognise to an operation that could produce it (§4.3). For a finite search, establish that the candidates cover the allowed possibilities and test each as needed (§4.5). If you also owe a negative verdict, show how to rule out all candidates. A search can find a witness whenever one exists yet run forever when none does.
 * **Approximation.** Bound the error in the requested quantity. For absolute error use `|y_hat - y| <= epsilon`. Relative error needs care near zero. A small residual in another equation or a favorable average can leave this error open.
 * **Distribution, samples or statistic.** Specify the random quantities and event behind a probability guarantee. For distributional accuracy, name the events, statistics or distance. Obtain a sampler for draws. To infer a population quantity from a sample average, justify the connection. Price the construction actually needed.
-* **Continuing response.** What will the performer know at each step? What could a later input require?
+* **Continuing response.** Follow the arrival of each input to the performer who must respond. At each choice use only what that performer can then know. Try two later requests to find a conflict. For a guarantee, keep one response for each group of histories the performer cannot yet distinguish. Check that every possible next request still admits a timely response on the information then available. Continue that check at each choice (C.29.3 §4.3).
 
-Inputs sharing one representation must agree on any exact answer required. When any satisfactory witness will do, one common witness can suffice. Show how to obtain the acceptable answer. Restore a missing distinction, change representation or agree on narrower scope (C.29.1).
+If the computation must give one exact value from the representation alone, inputs sharing it must require the same value. When any satisfactory witness will do, one common witness can suffice. Show how to obtain the acceptable answer. Restore a missing distinction, change representation or agree on narrower scope (C.29.1).
 
 #### C.29.2:4.2 - Choose represented state and operations together
 
 Choose state and operations together. An integer, interval and symbolic expression for one quantity support different next moves.
 
-* **State.** How do I initialise and interpret each value? What does each step read, change and preserve? Include control and intermediate values. Recover distinctions between histories requiring different continuations (A.3.3).
+* **State.** Trace the first operation from the input and the next one from its result. Include the position in the instructions and any temporary values still needed. Give each stored value an initial meaning and show how the operation updates it. Try changing the history without changing what the computation has stored. Continue both histories with the same input. If they require different responses, work back to where the information first became available and arrange to retain or recover it (A.3.3).
 * **Operations.** State what each elementary operation means. Exact addition or wraparound? Compare rationals or rounded readings? Include implementation conditions and cost when consequential.
 * **Equations and constraints.** Mark what is given, what you can choose and which results must follow. To reverse the question, release the value that is now to be found. Keep independent constraints on it. Isolate an unknown where the relation and its domain allow it. Substitute into the remaining relations and retain the reconstruction rule. Where several values fit, carry every branch needed by the question. Solve the coupled remainder together. Derive consistent initial values from the constraints. A solver’s starting guess supplies no extra condition. Choose the numerical procedure and its accuracy separately.
 
@@ -58,11 +58,11 @@ Choose state and operations together. An integer, interval and symbolic expressi
 
 #### C.29.2:4.3 - Obtain the computational construction
 
-Recover a known construction, its inputs, steps and assumptions (B.5). Check executability and interpretation, including the inputs, guarantees and failures of libraries and solvers.
+Look first for an applicable calculation. Follow a solved instance or a library call back to the inputs, steps and assumptions it needs (B.5). If you have only a specification, try expressing the required output using operations you already have. Work back from one such operation to its inputs until you can obtain them or locate the missing operation. Check executability and interpretation, including the inputs, guarantees and failures of libraries and solvers.
 
-**Change what I compute with.** What operation could give the output? How would I get its inputs? Can I [move the question through the program](https://fpf.tools/C.39:4.3.4.4)? For a terminating deterministic step `f` and a test `Q` on its result, derive the earlier test by substituting `f(x)` for that result in `Q`. Simplify before evaluating. If nothing cancels, writing `Q(f(x))` may save no work. Can I use the simplified test on many inputs? Or compute one state for many tests?
+**Can we test the result without computing it in full?** [Work back through the calculation](https://fpf.tools/C.39:4.3.4.4). Write the test on the output first. For a terminating deterministic step `f`, replace the output in the test `Q` by the expression that computes it from the input `x`. Try simplifying the resulting test `Q(f(x))`. Check that the arithmetic and domain justify the simplification. Without simplification the substitution may save no work. Compare the exact test with the approximation in §5.2. For repeated use, compare preparing a test for many inputs with preparing a state that can answer many tests.
 
-For a longer computation, ask what the next step could require from each earlier result. Try retaining just those answers. Can you also update them from what you kept (§4.2 and [C.29.1 §4.4](https://fpf.tools/C.29.1:4.4))? If every available operation preserves a restriction the result must break, work back from the required change and forward from the effects you can produce ([C.39.INV §§4.1–4.4](https://fpf.tools/C.39.INV:4)). Try changing what is represented so an available operation has the required effect. Check the return to the original question. Specify a missing contribution by inputs, available operations, required result and constraints (C.39). To vary a construction or design a search, use C.40. If §5.3 calls for an alternative to the dense array, seek a representation, update and readout for the circuit family and observable with justified error and peak memory within budget, including conversions ([two directions](https://fpf.tools/Library.Reference:7.3.3.3)).
+For a longer computation, ask what the next step could require from each earlier result. Try retaining just those answers. Can you also update them from what you kept (§4.2 and [C.29.1 §4.4](https://fpf.tools/C.29.1:4.4))? If every available operation preserves a restriction the result must break, work back from the required change and forward from the effects you can produce ([C.39.INV §§4.1–4.4](https://fpf.tools/C.39.INV:4)). Try changing what is represented so an available operation has the required effect. Check the return to the original question. Specify a missing contribution by inputs, available operations, required result and constraints (C.39). To vary a construction or design a search, use C.40. When changing the representation (§5.3), specify how to update it and recover the required output. Bound the error and peak storage, including conversions ([two directions](https://fpf.tools/Library.Reference:7.3.3.3)).
 
 ##### C.29.2:4.3.1 - When does capacity tell me every attainable amount?
 
@@ -84,9 +84,9 @@ among available candidates. The two cases again exhaust the choices. Earlier cho
 
 Trace a particular input when its result is wanted or the state, order or output meaning is unclear. For a whole class derive the result from the operations.
 
-* For a loop relate the state to the work done and the answer sought. Establish this invariant initially and after each iteration. Derive the answer at exit. Show separately why exit occurs, for example by a decreasing nonnegative integer. For recursion explain the base, smaller calls and combination of answers.
+* For a loop, try describing the answer for the part already processed. For a running count this can be “after reading the first `j` items, `s` counts the successes among them”. Both numbers may change. Check the statement before the first iteration. Assume it holds at the start of an iteration and show why it holds again when that iteration ends. Such a statement is a **loop invariant**. Derive the answer from it and the exit condition. If that leaves something missing, try including the missing relation and check the stronger statement from the start. Show separately why exit occurs, for example by a decreasing nonnegative integer. For recursion explain the base, smaller calls and combination of answers.
 * For a finite composition substitution may suffice. For randomization give the probability argument. Relate sampling assumptions and sample count to the error claimed.
-* For continuing interaction establish the required response or preserved property and the conditions for progress.
+* For a continuing interaction, identify the responses due on particular occasions and what has to hold throughout. Check each that applies, including the intervening states where they matter. Show what lets the next step take place.
 
 A trace covers that case. Tests can expose failures or support empirical findings. For a device or finite precision arithmetic, check how far the exact argument carries (§4.5 and C.29.3).
 

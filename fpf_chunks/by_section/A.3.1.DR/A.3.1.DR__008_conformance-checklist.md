@@ -6,12 +6,12 @@ section_id: "A.3.1.DR:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.DR/A.3.1.DR__008_conformance-checklist.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.1.DR — Recover Method Contributions from Documentary Sources"
   - "A.3.1.DR:7 — Conformance Checklist"
-line_start: 11636
-line_end: 11649
+line_start: 11753
+line_end: 11766
 dependencies:
   - "A.3.1.MR"
   - "A.3.1.QM"
@@ -24,7 +24,7 @@ keywords:
 
 - [ ] The dossier names the question or decision it serves and an exact documentary source boundary, with each relied-on edition or snapshot recoverable.
 - [ ] Each source has a use-changing role, recovery profile, source return, and currentness/reopening condition; the one-source case needs only a compact statement.
-- [ ] Occurrence-evidence recovery remains with A.3.1.MR and conditional RMP.10; returned evidence limits and lower results are preserved.
+- [ ] Occurrence-evidence recovery remains with A.3.1.MR and conditional RMP.10; retain the limits of the evidence and what it establishes about the episode even if the reusable method remains unknown.
 - [ ] Source-local recovery stops before cross-source sameness, semantic merging, supplier allocation, or pattern-language design.
 - [ ] Every selected entry retains its source locator, source meaning, existing kind or unresolved status, bounded use, and loss.
 - [ ] Navigation sections can be added, split, or omitted; membership in one does not establish a type.

@@ -6,12 +6,12 @@ section_id: "C.30.AD.BA:2"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.AD.BA/C.30.AD.BA__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.30.AD.BA — Built-Asset Architecture Description and Reference Designation"
   - "C.30.AD.BA:2 — Solution"
-line_start: 82738
-line_end: 82909
+line_start: 82918
+line_end: 83089
 dependencies:
   - "A.1"
   - "A.10"
@@ -54,9 +54,9 @@ keywords:
 
 ### C.30.AD.BA:2 - Solution
 
-**Which structures matter?** Take a use of the built asset and the effect it requires in each operating mode. Trace the actions that would produce or prevent that effect. Which connections, separations, clearances or controls would let each action succeed or fail? Try changing one relation while keeping the available descriptions true. If that could change the verdict, seek a description or observation that constrains the relation too (§2.1).
+**Which structures matter?** Take a use of the built asset and the effect it requires in each operating mode. Trace the actions that would produce or prevent that effect. For each action, locate what must pass, what must stay apart, the space needed and who or what controls the action. Trace each transfer to its connections, each separation to what keeps the parts or flows apart, each use of space to the clearances it needs and each control action to what can carry it out. Try changing one relation while keeping the available descriptions true. If that could change the verdict, seek a description or observation that constrains the relation too (§2.1).
 
-Distinguish a choice of design for each mode from a single design that must support them all. For a common design, keep the fixed parts the same. If a change of configuration is allowed, what signals the need, who can make the change and can the asset meet its obligations during the transition? Modes that look identical at the last time to act need a common admissible response ([C.43 §4.2](https://fpf.tools/C.43:4.2)).
+Distinguish a choice of design for each mode from a single design that must support them all. For a common design, keep the fixed parts the same. For an allowed switch, work back from the time the new mode has to be ready. Include time to detect the need, act and complete the transition. Check when the person or controller able and entitled to switch can recognise the need. Trace the required performance through the transition itself. Modes that look identical at the last time to act need a common admissible response ([C.43 §4.2](https://fpf.tools/C.43:4.2)).
 
 Name the asset and the selected A.22 structures. Recover subject-relation occurrences for claims about actual relations. For a proposed arrangement keep the corresponding candidate content. Cite an obtaining `ArchitectureRelation` only when its C.30 predicate holds. Otherwise retain the required, desired, expected, candidate, negative or unresolved content in a bounded `ArchitectureClaim`.
 
@@ -134,7 +134,7 @@ A single IFC publication may carry source descriptions for several rows. Convers
 
 #### C.30.AD.BA:2.2 - Recover a reference designation as a relation
 
-A reference designation makes information about an entity retrievable under stated structuring and designation rules. When comparing two identifiable systems of designations, E.5.2.L:4.1 supplies the tests for formation, reading and resolution. For one asset, give the rules by value when that already identifies its aspect, issuer and effective interval. Omit `designatedEntityRef` when no unique assignment is established. A complete register may show the code is unassigned. Multiple matches call for the distinguishing aspect or condition. An unavailable register can leave even assignment open. First recover the designation or reference relation through its direct representation/reference/naming owner. `C.30.AD.BA` records only its built-asset architecture-description use; a code, field, repeated string, list row, or the record below neither admits a relation kind nor makes an occurrence obtain. If no current subject pattern supplies the needed relation, keep the designation use as bounded C.2.1 claim content; apply `A.6.RCD` only when a named repeated receiving use needs a reusable predicate definition or admitted direct relation.
+A reference designation makes information about an entity retrievable under stated structuring and designation rules. When comparing two identifiable systems of designations, E.5.2.L:4.1 supplies the tests for formation, reading and resolution. For one asset, give the rules by value when that already identifies its aspect, issuer and effective interval. Omit `designatedEntityRef` when no unique assignment is established. A complete register may show the code is unassigned. For multiple matches, compare what each entry describes, where the item fits and when the designation applies. Use the specified aspect and time to narrow the matches. If necessary, seek a distinguishing fact in an independent record or by inspecting the item where that can resolve the question. If that still leaves several possibilities, report the limit. An unavailable register can leave even assignment open. First recover the designation or reference relation through its direct representation/reference/naming owner. `C.30.AD.BA` records only its built-asset architecture-description use; a code, field, repeated string, list row, or the record below neither admits a relation kind nor makes an occurrence obtain. If no current subject pattern supplies the needed relation, keep the designation use as bounded C.2.1 claim content; apply `A.6.RCD` only when a named repeated receiving use needs a reusable predicate definition or admitted direct relation.
 
 ```text
 BuiltAssetReferenceDesignationUse:
@@ -156,7 +156,7 @@ The designation use permits retrieval and cross-description coordination. Part-w
 
 #### C.30.AD.BA:2.3 - Keep exchange checking distinct from architecture evaluation
 
-An IFC exchange or another machine-readable model is a representation and publication of one or more epistemes. Its schema relations can preserve source structure. Before using it as architecture-description content:
+An IFC exchange or another machine-readable model is a representation and publication of one or more epistemes. For a relation you need, identify what the source states about the participants. Look up how that relation is written in the exchange schema. For a claim about an actual exchange, follow an entry through export and import. For a proposed exchange, derive the result from the mapping rules or try a representative entry and keep the claim within what that test shows. Verify which participants the receiver can identify, what the receiving application says about them and which distinctions it omits. For spatial references and part–whole relations see §3.1. Apply the following checks when using the exchange to describe architecture.
 
 1. identify every source episteme used, its representation, and the publication occurrence, form, and carrier;
 2. recover the A.22 selected structures and the status of the relation content being used; identify subject-relation occurrences only when asserting that those relations obtain;
@@ -169,7 +169,7 @@ An exchange checker can establish which records satisfy a computer-interpretable
 
 The phrase *digital twin* can cover a model episteme, software system, sensor systems, telemetry epistemes, simulation methods, operational Work, interfaces, representations, and publications. Recover each object by its kind and relation. `C.30.AD.BA` uses only the descriptions and views that contribute to the built asset's architecture-description use.
 
-**Which configuration does a reading describe?** Locate the observed part on the asset as it stood at the time of the observation. Follow the reference designation and the record of replacements to the part in the configuration under review. Which changes could affect the relation between the reading and the required performance? Establish that the relation holds across those changes, use a warranted correction or confine the result to the earlier configuration. Apply the criterion with its treatment of uncertainty. It can require an action even when the condition of the part remains uncertain.
+**Which configuration does a reading describe?** Locate the observed part on the asset as it stood at the time of the observation. Follow the reference designation and the record of replacements to the part in the configuration under review. Compare where the sensor was mounted, what it measured and how that measurement was used to judge performance in each configuration. Check what else could change the relation between the reading and the required performance, including the load and the arrangement of the parts. Carry those changes into the comparison. Establish that the relation holds across those changes, use a warranted correction or confine the result to the earlier configuration. For a decision about the part, apply any rule governing that configuration, including its treatment of uncertainty. Such a rule can call for action even when the state of the part remains uncertain.
 
 When a use crosses design and operation, identify the descriptions on each side and the correspondence that warrants combining them. The optional `designRunSeparationUse` record can organize that explanation.
 

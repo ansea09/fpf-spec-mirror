@@ -6,12 +6,12 @@ section_id: "E.19:4"
 section_title: "Solution — Profile-based gates for admission and refresh"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.19/E.19__006_solution-profile-based-gates-for-admission-and-refresh.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.19 — Pattern Quality Gates: Review and Refresh Profiles"
   - "E.19:4 — Solution — Profile-based gates for admission and refresh"
-line_start: 138463
-line_end: 139016
+line_start: 138883
+line_end: 139436
 dependencies:
   - "A.15.1"
   - "A.6.1"
@@ -31,8 +31,12 @@ dependencies:
   - "U.SubkindOf"
 keywords:
   - "(see H-8)"
+  - "Invariant: or Well‑formedness constraint: as appropriate. When checking conformance"
+  - "follow E.8 H-8 and CC-SG.4 on citing the predicate in a CC item. If the rule calls for a check"
+  - "for rules governing what an agent may"
+  - "including any applicable validator response. Identify who must check it when responsibility matters"
   - "inside the predicate)"
-  - "under E.8 H-8 and CC-SG.4"
+  - "state separately how to handle the result"
   - "where a non-deontic Invariant: predicate is required)"
 ---
 
@@ -125,7 +129,7 @@ prioritize the FPF-governed sections and enforceable requirements in E.19:4.2.1.
 4. **Cross-pattern compatibility & impact radius**
    Relations are consistent with declared dependencies and dependents. Declared scope and impact are compatible or explicitly limited.
 5. **Didactic grounding**
-   Apply E.8:4.2.1.3 to the connected explanation. First set aside every illustration. Can a prepared reader obtain the promised result and justify it across the stated range? Follow the method from what the reader knows before each choice, including choices a heading or instruction silently makes. Keep a sufficient direct argument. Then compare the examples with it. Distinguish the reusable operation, the depicted performance and its material. If a demonstration supplies a missing inference, return that inference to the explanation and check the choice again.
+   Apply E.8:4.2.1.3 to the connected explanation. First set aside every illustration. Can a prepared reader obtain the promised result and justify it across the stated range? Follow the method from what the reader knows before each choice, including choices a heading or instruction silently makes. Where a question directs the reader’s work, try answering it with the knowledge and access available at that point. A reminder can call up a familiar operation. If the reader has yet to learn it, show where to get the inputs and how to reason from them. A question intended to elicit an unaided attempt can precede that explanation. For each choice to be made independently, compare what the reader has to discover with what the question itself discloses. If the question would make the choice, use it after the attempt. Keep a sufficient direct argument. Then compare the examples with it. Distinguish the reusable operation, the depicted performance and its material. If a demonstration supplies a missing inference, return that inference to the explanation and check the choice again.
 6. **Reader-fit**
    The pattern body addresses the intended FPF user in the working role governed by that pattern. FPF developers, package architects, reviewers, and evaluators are appropriate readers when they occupy that role. FPF-governed sections explain in user terms admissible use, costs, boundaries, the concrete definitions, constraints, tests, or other contributions used from FPF patterns named by value, and the project-side FPF kinds, references and related relations also named by value. Architecture placement, freeze or merge state, package-boundary rationale, reference boilerplate, quality or projection evidence, corpus-entry evidence, `PatternQualityStatus`, monolith-parity evidence, landing evidence, and broader package-development rationale stay in `DRR`, architecture documents, review handoff, `E.21` result, `E.19` findings, README, ToC, `E.11`, cards, retrieval or projection carriers, release or landing evidence carriers, companions, or ordinary references unless they change the working reader's first admissible move.
 7. **Template & section integrity**
@@ -136,7 +140,7 @@ prioritize the FPF-governed sections and enforceable requirements in E.19:4.2.1.
    The pattern SHOULD balance cohesion and coupling across FPF.
    Identify which kind or declaration owns each slot or parameter. For a subkind use the membership criteria of `U.SubkindOf` in C.3.1. For a specialized mechanism use its own declaration rules (A.6.1:4.8). A slot added by the specialization does not become mandatory in its parent. Use `Uses` for a dependency on another pattern. When two models of the same work or system are compared, B.5.MR establishes what their assertions preserve and whether a previously admissible answer is excluded.
 9. **Substantive solution and locus adequacy**
-   For the reviewed pattern, ask a short set of questions about its problem and the change under review. Does the pattern still solve the stated problem? Are the decision points and applications of the relevant patterns correct? Are kind boundaries and selected companion or projection functions preserved? Has anything worsened? Are the SoTA rows current enough for the claim they discipline? Does that claim have enough support without excess material?
+   Start from the practitioner’s problem. Follow each affected use through the choices the pattern teaches, including uses that could become harder to find. For each use under review, establish what the reader needs to do or justify and whether the pattern enables it. For a revision, also compare what the reader can do and justify before and after the change (§4.3.3). At each affected choice check the cited pattern’s contribution, the kinds involved and anything the reader relies on in a companion or projection. Check the current grounds for the claim in the relevant SoTA rows. Try leaving out material that seems unnecessary and check what the reader would lose.
 10. **Triggered method, performer, work, and result separation**
    When a Solution says how to do work, first distinguish content defining, constraining, testing, or guiding a Method from a claim that dated Work occurred or the world changed. Method guidance alone does not trigger a fictive performer or Work. If an account asserts dated `U.Work`, verify the §4 actual-Work account. If it asserts a world-side change, identify the change relation, the pattern that defines it, and the things it relates. Keep the intended-reader position, any qualifying A.3.2 method-description episteme, actual performer, Work, and problem-facing result separate. For a literal dated `U.Work` claim, return a finding when an episteme, checklist, plan, prose, or intended-reader or representation position is made to perform Work, or when Work and result are collapsed. Judge ordinary or metonymic wording through the complete-claim test in `F.19`; a familiar instrumental expression alone does not require a formal Work account.
 
@@ -236,10 +240,10 @@ Checks include:
 * Congruence and loss are made explicit where applicable,
 * any cross-plane reuse is explicitly acknowledged and its penalties do not leak into unrelated assurances.
 
-**PCP‑SUITE (Mechanism-suite integrity)** — Trigger: the reviewed pattern or subset introduces or revises a suite-level Description that enumerates multiple distinct mechanisms (e.g., `MechSuiteDescription` or a suite specialization) and/or changes suite requirements, conformance pins, or suite protocols.
+**PCP‑SUITE (Mechanism-suite integrity)** — Trigger: the reviewed pattern or subset introduces or revises a suite-level Description that enumerates multiple distinct mechanisms (e.g., `MechSuiteDescription` or a suite specialization) and/or changes the rules for using the member mechanisms together, conformance pins, or suite protocols.
 Checks include:
 
-* the suite remains a **Description-level** object: it enumerates member A.6.1 declaration epistemes through exact `MechanismDeclarationRef` values under A.6.7:4.1 and declares shared requirements/pins, but does **not** define mechanism blocks (`OperationAlgebra`, `Transport`, `Audit`, …) and is not used as a mechanism node,
+* the suite remains a **Description-level** object: it enumerates member A.6.1 declaration epistemes through exact `MechanismDeclarationRef` values under A.6.7:4.1 and states the rules for joint use with the applicable specification and edition pins, but does **not** define mechanism blocks (`OperationAlgebra`, `Transport`, `Audit`, …) and is not used as a mechanism node,
 * membership has **set semantics**: `mechanisms` contains no duplicates, and member order has no meaning. Express any intended ordering only in `suite_protocols`,
 * each step of a supplied `suite_protocols` resolves to its selected member edition and declaration-local operation under **A.6.7 WF-MS-2**. Test the handover the suite promises. One jointly admissible, accepted transfer can establish possibility. A guarantee must cover the outputs the producer may deliver under the agreed conditions. For alternatives listed separately, check their membership without requiring a joint execution,
 * the suite is not a family of implementations: it MUST NOT be encoded as a `MechFamilyDescription` (families remain “many realizations of one mechanism”, not “many mechanisms”),
@@ -274,8 +278,8 @@ Checks include:
 **PCP‑DEONT (Deontic clause hygiene: RFC keywords)** — Trigger: the pattern conflates admissibility/validity constraints with deontic obligations (for example, by using RFC keywords where a non-deontic `Invariant:` predicate is required).
 Checks include:
 * Deontic requirements are expressed with RFC-style keywords (see H-8);
-* obligations are not smuggled into prose as informal imperatives. Admissibility/validity constraints are stated non‑deontically as `Invariant:` / `Well‑formedness constraint:` predicates and referenced from the Conformance Checklist when enforceable.
-* **Subject discipline for RFC keywords.** If a sentence uses RFC keywords, its grammatical subject **MUST** be an agent or a published record or model whose required content is being constrained. State modeled-world admissibility or validity requirements as `Invariant:` or `Well-formedness constraint:` predicates and reference them from CC items when needed, under E.8 H-8 and `CC-SG.4`.
+* obligations are not smuggled into prose as informal imperatives. Admissibility/validity constraints are stated non‑deontically as `Definition:`, `Invariant:` or `Well‑formedness constraint:` predicates and referenced from the Conformance Checklist when enforceable.
+* **Subject discipline for RFC keywords.** Authors **MUST** reserve RFC keywords for rules governing what an agent may, must or must not do. A rule can prescribe how a tool behaves or what someone must include in a publication or a model. To express a limit on what the model admits, state which objects or combinations in the situation or mathematical domain it describes are admissible or valid under its rules. Write that predicate as a `Definition:`, `Invariant:` or `Well‑formedness constraint:` as appropriate. When checking conformance, follow E.8 H-8 and `CC-SG.4` on citing the predicate in a CC item. If the rule calls for a check, state separately how to handle the result, including any applicable validator response. Identify who must check it when responsibility matters.
 
 **PCP-ENTRY (Pattern-entry discoverability and entry-orientation changes).**
 Trigger this profile when a change materially affects how a reader recognizes, selects, rejects or reclassifies a pattern body that directly governs the case, an applicable projection function, a set of patterns to compare on entry, a Problem-frame recognition signature, an expanded entry-disambiguation case or a lexical-query cue.
@@ -403,7 +407,7 @@ Selected evidence modes may include:
 
 1. **PCP-ENTRY-E1 — cold-reader recognition or pattern-selection task**
    Given a real case signal, what entry, set of candidate patterns or justified stopping point can the reader identify?
-   One short task can establish the entry, admissible set of candidates or justified stop this reader selected from this signal with the material provided. If the prompt supplies the intended entry, the response shows what the reader can do with that cue. For a claim of improved discovery, compare what readers could find with the old and new entries on comparable tasks under conditions suited to the claim. Identify the readers and signals covered and account for prior exposure when it can affect the choice. Ask about the alternative in item 2 only when an observed choice or independent local cues make it plausible for the intended reader and the distinction changes selection or use. Otherwise omit item 2.
+   One short task can establish the entry, admissible set of candidates or justified stop this reader selected from this signal with the material provided. If the prompt supplies the intended entry, the response shows what the reader can do with that cue. For a claim of improved discovery, compare what readers could find with the old and new entries on comparable tasks under conditions suited to the claim. Identify the readers and signals covered and account for prior exposure when it can affect the choice. For independent recognition, present item 1 alone with the situation and ordinary entry material. Obtain the first response, including any grounds the reader needs to supply unaided, before showing the remaining prompts. Ask about the alternative in item 2 only when an observed choice or independent local cues make it plausible for the intended reader and the distinction changes selection or use. Otherwise omit item 2.
 
    ```text
    Given the working situation and these entry cues:
@@ -416,7 +420,7 @@ Selected evidence modes may include:
 2. **PCP-ENTRY-E2 — wrong-pattern and wrong-entry trap**
    For an observed or independently plausible misclassification, can the reader
    distinguish the intended pattern, entry, or family from that alternative?
-   Use cues from the problem and its subject. State the rejected alternative only when F.19’s grounded-guard test warrants it.
+   To test spontaneous recognition, give the problem in the terms of the practice and observe what the reader chooses before introducing either candidate. To test discrimination between supplied candidates, present both and ask for the grounds for choosing between them. State the rejected alternative only when F.19’s grounded-guard test warrants it.
 
 3. **PCP-ENTRY-E3 — lexical query check**
    Does subject-domain phrasing retrieve the governing entry or applicable
@@ -436,7 +440,7 @@ Selected evidence modes may include:
    For each distinct claim and use, locate the governing entry and the intended function of each projection. An ambiguous query can legitimately lead to several entries. Check which question each answers. The changed companion or projection functions must agree on first-use recognition, the wrong-pattern boundary and projection-only status. None may introduce a claim beyond the use admitted in the Core pattern. Wording and examples may differ. Include any stated absence in the comparison; rows may differ too.
 
 6. **PCP-ENTRY-E6 — observed failure or query-log capture**
-   Under the conditions in which the misretrieval, wrong-pattern loop or repeated query miss was observed, does the repair remove the failure?
+   Recover the original cue or query, available material, search settings and practical limits from the reported failure. Repeat the task under comparable conditions with the repair. Check whether the original failure recurs and compare what can be reached and used. If the searcher now knows the answer, replay the recorded query to check retrieval and use an unprompted reader without that exposure for a new test of recognition. If the original conditions are unknown, qualify the result by the conditions actually tested.
 
 ##### E.19:4.3.1 - Reference cases for regression checks and worked examples
 
@@ -572,7 +576,7 @@ Follow the short first-use rendering's action and result logic against a concret
 
 Desk replay is the ordinary way to check whether a changed passage still warrants an earlier use or gives the reader a new, usable choice. Examine the assumptions and the reasoning through the consequential branches. If the uncertainty concerns the words, ask a fresh reader to recover the choice or boundary from the passage with the material available in ordinary use. If it concerns what practitioners do, examine their work under the claimed conditions. A competent reader may also supply a valid proof or counterexample. Check that argument on its own grounds.
 
-For a general rule, first recover the derivation under its stated conditions. What covers each branch? For a claimed minimum, exhibit a feasible choice and rule out a lower value on the same terms. A finite check needs grounds that any admissible failure would be represented and detected (C.39.QR:4.2). Once the reasoning settles the rule, use a trial only for a remaining question. For a proposed application, a valid argument and established conditions at the site can warrant using the rule. To report what actually happened, select observations of the work. To attribute an improvement to the rule, select a comparison suited to the practitioners and conditions claimed. A practitioner survey, case study or action-research cycle can help where those observations answer the question. When the claim concerns the organization of a whole, establish the relevant relations between its parts. For another level of model abstraction, establish which assumptions and answers carry across. The same argument can cover several levels when its conditions hold at each. Select further work according to the consequence of being wrong. E.21 owns ordinal values and `PatternQualityStatus` for a full evaluation.
+For a general rule, first recover the derivation under its stated conditions. What covers each branch? For a claimed minimum, establish that the value can be attained and rule out a lower value on the same terms. Exhibit a feasible choice if the commission requires one. A finite check needs grounds that any admissible failure would be represented and detected (C.39.QR:4.2). Once the reasoning settles the rule, add an optional trial only for a remaining question. Carry out any trial required in its own right. For a proposed application, a valid argument and established conditions at the site can warrant using the rule. To report what actually happened, select observations of the work. To attribute an improvement to the rule, select a comparison suited to the practitioners and conditions claimed. A practitioner survey, case study or action-research cycle can help where those observations answer the question. When the claim concerns the organization of a whole, establish the relevant relations between its parts. For another level of model abstraction, establish which assumptions and answers carry across. The same argument can cover several levels when its conditions hold at each. Select further work according to the consequence of being wrong. E.21 owns ordinal values and `PatternQualityStatus` for a full evaluation.
 
 #### E.19:4.4 - Decision outcomes
 

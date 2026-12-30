@@ -6,12 +6,12 @@ section_id: "C.38:7"
 section_title: "Conformance and practical checks"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.38/C.38__008_conformance-and-practical-checks.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.38 — Construct Comparable Ways to Obtain One Result"
   - "C.38:7 — Conformance and practical checks"
-line_start: 95893
-line_end: 95911
+line_start: 96135
+line_end: 96153
 dependencies:
   - "A.10"
   - "A.15.9"
@@ -44,7 +44,7 @@ A use conforms only when the checks needed by its claimed comparison pass:
 9. A retained way names any first unsupported realization branch or the direct Method that can proceed; the comparison itself claims no realization or later Work.
 10. The reopen condition names a changed premise or result that can alter the comparison or choice.
 
-**Recognition check.** The practitioner can recover the required result from the commission, compare the *build/buy/provider/AI* proposals against it and identify a material difference, gap or duplication where one exists. An arrangement taxonomy is unnecessary.
+**Recognition check.** The practitioner can recover the required result from the commission, compare the proposed ways against it and identify a material difference, gap or duplication where one exists. An arrangement taxonomy is unnecessary.
 
 **Assurance check.** For a consequential use, inspect each actual premise under its direct evidence and authority patterns, check the joint demands and any omitted burden that could change eligibility or the comparison, and verify that the selected domain assurance and acceptance Methods remain outside `C.38`.
 

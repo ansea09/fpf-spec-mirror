@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.13.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.13 — Pragmatic Utility and Proxy-to-Value Alignment"
-line_start: 129982
-line_end: 130231
+line_start: 130403
+line_end: 130652
 dependencies:
   - "A.10"
   - "A.21"
@@ -127,7 +127,7 @@ Record only the fields needed for the current conclusion, repair, stop, or later
 
 #### E.13:4.1 - Name the Value Before the Proxy
 
-Name the intended value, objective, or practical payoff in terms of the work it is supposed to improve. If only the proxy can be named, report that the project has a measure. Its connection to the intended value has yet to be shown.
+Name the intended value, objective, or practical payoff in terms of the work it is supposed to improve. If you have only a score, look for a rule or decision that uses it. Trace what would change at another score. Look for the intended gain and who depends on it in the original request, the rule or the work the change would affect. Ask the people involved where possible. Compare any proposed purpose with the available evidence of the original aim and with that work (§4.3). If only the proxy can still be named, report that the project has a measure. Its connection to the intended value has yet to be shown.
 
 #### E.13:4.2 - Type the Proxy Use
 
@@ -164,11 +164,11 @@ A short account is sufficient when the recipient can recover the connection over
 
 A worked illustration can explain how a proposed repair would serve that value; it does not by itself establish an observed gain. Keep any claim about actual improvement within the comparison and evidence that support it.
 
-**Would the change repay the effort?** For the same work and period compare the loss expected under each arrangement, including missed work, delay, new failure modes and the cost of changing and maintaining the arrangement. Keep costs on the side that incurs them. Combine only quantities on a justified common basis. For a finite partition of outcomes, multiply the mean loss in each group of positive probability by that probability and add the products. If the only change besides an extra check is a drop `d` in the probability of an error costing `L`, the expected saving per use is `d × L` less the extra cost per use. Count any initial cost once over the intended volume. Preserve requirements that cannot be traded for that saving.
+**Would the change repay the effort?** For the same work and period compare the loss expected under each arrangement, including missed work, delay, new failure modes and the cost of changing and maintaining the arrangement. Keep costs on the side that incurs them. Combine only quantities on a justified common basis. For a finite partition of outcomes, multiply the mean loss in each group of positive probability by that probability and add the products. If the only change besides an extra check is a drop `d` in the probability of an error costing `L`, the expected saving per use is `d × L` less the extra cost per use. Count any initial cost once over the intended volume. Before acting on that saving, check each arrangement against the applicable limits and commitments. Keep only arrangements that respect them while they remain in force (§4.5).
 
-**Could missing observations reverse the decision?** For a fixed population with one binary outcome per member, add the number of unverified outcomes to the verified successes for an upper limit. The verified successes give a lower limit. For a success rate divide by the same positive population size. Compare both limits with the requirement. If they suggest different decisions, check which assignments of the missing outcomes remain possible together. Only feasible assignments giving opposite answers establish that the evidence leaves the decision open.
+**Could missing observations reverse the decision?** For a fixed population with one binary outcome per member, add the number of unverified outcomes to the verified successes for an upper limit. The verified successes give a lower limit. For a success rate divide by the same positive population size. Compare both limits with the threshold for that count or rate. Check how the rule treats equality. If they suggest different decisions, look for shared records or limits on the totals, match them to the same members and period, and check which assignments of the missing outcomes remain possible together. Only feasible assignments giving opposite answers establish that the evidence leaves the decision open.
 
-When relying on a reduction in loss, what change in the frequency of error would justify the proposed effort? Check whether differences in reporting or selection alone could account for the observed change. A mechanism that could prevent a failure leaves open how often it would do so. For a later population, establish which comparisons carry over (§5).
+When relying on a reduction in loss, what change in the frequency of error would justify the proposed effort? Check whether differences in reporting or selection alone could account for the observed change. A mechanism that could prevent a failure leaves open how often it would do so. For a later population (§5), compare which people or cases enter, the conditions of the work and which outcomes are observed. Could the mix alone change the answer? For a mean over a finite partition, weight the group means by the later shares. Justify the mean for each group with positive share in that population. Where a group lacks support, try bounding its contribution. For a causal comparison check the grounds for carrying the effect across settings (C.28 §§4.4, 4.6).
 
 #### E.13:4.5 - Repair by Value Movement
 
@@ -176,7 +176,7 @@ When the proxy has displaced the value, choose one or more of these repairs:
 
 - where the governing rule permits it, change the proxy use from target/gate/incentive to orientation or bounded measure. If a binding requirement must change, propose the amendment under its authority and keep the current requirement in force until that amendment takes effect;
 - for each quality at risk, decide when deterioration warrants intervention, what to change and who can act on which evidence.
-- change the work or design where the proxy can improve while the intended value deteriorates, and assess what the change does to that value.
+- trace how someone could raise the measure while letting the intended value fall (§4.3). Try protecting the omitted work directly or changing what is counted, who checks it or how the score affects the work. Check whether the same loss or another can still occur and assess the effect on the intended value.
 - split the claim: one measure report, one value claim, one assurance or gate claim if needed;
 - narrow the claim to the consequence supported.
 
@@ -186,17 +186,17 @@ After any such repair, resume reliance when the repaired use is justified within
 
 **Who can refuse a poor proposal?** Start from what approval promises and [whose interests set the limits](https://fpf.tools/D.4:2.1). Follow work that deserves approval to the point where an assessor can stop it. What is actually visible there? Which changes should preserve that approval? A higher reading can be worse above a limit. Try to find a proposal that breaks the promise yet looks as good to every assessor. Each may be comparing it with a different success.
 
-**Build a rule from the approvals owed.** For a guarantee include all ways a proposal can reach its assessors with what they would know by decision time. Enter one line per proposal and possible joint report, including errors, delays and missing readings as they can occur together. For this finite calculation hold the reports and the path through the checks fixed. Work stops at the first refusal. Include what later checks would see if reached. Each check can use any rule on its own reports consistent with the promised comparisons. There are no quotas.
+**Build a rule from the approvals owed.** For a guarantee include all ways a proposal can reach its assessors with what they would know by decision time. Trace each proposal through the observations, summaries and handovers that supply the checks. Enter one line per proposal and possible joint report, including errors, delays and missing readings as they can occur together. If an assessor can also see an earlier reading, include it in that assessor’s report. Use the same local report wherever that assessor sees the same information. For this finite calculation hold the reports and the path through the checks fixed. Work stops at the first refusal. Include what later checks would see if reached. Each check can use any rule on its own reports consistent with the promised comparisons. There are no quotas.
 
 Mark the lines that must pass. Follow what those approvals commit the assessors to ([closure under joint implications](https://fpf.tools/C.39.SMS:4.4)). Here a case is one line in the review.
 
 * A marked case requires approval of each of its local reports. The same report at the same check always gets the same verdict.
-* Mark every local improvement under which approval must persist. Where improvement concerns the **work**, mark each required successor of a marked case even if all its readings change.
+* Starting from each marked local report, mark every report at that check that the comparison rule treats as at least as good and requires to pass. Where improvement concerns the **work**, mark each required successor of a marked case even if all its readings change.
 * When all its local reports have marks, mark the case. **Different passes can force those approvals together.**
 
 Repeat these steps until no new marks appear.
 
-Marking a case that must fail proves impossibility. Otherwise approve exactly the marked reports. Every mark is forced and the last rule accounts for every pass this produces. With lists by premise the cost is linear in the explicit marks, rules and premise occurrences. Listing them all may be unaffordable. One forced chain can expose a conflict. If *some* proposal must be guaranteed to pass, choose one and mark all its possible lines before propagating. One complete consistent branch suffices for possibility. To prove impossibility exclude every allowed branch.
+Marking a case that must fail proves impossibility. Otherwise approve exactly the marked reports. Every mark is forced and the last rule accounts for every pass this produces. To implement this procedure efficiently, give each rule one conclusion and count its premise occurrences before processing any marks. List each occurrence under its premise. Queue the initial marks and the conclusions of rules with no premises. Add a mark to the queue only once. When processing it, subtract one from the corresponding count for each listed occurrence. Queue the conclusion of any rule whose count reaches zero unless you have already queued it. Each occurrence is processed at most once. With indexed lists this takes time linear in the numbers of possible marks, rules and premise occurrences. Listing them all may be unaffordable. One forced chain can expose a conflict. If *some* proposal must be guaranteed to pass, choose one and mark all its possible lines before propagating. One complete consistent branch suffices for possibility. To prove impossibility exclude every allowed branch.
 
 **When only local improvements apply**, take fixed comparisons on each measure that include equality and are transitive. The following three results use this restriction.
 
@@ -204,7 +204,7 @@ Marking a case that must fail proves impossibility. Otherwise approve exactly th
 
 **Who needs which measures?** Compare each forbidden joint report with each compulsory one. List the measures where the former falls short or is incomparable. One check can separate the verdicts exactly when it retains a measure from each list. For separate checks on subsets of the same measures, each forbidden report needs **one check** seeing a measure from **every** list for that report. Only then is its local report unmarked there. Another check may stop another report. With equality alone this yields [selection by distinguishable inputs](https://fpf.tools/C.40:4.2.1). If choices affect which reports can occur, [derive the lists again](https://fpf.tools/B.5.RR:4.3.1).
 
-**How much freedom can two checks retain?** Pair their local reports. Cross out forbidden combinations and every pair that could improve into one, including by equality. Even an unattainable pair can thus bar approving its two reports separately. Start with all required rows and columns. A crossed intersection rules them out. Otherwise keep all columns clear across the required rows. Then keep all rows clear across those columns ([C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4)). Expanding each list against only the original other list could admit a forbidden pair. Each list respects improvement because improving either report preserves a clear pair. For a possible additional pass add one attainable pair to any required pairs. For a guaranteed pass add all rows and columns the chosen proposal can produce. Check every intersection in the resulting lists before extending them.
+**How much freedom can two checks retain?** Pair their local reports. Cross out forbidden combinations and every pair that could improve into one, including by equality. Even an unattainable pair can thus bar approving its two reports separately. Start with all required rows and columns. A crossed intersection rules them out. Otherwise keep all columns clear across the required rows. Then keep all rows clear across those columns ([C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4)). Expanding each list against only the original other list could admit a forbidden pair. Both lists respect improvement. If an improved report could turn a clear pair into a crossed one, the original pair could also improve into a forbidden one and would already be crossed. Every excluded column conflicts with a required row and every excluded row with a retained column. Neither list can grow while keeping the other. Expanding rows before columns can yield a different pair of lists. To maximize the number of approvals you may have to compare alternatives. For a possible additional pass add one attainable pair to any required pairs. For a guaranteed pass add all rows and columns the chosen proposal can produce. Check every intersection in the resulting lists before extending them.
 
 **When improvement of the work also binds**, a new approval can force a different report through. Close again under **all** the implications after adding a proposed pass or changing what a check sees. Reject an extension that forces a forbidden case. Compare alternative extensions where the choice is open.
 
@@ -259,7 +259,7 @@ In evaluator-satisfaction bias, a team adds apparatus to satisfy an evaluation s
 - Improvement loops gain a simple value-proxy stop condition.
 - An expected consequence can follow from the structure of the work. A claim about achieved improvement needs evidence of the work and an appropriate comparison.
 - Some attractive proxy improvements are rejected, split, or lowered.
-- When a visible measure becomes a target, incentive or reason to release or repair something, allow for the cost of checking its connection to value, including the work of finding incompatible requirements (§4.5.1).
+- When a visible measure becomes a target, incentive or reason to release or repair something, allow for the cost of checking its connection to value. Include the effort of tracing what each assessor can see and which comparisons they must respect. Together these can force approval of a proposal the assessors must refuse (§4.5.1).
 
 ### E.13:9 - Rationale
 

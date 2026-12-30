@@ -6,12 +6,12 @@ section_id: "A.6.3.NAR:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.NAR/A.6.3.NAR__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.3.NAR — Structure-to-Narrative Rendering"
   - "A.6.3.NAR:1 — Problem frame"
-line_start: 23585
-line_end: 23620
+line_start: 23717
+line_end: 23752
 dependencies:
   - "A.10"
   - "A.22.CGUS"
@@ -63,7 +63,7 @@ Plain starting vocabulary:
 | `narrating or rendering worker` | The person, team or system preparing the narrative. A dated Work claim follows A.13 and independent A.15.1 admission; F.6 applies only when precise assignment-bound attribution matters. Any authority claim has its own grounds. |
 | `structural-information question` | How much of the selected source structure can this reader correctly extract from the narrative under the stated preparation, access and budget? Use `C.2.8` for the characteristic, `C.33` for architecture-use adequacy and the applicable domain evaluation for a local scale. |
 
-**First useful move.** What must the reader or listener follow? Try telling it in a different order. At a conclusion or choice, what can the reader work out from earlier facts? What has the telling already decided for them?
+**First useful move.** What must the reader or listener follow? For a new account, take one connection the reader needs to follow, make or test. Trace it back to what they need. Begin with something they can recognise and make the evidence available before they need it. Leave connections they must discover for their own attempt (§4.3.1). Try a different order (§4.3.1). At a conclusion or choice, what can the reader work out from earlier facts? What has the telling already decided for them?
 
 **What goes wrong if missed.** A memorable sequence substitutes for the source structure. Readers retain the story but cannot reconstruct the relations that licensed it, or they treat a connective sentence added for fluency as a source claim.
 

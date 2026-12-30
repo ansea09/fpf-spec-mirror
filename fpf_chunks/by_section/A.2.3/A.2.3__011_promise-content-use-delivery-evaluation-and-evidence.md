@@ -6,12 +6,12 @@ section_id: "A.2.3:8"
 section_title: "Promise-content use, delivery, evaluation, and evidence"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.3/A.2.3__011_promise-content-use-delivery-evaluation-and-evidence.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.3 — U.PromiseContent — Promised Outcomes and Acceptance Criteria"
   - "A.2.3:8 — Promise-content use, delivery, evaluation, and evidence"
-line_start: 6918
-line_end: 6988
+line_start: 7012
+line_end: 7084
 dependencies:
   - "A.2.2"
   - "A.2.8"
@@ -86,7 +86,9 @@ Expose a relation-occurrence reference only when a downstream relation or claim 
 
 Read the promise before choosing what to count. Does it cover each performed job, each eligible request or recipient, or provision throughout a period? Apply the eligibility rule and the promised time boundary to that unit. For a measure of performed jobs, let `W(SC, T)` be the delivery-work occurrences for which `PromiseContentUse` obtains with `SC` during interval `T`, and `W✓(SC, T)` its subset for which `PromiseContentFulfilmentRelation` obtains. For a measure of requests, identify the eligible requests, match each to any qualifying delivery by its deadline, and retain eligible requests without qualifying Work in the population. One request can generate several jobs. A readiness promise can apply even during an interval without requests.
 
-For example, suppose the complete request register shows ten eligible requests due this week. The job register covers the same period and shows nine jobs, each for a different request. Eight met their deadlines, one was late and the tenth request received no work by its deadline. Eight of ten met the request promise. Eight of the nine performed jobs were timely. Choose the population that answers the consumer’s question. With incomplete records, use the possible totals consistent with the evidence. A bound that settles the agreed threshold can support that decision while the exact rate remains open.
+With incomplete records, trace where eligible requests or deliveries might have gone unrecorded. Check how requests were matched to deliveries. Vary missing cases and uncertain matches together within the available constraints. For each possible account recompute the number due and the number satisfied, or bound the rate. Apply the agreed rule to any possibility of an empty population. A bound that settles the agreed threshold can support that decision while the exact rate remains open.
+
+For example, suppose the complete request register shows ten eligible requests due this week. The job register covers the same period and shows nine jobs, each for a different request. Eight met their deadlines, one was late and the tenth request received no work by its deadline. Eight of ten met the request promise. Eight of the nine performed jobs were timely. Choose the population that answers the consumer’s question.
 
 **When the provider changes its admission check**, find the event that makes a response due. Does it occur before the check, on admission or later? If an attempted submission counts, trace it from the sender’s side through the check. If the promise covers only admitted requests, establish which were admitted and check any separate undertaking to keep access open. To evaluate a change using the records you can obtain, see F.12 §6.1.
 
@@ -100,5 +102,5 @@ Support each measurement-result claim with the records that cover its unit and p
 
 Aggregation across time uses the `Gamma_time` policy referenced by the named C.16 measurement template or acceptance specification; an unqualified KPI label does not select that policy.
 
-When a measure needs a B.1.4 temporal-phase aggregation of one carrier, recover the selected policy—for example, union of covered intervals or their convex hull—together with carrier identity, time window, the coverage and overlap conditions consumed by that policy, and admissible use. An adequate ordinary account can state the result; use a separate `ContextTemporalAggregation@Context` record when the receiving use needs it. If those one-carrier conditions do not hold, this example is inapplicable; state the aggregation required and apply its defining rule. Union and convex hull are policy choices, not defaults; `Gamma_time` does not select either by itself.
+When a measure needs a B.1.4 temporal-phase aggregation of one carrier, recover the selected policy—for example, union of covered intervals or their convex hull—together with carrier identity, time window, the coverage and overlap conditions consumed by that policy, and admissible use. An adequate ordinary account can state the result; use a separate `ContextTemporalAggregation@Context` record when the receiving use needs it. If those one-carrier conditions do not hold, this example is inapplicable; state the aggregation required and apply its defining rule. If two intervals leave a gap, the hull includes that gap and the union does not. Does the promise concern elapsed time between extremes or actual time covered? Check the applicable rule. Union and convex hull are policy choices, not defaults; `Gamma_time` does not select either by itself.
 

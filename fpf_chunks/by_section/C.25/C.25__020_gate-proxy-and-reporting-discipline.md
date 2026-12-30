@@ -6,12 +6,12 @@ section_id: "C.25:19"
 section_title: "Gate, Proxy, and Reporting Discipline"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__020_gate-proxy-and-reporting-discipline.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:19 — Gate, Proxy, and Reporting Discipline"
-line_start: 73774
-line_end: 73806
+line_start: 73926
+line_end: 73958
 dependencies:
   - "A.15"
   - "A.18"
@@ -41,7 +41,7 @@ keywords:
 Apply the report-only proxy rule in section 14.4 to the exact source episteme or addressed claims.
 
 #### C.25:19.2 - Gate binding rule
-When a gate uses a quality family, take its acceptance conditions from the receiving decision. Cite the quality-claim episteme or its addressed claims and identify which conditions each supports, such as a measure in a specified window or a required mechanism. Reuse other evidence for any condition the supplied claim leaves open. The gate's own rule determines what to do with a known failure or an unresolved condition.
+When a gate uses a quality family, identify what the gate decides and recover the criteria from the rule or agreement governing that decision. If they are still being designed, distinguish the proposed criteria from any already in force (§17.1). Cite the quality-claim episteme or its addressed claims and identify which conditions each supports, such as a measure in a specified window or a required mechanism. Reuse other evidence for any condition the supplied claim leaves open. The gate's own rule determines what to do with a known failure or an unresolved condition.
 
 #### C.25:19.3 - Roll-up caution
 A roll-up about the receiving whole has its own claim-bearing episteme. Cite the source epistemes or ClaimAddresses. Direct observation may settle the question. Otherwise establish how the contributions determine the result.
@@ -66,5 +66,5 @@ For actual performance with unresolved outcomes, the lower bound on confirmed su
 
 Return to the affected requests to decide a repair. Which answer reached which action? Which arrangement could the next operator change? A count for the old order cannot establish what would happen after reordering if later inputs or responses would change.
 
-Before losing access, ask which revised requirements the next developer must handle. Today's first failure can settle rejection. If that one limit might be relaxed, find out whether the other conditions hold or can still be checked later (C.39.MC:4.4.1). Preserve or recover the candidate and the grounds for changing it. For alternatives excluded before testing or never generated, reopen selection or generation (C.40:4.2). Establish separately who actually resumed the search.
+Before losing access, check which changes in use or in the acceptance rule the next developer may need to assess. Today's first failure can settle rejection. If that one limit might be relaxed, find out whether the other conditions hold or can still be checked later (C.39.MC:4.4.1). Preserve or recover the candidate and the grounds for changing it. If a change could make an excluded or untried alternative relevant, find where it was rejected or what kept it from being proposed. Use earlier observations where they suffice. If the successor will need to try it, preserve a way to reopen selection or generate it in time (C.40:4.2.10). Establish separately who actually resumed the search.
 

@@ -6,12 +6,12 @@ section_id: "E.18.3:5"
 section_title: "Archetypal Grounding — Worked Slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.3/E.18.3__007_archetypal-grounding-worked-slices.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.18.3 — Constraint-Governed Transformation-Flow Unfolding Structure"
   - "E.18.3:5 — Archetypal Grounding — Worked Slices"
-line_start: 137612
-line_end: 137804
+line_start: 138028
+line_end: 138220
 dependencies:
   - "A.10"
   - "A.15"
@@ -43,7 +43,7 @@ keywords:
 
 **Ordinary first use — heat-treatment card.** A practitioner reviewing the flow card for `GearBlank@Lot-14` marks “soak complete” and “quench candidate,” writes “quench remains an admissible continuation only when the measured soak state is within the allowed range,” and asks whether the card may show that continuation or which fact or constraint is missing.
 
-A state outside the range rules out quenching. A state inside clears this condition. Check any further requirements before marking the continuation enabled. If the range test remains unresolved, another exclusion may still settle the decision. Otherwise name the missing fact or rule. The explanation can suffice to correct the card. It grants no permission to act. Establish structure identity and qualification only if the question requires them.
+Apply the range rule to the specified measurement for this lot, including the rule’s treatment of uncertainty. A result established outside the range rules out quenching. One established inside passes the range test. Before marking the continuation enabled, identify from the quench procedure what this lot needs and when. If the procedure or applicable production rules call for simultaneous readiness now, verify it for these inputs. For a feasibility judgement, find which inputs must be available together. Try fitting the preparation and use of all the inputs into one run, including those needed only in later steps. Check shared equipment and timing at each step (§4.0). Apply the other limits in the procedure and production rules to this lot and operation. A known exclusion can settle the question even if the range test is unresolved. If the answer is still open, name the missing fact or rule. The explanation can suffice to correct the card. It grants no permission to act. Establish structure identity and qualification only if the question requires them.
 
 **Candidate-set replay entry.** When the team must determine whether the proposed candidate-set repair organization qualifies as an E.18.3 structure, name one proposed selected-structure use, `CandidateSetComparisonBasis@Review-2026-07` and its kind, then describe candidate `ReferenceEditionChangePosition` and `ComparisonRecalculationPosition` plus the proposed dependency `ComparisonDependsOnAdmittedEdition`.
 
@@ -200,7 +200,7 @@ The unresolved position refs and bindings, the full ClaimContents and current ba
 
 After those values and the omission and reconsideration conditions are recoverable, the demonstration ref may name a separate episteme about the same selected structure. Use C.33 for the omission account when carrier loss affects a declared architecture use.
 
-**Local edition-relation repair.** `ComparisonDependsOnAdmittedEdition` still refers to v1. Record the admission of `ReferencePublicationEdition@v2` under `G.11`. Which edition does the comparison actually rely on?
+**Local edition-relation repair.** `ComparisonDependsOnAdmittedEdition` still refers to v1. Record the admission of `ReferencePublicationEdition@v2` under `G.11`. Follow the comparison rule to the tables or definitions it invokes. For a completed comparison check which edition supplied the values actually read, including any copied tables.
 
 Establish that dependence under its predicate and current facts before substituting a v2 occurrence. Reapply `EditionAdmissionGuard`. Follow changed grounds as well as changed answers through all dependent uses, including the A.19.CPM comparison, C.18 retained set and C.32.PAD decision. A new admissibility rule can require reassessment even where every score stays the same.
 
@@ -220,13 +220,13 @@ Furnace loading and quenching must pass the applicable A.15 plan or dated-Work t
 
 **Clinical transformation planning.** A treatment-adjustment unfolding use concerns `Patient@Case-17`, independently admitted as a `U.System`, and selects assessment, intervention-candidate, contraindication, observed-state, and reconsideration positions. A contraindication condition remains an applied clinical claim with its test and current facts; a cited E.18 guard failure remains an event with its gate-assignment facts; and the observed-state relation changes admissibility only when its independently defined kind and occurrence obtain.
 
-A planning commission may end with a recommendation. Where proceeding requires the affected person's agreement or a designated professional's judgement, establish that contribution under the applicable rule. An existing agreement or assessment may suffice within its scope. The selected route by itself establishes neither contribution. For permission, evidence sufficiency, a MethodDescription, a gate or an actual intervention, use the applicable clinical DPF and the corresponding definitions, facts and tests.
+A planning commission may end with a recommendation. Where proceeding requires the affected person's agreement or a designated professional's judgement, establish that contribution under the applicable rule. An existing agreement or assessment may suffice within its scope. The selected route by itself establishes neither contribution. For permission, evidence sufficiency, a MethodDescription, a gate or an actual intervention, use the applicable clinical guidance, including a clinical DPF where available, and the corresponding definitions, facts and tests.
 
 **Formal flow-expression boundary.** A team expresses the candidate-set repair use as a directed graph or DCR model to ask whether `DecisionRepairPosition` is reachable after `EditionAdmissionGuard`. The expression may preserve the dependency topology, a label and the path. Establish separately which claim or relation governs the path and how a reported guard event bears on it.
 
 It also loses neighboring claims already shown to obtain, their concrete contributions, description omissions (including C.33 omissions for a declared architecture use), and currentness semantics unless those are separately mapped.
 
-For a description of the TFS or network use `E.18.2`. For a model of the CGUS itself assess its use, preserved and lost structure under `C.29`. Positive reachability alone shows neither the condition's ontic type, currentness, retained-set validity, decision repair, Work order, nor selected-structure identity.
+For a description of the TFS or network use `E.18.2`. For a model of the CGUS itself apply `C.29`. Try the reported `unknown` and the missing report of this example. If the same path is shown in both, check whether the model still tells the reviewer when the rule requires replacement. State which distinctions survive and where the reader must return to the rule or evidence. Positive reachability alone shows neither the condition's ontic type, currentness, retained-set validity, decision repair, Work order, nor selected-structure identity.
 
 **Reference-currentness repair.** A one-TFS path slice may depend on an admitted publication edition, a `G.2` source-use relation, a source pack or a telemetry window. E.18:5.13 supplies the complete dependency closure, addressed through all needed PathSlices. G.11 supplies the tests for source currentness, decay, edition shift, deprecation, reship and no-change claims.
 

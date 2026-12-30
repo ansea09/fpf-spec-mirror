@@ -6,12 +6,12 @@ section_id: "C.39:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__007_bias-annotation.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:6 — Bias-Annotation"
-line_start: 97413
-line_end: 97416
+line_start: 97655
+line_end: 97658
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -33,5 +33,5 @@ keywords:
 
 ### C.39:6 - Bias-Annotation
 
-Familiar sources and impressive labels attract attention before their operations are inspected. Search by the needed change and include an ordinary way that could obtain it. A preferred analogy should face the target condition most likely to defeat it; otherwise the explanation becomes a story selected after the preferred answer. An author's successful private reconstruction can also hide what another performer still needs to invent. State that missing instruction or preparation.
+Familiar sources and impressive labels attract attention before their operations are inspected. Search by the needed change and include an ordinary way that could obtain it. Trace what made the operation work in its original setting. Try it where the new job most threatens that explanation. Otherwise the analogy can become a story chosen to fit a preferred answer. An author's successful private reconstruction can also hide what another performer still needs to invent. State that missing instruction or preparation.
 

@@ -6,12 +6,12 @@ section_id: "B.1.5.RS:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.RS/B.1.5.RS__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.1.5.RS — Evaluate a Method Replacement in Its Encompassing Uses"
   - "B.1.5.RS:5 — Archetypal Grounding"
-line_start: 48540
-line_end: 48597
+line_start: 48589
+line_end: 48646
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -48,7 +48,7 @@ The change from “estimate the quantity” to “support this decision” makes
 
 Could snapshots replace continuous observation as a group responds to its leader? A snapshot can show the pose at the instant of capture. Establishing that the group held it throughout the interval requires further grounds.
 
-Could a cue appear and its response window close between snapshots? If two allowed histories look alike at the last opportunity to start responding but require incompatible responses, snapshots alone cannot guarantee timely coordination. Check for synchronization or another timely source. Try a shorter interval or revise the sequence. Extending the cue can help only if a snapshot can still reveal it in time. Compare each proposed replacement under the whole task’s requirements (§4.3).
+Could a cue appear and its response window close between snapshots? If two allowed histories look alike at the last opportunity to start responding but require incompatible responses, snapshots alone cannot guarantee timely coordination. Check for synchronization or another timely source. Try a shorter interval or revise the sequence. Extending the cue can help only if a snapshot can still reveal it in time. For each replacement, check both what the participants could coordinate in time and what the observations would still establish about their performance (§4.3).
 
 Suppose either way of observing the group gives the evidence needed. Recording snapshots saves one minute in isolation. But continuous recording leaves the camera ready for the next test, saving five minutes of setup there. With the tests back to back and no other change, switching to snapshots costs four minutes overall. If the next test uses another camera either way, the one-minute saving remains. Which test must follow (§4.3)?
 

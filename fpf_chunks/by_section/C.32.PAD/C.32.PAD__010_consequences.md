@@ -6,12 +6,12 @@ section_id: "C.32.PAD:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.PAD/C.32.PAD__010_consequences.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.PAD — Project Architecture Decision After Candidate Synthesis"
   - "C.32.PAD:9 — Consequences"
-line_start: 92706
-line_end: 92714
+line_start: 92903
+line_end: 92911
 dependencies:
   - "A.1.STM"
   - "A.10"
@@ -67,7 +67,7 @@ keywords:
 | Consequence | Benefit | Cost |
 |---|---|---|
 | The architecture decision relation to exact composite project work is recoverable. | ADRs, design memos and governance files preserve the decision and its status. | Drafting can support decision work, but the record must not report an unresolved proposal as a made decision. |
-| The decision identifies the scope of local choice. | Developers know which effects to preserve and when the project has also fixed a procedure. | The architect has to establish how local changes affect other participants. |
+| The decision identifies the scope of local choice. | Developers can tell what the parts must achieve together after a change and which procedures the project requires. | The architect has to establish how local changes affect other participants. |
 | Trade-offs and accepted losses are recorded. | Later teams can reopen the decision under changed characteristics instead of guessing the original rationale. | Decisions may look less tidy because loss is visible. |
 | Architect-developer split is stated. | Team refinement can proceed without losing source return. | Architecture governance must maintain split and reopen conditions. |
 

@@ -6,12 +6,12 @@ section_id: "E.23.CAE:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23.CAE/E.23.CAE__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.23.CAE — Capability Access and Expression Differential Probe"
   - "E.23.CAE:5 — Archetypal Grounding"
-line_start: 141901
-line_end: 141932
+line_start: 142329
+line_end: 142360
 dependencies:
   - "A.15.7"
   - "A.15.8"
@@ -42,7 +42,7 @@ The case keeps the first probe small while retaining the distinction between pro
 
 **Situation.** An incident-handover arrangement previously obtained an accepted result, then fails after a shift, tool, role, record, or authority change. Calling this “organizational forgetting” hides the relation that changed.
 
-**Probe.** Name the admitted organizational holder or performer arrangement and the handover Work. Compare the earlier roster, record, dispatch tool, authority, and interface configuration with the current one. Run a protected `A → B → A` replay or simulation: established configuration, changed configuration, then restored configuration. If the first replay could suggest the choice, assess unaided selection in the changed configuration first. Observe which routine or Method is selected, whether it can be adapted to the new shift, whether authorized performers enact it, and whether the handover result obtains.
+**Probe.** Name the admitted organizational holder or performer arrangement and the handover Work. Compare the earlier roster, record, dispatch tool, authority, and interface configuration with the current one. If the comparison still needs a return to the earlier configuration, consider a protected `A → B → A` replay or simulation: established configuration, changed configuration, then restored configuration. If the first replay could suggest the choice, assess unaided selection in the changed configuration first. Observe which routine or Method is selected, whether it can be adapted to the new shift, whether authorized performers enact it, and whether the handover result obtains.
 
 For `configurationOrSupportUnavailable`, establish which required record, access or authority was actually missing when needed. A successful replay with both access and authority restored establishes recovery in that combination. Restoring both together leaves open whether restoring either alone would also suffice. A request to identify which change the shift needs calls for evidence that distinguishes those alternatives. The combined result already answers whether the earlier configuration can recover the handover under the replay conditions. Routine theory, organization design, staffing, governance, and collective learning remain OCE or organizational questions; no human-like organization memory has been established.
 
@@ -50,7 +50,7 @@ For `configurationOrSupportUnavailable`, establish which required record, access
 
 **Situation.** A continually updated model or robot previously expressed a task function or policy and later appears to forget it. A benchmark drop can reflect parameter change, task/context routing, function activation, interface state, sensing, actuation, support configuration, or a demand outside the tested envelope.
 
-**Probe.** Hold parameters fixed during the probe where feasible. Compare no task/context cue with a qualified task cue or routing intervention; vary cue reliability, state feedback, blocked versus interleaved order, and relevant transition statistics; then return to the earlier condition without further update. For unaided use take the uncued observation before any reminder. For a robot, keep sensing, controller state, actuation, calibration, tool, and environment conditions explicit.
+**Probe.** Hold parameters fixed during the probe where feasible. Choose a contrast that distinguishes the remaining explanations (§4.2, step 5). Depending on the alternatives, compare performance with and without a qualified task cue or routing intervention, or vary cue reliability, state feedback, blocked versus interleaved order or transition statistics. Return to the earlier condition without further update when needed. For unaided use take the uncued observation before any reminder. For a robot, keep sensing, controller state, actuation, calibration, tool, and environment conditions explicit.
 
 If the earlier function or policy reappears under a qualified activation condition, availability under that condition is supported and simple global loss is weakened. Function vectors, context inference, routing, controller state, continual-learning algorithms, and parameter overwrite remain model-specific explanations.
 

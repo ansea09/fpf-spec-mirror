@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.24.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.24 — Plan Tool or Service Calls for a Fixed Action (C.Agent-Tools-CAL)"
-line_start: 72941
-line_end: 73421
+line_start: 73093
+line_end: 73573
 dependencies:
   - "A.10"
   - "A.15"
@@ -263,7 +263,7 @@ A `commitTrigger` names the condition for using a specified plan. If the holder 
 
 **Can I defer producing part of the answer?** Separate what the next operation needs from what a later recipient requires. What could I release now and recover after peak demand? Include the inputs, rights, version and state needed for recovery. Compare both orders by [§4.1](https://fpf.tools/C.24:4.1), charging the recovery time and cost. A fresh run can give a usable new answer while leaving the original outcome unknown. If the job requires that earlier observation, establish how to recover it.
 
-**When the plan fails, what needs changing?** Recover the instruction and the state reached. Would the intended calls, correctly executed, have supplied what was ordered? Could the performer identify the right operation and inputs at the time? Check what actually ran and whether the result reached its next use (ATC-5). At a departure from the plan, what could the performer recognise and still change? Revise from the state left by the attempt. Resolve an uncertain effect of an earlier call before repeating it if repetition could break a commitment.
+**When the plan fails, what needs changing?** Recover the instruction and the state reached. Would the intended calls, correctly executed, have supplied what was ordered? Could the performer identify the right operation and inputs at the time? Check what actually ran and whether the result reached its next use (ATC-5). At a departure from the plan, what could the performer recognise and still change? Revise from the state left by the attempt. If repetition could break a commitment, hold the repeat. Use a receipt, a status check tied to that request or evidence of the effect itself to establish what has already taken effect and what the provider could still do. Acceptance alone can leave both open. While the effect remains uncertain, look for a permitted route that works in all remaining cases, including partial completion, a late success or no reply (§4.1).
 
 When no admitted route fits, return the rejected choices and the binding constraint. Did [selection discard a usable route](https://fpf.tools/C.40:4.2.10)? If each situation admits a route but you cannot tell which to take, [design a probe that leaves a usable route for each possible reply](https://fpf.tools/C.39.INV:4.3.1). If even full knowledge leaves a situation without a route, [work out what operation could connect a reachable start to a feasible finish](https://fpf.tools/C.39.INV:4.4.1). Submit any new Method for admission (A.3.1). Reuse recorded answers under a new order where their validity carries over. Obtain missing grounds where the old order stopped early or the new one changes what is observed.
 
@@ -345,7 +345,7 @@ An existing plan in ordinary prose can suffice. Include material dependencies, c
 
 #### C.24:4.7 - Closure and worked cases
 
-When asked for a plan, return a `CallPlan` with an order and budgeted route that meet the requirements, or report what prevents you from offering one (§4.1). After a bounded route probe, state in the `CheckpointReturn` whether to probe again, stop, use a previously adopted route whose conditions now hold, or seek the still-required adoption decision. When the action reopens, return to the commission or the corresponding domain prescription, A.15.7 or C.11 decision. Use the applicable neighbouring pattern when pool treatment, selector declaration, readiness, execution or publication becomes the question.
+When asked for a plan, return a `CallPlan` with an order and budgeted route that can complete the specified action within its applicable limits, or report what prevents you from offering one (§4.1). After a bounded route probe, state in the `CheckpointReturn` whether to probe again, stop, use a previously adopted route whose conditions now hold, or seek the still-required adoption decision. When the action reopens, return to the commission or the corresponding domain prescription, A.15.7 or C.11 decision. Use the applicable neighbouring pattern when pool treatment, selector declaration, readiness, execution or publication becomes the question.
 
 ### C.24:5 - Archetypal Grounding
 
@@ -357,7 +357,7 @@ Each diagnostic or regeneration costs the same fee. Other costs total one credit
 
 **Can the observation wait?** Read a specimen’s label before washing removes it. If a required test consumes the only specimen and delivery calls for that specimen intact, reading first saves the observation but leaves the order impossible by that route.
 
-**Did the reading reach the decision?** A controller keeps its setting both with a reading inside the tolerance and with its input disconnected. For the earlier run, recover the active input and how the controller used it. A new trial can settle how it responds now ([ATC-5](https://fpf.tools/C.24:4.3)).
+**Did the reading reach the decision?** A controller keeps its setting both with a reading inside the tolerance and with its input disconnected. For the earlier run, trace which value, if any, reached the active decision rule and when it was sampled. Check whether the comparison with the limit governed the setting. A controller might use a stored reading after disconnection or make that comparison only for a display. Check the active mode and timing. If only the unchanged setting survives, leave both explanations open. A new trial can settle how it responds now ([ATC-5](https://fpf.tools/C.24:4.3)).
 
 **Domain-prescribed action before Work.**
 
@@ -410,9 +410,9 @@ The team has accepted a one-off order to deliver this week's report and obtain t
 
 Work backwards from acceptance. The four calls prepare the report in at most 10 minutes. Their outputs establish that it can be ready to send. The recipient also provides an admitted submission Method. Under its stated conditions it delivers a conforming report and returns the recipient's acceptance within 2 minutes including any preparation and handovers. The intended performer has access, the receiver is available for the full interval, and the prepared report meets its entry conditions. The five-call plan therefore fits the 12-minute budget. The time bound warrants adopting the plan under the stated conditions. To close the actual job by its deadline, establish when this recipient accepted this report. Acceptance after the deadline means the commissioned job finished late. Delivery itself may have been on time. An undated acceptance can establish receipt and acceptance while leaving timeliness open.
 
-If the export already supplies compatible timestamps, the remaining calls fit in 9 minutes. If the submission service promises only to queue the file within 2 minutes, the team can promise timely submission on that basis. A deadline for recipient acceptance still depends on what happens after queuing.
+If the export already supplies compatible timestamps, the remaining calls fit in 9 minutes. If the submission service promises only to queue the file within 2 minutes, the time budget covers entry into the queue on those terms. Check which event the order counts as delivery. For any later delivery or acceptance, include the remaining steps and their times before promising to meet the deadline.
 
-If the timestamp unit or week boundary is missing, recover that interface or receiving condition from its authoritative source. The magnitude of sample numbers does not establish a unit. A changed report requirement returns to the action basis before replanning.
+If the timestamp unit or week boundary is missing, recover that interface or receiving condition from its authoritative source. The magnitude of sample numbers does not establish a unit. If the recipient now needs a different report, check what the order still covers before replanning. A change in the export format alone may call for a different conversion under the same order.
 
 **Unfamiliar route.**
 

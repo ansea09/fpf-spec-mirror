@@ -6,12 +6,12 @@ section_id: "C.40.PC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.PC/C.40.PC__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.40.PC — Construct a Worthwhile Problem and Proposed Contribution"
   - "C.40.PC:4 — Solution"
-line_start: 106062
-line_end: 106130
+line_start: 106422
+line_end: 106490
 dependencies:
   - "A.15.9"
   - "A.2.3"
@@ -67,7 +67,7 @@ A binding protection can rule out the offer. Keep any independently supported pr
 
 **Work back from use to delivery.** When could the recipient use the result? Allow time to check the contribution, obtain permission and act, counting any overlap once. Work back from any deadline. If timing is still open, ask how much time the recipient would need after delivery and what that estimate depends on. Recover the content and quality the step needs. Name who would supply which part, by when, under what conditions and with what exclusions.
 
-**Work back from delivery to evidence.** Could two deliveries look alike to the recipient while only one meets the proposed terms? Take a requirement on which they differ. Identify what the recipient could inspect, obtain from another party or try in time to tell them apart. If that is impossible, narrow the proposed assurance or leave the gap visible. If the recipient inspects only a sample, which failures could remain outside it? A guaranteed verdict needs grounds for ruling those out too. Check all the requirements together. If one observation can prevent another, design [one feasible way to obtain the evidence](https://fpf.tools/C.28.IE:4.3) (§5.1). Actual acceptance remains a separate decision.
+**Work back from delivery to evidence.** Start with one term of the offer. Find what would meet that term and what the recipient could see. Try changing the work, the item supplied or its delivery while keeping the evidence available to the recipient the same. If one delivery would meet the term and the other breach it, trace both from the start to the first point where they differ. Look there and follow the difference forward to any trace it would leave. Seek an observation, record, reply from another party or permitted trial that could reveal it in time. If the evidence cannot settle the question, narrow the proposed assurance or leave the gap visible. If the recipient inspects only a sample, which failures could remain outside it? To guarantee a correct verdict, rule out any missed failure that could change it. Can the recipient establish whether each term at issue was met? Check that the necessary observations and any prescribed checks can all be made with the time and access available. If one observation can prevent another, design [one feasible way to obtain the evidence](https://fpf.tools/C.28.IE:4.3) (§5.1). Actual acceptance remains a separate decision.
 
 Use [A.2.3](https://fpf.tools/A.2.3) when relying on a promise. Read [what the provider offers](https://fpf.tools/A.2.3:4.1) from its source and label a proposal of your own accordingly. Establish separately who has committed, who can do the work and obtain access, [what was delivered and how it was evaluated](https://fpf.tools/A.2.3:4.3). Even fulfilment leaves the benefit to be established.
 
@@ -75,13 +75,13 @@ A research contribution can be a criticism, a discriminating experiment, a repro
 
 #### C.40.PC:4.5 - Link the contribution to the problem without assuming success
 
-Suppose the proposed contribution arrived as promised, leaving the recipient’s other conditions unchanged. Carry the work forward. Which difficulty disappears? At the first remaining obstacle, find what else could remove it. Then try that other contribution alone.
+Suppose the recipient got exactly what was proposed or promised. Hold the rest of the situation fixed where possible. Include changes the delivery itself would cause, such as occupying someone needed at the next step. Carry the work forward. Which difficulty disappears? At the first remaining obstacle, find what else could remove it. Then try that other contribution alone if the work permits.
 
-If the work succeeds with both but fails with either alone, the proposal and its complement are jointly needed for this approach. If one or both suffice alone, compare each sufficient arrangement with continuing as before and with the other sufficient arrangements. Including both may add cost or interfere with the work. If even the combination falls short, keep track of any gain it makes. What still stands in the way? If it makes no difference, revisit the proposed connection. A different way of working could avoid the dependence altogether (§5.1).
+Compare the feasible cases with neither contribution, each on its own and both together. Identify any combinations the work rules out before inferring which contribution is needed. If the combination works and every feasible way of omitting either contribution within this approach fails, retain both. If the work already succeeds without them, compare the gain from changing it with the extra cost. If one or both suffice alone, compare each sufficient arrangement with continuing as before and with the other sufficient arrangements. Including both may add cost or interfere with the work. If even the combination falls short, keep track of any gain it makes. What still stands in the way? If it makes no difference, revisit the proposed connection. A different way of working could avoid the dependence altogether (§5.1).
 
 Where the explanations predict different events, ask about the first such event or examine its record. Where they agree, that observation cannot choose between them. Mark what the evidence supports and what remains conditional, disputed or hypothetical. [C.39.INV §4.1](https://fpf.tools/C.39.INV:4.1) develops the substitution when you need to construct another means.
 
-**What did trying the offer make visible?** Trace a newly possible action or a remaining obstruction to the work it would change. Ask who would value that change even if someone achieved it by other means. Set the offer aside and [form the new question](https://fpf.tools/C.40.CD:4.2). Would answering it change what counts as a satisfactory delivery? If so, try the earlier proposals against the revised requirement, including ways you set aside (§§4.2–4.4). A promising use can justify asking the recipient. It gives you no authority to change the order (§5.1).
+**What did trying the offer make visible?** Trace a newly possible action or a remaining obstruction to the work it would change. Ask who would value that change even if someone achieved it by other means. Set the offer aside and [form the new question](https://fpf.tools/C.40.CD:4.2). Would answering it change what counts as a satisfactory delivery? If so, treat the new criterion as a proposal. Compare what the earlier offers, including those you set aside, would achieve under each reading (§§4.2–4.4). A promising use can justify asking the recipient. It gives you no authority to change the order (§5.1).
 
 Establish what existing results settle and who owes any remaining Work. When another practice must supply an answer, use [A.15.9](https://fpf.tools/A.15.9) for the bounded result request and reliance boundary. The supplying practice answers its own substantive question. A proposed interview, measurement, or experiment needs the permissions and conditions applicable to that activity.
 

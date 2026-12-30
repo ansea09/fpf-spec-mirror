@@ -6,12 +6,12 @@ section_id: "A.6.7:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.7/A.6.7__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.7 — MechSuiteDescription — Shared Conditions for Joint Use of Distinct Mechanisms"
   - "A.6.7:4 — Solution"
-line_start: 28595
-line_end: 28848
+line_start: 28732
+line_end: 28985
 dependencies:
   - "A.21"
   - "A.6.1"
@@ -39,7 +39,7 @@ keywords:
 
 ### A.6.7:4 - Solution
 
-Start with what the users must obtain and the conditions of use. To choose the members, follow each required result back to operations that could supply it. What inputs do their contracts admit? Can an input already available serve, or must another member supply it? Check forward too (§4.4). Can the members deliver those results together starting with the available inputs? Select the distinct declarations that govern the operations of a suitable combination. Several combinations may qualify. When assessing an existing suite, start with its declared members and test the intended use against their contracts.
+For each intended use, take the step the user wants to perform. Trace what would let them take it, what they can already supply and what has to reach them in time. Include any results the applicable rules call for. To choose the members, follow each required result back to operations that could supply it. What inputs do their contracts admit? Can an input already available serve, or must another member supply it? Check forward too (§4.4). Can the members deliver those results together starting with the available inputs? Select the distinct declarations that govern the operations of a suitable combination. Several combinations may qualify. When assessing an existing suite, start with its declared members and test the intended use against their contracts.
 
 #### A.6.7:4.1 - `MechSuiteDescription` (data model)
 
@@ -191,9 +191,9 @@ SuiteSpecPins := ⟨
 
 #### A.6.7:4.4 - SuiteProtocols
 
-A suite MAY describe allowed protocols. If an operation uses another’s result, identify the result it requires and the conditions under which it can use it. Express the resulting order in the `SuiteProtocol`. Independently usable operations can also have a joint constraint, such as both referring to the same edition. A shared edition constrains the combination but leaves the order open.
+A suite MAY describe allowed protocols. If an operation uses another’s result, identify the result it requires and the conditions under which it can use it. Express the resulting order in the `SuiteProtocol`. Independently usable operations can also have a joint constraint, such as both referring to the same edition. A shared edition alone leaves the order open. If a step may be skipped, trace what would then supply any result that is still required. For each required use, state which earlier outcomes it needs and what must agree across steps. Record these conditions as protocol invariants where the list alone is insufficient. If the list excludes an intended order, revise it or provide another protocol.
 
-**Can this protocol deliver the result?** Start with the available inputs. Which operations can run? A cycle of promises may supply no starting input. Carry each possible outcome to its uses. When two steps use the same result, vary it once for both. Retain joint restrictions on the other outcomes. Follow permitted skips and any branch where a guard abstains or requires a change. Which requirements would still be met? A later choice can depend on the outcome only to the extent that the chooser [can tell what happened in time](https://fpf.tools/C.43:4.2). For a finite protocol, where you can prescribe a response, [choose one for each history distinguishable to the participant](https://fpf.tools/C.45:4.2). Follow all branches reachable under those rules, including every permitted exercise of a choice left to another participant. Any failure rules out that combination for a guarantee. Try the alternatives, keeping each participant’s response the same wherever their own information is the same. To check a particular run, recover the outcomes and choices it actually used.
+**Can this protocol deliver the result?** Start with the available inputs. Which operations can run? A cycle of promises may supply no starting input. Carry each possible outcome to its uses. When two steps use the same result, vary it once for both. Retain joint restrictions on the other outcomes. Follow permitted skips and any branch where a guard abstains or requires a change. Check which results would still reach their users in time and which prescribed actions would still occur. Test the protocol invariants on each branch. For example, if two steps must use the same edition, trace which edition each would use. A later choice can depend on the outcome only to the extent that the chooser [can tell what happened in time](https://fpf.tools/C.43:4.2). For a finite protocol, where you can prescribe a response, [choose one for each history distinguishable to the participant](https://fpf.tools/C.45:4.2). Follow all branches reachable under those rules, including every permitted exercise of a choice left to another participant. Any failure rules out that combination for a guarantee. Try the alternatives, keeping each participant’s response the same wherever their own information is the same. To check a particular run, recover the outcomes and choices it actually used.
 
 The protocol description:
 
@@ -233,9 +233,9 @@ What will someone later need to establish about the joint operation? Specify whi
 
 **Norm.** A suite must never publish a `DecisionLog` or `GateDecision`. If the suite requires guard pins, it requires their **presence** as anchors so that the gate-level owner can aggregate `GuardFail`s and decide `degrade|block` per gate profile.
 
-#### A.6.7:4.6 - Examples
+#### A.6.7:4.6 - Joint use and actual applications (worked comparison for §5)
 
-**Example 1 — compare two offers and retain the nondominated set.** The buyer wants to know which offers can be discarded without accepting a worse cost or quality. In this case the buyer also requires a selection result based on the comparison returned under the agreed policy. Comparing the two offers supplies their relation. The selector uses that relation to return the required candidate set. This determines which two declarations belong in the suite. An order confined to comparing the offers can end with the comparison. The following specifications and applications are stipulated for this mathematical example.
+**Example 1 — compare two offers and retain the nondominated set.** Discard an offer if another is at least as good on both cost and quality and better on at least one. The buyer wants to keep every offer left, including tied offers and those still incomparable. In this case the buyer also requires a selection result based on the comparison returned under the agreed policy. Comparing the two offers supplies their relation. The selector uses that relation to return the required candidate set. This determines which two declarations belong in the suite. An order confined to comparing the offers can end with the comparison. The following specifications and applications are stipulated for this mathematical example.
 
 **Selected contracts and specifications.** The baseline `OfferChoiceB1` selects `Dcmp = A.19.CPM §4.1` and `Dsel = A.19.SelectorMechanism §4.1`, including their operation-local declarations, application/binding predicates, identity and extent rules, in the same publication edition as this case. These references mean that edition's content, not a later revision. Resolve another publication's references again before reuse. Their effective scheme is the CHR reference scheme declared there.
 

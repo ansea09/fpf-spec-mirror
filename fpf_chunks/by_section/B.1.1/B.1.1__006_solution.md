@@ -6,12 +6,12 @@ section_id: "B.1.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.1/B.1.1__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.1.1 — Dependency Structure and Relation Grounding"
   - "B.1.1:4 — Solution"
-line_start: 46721
-line_end: 46805
+line_start: 46774
+line_end: 46858
 dependencies:
   - "A.1"
   - "A.10"
@@ -74,7 +74,7 @@ DependencyGraphRepresentation@Context:
   publicationOrViewRef?
 ```
 
-Acyclicity, reachability, cutsets, weak links and flow are properties to examine on the graph. To use a finding about the subject, state the correspondence, what it preserves or loses and where it holds. For unresolved questions of mathematical representation, transfer or reliance use C.29.
+Acyclicity, reachability, cutsets, weak links and flow are properties to examine on the graph. To interpret a path, check the rule for drawing each edge against what the participants can supply, use or do in the work. For a delivery, follow the same item or its required transformation through the handovers. Verify that they can occur together and in time. To rule delivery out because no path exists, establish that every permitted route would appear as a path. State the correspondence and limits needed for your conclusion. For unresolved questions of mathematical representation, transfer or reliance use C.29.
 
 #### B.1.1:4.3 - Relation Grounding Guide
 
@@ -93,7 +93,7 @@ Acyclicity, reachability, cutsets, weak links and flow are properties to examine
 
 Apply a graph test only where its correspondence holds. Adjacency alone establishes no parthood. Separate paths imply independence only under a rule that warrants it. A planned step gives no evidence of execution by itself. Whole reidentification needs B.2, and an architecture claim needs the holon, selected structure and architecture relation.
 
-**What could we still produce without the supplier?** Trace a required result back to the operations that can produce it. Which inputs does each operation need **together**? Keep alternative ways separate. Can the successor carry out each proposed operation with those inputs? For example, a supplier approved proposals and provided expected answers for testing. Waiving approval lets the proposals through. If the service ends, where will the expected answers come from? Even with the answers, obtaining a test report differs from obtaining a pass.
+**What could we still produce without the supplier?** Trace a required result back to the operations that can produce it. Which inputs does each operation need **together**? Keep alternative ways separate. Can the successor carry out each proposed operation with those inputs? If you waive an approval, check which inputs the approver also supplied and whether they remain available. For the loss of a supply when an operation stops, see §5.3. Distinguish obtaining a finding from obtaining a favourable one.
 
 **What can we build from here?** Take finitely many reusable inputs, products and operations. Include versions and origins that affect use. Given the inputs together, an authorised performer can always make the product. Results stay available together and extra items cannot interfere.
 

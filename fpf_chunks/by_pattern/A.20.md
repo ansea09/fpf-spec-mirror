@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.20.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.20 — Constraint Validity for Transformation Steps"
-line_start: 44939
-line_end: 45193
+line_start: 44992
+line_end: 45246
 dependencies:
   - "A.10"
   - "A.15"
@@ -42,9 +42,9 @@ keywords:
 
 Use A.20 when one transformation or one operation application is current in a transformation-flow structure and the question is whether that subject satisfies one named internal constraint for one stated case. It also applies when an A.6.4 bounded-use assertion q is current there and q's proposition is the named internal constraint. A.6.4 retains the separate current-case judgement.
 
-**First useful move.** Recover the subject, constraint and case. Establish which requirement applies, which facts decide its satisfaction and what evidence is available for any claimed evaluation. A question about a past check can remain open even when its result was required. Give the supported outcome or the missing ground and its consequence for the receiving use.
+**First useful move.** Recover the subject, constraint and case. Identify the rule that makes the constraint applicable here and the facts that decide whether it holds. Check separately whether a particular evaluation was called for and what evidence there is that it took place. A question about a past check can remain open even when its result was required. Give the supported outcome or the missing ground and its consequence for the receiving use.
 
-**Quick worked case.** For an input of 25 °C, the rule in §5.1 requires 298.15 K. Suppose a tester reads that output from `TemperatureConversion-7` and checks both the formula and non-negativity. The combined constraint is `satisfied` for this case and window. Now suppose the tester copied 298.15 K from the formula. That gives the expected value. What did the converter return? Even a bound on its output can establish a violation (§5.2).
+Use the constraint to establish independently what would satisfy it. To check a particular run, trace what was observed back through any later changes (§4.3). Compare an expected value with an observed return in §5.1. A bound can settle a violation (§5.2).
 
 Stop after that result unless a gate, assurance argument, publication, or another named task needs it. Path and crossing structure, refresh, gate decisions, evidence, assurance, Work, and semantic bridges keep their own patterns.
 **What goes wrong if missed.** A class label or green status replaces the constraint and test. An unknown or unrun required check disappears inside `pass`. A failed local constraint makes unrelated gate-fit facts look inapplicable. Copying the surrounding flow architecture into this result obscures the local finding.
@@ -100,7 +100,7 @@ The constrained subject is normally:
 
 Another subject is admissible only when its own pattern defines a named internal constraint and states why this result form applies. An E.18 locus label alone supplies neither the subject nor the constraint.
 
-If applicability depends on a missing fact, state the question and the deciding rule. Once established, retain the applicable requirement for this case. Use the result below for a supported evaluation state. If a past evaluation was required but its occurrence is unestablished, keep the requirement and missing evidence visible without claiming a result from that occasion. A new assessment has its own occasion and can answer a question about the constraint now.
+If applicability depends on a missing fact, state the question and the deciding rule. Once applicability is established, retain the constraint for this case. Use the result below for a supported evaluation state. If a past evaluation was required but its occurrence is unestablished, identify the check that was due and the evidence still missing without claiming a result from that occasion. A new assessment has its own occasion and can answer a question about the constraint now.
 
 Minimum result content:
 
@@ -130,7 +130,7 @@ The legacy label `FlowConstraintValidity` may be retained only as a locator for 
 
 #### A.20:4.2 - Applicability, required set, and summary
 
-For the current subject and use, distinguish `required`, `optional` and `notApplicable` constraints on stated grounds. If applicability is open, identify the deciding fact before classifying. Keep the required set open until all dependencies are covered and no unresolved question could change it. Even before the set is complete, a violation of an established requirement rules out full satisfaction.
+For the current subject and use, distinguish `required`, `optional` and `notApplicable` constraints on stated grounds. Match each condition in the applicable specification to the actual inputs, operation and use. If facts are missing, check whether the same classification follows across all cases still possible together. A common bound may suffice. Where classifications differ, look for evidence that distinguishes the cases that matter. Leave the classification open until those differences are resolved. Keep the required set open until all dependencies are covered and no unresolved question could change it. Even before the set is complete, a violation of an established requirement rules out full satisfaction.
 
 For one evaluated applicable constraint:
 
@@ -176,7 +176,7 @@ An A.21 gate may consume an A.20 result or summary as one declared input. A.20 d
 
 Every other applicable gate-fit check keeps its own result. A failed or unresolved internal constraint may prevent the aggregate gate decision from passing, but it does not make freshness, system-role fit, channel fit, regulatory conformance, reference-plane crossing, or another independent fact undefined or not applicable.
 
-A performer may defer an expensive required check after a blocking result if the evaluation policy permits. The deferred check remains required and `notRun`. Before access ends, identify the checks and reports still owed and the results needed for a later finding or decision. Can you still obtain them in time (A.21 §4.6)?
+A performer may defer an expensive required check after a blocking result if the evaluation policy permits. The deferred check remains required and `notRun`. Before deferring a check or losing access to the evidence, identify the checks and reports still owed. Include what the recipient will need to establish a fact later or to make a decision (A.21 §4.6). Check when qualified performers can obtain the evidence while they have access, complete the checks and deliver the reports in time (A.21 §4.4).
 
 #### A.20:4.5 - Retargeting boundary
 
@@ -184,7 +184,7 @@ For a `StructuralReinterpretation` use, receive the A.6.4 arrow r and q, a C.2.1
 
 A.20 returns only a `ConstraintValidityResult` for that named internal constraint. That result may enter the case basis for the separate A.6.4 current-case judgement; the current facts remain separate, and the result reidentifies neither r nor q and records no application. It leaves `EntityOfConcernRef` as an entity reference and adds no `KindBridge` or UTS row. An isomorphism or lens, including reverse `put` and Put-Get or Get-Put laws, enters only as a separately current reversibility claim under its own governor.
 
-When several inputs receive one description, first find the answers each input allows. If any input admits no answer, even the full input cannot settle that case. Resolve the conflict or provide the missing means first. If each admits an answer but none works throughout the group, the description alone loses a distinction the use requires. If an answer is common to the group, can the receiving operation produce it? Compare its actual returns with the allowed intersection. Where the operation can give a common answer, correct a wrong return without refining the description. A separate requirement to reconstruct the source may still demand a finer one.
+When several inputs receive one description, first find the answers each input allows. For a choice of action, an input with no acceptable action defeats a guarantee over the range. If you can identify that input as the actual one, you have established infeasibility here. Even without identifying it, you can conclude infeasibility here if at least one case still fits the evidence and none of the cases that fit admits an acceptable action. More detail alone cannot then supply an action. If you must act, resolve the conflict or supply the missing means. If each admits an answer but none works throughout the group, the description alone loses a distinction the use requires. If an answer is common to the group, can the receiving operation produce it? Compare its actual returns with the allowed intersection. Where the operation can give a common answer, correct a wrong return without refining the description. If the job also calls for reconstructing the source, check which further distinctions that takes.
 
 Use F.9 separately only when the current claim also needs an obtaining semantic correspondence between two F.17 local senses. Keep its bounded-use claim, optional `CL`, evidence, and reliance separate; A.20 creates none of them.
 
@@ -206,7 +206,7 @@ Citing an A.20 result in one of those claims does not copy that consumer's ident
 
 #### A.20:5.1 - Satisfied unit-conversion constraint
 
-For the numerical Celsius input `c` and numerical kelvin output `k`, the only required constraint here is `k = c + 273.15` and `k >= 0`. The temperature is `k K`. In the first case in §0 the tester records the input, formula edition, observed output and finding for the evaluation window. The local summary is `satisfied`. To use it again, check the input, edition, assumptions and window against the receiving case. A gate decision requires its own rule. To attribute the work, establish separately which system performed the conversion, which checked it and which acted on the finding (§4.1).
+For the numerical Celsius input `c` and numerical kelvin output `k`, the only required constraint here is `k = c + 273.15` and `k >= 0`. The temperature is `k K`. For an input of 25 °C, this rule requires 298.15 K. Suppose a tester reads that output from `TemperatureConversion-7` and checks both the formula and non-negativity. The combined constraint is `satisfied` for this case and window. Now suppose the tester copied 298.15 K from the formula. That gives the expected value. To learn what the converter returned, look for the output of this run. If you can observe only what the recipient received, trace any intervening changes and check what converter outputs could have produced that observation (§4.3). In the observed run the tester records the input, formula edition, observed output and finding for the evaluation window. The local summary is `satisfied`. To use it again, check the input, edition, assumptions and window against the receiving case. A gate decision requires its own rule. To attribute the work, establish separately which system performed the conversion, which checked it and which acted on the finding (§4.1).
 
 #### A.20:5.2 - Violation and missing-witness variants
 
@@ -214,7 +214,7 @@ If the implementation returns 297.15 K for 25 °C, that output violates the form
 
 #### A.20:5.3 - Lossy retargeting
 
-A.6.4 arrow r relates an episteme about a detailed equipment classification to one about three maintenance classes. Claim q states that under the specified conditions each source case retains its prescribed maintenance action and loss of manufacturer distinctions is acceptable for this use. To test q as an internal constraint, compare the action each case requires with the one recovered in its class. Different requirements within one class defeat a single class answer. Even a unanimous requirement can be misrepresented. One mismatch gives `violated`. Establish agreement across the claimed range and permitted loss for `satisfied`. A sample alone leaves unexamined cases open. Return `unknown` if deciding facts are missing. No reverse mapping is required. Judge the current case separately under A.6.4 (`satisfies`, `fails`, `cannot decide`), including q’s conditions. Production of the receiving episteme is a separate operation.
+A.6.4 arrow r relates an episteme about a detailed equipment classification to one about three maintenance classes. Claim q states that under the specified conditions each source case retains its prescribed maintenance action and loss of manufacturer distinctions is acceptable for this use. To test q as an internal constraint, compare the action each case requires with the one recovered in its class. Match each unit and its operating circumstances to the applicable equipment instructions to recover the prescribed action or permitted alternatives. If the required action is unique, two different prescriptions in one class defeat a single class answer. For a different claim allowing any prescribed alternative, test for a common permitted action throughout each class and check that the class instruction actually gives one (§4.5). Even when all units call for the same action, the class instruction can prescribe the wrong one. One mismatch gives `violated`. Establish agreement across the claimed range and permitted loss for `satisfied`. A sample alone leaves unexamined cases open. Return `unknown` if deciding facts are missing. No reverse mapping is required. Judge the current case separately under A.6.4 (`satisfies`, `fails`, `cannot decide`), including q’s conditions. Production of the receiving episteme is a separate operation.
 
 ### A.20:6 - Bias annotation
 

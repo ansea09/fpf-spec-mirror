@@ -6,12 +6,12 @@ section_id: "C.36.MC:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.MC/C.36.MC__002_use-this-when.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.36.MC — Qualify and Develop a Method Culture"
   - "C.36.MC:0 — Use This When"
-line_start: 112842
-line_end: 112870
+line_start: 113218
+line_end: 113246
 dependencies:
   - "A.15.1"
   - "A.3.1"
@@ -26,7 +26,7 @@ keywords:
 
 How did this group come to work this way? Where practitioners use a similar method, did they learn it from one another, draw on a common source or arrive at it independently? The answers may differ from step to step. What changed as they learnt it? Which parts can new members recognise, use and pass on when their predecessors leave? Use this pattern to establish what is in a group's repertoire, trace its history or decide how to sustain or change it.
 
-Start with the feature you recognise in the work. Trace it back to the choices that produced it and forward to the next occasion for learning it ([§4.6](https://fpf.tools/C.36.MC:4.6)). Receipt can settle a question about passing on material. For a claim of capability, find out which decisions the recipient can make and adapt with the help that will remain. To test independent choice, leave that choice open (§4.4). To make a practice recoverable by others, use §4.5.
+If you have seen the practice, start with a feature you recognise in the work. If only a school or repository is named, look in a lesson, worked example or revision for a task and a choice it calls for. Trace that choice in practitioners’ work where available. Compare how they prepare, choose a procedure and respond to difficulties. With only the materials, identify the proposed way of working and leave its use open. A shared choice or a difference in the reasons for it gives you a feature to trace, even before you know its origin. Trace it back to the choices that produced it and forward to the next occasion for learning it ([§4.6](https://fpf.tools/C.36.MC:4.6)). Receipt can settle a question about passing on material. For a claim of capability, find out which decisions the recipient can make and adapt with the help that will remain. To test independent choice, leave that choice open (§4.4). To make a practice recoverable by others, use §4.5.
 
 Stop when you can answer the question at the scale it concerns. One finding about transmission, selection or retention may suffice. To explain continuity through a change of membership, establish how successive participants could acquire, use and pass on the way of working. Reuse a test result when it answers the question. Carry out any separately required test. Derive a missing test in §4.1.
 
@@ -49,5 +49,5 @@ For introducing a method into a particular setting and tracing the changes, late
 | participating subjects | Identified cards, descriptions with their recorded kind and status, publication occurrences, repositories or other Systems, teaching/tutoring/event Work, decision-rule epistemes, fields, forums, assignments, permissions, authority, and other direct relations relied on. | A bundle word does not establish selected structure; A.22 applies only to one selected organization whose constituents and obtaining relations matter to the claim or decision, and C.30 only to a current architecture question. |
 | bounded authorization | One named assignment, permission, or authority predicate with Agent, action or changed subject, scope, and positive basis that permits the intervention. | Ownership, project position, assignment, permission, authority, and expertise are not interchangeable. |
 | development hypotheses and inquiry | Credible explanations that differ on the history in question, the choice ahead or its grounds. Distinguish required observations from optional ones whose attainable contribution warrants the full burden. | Unresolved explanation does not erase a bounded supported account. Neither a second hypothesis nor a proposed study is a universal completion field; a causal or tested-change claim keeps its own evidence conditions. |
-| practitioner or constructed-Method consequence | A separately observed change in practitioner Work, understanding, burden, result, or a constructed Method. | It is not the cultural claim and does not prove that claim caused the consequence. |
+| practitioner or constructed-Method consequence | A separately observed change in practitioner Work, understanding, burden, result, or a constructed Method. | Establish separately what was passed on, selected, retained or lost. To attribute the observed consequence to that process, trace how it could have affected the work and check what else could account for the change. |
 

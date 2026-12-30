@@ -6,12 +6,12 @@ section_id: "E.11:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11/E.11__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.11 — First-Practical Entry and Pattern-Use Discoverability Discipline"
   - "E.11:5 — Archetypal Grounding"
-line_start: 127459
-line_end: 127600
+line_start: 127880
+line_end: 128021
 dependencies:
   - "A.22.CGUS"
   - "C.2.1"
@@ -63,7 +63,7 @@ If the repair changes the cross-pattern path that the mantra must help the reade
 
 #### E.11:5.5 - A better first-click rate can make discovery worse
 
-Suppose retrieval ranks `WORKING-DOCUMENTS` first whenever a diagram is mentioned and the first-click rate rises. Follow-up comparison shows that more readers now open document-use patterns while the architecture subject or selected structure is still unsettled, so first-result mismatch and wrong-turn returns also rise.
+Suppose retrieval ranks `WORKING-DOCUMENTS` first whenever a diagram is mentioned and the first-click rate rises. Suppose that on comparable first occasions more readers now follow that route when they need to choose the structure itself. A return can put them back on course. Here the detour takes so long that fewer can reach the needed argument within the same allowance.
 
 The visible navigation measure improved while the intended value worsened. Keep first-click rate as telemetry, apply `E.13` to the substitution, and judge the guidance by recoverable situation fit, first-result fit, and wrong-turn cost rather than by the click measure alone.
 
@@ -93,7 +93,7 @@ A reader encounters a phrase that matters but cannot yet say what it asserts. Th
 
 While it remains a cue, open `A.16` to identify the next language-state move and `A.16.1` for early preservation. Open `A.16.2` when an existing publication overstates closure, stability or framing and must be reopened, backed off, respecified or retired. When a stabilized cue needs an open explanatory question, `B.5.2.0` supplies the prompt form with scope and motivating grounds. Once alternatives are stable and their route plurality or selection must be published, `B.4.1` supplies that different result. A `U.Episteme` publication requiring explicit language-state facets makes `C.2.LS` current.
 
-If the material already contains an atomic boundary claim, open `A.6.B` or `A.6.C` for that structure. If it is being forced prematurely into a relational claim, quality endpoint or action invitation, defer `A.6.P`, `C.16.Q`, `A.6.A` or `C.25` until the corresponding subject and basis exist. Stop at a preserved cue, an opened admissible next language-state move, or a reclassified boundary-claim question. A cue is not yet a finished requirement, work record, quality claim or invitation to act; reopen when the material actually acquires that structure.
+If the material already contains an atomic boundary claim, open `A.6.B` or `A.6.C` for that structure. If it is being forced prematurely into a relational claim, quality endpoint or action invitation, defer `A.6.P`, `C.16.Q`, `A.6.A` or `C.25` until the corresponding subject and basis exist. Stop at a preserved cue, an opened admissible next language-state move, or a reclassified boundary-claim question. A cue is not yet an agreed criterion, work record, quality claim or invitation to act; reopen when the material actually acquires that structure.
 
 
 
@@ -139,7 +139,7 @@ A team needs to explain the same `EntityOfConcern` to another audience. First ch
 
 Open `A.6.3.CR` for same-entity retextualization, `A.6.3.RT` for a representation transition, `E.17.EFP` for explanation-facing rendering, or `E.17.ID.CR` for bounded comparative reading. Distinguish the result you need before choosing: new wording, a target representation, an explanation or a comparison. A pressured local wording repair can make `E.17.AUD.LHR` current; stability of a `PublicationUnit` can make `E.17.AUD.OOTD` current.
 
-Stop when the same-entity rewrite body is opened or an explanation-facing rendering is stabilized with usable source pins. If comparison exposes a real change in the subject or claim, return to its direct semantic question instead of hiding it as presentation.
+For directions, stop at the relevant body. For an explanation, try the result with the knowledge and tools the new audience will have. Can they follow the reasoning from their starting material and use the result? Preserve the references that let them locate the sources and check the claims, including which edition was used. Make the needed passages available under the applicable terms. If comparison exposes a real change in the subject or claim, return to its direct semantic question instead of hiding it as presentation.
 
 
 
@@ -147,7 +147,7 @@ Stop when the same-entity rewrite body is opened or an explanation-facing render
 
 A team says, “Adding review capacity for two sprints will double backlog reduction rate.” Inspect what the claim will be used to support. Ordinary prose, a snapshot, a measured rate and an intervention-sensitive temporal claim need different first results. Speed or rhythm wording alone does not select `C.27`.
 
-Keep a snapshot as Dyn0 and a measured trend or rate as Dyn1. Open `C.16` when measurement construction or comparability is missing. Use `C.27` to judge what the temporal claim supports, even when the action stays the same. For a claim that the extra capacity changes the rate (Dyn2), establish the input, window, resistance or cost, grounds and limits on use. Ordinary prose can suffice. A `Dyn2TemporalClaimAdequacyCard` or `Dyn2TemporalClaimProfile` can record the assessment. Benchmark and causal claims need their own grounds.
+Keep a snapshot as Dyn0 and a measured trend or rate as Dyn1. Open `C.16` when measurement construction or comparability is missing. Use `C.27` to judge what the temporal claim supports, even when the action stays the same. For the backlog, compare the expected fall per sprint with and without the added capacity, using the same counting rule. Count completions and other departures. Subtract new arrivals, reopened reviews and other entries, counting each addition or removal once. Check that there is a positive reduction rate to double. For those two sprints check when each approval is needed and how many reviews can finish, allowing for work already under way, preparation and any shared resources (C.27 §4.1). For a claim that the extra capacity changes the rate (Dyn2), establish the input, window, resistance or cost, grounds and limits on use. Ordinary prose can suffice. A `Dyn2TemporalClaimAdequacyCard` or `Dyn2TemporalClaimProfile` can record the assessment. Benchmark and causal claims need their own grounds.
 
 Return a different question to its direct owner: `A.3.3` for a reusable transition law or formal dynamics model; `B.1.4` or `B.1.6` when contextual/temporal or work-resource aggregation is the missing subject; `G.9` for benchmark parity; `C.25` for quality, first asking whether one Characteristic and Scale suffice and using a bundle where the claim or its required grounds depend on several contributors together; `C.26.3` for viability diagnosis and selected boundary regulation.
 
@@ -161,11 +161,11 @@ Use `C.26` only if an exact contextual-model obstruction still changes inference
 
 A reader encounters “this policy would have prevented harm”, “the intervention caused the improvement”, “this fairness result is causal”, or “these simulated counterfactuals prove the decision”.
 
-Ask whether publication, choice, deployment, assurance, audit, benchmarking or method dispatch relies on causal support. Causal-looking wording alone is insufficient; the relied-on claim is the discriminating fact.
+Ask whether the reader needs the effect itself or its explanation, or whether publication, choice, deployment, assurance, audit, benchmarking or method dispatch relies on causal support. Causal-looking wording alone is insufficient; the relied-on claim is the discriminating fact.
 
 Open `C.28` when the required support concerns an effect, intervention success, counterfactual comparison, causal fairness, policy optimality, causal evidence, off-policy/causal-RL evaluation or causal method superiority. Its `Solution` recovers the causal-use question, causality-ladder rung, claim kind, estimand, identification, counterfactual sampling realizability and support components, then distinguishes supported from unsupported use.
 
-A narrower claim can suffice if the decision needs no stronger support. Otherwise reopen the dependent inference. A `CausalUseTriageRecord`, `CausalUseEvidenceDesignRecord` or `CausalUseSupportResult` is used only at the scope needed by the receiving claim.
+A narrower claim can suffice if it answers the question, including any effect or explanation asked for separately. Otherwise reopen the dependent inference. A `CausalUseTriageRecord`, `CausalUseEvidenceDesignRecord` or `CausalUseSupportResult` is used only at the scope needed by the receiving claim.
 
 If only a measured value is at issue, use `C.16`; if rate, trend or temporal adequacy is at issue, use `C.27`. If the question is method, work or work-plan structure, use `A.15` and `A.3.2`; a sampling procedure, intervention recipe or target-trial phrase does not supply causal support by itself. Split a boundary duty or agreement with `A.6`. Use `C.26` for residual QL modeling only when an exact contextual-model obstruction still changes inference or action after the ordinary subject assertion and predicate are in place.
 

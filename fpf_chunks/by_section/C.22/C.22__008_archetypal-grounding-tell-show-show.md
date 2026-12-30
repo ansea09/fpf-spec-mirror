@@ -6,12 +6,12 @@ section_id: "C.22:6"
 section_title: "Archetypal Grounding (Tell–Show–Show)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22/C.22__008_archetypal-grounding-tell-show-show.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.22 — Task Typing and TaskSignature Assignment (Problem-CHR)"
   - "C.22:6 — Archetypal Grounding (Tell–Show–Show)"
-line_start: 71203
-line_end: 71260
+line_start: 71357
+line_end: 71414
 dependencies:
   - "A.6.0"
   - "C.16"
@@ -32,7 +32,7 @@ keywords:
 
 ### C.22:6 - Archetypal Grounding (Tell–Show–Show)
 
-A person commissioning a calculation wants a result under particular conditions. Work back from those conditions to the distinctions a solver choice must preserve. If an answer misses its tolerance, how would the recipient know? If it meets the tolerance but arrives after the time limit, would it still be useful? For scheduling, an agreed rank such as B or better can settle service acceptance, while adding staff-hour costs requires quantities in compatible units. These differences tell the practitioner what to look for in the problem and which field a subsequent decision will consume. The compact TaskSignature projections below show the resulting declarations. §5.2 governs the complete signature and assignment.
+Trace how the result of the calculation will be used. Identify the comparisons it must support, the accuracy they need and when the result would still be useful. Check any limits on the calculation itself. Work back to what the person choosing a solver must know about the task. If an answer misses its tolerance, how would the recipient know? If it meets the tolerance but arrives after the time limit, would it still be useful? For scheduling, an agreed rank such as B or better can settle service acceptance, while adding staff-hour costs requires quantities in compatible units. These differences tell the practitioner what to look for in the problem and which field a subsequent decision will consume. The compact TaskSignature projections below show the resulting declarations. §5.2 governs the complete signature and assignment.
 
 **A. Differential equations (continuous systems, solver choice).**
 
@@ -66,7 +66,7 @@ A person commissioning a calculation wants a result under particular conditions.
 
 *TaskSignature.* `SurfaceFinishingEligibilitySignature-E1` declares `EntityOfConcernRef=AlloyPartFamilyFinishingTarget-17`, `effectiveReferenceScheme=ShopFinishing-Scheme-A`, `TaskKind=surface-finishing work`, `ScopeSlice(G)=AlloyPartFamily-17 during [2026-09-01T00:00Z, 2026-10-01T00:00Z)`, `ObjectiveProfile={surface roughness Ra@ratio in micrometres with downward polarity, throughput@ratio}`, `ConstraintRefs={geometric-tolerance relation, heat-distortion relation, resource-envelope relation}`, and material hardness as a live `unknown`, with the rule for obtaining the needed measurement and the policy for handling that unknown in eligibility.
 
-The TaskSignature makes eligibility reviewable; it does not select grinding, honing, polishing, or another method and does not establish that any part was finished.
+For example, compare the hardness ranges in the order and the method specifications. Check for gaps inside the range as well as at its ends. When can the shop establish the hardness of the actual parts? For a choice covering all the parts, establish which settings the shop must commit to before that measurement and whether one such choice leaves a way to respect the geometric, thermal and resource limits at every possible hardness. Base later adjustments only on distinctions the shop can make in time. The TaskSignature makes eligibility reviewable; it does not select grinding, honing, polishing, or another method and does not establish that any part was finished.
 
 *Assignment.* `FinishingMethodEligibilityUse-E1 : U.Episteme` states the exact receiving eligibility-comparison use. `TaskSignatureAssignmentRelation(PartFamilyFinishingProblemCard-E2, SurfaceFinishingEligibilitySignature-E1, FinishingMethodEligibilityUse-E1)` has exactly the problem-side episteme, signature, and receiving-use episteme as participants.
 

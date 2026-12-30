@@ -6,12 +6,12 @@ section_id: "C.32.MLAO:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MLAO/C.32.MLAO__009_consequences.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.MLAO — Architecture Candidates to Reduce Cross-Scope Residuals"
   - "C.32.MLAO:9 — Consequences"
-line_start: 90393
-line_end: 90402
+line_start: 90584
+line_end: 90593
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -56,7 +56,7 @@ keywords:
 
 | Positive consequence | Cost or trade-off |
 |---|---|
-| Residual-reducing architecture candidates are made explicit. | The practitioner must recover the affected scopes and structures, expected residual reduction, possible new burdens and relevant preservation or loss. Establish the grounds for any further comparison or choice. Unresolved level or whole-reidentification wording uses `C.30.STRAT` or `B.2.P`. |
+| Residual-reducing architecture candidates are made explicit. | The practitioner must recover the affected scopes and structures, expected residual reduction, possible new burdens and the uses that remain possible or would be lost. Establish the grounds for any further comparison or choice. Unresolved level or whole-reidentification wording uses `C.30.STRAT` or `B.2.P`. |
 | Optimization language is usable without carrying architecture adequacy. | No scalar selector or architecture decision is available by wording alone. |
 | Holonic breadth is preserved. | Non-software cases must recover their selected structures and patterns for the next questions. |
 | Residual triage and candidate framing stay distinct. | The team may need both `C.30.ILC` and C.32.MLAO. |

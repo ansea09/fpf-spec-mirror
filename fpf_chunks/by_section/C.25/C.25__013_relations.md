@@ -6,12 +6,12 @@ section_id: "C.25:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__013_relations.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:12 — Relations"
-line_start: 73594
-line_end: 73619
+line_start: 73746
+line_end: 73771
 dependencies:
   - "A.15"
   - "A.18"
@@ -52,7 +52,7 @@ Consult C.27 when effort, braking, redirection, stabilization, recovery rate or 
   - `A.15` for role, Method and Work alignment, `A.21` for a gate decision;
   - `C.16.P` for unresolved characteristic, scale, score, metric, or proxy wording inside a quality-family statement;
   - `C.16.Q` for overloaded quality or evaluative-characterization wording;
-  - `C.33`, `C.34`, and `C.35` when captured structure, lost structure, preservation, or generated-result adequacy becomes part of a composite architecture quality family;
+  - `C.33`, `C.34`, and `C.35` when a question about what a description or observation establishes about the arrangement, which conclusions carry from one structure to another, or what a generated or discovered result supports becomes part of a composite architecture quality family;
   - `C.17`, `C.18`, and `C.19` for adjacent quality-family measures;
   - `F.9` when bundle comparison needs semantic correspondence between local senses with different interpretation bases, or `F.9.1` when Bridge stance annotation is required.
 - **Constrains:** engineering quality authoring whenever a quality term would otherwise drift between single-CHR and composite-bundle readings.

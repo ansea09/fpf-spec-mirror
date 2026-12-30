@@ -6,12 +6,12 @@ section_id: "C.32.PAD:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.PAD/C.32.PAD__004_forces.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.PAD — Project Architecture Decision After Candidate Synthesis"
   - "C.32.PAD:3 — Forces"
-line_start: 92512
-line_end: 92522
+line_start: 92705
+line_end: 92715
 dependencies:
   - "A.1.STM"
   - "A.10"
@@ -68,7 +68,7 @@ keywords:
 |---|---|
 | Candidate plurality | Several candidate configurations can be valid under different trade-offs, while project work needs one current direction or a bounded exception. |
 | Trade-off visibility | Architecture characteristics compete; a decision that hides accepted losses cannot be responsibly executed or reopened. |
-| Structure and method coupling | The decision must govern actual or modal structure content for the described or transformed-side holon and may also prescribe developer methods intended to produce or preserve those structures. |
+| Structure and method coupling | State how the parts of the whole concerned are or should be arranged. The project can fix what the arrangement must achieve while leaving developers free to choose how to achieve it, or prescribe the method too. |
 | Work split | Structures fixed by the decision and refinement left open must be separated without severing source return. |
 | Evolution | A decision must close enough work for now while staying reopenable when context, eval readings, or candidates change. |
 | Publication pressure | Teams often want an ADR file before the decision relation is recoverable. |

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.19.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.19 — Explore-Exploit Live-Pool Governor"
-line_start: 69299
-line_end: 69774
+line_start: 69454
+line_end: 69929
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -125,8 +125,8 @@ Judge readiness for exploitation separately. A line may warrant further research
 
 Use an adequate policy, analysis or professional subject Method directly. When the prospective contribution or feasible continuation is not yet clear, begin with the candidate artifact, source account, failed attempt or possible receiving use that is available. B.5:4.1.2 supplies the constructive examination; the connection below returns its result to the pool-treatment question.
 
-1. **Follow what the candidate could enable.** Trace how the artifact or the method described by the source turns an input into a result. What could someone do with the result? For a failed attempt, find where the observed trace first departs from the expected operation. Use the subject Method, the argument in a worked application or a competent contributor to explain what that difference could change. A research line may instead aim to explain an obstruction, develop a model or make a new question answerable; name that attainable kind of contribution at its research horizon.
-2. **Derive a condition or question from that relation.** Follow the proposed effect forward and work back to the inputs and contributions it requires. Inspect the corresponding interface, assumption, observation or arrangement in the available material. Derive what changes when that premise fails. If the live explanations still imply the same observation, vary an input on which their predictions depend differently before paying for a trial. Keep the established consequence separate from an untested interpretation. If the relation itself cannot yet be explained, use B.5:4.1.2 to construct a smaller case or obtain the specific subject assistance needed; the useful first result may be a better question.
+1. **Follow what the candidate could enable.** Trace how the artifact or the method described by the source turns an input into a result. For a candidate explanation, follow its assumptions to a prediction or a question they make it possible to investigate. What could someone do with the result? For a failed attempt, find where the observed trace first departs from the expected operation. Use the subject Method, the argument in a worked application or a competent contributor to explain what that difference could change. A research line may instead aim to explain an obstruction, develop a model or make a new question answerable; name that attainable kind of contribution at its research horizon.
+2. **Derive a condition or question from that relation.** Follow the proposed effect forward and work back to the inputs and contributions it requires. Inspect the corresponding interface, assumption, observation or arrangement in the available material. Derive what changes when that premise fails. If the explanations predict the same observation, compare the steps that led to it. Where do the assumptions or predicted intermediate results differ? Before paying for a trial, work out what each explanation predicts if you change an input or observe an intermediate result. Look for an attainable difference in the reports you would get. If none is feasible, leave the explanations open. Keep the established consequence separate from an untested interpretation. If the relation itself cannot yet be explained, use B.5:4.1.2 to construct a smaller case or obtain the specific subject assistance needed; the useful first result may be a better question.
 3. **Make the proposed continuation attainable.** Walk the remaining performance from available input to needed output. For an operation that can change feasibility, use its Method to determine the preparation, material, competence and duration it requires. Place those demands in the available time windows and compare overlapping demands on the same performers, setup or access with ongoing work and other live lines. Read the allocations or agreements supporting those commitments, or obtain the responsible participant's answer. This identifies displaced work and unresolved dependencies. An earlier account can supply these facts.
 4. **Compare the commitment with the contribution.** Apply C.11.DUA:4.2 and 4.2.1 to active inquiry, continuing on the present basis, lower-burden retention and other available continuations. Include the work of obtaining and adapting the Method, the execution and retention demands recovered above, and consequential waiting or checking. Use qualitative or ordinal comparison when it suffices. An exploratory attempt can earn a bounded allocation through the understanding or possibility it could develop, before a particular discovery is known.
 5. **Return to the treatment decision.** Bring the supported contribution, its conditions, the feasible commitment and the comparison back to the pool policy. Use them to justify a treatment or to preserve the dependent judgement still open. When an unknown condition matters, identify the observation, source, agreement or construction that could settle it and whether obtaining it is worthwhile. When no useful continuation can yet be described, identify the missing relation or subject contribution and compare a bounded attempt to obtain it with retention, deferral or ending the live commitment.
@@ -143,10 +143,10 @@ Before retiring a line, ask what would justify bringing it back. [When could you
 
 **How many places should we guarantee in each group?** Suppose a finite pool is divided into disjoint groups. We can set how many distinct candidates to keep in each. The selectors must fill those places and may choose **any** members of their group, independently across groups. A capacity alone leaves open how many places they will fill.
 
-Work back from each loss to a set of candidates. Would keeping only members of that set cause the loss? To describe the loss of a [required prediction on a trial](https://fpf.tools/B.5.2.1:4), list all candidates that predict something else. For loss of disagreement on that trial, make a separate list for each possible unanimous answer. List every candidate giving that answer. These tests assume one definite prediction per candidate on each trial. The same calculation works for any finite list of requirements where failure occurs exactly when some listed set contains the entire selection.
+Work back from each loss to a set of candidates. Would keeping only members of that set cause the loss? To describe the loss of a [required prediction on a trial](https://fpf.tools/B.5.2.1:4), list all candidates that predict something else. For loss of disagreement on that trial, make a separate list for each possible unanimous answer. List every candidate giving that answer. These tests assume one definite prediction per candidate on each trial. The same calculation works for any finite list of properties to preserve where failure occurs exactly when some listed set contains the entire selection.
 
 1. **Which group could prevent this loss?** Count the members of the set in each group. If every group can fill its quota from that set, the selectors can realise the loss together. Otherwise at least one group has to retain a candidate outside the set. To ensure this, require at least one more place in that group than its count. Discard that option if the group cannot fill so many places.
-2. **Which quotas protect all the requirements?** Choose one such group per set. In each group take the largest number of places required of it, including any existing minimum. The same places can prevent several losses. Compare assignments because a different choice of group can change the total needed. If any set has no possible group, these freedoms of selection defeat the promise.
+2. **Which quotas prevent every listed loss?** Choose one such group per set. In each group take the largest number of places required of it, including any existing minimum. The same places can prevent several losses. Compare assignments because a different choice of group can change the total needed. If any set has no possible group, these freedoms of selection defeat the promise.
 3. **Can we afford the protection?** Every allocation that works meets the lower bounds from at least one assignment. For each set, choose a group that cannot fill its quota from the set. Conversely any fillable quotas meeting those bounds prevent every listed loss. If the only other limits are upper bounds on places and on costs, and increasing quotas cannot lower those costs, compare the minimum allocations directly. For an exact total or other restrictions on allocations, check the minima and their feasible extensions.
 
 What would we save by coordinating the choices of **who** stays ([§5.4](https://fpf.tools/C.19:5.4))? If the policy restricts combinations, check whether the selections that would cause a loss are still allowed. If the pool changes before selection, revisit the counts.
@@ -291,7 +291,7 @@ When the available evidence leaves the treatment open, report the pool, applicab
 
 **Hold the opportunity to investigate fixed.** Which finding would now make a use possible? If it comes, must the investigation continue for another reason? Which other lines would that decision free or deprive of a needed contribution? Follow the change through the commitments that depended on the previous treatment. Before counting a saving, find out which commitments you can cancel, when the means will be available again and who can reassign them. Which other work could actually use them by then? [Section 5.5](https://fpf.tools/C.19:5.5) follows both questions from a capability claim to a decision about the work that can continue.
 
-**If the grounds are missing**, follow the proposed result into the operation that would use it. What did the last attempt supply? Where did it first lose a necessary contribution? Compare a limited attempt to recover that contribution with paying for a new trial, keeping the line available or letting it go (§4.0). Return to the whole pool before committing the means.
+**If the grounds are missing**, follow the proposed result into the operation that would use it. What does that operation need? Compare it with what the last attempt supplied or, before a first attempt, what the proposed method could provide. Trace any shortfall back through the steps that would have to supply the missing contribution. Compare a limited attempt to recover that contribution with paying for a new trial, keeping the line available or letting it go (§4.0). Return to the whole pool before committing the means.
 
 #### C.19:4.3b - Cultural and style live pools
 
@@ -335,15 +335,15 @@ For the handoff, identify the pool question and preserve the evidence the receiv
 
 #### C.19:5.1 - System grounding
 
-A product-search or architecture-search team can keep several family regions alive even after one line looks best locally. `keep_frontier` under `frontier_sweeper_v3` is warranted while those regions' prospective contribution and commitments fit the pool policy. Graduation is reconsidered when `graduation_condition_v3` is satisfied; continued exploration or retention is reconsidered when its own basis changes. The team need not choose between premature exploitation and indefinite funded search.
+For the system in §5.5, check which tasks the diagnostic agent can perform under the conditions of use. Keeping a line of work open on further tasks can preserve the chance to investigate them while that capability remains unestablished (§4.0).
 
 #### C.19:5.2 - Episteme grounding
 
-A source collection may retain one tradition for the range of its evidence and another because it makes a different family of questions accessible. Decide whether those contributions warrant their continuing cost under the current pool policy. To call a tradition nondominated, also establish under the declared comparator that no eligible rival dominates it. A line kept for later exploration may already have a dominating rival.
+A collection can retain an account for the evidence it brings or the question it lets an investigator ask. In §5.4 the accounts agree when two advantages occur together. Compare their predictions when only one advantage remains. Would the retained accounts still reveal the disagreement? Compare the value of preserving that question with the cost of keeping the account. A rival may dominate it under the current comparator and retention can still be worthwhile. To claim nondominance, rule out domination by any eligible rival.
 
 #### C.19:5.3 - Collective and contextual grounding
 
-A regional or stakeholder-diverse pool may have to sunset one line while keeping others alive to preserve coverage, fairness quotas, or contextual fit. Use `C.19` to state and test that pool-treatment decision only while the question is still about the live set. Once the result must become one local choice, one enactment plan, or one declared selected set, apply the pattern that defines and tests that result.
+In §5.4 two selectors may choose independently. Compare the places needed to preserve both disagreements when each selector is free to fill a quota and when the two selectors can agree on the pair. To decide who may prescribe the pair, recover the governing policy and the authority of each participant (§4.1a).
 
 #### C.19:5.4 - How would the governing lens change the allocation?
 
@@ -370,7 +370,7 @@ livePool = frontier_F
 governingLens = frontier_sweeper_v3
 currentTreatment = keep_frontier
 changeTrigger = one retained line satisfies graduation_condition_v3 or the cost or prospective contribution no longer warrants retention
-whyNotLocalChoice = three family regions remain live
+whyNotLocalChoice = this policy keeps each region available for further exploration without itself selecting the next probe
 ```
 
 **A capability claim supports pool treatment.**
@@ -409,12 +409,12 @@ livePool = family_region_beta
 governingLens = curriculum_expansion_policy_v3
 currentTreatment = sunset_line
 changeTrigger = a feasible beta route or changed prospective contribution warrants its continuation cost
-whyNotLocalChoice = other regions still remain live under the same pool policy
+whyNotLocalChoice = this decision ends the live commitment to beta without itself selecting the next use of the setup
 ```
 
 **Obtaining an initially missing beta basis.** Start with the alpha and beta configuration artifacts, their code and input definitions, a beta trial log, a saved input capture and one shared test window. Read the beta output and the receiving analysis: the output has elapsed time and scores, while the receiving analysis joins scores to equipment events by event identifier. The failed trial reports unmatched rows.
 
-Following the producer code shows that its projection after sorting omits the identifier. This yields a question: can the identifier be preserved through that operation so the receiving analysis can use the scores? The capture still contains the identifiers, and the replay Method works on that saved capture. A small replay can examine the mapping before using the shared setup.
+Following the producer code shows that its projection after sorting omits the identifier. To use the scores the analyst needs to know which event each belongs to. Can the producer carry that link through the sort? The capture still contains the identifiers, and the replay Method works on that saved capture. Try carrying each identifier with its event through the sort and including it with the corresponding score in the output. Before using the shared setup, look in the capture for two events whose order the sort reverses. Replay the revised procedure on that material. Check each pairing against an independent trace or independently established, distinct scores for the two events. A successful join alone could miss transposed identifiers. If the capture offers no such check, say what further evidence you need.
 
 Ask the receiving team which comparison would consume the joined data and read the corresponding protocol. That use supplies the reason to investigate the mapping; the diagnostic value of beta's scores remains to be established by the comparison.
 

@@ -6,12 +6,12 @@ section_id: "E.17:6"
 section_title: "Rules and Invariants (normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17/E.17__007_rules-and-invariants-normative.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.17 — Multi‑View Publication Kit"
   - "E.17:6 — Rules and Invariants (normative)"
-line_start: 133093
-line_end: 133124
+line_start: 133516
+line_end: 133547
 dependencies:
   - "A.10"
   - "A.15.4"
@@ -55,7 +55,7 @@ keywords:
 4. `monotone promotion`: a richer face adds fields, pins, or typing without retracting or strengthening the source claim;
 5. `scope non-widening`: `U.PublicationScope` stays within the claim or work scope used by the selected description.
 
-For the optional formal profile, declare the source objects and arrows in scope, the target face category for each form `s`, and the equality used there. Give the rule that sends each object X to `FaceObj_s(X)` and each source arrow `f : X -> Y` to an arrow `Emit_s(f) : FaceObj_s(X) -> FaceObj_s(Y)`. Specify its action on the information retained by the face. If two source inputs have the same face representation but require different represented outputs, that information alone cannot determine the proposed action (C.29.1:4.4).
+For the optional formal profile, declare the source objects and arrows in scope, the target face category for each form `s`, and the equality used there. Give the rule that sends each object X to `FaceObj_s(X)` and each source arrow `f : X -> Y` to an arrow `Emit_s(f) : FaceObj_s(X) -> FaceObj_s(Y)`. Specify its action on the information retained by the face. For a function on represented inputs, put two source inputs in the same group exactly when they have the same representation on the face. If the required represented output is constant in each group, send each represented input to that common output. Distinct required outputs in one group defeat this construction (C.29.1:4.4). For a total function also specify the output for every other input the face admits. A function chosen this way may still fail to respect composition or another law governing the arrows. Check the following laws.
 
 1. **Functoriality and typing per face.**
    * For each object X in the claimed domain, `Emit_s(id_X) = id_{FaceObj_s(X)}`.

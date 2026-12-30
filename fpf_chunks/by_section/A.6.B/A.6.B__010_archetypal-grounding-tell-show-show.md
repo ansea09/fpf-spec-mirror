@@ -6,12 +6,12 @@ section_id: "A.6.B:8"
 section_title: "Archetypal Grounding (Tell–Show–Show)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.B/A.6.B__010_archetypal-grounding-tell-show-show.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.B — Boundary Norm Square (Laws / Admissibility / Deontics / Work‑Effects)"
   - "A.6.B:8 — Archetypal Grounding (Tell–Show–Show)"
-line_start: 17177
-line_end: 17573
+line_start: 17297
+line_end: 17693
 dependencies:
   - "A.10"
   - "A.2.3"
@@ -59,18 +59,19 @@ keywords:
   - "direct obtaining conditions"
   - "entry predicates"
   - "evaluated findings"
-  - "evaluation"
+  - "finding"
   - "individual institution"
   - "laws"
   - "not a duty.)"
   - "observable effects and evidence"
+  - "observed condition or support relation it reports"
   - "or (iii) assert evidence existence or measurement outcomes (those are E-*)"
   - "or (iii) assign responsibility or enforcement (that is D-*)"
   - "or MAY) as operators inside the law or definition itself"
-  - "or observation that settles it and any evidence used for reliance"
   - "responsibility"
   - "then establish the E result under its own predicate"
   - "they report adjudicable results rather than obligations"
+  - "what establishes it and any evidence used for reliance"
   - "”) used as operators inside L- or A- predicates (should be D- that references L-/A-)"
 ---
 
@@ -136,13 +137,13 @@ Use this procedure to express the claims selected through §§4.4–4.5.
 
 * **L** if the claim is **truth‑conditional** and adjudicable *in‑description* (inspection, proof or type validation, or model reasoning **over declared assumptions**): definitions, invariants, typing and well-formedness constraints.
   **Guardrails:** `L-*` MUST NOT (i) use RFC deontic keywords as operators, (ii) encode runtime entry predicates (those are `A-*`), or (iii) assert evidence existence or measurement outcomes (those are `E-*`).
-* **A** if it declares a **gate predicate**: when a named action or application is admitted under its governing rule (“admissible iff …”). State the condition as a predicate; a duty to satisfy or enforce it is a separate D claim.
+* **A** if it declares a **gate predicate**: when a named action or application is admitted under its governing rule (“admissible iff …” for a full rule as in §5.2). If entry is ruled out whenever the condition fails, write “admissible only if …”. If the condition secures entry in every covered case, write “admissible if …” (§5.2). State the condition as a predicate; a duty to satisfy or enforce it is a separate D claim.
   **Guardrails:** `A-*` SHOULD be written in predicate form and MUST NOT (i) use RFC deontic keywords as if it were an agent obligation, (ii) claim that evidence carriers exist (that is `E-*`), or (iii) assign responsibility or enforcement (that is `D-*`).
   *(Do not confuse this with `Signature.Applicability`: applicability scopes intended meaning and intended use; it is not a runtime entry gate.)*
 * **D** for a generic prescription, individual duty, recommendation-as-duty, prohibition, commitment or entitlement under the **Grant or norm** row in §4.5.
   **Guardrails:** The rule can be stated without inventing an individual relation. Establish the individual duty or permission on its own grounds (§5.3). A system-role kind or assignment can help determine eligibility.
 * **E** if it reports an actual occurrence, evaluated finding, observed condition or evidence support under §5.4. A claim stating the normative content or obtaining duty or entitlement itself follows D; an evaluation or occurrence concerning it has its separate E claim.
-  **Predicate-specific minimum:** name the `E-*` predicate and object, then the actual work, evaluation, or observation, scope/window, comparison frame, and other settling conditions that this predicate needs. Add an evidence or source-use relation when the receiving use needs that support; identify a carrier, schema, viewpoint or consumer only when that item matters to the use.
+  **Predicate-specific minimum:** name the `E-*` predicate and object, then any occurrence (including Work, evaluation or observation), scope/window, comparison frame, and other settling conditions that this predicate needs. Add an evidence or source-use relation when the receiving use needs that support; identify a carrier, schema, viewpoint or consumer only when that item matters to the use.
   **Guardrails:** `E-*` SHOULD NOT use RFC deontic keywords and MUST NOT hide a gate predicate (that is `A-*`). A reference to `D-*` follows §6.4: identify the evidence target or normative evaluation input, then establish the E result under its own predicate.
   *(If the source sentence is “Role SHALL measure, retain, or expose …”, first decide whether it is a generic prescription about a system-role kind or a claim about one actual bearer. Classify either as **D**, but assert an individual commitment only on the second route.)*
 
@@ -156,7 +157,7 @@ observation or result:
 * **E → A**: the actual observation or result and, when needed, the evidence or
   traces used to adjudicate the predicate.
 
-A requirement to produce or retain evidence stays in D. Preserve an expectation
+A prescription or duty to produce or retain evidence stays in D. A check may need that evidence even when nobody is obliged to produce it. Preserve an expectation
 or plan without inventing an actual E result.
 
 **Permission-word branch.** Use [§4.5](https://fpf.tools/A.6.B:4.5) for the `A6-AW-*` selection. In §8.4.5.4 the grant, its exercise and the gate decision all concern calibration. Ask which of them a later prohibition can change.
@@ -179,7 +180,7 @@ exception for L references to A/D/E. Same-quadrant references remain available.
   Bind an individual-duty **D** claim to its actual duty-bearing System or separately governed party and `U.Commitment`; cite an assignment only when the constitutive rule uses it as a ground.
 
   State responsibility and authority, when claimed, through their own admitted direct relations or missing governors. Prefer ID or canonical-location references rather than restating `L-*` or `A-*` content.
-* Bind each **E** claim first to its predicate/object and to the actual work, evaluation, observation, scope/window, comparison frame, and other conditions that settle that predicate. Add a carrier/schema, evidence or source-use relation, viewpoint, and consumer only when a receiving reliance decision depends on them; a claim about a carrier's own existence or condition names the carrier as its object.
+* Bind each **E** claim first to its predicate/object and to any occurrence (including Work, evaluation or observation), scope/window, comparison frame, and other conditions that settle that predicate. Add a carrier/schema, evidence or source-use relation, viewpoint, and consumer only when a receiving reliance decision depends on them; a claim about a carrier's own existence or condition names the carrier as its object.
 
 **Optional drift-control.** Add each L/A/D/E-classified claim verbatim to a Claim Register row (A.6.B:7) with its canonical location and references when this helps maintain faithful faces.
 
@@ -310,7 +311,7 @@ First recover which assertion *ensures* is meant to express. In this constructed
 The boundary relation involves shaft, bushing, datum axis, tolerance class, temperature window, assembly procedure class.
 *(Signature-level arity recovery / slots.)*
 
-**Return to the interpretation question.** The two definitions tell the assembly engineer what to look up. For the shaft and bushing in **L-FIT-02**, obtain the applicable drawing and measurement procedure. Which datum, instrument and tolerance zone apply under **L-FIT-01**? Establish the required temperature and assembly conditions. Measure as specified and compare the result with that zone. Whether the assembly works in use also depends on whether this test captures the needed behavior. [Test that assumption in the enclosing system](https://fpf.tools/SYSE.2:4.3).
+**Return to the interpretation question.** The two definitions tell the assembly engineer what to look up. For the shaft and bushing in **L-FIT-02**, obtain the applicable drawing and measurement procedure. Which datum, instrument and tolerance zone apply under **L-FIT-01**? Establish the required temperature and assembly conditions. This identifies what to measure. To assess conformity to this condition, obtain the measurements made as specified and compare the results with that zone. For a claim about performance in use, [check whether this test captures the behaviour needed in the enclosing system](https://fpf.tools/SYSE.2:4.3) (A.4 §4).
 
 **Changed question: determine what was established for lot L123.** The author obtains the evaluation rule and the dated measurement facts. The admissible process envelope and actual evaluation connect the geometric meaning to this lot. Their source recovery supplies the next three claims:
 
@@ -363,7 +364,7 @@ For this broader question the author connects the definition, admissibility, dut
 
 ###### A.6.B:8.4.5.2 - Atomize + Classify
 
-With only the draft, ask which approval is claimed and which subsequent action the reader needs to decide. Here the question is whether the project may start execution. Recover the sponsor-approval definition, entry predicate, four actual check-application results and evidence path from the named sources. These additional premises let the author connect the prerequisite meanings to a current entry decision.
+With only the draft, ask which approval is claimed and whether the reader needs the fact of approval, its grounds or a decision about a subsequent action. For that decision, establish which action is at issue and who would take it. Here the question is whether the project may start execution. Recover the sponsor-approval definition, entry predicate, four actual check-application results and evidence path from the named sources. These additional premises let the author connect the prerequisite meanings to a current entry decision.
 
 The separately obtaining coordinator duty is needed for the broader question of who is bound to maintain this arrangement; it is also supplied in the constructed case below.
 

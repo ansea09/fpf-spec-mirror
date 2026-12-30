@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "F.19"
-pattern_title: "Ontology-First Plain Technical Rewriting"
+pattern_title: "Rewrite Technical Prose So Readers Can Use It"
 section_id: "F.19:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__007_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
-  - "F.19 — Ontology-First Plain Technical Rewriting"
+  - "F.19 — Rewrite Technical Prose So Readers Can Use It"
   - "F.19:5 — Archetypal Grounding"
-line_start: 153581
-line_end: 153685
+line_start: 154052
+line_end: 154162
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -101,11 +101,13 @@ A furniture designer can write “Use drawing T, revision 4, for the seat joint.
 
 Suppose the May and June lots of model T are mixed. “Inspect each stool of model T” works for an order covering both lots. For a May-only order it sends June stools for inspection too. Try the instruction on one stool from each lot. Add “with MAY on the underside” if that mark identifies exactly the May lot. A serial number would add no useful distinction here. If we owe the owner of stool 17 a report about that stool, we have to identify it again. Compare the two scopes of an actual notice in [§11](https://fpf.tools/F.19:11).
 
+**What if the instruction just says “check the conditions”?** The shop is checking seat height. Suppose a customer has specified a minimum of 42 cm for one room and 45 cm for another. The order assigns each stool to one room and uses that room’s minimum for the height check. A seat measures 44 cm. Applying both minima would reject the seat on height even for the first room. Using the lower one for both rooms could send a seat to the second room that falls short of its minimum. “For the 44 cm seat, look up the destination in the order or use the stool’s tag if it gives the assignment from that order. If the stool is for the first room, it passes the height check. If it is for the second, it fails.” At 46 cm the seat clears either minimum. To report only whether it clears the height minimum, the inspector can stop. To label it for its room, the inspector still needs the destination.
+
 **How much of the lot mark is needed?** A third lot arrives in July. In this order each stool needs one inspection. The approved tests are A or B for May, B or C for June, and C or A for July. With no lot information the inspector has no test certain to qualify. Can they still read the mark for July? If it reliably separates July from the rest, “Use A for July and B otherwise” works. To leave the inspector free to choose either approved test for each stool, the order now needs a way to tell May from June too (§4.3.1).
 
 To see why a plural alone cannot settle the range, compare two uses of the same plural noun. In “giraffes have long necks” the plural can express a characteristic of the kind. In “three giraffes came to the waterhole” it refers to three individuals on one occasion. What would warrant a conclusion about the animal in front of us? A singular noun can also refer either to a kind or to one individual.
 
-**Was the work done? Did the product pass?** Suppose the specification requires the seat joint to withstand a stated load for an hour. A technician records having applied that load to stool 17 on Monday for the full hour. This can settle whether the technician performed the assigned loading. To report a pass we also need evidence of how the joint held up against the acceptance criterion. To use Monday’s account as an instruction, establish why that check applies next time and which choices have to be made again.
+**Was the work done? Did the product pass?** Suppose the specification requires the seat joint to withstand a stated load for an hour. A technician records having applied that load to stool 17 on Monday for the full hour. This can settle whether the technician performed the assigned loading. To report a pass we also need evidence of how the joint held up against the acceptance criterion. Even a pass under a steady load may tell us little about a joint that loosens when someone rocks on the stool. If the stool will see repeated loading, check what warrants carrying Monday’s finding over or design a trial for that use. To use Monday’s account as an instruction, establish why that check applies next time and which choices have to be made again.
 
 **Who can proceed?** When you read “we know enough to proceed”, ask who has to act on that knowledge. Could one colleague know the answer without the other getting it in time? “We agreed to start together” and “Neither of us can lift this load alone” give different reasons to wait. Changing the agreement can release the first constraint while leaving the second intact.
 
@@ -113,19 +115,21 @@ To see why a plural alone cannot settle the range, compare two uses of the same 
 
 #### F.19:5.3 - Which inference does each reader need?
 
+**Which “exact value”?** To reproduce a setting, look for the value in force at the time. If relying on a command, use the controller’s history or other evidence to check which command took effect and whether it set a value or changed the previous one. For “increase by ten”, apply the adjustment rule and its limits to the possible starting values. Several starting values may lead to the same setting. Distinguish them if the outcome still depends on that difference or the starting value itself is wanted. To report what the log says, locate the requested entry and use the log’s conventions to read it. To infer pressure from that reading, establish what the instrument measured, where and when, and allow for error. To infer pressure at another point, justify the transfer to that point and time.
+
 A colleague checking whether a flight has begun may need only “The aircraft is flying.” For someone learning to plan a test, show how the role of the aircraft as a transport system guides the choice. “What payload did the operator specify, and how far is the aircraft to carry it? Plan a test that shows it can carry that load over that distance. A short loaded flight and a long empty one could both succeed without establishing that capability.”
 
 **Which method?** Distinguish “Which submethods does the whole method admit?” from “Which actions made up the work actually performed?” To answer “Which method did the crew use?” look for evidence connecting what the crew did with a method.
 
 Consider two readers of a guide to checking the fuel supply before releasing an aircraft for service. A colleague looking up a familiar fuel pump test may need only the pump’s name. A learner has to work out what the test can establish. An engineer might explain it this way.
 
-> What does our release rule ask us to establish about the fuel supply? Where in the aircraft does that condition apply, and during which operation? In this design the fuel pump is a subsystem of the engine, which is a subsystem of the aircraft. The rule gives a permitted pressure range **at the engine inlet** at take-off flow. The bench test measured pressure at the pump outlet. That reading alone leaves the inlet pressure open. I first check whether the bench result applies at that flow in this installation. If it does, I trace the line from the outlet to the inlet. What range of pressure changes can I justify along it? With that range and the evidence about the outlet, I can bound the pressure at the inlet. Does at least one inlet pressure fit all the evidence? If none does, I check the premises. Otherwise, if all the possible inlet pressures lie inside the permitted range, this check passes. If all lie outside, it fails. If my bounds straddle the limit, can the installation actually give pressures on both sides? If so, what else would settle the question? I could measure pressure at the inlet under the required conditions.
+> I look up which property of the fuel supply the release rule covers and where and when it must hold. If the rule prescribes a test, I check separately that it was performed as specified. In this design the fuel pump is a subsystem of the engine, which is a subsystem of the aircraft. The rule gives a permitted pressure range **at the engine inlet** at take-off flow. The bench test measured pressure at the pump outlet. That reading alone leaves the inlet pressure open. I first check whether the bench result applies at that flow in this installation. If it does, I trace the line from the outlet to the inlet. I use measurements or a model that applies to this line at that flow to bound the pressure change from outlet to inlet. I add the signed change to the outlet pressure, keeping combinations possible for that installation at take-off flow. This bounds the inlet pressure. If no inlet pressure fits all the evidence, I check the premises. Otherwise, if all the possible inlet pressures lie inside the permitted range, the pressure meets that limit. If all lie outside, it does not. If my bounds straddle the limit, I check whether the installation could actually give both passing and failing pressures. If both are possible, a measurement at the inlet at take-off flow could settle the question if it covers the operation and is precise enough.
 
 With the same bench test but a shorter or less restrictive line, which part of the argument would the learner have to reconsider? Check whether the bench result still applies in the changed installation. If it does, work out how the line changes the pressure. The rule still applies at the engine inlet.
 
-For a lesson on assigning a type, the author can say “the engine as a subsystem of this aircraft”. The learner judging the fuel supply also needs the connection between the test and the condition at the inlet. Naming the part alone would leave that inference to the learner.
+For a lesson on assigning a type, the author can say “the engine as a subsystem of this aircraft”. The learner judging the fuel supply also needs the connection between the test and the permitted inlet pressure range at take-off flow. Naming the part alone would leave that inference to the learner.
 
-**What changed when we redrew it?** Consider an installation with two circuits. Compare “The pump forms part of both circuits”, “The diagram shows the pump in two places” and “The specification calls for a second pump”. Redraw the same installation. Then consider a change to the installation with yesterday’s drawing still on file. What would you have to inspect to settle each claim? Neither change alone tells you whether the specification was revised.
+**What changed when we redrew it?** Consider an installation with two circuits. Compare “The pump forms part of both circuits”, “The diagram shows the pump in two places” and “The specification calls for a second pump”. Redraw the same installation. Then consider a change to the installation with yesterday’s drawing still on file. Use the drawing’s legend and identifiers to check where that pump appears. Two pump symbols could refer to different pumps. To tell whether the circuits share one pump, follow both circuits in the installation and check the identity of the pump at each connection. Read the applicable specification to find how many pumps it requires. Neither change alone tells you whether the specification was revised.
 
 #### F.19:5.4 - How much precision should an editor restore?
 
@@ -136,4 +140,6 @@ For a lesson on assigning a type, the author can say “the engine as a subsyste
 **How much of a warning should stay?** For the evidence row above, suppose the instruction already reads “When new evidence arrives, check the first distinction and revise it if necessary.” A search for suspect verbs can miss both verbs in the added denial if neither is on the list. Read the paragraph once more. What difference does the denial make to the reader’s choice? With no reason to expect the mistake, I delete the denial and keep the instruction. If the instruction is missing, I need grounds for the intended response before writing it. For the seminar row, suppose the record confirms the date and the reader needs a rule for use today. Write “This guide covers the seminar held on 1 February 2026. For current practice, consult the current FPF edition.”
 
 In the same comparison, either editing method can keep “The diagram shows the dependency” where the reader can see the relation. Either should catch “Cook until ready” if it checks the proposed rewrite against the original instruction. How would the cook recover the five minutes and the event that starts the clock? These rows illustrate the choice in [§11](https://fpf.tools/F.19:11).
+
+**Which decision does the warning change?** “An entry can make the right pattern easier to find. It does not prove the pattern is sufficient.” A reader who has found the pattern still needs to decide whether to rely on it. In [E.10 §0.2c.29](https://fpf.tools/E.10:0.2c.29), follow the work to the first step that depends on the pattern. Can the reader get that far with the means available and obtain what the next step needs? For a decision to adopt the pattern as a requirement, check who can make it binding and on what grounds. Discovering the pattern leaves that decision open.
 

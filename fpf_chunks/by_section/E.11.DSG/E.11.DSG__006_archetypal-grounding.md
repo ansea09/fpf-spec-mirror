@@ -6,12 +6,12 @@ section_id: "E.11.DSG:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.DSG/E.11.DSG__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.11.DSG — Architectural Reference"
   - "E.11.DSG:5 — Archetypal Grounding"
-line_start: 129699
-line_end: 129745
+line_start: 130120
+line_end: 130166
 dependencies:
   - "C.2.1"
   - "C.2.P"
@@ -37,13 +37,13 @@ keywords:
 
 #### E.11.DSG:5.1 - Organization change and continuing operation
 
-Who can keep taking orders throughout a reorganization? If the sole authorized dispatcher has two simultaneous, incompatible duties, change their timing or arrange qualified cover. A roster settles coverage if it establishes who is qualified, authorised and free for each duty throughout. At each handover check the incoming dispatcher’s authority, access to outstanding orders and ability to take new ones. A project’s use of two DPFs creates no dependency between them.
+Who can keep taking orders throughout a reorganization? A Management Suite entry can start with `OCE.11` §§4.1–4.4. Fit change duties and continuing service into the same roster. At each overlap, compare the orders due with the capacity of those qualified, authorised and free then. If the sole authorised dispatcher would face incompatible duties, check whether the work can move or a qualified substitute can be authorised in time. For unpredictable orders, take that roster and the terms for accepting and assigning orders to `OPS.13` §4.3. At each decision, can the dispatcher choose one response, including any permitted wait, for situations still indistinguishable and meet all commitments through later arrivals within the promised range? Return the result to the overlap decision. Check authority, available capacity, access to outstanding orders and ability to take new ones at each handover. An uncovered duty defeats that roster. If the evidence leaves coverage uncertain, identify the gap. Both fields belong to this Suite (`Management.Reference:2`). Joint use alone establishes no dependency between editions.
 
 If the decision is safety-critical or legally constrained, add the exact source date, jurisdiction or applicability, authority boundary, warning, and reopen condition because those values change the answer and action. The simple and expanded answers use the same distinctions; they carry different justified detail.
 
 #### E.11.DSG:5.2 - External suppliers and a translated Reference
 
-A lesson planner wants learners to notice a change of narrator and repair an ambiguous attribution. Use the narrative account to locate the switch, the language account to identify a cue and the teaching account to find out whether learners notice the switch without a hint and can repair the attribution. Adding names throughout can clear up the reading even if they missed the switch. Identify the suppliers as constituents or external sources from the field architecture.
+A lesson planner wants learners to notice a change of narrator and repair an ambiguous attribution. For a capability-development entry, start with `HCD.6` §4.3. The planner needs an external basis for judging the reading (`HCD.Reference:14`). Use `NSTD.4` §4.1 to distinguish who speaks from who observes. Compare the possible speakers against the words on each side (`NSTD.9` §§4.2–4.4). If the passage also supports an unchanged narrator, keep both readings open. To test recognition of a definite switch, use material that lets learners distinguish the speakers without being told where the change occurs. Use `HCD.11` §§4.1–4.3 to judge what the learner did. Leave them the passage with its original cues. Observe their first reading and proposed attribution before pointing out a switch or asking who took over the narration. Look for evidence in their first account of how they placed the words on either side of the change. If it fits both readings, leave unaided recognition open. Check how they repair the attribution and what help they used. Adding names throughout can clear up the reading even if they missed the switch. The narrative judgement supplies the criterion here. Its use in the lesson does not make narrative studies a constituent of Human Capability Engineering.
 
 For one working combination, establish that these contributions together suffice. If the planner needs to omit resources, test the proposed omissions, using the criterion in §4.4 for a claim about every proper subset. Retain the alternatives still available.
 

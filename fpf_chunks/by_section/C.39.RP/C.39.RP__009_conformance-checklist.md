@@ -6,12 +6,12 @@ section_id: "C.39.RP:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RP/C.39.RP__009_conformance-checklist.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.RP — Organize a Repertoire for Method Development"
   - "C.39.RP:7 — Conformance Checklist"
-line_start: 101526
-line_end: 101537
+line_start: 101882
+line_end: 101893
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"
@@ -25,7 +25,7 @@ keywords:
 ### C.39.RP:7 - Conformance Checklist
 
 - [ ] The repertoire has one named comparison or proposal use and a relevance criterion.
-- [ ] Every Method cites an existing `A.3.1` identity result; every provisional subject remains a candidate account.
+- [ ] Every Method cites an existing `A.3.1` identity result; an account of a proposed way remains a candidate account while Method identification is open. Keep the proposed way and its description distinct.
 - [ ] MethodDescriptions attach only to already identified Methods and remain distinct from those Methods.
 - [ ] Every source contribution names a source or artifact edition, subject, contribution used, evidence/status, scope, and limit.
 - [ ] Established family relations, project-local groupings, variant claims, and lineage relations are recorded separately.

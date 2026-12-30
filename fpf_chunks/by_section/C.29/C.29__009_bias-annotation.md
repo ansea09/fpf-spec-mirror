@@ -6,12 +6,12 @@ section_id: "C.29:8"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29/C.29__009_bias-annotation.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.29 — Mathematical Lens Use"
   - "C.29:8 — Bias-Annotation"
-line_start: 79132
-line_end: 79144
+line_start: 79310
+line_end: 79322
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -65,7 +65,7 @@ keywords:
 
 | Bias risk | C.29 correction |
 |---|---|
-| **Mathematical prestige bias** | Require `CandidateMathObject`, `LensMappingMode`, `PreservedStructure`, `LostStructure`, `LensUseBoundaryValue`, and `StopCondition`. |
+| **Mathematical prestige bias** | Try to obtain the promised result without the impressive name. For the mathematical contribution give the construction, the particular operation it supports and the limits of that use. Report them through `CandidateMathObject`, `LensMappingMode`, `PreservedStructure`, `LostStructure`, `LensUseBoundaryValue`, and `StopCondition`. |
 | **Unsupported physical ontology transfer** | Physical source-domain ontology does not transfer without separate proof or evidence and subject pattern. |
 | **Defaulting to category theory** | Use category-theoretic material only when composition, interfaces, views, transformations, or transport structure matters to the stated use; otherwise choose the local lens family that exposes the working cue. |
 | **Presenting a candidate as established** | Keep the metric/noise-coupling use in :13.2 conditional on its model assumptions and correspondence. |

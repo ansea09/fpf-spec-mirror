@@ -6,12 +6,12 @@ section_id: "A.19.UNM:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.UNM/A.19.UNM__007_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.19.UNM — Normalize Coordinate Values under Declared Invariants"
   - "A.19.UNM:5 — Archetypal Grounding"
-line_start: 43253
-line_end: 43286
+line_start: 43304
+line_end: 43337
 dependencies:
 keywords:
   - "CV→NCV"
@@ -48,7 +48,7 @@ The query `x>0` is constant on each class and can be answered from the class. Th
 
 Now let a partial operation f be defined at 0 and 1 but not at 2, with `f(1)=0`. Because `1 ≡_UNM 2` while availability differs, f cannot descend to a representative-independent operation on these classes. Matching only the outputs that happen to exist would miss the failure. Preserve the distinguishing input or refine the class before applying f.
 
-**A use in developing methods.** Let `x` count the remaining compulsory replacements in a feasible combination (C.40:4.11.1). Suppose at most two remain and the generator knows which parts they are. A report that records only `n(x)` from the table above tells the developer whether any replacement remains. It cannot tell whether one part or two remain to be replaced. Two parts might have to change in a single step. Even an exact count of one leaves open which part the developer must obtain if the generator is withdrawn.
+**A use in developing methods.** Let `x` count the remaining compulsory replacements in a feasible combination (C.40:4.11.1). Suppose at most two remain and the generator knows which parts they are. A report that records only `n(x)` from the table above tells the developer whether any replacement remains. It cannot tell whether one part or two remain to be replaced. Two parts might have to change in a single step. Even an exact count of one can leave open which part to obtain after the generator is withdrawn. For the pairwise fit test in C.40, identify the requested substitution and obtain the two parent designs, if available. From the part to insert, follow each incompatibility with a retained part to the further replacement it forces (C.40 §4.11.1). The count alone supplies none of these connections. If either of two different replacements could be mandatory, check whether one available kit covers both cases. To identify the part the generator had selected, recover its proposal or evidence of its choice.
 
 **Reversible conversion and partial normalization.** For exact temperature values in the declared physical domain, Celsius-to-kelvin conversion `n(c)=c+273.15` has inverse `c=k-273.15` on its image. For example, 20 °C maps to 293.15 K and back to 20 °C. Measurement uncertainty remains governed by its measurement result; the exact coordinate law does not remove it. More generally, a strictly monotone encoding on a totally ordered domain has an inverse on its image, not automatically everywhere in the named target.
 

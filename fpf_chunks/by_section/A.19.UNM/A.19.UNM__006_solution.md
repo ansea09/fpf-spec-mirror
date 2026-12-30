@@ -6,12 +6,12 @@ section_id: "A.19.UNM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.UNM/A.19.UNM__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.19.UNM — Normalize Coordinate Values under Declared Invariants"
   - "A.19.UNM:4 — Solution"
-line_start: 43015
-line_end: 43252
+line_start: 43060
+line_end: 43303
 dependencies:
 keywords:
   - "CV→NCV"
@@ -27,9 +27,9 @@ keywords:
 
 ### A.19.UNM:4 - Solution
 
-UNM declares directed normalization operations. For an admitted input in the selected transformation's domain, return its NCV and the preserved/lost distinctions needed by the receiving use. An undefined input has no normalization result. Use the additional branches below only when the receiver needs an inverse, classes, a class-level operation or a representative.
+UNM declares directed normalization operations. For an admitted input in the selected transformation's domain, return its NCV. Identify the comparisons that the user can still make from that result and the differences that it hides. An undefined input has no normalization result. Use the additional branches below only when the receiver needs an inverse, classes, a class-level operation or a representative.
 
-Select the configured method and apply the declaration below:
+To choose among permitted transformations, express the comparison in the original quantities. For a ratio of lengths, read the units and express both in one unit before dividing by the nonzero reference length. If the units differ, use the stated conversion for each. From a common unit, scaling both numbers by the same positive factor leaves the ratio unchanged because the factor cancels. Merely putting each reading on a 0–1 scale can lose that result. Check the proposed method over the required range (§4.4). Select the configured method and apply the declaration below:
 - **Routing** lives in `CN_Spec.normalization` and `CN_Spec.comparability.mode`.
 - **Evidence and validity.** Apply the eligibility rule in §4.1. Use C.16 for measurement and calibration (§4.3).
 - **Method definitions** come from the selected normalization methods and their descriptions. G.2 can supply method families; extensions identify the methods and references used.
@@ -59,11 +59,17 @@ Select the configured method and apply the declaration below:
 
 **`≡_UNM` (equality of normalization outputs).** For one fixed function `n:D→N`, define `x ≡_UNM y` iff `n(x)=n(y)`. Equality in N gives reflexivity, symmetry and transitivity on D. Thus the fibers form the set quotient `D/≡_UNM`. Inputs outside D have neither an n-value nor membership in this partition. This relation is distinct from the directed transformation graph.
 
-**Operational quotient.** To inherit a total operation on classes, equivalent argument tuples must produce equivalent outputs. For a partial operation, its availability must also agree across equivalent tuples. Use the relevant equivalence on each input and output sort. These conditions establish congruence for the named operations. For a receiving query q, an exact answer on classes is well-defined when `x ≡_UNM y` implies `q(x)=q(y)` for every admitted pair. A query can fail this test even when an operation is well-defined on the classes. If the query itself is among the operations to be inherited, include it in the compatibility test.
+**Operational quotient.** To inherit a total operation on classes, equivalent argument tuples must produce equivalent outputs. For a partial operation, its availability must also agree across equivalent tuples. Use the relevant equivalence on each input and output sort. These conditions establish congruence for the named operations. If only one of two equivalent inputs admits the operation, no test on their common class can recover its availability (§5). For a receiving query q, an exact answer on classes is well-defined when `x ≡_UNM y` implies `q(x)=q(y)` for every admitted pair. A query can fail this test even when an operation is well-defined on the classes. If the query itself is among the operations to be inherited, include it in the compatibility test.
 
 **Reversible chart change.** A declared inverse recovers the input on the transformation's stated image. A strictly monotone encoding on a totally ordered domain is injective and invertible on that image, even if the declared target contains other values. A merely monotone LUT may merge inputs. Repeated normalization or idempotence requires its own composable domain and law; it does not follow from the fibers.
 
-**NormalizationInvariant.** A named invariant (e.g., unit alignment, polarity, reference plane) declared in `CN_Spec.normalization.invariants` and/or the selected `NormalizationMethodDescription`. Preserving the declared `NormalizationInvariant[*]` is the core admissibility claim for a normalization method instance.
+**NormalizationInvariant.** Start with the fact someone is trying to establish or the action they need to take. If they already use the values in a calculation or judgement, follow it through to the answer. For a new use, try carrying out the work with different combinations of values that could occur. Where would giving the same answer mislead the user or prevent them from acting? Trace the difference to the values involved. Propose a way to tell the cases apart and check it against the work (A.3.1 §4.1). State which proposal you are testing while the choice remains open.
+
+An invariant here specifies which property of the values or relation among them must be the same before and after conversion and over what range. Try using just the converted values. Could inputs that now look the same call for different answers? If the answer is recoverable, check that the proposed calculation or comparison in the new units or notation actually gives it throughout the stated range (§4.4). Record what has to agree, the range and the check in `CN_Spec.normalization.invariants` or the selected `NormalizationMethodDescription`, or both.
+
+For example, a dispatcher needs to detect every wait longer than its limit. The two answers must agree on whether the wait exceeded the limit, for every permitted wait and limit. A wait of 90 seconds exceeds a limit of 60 seconds. The same wait, 1½ minutes, exceeds the same limit, 1 minute. Exact division of both values by 60 keeps their order because 60 is positive. Rounding both to the nearest minute can hide an overrun. At a limit of 60 seconds, a wait of 61 seconds and one of 60 both appear as one minute. The dispatcher could compare the original times and display the verdict alongside the rounded values (§4.4). That verdict alone would still leave the size of the overrun open.
+
+If the conversion also calls for common units, the same reference plane or the same direction on the scale, check each of those separately. Establish that the configured method meets each declared `NormalizationInvariant[*]` as a condition of admission (§4.1).
 
 **NormalizationFixSpec.** A declared policy selecting a representative of an already established `≡_UNM` class when the receiving use needs one. It does not recover which member was the input or restore a lost query answer. Bound via `CN_Spec.normalization.fix`; omit it when no class representative is needed.
 
@@ -177,13 +183,13 @@ For each operation, the **ApplicationIdentityRule** identifies one invocation at
 
 The **ApplicationExtentRule** takes that invocation's interval: first use of its arguments through its return or termination. For the guard it is the eligibility evaluation; for compose it is the composite construction; for quotient it is the class construction; for apply it is the value calculation. An unfinished invocation has an open extent and no unreturned result binding. The data's qualification window and the method's validity window do not date these invocations. A trace may designate an invocation; a copied record, matching value or valid method identifier does not establish it. Ordinary function and projection guidance remains usable without an assertion of dated U.Work.
 
-For example, with fixed method `n(x)=x/10`, domain [0,100] and the same CN-Spec, two separate calculations of `n(20)` both return 2. The first operand-to-return episode and the second are two `apply` occurrences; each binds 20 and its own return of 2. A third record containing 2, with no corresponding calculation, supplies no third result binding. Two constructions of `g∘n`, or of the same quotient, are likewise distinct when performed in separate construction episodes; their equal constructed mathematical values do not merge those episodes. Conversely, a second description of the first episode adds no application.
+
 
 **LawSet (UNM laws; identifiers are stable)**
 - **UNM‑L0 (Values, not characteristics).** UNM produces `NCV` as a **value** under declared invariants; it does not redefine the underlying characteristic meaning (A.17 and A.18 govern the Characteristic and Scale, C.16 any measurement).
 - **UNM‑L1 (Declared method classes).** A normalization method instance is admissible only if its method is declared in the allowed method class set: `{ratio:scale, interval:affine, ordinal:monotone, nominal:categorical, tabular:LUT(+uncertainty)}`.
 - **UNM‑L1a (Method semantics are governed by the method).** `NormalizationMethod` defines invariants, closure (composition / inverses where defined), and validity rules. UNM consumes these declarations; it does not invent extra admissibility.
-- **UNM-L2 (Directed result before narrower claims).** Return the defined transformed value with its domain and preserved/lost distinctions. Functional equality of outputs forms equivalence classes on that domain. A receiving operation descends only after compatibility and, for a partial operation, representative-independent availability hold. A query descends only when constant on the classes; otherwise retain/refine the input or return the missing distinction.
+- **UNM-L2 (Directed result before narrower claims).** Give the result, the input domain and the distinctions that the result reveals or hides. For a function, group inputs that give equal outputs. These groups are the equivalence classes on that domain. An operation on inputs gives an operation on classes only if choosing different representatives cannot change the output class or, for a partial operation, whether it can run. To answer a query from the class alone, check that every member gives the same answer. Otherwise keep or refine the input or identify the missing distinction.
 - **UNM-L2a (Declared-basis locality).** Every transformed value, function-kernel equivalence and stronger operation/query claim retains the selected method, domain, characteristic space, its separately referenced description episteme, CN-Spec edition, bearer and comparison basis. Keep the scope and data window and the method's declared validity window. Reusing an unchanged equivalence for a new query does not make that query recoverable; assess its own constancy/compatibility and the receiving-use conditions.
 - **UNM‑L3 (Fail‑closed).** Missing operands or invalid windows require `abstain`. Only failure of the evidence check with all other conditions met permits a policy-authorised `degrade` (A.19.UNM:4.1). Name any freshness or acquisition need.
   *Didactic reading:* `abstain` ⇒ no admitted NCV from this proposed application, so a comparison depending on that output cannot proceed on this basis; `degrade` ⇒ NCV may be produced but must be treated as policy‑gated and auditable (never “quietly good enough”).
@@ -251,7 +257,7 @@ C.16 governs the measurement and calibration, when used. Check the method's doma
 
 #### A.19.UNM:4.4 - Select the result needed by the receiver
 
-For a value comparison, first use the transformed values and their declared preservation/loss basis. Ask whether that basis retains every distinction the comparison requires. If it does not, keep the original values, refine the normalization or return the missing distinction. To refine a function that merges inputs, fix one output and compare the answers required for inputs that yield it. Where the answers differ, apply the permitted alternatives to those inputs and keep as candidates the ones that distinguish them. Check input availability, the declared invariants and the required distinctions across the intended domain (§§4.0–4.2).
+For a value comparison, first use the transformed values and their declared preservation/loss basis. Ask whether that basis retains every distinction the comparison requires. If it does not, keep the original values, refine the normalization or return the missing distinction. To refine a function that merges inputs, fix one output and compare the answers required for inputs that yield it. For a table, group rows by output. For a formula, set the result equal to that output and solve for the inputs over the admitted range. Try keeping alongside each output the distinction the question still requires, for example whether the input strictly exceeds a cutoff. Check whether such a change is admissible or needs a new declaration. Where the answers differ, apply the permitted alternatives to those inputs and keep as candidates the ones that distinguish them. Check input availability, the declared invariants and the required distinctions across the intended domain (§§4.0–4.2).
 
 Form classes only when their set-level result is useful. For an operation on classes, check output compatibility and partial-operation availability. For a query, check class constancy. Name a `NormalizationFix` only when an already justified class use needs a representative. A representative-selection policy and additional evidence cannot repair a false compatibility theorem.
 
@@ -259,7 +265,7 @@ Form classes only when their set-level result is useful. For an operation on cla
 
 When UNM is used inside transformation-flow structures/graphs (e.g., `E.18`):
 - Perform or reuse normalization before the comparison or decision that depends on its result. An earlier selection on an independent criterion can determine which values need normalization. Follow an expressly commissioned protocol in its required order.
-- For a missing measurement operand or invalid window, `abstain` and name the gap. For an evidence shortfall, degrade only if all other conditions hold and the policy permits it (§4.1). Reuse an adequate current basis. Decide separately whether obtaining evidence warrants its cost. Any acquisition uses its own method.
+- For a missing measurement operand or invalid window, `abstain` and name the gap. For an evidence shortfall, degrade only if all other conditions hold and the policy permits it (§4.1). Reuse an adequate current basis. Obtain any required evidence or report what prevents you. For extra evidence, weigh what it could establish against the cost of obtaining it. Any acquisition uses its own method.
 - A receiving step cites the normalized values, method and CN-Spec editions, bearer, comparison basis, evidence, intended use and scope/window. Establish any relation and its receiving-use conditions under UNM-L5; an assurance penalty follows the applicable B.3 domain model.
 - Downstream consumers cite editioned method, basis and evidence anchors as refs and do not re-author them.
 

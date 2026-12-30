@@ -6,12 +6,12 @@ section_id: "A.19.ULSAM:10"
 section_title: "Rationale (didactic, informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.ULSAM/A.19.ULSAM__012_rationale-didactic-informative.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.19.ULSAM — Unified Lawful Scale Aggregation Mechanism"
   - "A.19.ULSAM:10 — Rationale (didactic, informative)"
-line_start: 44191
-line_end: 44199
+line_start: 44244
+line_end: 44252
 dependencies:
   - "A.19.CPM"
   - "A.19.SelectorMechanism"
@@ -31,7 +31,7 @@ keywords:
 
 ### A.19.ULSAM:10 - Rationale (didactic, informative)
 
-Aggregation is a **semantic commitment**: it changes a set/vector of measures into a single measure, and therefore changes what later comparison/selection can legitimately claim. In CHR, that commitment must be explicit, admissibility-gated, and auditable.
+Aggregation is a **semantic commitment**: it changes a set/vector of measures into a single measure, and can change what a later comparison or selection can establish. The maximum suffices to check a common upper limit but can hide which contributor exceeded it. In CHR, that commitment must be explicit, admissibility-gated, and auditable.
 
 Keeping ULSAM as its own mechanism preserves:
 - the boundary between **method choice** (SoTA packs) and **operation declaration**,

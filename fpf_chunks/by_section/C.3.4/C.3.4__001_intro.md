@@ -6,12 +6,12 @@ section_id: "C.3.4:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.4/C.3.4__001_intro.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.3.4 — KindUseAdaptationDeclaration — Tailor the Use of an Existing Kind"
   - "C.3.4:intro — Intro"
-line_start: 62993
-line_end: 63001
+line_start: 63149
+line_end: 63157
 dependencies:
   - "A.2.6"
   - "C.2.1"
@@ -25,7 +25,7 @@ keywords:
 
 ## C.3.4 - KindUseAdaptationDeclaration — Tailor the Use of an Existing Kind
 
-> **Summary.** A team can change how it uses a kind while keeping the kind. Identify the added condition or binding. If the team later drops a requirement, which earlier refusals can it reconsider (§5)?
+> **Summary.** A team can change how it uses a kind while keeping the kind. Identify the added condition or binding. Would an earlier refusal still stand if the local rule no longer called for one of the additional properties (§5)?
 
 **Normativity:** Normative in **Part C**. Identifier **C.3.4**.
 

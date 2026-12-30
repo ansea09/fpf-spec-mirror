@@ -6,12 +6,12 @@ section_id: "E.23.CDI:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23.CDI/E.23.CDI__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.23.CDI — Developing Capability for a Named Work Family"
   - "E.23.CDI:5 — Archetypal Grounding"
-line_start: 141596
-line_end: 141641
+line_start: 142022
+line_end: 142069
 dependencies:
   - "A.15.1"
   - "A.2.2"
@@ -58,7 +58,7 @@ A time guarantee for later parts can have a different basis. Suppose the entire 
 
 If the controller needs this specified rule and installation is permitted, compare the existing controller with direct implementation. Check the required phase and cycle transitions, response time, protected functions and cost. Where the current controller fails and an affordable implementation meets the requirements, it can supply the capability without a learning experiment. The result concerns the configured controller.
 
-Now change the requirement: the System must learn changing rule families from examples. Installing the one known rule no longer supplies that capability. A fixed sequence of examples that distinguish the relevant rules is a candidate when the distinction set is known. Adaptive selection becomes a candidate when successive observations can change which examples are useful.
+Now suppose the System must learn families of rules from examples as those families change. Installing the one known rule no longer supplies that capability. A fixed sequence of examples that distinguish the relevant rules is a candidate when the distinction set is known. Adaptive selection becomes a candidate when successive observations can change which examples are useful.
 
 For adaptive selection, the choice Method must define the observations and how they change later choices. Select it only when the additional effort is justified against the fixed sequence under the same resource boundary.
 
@@ -69,4 +69,6 @@ Suppose a trial learner's training signal improves while it still produces the a
 For example, with attacks at 0, 2 and 3 the two rules give left–left–right and left–right–left in each cycle. Observing the sequence distinguishes them. Counting left-hand attacks over two cycles gives four for both. If the count is all we can observe, keep the three attacks but choose how many land on even pulses. One attack on an even pulse gives two left-hand attacks in two cycles under pulse-wise alternation. Continuous attack-wise alternation gives three and restarting gives four. Attacks at 0, 1 and 3 meet that requirement.
 
 The count distinguishes the predictions of these three rules under the stated conditions. The controller could compute the hand from the pulse number at each attack. It could also replay a stored answer for that exercise. If we want to learn whether the test designer can choose the pulse positions, we need to leave that choice open.
+
+**Which source of variation?** To compare two judges of a generated answer, give both the same answer and evidence. To study variation in the generator, run it afresh on the same question. Regenerating for the second judge could change both the answer and the judge.
 

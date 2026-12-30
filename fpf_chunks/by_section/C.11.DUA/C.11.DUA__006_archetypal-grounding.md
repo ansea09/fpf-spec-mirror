@@ -6,12 +6,12 @@ section_id: "C.11.DUA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DUA/C.11.DUA__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.11.DUA — Make Advice and Evidence Demands Worth Their Burden"
   - "C.11.DUA:5 — Archetypal Grounding"
-line_start: 65167
-line_end: 65260
+line_start: 65327
+line_end: 65420
 dependencies:
   - "A.10"
   - "B.5.2"
@@ -96,7 +96,7 @@ If the tools are compatible, the instructor saves an hour of preparation per ses
 
 **Advice.** “Run the half-hour rehearsal. If the revision works in this room, use it for the four sessions. Otherwise keep the current exercise. With our estimates the rehearsal saves an expected ninety minutes of instructor time, including the time spent testing. Leave the effect on learning open.”
 
-The advice gives the team a decision it can now make about the rehearsal. Compatibility with the stated room and tools becomes known only after the rehearsal is performed. If domain review identifies an unacceptable participant risk or a binding evidence prerequisite, meet the governing condition before using the materials.
+The advice gives the team a decision it can now make about the rehearsal. In the proposed plan, the rehearsal settles compatibility with the room and tools. If existing evidence already settles it for the same setup, use that finding and reconsider the rehearsal under §4.2. If domain review finds an unacceptable risk to participants, withhold the materials from use until the risk is addressed and judged acceptable. Meet any binding evidence prerequisite before use, even if the rehearsal succeeds.
 
 **When the cost changes the advice.** Suppose the same rehearsal takes three hours and still fits the available window. The expected saving before rehearsal remains two hours. “Keep the current exercise for these four sessions. The rehearsal would cost an expected hour more than it saves. The current materials cover the content and comply with the rules protecting participants.” The advice changes because of the instructor’s time. The case for a longer study depends on what its findings could contribute to a later choice or to knowledge about learning.
 

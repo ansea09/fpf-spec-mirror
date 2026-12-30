@@ -6,12 +6,12 @@ section_id: "F.17:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.17/F.17__001_intro.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.17 — Make a Settled Naming Decision Recoverable for Reuse (Unified Term Sheet)"
   - "F.17:intro — Intro"
-line_start: 151015
-line_end: 151032
+line_start: 151442
+line_end: 151459
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -55,7 +55,7 @@ keywords:
 
 **Use this when.** An independently governed value has a settled durable name and public, Core-facing, durable, or cross-local reuse needs a reader-facing term row.
 
-**First useful move.** Ask what a later reader will need to cite. If the reader needs a settled name, identify the governed value, its kind, the pattern that defines or constrains it, the intended citation use, the Tech designation and any Plain designation needed there. Try the citation with the reader’s access (§6). Apply F.14 to decide whether the reader needs a row. An existing designation, alias or local expression can settle the request. For a Core citation see the term entries listed in §12.
+**First useful move.** Find what the later reader needs to cite. Try the name in the passage they will interpret, write or act on. Substitute the meaning given by the cited source. Can the reader still identify the intended subject and recover any rule or naming decision the citation must supply? If the reader needs a settled name, identify the governed value, its kind, the pattern that defines or constrains it, the intended citation use, the Tech designation and any Plain designation needed there. Try the citation with the reader’s access (§6). Apply F.14 to decide whether the reader needs a row. An existing designation, alias or local expression can settle the request. For a Core citation see the term entries listed in §12.
 
 **Primary working object.** One C.2.1 `UnifiedTermRow` episteme whose exact EntityOfConcern is the independently governed value. Its claim graph cites the separate F.18 naming-settlement episteme and selected designation expressions. Section 5.1 explains the identities and relations needed to recover this decision and distinguish the row from its publication.
 

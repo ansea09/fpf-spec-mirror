@@ -6,12 +6,12 @@ section_id: "A.21:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.21/A.21__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.21 — Gate Decisions from Independent Check Results"
   - "A.21:4 — Solution"
-line_start: 45255
-line_end: 45412
+line_start: 45306
+line_end: 45463
 dependencies:
   - "A.10"
   - "A.15.5"
@@ -97,7 +97,7 @@ When a publication or selected structure needs a short `GateCheckRef`, that valu
 
 #### A.21:4.3 - Profile application
 
-A `GateProfile` describes a policy. It does not show that the policy applies. Every gate decision points to the current application of one profile rule. That application identifies:
+A `GateProfile` describes a policy. It does not show that the policy applies. Match the proposed action, actor, subject and time against the conditions in the governing instructions. Keep concurrent obligations. Resolve conflicts by the stated authority and precedence. If the profile is still unclear, identify who can settle the question under the governing instructions. Obtain their ruling before relying on the profile. Every gate decision points to the current application of one profile rule. That application identifies:
 
 - the profile rule and edition;
 - the gate, decision subject, and bounded action to which it applies;
@@ -117,7 +117,7 @@ Recover each required check from the profile, including every separately require
 - `notRun` never becomes `abstain` or `pass`.
 - `unknown` and `error` remain visible before their explicit profile mapping.
 - a failed A.20 result can prevent passage but cannot make freshness, channel, role-fit, regulatory, crossing, or another independent check inapplicable.
-- after a blocking result, defer a required check only if the evaluation rules permit it. Keep the check in the required set as `notRun` until performed. Can it still be completed and reported in time (§4.6)?
+- after a blocking result, defer a required check only if the evaluation rules permit it. Keep the check in the required set as `notRun` until performed. Before deferring, identify any deadline for reporting and the times when the recipient could still use the finding. Check whether receipt exactly at each limit suffices. Work back through delivery and testing. Check when a qualified performer, equipment and evidence can be available together, allowing for their other commitments. If the work will no longer fit, arrange another way to meet the obligation or report the shortfall before deferring (§4.6).
 
 If a profile deliberately accepts known uncertainty, its mapping rule names the checked subject, tolerated uncertainty, permitted bounded action, consequence, and expiry or recheck condition. A generic neutral fold is insufficient.
 
@@ -129,7 +129,7 @@ If a profile deliberately accepts known uncertainty, its mapping rule names the 
 
 The join is associative, commutative, and idempotent. `abstain` is neutral and `block` absorbs other values, but those algebraic properties do not change the source results.
 
-**What may the operator do?** Apply the profile to the action it governs. Check authority for that actor, action and time and any other entry conditions. A standing rule can authorize a start on this pass alone. One value can leave different restrictions open. Proceed only with an action allowed in all remaining cases, or obtain the deciding facts first. Retain established restrictions until an authorized rule changes them. For example, two checks can both give `degrade`, one requiring reduced speed and the other supervision. Require both. If restrictions conflict, no action is permitted unless an applicable rule resolves the conflict.
+**What may the operator do?** Apply the profile to the action it governs. Check authority for that actor, action and time and any other entry conditions. A standing rule can authorize a start on this pass alone. One value can leave different restrictions open. Proceed only with an action allowed in all remaining cases, or obtain the deciding facts first. Retain established restrictions until an authorized rule changes them. Apply all concurrent restrictions even when the grades coincide (§5.2). If restrictions conflict, no action is permitted unless an applicable rule resolves the conflict.
 
 | Decision | Meaning for the bounded action |
 | --- | --- |
@@ -152,9 +152,9 @@ When an input in §4.1 changes, establish the consequence under the effective pr
 * **Which value?** Take the worst surviving grade. With bounds, find the worst value already assured by the lower bounds. Only checks that could exceed it can raise it ([C.29.1 §4.4.2](https://fpf.tools/C.29.1:4.4.2)).
 * **Which action?** When all restrictions must be met, take a form of the proposed action and mark every check that would rule it out. That form clears these restrictions exactly when the revision removes every mark. Try each acceptable form. If one will do and the choice comes after the revision is known, a feasible form whose marks are a subset of another’s will clear these restrictions whenever the other does. If the recipient must keep the choice, keep the answers for each promised form ([C.40 §4.12.2](https://fpf.tools/C.40:4.12.2)). Both shortcuts assume unchanged findings, mappings and effects for the surviving checks. Recompute what depends on any other change.
 
-**Which reports should I obtain now?** To predict the answer with all findings in hand, take two possible accounts that give different answers under a proposed revision. Could they still look alike given everything else the recipient will know? If so, which reports could you secure now that would differ between them? If none, this access cannot settle the question. With a finite list of fixed reports, choose one of these and set aside every pair it separates. Repeat across all requested revisions. Try another choice if the reports cannot be secured together. Cover every conflicting pair and the surviving accounts agree on the answer. Any uncovered pair defeats the guarantee. When only one acceptable action is needed, [look for a common action](https://fpf.tools/C.43:4.2) across all remaining accounts.
+**Which reports should I obtain now?** To predict the answer with all findings in hand, vary unknown findings together within the case constraints. Apply the proposed revision and compare the resulting grades or permissions. For every pair of possible accounts with different answers and the same other information at decision time, trace the difference to reports you could secure now. Include the possible delivery histories in the accounts, down to which reports would reach the decision maker in time. Count nonreceipt by a given time as an observation only if the decision maker can establish it then and still respond in time. Include every possible finding consistent with that silence. For a first calculation, suppose the possible accounts and reports form finite lists. In each account, what the recipient would observe for each report is fixed and does not depend on which others were requested. If two conflicting accounts still look alike with every report, these reports cannot guarantee the answer. Otherwise take an unresolved pair, choose a report that distinguishes it and set aside every pair that report separates. Repeat across all requested revisions. Check that the selected reports can be obtained together. Where those assumptions fail because one request changes the contents or timing of another, work out what the whole request could reveal in each case. Try other choices if needed. Cover every conflicting pair and the surviving accounts agree on the answer. Any uncovered pair defeats the guarantee. When only one acceptable action is needed, [look for a common action](https://fpf.tools/C.43:4.2) across all remaining accounts.
 
-**At decision time** apply §§4.3–4.5 with the findings actually available. A prediction cannot replace a required check. Where the report itself is required, even a correct inference about its content leaves it missing. If a check was deferred, find who can still run it. Who received the finding in time? Who used it, and did it stop the proposal? If the rule kept a proposal from being generated, [recover the earlier decision](https://fpf.tools/A.22.CGUS:4.5). Who can change the rule and generate the missing proposal? See [§5.2](https://fpf.tools/A.21:5.2) for the difference between predicting the grade and establishing what may proceed.
+**At decision time** apply §§4.3–4.5 with the findings actually available. A prediction cannot replace a required check. Where the report itself is required, even a correct inference about its content leaves it missing. If a check was deferred, find who can still run it. Check who got each finding and whether that person or system could still act in time. Look for who actually used it and what decision, if any, followed. To see whether it stopped the proposal, check the cited grounds and whether another condition already prevented the action. If the rule kept a proposal from being generated, [recover the earlier decision](https://fpf.tools/A.22.CGUS:4.5). Who can change the rule and generate the missing proposal? See [§5.2](https://fpf.tools/A.21:5.2) for the difference between predicting the grade and establishing what may proceed.
 
 #### A.21:4.7 - Optional LaunchGate use
 

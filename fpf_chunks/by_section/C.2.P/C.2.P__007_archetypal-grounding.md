@@ -6,12 +6,12 @@ section_id: "C.2.P:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.P/C.2.P__007_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2.P — Clarify Episteme, Publication, and Source Wording (Epistemic Precision Restoration)"
   - "C.2.P:5 — Archetypal Grounding"
-line_start: 59345
-line_end: 59384
+line_start: 59443
+line_end: 59486
 dependencies:
   - "A.10"
   - "A.15"
@@ -70,7 +70,7 @@ The wording alone leaves the kind of help open. Here the note appears beside a c
 
 **When a decision is available.** The service may display an authorized board’s `GateDecisionResult GD-17` for candidate R, or the service may itself have applied the gate rule under its mandate and displayed its own result. Cite the decision for its actual disposition, including refusal or conditional passage. A reliable display can supply the needed evidence. Under A.21, establish what passage of this gate authorizes for this candidate, actor and time. A standing rule can make it the final condition for launch. Use E.24.PUB for the occurrence and carrier of publication and E.17 for a reader-facing account when those questions arise.
 
-**When the outcome is open.** A status indicator with no established meaning for launch leaves approval unresolved. Establish its connection to the applicable decision or rule before relying on it to launch. If the question concerns only what appeared on the screen, an adequate observation of the screen can settle it.
+**When the outcome is open.** A status indicator with no established meaning for launch leaves approval unresolved. Ask what sets the indicator. Trace the update to the decision or the service’s application of the rule. Check that it covers this candidate and still applies at launch time. If an earlier approval could still be on screen, obtain the current decision before relying on the display. If the question concerns only what appeared on the screen, an adequate observation of the screen can settle it.
 
 #### C.2.P:5.1 - Boundary and Anti-Cases
 | Boundary case | C.2.P result | Why this protects use |
@@ -91,4 +91,8 @@ The wording alone leaves the kind of help open. Here the note appears beside a c
 - external source-expression clarification: seminar fragments, papers, reviews, standards, and tool outputs being clarified before possible FPF use.
 
 For a project reader deciding whether a screen authorizes launch, use the display-and-decision case above. For an author drawing on a paper, identify the claim taken from it and the use the paper’s evidence supports. The reader’s question determines which distinction to recover.
+
+#### C.2.P:5.3 - Which fact would settle the inspection decision?
+
+For example, suppose a planner schedules a pump inspection when the pressure rise is below 3 bar. A service verified that “4 bar” in an export matches the entry in the pump report. What does the column heading say? Take the pressures as exact for now. If 4 bar was the rise, this rule gives no reason to schedule. If it was the outlet pressure, recover the inlet reading for the same operating point, scale and pressure reference. A 2 bar inlet gives a rise of 2 bar, so the rule calls for inspection. Even if you lose the inlet figure, knowing whether it exceeded 1 bar suffices since `4 − p < 3` exactly when `p > 1` for pressures in bar. To explain a scheduled inspection, establish which result the planner used. For uncertain readings, check which errors affect the rise (C.16.IR §4.3). A new reading under different conditions may answer a new scheduling question.
 

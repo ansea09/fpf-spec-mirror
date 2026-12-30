@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.11.PFP.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.11.PFP — Framework Publication Form Profile for Markdown"
-line_start: 129020
-line_end: 129472
+line_start: 129441
+line_end: 129893
 dependencies:
   - "A.3.2"
   - "C.29"
@@ -146,7 +146,7 @@ When the Readme offers selectable examples, start its body with `## Practical en
 
 The Readme explains what its selected examples help the reader do. In the opening, invite the reader to start from the work and question they bring. Apply E.11:4.1 when showing how to use an entry, including one that sounds familiar but answers only part of the question. Keep the index, direct patterns or another finding aid available. Use F.19:4.4 when the reader also needs help interpreting the scope of the catalogue.
 
-Tell readers that they can ask an assisting agent for an explanation or comments in ordinary language. For example, a reader commissioning a method could ask, “I need to decide who will design this way of working. Explain how the method helps me make that decision and which choices the worked case has already made.” Adapt the wording to the reader’s own question and work under F.19.
+Tell readers that they can ask an assisting agent for an explanation or comments in ordinary language. For example, a reader commissioning a method could ask, “I need to decide who will design this way of working. Explain how the method helps me make that decision and how to make any choices the worked case has already made for me.” Adapt the wording to the reader’s own question and work under F.19.
 
 Choose the form by what the reader needs to recover (E.11:4.1). Use either or both as warranted.
 
@@ -255,7 +255,7 @@ E.8:4.2.1.3 governs the choice and continuation of examples: a connected account
 
 At a narrower scope, state what changes in the situation, contribution, combination, evidence, result, or boundary. When an answer is missing, say which question remains open, which promised use it limits, and what remains usable.
 
-A profile can shorten the account of a Method, describe one of its constituents, or leave open some of the choices about how to carry it out. For the third move, which new answer does the less constrained model allow for the practitioner's question? Allowing a second report format, for instance, changes the answer about formats. It may leave intact both the required check and the answer about when it has passed. Keep the relationships and distinctions the promised use requires.
+A profile can shorten the account of a Method, describe one of its constituents, or leave open some of the choices about how to carry it out. For the third move, take a restriction you dropped and try to violate it while satisfying the remaining conditions. Derive the answer to the same question. Check whether another way of following the fuller account could give the same answer. To show that the set of answers grew, find an answer the fuller account rules out however you obtain it (B.5.MR). Allowing a second report format, for instance, changes the answer about formats. It may leave intact both the required check and the answer about when it has passed. Keep the relationships and distinctions the promised use requires.
 
 Develop a missing instruction in the underlying account through E.8:4.2.1.1 before choosing how to present it. Then follow the promised use through the resulting publication, including any return to a supplying explanation. The reader must still obtain the input meanings, necessary operation, intermediate result and conditions needed to justify the answer or carry out the next step.
 
@@ -267,9 +267,9 @@ Restore missing content at its source or repair its presentation and return, the
 | --- | --- |
 | Problem frame | Who is doing what kind of work, under which conditions, and when would this language help? |
 | Problem | Which inquiry, intended transformation, opportunity, or recurring difficulty needs an answer? What remains unresolved with the available approach? |
-| Forces | Which competing requirements, resource limits, evidence conditions, or values shape the choice of Methods? |
+| Forces | Which competing aims or commitments, resource limits, evidence conditions or values shape the choice of Methods? |
 | Solution | Which Methods and pattern contributions answer the problem? How do their results connect, which choices change the route, and where can the reader enter directly? |
-| Archetypal Grounding | Which step in the explanation does the reader need help recognising or carrying out? Show how a practitioner applies it, including how to recognise a consequential branch or limit. Can the reader still find the reasoning in the method without the illustration? |
+| Archetypal Grounding | Which steps still work when the subject, means or conditions change within the promised range? Trace the grounds for each affected choice. Where readers need help, show how to recognise and carry out the step, including a consequential branch or limit. Use an inherited account where it suffices. Can readers still find the reasoning without the illustration? |
 | Bias-Annotation | Which assumptions, perspectives, exclusions, or access conditions affect whose work the language serves and where its claims travel? |
 | Conformance Checklist | Which substantive questions establish correct use at this scope? Which answers can be inherited, and which changed conditions need their own judgement? |
 | Common Anti-Patterns and How to Avoid Them | Which documented failures, text-invited misreadings, or consequential neighbouring cases need a practical correction? Apply the grounded-guard rule in E.8 and F.19. |
@@ -300,7 +300,7 @@ When two entries compare models of the same subject for the same inquiry, use B.
 
 A pattern can participate in several profiles, and a profile can draw on several contributions. Describe this structure through the relations that hold.
 
-For a mathematical view, select the elements and relation being modeled and use the applicable mathematics. Use `C.29` only when a separate question about choosing, transferring, or relying on that mathematical representation remains.
+For a mathematical view, start with the question about the language. For instance, which instructions can a reader reuse unchanged when switching profiles? For each profile identify who acts, under what circumstances and which actions the profile recommends, prescribes or permits. To compare two prescriptions, try following one in a situation covered by the other. Could an action or omission conform to one and violate the other? Check both directions. Count prescriptions as the same for this comparison only when their scope, force and permitted choices agree. Inclusion orders the resulting sets but cannot distinguish profiles with identical sets. To find reusable instructions, start with what both profiles prescribe. Check what each instruction assumes about the work, who will use it and what result it gives under the new conditions. The same instruction can also satisfy different prescriptions. State which objects and relation you model and use the applicable mathematics. Use `C.29` only when a separate question about choosing, transferring, or relying on that mathematical representation remains.
 
 A partial order is reflexive, antisymmetric and transitive. In a lattice each pair also has a least upper bound and a greatest lower bound. Multiple parentage or overlapping membership alone establishes neither. Keep that mathematical representation distinct from the Methods and their subject-side relations.
 
@@ -377,7 +377,7 @@ Answer these questions first from the explanation and its public sources. If a w
 
 **Condition of a whole combination.** Three proposed activities each need seven observer-hours that cannot be shared. Eighteen observer-hours are available. Any pair fits this hours constraint. All three need twenty-one hours, so obtaining at least three more is necessary for the whole. To commit to a subset, a coordinator also needs authority to allocate the time and qualified observers available when the activities take place. The whole account can state the shared constraint once.
 
-**Inquiry and direct use.** Three pump inspections without a vibration cue followed the usual order. In the fourth the person choosing the order received that cue before choosing and reversed the order. `A.3.1.MR` compares a fixed order with an unspecified exception against reversal on that cue. Both fit. For a comparison on those records, stop here. To test the cue rule, look for a comparable held-out inspection where the decision maker had the cue in time. The usual order there would contradict the rule. Another reversal still fits both accounts.
+**Inquiry and direct use.** Check the route from `FPF.Reference:16.1` to `A.3.1.MR` §§4.2–4.3. Can a reader asked only to compare candidate accounts with the available records stop with several accounts still possible? Can a reader who must distinguish them find when to seek further evidence and what it could rule out? Preserve both routes. The comparison in `A.3.1.MR` §§5.1 and 5.4 shows why the same records can suffice for the first use.
 
 **Shared profile.** A Russian-language profile supports both a guide and a slidement. It inherits `F.19` for recovering a sentence's claim, participants, and useful action, and adds Russian agreement checks. For example, English “the team are checking the result” can take plural agreement in British usage. Russian «группа проверяет результат» takes singular agreement when «группа» is the subject here. The named team performs the work in both versions. The translator can correct the verb without changing who acts. Read the repaired sentence under F.19; reuse that matching result when the unchanged sentence appears in both formats. The guide and slidement retain their own format and use conditions. The profile's public account explains this shared contribution and language-specific delta once, with returns from both uses.
 
@@ -415,7 +415,7 @@ Answer these questions first from the explanation and its public sources. If a w
 | CC-PFP.11 Product boundary preserved | Framework support units share the declared framework boundary; independently useful adjacent products retain the boundary selected through E.4:4.1, their own identity and form, and the access or separately established maintenance conditions that change use. |
 | CC-PFP.12 Combined carrier neutral | Every constituent product keeps its own form and identity; E.11.PFP applies only to framework constituents. |
 | CC-PFP.13 Claims remain separate | Form conformance is not reported as acceptance, adequacy, carrier identity, publication, availability, access, maintenance, or currentness. |
-| CC-PFP.14 Scope examples survive | The rule remains usable for FPF, DPF, and LPF editions and for a low-tool or non-clickable carrier without introducing a second edition identity. |
+| CC-PFP.14 Scope survives a change of form | The rule remains usable for FPF, DPF, and LPF editions and for a low-tool or non-clickable carrier without introducing a second edition identity. |
 | CC-PFP.15 Navigation remains usable | The ToC represents Readme and the architectural-reference unit in its established product-native grammar before the singular pattern index; headings and labels describe their purpose, and the integrated rendered-structure summary plus intended-reader inspection exposes grouping defects without a second full read. |
 | CC-PFP.16 Whole account usable | Every substantive E.8 question has a public answer, an exact inherited answer, or an explicit use-changing gap at each selected scope. The framework's Architectural Reference connects Methods and their results, retains their Architectural Rationale and shared source synthesis, and leaves direct pattern entry available. Its embedded or separate carrier does not change that function. Headings or locators alone do not establish this content. |
 | CC-PFP.17 Scales and relations truthful | Further useful scales remain possible; the actual specialization, profile, composition, reuse, and publication-grouping relations are distinguished. A claimed mathematical order or lattice satisfies its mathematical conditions. C.29 is used when a separate representation-choice, transfer, or reliance question requires it. |

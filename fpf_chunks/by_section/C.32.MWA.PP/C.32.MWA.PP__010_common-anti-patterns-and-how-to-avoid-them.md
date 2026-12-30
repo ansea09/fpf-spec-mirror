@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 91764
-line_end: 91789
+line_start: 91957
+line_end: 91982
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -37,7 +37,7 @@ keywords:
 | Misuse | Why it fails here | Repair |
 | --- | --- | --- |
 | Choose a CoE, office or federation and allocate the remaining boxes to it. | The form can hide missing Methods, incompatible results or unprovided work. | Recover the network's contributions and the operative difficulty; construct alternative relations before choosing the form. |
-| Treat every Method step as one organizational unit. | Method composition and division of work answer different questions. A performer can use several Methods, and one Method can need several performers. | Preserve the separate structures and explain the necessary correspondences. |
+| Treat every Method step as one organizational unit. | Method composition and division of work answer different questions. A performer can use several Methods, and one Method can need several performers. | Follow each operation to the people or systems that can perform it. Check which operations each can perform together under the proposed conditions. For an operation that needs several performers, show what each contributes and how their work fits together. |
 | Expect the reviewer to spot a case left out by the service. | Only selected cases reach the reviewer. Nothing in them or in the other available evidence indicates whether the service omitted a case. | Compare the referrals with an independent record of incoming work, or change who can see the work before selection ([C.32.MWA.TR §4.2](https://fpf.tools/C.32.MWA.TR:4.2)). |
 | Treat every performance difficulty as a skill gap. | Missing access, unsuitable inputs, authority or capacity can defeat competent performance. | Localize the missing contribution before commissioning learning. |
 | Make a shared carrier the universal subject expert. | Routing, maintaining access and scheduling do not supply every professional judgement. | Obtain the subject contribution and keep its boundary and failure return visible. |

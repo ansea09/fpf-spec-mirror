@@ -6,12 +6,12 @@ section_id: "A.12:5"
 section_title: "Archetypal Grounding (Worked Cases)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.12/A.12__007_archetypal-grounding-worked-cases.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.12 — Acting-Side Externalization and Reflexive Split: Identify Who Acts on What"
   - "A.12:5 — Archetypal Grounding (Worked Cases)"
-line_start: 32738
-line_end: 32825
+line_start: 32867
+line_end: 32954
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -43,7 +43,7 @@ keywords:
 
 Source wording: "the robot calibrates itself."
 
-At the scale of the machine, “itself” can be an adequate answer. To explain how the adjustment happened inside it, ask which state changed and what performed the adjustment. Follow the change to the affected part and the executed command to its performer. In this example CalibrationController-R17 acts on SensorSuite-R17; both are parts of Robot-R17. The precise account below takes their A.1 recognition and two independently obtaining A.14 `ComponentOf` relations as premises, then distinguishes performer admission, Work, attribution and change:
+At the scale of the machine, “itself” can be an adequate answer. Check what the speaker means by calibration. Suppose the robot compares sensor indications with a standard, allows for the uncertainty on both sides and establishes how to obtain measurement results from the indications. Suppose it also adjusts a sensor setting. Calibration can supply that relation without changing the setting (A.6.6 §11). To explain how the adjustment happened inside the robot, ask which state changed and what performed the adjustment. Follow the change to the affected part and the executed command to its performer. In this example CalibrationController-R17 acts on SensorSuite-R17; both are parts of Robot-R17. The precise account below takes their A.1 recognition and two independently obtaining A.14 `ComponentOf` relations as premises, then distinguishes performer admission, Work, attribution and change:
 
 ```text
 ReflexiveSplit@RobotInternals:
@@ -58,7 +58,7 @@ ActingSideExternalization@RobotCalibration:
   actingSystemRef: CalibrationController-R17, the same entity after it satisfies the complete A.1 U.System criterion
   actingSystemA13CoreRef: A.13 core for CalibrationController-R17 as precise performer in this action, including CalibrationAssignment-R17 as the same obtaining assignment
   actingSystemRoleAssignmentRef: CalibrationAssignment-R17, one obtaining work-facing U.SystemRoleAssignment held by CalibrationController-R17
-  transformationRef: SensorCalibrationTransformation-R17, independently admitted under A.3.4 as a bounded change of SensorSuite-R17
+  transformationRef: SensorCalibrationTransformation-R17, independently admitted under A.3.4 as the bounded change in the setting of SensorSuite-R17
   workOccurrenceRef: CalibrationWork-R17, independently admitted under A.15.1 from its performance history, enacted Method, temporal extent, and containing-System relation; the scheduled sensor-calibration command was issued under CalibrationAssignment-R17 and its execution identifies CalibrationWork-R17, supporting the F.6 attribution
 ```
 
@@ -88,7 +88,7 @@ ActingSideExternalization@DocumentBuild:
 
 ```
 
-A.10 governs source recovery and bounded reliance on the build log for the following carrier-history claims; A.7 keeps the carrier distinct from the episteme it presents.
+A.10 governs source recovery and bounded reliance on the build log for the following carrier-history claims; A.7 keeps the carrier distinct from the episteme it presents. Here continuity is given. To infer it from a silent log, first establish that every replacement the identity rule excludes would have been detected, recorded and reported for this file throughout the build (A.10 §4.6b). Check where each write went and whether the same file object still existed when the build closed.
 
 Before the boundary, `PublicationExpressionBearingRelation(PublicationFile-17, CrossReferenceExpression-26)` obtains. CrossReferenceExpression-26 is the independently identified ordered text containing the stale link addresses. During the boundary, the same open file object remains in place while its link-address state is rewritten; the build log records no replacement event. After the boundary, `PublicationExpressionBearingRelation(PublicationFile-17, CrossReferenceExpression-27)` obtains; the changed address strings identify another ordered-text expression.
 

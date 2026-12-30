@@ -6,12 +6,12 @@ section_id: "E.17.EFP:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.EFP/E.17.EFP__001_intro.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.17.EFP — ExplanationFaithfulnessProfile — explanation-use discipline over existing MVPK faces"
   - "E.17.EFP:intro — Intro"
-line_start: 133276
-line_end: 133350
+line_start: 133699
+line_end: 133773
 dependencies:
   - "A.10"
   - "A.15"
@@ -109,7 +109,7 @@ If the result will guide work or reliance, map each operative claim to its sourc
 
 **Published-expression and episteme identity over revision and regeneration.** Reidentify the source or target through ClaimGraph, exact EntityOfConcern and effective ReferenceScheme, then retest expression sufficiency for the declared use. A different selection of source content may remain another sufficient expression of the same edition. Equal words about another concern or under another effective scheme do not establish the same episteme. A changed target requires its direct source-to-target relation. Face, prompt, template, carrier or title alone settles none of these questions.
 
-When use beyond ordinary reader help depends on how the text was produced, identify the exact generation or production relation and the source references it used. Neither relation changes episteme identity by itself. EFP records only the bounded explanation use of the resulting published expression.
+When use beyond ordinary reader help depends on how the text was produced, trace the particular output back through generation and editing. Check which version of the source reached each step and where its contribution can be traced in the result. If both a fresh extraction and a reused draft could explain the wording, look for the inputs and changes recorded for that run. Identify the generation or production relation and the source references it used only as far as the evidence allows. Neither relation changes episteme identity by itself. EFP records only the bounded explanation use of the resulting published expression.
 
 **Pattern basis.** E.17 supplies face discipline; E.17.0 supplies viewpoint/view conformance only when `U.View` membership is material.
 **Builds on.** `E.17.0 MultiViewDescribing`; `E.17` MVPK; `A.7`; `E.10.D2`; `A.6.B`; `F.9`; `F.18`.

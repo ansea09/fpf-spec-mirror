@@ -6,12 +6,12 @@ section_id: "C.30:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30/C.30__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.30 — Architecture and Selected-Structure Adequacy"
   - "C.30:1 — Problem frame"
-line_start: 81519
-line_end: 81574
+line_start: 81699
+line_end: 81754
 dependencies:
   - "A.1"
   - "A.10"
@@ -76,11 +76,11 @@ keywords:
 
 ### C.30:1 - Problem frame
 
-Use this pattern to establish how a holon (`U.Holon`) is organized, explain what that organization makes possible, or identify what a design would change. A description may show an existing arrangement, propose a different one or specify conditions that an arrangement has to meet.
+Use this pattern to establish how a holon (`U.Holon`) is organized, explain what that organization makes possible, or identify what a design would change. A description may show an existing arrangement, propose a different one or specify constraints on its form or what it must enable or preserve. Check which provisions, if any, govern this use (§4.10).
 
-Begin with the work the architecture account must support. Which property, relationship or unrealized requirement does the recipient need to understand? For an actual arrangement, establish which subject relations hold and how the selected A.22 structure organizes the holon. A property may follow from the known topology even while the identity of a particular constituent remains open. For a proposal, show how its parts would work together under the stated conditions. Constitute a C.2.1 claim when its later use requires one.
+Begin with the work the architecture account must support. Find the point where the recipient must rely on several things working together. In an existing system, take a result or a failure they want to explain and follow the work that produced it. For a design, work back from what the recipient needs to be able to do. Try that action with the proposed support, or sketch how it could proceed if one missing contribution were available. This can reveal a property to explain, a relationship to investigate or an effect to design for. For an actual arrangement, establish which subject relations hold and how the selected A.22 structure organizes the holon. A property may follow from the known topology even while the identity of a particular constituent remains open. For a proposal, show how its parts would work together under the stated conditions. Constitute a C.2.1 claim when its later use requires one.
 
-Select the structures the question turns on. Follow the constituent relation for each relevant kind of holon far enough to account for the property at issue. Where the result depends on several structures, trace the connections through which they contribute to the result under the same admissible conditions. Some connect constituents of one holon. Others connect independent holons through an exchange, a shared rule or an interaction. Establish composition where the explanation relies on it. Choose the detail of each model by asking what it would treat alike that the requested explanation or design needs to distinguish. A request to identify the next architecture action can end when that action and its grounds are clear.
+Trace what one participant uses to another that supplies it. Look for shared limits and instructions too. Check what a proposed change in one place would force you to change elsewhere (§4.5). These dependencies suggest which structures to examine. Follow the constituent relation for each relevant kind of holon far enough to account for the property at issue. Where the result depends on several structures, trace the connections through which they contribute to the result under the same admissible conditions. Some connect constituents of one holon. Others connect independent holons through an exchange, a shared rule or an interaction. Establish composition where the explanation relies on it. Choose the detail of each model by asking what it would treat alike that the requested explanation or design needs to distinguish. A request to identify the next architecture action can end when that action and its grounds are clear.
 
 A choice of what to investigate can settle the first move. An explanation of the existing organization also needs the result of that inquiry and what it establishes about the behavior of the whole ([§5.1](https://fpf.tools/C.30:5.1)). Use the card below when its fields help the recipient keep these facts together.
 

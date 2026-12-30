@@ -6,12 +6,12 @@ section_id: "E.10.D2:8"
 section_title: "Neighboring use routing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.D2/E.10.D2__009_neighboring-use-routing.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.10.D2 — EntityOfConcern, Description Episteme, and Specification-Use Discipline"
   - "E.10.D2:8 — Neighboring use routing"
-line_start: 126602
-line_end: 126679
+line_start: 127023
+line_end: 127100
 dependencies:
   - "A.7"
   - "C.2.1"
@@ -36,7 +36,7 @@ keywords:
 
 ### E.10.D2:8 - Neighboring use routing
 
-Open a neighboring object only after naming the receiving use and recovering the description episteme. The same episteme can participate in several of the uses below. Each use retains its subject pattern, participants, obtaining condition, and identity.
+Name the receiving use first. To recover the account itself, you may need to inspect the particular file, display or other source and establish how to read it. Once you know which account you have, pursue further questions about it only as the use requires. The same episteme can participate in several of the uses below. Each use retains its subject pattern, participants, obtaining condition, and identity.
 
 #### E.10.D2:8.1 - Describing use, viewpoint, and view
 
@@ -94,7 +94,7 @@ For an inspection card, distinguish the organized claims that constitute E, the 
 
 #### E.10.D2:8.4 - Representation
 
-For a representation use, recover the identified expression, its correspondence to the subject, and the interpretation and operations supported by that correspondence. A.6.3.RT and A.6.3.RT.OE explain expression construction. C.29 supplies additional grounds for mathematical inference or transfer. What can be returned to the subject follows from those operations and their conditions.
+For a representation use, recover the identified expression, its correspondence to the subject, and the interpretation and operations supported by that correspondence. A.6.3.RT and A.6.3.RT.OE explain expression construction. C.29 supplies additional grounds for mathematical inference or transfer. To use a result, trace the signs to the rules, design assumptions or observations that supplied them. Identify their counterparts in the proposed or actual work. Check the conditions the inference needs there. Try varying a connection. Could the answer, its grounds or the way to obtain it change? Give the conclusion the verified conditions warrant.
 
 A diagram therefore has distinct branches:
 
@@ -110,5 +110,5 @@ No branch follows from visual appearance, generation history, a heading, or a re
 
 Only admitted systems perform authoring, evaluation, revision, publication, viewing, query, rendering, and use work under the corresponding work relations. The episteme carries the claims. A carrier may also be a performing System. To attribute an action to it, establish its operation, such as a terminal recalculating a result while displaying its record.
 
-Epistemic and deontic statuses over epistemes are not `SystemRoleAssignmentStateRelation` occurrences, system states, or runtime facts about the EntityOfConcern. A gate verdict, permission, commitment, acceptance, requirement use, standard use, source use, or Work authorization needs the pattern that defines, constrains, or tests that claim. Neither a description nor its publication grants those effects by label, approval mark, or availability.
+Epistemic and deontic statuses over epistemes are not `SystemRoleAssignmentStateRelation` occurrences, system states, or runtime facts about the EntityOfConcern. A gate verdict, permission, commitment, acceptance, application of a clause, standard use, source use, or Work authorization needs the pattern that defines, constrains, or tests that claim. Neither a description nor its publication grants those effects by label, approval mark, or availability.
 

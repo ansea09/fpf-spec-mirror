@@ -6,12 +6,12 @@ section_id: "B.4.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.4.1/B.4.1__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.4.1 — Publish Candidate Routes for a Stabilized Cue (RoutedCueSet)"
   - "B.4.1:4 — Solution"
-line_start: 51880
-line_end: 51977
+line_start: 51934
+line_end: 52031
 dependencies:
   - "A.15"
   - "A.16"
@@ -34,9 +34,9 @@ keywords:
 ---
 
 ### B.4.1:4 - Solution
-Begin with the decision the recipient can make and the time they have to make it. What was actually noticed, about which part, use or occasion? What further result would let this recipient act or answer the question? Work back to a condition the recipient still needs. Who could supply it? What could they observe, change or pass on? Follow one such action to its result. Would it meet the condition? Could they obtain the inputs and deliver the result in time? A standing instruction or a reliable result already available may settle which action to take. If you have been asked to devise the continuations, make that choice from the work before consulting the route names in §4.2. Applying a supplied route exercises a different decision.
+Begin with the question the recipient needs to answer or the decision they can still make. Find when the result would still help. What was actually noticed, about which part, use or occasion? Try continuing the work with just what reached the recipient. For an open question, trace the cue back to what could have produced it. Compare the answers or actions those possibilities support. Where they differ, look for an observation that could distinguish them. If they know what to do but cannot do it, locate what is missing at that step. Trace the missing observation or means to a possible supplier. Follow the proposed contribution through to what the recipient could then do and check the time needed to obtain and use it. A standing instruction or a reliable result already available may settle which action to take. If you have been asked to devise the continuations, make that choice from the work before consulting the route names in §4.2. Applying a supplied route exercises a different decision.
 
-Choose how far to follow the cue. Hold the local observation fixed and vary its use elsewhere. Then hold an overall reading fixed and vary the affected parts or occasions. Which variation changes someone’s next decision or invalidates its grounds? Retain that distinction and the link to the recipient’s use. A common instruction applicable to all remaining cases can settle the action while their identities or causes remain open. Where the answer differs, look for a timely way to distinguish the cases, state the condition to the recipient, or identify what remains undecidable on the available evidence.
+Choose how far to follow the cue. Hold the local observation fixed and vary its use elsewhere. Then hold an overall reading fixed and vary the affected parts or occasions. Which variation changes someone’s next decision or invalidates its grounds? Retain that distinction and the link to the recipient’s use. A common instruction applicable to all remaining cases can settle the action while their identities or causes remain open. Where the answer differs, look for a timely way to distinguish the cases, explain to the recipient how the answer depends on what happened, or identify what remains undecidable on the available evidence.
 
 **Which questions can one warning open?** For action, find a response the recipient can carry out in time under the conditions still possible. For an explanation, find an observation on which the competing accounts could differ. If you need accounts to compare, trace what could have produced the cue. For a report, trace an entry back to the observation, message, measurement or count it came from. If you cannot tell, ask how the entry was made or keep plausible origins open. Could different work have produced the same entry? Could the same work have yielded a different report through a change in selection, measurement or wording? Keep only accounts consistent with what you know of the work and the reporting process (B.5.2.0 §4.2.1). For a duty, identify the applicable rule or undertaking. [What made it binding on this party](https://fpf.tools/A.2.8:4.2)? Establish whether the trigger occurred and the duty still holds. Where action could destroy evidence for a second inquiry, locate what can be observed or preserved before intervening without delaying a required response. Distinguish a predicted breach from a trigger that has already occurred. The terms may require action on the forecast itself.
 

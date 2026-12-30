@@ -6,12 +6,12 @@ section_id: "C.30.LCA:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.LCA/C.30.LCA__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.30.LCA — Control Structure View Adequacy (LCA)"
   - "C.30.LCA:1 — Problem frame"
-line_start: 84459
-line_end: 84502
+line_start: 84645
+line_end: 84688
 dependencies:
   - "A.10"
   - "A.20"
@@ -47,7 +47,7 @@ keywords:
 
 ### C.30.LCA:1 - Problem frame
 
-Use this pattern when a control diagram, control-language source, or selected control structure changes the next architecture move. Start by asking: what controls what, through which observation, command, reference, supervision, or feedback relation? A label such as controller, plant, observer, planner, supervisor, or policy loop is only a cue; identify the relation and what each participant does in it before relying on the diagram.
+Use this pattern when a control diagram, control-language source, or selected control structure changes the next architecture move. Start with a change the device or team is supposed to bring about or prevent. Trace the proposed or actual intervention back to who or what chooses it and which observations, targets or supervisory decisions could affect that choice. For feedback, follow the response forward to a later choice. If all you have is the drawing, follow one signal from where it originates to what the receiver is meant to do with it. A label such as controller, plant, observer, planner, supervisor, or policy loop is only a cue; identify the relation and what each participant does in it before relying on the diagram.
 
 A participating System, local system-role kind, System-classification judgment, assignment, Method, or Work is a separate fact. Add it only when it independently obtains and changes the use of the control-structure result.
 
@@ -87,5 +87,5 @@ If the same finding invalidates an admission premise, recheck that premise and t
 
 Use full `ControlStructureView` only when an independently identified architecture-description episteme about the selected control structure satisfies the fixed E.17.0 predicate for one viewpoint. Full use is justified when control-participant meanings, direct relations, rates, recovered control-layer labels, boundary refs, source return, representation or publication, or the patterns used for claims matter beyond the note.
 
-An obtaining relation can be ineffective or harmful. Describe the command, observation and response, including their delay, rather than supplying missing ideal connections. Distinguish an established absence from a relation not yet known: `oneWay` and `unclear` support different next inquiries. A controller whose feedback amplifies a deviation still has feedback. Assess that behaviour for the receiving use. **C.43:4.1.1–4.1.3** connects the description to the control decision. To [explain the response](https://fpf.tools/C.43.EX:4.2), establish which signals could have arrived before each decision. Where would the proposed mechanisms issue different commands? [What difference could still be observed](https://fpf.tools/C.43.EX:4.5) after the other corrections? Bring back any evidence that settles a previously unknown relation. **C.32.LCA** develops a new arrangement when one is needed.
+Control can be ineffective or harmful. Describe the command, observation and response, including their delays. To distinguish `oneWay` from `unclear`, find out which signals the active rule could use before the decision. A fixed schedule with no provision for a return signal can establish one-way control for that choice. A missing entry in the log can also result from a recording failure. Leave feedback open if the evidence cannot settle it. A controller whose feedback amplifies a deviation still has feedback. Assess that behaviour for the receiving use. **C.43:4.1.1–4.1.3** connects the description to the control decision. To [explain the response](https://fpf.tools/C.43.EX:4.2), establish which signals could have arrived before each decision. Where would the proposed mechanisms issue different commands? [What difference could still be observed](https://fpf.tools/C.43.EX:4.5) after the other corrections? Bring back any evidence that settles a previously unknown relation. **C.32.LCA** develops a new arrangement when one is needed.
 

@@ -6,12 +6,12 @@ section_id: "C.23:6"
 section_title: "Bias‑Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.23/C.23__007_bias-annotation.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.23 — Use Evidence to Admit a Method Family for a Task (Method‑SoS‑LOG)"
   - "C.23:6 — Bias‑Annotation"
-line_start: 72893
-line_end: 72896
+line_start: 73045
+line_end: 73048
 dependencies:
   - "A.10"
   - "B.3"
@@ -38,5 +38,5 @@ keywords:
 
 ### C.23:6 - Bias‑Annotation
 
-Evidence established for one family, scope and use can leave suitability for another open. A declared bounded exploration branch can remain useful when the production requirements are unmet, while keeping its own prerequisites and limits.
+Evidence established for one family, scope and use can leave suitability for another open. Distinguish an established failure to meet a criterion for production use from a lack of evidence about whether it is met. In either case, check separately what a declared, limited exploration can establish and whether its own rules and safeguards allow it.
 

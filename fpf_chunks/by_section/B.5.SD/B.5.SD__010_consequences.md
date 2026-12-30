@@ -6,12 +6,12 @@ section_id: "B.5.SD:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.SD/B.5.SD__010_consequences.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.SD — Construct an Answer through Substantive Discussion"
   - "B.5.SD:9 — Consequences"
-line_start: 57830
-line_end: 57835
+line_start: 57916
+line_end: 57921
 dependencies:
   - "A.3.1"
   - "B.5.RA"

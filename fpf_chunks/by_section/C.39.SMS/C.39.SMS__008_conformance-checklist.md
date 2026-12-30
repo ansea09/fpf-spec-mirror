@@ -6,12 +6,12 @@ section_id: "C.39.SMS:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__008_conformance-checklist.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:7 — Conformance Checklist"
-line_start: 98868
-line_end: 98879
+line_start: 99212
+line_end: 99223
 dependencies:
   - "B.5.MR"
   - "C.36"
@@ -32,7 +32,7 @@ keywords:
 * Which achievements can readers derive again in the schools’ own terms? What justifies a restriction on substitution? Which conclusion would we lose by allowing two occurrences of a term to vary independently? Can the author explain exclusions and trace revisions to the affected choices?
 * For each inference between schools, which FPF ontics or direct rules identify its subjects and relations? What can another synthesis reuse? Which decision would expose a mistake? Can practitioners use the result at the promised level of abstraction? Which operation belongs to the author of the synthesis and which to the practitioner applying it? Which step does each illustration help a reader follow?
 * Which derivations did one argument replace? With them all removed, can practitioners still reach the conclusions and choose among the promised ways of establishing them? What needs local evidence? What, if anything, lies beyond the strongest earlier combination?
-* At the first choice the practitioner must make, cover up the author’s answer. What can the practitioner do with the information, authority, time and help then available? Can the parties carry out the proposed steps together? Which choice would they reopen if a condition changed? See [C.39.SQ §4.2](https://fpf.tools/C.39.SQ:4.2).
+* At the first choice the practitioner must make, cover up the author’s answer. What can the practitioner do with the information, authority, time and help then available? Can the parties carry out the proposed steps together? Vary their aims, the available means or what they can tell in time. Which choices can they still justify? Where, if anywhere, must they first reconsider a choice or its grounds? See [C.39.SQ §4.2](https://fpf.tools/C.39.SQ:4.2).
 * Which long mantra lets the practitioner recover each distinct line of reasoning? Where the result is a pattern language, which pattern explains the common inference, where do the specialist methods enter, and from which working difficulty can a practitioner find the whole? Could someone with a separate commission recognise and use the part they need? Change a shared premise and follow the consequences through the affected mantras. Could the practitioner find the turn without the author's choice of the next question?
 * For a claim about how a method evolved, what establishes the variants, the population and the way transmission or selection changed it? For a design proposal, who could try it and on what grounds would they revise it?
 

@@ -6,12 +6,12 @@ section_id: "A.2.2:2"
 section_title: "Qualified Ability and Its Use Basis"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.2/A.2.2__003_qualified-ability-and-its-use-basis.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.2 — System Capability: Conditions, Measures and Fit"
   - "A.2.2:2 — Qualified Ability and Its Use Basis"
-line_start: 6176
-line_end: 6224
+line_start: 6268
+line_end: 6316
 dependencies:
   - "A.1"
   - "A.15"
@@ -57,7 +57,7 @@ These distinctions permit ordinary capability use without `U.Capability` as an a
 
 Use this more detailed comparison when a person, machine or composite can produce part of a result, yet it is unclear which operation, distinction or connection of the Method it can use. A correct explanation, a supplied decision and successful execution with help can support different claims. Keep the ordinary ability-and-fit answer in :3 when it already settles the receiving question.
 
-Select the Method organization that can change the decision: its consequential operations, distinctions, conditions and joins. Include recognizing when to select the Method, adapting it or composing it with another Method only when the promised contribution requires that. Choose a grain at which a missing relation changes the next action. Separate success at individual operations from success at their coordination.
+Work back from the result the recipient needs and any contribution specifically promised. At each choice, check whether a helper could have made it for the holder or the task itself could have removed the need to choose. Compare what the holder would have to do with and without that help. Select the Method organization that can change the decision: its consequential operations, distinctions, conditions and joins. Include recognizing when to select the Method, adapting it or composing it with another Method only when the contribution under assessment depends on it. Choose a grain at which a missing relation changes the next action. Separate success at individual operations from success at their coordination.
 
 **Usable Method structure** is the aspect of which selected operations and relations a specified System can bring to bear in named work under stated conditions. As an A.17 relational characteristic it has the ordered bearers `(holder System, Method)`, arity two. The selected structure and granularity, work family, success criteria, relevant time/configuration, ordinary tools, supplied help, execution budget and observation horizon qualify that comparison. A MethodDescription can supply the account or evidence; it does not replace the Method in this pair.
 
@@ -69,9 +69,9 @@ Make assistance part of the claim. If a specialist selects the right variant and
 
 **What else disappears when you remove the help?** A helper can both obtain the evidence and make the choice. To find out whether the holder can make the choice, try to keep the evidence available in time while withholding the helper's conclusion. Check whether the way the evidence is selected or presented still gives away the choice. To find out whether the holder can also obtain the evidence, start earlier, when someone can still arrange to get it. If withdrawing help leaves the holder with identical observations in cases that demand different choices, no rule based on those observations can guarantee success. What the holder could do with adequate evidence remains open (A.15 §4, E.23.CAE §4.2).
 
-**Would success require combining the inputs?** Try to meet the requirement while ignoring one input. Consider one decision. Keep the work and available actions fixed. Group the allowed cases by everything the holder could tell in time from the remaining sources. Include clues from the selection and order of cases. If the holder can use earlier attempts, what can still happen next after the *same* history? In each group look for a response that would serve throughout. If every group has one, choosing it on that evidence would suffice in principle. Check separately who can carry out that rule.
+**Would success require combining the inputs?** Try to find a way to choose correctly in every case without consulting one of the inputs. Consider one decision. Keep the work and available actions fixed. Group the allowed cases by everything the holder could tell in time from the remaining sources. Include clues from the selection and order of cases. If the holder can use earlier attempts, what can still happen next after the *same* history? In each group look for a response that would serve throughout. If every group has one and the choices can be made independently, choosing it on that evidence would suffice in principle. If one rule must link several choices, check that it can make all of them together. Check separately who can carry out that rule.
 
-Use a group with no common response to [design a trial](https://fpf.tools/A.3.1.WT:4.1.2). Keep the conflicting cases possible until the input arrives. If each has one right answer, two with different answers suffice. With several acceptable responses, [a larger group may be necessary](https://fpf.tools/C.43:4.2). Now group the cases again with the input restored. Does each group have a common response? If any group lacks one, the proposed inputs together still fall short. Any fixed rule ignoring the input must give the same response throughout the original group and so fails somewhere. Repeat for each input whose use matters. A correct answer on one continuation can still be a guess. To establish how an actual performer succeeded, trace the work (A.15 §4).
+If a single group has no common response, use it to [design a trial](https://fpf.tools/A.3.1.WT:4.1.2). Any fixed rule ignoring the input must give the same response throughout that group and so fails somewhere. If each case has one right answer, two cases in the group with different answers suffice. With several acceptable responses, [a larger group may be necessary](https://fpf.tools/C.43:4.2). If several groups conflict only because the choices are linked, keep those links in the trial. For a small list, try each permitted combination of responses across the groups. To establish that the input is necessary, show why every rule ignoring it fails somewhere. Keep the conflicting cases possible until the input arrives. Group them again with the input restored. Try to assign a suitable response to each new group and check whether the choices fit together. If no permitted rule using those inputs can succeed throughout, the inputs still do not suffice for that guarantee. If a rule exists, the holder’s ability to follow it is a separate question. Repeat for each input whose use matters. A correct answer on one continuation can still be a guess. To establish how an actual performer succeeded, trace the work (A.15 §4).
 
 **What has the trial covered?** Separate the cases needed to rule out a shortcut from those the job requires us to try. Keep a conflicting alternative possible whenever the performer could infer the answer from earlier trials. Repeating cases can preserve that uncertainty. To check coverage, compare the required combinations with those that actually reached the performer and received a check.
 

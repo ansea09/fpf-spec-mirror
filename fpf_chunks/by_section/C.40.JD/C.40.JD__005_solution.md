@@ -6,12 +6,12 @@ section_id: "C.40.JD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JD/C.40.JD__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.40.JD — Develop a Way, Its Holder and Its Provision Together"
   - "C.40.JD:4 — Solution"
-line_start: 107589
-line_end: 107692
+line_start: 107949
+line_end: 108052
 dependencies:
   - "A.12"
   - "C.32.MWA.PP"
@@ -31,7 +31,7 @@ keywords:
 
 *What must we deliver now? Who should be able to do what next time? What can they already do? What will let them try the missing operation, find out how it went and use what they learn? Who could take over next time? What should we still be able to change ourselves?*
 
-**Locate a decision that affects the result.** What difference in the work could call for a different response? Trace how someone could notice it, judge it and act in time. Include the decision to look in the first place. Where two responses depend on a distinction that nobody can make, [look for a common action or derive the observation needed](https://fpf.tools/C.43:4.2).
+**Locate a decision that affects the result.** Take an action that would deliver the result in a familiar case. Trace what it relies on and vary a condition that could defeat it while leaving the job to be done. For a first assignment, take a condition of acceptance or use. Work back to what would let the performer meet it. Try a start with that contribution and, if possible, one without it. Where would the performer first have to act differently? Trace how they could notice the difference, judge it and act in time. Include the decision to look in the first place. Where two responses depend on a distinction that nobody can make, [look for a common action or derive the observation needed](https://fpf.tools/C.43:4.2).
 
 For each operation on that path ask three questions together.
 
@@ -65,7 +65,7 @@ When distinct parts of one agent act on each other, use A.12 to identify those p
 
 **What changed?** Compare with earlier work by the same holder, matching task demands, access and help. Where these changed together, look for an earlier occasion with the new access or a later one with the old support, when safe. Check what else varied and whether it could account for the difference. A restored opportunity can reveal an existing skill. Attributing a gain to a particular intervention requires separate [causal grounds](https://fpf.tools/C.28). If earlier evidence is missing, report present performance under its actual conditions. Obtain another occasion only for a question it could answer. To separate the effects of different sources of help use [C.40.CU §4.3](https://fpf.tools/C.40.CU:4.3). For a change in capability use E.23.CDI and the applicable evaluation methods ([§5.2](https://fpf.tools/C.40.JD:5.2)).
 
-**What did we learn about the method and its provision?** Compare each input the performer actually used with what the method explained and the workplace provided. If a helper supplied a missing distinction, try reconstructing it from the instructions and the evidence the performer could obtain. Which needs changing for the next job — access to the evidence, the explanation of what to do with it, or the opportunity to learn how? Several changes may be needed.
+**What did we learn about the method and its provision?** Compare each input the performer actually used with what the method explained and the workplace provided. If a helper supplied a missing distinction, set that hint aside. Find what in the instructions and the available evidence could have led the performer to look for the difference, and what would settle it. If another reading is plausible, try following it on the same work. A successful reconstruction after hearing the hint can still leave the first step unexplained. Which needs changing for the next job — access to the evidence, the explanation of what to do with it, or the opportunity to learn how? Several changes may be needed.
 
 #### C.40.JD:4.4 - Change a connection and derive the changed arrangement
 
@@ -83,7 +83,7 @@ If the supplier can meet the whole continuing need, remove the displaced work, i
 
 For connections left open by the drawing in C.40.OD §4.5, trace authority, access and competing demands through the same work. A change to one operation can free a specialist for another or consume the only occasion for practice. Take the combined demands into §4.5.
 
-Before relying on a consequential connection, distinguish a proposed requirement from an established relation:
+Before relying on a connection, check what the proposed way of working assumes and what the evidence establishes.
 
 | Proposed reliance | Direct question to settle |
 | --- | --- |

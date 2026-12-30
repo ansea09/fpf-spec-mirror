@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__009_conformance-checklist.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:7 — Conformance Checklist"
-line_start: 91739
-line_end: 91763
+line_start: 91932
+line_end: 91956
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -30,7 +30,7 @@ Use these questions on the arrangement being constructed; they do not require a 
 - [ ] The result names an obtaining or possible-future practice, receiving result and decision boundary; a supplied typical network is distinct from proposed local bindings and actual performance.
 - [ ] Each Method and candidate account keeps its prior status. A missing subject Method or join is named in the return, not replaced with a role or office label.
 - [ ] A consequential result can be followed through its subject, applicable Method, intended Work, capable performer, means, authority and receiving condition.
-- [ ] Each selected structure can change the decision. Method composition or unfolding, Work parthood, overlap and first–then guards, allocation, support, description and cultural relations retain their meanings.
+- [ ] Each selected structure can affect the decision, the result or its justification. Method composition or unfolding, Work parthood, overlap and first–then guards, allocation, support, description and cultural relations retain their meanings.
 - [ ] When a comparison is required, the serious alternatives differ in operative relations. Include a feasible incumbent and other forms of provision when they matter to the choice.
 - [ ] The account shows how the contributions can be obtained together. For a comparison it also identifies interactions or transfers of burden that can reverse the choice, including demands on shared resources, recurring work, deadlines, continuing obligations and transition costs.
 - [ ] When preparation has to start before demand is known, the proposed early work can serve every request in scope with the observations, time and means actually available for finishing it.

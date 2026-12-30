@@ -6,12 +6,12 @@ section_id: "C.40.DC:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.DC/C.40.DC__004_forces.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.40.DC — Construct Directions with Support Configurations"
   - "C.40.DC:3 — Forces"
-line_start: 106250
-line_end: 106261
+line_start: 106610
+line_end: 106621
 dependencies:
   - "A.3.1"
   - "A.3.2"

@@ -6,12 +6,12 @@ section_id: "A.6.CO:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO/A.6.CO__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.CO — Design Cooperation Between Autonomous Agents"
   - "A.6.CO:5 — Archetypal Grounding"
-line_start: 18304
-line_end: 18325
+line_start: 18426
+line_end: 18447
 dependencies:
   - "A.2.3"
   - "A.6.C"
@@ -36,7 +36,7 @@ The classifier knows which of two acquisition methods produced each item. On the
 
 If the researcher must retain the choice, send usable evidence of the method in time. If selection may be delegated, the classifier could instead offer advice only on the first method. In this trial, a missing offer leads to keeping the initial answer. A lost offer would have the same visible effect as deliberate silence. Recalculate with actual delivery. If skipping an offer would also suppress independent review, check whether the reference answers would still be obtained.
 
-The gain is a comparison of rules on these items. Suppose the researcher already distinguishes two kinds of item in a later collection. On the first kind, the two methods yield gains of +10 and −4 from switching. On the second, the gains are −4 and +10. Each method favours switching overall. Yet switching throughout gives 12, whereas using the flag within each kind gives 20 before its cost. The classifier, if it knows only the method, cannot make those two choices. The decision has to depend on the combination. The chooser could also use a reliable signal of which combinations favour switching. Only when neither kind contains opposite signs does this distinction add nothing to the choice. If the researcher stops preparing an initial answer, the original comparison no longer applies.
+The gain is a comparison of rules on these items. Suppose the researcher already distinguishes two kinds of item in a later collection. On the first kind, the two methods yield gains of +10 and −4 from switching. On the second, the gains are −4 and +10. Each method favours switching overall. Yet switching throughout gives 12, whereas using the flag within each kind gives 20 before its cost. The classifier, if it knows only the method, cannot make those two choices. The decision has to depend on the combination. The chooser could also use a reliable signal of which combinations favour switching. With the same freedom of choice and before charging for the flag, only when neither kind contains opposite signs does this distinction add nothing to the choice. If the researcher stops preparing an initial answer, the original comparison no longer applies.
 
 #### A.6.CO:5.2 - What did the relay acknowledge?
 

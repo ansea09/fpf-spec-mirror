@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.2.8.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.8 — U.Commitment — Individual Duties to Act or Refrain"
-line_start: 9276
-line_end: 9618
+line_start: 9374
+line_end: 9716
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -47,7 +47,7 @@ keywords:
 
 Use this pattern to decide whether an actual system or party has a duty to perform or avoid a specified action within a stated scope and time. The modality distinguishes obligation, recommendation-as-duty, and prohibition.
 
-**Does this bearer have this duty now?** Identify the bearer, content and applicable prescriptions. Test the basis each requires (§4.2). One current `U.Commitment` can establish the duty. To rule it out, cover the other possible grounds too.
+**Does this bearer have this duty now?** Start with the action or outcome at issue. Look up the rules for the activity. Find what puts a person or system under that duty, such as an agreement, an appointment or an event specified by those rules. If the terms name an office, check who held it when the duty arose and what happened at any handover (§4.3). If a ticket names a team, find out whether routing the ticket put that team under a duty. Identify the bearer and content under each applicable prescription. Test the basis each requires (§4.2). One current `U.Commitment` can establish the duty. To rule it out, cover the other possible grounds too.
 
 **What goes wrong if missed.** A policy sentence, system-role kind, assignment, publication, ticket, interface description, or complete-looking record is treated as the duty itself. A named office is called responsible without a responsibility predicate. Evidence is made constitutive merely because the duty is auditable.
 
@@ -198,7 +198,7 @@ Before a commitment occurrence has been independently identified, express whethe
 
 Use the record to describe the relation. `evidenceClaimRefs` and carriers support reliance; they are not participants or instituting facts unless the identified constitutive rule requires the particular item in that role and the pattern for that subject supplies its test. If adjudication is intended, cite the exact evidence claims, criteria, and carriers. If no adjudication is claimed, do not invent an audit apparatus.
 
-When a later use must compare incompatible commitments, keep the commitments unchanged and carry the needed conflict inputs in one local claim:
+If two duties seem to conflict, compare what each requires or forbids, of whom and when. Try to meet both sets of terms, including any time during which a bearer must refrain from acting. If one performance could serve both, check that each duty allows this. Otherwise work back from the required times. Try allowed overlaps as well as different orders, checking what the bearers can do together with the means available then. To establish infeasibility, rule out every permitted arrangement. When a later use must compare incompatible commitments, keep the commitments unchanged and carry the needed conflict inputs in one local claim:
 
 ```text
 CommitmentConflictInputClaim:
@@ -348,7 +348,7 @@ policy mentions one system-role kind
 **Benefits**
 
 - Generic policy content and actual duty no longer collapse.
-- Actual bearers are directly recoverable.
+- Practitioners can trace a duty to the actual bearer where the rule and facts identify one.
 - The reader can identify the modality, scope, referents and validity.
 - Assignment and responsibility independence is explicit.
 - Assurance is added for a named claim that needs it.

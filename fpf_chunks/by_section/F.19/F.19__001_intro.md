@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "F.19"
-pattern_title: "Ontology-First Plain Technical Rewriting"
+pattern_title: "Rewrite Technical Prose So Readers Can Use It"
 section_id: "F.19:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__001_intro.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
-  - "F.19 — Ontology-First Plain Technical Rewriting"
+  - "F.19 — Rewrite Technical Prose So Readers Can Use It"
   - "F.19:intro — Intro"
-line_start: 153223
-line_end: 153239
+line_start: 153656
+line_end: 153672
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -32,13 +32,13 @@ dependencies:
 keywords:
 ---
 
-## F.19 - Ontology-First Plain Technical Rewriting
+## F.19 - Rewrite Technical Prose So Readers Can Use It
 
 > **Type:** Plain-technical precision-restoration pattern
 > **Status:** Stable
 > **Normativity:** Normative for FPF-governed technical prose unless marked informative; informative for external source prose until it is rewritten for FPF use
 
-**Plain-name.** Ontology-first plain rewriting.
+**Plain-name.** Make the explanation usable.
 
 **Intent.**
 Help the reader understand the subject and carry out the reasoning or action the work requires. Read the question alongside what the recipient could do with the words as written. A clear passage can lead to a different conclusion because the author changed the subject, explained one part of the whole, or made a choice the reader was meant to make. Restore the reasoning the reader needs. Resolve unsupported relations and unclear referents, and remove wording that contributes nothing to the intended use.

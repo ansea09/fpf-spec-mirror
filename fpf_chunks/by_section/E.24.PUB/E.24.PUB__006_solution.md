@@ -6,12 +6,12 @@ section_id: "E.24.PUB:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.24.PUB/E.24.PUB__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.24.PUB — Episteme Publication: Availability, Form and Carrier"
   - "E.24.PUB:4 — Solution"
-line_start: 143257
-line_end: 143458
+line_start: 143687
+line_end: 143888
 dependencies:
   - "A.6.3"
   - "A.6.3.RT"
@@ -42,7 +42,7 @@ Start with this readable publication statement:
 
 > Publication occurrence `<P>` makes episteme `<E>` available to the audience identified by `<A>` for the use bounded by `<U>`, through expression `<X>` recoverable from carrier `<C>`.
 
-Use that statement to identify a publication occurrence. When designing a publication, follow each needed claim to the point where its recipient will use it. If several claims are needed together, establish how the recipient can recover their connection and the conditions under which they apply. Their sources can remain separate. Test whether a permitted change of carrier, audience or situation could leave the declared publication available while the reader loses a distinction that affects the work. Retain the existing arrangement when it already supports the intended use.
+Use that statement to identify a publication occurrence. When designing a publication, try the intended task with the reader’s ordinary resources. At a step that needs information, identify what the reader still needs to find out. Find which claims and grounds the selected edition supplies for that step. If essential content is missing, identify the gap and seek an additional source or a revision where authorised (§4.2). Where the choice is open, express the available claims and grounds in a form the reader can interpret on a carrier they can reach in time. Follow each needed claim to the point where the recipient will use it. If several claims are needed together, establish how the recipient can recover their connection and the conditions under which they apply. Their sources can remain separate. Test whether a permitted change of carrier, audience or situation could leave the declared publication available while the reader loses a distinction that affects the work. Retain the existing arrangement when it already supports the intended use.
 
 When the selected expression follows reusable form F and that conformance matters, name F separately. For disputed availability, identity or change, recover the predicates below.
 
@@ -176,7 +176,7 @@ For form-mediated availability through C, the same X must witness expression, be
 
 ##### E.24.PUB:4.2.1 - Keep the granularity of the availability claim
 
-If the undertaking is to provide access by a deadline, establish that each intended reader can use an allowed expression and carrier in time. Can the readers use those routes together? Allow for shared capacity, queues and any simultaneous demand. To conclude that assigned reading was completed, establish that the assigned readers actually read the required material by the deadline. For continuous access, each reader must have such a route at every relevant time. Routes may differ between readers and may change during the interval. On each form-mediated route, the same X must express E, be borne by C and satisfy the required form. Keep any fixed edition, expression, form or carrier specified for the job. Delivery to a delegate can satisfy an undertaking to the group when its receiving rule grants that role. An entitlement for each member requires coverage of each member.
+If the undertaking is to provide access by a deadline, establish that each intended reader can use an allowed expression and carrier in time. Start where each reader can learn of the publication. Follow the directions available to that reader through identification, access and retrieval. Check the routes together. Allow for shared capacity, queues and any simultaneous demand. To conclude that assigned reading was completed, establish that the assigned readers actually read the required material by the deadline. For continuous access, each reader must have such a route at every relevant time. Routes may differ between readers and may change during the interval. On each form-mediated route, the same X must express E, be borne by C and satisfy the required form. Keep any fixed edition, expression, form or carrier specified for the job. Delivery to a delegate can satisfy an undertaking to the group when its receiving rule grants that role. An entitlement for each member requires coverage of each member.
 
 If everyone must use one carrier, identify a carrier accessible to all as required. Its accessible expressions can differ when the job permits. If the carrier must stay the same throughout, identify that same carrier across the interval. A single exclusive login can serve two readers in turn. It fails a requirement for simultaneous independent sessions. Joint reading of a display can suffice when the group needs one shared session.
 
@@ -236,5 +236,5 @@ In a pattern about an ontic, structure, architecture, characteristic space, meth
 
 To use a publication as grounds for a conclusion about its subject, identify which claim the expression conveys and what makes that claim apply to the subject of the question. For a conclusion spanning scales, trace each required inference to the whole or constituents it concerns. The same published model can be used at several composition scales only where its assumptions and distinctions support the inference at those scales.
 
-For example, an engineer checking the clearance of Pump #37 is asking about the pump. If the question becomes what its inspection card specifies, the card episteme becomes the subject. A verified reading of the card answers the second question. Using its value for the installed pump requires grounds that the measurement applies to that pump at the relevant time. A change of composition scale requires a whole–part relation, such as the pump and its impeller. To compare levels of model abstraction, use B.5.MR on models of the same subject under the same inquiry and interpretation. If a summary drops a constraint, check which answers that change permits and whether the user relied on their exclusion. Publication of the card remains a separate relation.
+A verified reading can settle what a publication says. What warrants applying that claim to the subject? For a reported observation, trace it to what was observed, when and under what conditions. Match these to the question. Allow for uncertainty and any intervening changes when deciding what the observation still establishes. To change composition scale, establish the part–whole relation. To compare levels of model abstraction, use B.5.MR on models of the same subject under the same inquiry and interpretation. Vary what a summary leaves open. Could it now admit an answer the reader needed to rule out? See §5.1.
 

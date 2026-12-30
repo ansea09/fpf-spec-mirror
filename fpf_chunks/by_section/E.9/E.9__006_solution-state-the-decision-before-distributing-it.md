@@ -6,12 +6,12 @@ section_id: "E.9:4"
 section_title: "Solution — state the decision before distributing it"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.9/E.9__006_solution-state-the-decision-before-distributing-it.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.9 — Design-Rationale Record (DRR) for FPF Content Decisions"
   - "E.9:4 — Solution — state the decision before distributing it"
-line_start: 122032
-line_end: 122192
+line_start: 122452
+line_end: 122612
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -87,7 +87,7 @@ A nontrivial DRR must also make the following parts of the decision available fo
 | Decision-inspection content block | What must be recoverable by value | Usual location in the DRR |
 |---|---|---|
 | **Exact decision grounds and governing inheritance** | The exact source documents, accepted architecture and audit records, and inherited decisions that govern this choice, plus any uncertainty those grounds leave open. | Problem frame and Rationale. A header or `Decision grounds used` section can collect shared grounds. |
-| **Purpose, utility, and scenario grounding** | Intended FPF use-value, first-minute working situation, minimum scenario/anti-case grounding, and compact utility/fitness reading. | Problem frame. |
+| **Purpose, utility, and grounds for use** | Intended FPF use-value, first-minute working situation, the use the decision must support and the condition under which its answer would fail or need reconsideration, and compact utility/fitness reading. | Problem frame. |
 | **Decision-relevant alternatives and current disposition** | The alternatives needed to explain the selected answer, a live boundary, or a reopen condition, with their current disposition. Discussion history and harmless options stay outside the current DRR; retain them in a separate historical source only when a named later use needs that history. | Decision and Rationale. |
 | **Content-distribution and outside-boundary map** | For each consequential part of the answer, state what each selected locus must say, which related loci stay unchanged and what must agree across them. For a selected pattern, name the first subject kind and the action to explain. Use a consistent, compact account of exclusions and non-obligations to guide distribution. Do not paste it into the pattern Solution as negative doctrine or leave its distinctions for a later wording repair. Ordinary `use/apply this pattern` remains valid shorthand. In the distribution map, state the concrete claim, relation, boundary, or practitioner action that would change. Repeated content-family and reference catalogues, README/ToC/E.11 navigation, current development's package-boundary, split/defer, and architecture-placement correspondence, and phrase-level boilerplate around simple claims stay in DRR, architecture documents, handoff, relation rows, README, ToC, `E.11`, or one compact local locus instead of the Solution. Publish use-changing architectural reasons under `E.8:4.2.3`. When proposed wording still needs precision restoration, name the pattern that supplies it: `E.10`, `E.10.ARCH`, `F.18`, `F.19`, or another governing pattern. Classify each named related locus now. Phrases such as `most likely` / `may need` / `if later touched` leave its disposition undecided. | Decision. |
 | **Existing-pattern sufficiency and new-pattern necessity** | For each load-bearing selected answer, whether an existing pattern suffices, an existing non-pattern FPF kind-reference pair suffices, or a new locus is needed. Explain why the rejected options would put the content in the wrong place, overload its governing locus, or split it unnecessarily. | Decision and Rationale. |
@@ -116,7 +116,7 @@ Classify each pattern or non-pattern kind-reference pair that the accepted groun
 
 If the grounds reveal a potentially reusable non-pattern carrier or a related source-use, evidence, assurance, validation, or architecture-decision mechanism, the decision must classify it as generalized now, kept local with a reason, rejected, or outside with a named locus or decision record. The DRR records the choice; mentioning an artifact does not decide its use.
 
-For source loss, simplification, redaction, summarization, or other declared loss, the DRR must state which distinctions survive and which are lost. Identify each admissible branch reading and its selected non-pattern FPF kind-reference pair, the uses without an admissible carrier or evidence path, the recoverability class, and the stop or reopen rule when the use exceeds the declared loss or narrower scope.
+For source loss, simplification, redaction, summarization, or other declared loss, try using the proposed account with only what its recipient will have. What can that reader still establish or do? Pick a detail from the source that is no longer visible. Could you change it and any related facts while keeping that account accurate? Compare the two possible originals. Would you have to look up different facts, give different reasons or take different actions? Where a return to the source could settle the question, check access and timing. The DRR must state which distinctions survive and which are lost. Identify each admissible branch reading and its selected non-pattern FPF kind-reference pair, the uses without an admissible carrier or evidence path, the recoverability class, and the stop or reopen rule when the use exceeds the declared loss or narrower scope.
 
 Before another author can use a nontrivial DRR to draft the selected changes, it must settle the material choices about its EntityOfConcern, selected loci, outside boundary, reusable content, and loss or recoverability regime. Each is selected, rejected, inherited unchanged, or placed outside with a named locus or decision record. While any of these choices is missing, the work is still establishing the decision grounds; it has not produced an accepted DRR.
 
@@ -166,7 +166,7 @@ A substantive DRR is one claim-bearing episteme about one bounded current conten
 
 #### E.9:4.1a - Process-source method admission into FPF
 
-When an author considers a stable method described in a process source, the author decides the FPF-admission disposition by value. The DRR records that decision and any source-use relation that matters; neither the source passage nor the record becomes a second canon.
+When an author considers a stable method described in a process source, the author decides the FPF-admission disposition by value. To find the reusable contribution, follow a practitioner through the job. Which local arrangements, people or tools help them, and how? Trace the work with that help changed or withdrawn. Which judgement, operation or result would still be needed? Check whether the proposed method supplies it and where it would fail without the original support. The DRR records that decision and any source-use relation that matters. The governing rule remains in FPF.
 
 Record the following when deciding whether to admit the method:
 
@@ -187,13 +187,13 @@ Reusable process-source methods may contribute beyond semio wording or pattern-a
 
 If the answer is unknown, start with the difficulty and the material available. Use §4's order to present the answer once selected. Filling the Decision block in advance would require the author to guess what the inquiry is meant to establish.
 
-Use a provisional expression to bring a consequential relation into view: juxtapose two cases, arrange competing explanations, trace a dependency, or compare an intended use with the result currently available. E.8:4.2.1.2 and A.6.3.RT.OE supply the expression construction. Identify what the arrangement lets you infer and what remains unsupported. A question mark can make an unresolved interpretation visible; it supplies no premise for choosing one answer.
+Use a provisional expression to bring a consequential relation into view: juxtapose two cases, arrange competing explanations, trace a dependency, or compare an intended use with the result currently available. E.8:4.2.1.2 and A.6.3.RT.OE supply the expression construction. If you have no proposal yet, trace one required result or choice back to what the practitioner receives. What do they still have to find, work out or enter again? Try making a required connection visible, removing a repeated step or supplying a missing fact. To test whether they can do without the fact, vary it while keeping their information fixed. Check whether the result, its grounds or how to obtain it would have to change. Where does each attempt first help or fail? Identify what the arrangement lets you infer and what remains unsupported. A question mark can make an unresolved interpretation visible; it supplies no premise for choosing one answer.
 
 When the evidence reveals several questions inside the original commission, distinguish them and show how their answers bear on the recipient's decision. If the commission calls for a decision, establish who can make it and under what conditions. Where the charter reserves the choice to a board, bring the alternatives and their grounds to the board when that referral is yours. A researcher commissioned only to compare their consequences can give the comparison to its recipient and finish there. For example, agreeing where a decision will be recorded settles its publication only. If the commission also assigns a choice between architectures, compare their consequences for the work they must support. Retain a working table while its distinctions help make or explain that choice.
 
 Before another author relies on the selected answer, resolve each premise that can change its selected obligation, or bound the result so that the remaining uncertainty does not defeat that obligation. If neither is possible, state where the decision must stop. Use the four kernel components and the applicable inspection content in §4.1 to inspect that closure. Material already recoverable in the account need not be copied into another answer column. A source pointer without the needed substantive contribution is not recoverable decision content.
 
-Keep this difference visible in the writing. “The source order for this row is unknown” can be a valid investigation result. “Convert this row using day/month/year” would require the missing premise. Conversely, a settled decision to stop rows with unresolved interpretations that affect the required result and seek clarification can be supported even while their dates remain unknown. What remains open must be compared with the decision being made.
+A missing premise can leave a particular result open while settling when to withhold that result ([§5.1](https://fpf.tools/E.9:5.1)). Ask whether different answers to the open question could change the decision or its grounds. Where they could, state what would settle the difference and which use must wait.
 
 The record carries the resulting problem, selection, reasons and consequences, not every discarded worksheet or the chronology of deciding. Retain a working expression when a later use needs its reasoning or recoverability; otherwise carry its useful result and source return into the decision.
 

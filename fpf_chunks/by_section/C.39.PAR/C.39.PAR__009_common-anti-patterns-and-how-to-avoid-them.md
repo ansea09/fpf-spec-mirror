@@ -6,12 +6,12 @@ section_id: "C.39.PAR:8"
 section_title: "Common Anti‑Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.PAR/C.39.PAR__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.PAR — Change How You Devise Methods"
   - "C.39.PAR:8 — Common Anti‑Patterns and How to Avoid Them"
-line_start: 98001
-line_end: 98006
+line_start: 98293
+line_end: 98298
 dependencies:
   - "B.5.QD"
   - "C.39"
@@ -29,7 +29,7 @@ keywords:
 
 ### C.39.PAR:8 - Common Anti‑Patterns and How to Avoid Them
 
-**“Try a different perspective.”** What do you change and then correct? Try going on without the correction. If that defeats the purpose, how soon could you have seen why? Can you devise the change and the correction together? If the purpose itself is unclear, trace how the part you corrected came about. Could changing an earlier step make the same correction? What else would change? If you know only one way, compare it with leaving the work as it was (§4.2).
+**“Try a different perspective.”** Take a change you keep correcting. Try continuing in thought without the correction. If that defeats the purpose, look for the first sign that you need both changes. Try making them together. If the purpose is unclear, try getting the same correction by changing an earlier step. Show what else would change to the person who can decide how far to go. With only one proposal, compare it with leaving the work as it was ([§4.2](https://fpf.tools/C.39.PAR:4.2)).
 
-**“I can express them all.”** Try moving between two successes. If an intermediate would fail, can it stay private until the joint change is ready?
+**“I can express them all.”** Try moving between two successes. If an intermediate result would fail, find who can see it or act on it. Try preparing the change privately and putting the whole change into effect at once.
 

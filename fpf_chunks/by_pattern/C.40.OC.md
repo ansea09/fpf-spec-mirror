@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.OC.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.40.OC — Characterize a Subject for a Possible Change"
-line_start: 105525
-line_end: 105831
+line_start: 105885
+line_end: 106191
 dependencies:
   - "C.11.CRC"
   - "C.16"
@@ -82,7 +82,7 @@ If those boundaries are missing, use `C.40.OI` and return only after they are ad
 
 #### C.40.OC:4.2 - Select characteristics by decision difference
 
-Start with required measurements. Before adding another, ask what could change the problem, the proposed improvement, whether it is attainable, what must be protected or the advice you would give. Could a change in the recipient’s aim or in the uncertainty of a reading do so without changing the reported value? Trace an actual or intended result to the first step that would use it. While keeping the reported or predicted success the same, vary when the result arrives, who receives it and what that person could do with it. If acting becomes impossible, identify the relation that changed. A delay matters through the time left to respond. A total can conceal a loss to one participant. An average can mask a use that must always succeed. Recover the deadlines, recipients and conditions against which to read the measurements. See §§5.1–5.2.
+Identify any quantities the inquiry is to establish or a rule calls for reporting. Use adequate readings already available where permitted, and carry out any measurement expressly prescribed. Before adding another, ask what could change the problem, the proposed improvement, whether it is attainable, what must be protected or the advice you would give. Could a change in the recipient’s aim or in the uncertainty of a reading do so without changing the reported value? Trace an actual or intended result to the first step that would use it. While keeping the reported or predicted success the same, vary when the result arrives, who receives it and what that person could do with it. If acting becomes impossible, identify the relation that changed. A delay matters through the time left to respond. A total can conceal a loss to one participant. An average can mask a use that must always succeed. Recover the deadlines, recipients and conditions against which to read the measurements. See §§5.1–5.2.
 
 **Which readings would suffice?** Work with the situations that can actually arise. Include relations between parts where their separate readings leave the whole undetermined. Count what the recipient already knows and what else they can learn in time for the required answer or decision. For each possible report, including missing readings, which situations could still look alike to that recipient?
 
@@ -119,7 +119,7 @@ For each selected characteristic, make the applicable points clear to the practi
 7. intended, threshold, exploratory, or comparison reading;
 8. explicitly protected reading or boundary when current;
 9. source, method, and qualification needed for reliance; and
-10. the requirement this reading fulfils or what it could change, alone or with other readings.
+10. what the reading establishes for a question, report or prescribed check, or what it could change alone or with other readings.
 
 Use [`C.16`](https://fpf.tools/C.16:5) when a value, score, sensor indication, rating, or comparison must be made interpretable as a measurement. A display or source link can report or locate a result; reliance needs its measurement basis and supported relation to the subject. A MethodDescription explains a way of obtaining a result without establishing that the result was obtained.
 
@@ -140,7 +140,7 @@ State required authority separately as a condition for proceeding. Include the t
 
 **Can we claim a Pareto improvement?** Compare the same alternatives on all the relevant coordinates. Establish that the new arrangement is at least as good on every one and strictly better on at least one. Incomparability on a coordinate defeats the first condition. Failure to establish a comparison can instead leave the claim open.
 
-For a guarantee under uncertainty, first check that some circumstances fit the evidence. Carry each such possibility through both alternatives ([C.40 §4.8.2](https://fpf.tools/C.40:4.8.2)). Seek any circumstance with a loss or incomparability on one coordinate. Also seek one in which all coordinates tie. Either defeats the guarantee. If we can rule out both throughout the supported range, a strict gain must occur somewhere in each circumstance. Which coordinate improves can vary. To promise one particular gain, establish it throughout (§5.2). Keep the grounds for value judgements explicit. These comparisons need no averaging across unlike scales. The comparison leaves the decision with its holder.
+For a guarantee under uncertainty, first check that some circumstances fit the evidence. Carry each such possibility through both alternatives ([C.40 §4.8.2](https://fpf.tools/C.40:4.8.2)). Seek any circumstance with a loss or incomparability on one coordinate. Also seek one in which all coordinates tie. Either defeats the guarantee. If we can rule out both throughout the supported range, in each case the new arrangement must improve at least one of the characteristics compared. Which coordinate improves can vary. To promise one particular gain, establish it throughout (§5.2). Keep the grounds for value judgements explicit. These comparisons need no averaging across unlike scales. The comparison leaves the decision with its holder.
 
 #### C.40.OC:4.5 - Return characteristic meaning and evidence to owners
 
@@ -158,7 +158,7 @@ Keep the method of measurement, what was actually measured and the result attrib
 
 **What carries over?** Start with the characteristic the recipient will rely on. What was observed, on whom or what, with which help, instrument and procedure? Which of those conditions made the difference you plan to use observable? Which might have produced it? Ask the practice responsible for the receiving measurement to establish the relation to the new subject, conditions, meaning, scale, use and time window, including the uncertainty left after transfer. Without those grounds keep the new reading open. Restrict the dependent claim and retain independently supported results (§§5.1–5.3).
 
-**Did the work change or did our way of reading it change?** If both changed, try applying the new procedure to the earlier work. Can it still be observed under the required conditions? On a scale that admits differences, [recover the intermediate reading](https://fpf.tools/C.16.IR:4.4). Its difference from the old reading gives the effect on the reported value of changing the procedure on the old work. Compare it with the new reading to assess the difference between the two performances under the new procedure. Reversing the order can give a different split. Choose the intermediate reading for the question asked. If no such comparison is warranted, keep the contributions unresolved.
+**Did the work change or did our way of reading it change?** If both changed, trace the new reading back to the events and times it needs. Look for evidence of those events in the earlier work. If the material remains available and suitable, applying the new procedure to it may supply the comparison. Check that its relevant properties have not changed. Otherwise try applying its rule to the earlier records. If the new procedure would itself have changed the work, a calculation on the old records may settle only how those records would score. On a scale that admits differences, [recover the intermediate reading](https://fpf.tools/C.16.IR:4.4). Its difference from the old reading gives the effect on the reported value of changing the procedure on the old work. Compare it with the new reading to assess the difference between the two performances under the new procedure. Reversing the order can give a different split. Choose the intermediate reading for the question asked. If no such comparison is warranted, keep the contributions unresolved.
 
 Carry common sources of error through the comparison. What could the [jointly compatible readings](https://fpf.tools/C.16.IR:4.2) still be? Can the difference reverse, vanish or cross the limit for action? Agreement between two instruments under one condition alone gives no assurance about a new range or a changed subject (§5.2). A survey of available evidence can be complete with an unanswered question. Obtain any new measurement owed. For optional work use A.15.9 and C.11.DUA to compare what it could settle with the burden of specifying, obtaining, checking and using it, including delay and displaced work.
 
@@ -268,7 +268,7 @@ A facility team already has current, source-qualified service, safety, operabili
 A conforming characterization or companion account:
 
 1. **MUST** identify the subject and configuration, receiving use, horizon and scenarios, together with any time stance or evidence window required to interpret or rely on the selected readings.
-2. **MUST** identify the requirement for each characteristic or show what it can change in the inquiry, alone or with others.
+2. **MUST** state which question, reporting duty or prescribed check calls for each characteristic or show what it can change in the inquiry, alone or with others.
 3. **MUST** state the bearer, meaning, Scale or levels, Unit when applicable, and polarity for every relied-on characteristic. Include any time stance or evidence window required by its value, support or measurement claim.
 4. **MUST** distinguish current, intended or exploratory, protected, and unknown readings.
 5. **MUST** keep result, resource, affected-System or distributional, and explicitly protected coordinate families visible when finite comparison is current.
@@ -276,7 +276,7 @@ A conforming characterization or companion account:
 7. **MUST** identify the owner, source, qualification, and uncertainty for every decision-reversing reading.
 8. **MUST NOT** infer measurement Work or a qualified result merely from the presence of a MethodDescription, display, benchmark score, source link or tool output. **MUST** establish the measurement and evidence basis required for the receiving claim, reusing an adequate qualified result.
 9. **MUST** return each missing premise as a bounded request, unknown, narrower claim, blocker, or stop.
-10. **MUST** retain a next measurement, comparison, pattern, owner use, or local reopen condition only where it changes the recipient's continuation or interpretation. A sufficient characterization creates no further-work or omission-record obligation.
+10. **MUST** retain a next measurement, comparison, pattern, owner use, or local reopen condition only where it changes the recipient’s continuation or interpretation or is independently required. A sufficient characterization creates no extra obligation to continue or record omissions.
 11. **MUST NOT** present the characterization as a chosen direction, recommendation, programme, authorization, performed Work, or observed effect.
 12. **SHOULD** make the first useful result readable without requiring the compact form.
 

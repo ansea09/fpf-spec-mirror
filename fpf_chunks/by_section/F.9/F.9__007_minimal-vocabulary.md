@@ -6,12 +6,12 @@ section_id: "F.9:5"
 section_title: "Minimal vocabulary"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9/F.9__007_minimal-vocabulary.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.9 — Relate Local Meanings across Contexts (Alignment and Bridge)"
   - "F.9:5 — Minimal vocabulary"
-line_start: 147873
-line_end: 147889
+line_start: 148301
+line_end: 148317
 dependencies:
   - "A.10"
   - "A.13"
@@ -66,7 +66,7 @@ keywords:
 * **Relation orientation** - how the Bridge kind orders or symmetrically relates its endpoint slots; it is not a use licence.
 * **Use direction** - the ordered `<UseSourceSenseCell, UseReceivingSenseCell>` designated inside one bounded-use claim.
 * **Observed semantic loss** - a difference or counterexample found in evidence. It can bear on a bounded-use claim but is not the use's permitted-loss tolerance.
-* **Permitted-loss tolerance** - the maximum named loss accepted by one proposed use; it is content of that use's C.2.1 claim.
+* **Permitted-loss tolerance** - the losses or combinations of losses that a proposed use accepts, expressed as a bound where applicable; it is content of that use's C.2.1 claim.
 * **Bridge occurrence description** - an independently constituted C.2.1 episteme whose exact EntityOfConcern is one already individuated Bridge occurrence. It describes; it neither makes the predicate true nor supplies occurrence identity.
 * **Bridge Card** - optional claim-bearing packaging. A filled Card may itself be a Bridge description episteme when its C.2.1 triple concerns an actual occurrence; a candidate Card instead modally describes the admitted relation kind and proposed endpoints. The reusable Card layout, registry row, publication form, and carrier remain separate.
 * **CL (Congruence Level)** - optional F.9-local shorthand for the strength of evidence about a stated correspondence. It is not a participant. F.9 sets no use threshold, and the level alone never grants a use.

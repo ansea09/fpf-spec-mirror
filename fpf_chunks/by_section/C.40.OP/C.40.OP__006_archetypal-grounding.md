@@ -6,12 +6,12 @@ section_id: "C.40.OP:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OP/C.40.OP__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.40.OP — Maintain Opportunities and Stepping Stones"
   - "C.40.OP:5 — Archetypal Grounding"
-line_start: 106864
-line_end: 106925
+line_start: 107224
+line_end: 107285
 dependencies:
   - "A.15.9"
   - "C.11.CRC"
@@ -46,7 +46,7 @@ The table is not a Pareto-improvement claim: maintenance demand increases and th
 
 If the index cannot support retrieval, retire that reason for keeping it (§4.2). If the connection remains unknown, the team can investigate it. Either way, the index could still merit upkeep for manual review. Comparing the two changes requires the starting point of each (§4.3).
 
-Suppose retrieval designers can use the index only if the index team changes how it records disagreements. Could a trial still change that design? If the index team learns of the requirement after it commits to an unalterable format, keeping the finished index alone buys no such option. The designers can instead try the proposed representation before that commitment and send back the distinctions they cannot recover. If a revision still fits the time and maintenance budget, test it for manual use as well. What one team must learn from the other changes which work to start first (§4.3).
+Suppose retrieval designers can use the index only if the index team changes how it records disagreements. Could a trial still change that design? If the index team learns which disagreements the retrieval designers need to distinguish only after the format has been fixed for good, keeping the finished index alone buys no such option. The designers can instead try the proposed representation before that commitment and send back the distinctions they cannot recover. If a revision still fits the time and maintenance budget, test it for manual use as well. What one team must learn from the other changes which work to start first (§4.3).
 
 #### C.40.OP:5.2 - A retained question can cease to be a stepping stone
 

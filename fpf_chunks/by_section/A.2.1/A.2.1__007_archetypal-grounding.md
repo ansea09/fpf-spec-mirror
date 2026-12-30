@@ -6,12 +6,12 @@ section_id: "A.2.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.1/A.2.1__007_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.1 — U.SystemRoleAssignment - Contextual System-Role Assignment"
   - "A.2.1:5 — Archetypal Grounding"
-line_start: 5937
-line_end: 6024
+line_start: 6029
+line_end: 6116
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -62,7 +62,7 @@ The two fields designate the species participants. The interval is assertion con
 
 #### A.2.1:5.2 - Repeated Assignment Episodes
 
-Robot-7 is assigned again on the next day under the same species and kind. The predicate does not obtain continuously across the two shifts, so the second shift is another `U.SystemRoleAssignment` occurrence. Reusing one staffing-row identifier cannot collapse the episodes. Now suppose the log is missing overnight. A binding end to the first appointment and a new appointment next day still establish two episodes. Without evidence of either interruption or continuation, the two entries alone leave their number open ([§4.3](https://fpf.tools/A.2.1:4.3)).
+Suppose the controller’s selection of Robot-7 expires at the end of the shift. Next day the controller selects the same robot for the same role under the same rule. No assignment was in force overnight, so this is a second `U.SystemRoleAssignment` occurrence. Reusing one staffing-row identifier cannot collapse the episodes. Now suppose the log is missing overnight. A binding end to the first appointment and a new appointment next day still establish two episodes. Without evidence of either interruption or continuation, the two entries alone leave their number open ([§4.3](https://fpf.tools/A.2.1:4.3)).
 
 #### A.2.1:5.3 - Motor Assigned as Drive
 

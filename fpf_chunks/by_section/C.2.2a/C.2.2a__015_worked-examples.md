@@ -6,12 +6,12 @@ section_id: "C.2.2a:13"
 section_title: "Worked Examples"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.2a/C.2.2a__015_worked-examples.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2.2a — Language-State Chart over U.CharacteristicSpace"
   - "C.2.2a:13 — Worked Examples"
-line_start: 60050
-line_end: 60073
+line_start: 60156
+line_end: 60179
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -58,7 +58,7 @@ Use `Pump-alert-21` from C.2.LS:13.1 to compare the three stated diagnostic alte
 - use condition under C.2.6: the console connects the alert to the operator's acknowledgement and diagnostic-check selection; this is stated beside the coordinates;
 - `RepresentationFactorBundle = {local, sparse, symbolic}` for the alert's indicator-code component only: one of eight named units is active, the fixed decoder gives its report label, and the active fraction `1/8` meets the example's local sparse criterion. C.2.LS:13.1 supplies the unit order, decoder, and criterion.
 
-Keep `CD1` for the alert. If the revised diagnosis note uses an accepted reference reading of 72 kPa for the same sample t21 to exclude sensor bias under this rule and retains the other alternatives, assign `CD2` to that note. The question remains fully stated. The code, expression properties and operator-loop connection are unchanged.
+Keep `CD1` for the alert. If the revised diagnosis note uses an accepted reference reading of 72 kPa for the same sample t21 to exclude sensor bias under this rule given the prediction for that alternative in C.2.LS §13.1 and retains the other alternatives, assign `CD2` to that note. The question remains fully stated. The code, expression properties and operator-loop connection are unchanged.
 
 Keep the live responses explicit in the route-bearing seam publication. Before publishing an endpoint-subject-qualified work record or reliance record, test the applicable downstream pattern's conditions; these chart readings do not decide that result.
 

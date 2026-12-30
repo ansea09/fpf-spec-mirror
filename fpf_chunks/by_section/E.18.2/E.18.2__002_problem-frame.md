@@ -6,12 +6,12 @@ section_id: "E.18.2:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.2/E.18.2__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.18.2 — Transformation Flow Mathematical Description"
   - "E.18.2:1 — Problem frame"
-line_start: 137047
-line_end: 137097
+line_start: 137457
+line_end: 137507
 dependencies:
   - "A.10"
   - "A.15"
@@ -40,11 +40,11 @@ keywords:
 
 Use this pattern to describe exactly one selected subject mathematically. That subject is a transformation-flow structure or a network of such structures. The description may focus on an independently identified part of that subject. Section 4.2 distinguishes expression families by the structure and use they expose.
 
-A **graph representing selected creation relationships** can show who built a rig, who used it to equip an assembly cell, and where a report from that cell led to a later revision. Label what each edge represents. An edge recording use of a shared tool gives different information from a part–whole edge. A node for commissioning may expose only the calibrated output or open onto the operations producing it. Choose the detail needed for the inquiry and state what a collapsed node retains. A graph whose nodes name only creator systems can describe a selected structure of those systems under A.22 and C.29. Use E.18.2 when the graph maps positions and relations in one selected transformation flow or network of flows. E.18.NET:1 shows what makes the commissioning and assembly flows members of such a network.
+In a **graph representing selected creation relationships**, label each edge with its relation and direction where applicable. To trace an input to its source, read back along the link without reversing the relation. To show that the thing used or its supplier is a part, identify the whole and establish that relation separately. Choose the detail needed for the inquiry and state what a collapsed node retains. A graph whose nodes name only creator systems can describe a selected structure of those systems under A.22 and C.29. Use E.18.2 when the graph maps positions and relations in one selected transformation flow or network of flows. E.18.NET:1 shows what makes the commissioning and assembly flows members of such a network.
 
 The primary EntityOfConcern of this pattern is the mathematical description `TransformationFlowMathematicalDescription@Context`: a `C.2.1 U.Episteme` specialization whose described ontic subject is exactly one selected `TransformationFlowStructure` under E.18 or one selected `TransformationFlowStructureNetwork@Context` under E.18.NET.
 
-The one-TFS and network reference branches are mutually exclusive; `CandidateMathObject`, `ExpressionKind`, `MappingMode`, `PreservedStructure`, `LostStructure`, and `DeclaredUse` are fields of the description record, while `PublicationFaceRef?` references a separate E.17 publication face.
+The one-TFS and network reference branches are mutually exclusive; `CandidateMathObject`, `ExpressionKind`, `MappingMode`, `PreservedStructure`, `LostStructure`, and `DeclaredUse` are fields of the description record. For instance, a drawing may show which cells the team calibrated yet leave out which rig it used on each (§4.1). The field `PublicationFaceRef?` references a separate E.17 publication face.
 
 A single diagram can present several of the five values below. Identify which value the claim concerns.
 

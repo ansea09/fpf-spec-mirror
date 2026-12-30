@@ -6,12 +6,12 @@ section_id: "A.6.RO:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RO/A.6.RO__013_relations.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.RO — Choose Which Reporting Options to Offer Together"
   - "A.6.RO:12 — Relations"
-line_start: 19133
-line_end: 19138
+line_start: 19255
+line_end: 19260
 dependencies:
   - "A.4"
   - "A.6"

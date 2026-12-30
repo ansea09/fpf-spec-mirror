@@ -6,12 +6,12 @@ section_id: "C.28:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28/C.28__007_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.28 — CausalUse-CAL: Causal-Use Questions, Identification, and Realizability"
   - "C.28:5 — Archetypal Grounding"
-line_start: 77319
-line_end: 77434
+line_start: 77473
+line_end: 77588
 dependencies:
   - "A.10"
   - "A.15"
@@ -52,7 +52,7 @@ keywords:
 
 ### C.28:5 - Archetypal Grounding
 
-**System.** Higher completion among recipients of X than other eligible users in the same period gives a group difference. With recipients alone use :4.16. For deployment examine assignment, comparison and conditions of use.
+**System.** Higher completion among recipients of X than other eligible users in the same period gives a group difference. With recipients alone use :4.16. Before relying on the difference for deployment, compare the proposed use with the study. Check who would get X instead of what alternative, how it would be delivered and what would count as completion. Check what warrants attributing the difference to X (§§4.4, 4.9).
 
 **Counterfactual fairness.** For this claim after a policy change, recover the rung, estimand and extra identification assumptions. If using an estimate, check consistency too. Missing grounds reduce support even with more data. D.5 makes the audit judgement in `BiasAuditReport@Context`.
 
@@ -95,7 +95,7 @@ The two compatible models give different values of `E[Y|do(X=1)]-E[Y|do(X=0)]`. 
 
 For this stipulated population law with consistency and binary outcomes, every observed 0 under action 0 gives the interval `[0,1]`. So does every observed 1 under action 1. The mean gain therefore lies in `[0,1]`, with M0 and M1 attaining the endpoints. This rules out a negative mean effect but leaves open whether the mean improves by at least 0.25.
 
-An intervention changing X in the same target population would separate the predictions of M0 and M1. To establish what evidence we could obtain, check assignment, measurement and whether the intervention would preserve the other mechanisms (§§4.3–4.4).
+Set X to 1 throughout the same target population. M0 predicts a probability for Y = 1 of 0.5 and M1 predicts 1. Merely replacing X with an independent fair draw would leave the marginal probability of Y = 1 at 0.5 in both models. In that experiment, compare outcomes by assigned value. To establish what evidence we could obtain, check assignment, measurement and whether the intervention would preserve the other mechanisms (§§4.3–4.4).
 
 **Replayable sensor case: observation and intervention.** Let `H` denote binary high load and `S` a binary alarm. Stipulate `P(H=1)=0.5`, `P(S=1|H=1)=0.9` and `P(S=1|H=0)=0.1`. Bayes' rule gives `P(H=1|S=1)=0.9` and `P(H=1|S=0)=0.1`. These are observational questions about the stated joint distribution.
 
@@ -111,7 +111,7 @@ For the same past episode, conditioning on the alarm that actually sounded and t
 
 **Constructed non-DML estimate.** A randomized trial cites `random_assignment_identification_4`, `trial_data_8`, `DifferenceInMeansMethod_2`, `standard_error_result_5`, and its attrition sensitivity check. It needs no orthogonal-score, nuisance-model, or cross-fitting fields. The estimate supports only the declared population, outcome, assignment, and follow-up window.
 
-**Constructed representation case.** `WardStateRepresentation-4` derives three state variables from monitor traces through `WardStateAbstractionMethod-2`. Its intervention-validity result covers dosage interventions, its invariance result covers the two hospitals in the training and hold-out comparison, and its query-preservation result passes the declared one-step counterfactual query but fails the long-horizon query. Use the representation for that first query. Performance under a policy still needs identification and evidence for the target. Recheck preservation for a new hospital, sensor scheme or intervention family.
+**Testing a proposed representation.** A staffing record gives the hours available each day. Move some hours from the early shift to the late one without changing the total. Can the early shift still carry out the proposed intervention? If the answer changes, retain the timing or restrict the claim to what holds across the permitted allocations (§4.6). Even when both shifts can act, follow the change through later work. If a later answer changes, a representation adequate for the first decision may still fail for the longer horizon. For performance under a policy establish identification and evidence for the target. Check the correspondence again for another site, measurement scheme or family of interventions.
 
 An authenticated meter log can establish a reading when calibration, configuration and time match the question, even if the operator is unnamed. Two reports copied from that reading share one observation. Which additional fact would we need to attribute the reading to a named operator (§4.8)?
 
@@ -151,7 +151,7 @@ To switch A to C the dispatcher need only know whether B was proposed. Both othe
 | simulation used causally | “The validated model supports this conditional comparison. We have no field or intervention evidence from it.” |
 | metric-only fairness | “Disparity measured. Causal fairness open.” |
 | logged policy | “Evaluation covers these policies and overlap. Optimality open.” |
-| cross-rung benchmark | “Questions differ. Publish the bridge and loss, qualify parity or abstain.” |
+| cross-rung benchmark | “Trace each comparison to its question. State the grounds for carrying any part of the result across, and what remains open. Qualify parity or abstain.” |
 
 **What would it take to defend the stronger claim (§4.16)?**
 

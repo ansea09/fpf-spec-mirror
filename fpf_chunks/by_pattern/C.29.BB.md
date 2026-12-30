@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.29.BB.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.29.BB — Construct a Balance across a Boundary"
-line_start: 81030
-line_end: 81271
+line_start: 81208
+line_end: 81449
 dependencies:
   - "A.3.3.TR"
   - "C.11.DUA"
@@ -32,7 +32,7 @@ Use this pattern when you need to relate a total's change over an interval to tr
 
 A change in a total can leave open where the amount is held, when it was available and whether the separate records agree. Which of those distinctions does the recipient need?
 
-The Method constructs a balance for an additive quantity over an interval and collection of parts. Its first result can be a predicted total, a bound, a missing-transfer question, or a computational update that preserves the supplied balance. The construction may describe a physical region, a defined population or a mathematical partition; identify which one answers the working question.
+The Method constructs a balance for an additive quantity over an interval and collection of parts. Its first result can be a predicted total, a bound, a missing-transfer question, or an update whose effect on the total agrees with the transfers, creation and removal specified by the model. The construction may describe a physical region, a defined population or a mathematical partition; identify which one answers the working question.
 
 The reader needs the quantity's meaning and enough arithmetic to combine amounts with signs. A physical application also needs storage and transfer laws. A rate or field calculation needs the calculus used by that model.
 
@@ -60,7 +60,7 @@ Adding local equations works only after their quantities, intervals and shared t
 
 #### C.29.BB:4.1 - Choose an additive quantity and a common interval
 
-Start from where and when the recipient needs the result. Identify what would count there and which things belong to that total. Choose the quantity Q, its unit or counting rule and the interval. When the boundary is yours to choose, try treating a consequential exchange as an internal transfer by including both sides. Can you then recover the requested total from the larger amount and what was added? At a smaller boundary, net transfers and internal production or removal can establish the change in stock. To obtain an ending stock from that change, also establish the starting stock or a sufficient bound. An observation of the ending stock can settle the question directly. Choose the boundary whose terms and return to the requested quantity can be established. Let S consist of disjoint included parts, or account for overlap before summing.
+Start from where and when the recipient needs the result. Follow one item or amount to the point of use. Test a doubtful inclusion by tracing who could use it there and when. For a physical inventory or a count specified independently of use, apply its own inclusion rule. Choose the quantity Q, its unit or counting rule and the interval. When the boundary is yours to choose, try treating a consequential exchange as an internal transfer by including both sides. Can you then recover the requested total from the larger amount and what was added? At a smaller boundary, net transfers and internal production or removal can establish the change in stock. To obtain an ending stock from that change, also establish the starting stock or a sufficient bound. An observation of the ending stock can settle the question directly. Choose the boundary whose terms and return to the requested quantity can be established. Let S consist of disjoint included parts, or account for overlap before summing.
 
 For disjoint parts with amounts q_i, additivity means that Q(S) = sum q_i. What warrants adding them? For a count, assign each included member exactly once at the instant in question (§5.2). For physical storage, derive the additive amount from the material, state and physical law (§5.1). For averages, recover the underlying amounts with the appropriate weights (§5.3).
 
@@ -86,7 +86,7 @@ Write each included part's change using the terms. Sum those equations. Matching
         = total inward transfer - total outward transfer
           + internal production - internal removal.
 
-Where both local balances use the same internal transfer, its two terms cancel even while its value is unknown. Two independently kept records can disagree about that value. For a reconciliation, establish what should agree across the boundary. The order can concern totals for the same quantity and interval, a particular batch, or individual handovers. Use evidence that resolves the requested difference.
+Where both local balances use the same internal transfer, its two terms cancel even while its value is unknown. Two independently kept records can disagree about that value. To reconcile them, check where each reading was taken and which events it includes. For a total, match the quantity, boundary and interval. For a particular batch or handover, link the records to that event, for instance by matching identifiers and times and accounting for any delay.
 
 The transfer terms are amounts over the interval. A rate must be integrated over that interval, or multiplied by its duration when the rate is constant. The signs follow the boundary.
 
@@ -100,7 +100,7 @@ Use the finite-interval form for discrete events or when a rate description adds
 
 This calculation holds for changes fixed independently of the opening amount. For one opening amount that must work across several such histories, intersect their intervals too. If an action depends on a reading or the stock itself, follow the changes that can actually ensue from each starting amount and available response ([C.43 §4.3](https://fpf.tools/C.43:4.3)).
 
-A closed boundary eliminates crossing terms only when the model excludes those exchanges. Constancy of Q additionally requires net internal production and removal to cancel. Preserve that premise in any conservation conclusion.
+A closed boundary eliminates crossing terms only when the model excludes those exchanges. To conclude that Q stays constant when nothing crosses the boundary, also show that creation and removal inside cancel over every interval in question.
 
 #### C.29.BB:4.4 - Redraw the boundary by reclassifying the same exchanges
 
@@ -124,11 +124,11 @@ For observations, subtract the change predicted by the recorded transfers and in
 
 Resolve a remaining term when the commission requires it or when it could change the answer enough to justify the work. A bound that settles the decision is a usable result. If only the decision is due and it tolerates the remaining uncertainty, you can leave the cause open. If an explanation is also due, return to the evidence it needs.
 
-#### C.29.BB:4.6 - Preserve the balance in a computation and return its result
+#### C.29.BB:4.6 - Check the computed change in the total and use the result
 
 When implementing a partitioned calculation, represent a shared transfer consistently on both sides. Use the same orientation, interval and quantity conversion. Recover total amounts with the cell volumes or population weights before comparing them. To find how much must be kept available at once, include each temporary store from the moment it receives a contribution until it can release it. [Compare keeping, forwarding and regenerating it](https://fpf.tools/MMP.22:4.4) if the computation can change.
 
-Derive the aggregate change from the proposed updates. If a numerical approximation changes the balance, determine whether the discrepancy fits the receiving use or repair the update. Balance preservation addresses one property of the computation; accuracy of the local solution requires its own approximation argument.
+Derive the aggregate change from the proposed updates. If a numerical approximation changes the balance, determine whether the discrepancy fits the receiving use or repair the update. Matching the total change can leave the amounts on both sides of a transfer wrong. To use the local results, also justify the accuracy of the transfer and the local updates.
 
 Return the total, bound or identified missing contribution with the quantity, boundary and assumptions needed to use it. For a further question about a local maximum, delay or available action, retain or recover the component information or other grounds that the new question requires. A direct law or bound can already settle it.
 
@@ -162,7 +162,7 @@ If the line's increase is known only to lie between 0 and 2 L, the final tank to
 
 Reverse the question. Suppose the tank measurements show 43 L at the end and the net recorded external inflow was 5 L. Starting from 40 L leaves 2 L to account for outside the tanks. If the line began empty and could have retained 0 to 2 L, unrecorded net outflow from tanks and line together could be anywhere from 0 to 2 L, assuming exact amounts and no production or removal inside. These data rule out unrecorded net outflow above 2 L. They still permit all 2 L to be in the line. To diagnose leakage, distinguish storage and other unrecorded exchanges.
 
-#### C.29.BB:5.2 - Moving and reworking a job preserve one count but change its distribution
+#### C.29.BB:5.2 - Sending a job back changes the stage counts without adding a job
 
 Count accepted jobs that have not yet been completed. Each job occupies one of two stages, including any processing position in that stage. Initially A contains 6 jobs and B contains 4. Counting a completion as an internal removal means we record no second exit for it (§4.2). A different rule is needed in a vessel where a reaction consumes one substance. Its amount can drop without an outlet, even when total mass stays fixed.
 
@@ -182,7 +182,7 @@ If 2 of B's remaining jobs return to A for rework before the endpoint, the stage
 
 If the question instead counts separately created work orders, specify that new population and its creation rule. A parent job and two newly opened orders cannot be mixed into the earlier job count without changing its meaning. The next operations-management question may need workload or completion-time modeling in addition to this balance.
 
-#### C.29.BB:5.3 - One shared transfer preserves the computational total
+#### C.29.BB:5.3 - Two wrong local amounts can give the right total
 
 Two computational cells store amounts 10 and 20. One step adds 5 from outside to cell A, removes 2 from cell B, and transfers 3 from A to B. Using one transfer amount gives
 
@@ -192,7 +192,7 @@ Two computational cells store amounts 10 and 20. One step adds 5 from outside to
 
 Suppose A subtracts 3 but B adds 2.9. The resulting total is 32.9; the inconsistent interface updates lose 0.1 in that step. Repairing the shared amount restores the aggregate balance. Whether the transfer approximates the intended transport well remains a separate question.
 
-Now let both sides use 2.9. The result is A'=12.1, B'=20.9 and total 33. The aggregate balance holds, but the supplied transfer of 3 requires the local values 12 and 21. Agreement between the two interface amounts preserves the total; their accuracy must be established for the requested local result.
+Now let both sides use 2.9. The result is A'=12.1, B'=20.9 and total 33. The aggregate balance holds, but the supplied transfer of 3 requires the local values 12 and 21. The two entries for the internal transfer cancel in the sum even when both are wrong. To check the local results, compare each entry with the specified transfer.
 
 If the cells store average densities, first multiply by their volumes to obtain the amounts. Summing unequal-volume cells' densities would test another quantity.
 
@@ -232,13 +232,13 @@ The total compresses information. Local capacity, spatial extremes, causal respo
 
 The difficulty is constructing what is added and what cancels. Once compatible local equations are supplied, summing them is elementary; selecting parts, quantities and shared exchanges is the work that makes the sum useful.
 
-A.3.3.TR constructs state-change rules and demonstrates cancellation of internal forces. This pattern develops the choice and revision of a balance boundary across different quantities and descriptions. C.29.1 handles result transfer between mathematical accounts; the present construction explains why the aggregation preserves a total and what must be restored for a smaller-boundary question.
+A.3.3.TR constructs state-change rules and demonstrates cancellation of internal forces. This pattern develops the choice and revision of a balance boundary across different quantities and descriptions. C.29.1 handles result transfer between mathematical accounts. Here we establish which amounts can be added, why the internal transfers cancel and what further information the smaller region requires.
 
 The finite-interval relation is the first construction because it works for discrete events as well as physical storage. Differential and field forms require the subject's regularity and transport assumptions. This separation keeps an elementary count accessible while leaving richer physical and numerical constructions available.
 
 ### C.29.BB:11 - SoTA-Echoing
 
-[OpenStax, University Physics Volume 1, §14.5](https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics) derives fluid continuity from mass flow and uses constant density to pass to volume flow. We **adopt** that condition in §4.1 and **adapt** the equal-flow calculation by retaining any change in storage (§5.1).
+[OpenStax, University Physics Volume 1, §14.5](https://openstax.org/books/university-physics-volume-1/pages/14-5-fluid-dynamics) derives fluid continuity from mass flow and uses constant density to pass to volume flow. In §5.1 one constant density makes volume proportional to mass throughout. Retain any change in storage when comparing the two flows (§§4.1–4.3).
 
 [Sonin, On Choosing and Using Control Volumes (2001), Methods 1–6](https://ocw.mit.edu/courses/2-25-advanced-fluid-mechanics-fall-2013/1657c64b3737c8d35e5905ea21702c6b_MIT2_25F13_On_Choo_and_Usi.pdf) compares fixed and moving boundaries for the same piston-driven flow. The constructions obtain the same exit speed while changing accumulation and crossing terms. A boundary through the piston makes one formulation require a density-discontinuity treatment. We **adopt** the relative normal speed for advection in §4.3. For the mass of one species, [MIT, Transport Processes in the Environment, §2, equation 4](https://ocw.mit.edu/courses/1-061-transport-processes-in-the-environment-fall-2008/5536a0bf7f3bd0b21fde2169b93a4b5a_lec_02.pdf#page=4) separates advection and diffusion. On moving the control surface, adjust the velocity in the first term. The second still measures transport relative to the fluid. When the available data are transfers over an interval, the finite sum also works for counts and computational updates.
 
@@ -254,7 +254,7 @@ Reconsider the quantity, boundary or balance form when membership changes, neede
 
 - **C.29 - Mathematical Lens Use:** identifies the subject correspondence and the consequences that may be carried back from the mathematical balance.
 - **A.3.3.TR - Construct a Rule for State Change:** supplies the broader construction of state evolution; this pattern develops an additive change account.
-- **C.29.1 - Mathematical Result Transfer:** preserves operations and requested results when changing mathematical accounts, including an aggregation that loses local values.
+- **C.29.1 - Mathematical Result Transfer:** determines whether a calculation in one account answers a question posed in another, even when a total is available and the local values have been lost.
 - **C.29.2 - Computational Formulation:** constructs the computation and its approximation conditions; the balance test here checks its aggregate update.
 - **B.5.MPC.R:** coordinates a changed question across physical, mathematical and computational accounts when revising the balance requires more than an arithmetic update.
 - **E.18.2 - Transformation Flow Mathematical Description:** applies when the balance mathematically describes a transformation-flow structure or network.

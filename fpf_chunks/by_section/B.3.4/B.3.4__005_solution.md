@@ -6,12 +6,12 @@ section_id: "B.3.4:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.3.4/B.3.4__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.3.4 — Can Earlier Evidence Still Support This Use? — Evidence Decay and Epistemic Debt"
   - "B.3.4:4 — Solution"
-line_start: 51124
-line_end: 51193
+line_start: 51177
+line_end: 51246
 dependencies:
   - "A.10"
   - "B.3"
@@ -84,7 +84,7 @@ Trace a changed premise to the conclusions that use it. Check their subjects, co
 
 **Will the successor have to run the test again?** Separate the observation, the rule for interpreting it and the right to rely on it. If the rule changed, what performances fit the record? If at least one fits and all give the same revised verdict, the record can settle it now (A.6.0 §4.10.1). For a changed method, establish whether the answer carries over on that input (B.3.5 §4.1). A qualification that has since lapsed may cover the original measurement. Check whether the intended use requires qualification at measurement, at decision or both.
 
-If access will end, can an authorized participant secure the needed records and rights before the supplier leaves? For a new trial, who can specify the input, when will the result reach the chooser, and can the old support expire first (B.1.2 §4.3, B.1.4 §2.1)? If the required configuration is no longer available, can another supply the evidence? When the choice of configuration depends on what each participant can distinguish, price access and that information together (C.40 §4.11.3).
+If access will end, can an authorized participant secure the needed records and rights before the supplier leaves? For a new trial, who can specify the input, when will the result reach the chooser, and can the old support expire first (B.1.2 §4.3, B.1.4 §2.1)? If the original configuration is no longer available, work back from the claim to the settings and connections the test must cover. Check whether another configuration reproduces them or supports a bound that settles the question. If the terms require testing the original configuration itself, use §4.4 for that obligation. When the choice of configuration depends on what each participant can distinguish, price access and that information together (C.40 §4.11.3).
 
 Distinguish a review due, a defeated premise and a restricted use. Assess adverse findings now. Establish what a displayed status records before using it to decide any of these questions (B.3 §4.6).
 

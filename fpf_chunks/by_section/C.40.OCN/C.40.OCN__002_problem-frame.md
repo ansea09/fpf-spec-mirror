@@ -6,12 +6,12 @@ section_id: "C.40.OCN:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OCN/C.40.OCN__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.40.OCN — Construct a Bounded Opportunity"
   - "C.40.OCN:1 — Problem frame"
-line_start: 104980
-line_end: 104989
+line_start: 105340
+line_end: 105349
 dependencies:
   - "A.15.9"
   - "C.11"
@@ -30,7 +30,7 @@ keywords:
 
 Use this method when you are deciding **what might be worth making possible**. A new capability has appeared, a restriction has changed or familiar options leave someone’s work unfinished. You may be exploring your own future work. A separate adviser is optional.
 
-**Where to start.** Where does work stall? What must someone obtain before the next step? If a restriction has changed, revisit work it used to prevent. For a new capability, name an effect it could produce. Look for signs of that effect or its absence in instructions or accounts of failed attempts (C.40.NU §4.2). Who might do what differently with the contribution you propose? Could its supplier provide it in the conditions where the difference matters? Look for the first place where the answers pull apart. Changing what is offered can reveal another use. Changing the use can reveal a simpler offer.
+**Where to start.** Work back from the result a job requires. Try starting each step with what would be available then, even before a first attempt. Look also for a step that waits, repeats work or uses costly help. Compare what that step needs with what its performer can obtain in time. If a restriction has changed, revisit work it used to prevent. For a new capability, name an effect it could produce. Look for signs of that effect or its absence in instructions or accounts of failed attempts (C.40.NU §4.2). Who might do what differently with the contribution you propose? Could its supplier provide it in the conditions where the difference matters? Look for the first place where the answers pull apart. Changing what is offered can reveal another use. Changing the use can reveal a simpler offer.
 
 Return a possible contribution, the conditions under which it would matter and what it would take to obtain it. A conditional possibility with one decisive question can already be useful. Establish separately any commitment, actual provision and benefit. For advice to a client, a strategic decision or procurement, use the relevant professional method and authority.
 

@@ -6,12 +6,12 @@ section_id: "F.4:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.4/F.4__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.4 — SystemRoleKindDescription — Describing an Exact System-Role Kind"
   - "F.4:4 — Solution"
-line_start: 146047
-line_end: 146122
+line_start: 146479
+line_end: 146554
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -102,7 +102,7 @@ A description can suffice for recognition. For classification check the candidat
 | What durable name should the kind or description have? | F.18 and F.5 |
 | Can a claim about one kind serve a purpose stated in terms of another? | C.3.3 to test a directional correspondence between distinct kinds |
 | How are two exact source-local senses related? | F.9 to test the proposed relation between exact F.17 `SchemeSenseCell` values with distinct meanings |
-| How is an episteme used in evidence, source, requirement, status, publication, or assurance claims? | The exact direct relation |
+| How does an episteme figure in a claim about evidence, a source, status, publication, assurance or the use of a clause? | Identify the direct relation. Trace the claim back to the clause. Is the claim reporting what the clause says, quoting or paraphrasing it? Did someone use the clause to derive a conclusion or to test a proposal? Several uses may apply. For a binding rule, establish what gives it force here and whether this work falls within its scope (§7.3 and F.18:4.2d). |
 | Which relation position admits which filler kind? | A.6.5 and A.6.RSIR |
 
 F.4 points to these loci; it does not copy their ontology.
@@ -115,7 +115,7 @@ Write a description in this order:
 
 1. Name the described local system-role kind and state its candidate domain, operative membership distinction, one useful member/non-member boundary, and continuity rule. Record source or practice provenance only when it helps the reader locate or compare the definition.
 2. Name the current `KindSignature` edition and effective reference scheme.
-3. Give one short recognition paragraph, including the broad A.1 system range when a cold reader could narrow it incorrectly.
+3. Give one short recognition paragraph. Start with the work the criterion concerns. Say whether it requires the ability to perform it, actual performance or another condition. To show the boundary in step 1, try a candidate in the domain that meets the criterion. Vary how it contributes and try to make one condition of membership fail while keeping the candidate in the domain. Check whether it still qualifies by another route. Use a near miss if possible, or explain the boundary by the rule itself. Include the broad A.1 system range when a cold reader could narrow it incorrectly.
 4. Recover the conditions of membership from the current signature. Which must hold together and which can replace one another? If asked about a particular system, check applicability and apply the conditions to that system (§4.1). When several parts contribute, establish how their contributions together meet the condition on that system. To shorten the description, try omitting one distinction at a time. Restore it if a member could be excluded, a non-member admitted or a required judgement left open. Test each omission against what remains. This can give a sufficient account without establishing that it is the shortest possible.
 5. State an explicit boundary when the current use could otherwise confuse the description with classification, assignment, capability, Method, Work or another neighboring claim.
 6. Add neighboring references only when the receiving use depends on them.

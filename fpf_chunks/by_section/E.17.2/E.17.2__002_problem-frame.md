@@ -6,12 +6,12 @@ section_id: "E.17.2:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.2/E.17.2__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.17.2 — TEVB - Project-local Typical Engineering Viewpoint Bundle Template for Holons"
   - "E.17.2:1 — Problem frame"
-line_start: 132310
-line_end: 132320
+line_start: 132727
+line_end: 132737
 dependencies:
   - "A.22"
   - "A.6.3"
@@ -33,9 +33,9 @@ keywords:
 
 Engineering descriptions repeatedly ask four different questions about one holon:
 
-1. **Functional:** what transformations, capabilities, and effects characterize what the holon can or is intended to do?
+1. **Functional:** what effect does this holon or its use have, or what effect is sought? Which transformations or capabilities, if any, support the claim, and to what do they belong?
 2. **Procedural:** what methods, orders, states, concurrency, failures, and recovery rules characterize how relevant behavior unfolds?
-3. **Allocation-responsibility:** which admitted Systems and local system-role kinds relate to the holon’s behavior? Which current C.3.2 judgments, obtaining assignments, capabilities, transformations, and separately governed responsibility relations or selected structures relate to it? Each such C.3.2 judgment says that one System counts under a kind for one `KindSignature` edition and context slice.
+3. **Allocation-responsibility:** which Systems are involved in the proposed or actual work, and how does each relate to the holon? Distinguish intended, possible and actual action where it matters. Which local system-role kinds, current C.3.2 judgments, obtaining assignments, capabilities, transformations and separately governed responsibility relations or selected structures apply? Each such C.3.2 judgment says that one System counts under a kind for one `KindSignature` edition and context slice.
 4. **Module-interface:** what constituent holons, interfaces, dependency structures, substitutability conditions, and change rules characterize its construction?
 
 The questions recur across hardware, software, organizations, and mixed systems. Their answers may appear as prose, models, diagrams, cards, or publications, but those forms do not identify the viewpoints or make an episteme a view.

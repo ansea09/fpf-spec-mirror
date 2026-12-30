@@ -6,12 +6,12 @@ section_id: "A.15.7:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.7/A.15.7__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.15.7 — Situation-Responsive Work Steering and Next-Action Selection"
   - "A.15.7:5 — Archetypal Grounding"
-line_start: 36745
-line_end: 36798
+line_start: 36786
+line_end: 36839
 dependencies:
   - "A.10"
   - "A.13"
@@ -37,9 +37,9 @@ keywords:
 
 The DJ is already performing. Follow the choice of the next track to distinguish a method for steering ongoing work from the particular action selected as the music and crowd change.
 
-In this constructed case, assume the full A.15.1:4.1 admission basis is independently established for one performance from 20:00 to 21:00 UTC on 20 July 2026, including that occurrence's A.1:4.2 common construction. Its complete history satisfies the declared local containment predicate's boundary, window and applicability conditions for the admitted System `EventService-1`. The independently identified performer System is the DJ. The local `SetPerformerRole` criterion requires control over track selection and transition; the observed behavior satisfies it independently of the Work label. The declared `SetPerformanceAssignment` species assigns that kind when event designation and control of the set's playback obtain. Both stipulated facts establish `RA-DJ-Set1` for the stated set and window.
+In this constructed case the set is scheduled for 20:00–21:00 UTC on 20 July 2026. Take the moment of choice as the cutoff. Assume the A.15.1:4.1 grounds for admitting `SetWork-1 : U.Work` through that point, including the A.1:4.2 construction. The DJ has performed under `EventPerformanceMethod-1` since 20:00. The history so far meets the local containment conditions for `EventService-1` throughout that interval. Recheck at closure.
 
-The performance history shows the DJ following the independently identified `EventPerformanceMethod-1`. With admission established, identify `SetWork-1 : U.Work` and assert its grounded domain-Method enactment and containing-System relation. No assignment-bound attribution is requested.
+The DJ controls selection and transitions, meeting the local `SetPerformerRole` criterion. Event designation and control of playback establish `RA-DJ-Set1` under the local `SetPerformanceAssignment` rule. No assignment-bound attribution is requested.
 
 The DJ is already performing under that Method. The current track is ending, the DJ hears that room response has fallen, one promised genre constraint applies, and three known tracks fit the remaining time. In this set the promised dance genre must continue through the transition. One track would change genre. Of the two tracks in that genre, one opens without a beat. The other opens with the four-beat pulse the DJ can still hear the dancers clapping. In the headphones the next downbeats align. The DJ chooses the track with that pulse and will hold the current loop if the decks drift apart before the change.
 
@@ -49,7 +49,7 @@ For a short answer under §4.4, call the track with the matching beat B. “Choo
 
 #### A.15.7:5.2 - Social dance or jazz
 
-During one performance, a participant recognizes a familiar phrase ending and chooses a contribution that fits the domain Method and the other participants' current response. A quick forecast is enough because the contribution is reversible and the next cue arrives while the participant can still correct it. If several materially different contributions need comparison, the chooser forms a current option set and opens `C.11`; otherwise no formal comparison record is needed.
+During a performance, a participant recognizes a familiar phrase ending. A brief response fits the domain Method and the others’ current contributions. A quick forecast suffices here because the next cue will come in time to adjust the continuation and the response respects the limits until any adjustment can take effect. A later adjustment cannot undo a missed entrance. If the timing of this entrance matters, check it before committing (§4.2, step 5). Compare materially different contributions under `C.11` when that comparison could change the choice.
 
 The performers, deciding System, musical or movement material, interaction, Methods, and Work occurrence remain distinct. “Improvisation” is a retrieval word here, not a universal Method or permission for random variation.
 
@@ -63,7 +63,7 @@ If the organization's admitted case-handling Method already includes this steeri
 
 #### A.15.7:5.4 - AI recommendation
 
-An AI system proposes an inspection action. A sensor condition has changed since the model's last input. The deciding System can refresh the input and check the proposal against the current Method and safety constraints, use a safe fallback or stop. Keep the model and proposal distinct from the Systems using them. Identify who proposed, decided and acted, even if one System did all three. A confidence score establishes neither those roles nor current validity, capability or authority.
+An AI system proposes an inspection action. A sensor condition has changed since the model's last input. The deciding System can refresh the input and check the proposal against the current Method and safety constraints, use a safe fallback or stop. Keep the model and proposal distinct from the Systems using them. Identify who proposed the action and who can decide. Check who may and can carry it out in time, allowing for later allocation (§4.2, step 6). For an account of the decision or performance, establish who actually decided or acted, even if one System did all three. A confidence score establishes neither those roles nor current validity, capability or authority.
 
 #### A.15.7:5.5 - Can we remove a service nobody books?
 

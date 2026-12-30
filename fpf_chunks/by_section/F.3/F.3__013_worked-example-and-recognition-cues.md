@@ -6,12 +6,12 @@ section_id: "F.3:12"
 section_title: "Worked example and recognition cues"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.3/F.3__013_worked-example-and-recognition-cues.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.3 — Source-Local Sense Clustering"
   - "F.3:12 — Worked example and recognition cues"
-line_start: 145864
-line_end: 145905
+line_start: 146296
+line_end: 146337
 dependencies:
   - "A.11"
   - "A.7"
@@ -38,7 +38,7 @@ Section 12.2 supplies one source-grounded clustering case. The other entries are
 
 #### F.3:12.1 - BPMN 2.0
 
-**Process (workflow graph).** Claim: a graph of flow nodes and sequence flows that specifies orchestration among participants. Supporting expressions may include *process*, *process model*, and *business process* where the cited passages use them for the diagram. Counterexample: “this process took five minutes” describes an occurrence, not this design claim.
+**Process.** In [BPMN 2.0 ch. 10, p. 145](https://www.omg.org/spec/BPMN/2.0/PDF#page=175), a Process consists of flow elements. Together they describe how activities proceed in an organization. A graph depicts those elements. Moving a symbol on the page can leave the sequence of activities unchanged. Changing a sequence flow can alter which activity may follow another. To say what actually took five minutes, identify an occasion when the work was done. Group *process*, *process model* and *business process* only where the passages use them interchangeably.
 
 **Event (node).** If the passage uses *event* for a typed node marking a start, end or intermediate occurrence in a diagram, keep that meaning separate from a statement about what happened. “The outage event happened at 13:05” tells the reader when an occurrence took place. The two uses call for different answers even if the diagram depicts that outage.
 
@@ -56,7 +56,7 @@ The namespace expansion supports the alias consolidation; the temporal-occurrenc
 
 #### F.3:12.3 - ITIL 4
 
-**Service-level objective and SLO.** One claim may consolidate the full form and abbreviation when the cited edition uses them interchangeably: a target value or range for a service characteristic. Counterexample: an observed availability value is evidence, not the target.
+**Service-level objective and SLO.** One claim may consolidate the full form and abbreviation when the cited edition uses them interchangeably: a target value or range for a service characteristic. An observed availability value may meet the target today. It could fall tomorrow while the same target remains in force. The observation supplies evidence for the comparison.
 
 **Incident.** Claim: an unplanned interruption or reduction in service quality. Counterexample: a plant sensor fault that causes no service interruption or reduction in service quality.
 

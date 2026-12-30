@@ -6,12 +6,12 @@ section_id: "G.2:5"
 section_title: "Archetypal Grounding (System / Episteme)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.2/G.2__006_archetypal-grounding-system-episteme.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.2 — Harvest and Synthesize SoTA for a CG-Frame"
   - "G.2:5 — Archetypal Grounding (System / Episteme)"
-line_start: 155478
-line_end: 155508
+line_start: 155964
+line_end: 156006
 dependencies:
   - "A.10"
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW"
@@ -52,11 +52,11 @@ keywords:
 
 ### G.2:5 - Archetypal Grounding (System / Episteme)
 
-| Question for each comparison | `U.System` illustration                                                                                                                                                                                                                                                  | `U.Episteme` illustration                                                                                                                                                                                                                               |
-| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Decision to support | A safety engineering team needs to choose a control stack across robust-control, learning-based, and formal-verification lineages. It identifies the exact CG-frame (the declared framing episteme), vehicle and operating-envelope EntityOfConcern, source editions, claim regions, test or comparison basis, evidence anchors, and intended decision use. | A research group synthesizes SoTA on decision quality across named causal, evidential, bounded-rationality, and active-inference lineages, keeping each source edition, local claim, evidence norm, comparison basis, and intended research use explicit. |
-| Why the comparison fails | The team merges source-local terms, treats incompatible test protocols and populations as comparable, and collapses partially ordered trade-offs into one unqualified score. A later safety review cannot recover which source, claim region, basis, or evidence supported the choice. | The group publishes one “best” metric and retrofits definitions to it. Conflicting claims cannot be traced because source editions, evidence anchors, comparison bases, and any actual cross-source relation were never made explicit. |
-| How to make the claim usable | Keep parallel Claim Sheets with exact sources, editions, claim regions, EntitiesOfConcern, comparison bases, and evidence. Cite an F.9 Bridge and loss only for an actual relation. Suppose a report claims a proof that excludes collisions on all admitted runs. For a generated collision check the exact controller, model transitions and permitted disturbances. One admitted collision refutes that guarantee. By itself it leaves a positive risk bound open. A run outside the envelope can expose a gap in what the guarantee covers for this vehicle. | Preserve plural claims, represent indicators as families or variants, and expose freshness and evidence. Any justified alignment names its exact cells and obtaining relation; the card or matrix merely represents that result. |
+| Question for each comparison | Behaviour of a `U.System` | Claims in a `U.Episteme` |
+| --- | --- | --- |
+| What must the synthesis distinguish? | A team compares robust and learned controllers for the same vehicle under a declared operating envelope. A scenario generator supplies a run ending in collision. | A report claims a proof excluding collision on every run admitted by its model. Which conclusion does the run put in question? |
+| Which premises matter? | Check whether the vehicle with that controller can follow the generated transitions under the allowed disturbances. To challenge an unconditional guarantee within the envelope, establish that this is a possible run there. | Check whether the actual assumptions and transitions of the cited model admit the run. If they do, the run refutes the stated universal conclusion under those assumptions. If they exclude a possible vehicle run in scope, investigate the claim that the model covers that use. |
+| What should the team keep? | A single possible collision leaves a positive risk bound open. Keep the comparison criteria and any trade-offs the evidence leaves unresolved. | Keep parallel Claim Sheets with exact sources, editions, claim regions, EntitiesOfConcern, comparison bases, evidence and freshness. Cite an F.9 Bridge and loss only for an actual relation. A card or matrix can represent the established result. |
 
 #### G.2:5.1 - Count one pack under a declared basis
 
@@ -79,5 +79,17 @@ G.1 M2 and the G.3–G.5 consumers cite the chosen pack judgement with its purpo
 
 If no other eligible families exist in the bounded population, the team can finish the coverage report with the failed method-only gate. If a relevant source region remains unexplored, apply step 8 of §4.3.
 
+If e1's operating-envelope claim is revised, locate the changed source and claim in the ledger. Use the family card and handoff manifests to identify M-R and its affected consumers, then re-examine the claim and the comparisons that depend on it. The new report does not add a family. Under the same counting policy the method count stays two while both original families still qualify and no other one enters.
+
 **Does a new calibration change the density?** Three obtaining directed relations in a fixed set of 100 compared cells give a density of 3 obtaining directed relations per 100 compared cells. Changing a CL label while relation truth, population and admitted-use qualifier remain fixed leaves the density 3. A fourth calibration row labelled CL=2 with no obtaining relation adds nothing. If a use condition actually changes which relations qualify, restate that changed population before comparing densities.
+
+#### G.2:5.2 - When more studies of a success cannot settle who made the choice
+
+A teacher educator wants to know which parts of a lesson prospective teachers can design for themselves. Suppose a review admits only comparisons in which the researchers choose the journal extracts for the teachers to rate. Every rating could be well justified. Collecting even the last of these comparisons would still leave us without an observation of teachers choosing the material.
+
+Start with the worksheet in [Glogger-Frey and colleagues, preparation phase](https://link.springer.com/article/10.1007/s11251-022-09577-6). The researchers supplied the same four learning-journal extracts to both groups. One group of prospective teachers had to contrast and rate the extracts, devise criteria and check whether these distinguished all four. The other studied the supplied ratings and criteria. Choosing the material and devising the criteria were different contributions. The worksheet shows which choices were left open. To credit a teacher with making one, examine their response.
+
+**Change the review.** Trace each choice to what the teachers received and what they contributed. If the reports distinguish the choices but our category “invention” groups them together, separate them and read the reports again. If the review admitted only comparisons on material selected by researchers, keep the original question about independent design. Where the search may be extended, ask how teachers choose examples and seek occasions on which they could do so. Include failures and cases where the opportunity went unused. Keep the earlier findings on criteria and record the new selection rule and search. A commission confined to the original corpus can end with the limit on attribution.
+
+**Use the result to design a study.** Try the two criteria used to vary the extracts in the study. Assess how thoroughly the pupil developed the idea and whether they worked it out themselves or copied it from the lesson. Before the exercise, apply both criteria to the available extracts. Look for a pair where the one judged better by the first criterion fares worse by the second. Check what evidence the teachers could use for both judgements. A match with the lesson text may leave open how the pupil arrived at the idea. If the evidence is insufficient or no pair shows the reversal, change the material or the task before using it to test this choice. Assemble a collection from which several pairs could be drawn, including the pair you found and one that shows no reversal. Check whether the order, labels or earlier examples already suggest which extracts to choose (C.39.SMS §5.3). Give the teachers access to the collection and the evidence. To see whether they look for a contrast on their own, let them select material for a lesson before supplying the criteria or suggesting a comparison. Observe the selection and ask about their reasons afterwards. If the criteria are already part of the job, observe what the teachers do with them before asking for a contrast. To find out whether teachers can expose a disagreement once asked, give them both criteria and ask them to choose and justify a pair the criteria rank in opposite orders. This is a proposed exercise. How teachers perform it remains to be seen. [C.39.SMS §5.1](https://fpf.tools/C.39.SMS:5.1) develops the reasoning behind the two review methods and the new exercise.
 

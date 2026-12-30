@@ -6,12 +6,12 @@ section_id: "E.18:2"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18/E.18__003_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.18 — Transformation Flow Structure"
   - "E.18:2 — Problem frame"
-line_start: 135651
-line_end: 135672
+line_start: 136058
+line_end: 136079
 dependencies:
   - "A.15.1"
   - "A.15.PROD"
@@ -47,7 +47,7 @@ Under one function-oriented viewpoint P selected through a `U.ViewpointRef`, tho
 
 Apply the adjacent result-claim assurance check only when a named reliance use needs it, and never mistake the flow position for assurance.
 
-A first-principles specialization may traverse a path such as `U.Signature(profile=FormalSubstrate) -> U.PrincipleFrame -> U.Mechanism -> U.ContextNormalization (UNM) -> selector relation -> one U.WorkPlan, optionally with declaration-local A.15.3 planned-filling rows -> one Work occurrence admitted under U.Work -> evaluation or currentness relation`. That is one possible transformation-flow path, not the definition or prescribed order of P2W: a P2W use may skip, branch, split, stop, return, or reopen.
+A P2W use may skip, branch, split, stop, return or reopen. Select the connection needed to carry the accepted problem into the next question (§5.1). For a first-principles specialization see §6. There a plan may include declaration-local A.15.3 planned-filling rows.
 
 Without a common **structure discipline**:
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.2a.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2.2a — Language-State Chart over U.CharacteristicSpace"
-line_start: 59881
-line_end: 60091
+line_start: 59987
+line_end: 60197
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -71,7 +71,7 @@ When a chart position is needed, make the following content recoverable; a row i
 - any local threshold used by the named next action and whether the readings meet it, fail it, or leave the result undecided;
 - publication form, face, or carrier only when that distinction changes interpretation, preservation, or the next action.
 
-**Example.** Alert `Pump-alert-17` identifies the asset and discrepant reading. Under the local rule these suffice to send it for a diagnostic question. Trace T-17 and operator note N-4 show an incomplete claim, open diagnostic alternatives and a mix of text and telemetry in the operator’s acknowledgement and check procedure. This decision needs no formality grade or carrier details.
+If the task is to refer an unresolved question, check what the receiving procedure needs to take it up. The cause may still be open (§5).
 
 **When to stop.** Use an adequate description, direct reading or existing chart. Declare further slots or evaluate a predicate only where the assessment, decision or its justification needs them. The position informs the decision. Authority to act has its own grounds.
 
@@ -108,7 +108,7 @@ The space declaration identifies the chart and makes its basis, optional overlay
 Changing a slot's Characteristic, Scale or position requires a changed space declaration under A.19. Revising a reading changes the position claim and can use the same space. Changing a threshold changes the predicate under A.19:5.1.8. Changing only the form or carrier of these unchanged contents changes neither the space, reading nor predicate.
 
 #### C.2.2a:4.1 - Core use
-Start with the next use. Select the slots and their interpretation, establish the readings, then apply the local thresholds or comparisons. Can the publication form change without changing the answer?
+Try the next task with the account in hand. Try varying what the account states and, separately, how it expresses the same claim. Match the distinctions the job needs to the available characteristics (§4.3). Select the relevant slots and their interpretation, establish the readings, then apply the local thresholds or comparisons. Can the publication form change without changing the answer?
 
 #### C.2.2a:4.2 - Position reading under `A.19`
 A language-state position is a partial, slot-explicit coordinate claim in the declared language-state `U.CharacteristicSpace`.
@@ -157,9 +157,9 @@ If no Bridge obtains, preserve both local positions. Name the comparison or tran
 
 Apply the receiving rule. Does the position meet the threshold, fail it or leave the answer open? Retain, route or investigate accordingly. An unknown reading blocks only conclusions that need it.
 
-**If all I have is “ready”, what can I still decide?** Recover the old rule and its scope. Did it report the chart test alone, a decision also requiring permission, or a default when information was missing? Hold that report fixed. Which positions and use conditions could have produced it? Establish that some admissible position and conditions fit the report. For a new question, see whether one answer or action, with the required grounds, works throughout that range (C.39 §4.3.4).
+**If all I have is “ready”, what can I still decide?** Ask who issued that verdict. Look for the instructions or program in use then, the cases they covered and any exceptions the issuer could make. For each possible rule, work back from the verdict. Could it indicate the chart test alone, a decision also requiring permission, or a default when information was missing? Include each way the issuer could have produced this verdict. Hold that report fixed. Which positions and use conditions could have produced it? Establish that some admissible position and conditions fit the report. For a new question, see whether one answer or action, with the required grounds, works throughout that range (C.39 §4.3.4).
 
-Keep the expression and its assessment conditions fixed. A pass under a stronger condition settles a weaker one. Failing the weaker rules out a pass under the stronger. Does a pass carry over in the other direction? For example, suppose a check required the note to state which asset showed which discrepancy. One passing note leaves the cause open. Another names a selected cause. To know which explanations remain open, recover the alternatives and what settled them (C.2.5 §4.5). Permission to reopen depends on the governing rule.
+Keep the expression and its assessment conditions fixed. A pass under a stronger condition settles a weaker one. Failing the weaker rules out a pass under the stronger. Does a pass carry over in the other direction? Try satisfying the earlier condition while leaving the new one unmet. If you can, the earlier pass alone cannot settle the new test. To know which explanations remain open, recover the alternatives and what settled them (C.2.5 §4.5). Permission to reopen depends on the governing rule.
 
 **What should I ask for while the assessor is available?** For reports on sets of mandatory properties, use C.29.PO §4.2.4 to find which properties still need checking. Seek a distinction the assessor can actually supply. If even the full profile leaves the same difficulty, try holding it fixed and varying access to evidence, tools or an opportunity to act (C.2.6 §4.1.1). To change how the next variant is built and checked, continue with C.2.3 §4.5.
 
@@ -226,7 +226,7 @@ Use `Pump-alert-21` from C.2.LS:13.1 to compare the three stated diagnostic alte
 - use condition under C.2.6: the console connects the alert to the operator's acknowledgement and diagnostic-check selection; this is stated beside the coordinates;
 - `RepresentationFactorBundle = {local, sparse, symbolic}` for the alert's indicator-code component only: one of eight named units is active, the fixed decoder gives its report label, and the active fraction `1/8` meets the example's local sparse criterion. C.2.LS:13.1 supplies the unit order, decoder, and criterion.
 
-Keep `CD1` for the alert. If the revised diagnosis note uses an accepted reference reading of 72 kPa for the same sample t21 to exclude sensor bias under this rule and retains the other alternatives, assign `CD2` to that note. The question remains fully stated. The code, expression properties and operator-loop connection are unchanged.
+Keep `CD1` for the alert. If the revised diagnosis note uses an accepted reference reading of 72 kPa for the same sample t21 to exclude sensor bias under this rule given the prediction for that alternative in C.2.LS §13.1 and retains the other alternatives, assign `CD2` to that note. The question remains fully stated. The code, expression properties and operator-loop connection are unchanged.
 
 Keep the live responses explicit in the route-bearing seam publication. Before publishing an endpoint-subject-qualified work record or reliance record, test the applicable downstream pattern's conditions; these chart readings do not decide that result.
 

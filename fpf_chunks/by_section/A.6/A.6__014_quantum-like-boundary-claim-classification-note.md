@@ -6,12 +6,12 @@ section_id: "A.6:12a"
 section_title: "Quantum-like boundary-claim classification note"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6/A.6__014_quantum-like-boundary-claim-classification-note.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6 — Signature Stack: Classify and Place Boundary Claims"
   - "A.6:12a — Quantum-like boundary-claim classification note"
-line_start: 16404
-line_end: 16436
+line_start: 16524
+line_end: 16556
 dependencies:
   - "A.10"
   - "A.15"
@@ -39,7 +39,7 @@ dependencies:
   - "F.9"
 keywords:
   - "Confuses deontics with mathematical admissibility"
-  - "Rewrite as declarative predicate"
+  - "State the definition"
   - "Work versus non-Work effect"
   - "acceptance"
   - "actual occurrence"
@@ -48,7 +48,6 @@ keywords:
   - "delivery"
   - "in invariants"
   - "publication face"
-  - "reference predicates by ID or canonical location from CC when needed"
   - "separate result"
   - "signature and mechanism declarations"
   - "six-way authority-word branch"
@@ -65,7 +64,7 @@ Action classification:
 1. Identify the boundary sentence and name the boundary object in ordinary A.6 terms.
 2. Name the actual participants and any channel or carrier required by the boundary relation or operation separately.
 3. Apply the applicable ordinary FPF patterns to the ordinary boundary content: A.6, A.6.B, F.9, A.15, C.16, or C.25.
-4. If the boundary text uses a coarsened representation to claim preserved action, intervention, manipulation, explanation, or preserved structure across representation scales, state the causal-abstraction or approximate-causal-abstraction mapping before retaining QL wording.
+4. If a summary stands in for a fuller account, take a connection the reader needs to follow. Match its participants in both accounts. Can the reader still trace that connection in the right direction and distinguish it from others that matter (C.29.1 §4)? For a causal claim, establish the grounds for the explanation or for predicting the effects of a change (C.28). Trace the reported state to what was measured, inferred or set. For an intervention, identify the response that matters to the user. In both accounts identify the corresponding states, possible interventions and responses. Compare intervening and then summarising the result with summarising first and applying the corresponding intervention. For an approximate match, check the discrepancy against what the use tolerates. For this causal use, state how the intervention and its effects correspond, whether the match is exact or approximate and where it ceases to apply. Give those grounds before relying on a causal abstraction in the QL account.
 5. Could the boundary act change the state or what its output conveys in a way that affects the intended reading, including a proposed passive read or lossless transfer?
 6. If yes, apply `C.26.1` only to that remaining residual question; keep the ordinary boundary pattern active.
 7. If no, keep the text in the ordinary boundary, bridge, work, measurement, or quality pattern and remove QL wording.

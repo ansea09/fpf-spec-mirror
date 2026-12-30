@@ -6,12 +6,12 @@ section_id: "C.29.2:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.2/C.29.2__012_sota-echoing.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.29.2 — Computational Formulation"
   - "C.29.2:11 — SoTA-Echoing"
-line_start: 80616
-line_end: 80649
+line_start: 80794
+line_end: 80827
 dependencies:
   - "A.10"
   - "A.3.1"
@@ -43,7 +43,7 @@ The [Dafny tutorial, “Loop Invariants” and “Termination”](https://dafny.
 
 [Park et al., §1](https://lmcs.episciences.org/13822) give semantics for exact real computation with partial comparison and a choice between overlapping alternatives. Section 4.5 derives the obstruction from the permitted replies. It calls for agreement on acceptable outcomes before using overlap.
 
-[SciPy bisection](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.bisect.html) states its bracketing premises and absolute and relative tolerances. Use the receiver's accuracy requirement. For §5.2 exact bisection gives a short bound. [Brent’s method](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.brentq.html) combines bracketing with interpolation and may save costly evaluations. Reassess when the function class, precision or cost changes.
+[SciPy bisection](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.bisect.html) states its bracketing premises and absolute and relative tolerances. Check which error in the returned value the receiving operation can tolerate (§4.1) and any tighter bound agreed for that value. Choose tolerances that secure those bounds. For §5.2 exact bisection gives a short bound. [Brent’s method](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.brentq.html) combines bracketing with interpolation and may save costly evaluations. Reassess when the function class, precision or cost changes.
 
 #### C.29.2:11.3 - Cost the represented objects, not the problem label
 

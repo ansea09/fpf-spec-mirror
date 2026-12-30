@@ -6,12 +6,12 @@ section_id: "B.5.2:16"
 section_title: "Authoring and Review Guidance"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2/B.5.2__017_authoring-and-review-guidance.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.2 — Generate and Compare Candidate Explanations (Abductive Loop)"
   - "B.5.2:16 — Authoring and Review Guidance"
-line_start: 56700
-line_end: 56714
+line_start: 56786
+line_end: 56800
 dependencies:
   - "A.10"
   - "A.16"
@@ -33,7 +33,7 @@ Can the recipient reopen the comparison from §13, including what the preferred 
 
 #### B.5.2:16.2 - For hypothesis reviewers
 
-Check the prompt's entry conditions and recover the serious alternatives considered and the limits of that set. Which stated grounds warrant the preference despite the limits and trade-offs? Try a rival against the same implication or contrast. Assess the availability and value of a check separately. What warrants extending a result on narrower cases to the original question?
+Check the prompt's entry conditions and recover the serious alternatives considered and the limits of that set. If there is a preference, which stated grounds warrant it despite the limits and trade-offs? Try a rival against the same implication or contrast. If none was found, examine how alternatives were sought (§§4.2, 14.3) and what the available comparison warrants. Assess the availability and value of a check separately. What warrants extending a result on narrower cases to the original question?
 
 
 #### B.5.2:16.3 - For integrators and assurance leads

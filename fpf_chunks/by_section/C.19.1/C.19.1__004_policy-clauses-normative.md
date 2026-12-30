@@ -6,12 +6,12 @@ section_id: "C.19.1:2"
 section_title: "Policy clauses (normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19.1/C.19.1__004_policy-clauses-normative.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.19.1 — Bitter‑Lesson Preference (BLP)"
   - "C.19.1:2 — Policy clauses (normative)"
-line_start: 69821
-line_end: 69889
+line_start: 69976
+line_end: 70044
 dependencies:
   - "A.0"
   - "A.10"
@@ -50,7 +50,7 @@ Every BLP use starts with the scale-claim examination above. A claim ready for c
 When the scale claim is current, choose evidence proportional to the bearer, stakes, feasible observations, and receiving use. A selector-facing superiority claim, durable reusable-bearer policy, safety-material override, or expensive irreversible choice normally justifies a fuller audit. A reversible local probe may need only a small matched comparison. The method shall preserve:
 
 - (a) **Parity and admissibility:** comparable task family or use, safety boundary, budget basis, current editions, and set-returning Pareto comparison unless a declared policy lawfully selects another operation.
-- (b) **Bearer-appropriate scale dimensions:** compute, data, model capacity, or freedom of action for computational methods when they vary; for another bearer, state its capacity, resource, reuse, throughput, coordination, or other scale predicate and explain why it provides a comparable scale basis for the two candidates.
+- (b) **Bearer-appropriate scale dimensions:** compute, data, model capacity, or freedom of action for computational methods when they vary; for another bearer, state its capacity, resource, reuse, throughput, coordination, or other scale predicate and explain why it provides a comparable scale basis for the two candidates. Start with the claimed gain. Trace what would vary, what each candidate could supply at each setting and how that contribution could change the result. For an episteme distinguish what its content supports from what a system can obtain from it within a resource allowance (§5).
 - (c) **Uncertainty appropriate to the evidence:** repeated seeds or bootstrap intervals for repeatable stochastic trials when useful; measurement error, interval estimates, case comparison, or another justified form for other bearers. Do not demand seeds from an organization design or FLOPs from an episteme.
 - (d) **Cost, resource, and safety visibility:** report the accounts material to the decision through their direct patterns. Add B.3 only for a named assurance claim and receiving use, including when a material-reliance threshold requires such a claim.
 - (e) **Objective honesty:** keep quality, risk, cost, and any policy-promoted coverage or illumination coordinates separate unless their Scale permits the declared operation.

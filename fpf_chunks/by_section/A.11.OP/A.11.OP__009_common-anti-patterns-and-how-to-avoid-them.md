@@ -6,12 +6,12 @@ section_id: "A.11.OP:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.11.OP/A.11.OP__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.11.OP — Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory"
   - "A.11.OP:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 32504
-line_end: 32517
+line_start: 32633
+line_end: 32646
 dependencies:
   - "A.10"
   - "A.11"
@@ -39,7 +39,7 @@ keywords:
 | Anti-pattern | What fails | Repair |
 | --- | --- | --- |
 | **Fewest steps wins** | Deterministic realization, exploration, assurance, or recovery is deleted because it adds work. | Apply all three branches and compare substantive consequences, not step count. |
-| **Next-click horizon** | A probe is judged useless because it changes a later decision rather than the next administrative action. | End the horizon at the nearest named substantive receiver and state the dependency. |
+| **Next-click horizon** | A probe is judged useless because it changes a later decision rather than the next administrative action. | Follow each contribution to its nearest substantive use and state the dependency. Include the later choice or recovery if it still depends on this step (§4.1). |
 | **Infinite downstream usefulness** | A step stays mandatory because it might help an unnamed future user. | Identify the decision, result, assurance or recovery that depends on it. Where none does, leave it optional within the discretion available. |
 | **Administrative self-receiver** | A receipt is justified because it updates the route state that exists only to carry the receipt. | Name a subject decision or reliance outside the process for recording completion. |
 | **Fabricated alternatives for deterministic work** | A build or transformation step must invent outcome branches to look decision-relevant. | Identify what it produces and when that result would otherwise be missing. |

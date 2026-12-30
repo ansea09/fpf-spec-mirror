@@ -6,12 +6,12 @@ section_id: "A.6.3.CR:4"
 section_title: "Solution — entityOfConcernRef-preserving textual re-expression under A.6.3"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.CR/A.6.3.CR__005_solution-entityofconcernref-preserving-textual-re-expression-under-a-6-3.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.3.CR — ConservativeRetextualization: EntityOfConcern-Preserving Textual Re-Expression"
   - "A.6.3.CR:4 — Solution — entityOfConcernRef-preserving textual re-expression under A.6.3"
-line_start: 21980
-line_end: 22155
+line_start: 22102
+line_end: 22277
 dependencies:
   - "A.15"
   - "A.3.2.DE"
@@ -86,15 +86,15 @@ Use this pattern when the EntityOfConcern stays fixed and textual restatement re
 
 #### A.6.3.CR:4.2.b - What the user checks first
 
-When writing a new text, work back from the purpose to the distinctions the reader needs. Preserve a source qualification wherever dropping it could change the answer, and keep unresolved alternatives when their consequences differ. Choose wording the reader can relate to the subject under the source’s interpretation. Once there is a candidate, use the following questions to check it. A commission to assess an existing rewrite can begin here.
+When writing a new text, work back from the purpose to the distinctions the reader needs. Preserve a source qualification wherever dropping it could change the answer, and keep unresolved alternatives when their consequences differ. Put one source claim in the terms the reader uses in that work. Which action, relation or conclusion does the resulting sentence express? Match its participants, conditions and force to the source. Vary one of them where possible, including a case at an exception or limit if there is one. Would the reader now be entitled or required to do or conclude something different? Where the answer changes, restore the source distinction in terms the reader can use. Once there is a candidate, use the following questions to check it. A commission to assess an existing rewrite can begin here.
 1. Is the published result still about the same EntityOfConcern?
 2. Does the reader need a clearer restatement, an explanation, or an expression in which a different operation becomes practical? When the last need calls for a change of representation language or reasoning medium, use A.6.3.RT.
 3. Can the reader recover the qualifications and material omissions that affect this use, including a shift in emphasis that changes the apparent claim?
 4. If several sources or correspondence claims contribute, can each receiving claim be traced to those sources and the rule that licenses it?
-5. Is the source merely pointed at, was it actually used, are the rewritten claims recoverable from it, and is the result admissible for the intended use?
+5. Is the source merely pointed at, was it actually used, are the rewritten claims recoverable from it, and is the result admissible for the intended use? For actual use, distinguish drafting, selection and verification. Trace the particular claim to the material available at that stage and look for what the writer or system did with it (§5.1.d).
 6. If any answer is doubtful, is the problem a missing source or condition, a repairable preservation defect, or a changed claim needing another pattern?
 
-**Could someone revise the method from your account?** Use the developer’s proposed replacement if there is one. To devise a trial change, trace a required result back to the operations that supply it. Which input, performer or means could change? Consult the work instructions or ask the performer what else could supply that result and under which conditions. Try substituting the corresponding operation. If the scope for change is unclear, ask the developer what must remain possible and limit the test to the changes you can specify. For a single replacement hold the other operations fixed. What does each account say about who can choose, what they can learn and when they have to decide? Try to describe a way of doing the work that fits the source but contradicts the rewrite. If you can, check where the rewrite has ruled out a possibility or assigned a choice to someone. Now try the reverse. An extra possibility can reveal a lost condition. Check the source for any other claims the rewrite adds.
+**Could someone revise the method from your account?** Use the developer’s proposed replacement if there is one. To devise a trial change, trace a required result back to the operations that supply it. Which input, performer or means could change? Consult the work instructions or ask the performer what else could supply that result and under which conditions. If neither suggests an alternative, try changing what one operation accepts or returns and check what the other steps would need (§4.4.a). Try substituting the corresponding operation. If the scope for change is unclear, consult the development brief or ask the developer what must remain possible. If neither settles it, state which changes you can test and leave wider revision open. For a single replacement hold the other operations fixed. What does each account say about who can choose, what they can learn and when they have to decide? Try to describe a way of doing the work that fits the source but contradicts the rewrite. If you can, check where the rewrite has ruled out a possibility or assigned a choice to someone. Now try the reverse. An extra possibility can reveal a lost condition. Check the source for any other claims the rewrite adds.
 
 Would the proposed change still work? Look for two ways of doing the work that fit the new wording and give the same current results but would respond differently to the change. Did the source distinguish them? If so, restore the deciding condition for a reader who needs it. If the source left the question open, preserve that uncertainty. A reader who needs just one workable change may still have an option that works throughout. To tell a developer which steps can stay, check each proposed replacement. Include a joint change if the developer can replace several steps together (§4.4.a).
 

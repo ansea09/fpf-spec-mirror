@@ -6,12 +6,12 @@ section_id: "C.2.3:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.3/C.2.3__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2.3 — Formality of an Episteme"
   - "C.2.3:1 — Problem frame"
-line_start: 60102
-line_end: 60107
+line_start: 60208
+line_end: 60213
 dependencies:
   - "A.16"
   - "A.18"
@@ -39,5 +39,5 @@ keywords:
 
 Use this when a reader, engineer or researcher must decide whether an expression is precise enough to interpret, compute with, combine or check, or what formalization would make that use possible. A research hypothesis, interface specification, controller model, decision policy and formal proof can all need this judgement, but they need different properties of expression.
 
-The first useful move is to name the expression and the operation it must support. A reviewer may need unambiguous acceptance conditions; an interpreter needs an execution rule; a proof checker needs a statement and derivation in its admitted calculus. This assessment identifies the needed repair without requiring a more elaborate formalism for every task. Use an already sufficient expression directly. Readability alone is a different question; truth, empirical support, organizational approval and permission to act retain their own grounds.
+Try taking the next step with what is written. A reviewer may need to decide which deliveries they can accept under an agreement. An interpreter needs rules for executing the instructions. A proof checker needs a statement and a derivation in its calculus. If an expression already suffices, use it. Readability, truth, empirical support, approval and permission to act call for their own judgements.
 

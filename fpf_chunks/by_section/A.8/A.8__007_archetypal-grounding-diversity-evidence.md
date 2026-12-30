@@ -6,12 +6,12 @@ section_id: "A.8:3.1"
 section_title: "Archetypal Grounding - Diversity Evidence"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.8/A.8__007_archetypal-grounding-diversity-evidence.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.8 — Universal Core Principle: Test a U-Kind Across Domains"
   - "A.8:3.1 — Archetypal Grounding - Diversity Evidence"
-line_start: 31100
-line_end: 31129
+line_start: 31235
+line_end: 31264
 dependencies:
   - "A.11"
   - "C.3"
@@ -38,17 +38,17 @@ Test one proposed contribution across different domain families. If it fails a v
 
 These rows identify candidate comparisons, not completed admissions. Each needs an E.24.UK basis, projection evidence and stated differences or losses.
 
-**Worked projection and counterexample.** Consider an illustrative U.Episteme core claim, with an accepted E.24.UK admission result already available. The receiving team must decide whether one claim-bearing, non-agentive kind can cover mathematical, clinical-research and engineering knowledge objects. Assume the three source epistemes below are independently identified under C.2.1; their stated content is the evidence for this projection exercise.
+**Worked projection and counterexample.** Consider an illustrative U.Episteme core claim, with an accepted E.24.UK admission result already available. The receiving team must decide whether one claim-bearing, non-agentive kind can cover mathematical, clinical-research and engineering knowledge objects. Take the three statements, their subjects and their rules of interpretation as given. For each, distinguish the statement from what warrants it and from whoever would have to act. Apply the candidate rule to those independently identified objects. For a previously admitted kind check the identification against C.2.1.
 
 | Domain family and source | Local EntityOfConcern, claim and effective scheme | Preserved contribution and local limit |
 | --- | --- | --- |
-| Mathematics: Theorem-e1 | Integer addition; `2 + 2 = 4` under its arithmetic scheme, with a derivation as warrant and no experimental verification. | A non-acting episteme bears a claim about its subject. Mathematical derivation supplies this claim's warrant. |
-| Clinical research: StudyReport-e2 | Study S; its report states that 12 of 100 observed cases met outcome criterion O in population P under observation scheme Q. | The same claim-bearing contribution remains; empirical design, measurements and population limits govern this claim's warrant. |
-| Engineering: Assessment-e3 | Pump P; the assessment reports 10 L/min at 100 kPa and conformity to R, which requires at least 8 L/min under those same conditions. | The same contribution remains; measurement conditions and the acceptance rule govern this claim's use. |
+| Mathematics: Theorem-e1 | A theorem about integer addition under its stated arithmetic. Suppose this theorem has been proved and has never been tested experimentally. | A non-acting episteme bears a claim about its subject. Mathematical derivation supplies this claim's warrant. |
+| Clinical research: StudyReport-e2 | The report says that 12 of 100 observed cases in population P in study S met criterion O under observation scheme Q. To apply a revised criterion to the same cases, suppose the recorded observations contain the distinctions it needs. | The same claim-bearing contribution remains; empirical design, measurements and population limits govern this claim's warrant. |
+| Engineering: Assessment-e3 | The assessment reports 10 L/min for pump P at 100 kPa. At that pressure a minimum of 8 L/min is met. The same reading would fall short of an 11 L/min minimum. | The same contribution remains; measurement conditions and the acceptance rule govern this claim's use. |
 
-The three cases test distinct warrant and application conditions while preserving the proposed contribution. The comparison retains the derivation, population boundary and acceptance rule locally; it transfers none of them into a universal assurance rule. Under the stipulated evidence, it supports the claim-bearing U.Episteme contribution in this A.8 test.
+A proof can change with the theorem fixed, the report’s claim can change with the observations fixed, and the verdict can change with the pump fixed. In each comparison a practitioner establishes or revises the claim. The claim supplies content to the next inference. The comparison retains the derivation, population boundary and acceptance rule locally; it transfers none of them into a universal assurance rule. Under the stipulated evidence, it supports the claim-bearing U.Episteme contribution in this A.8 test.
 
-Now strengthen the proposed core definition to “every episteme is experimentally verified.” The mathematical case supplies a counterexample within the intended scope: its warrant is derivation, not an experiment. Reject that stronger core claim, retain the supported contribution, and keep experimental verification under the subject and evidence rules that require it. A new counterexample reopens the affected universality claim and uses that depend on it; independently supported claims remain reusable.
+Now strengthen the proposed core definition to “every episteme is experimentally verified.” The mathematical case supplies a counterexample within the intended scope: the stipulated theorem has no experimental verification. Reject that stronger core claim, retain the supported contribution, and keep experimental verification under the subject and evidence rules that require it. A new counterexample reopens the affected universality claim and uses that depend on it; independently supported claims remain reusable.
 
 **First-admission replay.** Stipulate a proposed edition in which this claim-bearing kind has no accepted admission result. Its candidate description and the independently identified source objects, claims and schemes above supply inputs to the shared E.24 decision. The same projection test can establish the supported core contribution from those inputs. Keep that finding in the decision while the other admission conditions are examined.
 

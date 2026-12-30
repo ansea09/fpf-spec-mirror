@@ -6,12 +6,12 @@ section_id: "C.18:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.18/C.18__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.18 — Open-Ended Search Archive and Front Stewardship"
   - "C.18:4 — Solution"
-line_start: 68578
-line_end: 68922
+line_start: 68733
+line_end: 69077
 dependencies:
   - "A.15"
   - "A.19"
@@ -78,13 +78,13 @@ To explain a past selection, recover the policy and inputs in use then. Evidence
 
 **What must survive a change in the test?** Which verdicts might the next developer need on earlier trials? Try to find two histories with the same proposed summary and other available evidence. If any proposed criterion gives different verdicts, keep a way to recover the difference while the evidence is available. To show sufficiency, derive every required verdict (C.29.1 §4.4).
 
-If every observed value must meet the same upper limit, compare the largest with that limit. This works for any new common limit on the same values. For a separate adjustable limit on each, any one value could decide the verdict. Set the other limits high enough and place this one between its two possible readings. To decide for arbitrary limits you must then be able to recover each value with its identity.
+For an inclusive upper limit on every observed value, compare the largest with that limit if a largest value exists. For a finite nonempty set under a partial order, check all maximal values (C.16.P §4.1). Every value lies below or equals at least one of them. This works for any new common limit on the same values. For a separate adjustable limit on each item, any one value could decide the verdict. Consider numerical readings with freely chosen inclusive upper limits. Set the other limits high enough to admit both records. At the position in question use the smaller of two different readings as the limit. To decide for arbitrary limits you must then be able to recover each value with its identity.
 
 Which changes to the test are actually allowed? Seek two possible readings with the same summary and a permitted change separating their verdicts ([§6.2](https://fpf.tools/C.18:6.2)). If the limits have to move together, the separate changes used in the argument above may be unavailable.
 
 **Which modification could the developer make?** Group cases still indistinguishable at the time of choice, using all evidence then available. If the first attempt must work, take each group in turn. Can the developer find and make one change in time that works in every case in that group? Where cases allow repairs but share none, keep or obtain a distinguishing observation and check the new groups (C.43 §4.2).
 
-A summary can settle the verdict while hiding which action would change it ([§6.2](https://fpf.tools/C.18:6.2)). Try each available modification against the cases where the verdict calls for action. If even one such case permits none, improve the means or reconsider the requirement. More detailed records alone cannot make the change possible.
+A summary can settle the verdict while hiding which action would change it ([§6.2](https://fpf.tools/C.18:6.2)). If the verdict itself is uncertain, include the cases in which the design already passes. Could the change spoil it? Try each available response, including leaving the design alone when allowed, across the cases the developer still cannot distinguish. If even one such case permits none, consider that case on its own. Locate what prevents each response from working there. Try supplying a missing means or test whether a different result would serve the intended use. Agree on any change to a binding limit before relying on it. More detailed records alone cannot make the change possible.
 
 **Return to the search.** Can the developer still obtain, change and test a design that now qualifies (C.40 §4.2)? A fresh run gives evidence about that run. To draw conclusions about earlier trials, explain the link.
 
@@ -115,7 +115,7 @@ Keep a front account when later work depends on admissibility, nondomination, Q-
 
 #### C.18:4.3 - Generation And Downstream-Use Record
 
-Which generator ran, under whose instructions and with which settings? What did it produce? Keep descriptors, retention grounds and lineage for archive or front claims. When a change in sampling is requested, compare the decision and its grounds (C.19 §4.4) with the settings used. A pending request differs from a completed run with no output. Different settings can yield identical variants. Recover the setting from the run when the output leaves it open ([§6.1](https://fpf.tools/C.18:6.1)).
+Which generator ran, under whose instructions and with which settings? What did it produce? Keep descriptors, retention grounds and lineage for archive or front claims. When a change in sampling is requested, compare the decision and its grounds (C.19 §4.4) with the settings used. A pending request differs from a completed run with no output. Different settings can yield identical variants. If the output leaves the setting open, trace the run to the configuration the generator actually applied, including overrides at the time of the draw. If the evidence stops at the request, leave the setting open ([§6.1](https://fpf.tools/C.18:6.1)).
 
 **What could I still make with a discarded variant?** It may have lost or never competed. Which edit does it suggest? Recover the parent and operator needed. [Could I make that edit with what would remain](https://fpf.tools/C.40:4.7) if I let the variant go? To explain a past decision, recover what competed. For insertion into an archive cell, which offspring reached it, who held it then and which comparison applied? For selection as a parent, which entries could actually be drawn? A displaced incumbent may already have offspring. [What follows from winners alone?](https://fpf.tools/C.40:4.8.4)
 
@@ -193,7 +193,7 @@ An established exploratory result can suffice. Revisit the claim when its condit
 
 
 - Identify the population, compared candidates (`candidateSetRef`) and comparator reference for the characteristics and dominance rule. What could occur outside the evaluated or retained set that would change your answer?
-- Compare eligible candidates. With incomplete evidence consider all **joint accounts** of eligibility and performance consistent with observations and shared constraints. Require at least one. A candidate makes the front if eligible and undominated. To guarantee membership establish both in each account. Exclude it from every such front if, whenever eligible, it faces a superior eligible rival, possibly a different one each time. Two accounts with different verdicts leave membership open. A bound can settle it (§4.4.2 for fixed comparisons).
+- Compare eligible candidates. With incomplete evidence, trace the tests and supply conditions behind each entry. If two designs need the same approval, work out what granting or withholding it would mean for both. Consider all **joint accounts** of eligibility and performance consistent with observations and shared constraints. Require at least one. A candidate makes the front if eligible and undominated. To guarantee membership establish both in each account. Exclude it from every such front if, whenever eligible, it faces a superior eligible rival, possibly a different one each time. Two accounts with different verdicts leave membership open. A bound can settle it (§4.4.2 for fixed comparisons).
 - **Must you commit before clarification?** Different rivals winning later can leave you with no replacement now. Compare what can be chosen on the information available at commitment, including any later switches still feasible ([C.32.LCA §4.4.2](https://fpf.tools/C.32.LCA:4.4.2)). Before discarding a candidate, check what you could build with it (§4.4.3) and whose future preferences matter (§4.4.4).
 - Check which candidates and comparisons the records cover. Do they show a trade-off or leave the comparison open?
 - Justify every inclusion and exclusion in each account. Tied candidates can all qualify. For distinct objective values give each nondominated vector once. For one realization per vector add one eligible candidate attaining each. For all efficient candidates give or make recoverable every qualifying identity ([§6](https://fpf.tools/C.18:6)). A bound may settle only the vectors.
@@ -209,7 +209,7 @@ An established exploratory result can suffice. Revisit the claim when its condit
 
 In the rest of §§4.4.1–4.4.2 only eligible rivals count. One such rival dominating a candidate keeps it off the front, even if another dominates that rival. An eligible candidate returns exactly when **no** dominating rival remains eligible.
 
-**Which comparisons can I reuse?** Include newly eligible candidates and reconsider former front members. A missing record can leave dominance open. A changed operating condition can reverse it. Recheck affected comparisons (§4.4). Check the comparisons required for a declared selection (A.19.SelectorMechanism §4.1) and any joint requirements for a portfolio.
+**Which comparisons can I reuse?** Include newly eligible candidates and reconsider former front members. A missing record can leave dominance open. A changed operating condition can reverse it. Recheck affected comparisons (§4.4). Check the comparisons required for a declared selection (A.19.SelectorMechanism §4.1) and, for a portfolio, check what the candidates can deliver together within the limits they share and against any rules for the combination.
 
 For a finite set under a strict partial order, set aside candidates proved dominated in the revised population. Each has a nondominated rival above it (C.29.PO §4.2.1). Comparing the rest under that same order gives the whole front. When you only add candidates and preserve earlier comparisons, start with the old front and newcomers. Keep identities even at equal readings. [What if several candidates leave together?](https://fpf.tools/C.18:6) For other selection rules see [§4.4.6](https://fpf.tools/C.18:4.4.6).
 
@@ -270,7 +270,7 @@ Can extra inputs interfere with execution? Can removing unused inputs make a pac
 
 For all inclusion-minimal packages use complete lists of sufficient sets. Their lengths multiply to give the number of combinations before pruning. For a manageable search, start with the empty set. For each request extend each union so far by one sufficient set, trying alternatives. Keep distinct unions, dropping strict supersets. Any package containing the larger union with later additions also contains the smaller one with those additions. Retain only feasible packages in the result. For a quick exclusion, take requests with disjoint pools of possible inputs. Add lower bounds on how many inputs each needs. If that exceeds the number of available places, no package fits. Otherwise, to claim impossibility account for all the alternatives.
 
-**When must execution start?** If you must act before the request is known, group requests by what you can then distinguish. For each group try one feasible first action in common. Split the group by what you could observe next and repeat from the resulting positions until each request is met. A branch with no qualifying continuation rules out that start. Try the other starts before ruling out the package (C.43 §4.2). A stock that allows every plan separately can fail this test.
+**When must execution start?** If you must act before the request is known, group requests by what you can then distinguish. For each group try one feasible first action in common. Work out what that action could leave ready and what the performer would learn in time, including a possible delay in notice. At the next choice, group the resulting situations by what the person making that choice will know then, even if this brings together situations distinguished earlier. Repeat until each request is met. A branch with no qualifying continuation rules out that start. Try the other starts before ruling out the package (C.43 §4.2). A stock that allows every plan separately can fail this test.
 
 **If notice comes after ordering but before execution**, minimize the worst extra time due to that delay. For each request q find the best time t(q) with advance notice and the same limits. Assume these times are finite. If no package can serve every request, seek earlier notice or more access. Among packages X that can, minimize `max_q [T(X,q) − t(q)]` where T(X,q) is the best time with X when q is known before execution choices.
 

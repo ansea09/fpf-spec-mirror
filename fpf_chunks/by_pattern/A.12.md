@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.12.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.12 — Acting-Side Externalization and Reflexive Split: Identify Who Acts on What"
-line_start: 32562
-line_end: 32895
+line_start: 32691
+line_end: 33024
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -55,7 +55,7 @@ Typical moments:
 - "the system verifies that its own change succeeded";
 - "the lathe makes the workpiece, therefore the workpiece is part of the lathe during manufacturing".
 
-**First useful move.** Identify the subject that may have changed and what you need to establish about it. Observations of the same subject before and after can establish a change while its cause remains open. If someone attributes the change to a participant, identify the proposed actor and the relation that would support the attribution. In the robot case below that question leads from the sensor suite to the calibration controller. Keep ordinary wording when the answer is clear. Use §4.1 for a precise account of a System, change, Work or evidence claim.
+**First useful move.** Identify the subject that may have changed and what you need to establish about it. Observations of the same subject before and after can establish a change while its cause remains open. For an attribution, work back from the affected subject. What could have reached it and produced that response? If an actor is proposed, trace the contribution from that end too. Check which actions took place and what connects them to the response (§§4.1–4.2). In the robot case below that question leads from the sensor suite to the calibration controller. Keep ordinary wording when the answer is clear. Use §4.1 for a precise account of a System, change, Work or evidence claim.
 
 **What goes wrong if missed.** A controller and controlled part can collapse into one object, an automated publication update can hide its performer, and the performer’s output can be mistaken for sufficient evidence of success. Changing another holon can also be mistaken for containing it.
 
@@ -154,7 +154,7 @@ A physical account may need the interacting participants, an applicable response
 
 #### A.12:4.2 - Reflexive Split
 
-**Which parts would explain the change?** Start at the scale where the effect matters. What property of the whole changed? Trace how its value depends on the states and interactions of the parts. Locate a change that could have produced the effect and establish which change occurred. From the other end, trace the instruction or initiative to the system that acted, if any. Where did it act, when and under what conditions? Connect the action to the change through the response of the affected subject (§4.1). A command can reach the intended performer without the action reaching its target. If several internal accounts still fit, retain what can be said about the whole.
+**Which parts would explain the change?** Start at the scale where the effect matters. What property of the whole changed? Trace how its value depends on the states and interactions of the parts. Use that dependence to work out which changes, alone or together, could have produced the effect. Look for a difference you could check at the parts. Use evidence from that occasion to establish which changes actually occurred, as far as it allows. For instance, the same corrected reading can result from a new sensor setting or a correction applied to the data later. Compare the sensor setting and the values before and after processing for the occasion in question. From the other end, trace the instruction or initiative to the system that acted, if any. Where did it act, when and under what conditions? Connect the action to the change through the response of the affected subject (§4.1). A command can reach the intended performer without the action reaching its target. If several internal accounts still fit, retain what can be said about the whole.
 
 Use Reflexive Split when the acting and changed participants are two distinct entity parts or subsystems of one containing holon, with an independently obtaining part relation for each. Establish those premises before using this frame; the word "self-" alone does not establish them. If the source supports another reading, keep that acting-side or relation account and leave any unsupported internal-parts claim open.
 
@@ -218,7 +218,7 @@ Use B.3 when a separate assurance conclusion is requested. Introduce an observer
 
 Source wording: "the robot calibrates itself."
 
-At the scale of the machine, “itself” can be an adequate answer. To explain how the adjustment happened inside it, ask which state changed and what performed the adjustment. Follow the change to the affected part and the executed command to its performer. In this example CalibrationController-R17 acts on SensorSuite-R17; both are parts of Robot-R17. The precise account below takes their A.1 recognition and two independently obtaining A.14 `ComponentOf` relations as premises, then distinguishes performer admission, Work, attribution and change:
+At the scale of the machine, “itself” can be an adequate answer. Check what the speaker means by calibration. Suppose the robot compares sensor indications with a standard, allows for the uncertainty on both sides and establishes how to obtain measurement results from the indications. Suppose it also adjusts a sensor setting. Calibration can supply that relation without changing the setting (A.6.6 §11). To explain how the adjustment happened inside the robot, ask which state changed and what performed the adjustment. Follow the change to the affected part and the executed command to its performer. In this example CalibrationController-R17 acts on SensorSuite-R17; both are parts of Robot-R17. The precise account below takes their A.1 recognition and two independently obtaining A.14 `ComponentOf` relations as premises, then distinguishes performer admission, Work, attribution and change:
 
 ```text
 ReflexiveSplit@RobotInternals:
@@ -233,7 +233,7 @@ ActingSideExternalization@RobotCalibration:
   actingSystemRef: CalibrationController-R17, the same entity after it satisfies the complete A.1 U.System criterion
   actingSystemA13CoreRef: A.13 core for CalibrationController-R17 as precise performer in this action, including CalibrationAssignment-R17 as the same obtaining assignment
   actingSystemRoleAssignmentRef: CalibrationAssignment-R17, one obtaining work-facing U.SystemRoleAssignment held by CalibrationController-R17
-  transformationRef: SensorCalibrationTransformation-R17, independently admitted under A.3.4 as a bounded change of SensorSuite-R17
+  transformationRef: SensorCalibrationTransformation-R17, independently admitted under A.3.4 as the bounded change in the setting of SensorSuite-R17
   workOccurrenceRef: CalibrationWork-R17, independently admitted under A.15.1 from its performance history, enacted Method, temporal extent, and containing-System relation; the scheduled sensor-calibration command was issued under CalibrationAssignment-R17 and its execution identifies CalibrationWork-R17, supporting the F.6 attribution
 ```
 
@@ -263,7 +263,7 @@ ActingSideExternalization@DocumentBuild:
 
 ```
 
-A.10 governs source recovery and bounded reliance on the build log for the following carrier-history claims; A.7 keeps the carrier distinct from the episteme it presents.
+A.10 governs source recovery and bounded reliance on the build log for the following carrier-history claims; A.7 keeps the carrier distinct from the episteme it presents. Here continuity is given. To infer it from a silent log, first establish that every replacement the identity rule excludes would have been detected, recorded and reported for this file throughout the build (A.10 §4.6b). Check where each write went and whether the same file object still existed when the build closed.
 
 Before the boundary, `PublicationExpressionBearingRelation(PublicationFile-17, CrossReferenceExpression-26)` obtains. CrossReferenceExpression-26 is the independently identified ordered text containing the stale link addresses. During the boundary, the same open file object remains in place while its link-address state is rewritten; the build log records no replacement event. After the boundary, `PublicationExpressionBearingRelation(PublicationFile-17, CrossReferenceExpression-27)` obtains; the changed address strings identify another ordered-text expression.
 

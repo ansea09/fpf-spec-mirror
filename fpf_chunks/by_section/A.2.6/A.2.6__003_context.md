@@ -6,12 +6,12 @@ section_id: "A.2.6:2"
 section_title: "Context"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.6/A.2.6__003_context.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.6 — Unified Scope Mechanism (USM): Test Scope Membership and Combine Scopes"
   - "A.2.6:2 — Context"
-line_start: 7807
-line_end: 7833
+line_start: 7903
+line_end: 7929
 dependencies:
   - "A.1.1"
   - "A.15.1"
@@ -56,5 +56,5 @@ In **F–G–R**:
 * **G** must be “**where it holds**,” not “how abstract it sounds.”
 * **R** describes how strongly the claim is warranted by its evidence under the declared scope and use conditions (C.2.2). Observed semantic mismatch or loss may be evidence about a proposed translation, while the permitted-loss tolerance belongs to the separate C.2.1 claim about that use.
 
-For set-valued **G**, conditions that must hold on the same slice intersect. Where one operation feeds another, express the later requirement on the outcomes the first operation can supply. For a promised result, establish that the chain delivers it throughout the stated scope, by any promised deadline. To cover several cases, establish the same conclusion throughout each case. A claim of independent support has the additional conditions in §7.3.
+For set-valued **G**, conditions that must hold on the same slice intersect. Where one operation feeds another, identify which outcomes of the first operation the next can use. For a promised result, establish that the chain delivers it throughout the stated scope, by any promised deadline. To cover several cases, establish the same conclusion throughout each case. A claim of independent support has the additional conditions in §7.3.
 

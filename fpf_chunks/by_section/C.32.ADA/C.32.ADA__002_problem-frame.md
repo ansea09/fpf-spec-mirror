@@ -6,12 +6,12 @@ section_id: "C.32.ADA:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ADA/C.32.ADA__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.ADA — Architecture Decision Adequacy Scales"
   - "C.32.ADA:1 — Problem frame"
-line_start: 92987
-line_end: 93062
+line_start: 93184
+line_end: 93259
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -70,7 +70,7 @@ Typical entry phrases:
 "Do not average the decision; tell us what must be repaired."
 ```
 
-**First-minute use slice.** An OrderFlow decision is to guide developer work, but its ADR says only “use events”. Read the decision and the available implementation instruction against the intended result: which effects must developers preserve? Can they choose a way to achieve them or recover the required Method and its inputs? When can they start? If the instruction supplies part of that way but omits a needed readiness condition, assign the supported docking value and name the missing condition and its source. If a missing instruction could change the rating and no sufficient source remains, leave the rating open and request the missing grounds. Continue through the complete coordinate set, preserving supported results and the declared readiness floor. The evaluation yields bounded repairs or a use conclusion; approval and implementation commitment retain their own grounds.
+**To try it.** State the use and the stop condition. For implementation, take only what the team can obtain in time. Trace a proposed change and vary when its prerequisites are met. Compare what the instructions let the team do with what the effective decision requires and permits. Could the team follow the instructions and still violate the decision or give up a permitted choice? Locate the missing distinction and its source (§5). Establish when the team could start and what it can decide for itself. For any prescribed procedure, check where the team can obtain it and its inputs. If the instruction explains only part of what the team needs to start, name the missing prerequisite and its source. Rate `MethodAndWorkDockingAdequacy` on the evidence available (§4). If a missing instruction could change the rating and no sufficient source remains, leave the rating open and request the missing grounds. Evaluate each remaining coordinate. Keep the findings that still hold. Apply the stated minimum and check joint usability (§4.3). Report what the team can use and what needs repair. Approval and a commitment to implement need their own grounds.
 
 The primary governed object is `ArchitectureDecisionAdequacyEvaluation@Project`: a C.32.ADA-local evaluation record over one `ArchitectureDecisionRelation@Project`, optional `ArchitectureDecisionRecordProjection@Project`, and declared use. It is not the evaluated decision, evaluation Work, or result episteme.
 

@@ -6,12 +6,12 @@ section_id: "C.29.2:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.2/C.29.2__004_forces.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.29.2 — Computational Formulation"
   - "C.29.2:3 — Forces"
-line_start: 80297
-line_end: 80307
+line_start: 80475
+line_end: 80485
 dependencies:
   - "A.10"
   - "A.3.1"
@@ -35,7 +35,7 @@ keywords:
 
 | Force | Choice the practitioner must make |
 | --- | --- |
-| Answer specification and obtaining a result | Preserve what counts as an answer while finding operations that can produce one. |
+| Answer specification and obtaining a result | Work back from the requested answer and its tolerance to operations the performer can use (§4.1). Check what they produce. |
 | Sufficient state and affordable representation | Retain distinctions needed by later steps without storing the whole history by default. |
 | Familiar algorithm and problem-specific structure | Reuse an understood construction when applicable; exploit special structure when its gain warrants another argument. |
 | Exactness and useful approximation | Match error to the receiving question instead of treating every real number as exactly available or every approximation as adequate. |

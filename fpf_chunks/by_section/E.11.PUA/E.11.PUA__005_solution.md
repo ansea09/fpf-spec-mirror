@@ -6,12 +6,12 @@ section_id: "E.11.PUA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.PUA/E.11.PUA__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.11.PUA — Apply a Selected Pattern and Use Its Result in the Original Work"
   - "E.11.PUA:4 — Solution"
-line_start: 127944
-line_end: 128419
+line_start: 128365
+line_end: 128840
 dependencies:
   - "A.13"
   - "A.15"
@@ -40,7 +40,7 @@ Use one selected pattern through a short result-oriented procedure. Keep the sub
 
 #### E.11.PUA:4.0 - Cheap first screen before formal work identity
 
-Start with five ordinary values: the working subject, the question the recipient commissioned, the selected pattern's `Solution`, the first useful result or blocker, and the stop or return. For a bounded reversible use, those values are sufficient when the result serves that use and the boundary tells the practitioner what has been accomplished.
+Start with the subject, the question the work raises and the selected pattern's `Solution`. If someone has commissioned a result, check which part of that result this question could settle. Use the `Solution` to reach the first useful result or blocker and decide where to stop or return. For a bounded reversible use, those values are sufficient when the result serves that use and the boundary tells the practitioner what has been accomplished.
 
 When following a pattern exposes a costly, infeasible or apparently unhelpful demand, use `C.11.DUA` to examine what that work can change and repair the continuation. Carry the selected method through the operations needed for its contribution, including any prescribed fields or records. Use §4.1 to decide what this completes for the recipient. Keep the result and its useful basis; retain a reason or limitation when the current decision or a later recipient needs it. An inactive inquiry adds no omission account. This route is conditional on the demand being in question.
 
@@ -65,9 +65,9 @@ Open these distinctions only when candidate retention, selection, result declara
 Before making any pattern-use record, ask what the recipient needs to decide, explain or do. What can this use of the pattern establish for that work? Stop when the commissioned result is available. If this result is one premise, carry it back to the outstanding question.
 
 1. **Recognize the working situation.** Name the subject or relation in ordinary domain language and ask the current practical question. State an exact kind now only when a nearby kind difference can change the pattern or result.
-2. **Establish why this pattern fits.** Compare the task with the selected edition’s problem, forces, Solution, limits and consequences (E.11.PUR §4.1). Reuse a comparison that still applies. What could prevent this use? Can the premises hold together when needed, and what establishes them here? Can the result serve the task? A failed requirement can rule this use out. Leave an unverified one open. If the boundary points elsewhere or the same task suggests another pattern, compare what each would let you do or justify where the choice matters. Carry out a separately commissioned reading or comparison.
+2. **Establish why this pattern fits.** Compare the task with the selected edition’s problem, forces, Solution, limits and consequences (E.11.PUR §4.1). Reuse a comparison that still applies. Try using the result for the task. Trace the first step that could fail to the premises it needs. Check what would let them hold together at that point. If an indispensable premise cannot hold in time, rule out this use. If you can obtain what is missing, include that work in the comparison. Leave an unverified premise open. If the boundary points elsewhere or the same task suggests another pattern, compare what each would let you do or justify where the choice matters. Carry out a separately commissioned reading or comparison.
 3. **Say what useful result would answer the question.** Name the entity, obtaining relation, honest interim entity, or blocker plainly enough to distinguish it from a plan, description, recommendation, work occurrence, or nearby value. Name the Method, plan, dated Work, Transformation, evaluation, decision, or later-use object relative to which it is a result only when the phrase depends on that object. Add an exact kind, predicate, pattern locator, `ClaimGraph`, or category-correct basis only when ambiguity or replay makes it necessary.
-4. **Use the pattern's `Solution`.** The agent follows the guidance under its stated conditions. Name a system-role classification or assignment only when that claim matters; it necessarily matters for a precise Agent or actual-Work performer claim because A.13 requires both in the performer core.
+4. **Use the pattern's `Solution`.** Work back from what the selected rule requires. Which of its premises can you establish from what you have? Use the pattern under its stated conditions, starting with a step you can take now. For each step needed here, identify what in this job plays the part described in the pattern and how to establish it. Try the rule on that material and use the answer in the next step. If you have a test but still need a candidate, find out how to produce one (§4.0, E.11.FIND §4.4). Name a system-role classification or assignment only when that claim matters; it necessarily matters for a precise Agent or actual-Work performer claim because A.13 requires both in the performer core.
 
    If actual Work is current, apply A.15.1 to the dated performance, its enacted Method, extent and containing System. Establish the A.13 basis of the System or Systems to which you attribute work at that extent. To attribute a particular contribution under an assignment, apply F.6 to that performer’s Work and its obtaining assignment.
 
@@ -80,14 +80,14 @@ Before making any pattern-use record, ask what the recipient needs to decide, ex
 
    A reported concern is not closed by a correct answer to a substitute question. B.5.EA helps recover what the formulation lost. Use the available episode and text before asking the participant to supply a diagnosis. If that result meets the request, no extra audit is needed. A separately required check is still due even when the answer is known.
 
-6. **Use the contribution in the originating work.** If the commission is to perform the work, carry out or arrange the remaining contributions within the assignment. If it is to explain the Method, give the connected explanation the practitioner needs to recognize the relevant conditions, choose a way forward and reach the promised result. When a case supplies a choice or premise, explain how the practitioner can obtain it in their own situation. A request for the pattern text itself calls for its full body in the requested form. Keep a durable expectation, basis, result, flow, provenance or boundary episteme only when later reliance needs it.
+6. **Use the contribution in the originating work.** If the commission is to perform the work, carry out or arrange the remaining contributions within the assignment. If it is to explain the Method, give the connected explanation the practitioner needs to recognize the relevant conditions, choose a way forward and reach the promised result. Try the explanation from what the practitioner will have. If they must assess a supplied proposal, keep it and try reaching a judgement. If a worked case supplies a choice or premise they must obtain themselves, vary what the task leaves open. Show how to establish the premise or make the choice in their own work, and what remains possible if information is missing (E.7 §4.1). A request for the pattern text itself calls for its full body in the requested form. Keep a durable expectation, basis, result, flow, provenance or boundary episteme only when later reliance needs it.
 7. **Decide what is complete.** Finish when the result meets the originating request. An opening move, one application or a diagnosis can meet a request made for that purpose. For a broader commission, use the result to continue the work that depends on it. If a dependency is genuinely blocked, say what was established, what still depends on it and which fact, access or decision would allow the work to proceed. Continue independent work that can still be done. A completed use with no receiving use needs no receiver.
 
 An exact blocker can answer the question. Identify **what changed**. A system can persist while its state changes. Establish the new state, transition, entity or relation under its own rule. Use A.15.PROD for claims of production Work, first constitution by Work or completion.
 
 A different result is better grounding for a claim about something already present. The grounding can change without a change in the subject.
 
-If the expected result is absent, give the interim result and condition for return. If occurrence is unknown, say what would settle it.
+If the expected result is absent, give any interim result and say what would allow a return. A finding that the result is absent can itself complete a request to establish whether it exists. If occurrence is unknown, say what would settle it.
 
 ##### E.11.PUA:4.1.1 - Read a reference by the contribution needed here
 
@@ -402,7 +402,7 @@ In the `realized` state, the later object, kind, direct-basis kind, and basis re
 
 In `intendedNotYetRealized`, give the intention, object kind, description and condition together. Leave realized positions empty. Where realization is unknown, keep any intention and seek the missing evidence before assigning either state. A stop without a later use needs no disposition finding.
 
-When ordinary language says that a result from one TFS is used as an input, tool, context, or constraint in another, treat those words only as cues. Name the exact result-bearing position and exact receiving position—one `FlowPositionRef` for each—plus the direct relation occurrence connecting their participants and its applicable predicate, and keep the result's kind unchanged.
+When ordinary language says that a result from one TFS is used as an input, tool, context, or constraint in another, treat those words only as cues. Start at the receiving operation. What did the performer actually use, and how? Match it to what came from the other work, accounting for copies, changes or substitutions on the way. If a different result reached the performer, establish which relations, if any, connect it to the first. For each crossing you assert, name the exact result-bearing position and exact receiving position—one `FlowPositionRef` for each—plus the direct relation occurrence connecting their participants and its applicable predicate, and keep the result's kind unchanged.
 
 With no direct relation kind or predicate, return `missing-governor`; with a predicate but undecided facts, leave the relation open and name the grounding boundary; with a false predicate, assert no occurrence; with an obtaining occurrence but a missing endpoint binding, return `missing-endpoint-binding` and name that binding.
 
@@ -444,7 +444,7 @@ Use this test when the declared teaching, rehearsal, or evaluation use is to est
 
 Inspect what the exercise supplied. When a tutor names the pattern or the form gives its decisive question, the participant can still demonstrate application and preparation of a continuation. Credit independent selection when the choice was open and the participant made it. Earlier attributable work can supply that evidence. To entrust the complete job to the participant, establish that they can take their own choice through application to a handover the recipient can use. For instance, a decision log can show which pattern they selected and why, while the matching work and handover show what they did with that choice. A prior selection in one job and execution after a tutor supplied the question in another leave that connection open.
 
-Select work that admits the required branch or return, a determinable first result state and a consequential unknown elsewhere. Follow the handover under a changed condition. Can a recipient choose how to resume, explain why and see what remains open? The row count belongs to this exercise alone. No wider CGUS is required.
+Look for a later choice that depends on an earlier result. Try changing one condition after that result. Could the next person still rely on it, or would they have to return or change course? Choose work with a determinable first result state and enough genuine continuations to meet the exercise below, including a branch or return and a consequential unknown for which a pattern can help. Leave the choices to the participant. Try the handover under conditions that call for different moves. To test whether to reopen an earlier result, include a condition under which it still holds. What can the recipient tell at that point? Can a recipient choose how to resume, explain why and see what remains open? The row count belongs to this exercise alone. No wider CGUS is required.
 
 ```text
 PatternUsePracticeContinuationDescription@Context <: U.Episteme:

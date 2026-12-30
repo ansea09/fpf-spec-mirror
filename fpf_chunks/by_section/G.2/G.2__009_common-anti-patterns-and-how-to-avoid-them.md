@@ -6,12 +6,12 @@ section_id: "G.2:8"
 section_title: "Common Anti‑Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.2/G.2__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.2 — Harvest and Synthesize SoTA for a CG-Frame"
   - "G.2:8 — Common Anti‑Patterns and How to Avoid Them"
-line_start: 155555
-line_end: 155576
+line_start: 156053
+line_end: 156074
 dependencies:
   - "A.10"
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW"
@@ -58,7 +58,7 @@ keywords:
 
 * **AP‑G2‑2: Fusion without explicit alignment proof.**
   **Avoid:** merging rival `Tradition` claims into one statement “by common sense.”
-  **Do instead:** preserve parallel Claim Sheets; if consolidation is required, publish explicit alignment proof or keep a divergence record.
+  **Do instead:** keep parallel Claim Sheets. For consolidation, publish the alignment proof or record where the claims diverge. If a common method is due, use §4.3, step 6 to develop it and identify what remains open.
 
 * **AP‑G2‑3: Hidden protocol drift.**
   **Avoid:** changing the harvesting protocol (inclusion criteria, windowing, screening rubric) without pins.
@@ -66,7 +66,7 @@ keywords:
 
 * **AP‑G2‑4: Unanchored pedagogy.**
   **Avoid:** asking a reader to accept the general claim on the strength of a worked answer.
-  **Do instead:** identify its `EntityOfConcern`, show what supports the claim and which inference the illustration helps the reader follow. Cite the evidence carrier or A.10 path.
+  **Do instead:** identify its `EntityOfConcern`, show what supports the claim and, for each illustration, which inference it helps the reader follow. Cite the evidence carrier or A.10 path.
 
 * **AP‑G2‑5: Atlas by default.**
   **Avoid:** writing as if every tradition comparison or NQD/OEE note needs `TraditionAtlasView`, or as if atlas wording renames the palette itself.

@@ -6,12 +6,12 @@ section_id: "A.2.3:6"
 section_title: "Mapping the common “service” picture to FPF (didactic bridge)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.3/A.2.3__009_mapping-the-common-service-picture-to-fpf-didactic-bridge.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.3 — U.PromiseContent — Promised Outcomes and Acceptance Criteria"
   - "A.2.3:6 — Mapping the common “service” picture to FPF (didactic bridge)"
-line_start: 6815
-line_end: 6836
+line_start: 6909
+line_end: 6930
 dependencies:
   - "A.2.2"
   - "A.2.8"
@@ -33,7 +33,7 @@ keywords:
 
 ### A.2.3:6 - Mapping the common “service” picture to FPF (didactic bridge)
 
-A common service diagram is a representation. Recover the represented systems, epistemes, work occurrences, and relation occurrences as follows:
+A common service diagram is a representation. What does the legend or construction rule make a line mean? For example, did the diagram join a delivery to the edition used to arrange it, or to an edition used only for a later assessment? For use in delivery, follow the applicable instruction to the actual performer, including any subcontractor (§4.3). Use the order, the performance history or other available evidence to establish which terms guided that work. Leave use open where the evidence does not settle it. Recover the represented systems, epistemes, work occurrences, and relation occurrences as follows:
 
 * **Provider participation** -> when this mapping needs the provider's assignment, name its occurrence and declared species under `U.SystemRoleAssignment`. The occurrence supplies its holder System, assigned local kind, and any other participants; the species defines their meanings. For each selected delivery-work occurrence, follow the §4.3 route to identify the actual performer and admit the Work independently. Use F.6 for attribution to a particular assignment. If the check fails, apply §4.3 to see which grounds for identifying the performer and the Work still hold.
 * **Acceptance criterion** -> an evaluation-criterion episteme in `U.PromiseContent.acceptanceSpec`; its target values, verdict scale, and `GammaTimePolicyRef` remain explicit. A `U.WorkPlan` is added only when planned delivery or evaluation work is current.

@@ -6,12 +6,12 @@ section_id: "A.6:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6/A.6__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6 — Signature Stack: Classify and Place Boundary Claims"
   - "A.6:5 — Archetypal Grounding"
-line_start: 16081
-line_end: 16309
+line_start: 16203
+line_end: 16429
 dependencies:
   - "A.10"
   - "A.15"
@@ -39,7 +39,7 @@ dependencies:
   - "F.9"
 keywords:
   - "Confuses deontics with mathematical admissibility"
-  - "Rewrite as declarative predicate"
+  - "State the definition"
   - "Work versus non-Work effect"
   - "acceptance"
   - "actual occurrence"
@@ -48,7 +48,6 @@ keywords:
   - "delivery"
   - "in invariants"
   - "publication face"
-  - "reference predicates by ID or canonical location from CC when needed"
   - "separate result"
   - "signature and mechanism declarations"
   - "six-way authority-word branch"
@@ -62,7 +61,7 @@ keywords:
 
 #### A.6:5.1 - Apply the same classification to different boundary subjects
 
-The payment and evaluation cases below distinguish declaration, admissibility, governance and actual effect or evidence claims. Classification determines where a claim belongs; its subject pattern determines whether the claimed object or relation obtains. Keep that object distinct from the episteme stating the claim and its publication carrier.
+The payment and evaluation cases below distinguish declaration, admissibility, governance and actual effect or evidence claims. Classification determines where a claim belongs; its subject pattern determines whether the claimed object or relation obtains. Keep that object distinct from the episteme stating the claim and its publication carrier. For an E claim without a performer, classify the spontaneous change in A.3.4 §5.2 separately from any observation of it.
 
 #### A.6:5.2 - Payment-processing System and its API boundary
 
@@ -121,8 +120,6 @@ Alternatively, suppose the replacement adds `hasHeader(Idempotency-Key)` to the 
 * **Deontics and commitments:** the protocol may prescribe that reviewers use dataset vX.Y and that authors publish MVPK faces and cite the measurement environment. If an organisation has an individual review-SLA duty, identify that actual admitted System or other A.2.8 party as bearer and establish the direct `U.Commitment` predicate. Any system-role classification or assignment remains a separate possible applicability ground.
 
 * **Effects and evidence:** the dated evaluation run is a Work occurrence only when A.15.1 grounds it; its result episteme, any model or dataset change, and the report publication remain separate. Report files, logs, hashes, and trace IDs support the selected claims through A.10 but create none of those occurrences or results.
-
-**Non-Work E contrast.** A seedling's spontaneous first-leaf unfolding can be an actual A.3.4 transformation with no performer, assignment, method, or Work occurrence. Measurements may support that change claim through A.10; neither the observation work nor its carrier becomes the change.
 
 * **Multi‑view (MVPK face designators):**
 
@@ -281,7 +278,7 @@ The `A.7 primary layer` field below identifies the claim's EntityOfConcern, with
 | `E-1` | “`LedgerBalance-L17` changed from 80 to 65 across interval `T` under the stated account-continuity rule.” | E | A.3/A.3.4 actual transformation claim; no Work is inferred from the delta alone | Change of `LedgerBalance-L17` across `T` |
 | `E-1-EVID` | “`AuditRecord-L17` evidences `E-1` for audit use under the stated source, window, and A.10 path.” | E | Evidence relation and carrier for the already named change | A.10 support relation from `AuditRecord-L17` to claim `E-1` for audit use |
 | `D-6` | “Operators **MUST** retain audit‑log carriers for 30 days.” | D | Retention policy (deontic) *about carriers* | Normative rule requiring operators to retain audit-log carriers for 30 days |
-| `E-2` | “`latency_p95 ≤ 200ms` under workload `W` using measurements recorded in carrier `LatencyMetricSeries` from collector `C`.” | E | Measured-property claim with measurement conditions; subject unresolved | Entity whose latency is measured: unresolved; `LatencyMetricSeries` is the measurement carrier, not that missing referent |
+| `E-2` | “For a separate evaluation, the measured `latency_p95` was `≤ 200ms` under workload `W` using measurements recorded in carrier `LatencyMetricSeries` from collector `C`.” | E | Measured-property claim with measurement conditions; subject unresolved | Entity whose latency is measured: unresolved; `LatencyMetricSeries` is the measurement carrier, not that missing referent |
 
 Apply §4.5. “Shall” may state a duty or introduce a condition for admission. “Guarantees” can report a commitment or a measured property. For “the service shall respond”, recover the service provider, meaning of the promised response, bearer and instituting basis before attributing an individual commitment. In `E-2` we know where the measurement was recorded. We still need to know whose latency was measured.
 

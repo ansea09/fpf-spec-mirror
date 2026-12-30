@@ -6,12 +6,12 @@ section_id: "A.3.1.DR:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.DR/A.3.1.DR__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.1.DR — Recover Method Contributions from Documentary Sources"
   - "A.3.1.DR:1 — Problem Frame"
-line_start: 11460
-line_end: 11489
+line_start: 11577
+line_end: 11606
 dependencies:
   - "A.3.1.MR"
   - "A.3.1.QM"
@@ -24,7 +24,7 @@ keywords:
 
 **Use this when.** You want to use or revise a way of working described in a document. What did the author prescribe, what did the author decide just for a worked case, and what will you have to work out yourself? You may face the same question about a whole package. For example, a standard or a tool suite may describe several Methods alongside the Systems, capabilities, evidence, authority and support they require.
 
-Start with the question you must answer or the decision you must support. Identify the edition or snapshot you will rely on. If a summary gives you the rule, its grounds and limits to the extent you need, use it directly. Recover more if the summary leaves a required judgement open. With several sources, establish what each contributes and how much of each you need.
+Begin with the question or decision you must support. With just the document, look for a worked case, an instruction or a rule. What could a reader start with and obtain from it (§4.1.2)? To find a use, trace where that result could help in your own work and check whether you can supply the inputs. If asked what the source teaches, you can answer that question directly. Keep this proposed use separate from the author’s stated aim. Identify the edition or snapshot you will rely on. If a summary gives you the rule, its grounds and limits to the extent you need, use it directly. Recover more if the summary leaves a required judgement open. With several sources, establish what each contributes and how much of each you need.
 
 The first useful result is a source-traceable Method-recovery dossier. Identified Methods and individually scoped candidate accounts can proceed to A.3.1.QM with their support and evidence limits. A proposed whole proceeds to B.1.5.CM when its identity and relations are the question. Tools, descriptions, capability, authority, and other useful contributions remain available under their kinds.
 

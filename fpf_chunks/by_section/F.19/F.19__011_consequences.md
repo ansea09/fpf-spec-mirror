@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "F.19"
-pattern_title: "Ontology-First Plain Technical Rewriting"
+pattern_title: "Rewrite Technical Prose So Readers Can Use It"
 section_id: "F.19:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__011_consequences.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
-  - "F.19 — Ontology-First Plain Technical Rewriting"
+  - "F.19 — Rewrite Technical Prose So Readers Can Use It"
   - "F.19:9 — Consequences"
-line_start: 153758
-line_end: 153765
+line_start: 154235
+line_end: 154242
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -34,7 +34,7 @@ keywords:
 
 ### F.19:9 - Consequences
 
-Technical prose becomes easier to trust and use because every asserted relation has supported participants, every retained guard answers a plausible question, and lists serve a visible proposition or action.
+Readers can trace a claim to the participants it concerns, see which mistake a warning addresses and use a list for the stated purpose. To investigate a change in use, compare what readers do with each version on comparable tasks (§4.5). For a change in reported trust, compare which claims they say they would rely on and why.
 
 A repaired passage can give later authors an example of direct wording. It shows guards and lists where they serve the reader, without presenting defensive denials, false symmetry or exhaustive-looking catalogues as marks of precision.
 

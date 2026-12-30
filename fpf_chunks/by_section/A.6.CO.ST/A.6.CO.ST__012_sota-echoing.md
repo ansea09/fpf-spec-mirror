@@ -6,12 +6,12 @@ section_id: "A.6.CO.ST:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO.ST/A.6.CO.ST__012_sota-echoing.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.CO.ST — Coordinate Through the Work Itself"
   - "A.6.CO.ST:11 — SoTA-Echoing"
-line_start: 18672
-line_end: 18677
+line_start: 18794
+line_end: 18799
 dependencies:
   - "A.3.3.TR"
   - "A.6.CO"

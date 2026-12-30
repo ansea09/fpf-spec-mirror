@@ -6,12 +6,12 @@ section_id: "E.11.FIND:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.FIND/E.11.FIND__003_problem.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.11.FIND — Find a Pattern for Your Work"
   - "E.11.FIND:2 — Problem"
-line_start: 127720
-line_end: 127723
+line_start: 128141
+line_end: 128144
 dependencies:
   - "B.5.PI"
   - "E.11"

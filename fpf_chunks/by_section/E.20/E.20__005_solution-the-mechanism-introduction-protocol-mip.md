@@ -6,12 +6,12 @@ section_id: "E.20:4"
 section_title: "Solution — the Mechanism Introduction Protocol (MIP)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.20/E.20__005_solution-the-mechanism-introduction-protocol-mip.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.20 — Mechanism Introduction Protocol: Introduce or Revise FPF Mechanisms"
   - "E.20:4 — Solution — the Mechanism Introduction Protocol (MIP)"
-line_start: 139265
-line_end: 139499
+line_start: 139685
+line_end: 139919
 dependencies:
   - "A.15.3"
   - "A.6.1"
@@ -71,7 +71,7 @@ First establish what a user of the declaration or suite must be able to obtain a
 
 Classify each change by its governing definition:
 
-1. **New declared operation family or archetypal grounding.** The `EntityOfConcernRef` names an operation family not previously declared at the selected governing locus.
+1. **New declared operation family.** The `EntityOfConcernRef` names an operation family not previously declared at the selected governing locus. When adding a worked application, compare the operations it needs with the declaration. If the declaration already covers them, the illustration alone changes no mechanism. For a change to the declaration, see item 2.
 2. **New mechanism declaration or semantic edition.** Identify the resulting A.6.1 declaration from its content, subject and effective reference scheme. For a revision, use the new-declaration criterion below.
 3. **Neighboring mechanism-relation change.** A realization, refinement, conservative extension, equivalence, bridge, evaluation, evidence-use, or publication relation changes while the mechanism content does not.
 4. **Suite change** (membership, conditions, spec pins, or suite protocols).
@@ -197,14 +197,14 @@ If the mechanism introduction changes what one `U.WorkPlan` pins, the WorkPlan e
 4. Resolve each row through the declaration edition and member selected under A.15.3:4.1–4.4. For an operation argument or expected result, cite the A.6.1 mechanism edition, operation designator and `ArgumentDeclaration` or `ResultDeclaration`; no Description wrapper is required. If the member's meaning or actual-use rule is undefined, return `missing-governor`.
 5. When a receiver needs one row, cite it only through the WorkPlan edition and its stable local-content locator. The locator does not make the row independently resolvable.
 
-The WorkPlan states the planned fillers. Enactment supplies witnesses for the actual runs.
+The WorkPlan states the planned fillers. To compare a run with the plan, identify the operation and its place in the plan, if any. Establish which inputs and results satisfy the declaration’s rules for actual use from observations or records of that run. If the intended operation may have been skipped or replaced, check what ran instead and what would establish the omission. The run can have taken place even if a required witness is unavailable.
 
 #### E.20:4.8 - Step 8: Wiring & SoTA updates (keep method evolution out of kernel)
 
 For a method, comparator, selector or other SoTA-sensitive choice, retain the relevant source contributions and the editions used. A sufficient direct source reference can support the choice.
 
 1. Use a G.2 synthesis pack when the receiving synthesis or Part-G use needs that result. Its handoffs reach the subject definitions used for the choice: G.3 for CHR, G.4 for CAL and G.5 for registry/dispatch. The pack preserves grounds and references; those definitions and admission conditions remain applicable.
-2. If a WorkPlan changes, pin the chosen source or pack refs in that WorkPlan. Use declaration-local rows only for existing members under E.20:4.7; the executing System consumes the values fixed by the plan. Record a change to such a value under the applicable change rule.
+2. If a WorkPlan changes, pin the chosen source or pack refs in that WorkPlan. Use declaration-local rows only for existing members under E.20:4.7; when comparing with execution, establish what the System actually used (§4.7), including any substitute. Keep the plan used for the comparison and record a change under the applicable change rule.
 3. When flow/task binding or dispatch is current, put that logic in wiring modules (`GPatternExtension`) with an explicit `PatternScopeId` and declared subject pattern.
 4. A wiring rule can specify how to bind, select, dispatch or cite a method pack. The executing System can use a value fixed in the plan. When attribution matters, establish who made that choice or which binding rule settled it. The planner may have recorded a choice made by the requester. For a choice left open, identify the alternatives available at the time and which participant or participants selected the method. The wiring rule may not redefine the mechanism's identity-bearing A.6.1 content. When wiring names a bridge, realization, evaluation, evidence-use or publication claim, apply the pattern governing that relation.
 5. If a source update changes the mechanism's signature or laws, the author SHALL change the mechanism-subject pattern under the A.6.1 definition template and SHALL emit the affected RSCR triggers under E.20:4.10.

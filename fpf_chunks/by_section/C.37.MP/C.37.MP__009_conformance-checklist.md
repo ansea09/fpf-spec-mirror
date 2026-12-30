@@ -6,12 +6,12 @@ section_id: "C.37.MP:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MP/C.37.MP__009_conformance-checklist.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.37.MP — Maintain a Method Representation Profile"
   - "C.37.MP:7 — Conformance Checklist"
-line_start: 95071
-line_end: 95084
+line_start: 95287
+line_end: 95300
 dependencies:
   - "A.10"
   - "A.3.1"
@@ -33,6 +33,6 @@ keywords:
 - [ ] Each row preserves the subject and status distinctions defined in §4.2; the carrier does not supply a missing governed result.
 - [ ] Project, process, and case accounts retain their recovered direct subjects; co-use for one action has its own complete C.37 basis, and every claimed view has its own conformance result.
 - [ ] A mathematical-use claim states the formal object, correspondence, intended use, and loss boundary under the applicable domain result; `C.29` addresses a remaining representation, transfer, or reliance question.
-- [ ] Failed or missing direct results return the lower episteme and named gap rather than borrowing support from another layer.
+- [ ] When grounds for one conclusion are missing or fail, the account says what can still be established, what is missing or refuted and whether a separately supported finding can supply what this use still needs.
 - [ ] Current adequacy may be established by direct inspection or matching prior observations. A separately commissioned user trial is carried out under its stated conditions. An additional probe is chosen for an attainable use question worth its full cost; a claimed observed success or failure has supporting evidence and no wider capability, enactment, fit, transfer, worth or authority claim.
 

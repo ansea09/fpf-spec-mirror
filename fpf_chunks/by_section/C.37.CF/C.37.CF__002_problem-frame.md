@@ -6,12 +6,12 @@ section_id: "C.37.CF:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.CF/C.37.CF__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.37.CF — Compare Content and Form Changes"
   - "C.37.CF:1 — Problem frame"
-line_start: 95137
-line_end: 95144
+line_start: 95353
+line_end: 95360
 dependencies:
   - "A.3.2.DE"
   - "C.2.8"
@@ -23,7 +23,7 @@ keywords:
 
 **Use this when.** You must choose between two versions of a Method description or establish why one works better for its reader. The change may concern instructions, the form in which they are expressed, or both. When a revision changes both, a better answer can follow from the new instruction even if its presentation adds nothing. A reading result can support a choice of description. A claim about the Method's effectiveness needs evidence from its use.
 
-The working reader is a Method engineer comparing descriptions, pattern languages or other inspectable representations for a named reader and action. Start by asking: **what answer or action should improve, and what changed in the material available to that reader?**
+The working reader is a Method engineer comparing descriptions, pattern languages or other inspectable representations for a named reader and action. Start with the job the reader must do. Try it with each version. Compare what the reader can recover at each step. Start with the first difference in action, justification or effort, including any step where one version supplies information the other lacks (§4.1).
 
 The first useful result is a bounded comparison: the earlier and proposed answers, the content and representation differences, what the evidence supports, and any repair or selection the comparison warrants. One local contrast can be enough. If the problem is simply choosing a representation for one action, use C.37; if several unlike Method uses need complementary representations, use C.37.MP. Use C.11.MV when the question is the practical worth of the Method itself.
 

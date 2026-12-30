@@ -6,12 +6,12 @@ section_id: "C.22.2:15"
 section_title: "SoTA Decision-Use Source Material"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.2/C.22.2__016_sota-decision-use-source-material.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.22.2 — ProblemCard"
   - "C.22.2:15 — SoTA Decision-Use Source Material"
-line_start: 72437
-line_end: 72461
+line_start: 72589
+line_end: 72613
 dependencies:
   - "A.10"
   - "A.15"
@@ -78,6 +78,6 @@ For a claim extending beyond these uses, obtain its support under the pattern th
 | P2W inputs or intended use | Check the named follow-up, validation boundary, readiness and blocked uses against the current signal, subject and probe. Carry an outside question to its own pattern (§2.3). |
 | Source set, selection, parity, archive, pool, front, budget, window or freshness | Check the exact `sourceSetRef`, set kind, retention or selection criterion and next use under the applicable set, comparison and refresh rules. A winner or score cannot supply them. |
 | A generated proposal, evaluator feedback, supporting result or condition of use | Identify the contribution to the claim or continuation. Check support, currentness and entry conditions (§11), including for a variant retained for later development. |
-| A mathematical result or proposed structure | What formulation does it improve? Check its relation to the subject (C.29 for a mathematical lens), what it preserves or loses, the reason for follow-up and where to stop. |
+| A mathematical result or proposed structure | Trace the quantities or relations to their counterparts in the subject (§10, C.29 for a mathematical lens). Try using what you can now calculate, infer or ask to formulate the task. Compare it with what the job requires. State any lost distinction, the reason to continue and when to stop. |
 | A taxonomy or object model | Check the kinds, subject and relations against the work before fixing them. Which distinctions survived? Establish any representation change, Bridge or retargeting needed for reuse (§13). |
 

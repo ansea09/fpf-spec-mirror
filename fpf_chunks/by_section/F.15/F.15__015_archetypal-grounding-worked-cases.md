@@ -6,12 +6,12 @@ section_id: "F.15:13"
 section_title: "Archetypal Grounding - worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.15/F.15__015_archetypal-grounding-worked-cases.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.15 — Static and Regression Conformance Harness for Naming and Semantic Unification"
   - "F.15:13 — Archetypal Grounding - worked cases"
-line_start: 150543
-line_end: 150608
+line_start: 150970
+line_end: 151035
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -75,7 +75,7 @@ Suppose `CheckRun-17` is dated assessment `U.Work`, `CheckMethod-17` is its sema
 
 First recover Evaluator-17's A.13 core for this action, including declared assignment species `EvaluatorAssignmentSpecies-17` and one obtaining occurrence `EvaluatorAssignment-17` with every required participant value, Evaluator-17 as holder, and interval coverage.
 
-A.15.1 then independently admits `CheckRun-17` from its performance history, enacted Method, interval, and containing-System relation. Because this example also claims performance under `EvaluatorAssignment-17`, F.6 afterward links the already admitted Work to that same assignment.
+A.15.1 then independently admits `CheckRun-17` from its performance history, enacted Method, interval, and containing-System relation. To test performance under `EvaluatorAssignment-17`, trace that assignment’s request to the check actually undertaken. Suppose the request and run history establish that `CheckRun-17` carried it out. Those facts support the further link to that same assignment under F.6 §4.2.
 
 `ApplySCR-S12-17` is the exact A.6.1 rule application and bindings. `BridgeRuleResult-17` is a separate C.2.1 result claim; `WitnessTrace-17` and its A.10 path are separate again. The record `UnificationConformanceRecord-17` cites these independently admitted items. Publishing the record requires an E.24.PUB publication occurrence with a particular expression borne by a carrier. If a reusable publication form is selected, check that expression’s conformance to it.
 
@@ -103,14 +103,14 @@ F.15 result:
 
 #### F.15:13.4 - Partial Bridge later claimed as equivalence
 
-An exact `Partial-overlap` Bridge once obtained between an OWL subclass sense and an FCA order-edge sense. A later formal result claims equivalence inside one constrained fragment.
+An exact `Partial-overlap` Bridge once obtained between an OWL subclass sense and the sense of order on formal concepts in a specified context (F.7 §11.4). A later formal result claims equivalence inside one constrained fragment.
 
 F.15 result:
 
 * RSCR-F15-E9 keeps the prior occurrence fixed and identifies the exact later endpoint/profile candidate.
 * RSCR-F15-E10 requires the Equivalence predicate and dependencies to be true for a separately identified occurrence; new witnesses or `CL` do not suffice.
 * The constrained-fragment substitution is a separate bounded-use claim with its own rule, tolerance, polarity, and reliance.
-* C.29 governs the mathematical-lens claim; F.15 checks that no description, Card, or result label silently strengthens the relation.
+* For the C.29 comparison, identify which OWL classes correspond to which formal concepts. In the chosen formal context compare the sets of objects under each concept, or compare their attributes in reverse inclusion order (F.7 §11.4). For OWL entailment, class inclusion must hold in every model of the ontology. Check that the ontology has a model before treating the inclusion as evidence of a meaningful restriction. What warrants carrying an inclusion from one account to the other? Test both directions inside the stated fragment. If the proposed correspondence concerns adjacency itself, test that predicate separately. In a finite diagram of immediate neighbours, find how the drawing indicates which concept has the larger extent. Follow paths in that direction to recover strict order, including cases with no direct edge. Account for equality separately. C.29 governs the mathematical-lens claim; F.15 checks that no description, Card, or result label silently strengthens the relation.
 
 #### F.15:13.5 - Peak-hours status proposal
 
@@ -120,5 +120,5 @@ F.15 result:
 
 * SCR-F15-S14 fails if F.10 or the applicable status rule shows only a changed window or use.
 * RSCR-F15-E11 compares the exact family/value, target, scope, window, source condition, and use rather than the suffix.
-* Use F.10 or the applicable rule to decide whether a distinct family exists. If only the window changed, state it with the existing status. A proposal to rename that same family needs its own grounds under F.14, F.8 and F.18.
+* Use F.10 or the applicable rule to decide whether a distinct family exists. If only the window changed, keep the family. Establish the applicable value from results for the new window and state that window with it. A proposal to rename that same family needs its own grounds under F.14, F.8 and F.18.
 

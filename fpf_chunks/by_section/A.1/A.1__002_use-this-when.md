@@ -6,12 +6,12 @@ section_id: "A.1:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1/A.1__002_use-this-when.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.1 — Recognize a Whole with Parts (U.Holon and Admitted Holon Kinds)"
   - "A.1:0 — Use This When"
-line_start: 3073
-line_end: 3111
+line_start: 3167
+line_end: 3205
 dependencies:
   - "A.1.1"
   - "A.1.STM"
@@ -64,7 +64,7 @@ When the next decision depends on which System acts, is intended to change, carr
 
 Once the proposed or observed focus is current, use `A.1.CSD` when the next question is which other Systems may undergo relevant changes and omitting one could change a named decision or investigation. That branch discovers candidate bearers and qualified consequence claims; it does not repeat recognition of the focus or settle causality, evaluation, or choice.
 
-Use `A.1.STM` when the project needs a connected account. Start with the use to create, sustain or end and what the recipients must still be able to do. This can identify a system sought for future use before any candidate exists. For an existing product it can identify the functioning, changes and contributions needed to keep it usable or to withdraw it under the agreed conditions. Apply actual-system recognition where a claim relies on an existing holder.
+Use `A.1.STM` when the project needs a connected account. Start with the use to create, sustain or end and what the recipients must still be able to do. This can identify a system sought for future use before any candidate exists. For an existing product it can identify the functioning, changes and contributions needed to keep it usable or to withdraw it. Trace what recipients rely on to decide what should continue after withdrawal. Check separately what the parties have agreed to maintain or withdraw. Apply actual-system recognition where a claim relies on an existing holder.
 
 
 **What goes wrong if missed.** A claim attributes revision Work to a document, gives a theory physical ports, or treats a list as an organization. A lathe that changes a workpiece is treated as its containing whole without an obtaining part-whole relation. An architecture claim lacks the holon whose structure is selected.

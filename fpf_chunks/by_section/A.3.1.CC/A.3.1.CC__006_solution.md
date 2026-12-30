@@ -6,12 +6,12 @@ section_id: "A.3.1.CC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.CC/A.3.1.CC__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.1.CC — Check the Coherence of a Method Claim"
   - "A.3.1.CC:4 — Solution"
-line_start: 12223
-line_end: 12292
+line_start: 12342
+line_end: 12411
 dependencies:
   - "A.10"
   - "A.15.8.MS"
@@ -33,17 +33,17 @@ When the parts appear locally consistent but the required whole result still has
 
 Use steps 4–8 only for the claims and evidence that the named coherence question depends on. Use steps 10–11 only when the finding warrants a correction; agreement or an unresolved gap can be returned at step 12.
 
-1. **Name the blocked use and possible contradiction.** Identify the reader or decision, the claim needed, its qualification window, and what would count as agreement, contradiction, missing information, or a stop. Do not begin with “verify the Method”.
+1. **Name the use at risk and the suspected gap or conflict.** Identify the reader or decision, the claim needed, its qualification window, and what would count as agreement, contradiction, missing information, or a stop. For a shared gap, check what each account and the combination were meant to supply. If that step lies outside all those uses, name what the proposed use still lacks. Keep that proposal separate from any claim you can check about the existing accounts (§0). Do not begin with “verify the Method”.
 2. **Preserve the subject and status branch.** Identify the admitted Method under `A.3.1`, or keep the proposed whole as a candidate account. Keep Work, WorkPlan, description, representation, support, evidence, publication, and structure claims at their current statuses.
 3. **Recover the maintained claim and owner.** Record the claim text or predicate, owning result, edition or occurrence, source or construction basis, intended use, and currentness condition. If ownership cannot be recovered, return `owner-not-recoverable` before editing several carriers.
-4. **Check construction claims at B.1.5.CM.** Test construction requirements, component decisions, operation declarations, and obtaining-relation claims separately. Cite the governing FPF predicate where needed rather than recreating its admission test. A failed construction claim returns to that B.1.5.CM result.
+4. **Check construction claims at B.1.5.CM.** Check what the whole must achieve and sustain under the stated rules and limits. Test component decisions, operation declarations and obtaining-relation claims separately. Cite the governing FPF predicate where needed rather than recreating its admission test. A failed construction claim returns to that B.1.5.CM result.
 5. **Check the description at A.3.2.DE.** Check the MethodDescription for coverage, consistency, agreement with the admitted Method, navigation, evidence limits, omissions and stops. What must the description include under any agreed rules? Which performances would count as following it? Could someone follow it and still miss the intended result? Check each assertion on its own grounds. A report of one successful run can leave all three questions open (§4.4).
-6. **Check representation-use results at the right owner.** Start from the affected representation result and its direct governor. Recover a C.37 selection account when the claimed use relies on one or needs a cross-kind selection account. When the claim concerns a Method-specific organization of several uses, recover the [complete C.37.MP profile](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c37mp42---record-the-result), including its shared source and separate cross-use result. Test the affected claim group and any profile relation that depends on it. The direct FPF governor owns view, mathematical-lens, publication, and structure conformance; if a governed result fails, return that lower result and reopen only the affected use result and cross-use relations that depended on it.
+6. **Check representation-use results at the right owner.** At the point of difficulty, try the reader’s task with the actual diagram, table or text and the help promised there. To explain an actual attempt, check what help the reader received and used. Which step can you recover, and what in the representation tells you how to take it? Compare this with the source account of the work. Trace any discrepancy to the affected representation and the rule that governs it. Recover a C.37 selection account when the claimed use relies on one or needs a cross-kind selection account. When the claim concerns a Method-specific organization of several uses, recover the [complete C.37.MP profile](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c37mp42---record-the-result), including its shared source and separate cross-use result. Test the affected claim group and any profile relation that depends on it. Apply the direct FPF tests for the view, mathematical correspondence, publication or structure at issue. If a test fails or cannot be completed, show where the representation fails that test or what prevents you from completing it. Keep claims that still have grounds. Reopen only the affected use and the connections between uses that depended on that result.
 7. **Check support results at A.15.8.MS.** Use A.15.8.MS's result distinctions to identify the support claim being checked and the result that owns it. Test that claim against the evidence and return any needed repair there; one defeated claim is not a verdict on the whole support configuration.
 8. **Use trial evidence to check the maintained claim.** From A.3.1.WT, recover the actual Work occurrence, performer, enacted admitted Method, situation, capability and support conditions, direct relations, result, burden, observation source, and evidence reach. Which claim does the observation bear on? How was this trial selected, and which uses, participants or conditions could the selection have missed? A success or failure does not by itself identify the owner. When several reports bear on the same operation, check them together (§4.1.1).
 9. **Classify the finding.** Use `agreement-within-window`, `contradicted-claim`, `missing-information`, `failed-declared-conformance`, `stale-source-or-edition` or `owner-not-recoverable`. Name the claim. If the evidence still permits the claim and its opposite, identify the missing information. A conflict can defeat reliance on several reports together while leaving open which individual report needs correction.
 10. **Select one correction owner.** Return the smallest correction to the result that makes the defeated claim. This can be a B.1.5.CM construction, an A.3.2.DE description, a direct C.37 use row, a complete C.37.MP Method representation profile, an A.15.8.MS result or the underlying representation result with its own governing pattern. If the trial report wrongly attributes an operation to a participant, correct the inference there (A.3.1.WT) and preserve the observations. Give independent findings from one observation their own correction owners.
-11. **Repair and repeat the same check.** Preserve unaffected claims, statuses, evidence, and windows. Recheck the repaired claim against the same basis. If the use, subject, source, edition, or criteria changed, start a new coherence use instead of calling the old check passed.
+11. **Repair and repeat the same check.** Preserve unaffected claims, statuses, evidence, and windows. Recheck the repaired claim against the same criterion under the same conditions. Revisit the evidence on which the comparison relied, including any new evidence supplied to close a gap. Can the recipient now take the step or justify the answer that was in doubt? If the use, subject, source, edition or criteria changed, start a new coherence use instead of calling the old check passed.
 12. **Return the bounded result.** State the verified claim, correction or gap, owner, affected downstream uses, preserved claims, material use limits, and reopen condition.
 
 ##### A.3.1.CC:4.1.1 - Could all the reports describe the same work?
@@ -58,10 +58,10 @@ If the reports cannot all be true, locate the conflicting claims (B.5.QD.CF:4.2)
 
 | Result position | Required content |
 | --- | --- |
-| coherence use | Blocked decision, reader, relied-on claim, qualification window, agreement and stop conditions. |
+| coherence use | Use at risk, reader or decision maker, relied-on claim, qualification window, agreement and stop conditions. |
 | subject status | Admitted Method or candidate account, plus separately identified Work, WorkPlan, description, representation, support, and evidence results in scope. |
 | maintained claim | Claim or predicate, owner, edition or occurrence, source or construction basis, intended use, and currentness. |
-| comparison basis | Construction requirement, description claim, selected representation rule, support premise, trial evidence, or declared conformance criterion used. |
+| comparison basis | What the whole must achieve or sustain under the stated rules and limits, description claim, selected representation rule, support premise, trial evidence, or declared conformance criterion used. |
 | finding | Agreement, contradiction, missing information, failed declared conformance, stale source or edition, or missing owner; include the evidence reach. |
 | repair routing | One maintained result to reconsider, smallest correction, unaffected claims and statuses, and downstream uses that must be rechecked. |
 | rerun | Same-check result after repair, or the changed use or basis that requires a new check. |

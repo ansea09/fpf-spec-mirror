@@ -6,12 +6,12 @@ section_id: "E.17.1:4"
 section_title: "Solution - one catalogue episteme with local bundle declarations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.1/E.17.1__005_solution-one-catalogue-episteme-with-local-bundle-declarations.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.17.1 — Viewpoint Bundle Library - Reusable Viewpoint Reference Bundles"
   - "E.17.1:4 — Solution - one catalogue episteme with local bundle declarations"
-line_start: 131871
-line_end: 131981
+line_start: 132292
+line_end: 132402
 dependencies:
   - "A.16.0"
   - "A.22"
@@ -93,7 +93,7 @@ A bundle declaration is a bounded claim block inside `G_L`. It states one finite
 Its minimum claim content is:
 
 - one ordinary `familyDesignator`, unique within `G_L` under `R_L`;
-- one target-kind compatibility condition: either the by-value criterion used for this family or a reference that resolves to the ClaimGraph defining or constraining the admitted target kind. If member viewpoints use different fixed target-kind criteria, the declaration states the compatibility rule rather than inventing a common superclass token;
+- one target-kind compatibility condition: either the by-value criterion used for this family or a reference that resolves to the ClaimGraph defining or constraining the admitted target kind. If member viewpoints use different fixed target-kind criteria, compare them against the work the family is to serve. Use the intended questions to distinguish viewpoints needed together from alternatives. For each combination needed together, must one subject meet all its criteria, or will separate accounts concern related subjects? In the latter case state the needed connection. State the compatibility rule rather than inventing a common superclass token;
 - `viewpointRefs`, one finite non-empty set of `U.ViewpointRef` values;
 - optional references that resolve under their applicable schemes to archetypal-grounding examples or sections, with their intended recognition use stated;
 - optional alignment claims naming the source and relation when a correspondence is asserted; and

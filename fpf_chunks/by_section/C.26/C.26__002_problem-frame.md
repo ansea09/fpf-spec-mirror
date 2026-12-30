@@ -6,12 +6,12 @@ section_id: "C.26:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26/C.26__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.26 — Quantum-Like Modeling Lens"
   - "C.26:1 — Problem frame"
-line_start: 73841
-line_end: 73874
+line_start: 73993
+line_end: 74026
 dependencies:
   - "A.10"
   - "A.15"
@@ -83,5 +83,5 @@ An architect, method author, steward or manager can use this test to admit, narr
 
 A state reading is a claim about that condition. An *instrument* in a model can specify how the interaction yields an outcome and changes the state. In the work itself identify what carried out the operation, including any physical sensor, and what happened to the subject. A claim about a distributed state needs the observations and the organization they support. Any new entity needs its own grounds.
 
-For example, suppose a snapshot recorded checks before publication. Afterwards the team gave priority to the displayed checks. Use the snapshot for the earlier results. Recover any later or omitted conditions of release from the work and its evidence. Trace a change in behavior to the publication before attributing it to the display. Likewise, when market participants and a product team seem to respond to each other, describe the observed responses and test the proposed relation.
+For example, suppose a snapshot recorded checks before publication. Afterwards the team gave priority to the displayed checks. Use the snapshot for the earlier results. Check the release rule in force at the relevant time for anything the snapshot omitted or that changed later. Look for evidence in the work of whether those criteria were met. Trace a change in behavior to the publication before attributing it to the display. Likewise, when market participants and a product team seem to respond to each other, describe the observed responses and test the proposed relation.
 

@@ -6,12 +6,12 @@ section_id: "A.1.STM:3"
 section_title: "The attention map"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.STM/A.1.STM__005_the-attention-map.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.1.STM — Connect Project Reasoning (System-Thinking Long Mantra)"
   - "A.1.STM:3 — The attention map"
-line_start: 4863
-line_end: 4893
+line_start: 4955
+line_end: 4985
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -62,5 +62,5 @@ For an actual production account, distinguish Work, changes of continuing materi
 
 When the receiving question needs a transformation-flow structure or a network of such structures, use E.18 to identify each TFS and E.18.NET for the network. The latter requires independently identified members, exact obtaining cross-member relation occurrences, complete endpoint bindings, applied constraints and the use frame. Production, operation, verification, feedback and recursive builder branches can concern different members.
 
-A shared entity, temporal adjacency or a drawn arrow supplies no relation between them. Keep a proposed network provisional and name the missing member, governor, predicate result, occurrence or binding. An ordinary project explanation need not make this network claim.
+If given a diagram, ask what the author followed from one vertex to another and check the drawing convention. A shared entity, temporal adjacency or a drawn arrow supplies no relation between flows by itself. Trace a connection between the flows. For a handover, match what was supplied to what was received or used and check the item’s identity. For feedback, trace the observation back to its source and forward to the choice it might have informed (E.18.NET §4). Check the proposed link against the work or its records. Keep a proposed network provisional and name the missing member, governor, predicate result, occurrence or binding. An ordinary project explanation need not make this network claim.
 

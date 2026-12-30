@@ -6,12 +6,12 @@ section_id: "E.22:5"
 section_title: "Worked slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.22/E.22__006_worked-slices.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.22 — Improvement-Oriented Quality Evaluation Question Framing"
   - "E.22:5 — Worked slices"
-line_start: 140612
-line_end: 140652
+line_start: 141032
+line_end: 141072
 dependencies:
   - "A.19.ECS"
   - "C.17-C.19"
@@ -40,14 +40,14 @@ keywords:
 
 Here the studio practitioner commissions an evaluation for their own decision and can settle its terms with the evaluator. For independent acceptance of someone else’s commission, the reviewer takes the terms from that commission and its authorized changes. The studio has commissioned a `floorEvaluation` of M1. The evaluator still needs to obtain the E.21 result for that use.
 
-Suppose the evaluator observes that M1 explains the justified interval [40,45] ms, qualified editing and the 42.5 ms correction with a 2.5 ms bound. With that qualified interval, a constant correction of 42.5 ms meets the 3 ms analysis and 8 ms viewing requirements. To judge M1 as guidance for developing the preparation, trace where a practitioner starting with those requirements can decide what to ask the engineer, choose a correction and establish its consequences for both uses. The worked arithmetic supplies one part of that judgement. Evaluate each remaining E.21 coordinate on its own grounds. If the interval qualification is unavailable in the receiving studio, obtain that missing basis. Three marker readings alone do not justify the edit.
+Suppose the evaluator observes that M1 explains the justified interval [40,45] ms, qualified editing and the 42.5 ms correction with a 2.5 ms bound. With that qualified interval, a constant correction of 42.5 ms keeps the error within 3 ms for analysis and 8 ms for viewing. To judge M1 as guidance for developing the preparation, trace where a practitioner starting with those tolerances can decide what to ask the engineer, choose a correction and establish its consequences for both uses. The worked arithmetic supplies one part of that judgement. Evaluate each remaining E.21 coordinate on its own grounds. If the interval qualification is unavailable in the receiving studio, obtain that missing basis. Three marker readings alone do not justify the edit.
 
-Tightening the analysis requirement to 2 ms changes the preparation's applicability: no constant correction can meet it for the given 5 ms offset span. The pattern's instruction to return that dependent use for development remains useful, and the unchanged 8 ms viewing use remains qualified. A request to assess an actually edited recording would need that recording version and evidence about it. Where the receiving question is already the limited calculation under the supplied interval, evaluate that calculation directly. A full E.21 pattern evaluation and another frame add no answer to that calculation.
+If analysis allows at most 2 ms of error, no constant correction can guarantee that accuracy over the full 5 ms offset interval. A correction within 2 ms of one endpoint must miss the other by at least 3 ms. The pattern's instruction to return that dependent use for development remains useful, and the unchanged 8 ms viewing use remains qualified. A request to assess an actually edited recording would need that recording version and evidence about it. Where the receiving question is already the limited calculation under the supplied interval, evaluate that calculation directly. A full E.21 pattern evaluation and another frame add no answer to that calculation.
 
 
 **A method recovered from a source.** A recipient needs a usable way to examine a proposal and decide how to continue. A draft faithfully summarizes a source's discussion of criticism and correctly names proposal, evidence and action, but never explains how the critique changes the next choice. A text-quality result can support the summary's fidelity; it cannot establish the missing explanation of how to obtain the result. The frame asks whether the candidate gives the intended reader that connection under the stated preparation and available grounds. C.39:5.4 develops this use.
 
-An adequate answer may instead return a proposal worth testing, with the exact condition that prevents immediate enactment and a justified attainable next inquiry. Whether that is sufficient depends on the recipient's requested result: it can identify the next inquiry and leave a request for completed enactment open. The evaluation must not reject every conditional answer as defective or silently lower the receiving requirement.
+An adequate answer may instead return a proposal worth testing, with the exact condition that prevents immediate enactment and a justified attainable next inquiry. Whether that is sufficient depends on the recipient's requested result: it can identify the next inquiry and leave a request for completed enactment open. The evaluation must not reject every conditional answer as defective or silently lower the standard for the result the recipient asked for.
 
 Deleting the whole source proposal over one unsupported inference can remove its useful propose–criticize–revise construction. Ask the evaluation to inspect both the repaired connection and the contribution it must preserve.
 

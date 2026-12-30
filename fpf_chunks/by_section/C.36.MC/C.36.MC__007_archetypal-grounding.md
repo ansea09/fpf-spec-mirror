@@ -6,12 +6,12 @@ section_id: "C.36.MC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.MC/C.36.MC__007_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.36.MC — Qualify and Develop a Method Culture"
   - "C.36.MC:5 — Archetypal Grounding"
-line_start: 113022
-line_end: 113150
+line_start: 113398
+line_end: 113526
 dependencies:
   - "A.15.1"
   - "A.3.1"
@@ -50,7 +50,7 @@ A useful new adaptation need not contradict the earlier description. When a rece
 
 **Did the organization adopt the practice?** Consider the study of security risk assessment (SRA) at a telecommunications company by Ardi, Sandahl and Gustafsson (§11). Here the selecting participant is the company as an organizational System. Which rule did it adopt for assessing proposed features and reporting the results? When did review by the forum become obligatory? Study this company’s decisions separately from the work of the facilitators in §5. Use the candidate or observed-practice branch unless there are independent grounds for FPF Method admission.
 
-To establish adoption, recover the rule in force, its scope and date. For `SRA-SelectionPredicate-1`, trace each decision subject to the rule to the assessment actually performed. Check that the reference points to the relevant assessment for that decision. This is evidence of compliance in that instance. A completed field alone leaves compliance open. Non-use of the practice alone cannot settle whether the company adopted the rule. Keep this claim local (A.6.RCD).
+To establish adoption, find the decision or other act that put the rule into force, its scope and effective date. To check compliance, take the decisions in question that it covered. For each one, establish whether the feature was assessed. Where the rule calls for a reference to the assessment (`SRA-SelectionPredicate-1`), check whether the recorded reference leads to that assessment. This can establish that part of the documentation duty. If prior review is required, find what the forum examined before the decision. If use is required, trace the finding to what the decision maker considered or did, even if the decision stood (§4.1, step 5). A completed field alone leaves compliance open. Non-use of the practice alone cannot settle whether the company adopted the rule. Keep this claim local (A.6.RCD).
 
 To find out what supported the practice, distinguish the mandatory security-impact field, the recorded definition of done and the release checklist. Distinguish the SRA forum as a System from the Work done there. Look separately at training, expert help, outdated descriptions and templates, reorganizations, links between tools and the appointment of guardians. A source label alone cannot establish that material qualifies as a `U.MethodDescription`. Each observation still needs to be related to the organization’s choice or to actual performance. If a decision lacks a reference, look for the team's own assessment and for the forum's reply. An assessment that arrived by a different route could inform the decision while leaving the documentation requirement unmet. A missing reference alone gives no reason to repeat that assessment ([§4.1, step 5](https://fpf.tools/C.36.MC:4.1)).
 
@@ -114,11 +114,11 @@ Now the café asks whether it could use the home procedure. Staff have to serve 
 
 #### C.36.MC:5.5 - Which reviewers can assign both kinds of repair?
 
-`Calibration-Method-Engineering-Practice-B` is a bounded project practice; no C.20 Discipline recognition is claimed. Admitted Method Engineering Method `M-ME-One-Defect-One-Result-1` says: for each trial finding, identify the changed object, separately governed maintained result, particular contradicted claim or edition, and next maintenance or stop action, then rerun the relevant check. Two method engineers and four calibration reviewers are independently admitted under A.13 for the named practice-session Work family. In this constructed case their dated review-practice Work independently satisfies A.15.1 `enactsMethod` for this admitted Method. Correctness of a particular disposition is assessed from the reviewer’s work on that finding. The card states the rule, and the teaching event is a separate occurrence.
+In this constructed project practice, we make no claim of C.20 Discipline recognition. The admitted Method instructs reviewers to identify, for each trial finding, the changed object, the separately maintained result, the claim or edition contradicted and the next action, including when to stop the affected use. They then repeat the relevant check. Two method engineers and four calibration reviewers are independently admitted under A.13 for this practice-session Work family. In this constructed case their dated review-practice Work independently satisfies A.15.1 `enactsMethod` for this admitted Method. Correctness of a particular disposition is assessed from the reviewer’s work on that finding. The card states the rule, and the teaching event is a separate occurrence.
 
 The value under test is the four-part defect-disposition rule. In this constructed practice, `CAL-TransmissionPredicate-1` concerns a reviewer who obtained that rule from the engineers and used it during D30–D60. Link the receiving work to their edition or instruction. A reviewer might identify the passage in the engineers' edition that they consulted and show where they used it to change the assignment of a repair. A disposition applying a rule taught in several places can establish its use while leaving the immediate source open. The local performance criterion also calls for correct dispositions on both seeded defects without the transmitter supplying the owner or next action. Merging two independently maintained results fails it. The claim episteme records source use, what the reviewer was given and each outcome. A.6.RCD stops at this local compound claim. No reusable relation kind or individually reidentified relation occurrence is needed here.
 
-The participating subjects remain separately identified: one-page card `CAL-Decision-Card-1`; two paired teaching Work occurrences; coached-practice Work; two seeded-finding epistemes; and each reviewer's later Work. The card has admitted Method `M-ME-One-Defect-One-Result-1` as its exact `EntityOfConcern` and states the defect-disposition rule as a way of doing; A.3.2 therefore classifies it as a `U.MethodDescription`. Permission `PERM-CAL-CARD-EDIT-1(ME-Agent-B1, ME-Agent-B2, edit, CAL-Decision-Card-1)` permits the two engineers to edit that project card. Assignment `ASG-CAL-TEACH-1` assigns the paired sessions. Neither predicate authorizes changing the wider field or a reviewer's later Method choice.
+Distinguish the one-page card, the two paired teaching sessions, coached practice, the two accounts of seeded defects and each reviewer’s later work. The card describes how to use that same admitted Method, its exact `EntityOfConcern`, so it qualifies as a `U.MethodDescription` under A.3.2. The two engineers have permission to edit this project card and an assignment to teach the paired sessions. Neither lets them change the wider field or dictate a reviewer’s later choice of Method.
 
 The evaluator uses the following answer key for two seeded findings adapted from [A.3.1.CC §5.2](https://fpf.tools/A.3.1.CC:5.2). The reviewer receives the case evidence and the current teaching card. Record which layers the card identifies and which owner and action the reviewer must still select.
 

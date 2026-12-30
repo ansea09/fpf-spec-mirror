@@ -6,12 +6,12 @@ section_id: "C.25:20a"
 section_title: "Viability-envelope, quantum-like, and temporal-claim relation note"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__022_viability-envelope-quantum-like-and-temporal-claim-relation-note.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:20a — Viability-envelope, quantum-like, and temporal-claim relation note"
-line_start: 73815
-line_end: 73832
+line_start: 73967
+line_end: 73984
 dependencies:
   - "A.15"
   - "A.18"
@@ -39,9 +39,9 @@ keywords:
 
 Stay here for the quality claim. Use C.26.3 for joint viability under disturbance or its restoration, and C.27 when a change of rate, effort, window, resistance or cadence matters to an explanation or a choice. Uncertainty, feedback or multiple qualities alone do not warrant a quantum-like model. Mentioning speed or recovery alone does not require a bundle.
 
-For an envelope question, use `C.26.3:4.5` to recover the exact bearer and protected work or result, derive the relevant conditions from ways that work can fail, and obtain bounds from the receiving requirements and actual provision. Keep each bound's subject explicit. Compare the available observations with those bounds under the disturbance. A supported diagnosis can finish the use: a known violation establishes failure of the conjunction even while another condition is unknown; a positive viability claim needs all required conditions supported.
+For an envelope question, use `C.26.3:4.5` to recover the exact bearer and protected work or result, identify ways that work can fail, and derive the corresponding limits from what the recipient needs to do and what the available means can sustain. Identify any further limits set by a promise or rule. Keep each bound's subject explicit. Compare the available observations with those bounds under the disturbance. One established violation rules out joint success even when another quantity is unknown. To establish viability, show that the bounds hold together and that the other conditions for the protected work are met. For a guarantee that depends on a choice, check what the performer can tell in time to act. They need a response that works in every case still possible on that information (C.26.3 §4.5.1).
 
-For proposed regulation, identify the intervention and which constraint each predicted effect concerns. Retain the grounds, unknown effects, displaced work, trade-offs and adaptation costs needed to judge that proposal. Recover needed authority or execution conditions for the proposed action. Unknown acceptability limits remain a requirement question or an explicit scenario assumption; observed averages do not supply normative bounds. These conditions are part of the claim and its use, not a compulsory envelope form.
+For proposed regulation, identify the intervention and which constraint each predicted effect concerns. Retain the grounds, unknown effects, displaced work, trade-offs and adaptation costs needed to judge that proposal. Recover needed authority or execution conditions for the proposed action. If an acceptance limit is unknown, check the applicable rule or agreement. Where the limit remains to be set, establish who can agree or decide it. For a scenario, label any assumed limit and try varying it. Observed averages alone cannot set that limit. These conditions are part of the claim and its use, not a compulsory envelope form.
 
 Useful outputs:
 

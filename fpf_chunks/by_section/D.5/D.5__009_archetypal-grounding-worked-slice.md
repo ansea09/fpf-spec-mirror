@@ -6,12 +6,12 @@ section_id: "D.5:6"
 section_title: "Archetypal Grounding (Worked Slice)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.5/D.5__009_archetypal-grounding-worked-slice.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "D.5 — Bias Audit and Ethical Assurance"
   - "D.5:6 — Archetypal Grounding (Worked Slice)"
-line_start: 114385
-line_end: 114418
+line_start: 114763
+line_end: 114798
 dependencies:
   - "A.10"
   - "B.3"
@@ -50,13 +50,15 @@ What if the board also needs a provisional decision using the original count of 
 
 **Can two groups each pass while their intersection fails?** In a second audit the four parts in [§2.1](https://fpf.tools/D.5:2.1) have ten decisions each. There are four errors in total and two in each of A and B. Both meet a ceiling of 10%. The four error counts are `x, 2 − x, 2 − x, x`. For the ten in both groups the rate could be zero, 10% or 20%. For that ceiling it suffices to ask whether both errors in A also occurred in B.
 
-**Could a change of population matter even with known rates?** Two screening teams each check a different group. Among cases meeting the reference condition they flag 90% and 70% respectively. Among the rest they flag 10% and 30%. With half the cases in each group meeting the condition, both flag half. With a quarter in each, the rates are 30% and 40%. With three quarters, they are 70% and 60%. The difference is `0.4p − 0.2` if the conditional rates hold. If reviewers examined only the flagged cases, they could still count the flags. They could miss every case that met the condition and went unflagged. What independent check could reach those cases before we use this forecast (§2.1)?
+**Could a change of population matter even with known rates?** Two screening teams each check a different group. Among cases meeting the reference condition they flag 90% and 70% respectively. Among the rest they flag 10% and 30%. With half the cases in each group meeting the condition, both flag half. With a quarter in each, the rates are 30% and 40%. With three quarters, they are 70% and 60%. The difference is `0.4p − 0.2` if the conditional rates hold. If reviewers examined only the flagged cases, they could still count the flags. They could miss every case that met the condition and went unflagged. Look for the original intake list before flagging. An independent review including unflagged cases could reveal such omissions. To estimate rates, account for selection into that review and any cases the intake list itself misses (§2.1).
 
-**Which replacement could the auditor support now?** In a separate comparison each of two groups has eight cases, four approved. Six in each group have been reviewed against a fixed binary reference. In each group a proposed rule corrects one mistaken approval and one mistaken refusal, leaving other decisions unchanged. Each approval rate stays at one half. Each group gains two correct decisions whatever the missing labels. Even if the old and new error counts separately admit the same value, the errors on the unreviewed cases cancel in the comparison.
+**Which replacement could the auditor support now?** In a separate comparison two disjoint groups have eight cases each, four approved in each. The auditor compares rules specified before the reference review. They use only information available at screening. Six in each group have been reviewed against a fixed binary reference. In each group a proposed rule corrects one mistaken approval and one mistaken refusal, leaving other decisions unchanged. Each approval rate stays at one half. Each group gains two correct decisions whatever the missing labels. Even if the old and new error counts separately admit the same value, the errors on the unreviewed cases cancel in the comparison.
 
 Suppose all combinations of the four missing labels remain possible. A second proposal makes the same corrections but also reverses the two unreviewed decisions in the first group, one approval and one refusal. The approval rates still match. Both old decisions could be correct. The two new errors would then use up the entire gain for that group. The first proposal alone guarantees fewer errors for both groups on these records (§2.1).
 
 Now a reliable audit gives just one more fact. Exactly one of the two old decisions on the unreviewed pair in the first group was wrong. Reversing both corrects one error and introduces one, whichever was wrong. The second proposal now also guarantees a gain of two correct decisions in each group. Knowing which case was wrong would add nothing to that verdict (§2.1).
+
+Now suppose a deterministic replacement can see only the initial decision on each case. For cases initially approved, choose one answer. Do the same for cases initially refused. These two choices give four rules. Keep every decision, reverse every decision, approve everyone or refuse everyone. We cannot change one approval and leave another standing. Neither proposal above is then available. The audit established what the proposed changes would achieve on these cases. It took a separate check to establish whether anyone could make them.
 
 **Example of checking what a decision covers.** Suppose the project board can authorize trials and allocate review time. It approved a parallel comparison with the model’s suggestions hidden from the screeners. It accepted a possible increase in the review team’s workload to investigate discrepancies. If the model’s output were used to reject applications, a classification error could now cost an applicant the chance to be considered. The auditor can cite the trial decision for the parallel comparison. For use in rejection decisions, the auditor reports the changed exposure and checks what authorization, if any, covers it.
 

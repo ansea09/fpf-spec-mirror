@@ -6,12 +6,12 @@ section_id: "E.14:5"
 section_title: "Layer Standard & Downward Flow (Working‑Model → Assurance)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.14/E.14__008_layer-standard-downward-flow-working-model-assurance.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.14 — Human-Centric Working-Model: Readable Claims and Recoverable Assurance"
   - "E.14:5 — Layer Standard & Downward Flow (Working‑Model → Assurance)"
-line_start: 130384
-line_end: 130479
+line_start: 130805
+line_end: 130900
 dependencies:
   - "B.3.5"
   - "C.13"
@@ -28,7 +28,7 @@ Each layer has a purpose and a guarantee when selected. Start from the Working-M
 
 #### E.14:5.1 - Working‑Model (what humans see)
 
-**Purpose.** A small, curated graph of kinds and relations that a mixed team can read at a glance.
+**Purpose.** Trace the team’s work from the first question to the required result. Identify the kinds of things the team must tell apart and the relations the reasoning uses. Draw a node for each kind and label each link with the relation it shows. Keep this graph small enough for the team to see the relevant connections together. Try merging two names or omitting a link. Vary what that change would conceal. If this can change a step or its grounds, keep a way to recognise the difference.
 
 **Elements.**
 
@@ -45,7 +45,7 @@ Each layer has a purpose and a guarantee when selected. Start from the Working-M
 
 **Purpose.** Consolidate human labels from varied sources and **bind them to the chosen model values** used in the Working-Model, including admitted U-kinds where kindhood is live.
 
-**What to check.** When Mapping assurance is selected, verify the Working-Model label's alignment to its chosen model value in the current scope. Recover the synonyms, abbreviations, locales, and registers needed for that comparison in the Mapping account.
+**What to check.** When Mapping assurance is selected, verify the Working-Model label's alignment to its chosen model value in the current scope. Recover the synonyms, abbreviations, locales, and registers needed for that comparison in the Mapping account. How do the teams decide what qualifies? Look for a condition one team checks. Try varying it in a case where the other tests leave the verdict up to that one. For instance, if either of two tests admits the item, try the first test where the second fails. Allow linked changes where necessary. Compare the rules on the cases you obtain, including any disputed boundary. A disagreement can reveal a mismatch. For a shared reading over the scope, check the rules across that scope. If both call a pump ‘installed’, does each require a connection to the drive? Use the shared term only for the meaning established in that scope.
 
 This can contribute to **Concept-Bridge Assurance (CBA)** under B.3.3 when it establishes a claim-relevant meaning correspondence; collecting labels alone does not raise assurance.
 
@@ -59,7 +59,7 @@ This can contribute to **Concept-Bridge Assurance (CBA)** under B.3.3 when it es
 
 **Guarantee.** When Logical assurance is selected, a Working-Model edge such as *Component-of* or *Aspect-of* carries one stated reading, including the scope and relation properties needed for the current use, so an auditor can assess whether that use is legitimate.
 
-**Deliverable.** When the current use needs an explicit label-meaning account, give a short rule such as: “When an edge is labeled *Component-of* in the Working-Model text, it intends the direct structural reading whose participants, relation occurrence, construction rule, and identity conditions must be recovered before the assertion is accepted.”
+**Deliverable.** When the current use needs an explicit label-meaning account, give a short rule such as: “Here *A Component-of B* means that A forms part of the assembly B. For the pump on the skid, establish which pump, which skid and how that pump is integrated into the skid under the assembly rule. After a replacement check what remains of the assembly, which pump is fitted and whether the component relation still holds for the named pair. Use the identity rules for both units.”
 
 The Logical shoulder ties the human label to that accepted meaning; it does not make the relation obtain.
 
@@ -71,11 +71,11 @@ When a calculus or other expression carries a reasoning or construction step, ex
 
 **Purpose.** Make the construction basis of a published structural claim inspectable without turning the assurance account into the relation or the whole.
 
-**Guarantee.** When Constructive assurance is selected, one truthful construction trace names the exact whole, collection, or aspect; its participants; the direct relation occurrences that obtain; the applicable assembly, collection, or facet rule; and the direct identity or reidentification conditions.
+**Guarantee.** When Constructive assurance is selected, one truthful construction trace names the exact whole, collection, aspect or measured portion, its participants, the direct relation occurrences that obtain, the applicable construction rule and the direct identity or reidentification conditions. Choose the account by the relation asserted (C.13 §4.1). For an aspect establish its bearer and facet rule. For a measured portion establish the whole and the portion, their common stuff or content, the boundary, the extensive measure and its unit (C.13 §4.1.1). An amount alone cannot tell the reader which portion.
 
 The same inputs under another assembly may form another whole, while a permitted constituent replacement may preserve the same whole. The trace decides neither case.
 
-**Deliverable.** For a structural parthood or collection-belonging assertion covered by an elected `B.3.5` profile, keep the readable claim first, link it through `tv:groundedBy` to one current C.2.1 construction-trace episteme in the applicable C.13 form — `sum` or `slice` for structural parthood, or `set` for collection belonging — and declare `validationMode=axiomatic`.
+**Deliverable.** For a structural parthood or collection-belonging assertion covered by an elected `B.3.5` profile, keep the readable claim first, link it through `tv:groundedBy` to one current C.2.1 construction-trace episteme in the applicable C.13 form — `sum` for integrated assembly, the appropriate `slice` for an aspect or measured portion, or `set` for collection belonging — and declare `validationMode=axiomatic`.
 
 If another named current assurance requirement calls for a construction account, follow that requirement and use C.13 for the trace content.
 
@@ -109,7 +109,7 @@ Under B.3/B.3.3, Empirical Validation contributes what its result establishes fo
 
 #### E.14:5.6 - Purpose-selected support for a single Working-Model statement
 
-Start with the direct Working-Model arrow **A –Component-of→ B**. Establish the component’s place in this whole under the applicable assembly and identity rules. To explain how an arrangement works, connect that membership to the relationships on which the result depends. When a profile or current requirement calls for assurance, add its prescribed support:
+Start with the direct Working-Model arrow **A –Component-of→ B**. Use the diagram key or source to identify the part A and the whole B. Which connections does the assembly rule require? To judge the design, check what the design prescribes. For the installation, match the identifiers to the units and check those connections on site or from records covering the installation and subsequent changes. Apply the identity rules for the component and the whole. To explain how an arrangement works, connect that membership to the relationships on which the result depends. When a profile or current requirement calls for assurance, add its prescribed support:
 
 1. **Mapping**, when source-word alignment matters, shows that *A* and *B* are the chosen labels for their model values and records background labels without making them Working-Model names.
 2. **Logical**, when the relation reading needs assurance, states what **Component-of** means here and the boundaries of that use.

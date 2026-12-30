@@ -6,12 +6,12 @@ section_id: "C.32.FAIL:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.FAIL/C.32.FAIL__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.FAIL — Architecture Failure Recognition and Repair"
   - "C.32.FAIL:1 — Problem frame"
-line_start: 92146
-line_end: 92211
+line_start: 92339
+line_end: 92404
 dependencies:
   - "A.10"
   - "A.13"
@@ -64,7 +64,7 @@ keywords:
 
 ### C.32.FAIL:1 - Problem frame
 
-Use this pattern when a recurring architecture-synthesis failure needs a first justified repair action over a named architecture object. The action may recover a missing premise before a structural change can be chosen.
+Use this when you see a familiar warning sign in a design or in the way it was developed. You need to find which part or connection to investigate and what to try first. The action may recover a missing premise before a structural change can be chosen.
 
 Primary working reader: an architect or architecture-responsible practitioner who sees a warning sign during synthesis and needs the first architecture repair action, not a larger risk catalogue.
 
@@ -78,7 +78,7 @@ Typical entry cues:
 "The graph looks convincing, but we cannot say which architecture object it repairs."
 ```
 
-**First-minute use slice.** A team calls an ML model a module in a safety-relevant product architecture. Using C.32.FAIL, the practitioner names the architecture object under stress: a candidate module-interface relation for the described product holon. The blocked overread is: model file equals stable module. The first repair action is to recover interface behavior, admissible-use conditions, change policy, and evidence-decay boundary before using the model as a module. If a safety assurance claim is current, use its subject pattern with the identified architecture question and available evidence.
+**First-minute use.** Which part or connection does the disputed use rely on? Follow what that use needs back to what the proposed arrangement would actually supply. If the answer depends on a fact you lack, start by finding out what would distinguish the alternatives (§4, steps 1–2). For a model offered as an installed module, see §5.
 
 The primary `EntityOfConcern` is one repair cue for one architecture object under stress. The cue is a working repair aid, not a risk register, assurance case, selection result, release argument, or decision object.
 
@@ -86,7 +86,7 @@ Failure language can become a warning bank: the team can say what looks suspicio
 
 A practitioner can convert a vague failure signal into one typed repair action, keep the repair near the selected structure, and stop before nearby decision, release, or governance claims expand the case.
 
-Ordinary working move: explain the symptom, affected architecture object, first justified repair action and its stop or continuation condition. Name a mistaken inference when it explains the failure.
+Take the work that prompted the warning. Follow it back to the first part or connection that might account for the difficulty. Explain the symptom, identify what to examine or change first and say what would settle the question or call for another step. Name a mistaken inference when it explains the failure.
 
 After using C.32.FAIL, the reader can identify the affected architecture object, the first repair action and its stop or continuation condition.
 

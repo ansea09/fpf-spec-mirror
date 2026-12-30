@@ -6,12 +6,12 @@ section_id: "A.6.3.RT.OE.LR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT.OE.LR/A.6.3.RT.OE.LR__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.3.RT.OE.LR — Express and Reconstruct a Line of Reasoning"
   - "A.6.3.RT.OE.LR:5 — Archetypal Grounding"
-line_start: 23475
-line_end: 23524
+line_start: 23607
+line_end: 23656
 dependencies:
   - "A.6.3.NAR"
   - "A.6.3.RT.OE"
@@ -51,7 +51,7 @@ A later sketch showing a clash at the original height can explain the proposal. 
 
 A designer must divide a stock of `n` identical units between two named stations. Either station may receive none. Count whole units and use the entire stock. Let `x` and `y` be the amounts assigned to the first and second station, respectively. For nonnegative integers `n`, `x` and `y`, the instruction and the equation `x + y = n` allow the same ordered pairs. Entering the equation in a language with rules for checking the domains and the sum can make the test automatic. Requiring `x ≤ y` in that same language excludes `(n, 0)` for positive `n`. It still permits `(0, n)`. The second change refines the model for a question about the ordered pair.
 
-Ask instead how many units are assigned in total. With the same stock, adding the restriction leaves that answer unchanged. Now compare two other ways of refining the original model. One requires giving the whole stock to the first station, the other to the second. Both still give the same total. With a positive stock, no allocation meets both requirements. Agreement on the total alone cannot place the models in one chain of refinements.
+Ask instead how many units are assigned in total. With the same stock, adding the restriction leaves that answer unchanged. Now compare two other ways of refining the original model. One requires giving the whole stock to the first station, the other to the second. Both still give the same total. With a positive stock, no allocation belongs to both models. Agreement on the total alone cannot place the models in one chain of refinements.
 
 Go back to the original equation. Given a pair, add and compare. To **construct** a pair, suppose you have chosen the first quantity. What is left of the total? The second must be `n − x`. Requiring it to be nonnegative gives `x ≤ n`. Choose any integer from zero through `n` and supply the remainder. This gives every allowed pair because the sum fixes the second value once the first is known. The formula stayed in place while we changed what we did with it.
 

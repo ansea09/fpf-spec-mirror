@@ -6,12 +6,12 @@ section_id: "C.22.2:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.2/C.22.2__001_intro.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.22.2 — ProblemCard"
   - "C.22.2:intro — Intro"
-line_start: 71994
-line_end: 72017
+line_start: 72148
+line_end: 72171
 dependencies:
   - "A.10"
   - "A.15"
@@ -78,5 +78,5 @@ Judge support under the assertion's direct subject rule. A.2.4 governs a questio
 
 Forecast, scenario, counterfactual, and anticipated-condition claims retain their assumptions, horizon, and direct governor and do not assert a current PFR.
 
-A solvability claim concerns the available methods, evidence, constraints and intended use. Selecting a repair leaves an independently adverse condition in place. If the requirement is readiness to act, check whether obtaining the method itself restores readiness (C.22.PFR §4.6). Only non-adversity or cessation of either participant ends the episode. A gap in the evidence can leave that change unresolved.
+A solvability claim concerns the available methods, evidence, constraints and intended use. Selecting a repair leaves an independently adverse condition in place. If what matters now is being able to act, check whether the participant can use the method in time with the means and authority available (C.22.PFR §4.6). Only non-adversity or cessation of either participant ends the episode. A gap in the evidence can leave that change unresolved.
 

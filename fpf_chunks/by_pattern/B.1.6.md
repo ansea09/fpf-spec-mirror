@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.1.6.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.1.6 — Work-Resource Aggregation"
-line_start: 48862
-line_end: 49090
+line_start: 48911
+line_end: 49141
 dependencies:
   - "A.1"
   - "A.10"
@@ -149,7 +149,7 @@ Gamma_work(workResourceAggregationRecord, resourceBasis, aggregationPolicy)
 
 ### B.1.6:4 - Ledger Discipline
 
-Read a ledger from the requested total back to its components. Apply §5.1 to each contribution and to the combined account. Include polarity where it matters. Which rows could describe the very same use? Does the decision require identifying them or will a bound do (§5)?
+Read a ledger from the requested total back to its components. Apply §5.1 to each contribution and to the combined account. Include polarity where it matters. Trace the entries back through any copies and allocations to the uses they report or predict. Which entries could cover the same use, in whole or in part? Test the possible overlaps together. If several accounts fit, check whether bounds on the total settle the question (§5).
 
 Keep visible which values are measured, estimated or planned and which normalization, conversion or allocation has been applied. An estimate can result from an indirect measurement. A planned value alone gives no measurement or performed use. A meter reference or invoice establishes neither measurement Work nor a Work-part relation.
 
@@ -161,7 +161,7 @@ Use `PortionOf` only for a resource portion with its A.14 measure and additivity
 
 **Measurement before aggregation.** Use an accepted measurement result to the extent that its subject, scope and the accounting rule warrant its inclusion. Raw meter output, indication, stock, attributed value, aggregation input and later efficiency verdict remain distinct.
 
-**What is shared?** For an additive total over two groups, subtract the value of their common contributions from the sum of the two totals. They entered the sum twice. With nonnegative contributions on the same basis, the union lies between the larger total and the sum. A ceiling at or above the sum holds even if the overlap is unknown. To allocate a shared use, apply the assignment rule and reconcile the shares to the amount being distributed. Distinct uses of one person, tool or meter can each contribute.
+**What is shared?** For an additive total over two groups, subtract the value of their common contributions from the sum of the two totals. They entered the sum twice. With nonnegative contributions on the same basis, the union lies between the larger total and the sum. A ceiling at or above the sum holds even if the overlap is unknown. For shares, apply the assignment rule and reconcile the result to the amount distributed. If you must design that rule, first separate any use traceable to individual jobs. For the rest, check whether the agreement sets the shares. Where you can choose, trace how each job draws on the shared process. If use is proportional to a measurable quantity, multiply the shared amount by each job’s share of the total of that quantity, provided the total is positive. For a fixed shared cost, seek an agreed split or give the joint amount pending a choice. A total alone leaves that split open. Distinct uses of one person, tool or meter can each contribute.
 
 **What remains available?** For an interchangeable stock, start with the opening quantity. Add usable receipts and deduct withdrawals and losses as they occur. For a new commitment, free stock equals stock on hand less the amount still held exclusively for earlier commitments. When a withdrawal fulfils a reservation, reduce both stock on hand and the outstanding reservation by the amount used against it. The free amount stays the same. A withdrawal beyond the reservation draws on the free amount. Release unused stock only when the applicable terms allow it. A forecast of a receipt can support a conditional plan. To count on that receipt, establish what secures it by the time of use.
 
@@ -169,13 +169,13 @@ For capacity that becomes available again after use, compare simultaneous demand
 
 **What would we pay for again?** For a decision now, start from what is still usable. Which preparation, execution, assessment, transition and recovery work remains under each option? Count a common setup once if it actually serves the selected trials together. Include any repeat a change of version, state or timing requires. To compare creating the alternatives from a common start, put back their respective preparation costs (C.31.ASAP §4.3, C.42 §§4.5 and 5.1).
 
-For example, selection and acceptance each use the same trial. The test consumes six machine-hours, including two for setup. The two reviews use no further machine time. Count six machine-hours. A required repeat with the same setup adds four, or six if the rig must be reset. Allocating some of that charge to acceptance leaves the total unchanged.
+For a repeat, establish which preparation remains usable and whether another job can share it (§6).
 
 **Return to the choice.** For additive costs, include a shared setup once if the chosen tests still require it. Count unavoidable future commitments under both options, even with no tests. Equal charges cancel in the difference but still count against each option’s limit. Compare with the cost of recovering earlier observations and establishing what they still warrant (B.1.5.CM §4.1). When choosing a combination of methods, C.40 §4.11.2 counts each new trial once even when several changes call for it.
 
 **Apply the agreed rule.** Give the resulting value and qualifications (§5.1). A claim about who performed the aggregation needs its own grounds.
 
-**Uncertainty and provenance.** Propagate measurement, model and conversion uncertainty under the rule where it affects the result or use. Use jointly possible inputs. A bound covering even more combinations can establish compliance. Its excess alone cannot establish a violation. Propagate a shared calibration error across the readings it affects. Keep the necessary sources and derivations recoverable (§5.1). A planned amount retains its planning basis. Keep resource readiness under A.15.5.
+**Uncertainty and provenance.** Propagate measurement, model and conversion uncertainty under the rule where it affects the result or use. Use jointly possible inputs. A bound covering even more combinations can establish compliance. Its excess alone cannot establish a violation. For a common calibration error, vary the same error across all affected readings in each calculation. An equal additive error can cancel in a difference and accumulate in a sum. Keep the necessary sources and derivations recoverable (§5.1). A planned amount retains its planning basis. Keep resource readiness under A.15.5.
 
 **Efficiency and yield.** Establish the quantities, direction of comparison and scope of the ratio. For total output per unit of resource, combine the outputs and the inputs separately on their respective bases. Divide only for a positive input total. For disjoint activities with additive quantities and positive inputs, each output equals its input times its own yield. Hence the combined yield weights each yield by its share of the input. If several activities serve the same output or share inputs, establish their joint totals first. A change in the mix alone can move the combined yield. Use B.2 for a remaining question of whole identity.
 
@@ -203,7 +203,9 @@ Dated aggregation Work applies `ProgrammeResourcePolicy-v3`, which allocates war
 
 **Manufacturing cell.** Welding and painting are two dated Work occurrences. Electricity, gas, consumables and labor time are separate resource Characteristics with measurement-result epistemes. Recover what each component includes: the same fan-energy contribution or operator-time contribution must not be counted twice. For a combined cell total, count a shared contribution once; if the question allocates it to individual jobs, apply a justified allocation rule. Distinct, disjoint uses of the same fan or operator remain separately countable. The resource ledger represents those facts. Establish any separately claimed Work-part relation or frame transformation through its pattern.
 
-**Model training.** Epoch labels alone do not establish work parts. Ground the training work and slices, then recover C.16 measurements for compute energy, storage traffic, and operator time. Aggregation work applies an edition-pinned policy to those result epistemes. The training Method, any algorithm text that qualifies as its MethodDescription, and the dated training Work remain distinct; trained-model identity, fairness result, provenance, assurance, and deployment decision stay with their subject patterns.
+**Reuse and repetition.** Selection and acceptance each use the same trial. The test consumes six machine-hours, including two for setup. The two reviews use no further machine time. Count six machine-hours. A required repeat with the same setup adds four, or six if the rig must be reset. Allocating some of that charge to acceptance leaves the total unchanged.
+
+**Model training.** An epoch label alone does not establish a work part. Recover the training runs and their actual parts. Match the energy, storage traffic and operator time measurements to those runs and intervals before applying the selected aggregation policy (§§4–5). The training method and its description can stay the same across runs. The resource totals alone do not decide whether the trained model is suitable for deployment.
 
 ### B.1.6:6.1 - Bias-Annotation
 
@@ -236,7 +238,7 @@ Dated aggregation Work applies `ProgrammeResourcePolicy-v3`, which allocates war
 | A work plan is treated as measured work. | Use `A.15.2` for the plan and `A.15.1` for performed work evidence. |
 | A phase label or timeline is treated as a resource ledger or as proof of a Work relation. | Recover the subject first: A.15.1 for Work temporal parts or occurrences, the carrier's identity pattern plus A.14 for proper non-Work `PhaseOf`, and B.1.4 only for bounded aggregation of already recovered temporal relations. Add B.1.6 only when typed resource values are being aggregated. |
 | A resource gain is treated as emergence. | Use measurement and evidence-use patterns first; use `B.2` when whole identity remains the question; use `B.2.P` for unresolved emergence-family wording. |
-| A ledger, dashboard or report total is relied on without the grounds its use requires. | Identify what establishes the value for the required boundary and period. A warranted whole-boundary reading can settle a total. Recover component records, relations and combining rules where the result or its required explanation depends on them. Preserve an adequate account; obtain only missing grounds under §§4–5. An asserted dated aggregation Work or a needed replayable provenance account retains its requirements. |
+| A ledger, dashboard or report total is relied on without the grounds its use requires. | Identify what establishes the value for the required boundary and period. A warranted whole-boundary reading can settle a total. Recover component records, relations and combining rules where the result or its required explanation depends on them. Preserve an adequate account; obtain only missing grounds under §§4–5. To establish that someone actually combined the values, trace the calculation to their work on that occasion. To enable a replay, retain the inputs and their origins, the rule applied and the choices that affected the result. |
 
 ### B.1.6:9 - Consequences
 

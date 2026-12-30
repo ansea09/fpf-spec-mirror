@@ -6,12 +6,12 @@ section_id: "C.24:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.24/C.24__007_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.24 — Plan Tool or Service Calls for a Fixed Action (C.Agent-Tools-CAL)"
   - "C.24:5 — Archetypal Grounding"
-line_start: 73247
-line_end: 73350
+line_start: 73399
+line_end: 73502
 dependencies:
   - "A.10"
   - "A.15"
@@ -52,7 +52,7 @@ Each diagnostic or regeneration costs the same fee. Other costs total one credit
 
 **Can the observation wait?** Read a specimen’s label before washing removes it. If a required test consumes the only specimen and delivery calls for that specimen intact, reading first saves the observation but leaves the order impossible by that route.
 
-**Did the reading reach the decision?** A controller keeps its setting both with a reading inside the tolerance and with its input disconnected. For the earlier run, recover the active input and how the controller used it. A new trial can settle how it responds now ([ATC-5](https://fpf.tools/C.24:4.3)).
+**Did the reading reach the decision?** A controller keeps its setting both with a reading inside the tolerance and with its input disconnected. For the earlier run, trace which value, if any, reached the active decision rule and when it was sampled. Check whether the comparison with the limit governed the setting. A controller might use a stored reading after disconnection or make that comparison only for a display. Check the active mode and timing. If only the unchanged setting survives, leave both explanations open. A new trial can settle how it responds now ([ATC-5](https://fpf.tools/C.24:4.3)).
 
 **Domain-prescribed action before Work.**
 
@@ -105,9 +105,9 @@ The team has accepted a one-off order to deliver this week's report and obtain t
 
 Work backwards from acceptance. The four calls prepare the report in at most 10 minutes. Their outputs establish that it can be ready to send. The recipient also provides an admitted submission Method. Under its stated conditions it delivers a conforming report and returns the recipient's acceptance within 2 minutes including any preparation and handovers. The intended performer has access, the receiver is available for the full interval, and the prepared report meets its entry conditions. The five-call plan therefore fits the 12-minute budget. The time bound warrants adopting the plan under the stated conditions. To close the actual job by its deadline, establish when this recipient accepted this report. Acceptance after the deadline means the commissioned job finished late. Delivery itself may have been on time. An undated acceptance can establish receipt and acceptance while leaving timeliness open.
 
-If the export already supplies compatible timestamps, the remaining calls fit in 9 minutes. If the submission service promises only to queue the file within 2 minutes, the team can promise timely submission on that basis. A deadline for recipient acceptance still depends on what happens after queuing.
+If the export already supplies compatible timestamps, the remaining calls fit in 9 minutes. If the submission service promises only to queue the file within 2 minutes, the time budget covers entry into the queue on those terms. Check which event the order counts as delivery. For any later delivery or acceptance, include the remaining steps and their times before promising to meet the deadline.
 
-If the timestamp unit or week boundary is missing, recover that interface or receiving condition from its authoritative source. The magnitude of sample numbers does not establish a unit. A changed report requirement returns to the action basis before replanning.
+If the timestamp unit or week boundary is missing, recover that interface or receiving condition from its authoritative source. The magnitude of sample numbers does not establish a unit. If the recipient now needs a different report, check what the order still covers before replanning. A change in the export format alone may call for a different conversion under the same order.
 
 **Unfamiliar route.**
 

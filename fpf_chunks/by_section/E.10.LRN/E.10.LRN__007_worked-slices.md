@@ -6,12 +6,12 @@ section_id: "E.10.LRN:5"
 section_title: "Worked Slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.LRN/E.10.LRN__007_worked-slices.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.10.LRN — Recover What “Learning” Means in This Claim"
   - "E.10.LRN:5 — Worked Slices"
-line_start: 124693
-line_end: 124726
+line_start: 125120
+line_end: 125153
 dependencies:
   - "A.10"
   - "A.15"
@@ -77,5 +77,5 @@ Independent diagnosis of a changed pump configuration is a different representat
 
 An organization publishes a “lessons learned” report. This establishes an available episteme. A supported claim that a new variant entered an institutional memory may finish at that narrower result.
 
-To establish that people changed their practice, compare what they actually did under the relevant conditions. Establish an assignment when the claim concerns a duty to use the changed Method. A team can also change how it works on its own initiative. Recover selection, retention or operating consequences only for the cultural claim that uses them. Publication alone does not establish changed enacted practice.
+To establish that people changed their practice, compare what they actually did under the relevant conditions. For a duty to use the changed Method, identify whom the rule binds and how it took effect. Establish an assignment if the duty depends on it (A.2.8). A team can also change how it works on its own initiative. Recover selection, retention or operating consequences only for the cultural claim that uses them. Publication alone does not establish changed enacted practice.
 

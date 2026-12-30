@@ -6,12 +6,12 @@ section_id: "A.15.1:8"
 section_title: "Conformance Checklist (admission checks)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.1/A.15.1__010_conformance-checklist-admission-checks.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.15.1 — U.Work: Dated Performed Work Occurrence"
   - "A.15.1:8 — Conformance Checklist (admission checks)"
-line_start: 34473
-line_end: 34563
+line_start: 34596
+line_end: 34686
 dependencies:
   - "A.1"
   - "A.10"
@@ -140,7 +140,7 @@ If a work occurrence feeds G.11 or QD and OEE portfolios, the evidence relation 
 Give an independently admitted Work part a stable name only when a current or later use needs to identify it distinctly. An interval, telemetry segment, pause, event-log row, engine-stroke label or detector component does not become a Work part by naming. Use §5.1's occurrence and naming tests; retain a sufficient temporal, evidence or other neighboring object.
 
 **CC-A15.1-31 (Method and work granularity are coupled but not isomorphic).**
-A work part may enact a recovered submethod, but the correspondence is not automatic. A temporal work part usually enacts the same whole method during a slice. An episode may continue under one method or mode, span several operational parts, or repeat the same method fragment; an evidence policy may support a finer segmentation claim without changing method identity. An operational work part corresponds to a method factor only when that factor is recovered as `U.Method` under `A.3.1` and `B.1.5`; otherwise retain the object actually identified without asserting that Method-factor correspondence.
+A work part may enact a recovered submethod, but the correspondence is not automatic. Check which operations the performer carried out during the interval. They may be continuing the whole Method or carrying out a distinct submethod, or both. An episode may continue under one method or mode, span several operational parts, or repeat the same method fragment; an evidence policy may support a finer segmentation claim without changing method identity. An operational work part corresponds to a method factor only when that factor is recovered as `U.Method` under `A.3.1` and `B.1.5`; otherwise retain the object actually identified without asserting that Method-factor correspondence.
 
 **CC-A15.1-32 (Work rows do not create architecture).**
 Before a timetable, workflow, or architecture row supports a Work whole, part, overlap, or order claim, every Work occurrence is independently admitted under the full §4.1 test from its A.1:4.2 construction, the A.13 basis of the performer or performers of that occurrence at its own scale, grounded action history, enacted Method, actual interval, and required containing-System relation; every whole, part, and temporal relation is then established separately. Apply F.6 afterward only for a precise assignment-bound attribution. Similar labels, shared rows, or planned co-occurrence establish none of these facts.

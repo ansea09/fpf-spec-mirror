@@ -6,12 +6,12 @@ section_id: "A.19.SOURCE-SET-SPACE-SUBSTRATE:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SOURCE-SET-SPACE-SUBSTRATE/A.19.SOURCE-SET-SPACE-SUBSTRATE__009_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.19.SOURCE-SET-SPACE-SUBSTRATE — Source-Set and Search/Outcome-Space Substrate"
   - "A.19.SOURCE-SET-SPACE-SUBSTRATE:5 — Archetypal Grounding"
-line_start: 41431
-line_end: 41498
+line_start: 41476
+line_end: 41543
 dependencies:
   - "A.0"
   - "A.15.7"
@@ -44,7 +44,7 @@ keywords:
 
 One QD line keeps saying that one archive is both the search-side role and the evaluation basis. Downstream readers need to see that the same declared `CharacteristicSpace` can still occupy two different role positions without turning the archive or the descriptor map into the space itself.
 
-In this constructed case, `Archive-12` is the selected candidate set. The declared descriptor map assigns behavior Coordinates to its members; the separately declared neighborhood metric is used to assess coverage in that same behavior space.
+In this constructed case, `Archive-12` is the selected candidate set. Here each entry identifies a tested system configuration. Recover the behaviour from its run under the stated conditions. A prediction from its design would require a different account of the mapping. The declared descriptor map assigns behavior Coordinates to its members; the separately declared neighborhood metric is used to assess coverage in that same behavior space.
 
 ```text
 SourceSetFamily       = Archive
@@ -63,7 +63,7 @@ DistanceDefRef          = ArchiveNeighborhoodDistance@ed=4
 SpaceMetricRef          = ArchiveNeighborhoodMetric@ed=4
 ```
 
-The archive identifies the candidate members, and both space references resolve to the same declared `CharacteristicSpace`. The descriptor map and metric let the reader assess coverage by those members under the specified neighborhood rule. To rule out filling a gap, establish what excludes every candidate that could fill it. Which changes could produce one (§4.8)? If selection determines which parents can undergo those changes, follow the choices that actually enable them (C.40 §4.8.3). Start with a candidate that could undergo the change. If every possible starting candidate has a property that the gap excludes and all available changes preserve it, even repeated use of those changes cannot fill the gap.
+The archive identifies the candidate members, and both space references resolve to the same declared `CharacteristicSpace`. The descriptor map and metric let the reader assess coverage by those members under the specified neighborhood rule. To rule out filling a gap, establish what excludes every candidate that could fill it. Use the allowed edits or transition rule to work back from the missing behaviour to possible preceding candidates (§4.8). Include several edits if the search permits them. If selection determines which parents can undergo those changes, follow the choices that actually enable them (C.40 §4.8.3). Check whether any such route starts from the available material. Include all the parents an edit needs and establish whether they can be available together. If every possible starting candidate has a property that the gap excludes and all available changes preserve it, even repeated use of those changes cannot fill the gap.
 
 #### A.19.SOURCE-SET-SPACE-SUBSTRATE:5.2 - Episteme
 
@@ -78,14 +78,14 @@ SearchSpaceRef         = TraditionComparisonSpace@ed=3
 OutcomeSpaceRef        = AdoptionOutcomeSpace@ed=2
 SpaceRefRelationKind   = distinctDeclaredSpaceFrom
 SourceToOutcomeRelation = for each retained tradition profile, AdoptionEstimate@ed=1
-                          uses its integration requirements and the named team's
+                          uses the prerequisites for adopting the profile's techniques and the named team's
                           capability and workload facts to estimate adoption cost
                           and expected benefit in AdoptionOutcomeSpace@ed=2
 DistortionPosture      = metric/model-dependent; the estimate is conditional on those
                          team and workload facts and omits unmodelled adoption effects
 ```
 
-Estimate adoption for those survivors. Their front derives from the recoverable palette. `AdoptionEstimate@ed=1` uses the team’s capabilities and workload. For a best choice under the team’s adoption rule, establish that it is at least as good as every eligible profile, including any outside the front. An atlas may rearrange the presentation while preserving the mapping and its limits.
+Estimate adoption for those survivors. Their front derives from the recoverable palette. `AdoptionEstimate@ed=1` uses the team’s capabilities and workload. For a best choice under the team’s adoption rule, establish that it is at least as good as every eligible profile, including any outside the front. Check which prerequisites the team already meets. Two familiar prerequisites can cost less to satisfy than a single unfamiliar one. An atlas may rearrange the presentation while preserving the mapping and its limits.
 
 #### A.19.SOURCE-SET-SPACE-SUBSTRATE:5.3 - Boundary anti-case
 

@@ -6,12 +6,12 @@ section_id: "A.1.STM:0"
 section_title: "Practitioner entry"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.STM/A.1.STM__002_practitioner-entry.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.1.STM — Connect Project Reasoning (System-Thinking Long Mantra)"
   - "A.1.STM:0 — Practitioner entry"
-line_start: 4821
-line_end: 4836
+line_start: 4913
+line_end: 4928
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -35,7 +35,7 @@ keywords:
 
 ### A.1.STM:0 - Practitioner entry
 
-**Use this when.** Participants know parts of a project and need to explain how they fit together. What should become possible, continue or cease in use, for whom and when? Use those conditions to identify the actual or intended product **system-of-interest (SoI)**, its place in wider functioning, and the work the participating organizations must arrange. Retain several SoIs when their uses or shared commitments matter. The same inquiry can clarify what participants mean by “our system” or locate one unsupported dependency in an otherwise adequate account.
+**Use this when.** Participants know parts of a project and need to explain how they fit together. Follow the work that uses or would use the product. Find out who would benefit or suffer if an activity became possible, continued or ceased, and when that would matter. Use the effects those participants seek or want to avoid to identify the actual or intended product **system-of-interest (SoI)**, its place in wider functioning, and the work the participating organizations must arrange. Retain several SoIs when their uses or shared commitments matter. The same inquiry can clarify what participants mean by “our system” or locate one unsupported dependency in an otherwise adequate account.
 
 **First useful move.** You may arrive with a felt difficulty, a proposed change or a project account worth examining before trouble is noticed. Section 4.0 connects those entries. For a systemic project question, recover what should become different or remain possible in use, for whom and when. Trace the actual or proposed contribution to its recipient. Ask whether its use depends on a larger functioning whole: if so, which participants form part of that whole and what must they do together? This can identify a future system by what it must enable, an arrangement that keeps an existing product usable, or the changes required to end its use while preserving specified functions. Use a sufficient existing ground for the decision. Investigate an unknown containing whole when the requested decision or explanation depends on its functioning. Sections 4.1–4.3 develop this order, 4.3.1 connects the answers, and 4.4 locates a bounded gap.
 

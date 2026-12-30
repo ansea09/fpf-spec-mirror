@@ -6,12 +6,12 @@ section_id: "A.19.CN:8"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CN/A.19.CN__009_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.19.CN — CN-frame: Specify and Maintain Comparability and Normalization"
   - "A.19.CN:8 — Archetypal Grounding"
-line_start: 42133
-line_end: 42272
+line_start: 42178
+line_end: 42317
 dependencies:
   - "A.10"
   - "A.19"
@@ -48,7 +48,7 @@ On the welding line, we need to distinguish a difference in physical porosity fr
 
 * `cs_basis`: *BeadWidth\[mm] (target 6.0±0.2)*, *Porosity\[ppm] (↓)*, *SeamRate\[1/min] (↑ until limit)*
 * `chart`: reference jig, fixture ID, torch type; `MethodDescription#Weld_MIG_v3`
-* `measurement`: apply the affine gray-level calibration within its validated range. Recompute porosity using the correspondingly calibrated pore criterion. Does the uncertainty still support the decision?
+* `measurement`: apply the affine gray-level calibration within its validated range. Recompute porosity using the correspondingly calibrated pore criterion. For each weld keep the inspected region and denominator fixed when recalculating. Across welds apply the same rules for selecting the region and forming the denominator. Carry the allowed calibration errors through the pore test, applying a shared correction together wherever the model requires it. For the 500 ppm limit below, an upper bound of 500 suffices for the porosity condition. To disprove a guarantee, exhibit an admissible result above 500. A loose upper bound above 500 leaves the question open.
 * `comparability`: compare the recomputed values coordinatewise on the common chart.
 * `aggregation`: a minimum bound only for a declared bottleneck quality model; commutative count addition only for disjoint contributions; time = per-shift histograms
 * **RSG hook.** This frame lets the evaluator compare bead width with its width tolerance and calibrated porosity with its porosity limit for the same seam. To evaluate `WelderRole.Ready`, recover the actual holder, the assigned role, its readiness rule and which welds that rule admits as evidence for this decision. If an identified operator made this seam under the required conditions and the rule accepts that single demonstration at 6.0 ± 0.2 mm and at most 500 ppm, its compliant readings satisfy that condition. If the order concerns several operating conditions, establish the coverage the rule requires.
@@ -100,7 +100,7 @@ System + SystemRoleKind ── obtaining assignment predicate of its declared sp
 Entry check ── tests assignment coverage ──> required scope and window
 Role-state graph ── lists ──> State
 Checklist ── tested by evaluation Work ──> StateAssertion
-Work ── performedBy ──> assigned System
+Work ── performed by ──> performer System
 Work ── enacts ──> Method
 ```
 

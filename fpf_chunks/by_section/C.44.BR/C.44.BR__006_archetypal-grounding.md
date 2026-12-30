@@ -6,12 +6,12 @@ section_id: "C.44.BR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44.BR/C.44.BR__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.44.BR — Decide What Can Wait Until You Return"
   - "C.44.BR:5 — Archetypal Grounding"
-line_start: 111680
-line_end: 111707
+line_start: 112050
+line_end: 112077
 dependencies:
   - "A.15.10"
   - "A.15.7"
@@ -27,7 +27,7 @@ keywords:
 
 **Can a producer go on air?** During a live interview the producer cannot respond to the studio desk. A contributor may call to correct a name. The correction matters for a caption due after the interview. There is time to replay a recorded call and amend the caption before publication. Arm the recorder before going on air if it is the only way to retain the correction. The decision can wait. The means of hearing the correction cannot.
 
-Now the caption could also appear during the interview. If a correction arrives, the desk must stop that display. A recording will establish the error later. It cannot prevent it. A colleague can listen and stop the display in time. Confirm that they will do so or keep the caption off air if that is allowed. With the display required and no automatic stop, the producer can still turn away once the colleague has taken over. We cannot promise to defer **all** action on corrections. On a day without a call nobody need stop the display ([§4.3](https://fpf.tools/C.44.BR:4.3)).
+Now the caption could also appear during the interview. If a correction arrives, the desk must stop that display. Work back from the required stop through the time to listen and intervene. To prevent even a first appearance, the desk would need the correction that much earlier or permission to delay the caption. After the interview you can play the recording to check what the caller said. To stop a caption in time someone must notice the error during the interview. A colleague can listen and stop the display in time. Confirm that they will do so or keep the caption off air if that is allowed. With the display required and no automatic stop, the producer can still turn away once the colleague has taken over. We cannot promise to defer **all** action on corrections. On a day without a call nobody need stop the display ([§4.3](https://fpf.tools/C.44.BR:4.3)).
 
 Before amending the caption, find out which correction reached the desk and which version is already in use. A note that the colleague agreed to listen leaves both questions open ([§4.6](https://fpf.tools/C.44.BR:4.6)).
 

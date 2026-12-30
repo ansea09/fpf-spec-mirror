@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.11.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.11 — First-Practical Entry and Pattern-Use Discoverability Discipline"
-line_start: 126876
-line_end: 127703
+line_start: 127297
+line_end: 128124
 dependencies:
   - "A.22.CGUS"
   - "C.2.1"
@@ -73,7 +73,7 @@ Attempts to help can create a second problem. Public guidance becomes a numbered
 | Bounded search | Several entries may remain plausible, so comparison needs a stop and a recoverable wrong-turn return rather than one perfect first guess. |
 | Durable reliance | Only a named later review, replay, audit, automation, or costly decision justifies addressable comparison history. |
 | No duplicate canon | README, architectural reference, ToC, retrieval, expanded cases, and local `Problem frame` sections keep different jobs. |
-| Didactic continuity | A public entry gives a readable example or walkthrough, not only a PatternID list. |
+| Didactic continuity | A practical entry lets the reader recognise the question, see what can be obtained and choose where to start. A walkthrough can clarify a choice still open after the short entry. |
 | Corpus evolution | Repair the smallest affected entry and the publications or uses that depend on it when a direct pattern's result, boundary, or recognition condition changes. |
 
 ### E.11:4 - Solution - Give Each Entry Publication Unit One Job
@@ -237,7 +237,7 @@ Keep four moments distinct. **Recognize** why the ordinary situation matches thi
 
 Keep the entry short enough to consult in the work. Give the situation, the distinction the practitioner needs, what the direct pattern can yield and where to go on a wrong turn. A first result can complete a lookup. If it supplies a premise for a wider explanation or design, show how to use that premise and where the remaining work belongs.
 
-- **An obtaining relation must be referred to, and perhaps distinguished from a repeated episode.** First name the exact participants and the readable direct relation, then open the pattern whose content defines or tests that relation. A current assertion can stop there when later work only needs to know whether the relation obtains.
+- **An obtaining relation must be referred to, and perhaps distinguished from a repeated episode.** Ask what would have to happen between whom or what for the claim to be true. If all you have is a clue, keep what you noticed and why it matters. For a decision about publishing it before its meaning is settled, see [A.16.1 §4](https://fpf.tools/A.16.1:4). To choose the next move, see [A.16 §4](https://fpf.tools/A.16:4) and the comparison in §5.8. If you suspect a relation but still need to identify its participants or what would establish it, follow the work from the passage or record where it matters (`A.6.P` §4.1). Open the rule for the relation once you can name it and the participants. A current assertion can stop there when later work only needs to know whether the relation obtains.
 
   If history, comparison, another relation, or a declared operation application must distinguish this occurrence from another of the same kind, use `A.6.REL` and the relevant direct pattern's same-versus-new-occurrence rule before naming or referencing it.
 
@@ -251,7 +251,7 @@ Keep the entry short enough to consult in the work. Give the situation, the dist
   When a source says *target system*, recover whether it means the product System of an extended enterprise under A.1.STM:4.1. Use **system-of-interest** for that role in the resulting English account; the phrase alone establishes neither identity nor the role.
 
   Keep plans, decisions, work-to-system relations, system-role classifications, assignments, participation, responsibility, and authority separate. If *role* still hides the claim, use `E.10.ROLE`. Stop when the recovered subject and claim answer the decision; use `A.1.SCR` only if systemhood still changes the answer.
-- **A claimed bounded context may be only a label, boundary picture, team, or subsystem.** Open `A.1.1` with the engineering decision, one exact model edition, and its exact use locus. Recover the smallest direct applicability, assigned-Work use, or fixed-content coherence relation first and stop there when it answers the decision.
+- **A claimed bounded context may be only a label, boundary picture, team, or subsystem.** Ask what the practitioner needs to establish or decide. If all you have is a team name, ask to see a piece of work the team handles or consult its instructions. Which rule or calculation does it use or propose there? Trace that rule back to the model that supplies it. Open `A.1.1` with the question, model edition and place of use. Recover the smallest direct applicability, assigned-Work use, or fixed-content coherence relation first and stop there when it answers the decision.
 
   Select a `BoundedModelUseStructure` under `A.22` only when the joint organization itself changes the decision and all four discriminators are exact: independently identified constituents, selected obtaining relation occurrences, applied constraints, and one named selection-use frame. The smallest result is therefore one direct relation or that optional selected structure; a missing constituent, occurrence, constraint, or use frame blocks selection of that structure.
 
@@ -262,9 +262,9 @@ Keep the entry short enough to consult in the work. Give the situation, the dist
 
   The smallest result is an ordinary actual-problem sentence naming condition and value, criterion, entity and use, and applicability window, or an honest non-PFR classification or blocker when the condition, applicability, adverse input, or required PFR rule is missing. Stop as soon as the later use can distinguish actuality from problem-side claim material.
 
-  Use `C.22.2` for a reviewable problem formulation. A `ProblemCard` can describe a relation that does not obtain. Finding a method can change solvability. If unavailability was itself the adverse condition, reassess it. Establish the participants, identity and whether the PFR obtains on their own grounds.
+  Use `C.22.2` for a reviewable problem formulation. If two instructions appear to conflict, trace what it would take to follow both in the same job before acting. At the first impeded action, compare what the performer needs with what the two instructions allow. Describe the result the performer should be able to obtain and how to recognise it. Keep a first signal for inquiry even when the criterion is still open. A `ProblemCard` can describe a relation that does not obtain. Finding a method can change solvability. If unavailability was itself the adverse condition, reassess it. Establish the participants, identity and whether the PFR obtains on their own grounds.
 
-- **The present work succeeds, but another useful continuation may be possible.** The framework Readme's `WORK-OPPORTUNITY` entry connects bounded exploration, needed method contributions and the worth of advice. Begin with the available material or action; a changed constraint is not required. Select `C.40`, `C.39` or `C.11.DUA` by the contribution the decision needs. A supported possibility can settle a request for an idea. For a decision about the proposed change, apply that finding to its value, burden and outstanding conditions. Continuing the present work without a new recommendation is a normal outcome.
+- **The present work succeeds, but another useful continuation may be possible.** The framework Readme's `WORK-OPPORTUNITY` entry connects bounded exploration, needed method contributions and the worth of advice. Begin with the available material or action; a changed constraint is not required. Select `C.40`, `C.39` or `C.11.DUA` by the contribution the decision needs. A supported possibility can settle a request for an idea. For a decision about the proposed change, use the finding to compare the benefit and burden for those affected and identify what the change would still take, including any agreement needed. Continuing the present work without a new recommendation is a normal outcome.
 
 #### E.11:4.2 - Public helper epistemes
 These helper epistemes are optional authoring or named-reliance support. Do not open them when the short public entry and direct pattern already make the result and boundary truthful. A pattern reference locates the FPF pattern episteme whose content is needed; classify it as a `U.MethodDescription` only when the A.3.2 criterion passes and the current use depends on that classification.
@@ -451,7 +451,7 @@ If direct reading suffices, [start again from the work](https://fpf.tools/E.11:4
 
 **How will a local question lead to a synthesis?** Use the words and objects of the practice. Give practitioners two ways in, through a difficulty they can describe before choosing a method and through a method they already use. Put the connection in the passage the practitioner or agent actually retrieves.
 
-* What can the local method settle? Find a change it leaves open that could alter the answer. Name the sign of that difficulty while a choice is still possible.
+* What can the local method settle? Compare the local result with what the next person still needs to know or do. If something is missing, trace that step to a condition the local method leaves open. Try changing the condition while keeping the local answer fixed. Would the practitioner have to act or justify the result differently? Name the sign of that difficulty while a choice is still possible.
 * Link that question directly to the shared reasoning in the pattern or the connected account. Identify which local objects, relations and operations play which roles there. Show how to obtain the inputs locally. A familiar word can refer to a different thing.
 * Bring the result back. What choice does it change here? What evidence or capability must this practice still supply? If the local result suffices, let the inquiry end there.
 
@@ -546,7 +546,7 @@ Keep these comparisons distinct:
 | Full bodies or search windows | What the available passages let this reader recover; the result includes any body explanation actually supplied. |
 | Indexed or retrieved fragments | What the consuming system can find and show from the fields and context it actually receives. |
 
-Test discovery from the task and re-finding by a useful technical term. Include plausible neighbours and an ordinary case where the method is unnecessary. Keep the task and preparation comparable. Preserve the first response before offering help. Check the result and limits in the chosen body. Retain useful routes to an answer, a corrected choice or a justified stop.
+Test discovery from the task and re-finding by a useful technical term. When readers want a particular illustration back, try the combination of details they remember. Check that they can reach that passage. For a method, check instead whether the entry leads to the operation and its grounds. The same topic can serve either search. Use the task to distinguish them or report both readings if the aim is unknown. Include plausible neighbours and an ordinary case where the method is unnecessary. Keep the task and preparation comparable. Preserve the first response before offering help. Check the result and limits in the chosen body. Retain useful routes to an answer, a corrected choice or a justified stop.
 
 For titles alone, withhold fuller cues and the intended answer. For AI retrieval, inspect indexed fields, headings, passage boundaries and the text actually returned. Compare scanning, search and contextual retrieval separately. Does a changed heading or parent context reach the index, the reader or both? Separate its effect from that of new body content.
 
@@ -566,7 +566,7 @@ When a short entry and the candidate's `Problem frame` still leave two different
 
 Use the worked comparisons in `E.11:5.7–5.14` only when their working question resembles yours. Each shows a discriminating fact, the direct `Solution` worth opening, and an ordinary stop or return. They are examples, not a complete pattern catalogue or a reading sequence. A sufficient compact cue can bypass them.
 
-Compare the plausible entries against the fact: what would each help you obtain first, and what would make that result premature or irrelevant? Obtain the fact from the task material or the inspected source. If it is unavailable, name the missing fact and the choice it prevents; an attractive example supplies no missing project evidence.
+Compare the plausible entries against the fact: what would each help you obtain first, and what would make that result premature or irrelevant? Obtain the fact from the task material or the inspected source. If it is unavailable, consider the different facts still possible. What could you learn by inspecting each passage? A passage that can help on each reading may already be worth inspecting. Otherwise say which fact or limit prevents the choice. An attractive example supplies no missing project evidence.
 
 When the comparison points to a promising direct pattern, open its `Solution` and check the inputs and boundary stated in that pattern. If that body changes your understanding of the question, revise only the affected comparison and keep earlier useful reading.
 
@@ -584,7 +584,7 @@ Before watching the search, decide from the work what a useful passage must let 
 
 **Was the search itself part of the handover?** Keep the immediate job, access and help the same. Change only what the recipient must be able to do afterwards. Compare solving this case, repeating the work under the same conditions, handling a changed case and finding a method on unfamiliar ground. Asking explicitly for search guidance can reveal whether readers can locate it. It also tells them to look. Keep such requests separate from occasions when they had to recognise the need. Look for the first use that mattered, even after the first subject answer. Readers may get all they need from a short entry. To claim a successful transfer, follow the next person’s work with the help they actually retained.
 
-To judge the advice itself, start with what the reader can tell at each choice. Could two jobs look the same there but require different next moves? Show how to get the distinction in time or take a move that works for both. If no affordable sequence of steps can distinguish the jobs in time and no move serves both, the advice cannot guarantee the right choice for both. A skilled reader may silently fill a gap. If the needed choice was supplied by another participant, keep their contribution visible.
+To judge the advice itself, start with what the reader can tell at each choice. Could two jobs look the same there but require different next moves? Try one move for all the jobs that still look alike, including the pair. Can the reader still finish after each possible response, delay or silence, choosing at each step with what they will know then (E.11.FIND §4.5)? If a distinction is needed, show how to get it in time. If every affordable way to proceed leaves some group without a common move in time, there is no guarantee for the whole task. This can happen even when each pair has a move in common. A skilled reader may silently fill a gap. If the needed choice was supplied by another participant, keep their contribution visible.
 
 **2. With that method available, can the reader find the needed contribution?** Use the same episode where it shows the method in use. To examine this question independently, give comparable new readers just the search guidance with the work. Leave them to choose the terms, path and passage. A browsed link can work as well as a query.
 
@@ -611,7 +611,7 @@ Give counts with their denominators, including misses and known refusals. For a 
 
 #### E.11:4.7 - Replay and currentness
 
-Replay one public entry first from its recognizable situation, practical question, first useful result or blocker, direct pattern or plausible set, boundary, and readable walkthrough. Consult the exact helper fields only when the entry uses them for truth, disambiguation, or named reliance. The guidance remains current only while its situation and question still point to the same use.
+Replay one public entry first from its recognizable situation, practical question, first useful result or blocker, direct pattern or plausible set, boundary and any walkthrough it uses. Consult the exact helper fields only when the entry uses them for truth, disambiguation, or named reliance. The guidance remains current only while its situation and question still point to the same use.
 
 Recheck the smallest affected entry slice when its recognizable situation, question, first result or blocker, direct `Solution`, selection condition, stop, return, or true consumer changes, or when use evidence shows a recurrent wrong turn. Recheck exact result and basis fields only when the changed entry uses them. Use `G.11` for edition, telemetry, currentness-window, and decay orchestration; E.11 supplies the entry-specific values and change conditions that orchestration inspects.
 
@@ -645,7 +645,7 @@ If the repair changes the cross-pattern path that the mantra must help the reade
 
 #### E.11:5.5 - A better first-click rate can make discovery worse
 
-Suppose retrieval ranks `WORKING-DOCUMENTS` first whenever a diagram is mentioned and the first-click rate rises. Follow-up comparison shows that more readers now open document-use patterns while the architecture subject or selected structure is still unsettled, so first-result mismatch and wrong-turn returns also rise.
+Suppose retrieval ranks `WORKING-DOCUMENTS` first whenever a diagram is mentioned and the first-click rate rises. Suppose that on comparable first occasions more readers now follow that route when they need to choose the structure itself. A return can put them back on course. Here the detour takes so long that fewer can reach the needed argument within the same allowance.
 
 The visible navigation measure improved while the intended value worsened. Keep first-click rate as telemetry, apply `E.13` to the substitution, and judge the guidance by recoverable situation fit, first-result fit, and wrong-turn cost rather than by the click measure alone.
 
@@ -675,7 +675,7 @@ A reader encounters a phrase that matters but cannot yet say what it asserts. Th
 
 While it remains a cue, open `A.16` to identify the next language-state move and `A.16.1` for early preservation. Open `A.16.2` when an existing publication overstates closure, stability or framing and must be reopened, backed off, respecified or retired. When a stabilized cue needs an open explanatory question, `B.5.2.0` supplies the prompt form with scope and motivating grounds. Once alternatives are stable and their route plurality or selection must be published, `B.4.1` supplies that different result. A `U.Episteme` publication requiring explicit language-state facets makes `C.2.LS` current.
 
-If the material already contains an atomic boundary claim, open `A.6.B` or `A.6.C` for that structure. If it is being forced prematurely into a relational claim, quality endpoint or action invitation, defer `A.6.P`, `C.16.Q`, `A.6.A` or `C.25` until the corresponding subject and basis exist. Stop at a preserved cue, an opened admissible next language-state move, or a reclassified boundary-claim question. A cue is not yet a finished requirement, work record, quality claim or invitation to act; reopen when the material actually acquires that structure.
+If the material already contains an atomic boundary claim, open `A.6.B` or `A.6.C` for that structure. If it is being forced prematurely into a relational claim, quality endpoint or action invitation, defer `A.6.P`, `C.16.Q`, `A.6.A` or `C.25` until the corresponding subject and basis exist. Stop at a preserved cue, an opened admissible next language-state move, or a reclassified boundary-claim question. A cue is not yet an agreed criterion, work record, quality claim or invitation to act; reopen when the material actually acquires that structure.
 
 
 
@@ -721,7 +721,7 @@ A team needs to explain the same `EntityOfConcern` to another audience. First ch
 
 Open `A.6.3.CR` for same-entity retextualization, `A.6.3.RT` for a representation transition, `E.17.EFP` for explanation-facing rendering, or `E.17.ID.CR` for bounded comparative reading. Distinguish the result you need before choosing: new wording, a target representation, an explanation or a comparison. A pressured local wording repair can make `E.17.AUD.LHR` current; stability of a `PublicationUnit` can make `E.17.AUD.OOTD` current.
 
-Stop when the same-entity rewrite body is opened or an explanation-facing rendering is stabilized with usable source pins. If comparison exposes a real change in the subject or claim, return to its direct semantic question instead of hiding it as presentation.
+For directions, stop at the relevant body. For an explanation, try the result with the knowledge and tools the new audience will have. Can they follow the reasoning from their starting material and use the result? Preserve the references that let them locate the sources and check the claims, including which edition was used. Make the needed passages available under the applicable terms. If comparison exposes a real change in the subject or claim, return to its direct semantic question instead of hiding it as presentation.
 
 
 
@@ -729,7 +729,7 @@ Stop when the same-entity rewrite body is opened or an explanation-facing render
 
 A team says, “Adding review capacity for two sprints will double backlog reduction rate.” Inspect what the claim will be used to support. Ordinary prose, a snapshot, a measured rate and an intervention-sensitive temporal claim need different first results. Speed or rhythm wording alone does not select `C.27`.
 
-Keep a snapshot as Dyn0 and a measured trend or rate as Dyn1. Open `C.16` when measurement construction or comparability is missing. Use `C.27` to judge what the temporal claim supports, even when the action stays the same. For a claim that the extra capacity changes the rate (Dyn2), establish the input, window, resistance or cost, grounds and limits on use. Ordinary prose can suffice. A `Dyn2TemporalClaimAdequacyCard` or `Dyn2TemporalClaimProfile` can record the assessment. Benchmark and causal claims need their own grounds.
+Keep a snapshot as Dyn0 and a measured trend or rate as Dyn1. Open `C.16` when measurement construction or comparability is missing. Use `C.27` to judge what the temporal claim supports, even when the action stays the same. For the backlog, compare the expected fall per sprint with and without the added capacity, using the same counting rule. Count completions and other departures. Subtract new arrivals, reopened reviews and other entries, counting each addition or removal once. Check that there is a positive reduction rate to double. For those two sprints check when each approval is needed and how many reviews can finish, allowing for work already under way, preparation and any shared resources (C.27 §4.1). For a claim that the extra capacity changes the rate (Dyn2), establish the input, window, resistance or cost, grounds and limits on use. Ordinary prose can suffice. A `Dyn2TemporalClaimAdequacyCard` or `Dyn2TemporalClaimProfile` can record the assessment. Benchmark and causal claims need their own grounds.
 
 Return a different question to its direct owner: `A.3.3` for a reusable transition law or formal dynamics model; `B.1.4` or `B.1.6` when contextual/temporal or work-resource aggregation is the missing subject; `G.9` for benchmark parity; `C.25` for quality, first asking whether one Characteristic and Scale suffice and using a bundle where the claim or its required grounds depend on several contributors together; `C.26.3` for viability diagnosis and selected boundary regulation.
 
@@ -743,11 +743,11 @@ Use `C.26` only if an exact contextual-model obstruction still changes inference
 
 A reader encounters “this policy would have prevented harm”, “the intervention caused the improvement”, “this fairness result is causal”, or “these simulated counterfactuals prove the decision”.
 
-Ask whether publication, choice, deployment, assurance, audit, benchmarking or method dispatch relies on causal support. Causal-looking wording alone is insufficient; the relied-on claim is the discriminating fact.
+Ask whether the reader needs the effect itself or its explanation, or whether publication, choice, deployment, assurance, audit, benchmarking or method dispatch relies on causal support. Causal-looking wording alone is insufficient; the relied-on claim is the discriminating fact.
 
 Open `C.28` when the required support concerns an effect, intervention success, counterfactual comparison, causal fairness, policy optimality, causal evidence, off-policy/causal-RL evaluation or causal method superiority. Its `Solution` recovers the causal-use question, causality-ladder rung, claim kind, estimand, identification, counterfactual sampling realizability and support components, then distinguishes supported from unsupported use.
 
-A narrower claim can suffice if the decision needs no stronger support. Otherwise reopen the dependent inference. A `CausalUseTriageRecord`, `CausalUseEvidenceDesignRecord` or `CausalUseSupportResult` is used only at the scope needed by the receiving claim.
+A narrower claim can suffice if it answers the question, including any effect or explanation asked for separately. Otherwise reopen the dependent inference. A `CausalUseTriageRecord`, `CausalUseEvidenceDesignRecord` or `CausalUseSupportResult` is used only at the scope needed by the receiving claim.
 
 If only a measured value is at issue, use `C.16`; if rate, trend or temporal adequacy is at issue, use `C.27`. If the question is method, work or work-plan structure, use `A.15` and `A.3.2`; a sampling procedure, intervention recipe or target-trial phrase does not supply causal support by itself. Split a boundary duty or agreement with `A.6`. Use `C.26` for residual QL modeling only when an exact contextual-model obstruction still changes inference or action after the ordinary subject assertion and predicate are in place.
 
@@ -761,7 +761,7 @@ Return to causal support if the estimand, causal rung, identification, realizabi
 
 
 
-- **Title-match bias.** A familiar word selects a pattern before its Problem and first result are inspected. Compare situations and result differences, then open the direct pattern. When the needed fact is unavailable, return that gap rather than choosing from an example.
+- **Title-match bias.** A familiar word selects a pattern before its Problem and first result are inspected. Compare situations and result differences, then open the direct pattern. If a fact is unavailable, use a passage that helps across the possibilities or report the choice that remains open (§4.6.2). An example cannot establish the fact.
 - **Public-instance bias.** A README example is filled with project values. Keep public templates context-free; project candidates belong to `E.11.PUA`.
 - **Numbered-entry bias.** Entry order is read as Method order. Use semantic keys and condition-specific continuations.
 - **Record-first bias.** Comparison emits a comparison account by default. Materialize one only for a named receiving reliance.
@@ -796,7 +796,7 @@ Return to causal support if the estimand, causal rung, identification, realizabi
 | Internal vocabulary as the front door | The entry starts with PatternIDs, FPF kinds, or quality and conformance terms before the reader can recognize the work. | Put the ordinary working situation and first useful result first, then add only the precision the branch uses. |
 | Ungrounded public value | The entry promises broad help but shows no concrete result or blocker and no direct-pattern distinction that changes the next action. | Name the need, imaginable first result or blocker, direct pattern, and ordinary boundary. |
 | Card unit, guidance, key, and form collapsed | A heading, semantic key, six fields, or mantra is treated as proof that a card unit was honestly selected or that the form is the guidance or direct pattern. | Apply the mnemonic-gain test, keep the four claims separate, and return substantive authority to the direct pattern. |
-| Card-per-pattern, card-by-length, or example-set-as-coverage | Every pattern receives a card, phrase length decides the form, or the displayed topics are treated as the product's usable scope. | Compare the same truthful content without a mantra. Select a card only when repeating it restores a choice-changing cross-pattern path; otherwise keep the smaller entry or locator. State that examples are non-exhaustive and use the index or direct patterns for coverage. |
+| Card-per-pattern, card-by-length, or example-set-as-coverage | Every pattern receives a card, phrase length decides the form, or the displayed topics are treated as the product's usable scope. | Compare the same truthful content without a mantra. Select a card only when repeating it restores a choice-changing cross-pattern path; otherwise keep the smaller entry or locator. When a reader might take the examples for a boundary that changes their choice, correct that reading (§4.1). Use the index to locate other candidates and the direct arguments and their dependencies to establish the reach claimed. |
 | Walkthrough as workflow | Presentation order becomes a fixed work sequence. | State continuation conditions and use CGUS only when its structure is actually admitted. |
 | README as pattern body | Public copy accumulates methods and conformance doctrine. | Link to the expansion and direct pattern; keep method authority there. |
 | Build manifest as reader front matter | Anchors, source paths, digests, machine identity fields, or generation warnings delay the first working choice and make the publication read like compiler output. | Keep reproducibility evidence in builder output, package evidence, or a separately justified manifest; use `E.11.PFP` for the reader-facing edition and dependency fields and their position. |

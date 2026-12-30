@@ -6,12 +6,12 @@ section_id: "E.8.ML:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.8.ML/E.8.ML__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.8.ML — Construct a Pattern Language for Connected Methods"
   - "E.8.ML:5 — Archetypal Grounding"
-line_start: 121600
-line_end: 121637
+line_start: 122020
+line_end: 122057
 dependencies:
   - "A.3.2.DE"
   - "B.1.5"
@@ -37,7 +37,7 @@ The proposed arrangement gives users three entries.
 | Reader's question | Contribution | Material connection |
 | --- | --- | --- |
 | What did we decide to carry from these sources? | F.0.2.MA's allocation answer | The review can cite the allocated claim and its retained conditions. |
-| Do the relied-on claims still agree with their maintained basis? | A.3.1.CC's coherence answer | A contradiction returns to the maintained claim that owns it. |
+| Do the relied-on claims still agree with their maintained basis? | A.3.1.CC's coherence answer | If the evidence defeats a claim, return the finding to the account that makes it. If you cannot tell which claim to change, keep the question open. |
 | What promised source contribution can no longer be recovered? | F.0.2.RC's reconstruction answer | A missing allocation or source relation returns to that affected question before dependent reuse. |
 
 These are independently useful entries. Their colocation does not make these pattern subjects parts of one review Method. The A.3.2.DE description retains its one-Method subject; the profile explanation concerns the broader arrangement.

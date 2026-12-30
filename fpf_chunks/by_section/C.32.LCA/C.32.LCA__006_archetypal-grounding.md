@@ -6,12 +6,12 @@ section_id: "C.32.LCA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.LCA/C.32.LCA__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
   - "C.32.LCA:5 — Archetypal Grounding"
-line_start: 88096
-line_end: 88267
+line_start: 88284
+line_end: 88455
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"
@@ -56,7 +56,7 @@ Now request $x_2\geq0.68$ from $x_0=0.5$. Under the actuator bound, even an arbi
 
 Change the governor's observation condition instead. Suppose the governor receives only $\hat x_k$, with a qualified current bound $|x_k-\hat x_k|\leq0.02$, while the local tracker retains the original state-based feedback law. Limiting $|r_k-\hat x_k|$ to $0.12$ would allow $|r_k-x_k|=0.14$ and input $0.07$. A sufficient repair is to limit $|r_k-\hat x_k|\leq0.10$ and require $r_k\in[-1,1]$. Then $|r_k-x_k|\leq0.12$, while the original convex update preserves the state interval.
 
-The set of targets satisfying both conditions must be nonempty; it is nonempty here when the state lies in the interval and the stated estimate bound holds.
+Can the governor always issue such a target? The actual position is in both intervals, though the governor may not know it. To pick a target using only the estimate, bring $\hat x_k$ to the nearest point of $[-1,1]$ if it lies outside. This moves it by at most $0.02$, within the $0.10$ allowance. For the target closest to the goal, clip the goal to the intersection of $[-1,1]$ and $[\hat x_k-0.10,\hat x_k+0.10]$.
 
 The error bound must describe the current state. A bound for a stale measurement cannot be reused without accounting for intervening motion. If the tracker also loses its state measurement, its response equation and the convexity argument need reconsideration. Replacing it with a learned policy likewise reopens the calculation: the old response equation no longer supplies its proof.
 
@@ -111,7 +111,7 @@ Similarly, a team can retain an adequate allocation when a new report does not c
 
 “Make the system faster” leaves the decision unresolved. “Reach the receiving position within two updates without exceeding the actuator limit” identifies a result and a constraint. “Have the approved panel installed by 16:00 without spending an unauthorized budget” identifies a different result and different conditions. To check the position requirement, follow the motion to the receiving position. For the panel, follow the budget authority and actual installation through to acceptance if that too is required.
 
-**A pumping station.** Changing one pump’s speed can affect its discharge pressure and the station’s total delivery. Which of these can its regulator secure alone, and which depends on when another pump starts? Suppose each of two controllers can draw 8 kW from a 10 kW supply. Telling both the capacity still permits a joint draw of 16 kW if both can start at once. To let either one take 8 kW on its own initiative, what limits the other to 2 kW while it does? If permission to start requires confirmation that the other has released the supply and neither can issue that confirmation before running, who can start (§§4.4, 4.8)?
+**A pumping station.** Changing one pump’s speed can affect its discharge pressure and the station’s total delivery. Which of these can its regulator secure alone, and which depends on when another pump starts? Suppose each of two controllers may request 8 kW from a 10 kW supply. If they may request power independently and at the same time, both can ask for 8 kW even if both know the limit. Their requests then total 16 kW. Trace each request to what actually limits the draw. If either pump may take 8 kW without waiting for permission, check what keeps the other at or below 2 kW then. Both cannot have that freedom at once. If the job allows them to wait, try granting the larger share to one at a time and check both deadlines. Suppose neither may start until the other confirms it has released the supply, and neither can do that before running. Neither can start. Try a prior grant to one pump and check how long the other can wait (§§4.4, 4.8).
 
 A station planner that revises its target every five minutes for the next hour has a five-minute update period and a one-hour planning horizon. For the pump regulator, measure the age of the pressure reading when the command is applied. For the station response deadline, identify the triggering event and the required physical response. [C.43 §5.7](https://fpf.tools/C.43:5.7) works through a pressure crossing and drive deceleration with specified sampling and command-update intervals. Even though the regulator and planner use different periods, shortening the planning period cannot by itself move a command slot. When can a change to the target still affect the command (§4.7)?
 
@@ -191,5 +191,5 @@ Why just these two behaviours? A and C must produce the same output on the same 
 
 When both repairs are available, each receiver can stay as it is in some repair. The two repairs preserve the required agreement and disagreement. A record of which switches agree cannot distinguish the repairs. For the same transmission, compare the bit sent towards A, before any local adapter, with A’s switch setting. A match identifies the repair at B. A mismatch identifies the repair at A and C.
 
-Now suppose we must reproduce the particular bits sent before reversal. Treat the two original triples in each mode as different situations. Each now allows just its original setting. Reversing A and C fails this test. The choice of what to preserve (§4.4.3) changes which receiver the installer must be able to reach.
+Now suppose we must reproduce the particular bits sent before reversal. Treat the two original triples in each mode as different situations. Each now allows just its original setting. Reversing A and C fails this test. If each switch must now repeat its original bit, the installer needs access to B. When only agreement or disagreement mattered, access to A and C together was another way to do the job (§4.4.3).
 

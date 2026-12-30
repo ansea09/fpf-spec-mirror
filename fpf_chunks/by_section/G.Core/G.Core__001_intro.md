@@ -6,12 +6,12 @@ section_id: "G.Core:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.Core/G.Core__001_intro.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.Core — Discipline SoTA Kit Invariants, Defaults and Refresh Triggers (Part G)"
   - "G.Core:intro — Intro"
-line_start: 153815
-line_end: 153829
+line_start: 154293
+line_end: 154307
 dependencies:
   - "A.15.3"
   - "A.19"
@@ -43,7 +43,7 @@ keywords:
 
 **Normativity.** Normative unless explicitly marked informative
 
-**Use this when** you need to find the rule behind a Part G result, decide which changes call for another check or preserve citations when moving a rule. Start with what the recipient must establish (§4.2). For a change compare what they depended on before and after it (§§4.3–4.5).
+**Use this when** you need to find the rule behind a Part G result, decide which changes call for another check or keep earlier citations usable when moving a rule. Start with what the recipient must establish (§4.2). For a change compare what they depended on before and after it (§§4.3–4.5).
 
 **Pattern placement.** New Part‑G `PatternId`s are permitted when (i) they introduce a new **kit/pack class** (typically in `G.2–G.5`), or (ii) they are required to preserve **one governing pattern per wiring extension** and wiring-only separation. Method/discipline/generator specifics SHOULD default to `GPatternExtension` modules under `G.x:Extensions` (scoped by `PatternScopeId = G.x:Ext.*` and `GoverningPatternId`), rather than adding new Part‑G patterns.
 

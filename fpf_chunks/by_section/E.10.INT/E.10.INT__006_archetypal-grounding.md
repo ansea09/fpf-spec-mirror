@@ -6,12 +6,12 @@ section_id: "E.10.INT:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.INT/E.10.INT__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.10.INT — Recovering What Interest or Curiosity Means Here"
   - "E.10.INT:5 — Archetypal Grounding"
-line_start: 124876
-line_end: 124911
+line_start: 125305
+line_end: 125340
 dependencies:
   - "C.11"
   - "C.16"
@@ -39,7 +39,7 @@ The example constructs an information-seeking policy. Whether a particular contr
 
 **Why keep the construction?** A group can test this controller during a maintenance window. The researcher calls input 1 interesting because its response distinguishes two candidate relations. A colleague sees the query construction as material for other unknown interfaces. The maintenance team needs the controller returned to service before the window ends.
 
-Recover three uses. Query 1 if its signed response arrives in time to select the command. Preserve the construction for other interfaces. Fit the trial, the response and the return to service inside the window.
+Recover three uses. To identify the unknown rule, query 1 if you can get its signed response in time. For a new interface, keep the way of finding a query in [§4.2](https://fpf.tools/E.10.INT:4.2) even if input 1 would give the same reading under both rules. With only the magnitude in this task, neither command works for both possible relations. Fit the trial, the response and the return to service inside the window.
 
 If the relation is supplied, the query is no longer needed to identify it. The potential use of the construction remains, and the window still constrains any remaining controller work. Return to [§4.3](https://fpf.tools/E.10.INT:4.3) to reconsider what to keep.
 

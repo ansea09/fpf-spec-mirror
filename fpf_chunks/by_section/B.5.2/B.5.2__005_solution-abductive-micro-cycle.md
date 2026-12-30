@@ -6,12 +6,12 @@ section_id: "B.5.2:4"
 section_title: "Solution - Abductive micro-cycle"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2/B.5.2__005_solution-abductive-micro-cycle.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.2 — Generate and Compare Candidate Explanations (Abductive Loop)"
   - "B.5.2:4 — Solution - Abductive micro-cycle"
-line_start: 56471
-line_end: 56552
+line_start: 56561
+line_end: 56642
 dependencies:
   - "A.10"
   - "A.16"
@@ -42,7 +42,7 @@ Abduction develops candidate explanations, models or conjectures for a declared 
 | **3. Apply plausibility filters** | Compare candidates against explicit plausibility criteria. | A short rationale stating why each considered candidate remains live, is deferred or is rejected, and what comparison those grounds support. |
 | **4. Return the supported result** | Select a conjecture when the comparison warrants it; otherwise return the applicable outcome in §14.2. | A hypothesis-bearing `U.Episteme` with its prompt, selection rationale, any live rivals, supports, fragilities and allowed use when a conjecture is selected; otherwise the justified abort, defer or split outcome. |
 
-**Where would a rival explanation come from?** Work back from the contrast. Which change in the work, in its surroundings or in how we observed it could produce both outcomes under their respective conditions? For a theoretical conflict, recover each result’s premises. Vary one that could change what follows.
+**How could I get a first explanation or a rival?** With one finding, trace what could produce it and how it came to be reported. Try varying an input or a condition of the work in your account to predict a contrast. Try varying only how cases reach the report, or how the observations are recorded ([B.5 §4.1.2](https://fpf.tools/B.5:4.1.2)). With a contrast, work back from it. Which change in the work, in its surroundings or in how we observed it could produce both outcomes under their respective conditions? For a theoretical conflict, recover each result’s premises. Vary one that could change what follows.
 
 **Keep the observation and move the effect.** If several contributions add to the reported result, increase one and decrease another by the same amount. Follow the change through all other observations and constraints ([B.5.QD §4.2](https://fpf.tools/B.5.QD:4.2)). What mechanism could make that redistribution possible? Where could we observe the difference before it cancels? Check whether observing it would change the mechanism.
 
@@ -68,7 +68,7 @@ The filtering step is local and context-sensitive, but the criteria used **SHALL
 
 Choose the filters for the explanatory question and intended use. Give their grounds, any decisive comparison and unresolved trade-offs. If a causal conjecture lacks a testable implication because the mechanisms are unclear, construct comparable accounts with C.28.CM and bring their conditional consequences back here.
 
-**Can two observations settle what each leaves open?** What can you adjust in each model to fit one observation? Would the *same* adjustment have to fit a second? Vary a condition under which the rivals predict different changes. Derive the pairs of readings each allows, then the reports the investigator would receive. If the reports can coincide, exhibit how. Guaranteed separation requires disjoint sets of reports.
+**Can two observations settle what each leaves open?** What can you adjust in each model to fit one observation? Would the *same* adjustment have to fit a second? Trace each predicted response back to what you can vary or observe. Try a condition that enters the two accounts differently. Keep each adjustment fixed for as long as its model requires. Derive the pairs of readings each allows, then the reports the investigator would receive. If the reports can coincide, exhibit how. Guaranteed separation requires disjoint sets of reports.
 
 **A fixed offset.** Suppose two accounts predict known responses `f(x)` and `g(x)`, each up to an arbitrary additive constant fixed throughout a series. Each reading can err by any amount from `−e` to `e`, in any combination. A single reading fits either account. For a series subtract the predicted value at each setting from the reading. The unknown constant must lie within `e` of every residual. This is possible exactly when the extreme residuals are at most `2e` apart. Their midpoint then works. If neither account fits, reopen the assumptions.
 

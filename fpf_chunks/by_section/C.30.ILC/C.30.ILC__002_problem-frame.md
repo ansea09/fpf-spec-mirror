@@ -6,12 +6,12 @@ section_id: "C.30.ILC:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.ILC/C.30.ILC__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.30.ILC — Cross-Scope Architecture Residual Triage"
   - "C.30.ILC:1 — Problem frame"
-line_start: 84823
-line_end: 84878
+line_start: 85009
+line_end: 85064
 dependencies:
   - "A.10"
   - "A.22"
@@ -46,7 +46,7 @@ keywords:
 
 Use this pattern to decide **where to intervene when a local improvement impairs another result**. Does the loss follow from the way contributions fit together? Can a different local choice recover both results within the present architecture? Or is there a particular connection to reconsider?
 
-**Follow the effect.** Start with the outcome at stake and the alternative being considered. Ask what the outcome depends on and what the alternative changes. Where the outcome depends on composition, trace how the contribution of a constituent reaches the whole. Where a contribution, resource or piece of information has several uses, ask what each use draws on and under what conditions. Follow whichever dependencies can change the answer. A constituent can serve several wholes. A single use can draw on several constituents. The resulting account can cross both scales of a holon and the boundaries of particular uses.
+**Follow the effect.** For a proposed or observed change, start with the result it could affect. With only a report of a loss, trace how the report was made. Compare the reported outcome with what the recipient needed and check what actually reached them. Work back from the shortfall or suspected shortfall to what each step needed and where it came from. Compare with a successful attempt, the design or the conditions for accepting the result. A difference suggests a connection to investigate. Where the outcome depends on composition, trace how the contribution of a constituent reaches the whole. Where a contribution, resource or piece of information has several uses, ask what each use draws on and under what conditions. Follow whichever dependencies can change the answer. A constituent can serve several wholes. A single use can draw on several constituents. The resulting account can cross both scales of a holon and the boundaries of particular uses.
 
 These questions often arise when practitioners say things like:
 
@@ -59,7 +59,7 @@ These questions often arise when practitioners say things like:
 "We may need to add, split, or mediate a constituent or encompassing whole, a declared scope, a control layer, interface grammar, work scope, or evidence scope, but it is not clear which architecture move is admissible."
 ```
 
-Begin with the connection on which the two results depend. [See how to separate a design limit, the cause of an incident and a change in the evidence available to a second user](https://fpf.tools/C.30.ILC:5.1).
+Follow each result back to the choices that could affect it. Look for a choice common to both or a step that uses what the other supplies or consumes (§4). [See how to separate a design limit, the cause of an incident and a change in the evidence available to a second user](https://fpf.tools/C.30.ILC:5.1).
 
 Name the affected composition scales or scopes and the dependency that links the results. Explain which choice remains possible within the present arrangement. If the arrangement prevents the combination, identify what would have to change and why. An ordinary explanation can finish the work. Use `CrossScopeArchitectureResidualTriageRecord@Context` when a comparable record would help the recipient.
 
@@ -94,7 +94,7 @@ The practitioner can now say what connects the results, which local choices are 
 
 When a source calls the difficulty an *interlevel conflict* or *frustration*, recover the affected outcomes and the structure that couples them. Which change helps one use, what does it cost another, and where does that loss remain?
 
-It asks which declared composition scale, declared scope, aggregation scope, control layer, organizational scope, work scope, evidence scope, system scope, environment scope, scale window, interface grammar, allocation boundary, publication section, or source-return condition bears the residual. For a composition scale, identify the kind of whole, its constituents and the relation the residual depends on. A system, a body of knowledge or an occurrence of Work can each have relevant constituents. Comparing a service model with a less detailed model of the same service raises a different question. Which relevant distinctions does the second model still carry? Use B.5.MR if the comparison is one of refinement.
+Locate the loss. Follow a change through the affected parts and wholes, uses, working conditions and limits on evidence. It may change how people can group observations, divide resources, coordinate controls or exchange results. If the loss concerns a publication, find the passage the reader uses and what would require going back to the source. For a composition scale, identify the kind of whole, its constituents and the relation the residual depends on. A system, a body of knowledge or an occurrence of Work can each have relevant constituents. Comparing a service model with a less detailed model of the same service raises a different question. Which relevant distinctions does the second model still carry? Use B.5.MR if the comparison is one of refinement.
 
 Use the subject pattern when the issue under repair is only ethical value framing, ethical conflict structure, ethical mediation or decision use, measurement, scale relation, coarse-graining relation, mathematical-lens validation, candidate generation, residual-reducing candidate-set work, final selection, causal outcome, evidence, or assurance. Return to C.30.ILC when a dependence across composition scales or scopes raises a question about the arrangement itself.
 

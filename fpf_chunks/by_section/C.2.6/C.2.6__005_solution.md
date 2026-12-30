@@ -6,12 +6,12 @@ section_id: "C.2.6:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.6/C.2.6__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2.6 — Sources, Evidence and Conditions for Using an Episteme"
   - "C.2.6:4 — Solution"
-line_start: 61148
-line_end: 61198
+line_start: 61280
+line_end: 61330
 dependencies:
   - "A.10"
   - "A.16"
@@ -71,13 +71,13 @@ The following are recurring examples of questions to resolve, not a closed taxon
 3. State each needed relation with its participants, applicable scope and grounds. When a trace is used as evidence, establish its relation to the target claim as well as its provenance. For an actual action, establish who performed it and how. Separate what was required, what was possible and what happened. Preserve a consequential unknown instead of filling it from a neighbouring fact.
 4. Compare what those preparing the account can observe, obtain or do at that stage with what the recipient can observe, obtain or do at the time of use. Which claims or actions still have the conditions they require? For a blocked check, identify what is missing. An instrument, a calibration reference, access to a record or authority to act each calls for a different response. For an event that cannot be repeated, seek a contemporaneous record or limit the conclusion to what the surviving evidence supports. Another performer can supply a present check. For the recipient’s ability, use evidence of the recipient’s own work under the assistance and access conditions at issue. A further occasion can establish a still-open question about independent choice, transfer or retention.
 
-For example, an alert can be computed from a measurement, delivered in a report and acknowledged by an operator. Replacing the report file while preserving the accessible assertions can leave the derivation and evidence unchanged. Discovering that the measurement concerned another pump changes its evidential use for the pressure claim. Disabling an acknowledgement channel changes the interaction available to the operator. These changes call for different continuations, so the account must keep their predicates distinct.
+For a check that still has to be made, establish whether the authorised performer can obtain the means, access and permitted assistance together when needed and whether the result can reach the recipient in time (§15.1). If a condition changes, follow it to the particular assertion or action it supports. A change of carrier can preserve both source and evidence while an interruption in communication can prevent an action (§5 and §13.3).
 
 **Can one observation serve several uses?** For each use, work back from the claim to the observation that supports it. If the claim has to be certain, try to explain how the same reading could arise if the claim were false. Keep the other facts known to the recipient fixed. For certainty establish that the evidence fits at least one account and excludes every admissible failure. If both explanations fit, look for an observation that would tell them apart. A reading can settle one question while leaving another open. Even when it settles both, check what each recipient asked someone to do.
 
 **What could survive every repeat?** Trace two answers back to the point where their production separates. A repeat after that point can expose a difference in the later operations. To examine an earlier step they share, ask which other inputs and errors could have left its output unchanged. Would they change the claim? Seek a comparison whose result would differ under those accounts ([C.16.IR §4.3](https://fpf.tools/C.16.IR:4.3)). If a source turns out to concern a different subject, use an established relation between the subjects at the relevant time to bound what follows for the intended one (§13.3).
 
-For example, two analysts may calculate the same mean from readings with a constant offset. Averaging retains that offset because every term carries it. A comparison with a suitable independent reference can expose it.
+For the effect of a shared error on repeated calculations, see §5.
 
 **Return to the work agreed for each use.** Keep the evidence that still supports each claim. Which operation, if any, has to be performed again, and by whom? Separate judgements can share observations. If the agreed task includes making a fresh observation, answering the question from earlier evidence leaves that operation undone. For work already done, establish what actually took place (A.15.1, B.1.5.EW:4.2). To credit one performance against several plan items, check that the applicable rule provides for it (A.15.2:4.5). If the rule is unknown, distinguish what the evidence shows from what can be credited.
 

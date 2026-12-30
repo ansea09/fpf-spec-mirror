@@ -6,12 +6,12 @@ section_id: "B.1.5.EW:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.EW/B.1.5.EW__004_forces.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.1.5.EW — Recover How Constituent Actions Enact Encompassing Work"
   - "B.1.5.EW:3 — Forces"
-line_start: 48222
-line_end: 48230
+line_start: 48271
+line_end: 48279
 dependencies:
   - "A.15.1"
   - "A.22.CGUS"
@@ -25,7 +25,7 @@ keywords:
 ### B.1.5.EW:3 - Forces
 
 - Familiar constituents make work possible, while their combination can introduce a difficulty absent from separate practice.
-- Encompassing requirements constrain the parts; the parts' capabilities limit what the whole can achieve.
+- What the whole must accomplish can limit which contributions fit together. What the parts can do limits what the whole can achieve.
 - One action can serve several wholes, whose conditions can differ or conflict.
 - A short account can guide action; unnecessary decomposition consumes the attention needed to act.
 - The whole may be ongoing while only some of its constituents are active.

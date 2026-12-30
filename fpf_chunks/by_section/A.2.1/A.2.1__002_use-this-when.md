@@ -6,12 +6,12 @@ section_id: "A.2.1:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.1/A.2.1__002_use-this-when.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.1 — U.SystemRoleAssignment - Contextual System-Role Assignment"
   - "A.2.1:0 — Use This When"
-line_start: 5763
-line_end: 5796
+line_start: 5855
+line_end: 5888
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -53,7 +53,7 @@ Typical moments:
 
 **Working reader.** A practitioner who must identify an assignment and any needed Work attribution while keeping their neighboring claims separate.
 
-**First useful move.** Write the ordinary claim first: “Robot-7 is assigned as inspector for Shift-17.” Then identify the declared assignment species, the participant meanings and predicate it declares, and the participant values that satisfy that predicate in this case. Expose an occurrence reference only when another claim must distinguish or cite this episode.
+**First useful move.** Start with a claim a colleague could check, such as “Robot-7 is assigned as inspector for Shift-17.” Look up how inspectors are appointed here. Identify who or what was selected, for which role and by which act or arrangement. Check whether that selection was in force during the shift. If another appointment could run alongside this one, find what could end one while leaving the other in force (§4.2). Use these facts to pick the declared assignment species and identify its participants. Check the rule it gives for when the assignment holds, its *predicate*, against the facts. Cite a particular occurrence when another claim needs to distinguish it.
 
 **What goes wrong if missed.** A kind name is mistaken for an assignment, a permissive generic signature accepts arbitrary kinds, two real commissions collapse into one record, or a taxonomy and scheme become world-side participants. Work can then be attributed to the wrong occurrence while capability, authorization, and evidence hide as assignment fields.
 

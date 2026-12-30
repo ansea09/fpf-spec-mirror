@@ -6,12 +6,12 @@ section_id: "C.41:0"
 section_title: "Use and combine the checklist Methods"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41/C.41__002_use-and-combine-the-checklist-methods.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.41 — Select Checklist Questions for a Work Result"
   - "C.41:0 — Use and combine the checklist Methods"
-line_start: 108314
-line_end: 108372
+line_start: 108674
+line_end: 108732
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -44,7 +44,7 @@ Start where help is missing. For a new form choose the questions first. For exis
 
 **What does a positive answer establish?** Distinguish the subject, its description and the [use of that description as a specification](https://fpf.tools/E.10.D2:4). A template describes questions. A completed record reports answers from one use. For each answer ask what a human or technical agent actually checked. Which condition of delivery follows? Which condition of use still needs grounds?
 
-A criterion gives an answer its meaning. To establish that all required contributions arrived, match each requirement to what can fulfil it. Where separate items are due, each needs its own match. A correct total can conceal a missing item and an extra copy of another. To check the content of what arrived, identify the governing description and compare the relevant properties. Use an observation, a competent result or a reasoned judgement.
+A criterion gives an answer its meaning. For a delivery check, read the governing description to find what is due. To check use, work back from what the recipient must be able to do to the contributions that would make it possible. Match the contributions for each check to what actually arrived. If any one of several combinations would serve, finding one complete combination suffices for that check. For a promised choice, check every option the recipient must still have. Where separate items are due, each needs its own match. A correct total can conceal a missing item and an extra copy of another. To check the content of what arrived, identify the governing description and compare the relevant properties. Use an observation, a competent result or a reasoned judgement.
 
 Which description governs delivery? What use is intended? A mismatch can call for changing the item, the description or the use. Check who may amend the agreement and which legal provisions apply.
 
@@ -72,13 +72,13 @@ Recognise the need from §0.1. For assurance, what warrants the coverage (§4.2)
 
 **Who judged what?** With an approved list and supplied reading, a performer may judge compliance. To credit selection of sources or questions, recover the design or revision, including what the brief, form or helper supplied. To judge those choices recover the reasons.
 
-**Was it worth asking?** Trace the answer to a decision and then to the work actually done. A detected omission may have been caught later by another means. Compare with the best simpler arrangement, including direct skilled attention. Where the effect is uncertain, [observe comparable work](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a31wt---design-and-interpret-a-method-work-trial). Include cases the list failed to flag, effort moved elsewhere, training, support and other changes that could explain the difference. Separate use of the aid, detection, correction and the outcome. A record of ticks alone establishes none of the later results.
+**Was it worth asking?** Compare what the answer established with the finding or explanation required. If it was to guide action, trace it to the decision and then to the work actually done. A detected omission may have been caught later by another means. Compare with the best simpler arrangement, including direct skilled attention. Where the effect is uncertain, [observe comparable work](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a31wt---design-and-interpret-a-method-work-trial). Include cases the list failed to flag, effort moved elsewhere, training, support and other changes that could explain the difference. Separate use of the aid, detection, correction and the outcome. A record of ticks alone establishes none of the later results.
 
 For evidence on human and AI performance see [§11](https://fpf.tools/C.41:11) and the supplying Methods. Look outside the record for tacit knowledge, rare events and concerns unsafe to voice. Revise or retire an aid that displaces work, invites prefilling or uninterpretable answers, or encourages reliance beyond its scope.
 
 #### C.41:0.6 - What the checklist account preserves and where to return
 
-To adapt a table recover what it compressed about the work, subject states and answer meanings. Seek grounds beyond its coverage in the field. For stronger claims on types and structure use the indicated FPF patterns, for capability, operations or administration the relevant Core Methods or DPF. Examine working conditions to explain effects.
+To adapt a table trace an entry back to the observations and instructions behind it. Compare what can be established about the work with what the entry lets the recipient infer. If only a blank form is available, try filling it from a possible performance of the work and the evidence it would leave. Try keeping the entry fixed while changing the time, performer or edition (§4.1, C.41.TF §4.3). Seek grounds beyond its coverage in the field. For stronger claims on types and structure use the indicated FPF patterns, for capability, operations or administration the relevant Core Methods or DPF. Examine working conditions to explain effects.
 
 The source line combines the supplied Methodology manuscript's checklist practice (R7, chapter 5 and its Method, qualification and change context) and Systems Management manuscript's coordination practice (R10, operational and administration passages), Gawande's historical account of professional checklist use, later human outcome and documentation studies, and current primary work on AI criteria and checking arrangements. Their useful contributions converge on situated questions with accessible grounds. Their differences survive: a human conversation, an executable test and a model judgement supply different observations and burdens. The shared language connects these contributions without treating one as a universal substitute for the others.
 

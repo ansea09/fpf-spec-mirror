@@ -6,12 +6,12 @@ section_id: "A.2.3:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.3/A.2.3__002_use-this-when.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.3 — U.PromiseContent — Promised Outcomes and Acceptance Criteria"
   - "A.2.3:0 — Use This When"
-line_start: 6526
-line_end: 6545
+line_start: 6618
+line_end: 6639
 dependencies:
   - "A.2.2"
   - "A.2.8"
@@ -43,7 +43,9 @@ Typical moments:
 
 **Primary EntityOfConcern.** The EntityOfConcern of this pattern is `U.PromiseContent`: a consumer-facing promise-content episteme. For each PromiseContent episteme, the exact C.2.1 EntityOfConcern is the A.2.3:4.1.1 `OutcomeSpec` episteme designated by `promisedOutcomeSpecRef`. Its claim graph states the promised outcome, any eligibility predicate, and acceptance claims; `accessSpec` separately describes the access method when that description is current.
 
-**First useful move.** For an existing promise, recover the terms that apply. When drafting a promise, start from what the consumer needs to do or have assured, by when or for how long. Which activity, state or choice must the consumer be able to rely on? Use that requirement to draft the acceptance condition. Could a provider satisfy the condition while leaving the requirement unmet? Distinguish any proposed change from the terms in force. Write the promise content as a clause: what outcome is promised, under which effective `ReferenceScheme` and `U.ClaimScope`, who or what is eligible, how access is described when relevant, and what would count as satisfying the promise. For a service measure, derive the unit, eligible population and period from the promise before selecting delivery records. To judge fulfilment distinguish testing the acceptance criterion from attributing delivery to particular Work (§8.1). Identify the evaluation Method, supporting evidence and A.10 relations separately. Use `U.Commitment` only for an actual duty bearer after the applicable constitutive rule and its required instituting basis obtain.
+**First useful move.** For an existing promise, recover the terms that apply. When drafting a promise, start from what the consumer needs to do or have assured, by when or for how long. Which activity, state or choice must the consumer be able to rely on? Follow the proposed use to what the provider would have to do, deliver or maintain. State how to tell whether that outcome was achieved. Take a case your criterion would accept, close to a limit if there is one. Vary what the criterion leaves open. Could the provider pass while the consumer still cannot proceed or lacks the assurance sought? Distinguish any proposed change from the terms in force.
+
+Write a clause stating the promised outcome, the effective `ReferenceScheme` and `U.ClaimScope`, who or what is eligible, how access works when relevant and what would count as satisfying the promise. For a service measure, derive the unit, eligible population and period from the promise before selecting delivery records. To judge fulfilment distinguish testing the acceptance criterion from attributing delivery to particular Work (§8.1). Identify the evaluation Method, supporting evidence and A.10 relations separately. Use `U.Commitment` only for an actual duty bearer after the applicable constitutive rule and its required instituting basis obtain.
 
 **What goes wrong if missed.** The word "service" starts naming provider, API, method, ticket, work, department, and promise at once. Teams then judge work against an implicit promise, treat access systems as obligations, or count performed work without knowing which promised outcome it was meant to satisfy.
 

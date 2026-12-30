@@ -6,12 +6,12 @@ section_id: "A.15.6:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.6/A.15.6__007_bias-annotation.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.15.6 — Recover What Project, Process, or Case Wording Refers To"
   - "A.15.6:6 — Bias-Annotation"
-line_start: 36475
-line_end: 36484
+line_start: 36520
+line_end: 36529
 dependencies:
   - "A.1"
   - "A.1.STM"
@@ -47,5 +47,5 @@ It has a 4D work-occurrence bias for actual projects. The guard has an order: fi
 
 A temporary organization, plan, Transformation, product, dashboard, or time-contained occurrence remains a neighboring object unless the admission and qualification facts establish the composite Work and the claim is about it.
 
-The examples include engineering, medicine, and learning to resist software-document bias. **Working product** is Plain recognition wording. Recover the entity under the pattern that defines or constrains it, then state the production-work, entity-identity-inception, changed-referent, measurement, evaluation, delivery, acceptance, or later-use claim that the decision needs. Keep the Plain wording only while the needed relation or claim remains recoverable.
+To check whether a record has displaced its subject, hold the record fixed. Which different performances, changes or results could it still describe? **Working product** is Plain recognition wording. Recover the entity under the pattern that defines or constrains it, then state the production-work, entity-identity-inception, changed-referent, measurement, evaluation, delivery, acceptance, or later-use claim that the decision needs. Keep the Plain wording only while the needed relation or claim remains recoverable.
 

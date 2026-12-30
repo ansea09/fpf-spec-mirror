@@ -6,12 +6,12 @@ section_id: "C.39.SC:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SC/C.39.SC__012_sota-echoing.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.SC — Track Structural Coordinates in Reasoning"
   - "C.39.SC:11 — SoTA-Echoing"
-line_start: 98167
-line_end: 98176
+line_start: 98463
+line_end: 98474
 dependencies:
   - "A.17"
   - "A.18"
@@ -25,6 +25,8 @@ keywords:
 ### C.39.SC:11 - SoTA-Echoing
 
 **What must correspond?** Adapt [Gentner’s systematicity principle](https://groups.psych.northwestern.edu/gentner/papers/Gentner83.2b.pdf#page=3). In §§4.1–3 follow connections among relations even when the same participants appear on both sides. Matching each participant separately costs less and suffices if the claim needs no connection between the matches. A structural analogy suggests what to check. Establish the correspondence in the subject, especially when the rule of comparison changes.
+
+[Sowa and Majumdar, *Analogical Reasoning*, §3, Figs. 3–7](https://www.jfsowa.com/pubs/analog.htm) compare differently organised descriptions by finding transformations that work at several places. Section 4.3 uses that idea to propose a translation. A procedure that works repeatedly can also repeat an omission. Try reconstructing the connections each use requires (§5.1). Use a direct match when the descriptions already supply those connections.
 
 **Could the steps hold together?** Adopt the reachable path test of [Clarke and colleagues, §4.3.1](https://cse.usf.edu/~haozheng/lib/verification/abstraction/cegar-smc.pdf#page=21) for a fixed finite sequence. [König and colleagues](https://arxiv.org/abs/2504.08617) use counterexamples to refine predicates for graph transformations. Adapt the return from a failed path to a missing distinction. In §4.3 we choose from distinctions the practitioner can actually establish, paying for a search only when a simpler check fails. Checking adjacent steps separately can admit an impossible path. Neither source determines the intended reasoning or which observations can settle it. Revisit the separation when a newly admitted transition crosses it.
 

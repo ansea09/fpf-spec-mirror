@@ -6,12 +6,12 @@ section_id: "E.10:4"
 section_title: "Solution - compact cues with lexical routes"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10/E.10__006_solution-compact-cues-with-lexical-routes.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
   - "E.10:4 — Solution - compact cues with lexical routes"
-line_start: 123610
-line_end: 123619
+line_start: 124035
+line_end: 124044
 dependencies:
   - "A.10"
   - "A.15"
@@ -60,7 +60,7 @@ keywords:
 
 ### E.10:4 - Solution - compact cues with lexical routes
 
-Apply the connected `F.19` reading to the complete natural span. If ordinary meaning settles the issue, repair the text and check its use (§0.4). Only a surviving FPF lexical question opens the subordinate `LEX-BUNDLE` or `ULR` material.
+Apply the connected `F.19` reading to the complete natural span. If ordinary meaning settles the issue, keep the text or repair it as needed and check its use (§0.4). Only a surviving FPF lexical question opens the subordinate `LEX-BUNDLE` or `ULR` material.
 
 **LEX-BUNDLE** and **ULR (Unified Lexical Rules)** name subordinate register, naming, morphology, and local rewrite checks inside the current `E.10` pattern. They do not name a second pattern, a second ontology, or a second audit. The retained detail covers lexical strata and their meaning constraints, Tech and Plain pairs, token generality, naming morphology, overloaded FPF heads, and conformance of durable lexical choices. Use only the detail needed for the selected problem.
 

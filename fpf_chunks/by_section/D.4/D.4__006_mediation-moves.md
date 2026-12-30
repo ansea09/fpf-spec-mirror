@@ -6,12 +6,12 @@ section_id: "D.4:3"
 section_title: "Mediation Moves"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.4/D.4__006_mediation-moves.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "D.4 — Ethical Mediation and Decision Use"
   - "D.4:3 — Mediation Moves"
-line_start: 114056
-line_end: 114068
+line_start: 114434
+line_end: 114446
 dependencies:
   - "A.1.CSD"
   - "A.10"
@@ -39,8 +39,8 @@ keywords:
 | Situation | Admissible D.4 move | Neighboring subject pattern |
 | --- | --- | --- |
 | A compromise is proposed but the D.3 description omits a side, affected entity, scope, value frame, consequence, or horizon. | Return to `D.3` and complete the affected side or tension. | `D.3` |
-| A causal claim matters to a recommendation, decision or its justification. | Use its C.28 support and retain the uncertainty that changes this use. If stronger support is needed, use C.11.DUA to compare a feasible inquiry with a narrower use, another option or stopping. | `C.28`, `C.11.DUA` |
-| Evidence is too weak or outdated for the proposed use. | Name the affected claim and use. Use `C.11.DUA` to compare a feasible evidence request with a narrower use, explicit residual acceptance or refusal; obtain stronger or fresher evidence when the selected use needs it. | `C.11.DUA`; the evidence's subject pattern for support, `A.10` when its source-to-use relation is implicit or must be replayable, and `C.27` when temporal adequacy changes that use |
+| A causal claim matters to a recommendation, decision or its justification. | Carry out any required inquiry (§2.1, step 4). Use the claim’s C.28 support and retain the uncertainty that changes this use. If stronger support is needed, use C.11.DUA to compare a feasible inquiry with a narrower use, another option or stopping. | `C.28`, `C.11.DUA` |
+| Evidence is too weak or outdated for the proposed use. | Name the affected claim and use. Obtain any evidence owed in its own right. For additional inquiry use `C.11.DUA` to compare a feasible evidence request with a narrower use, explicit residual acceptance or refusal; obtain stronger or fresher evidence when the selected use needs it. | `C.11.DUA`; the evidence's subject pattern for support, `A.10` when its source-to-use relation is implicit or must be replayable, and `C.27` when temporal adequacy changes that use |
 | Assurance claim is being used as ethical permission. | Keep assurance as an assurance or evidence relation, not moral authorization. | `B.3`, `D.5` |
 | Architecture move reduces one residual but creates ethical conflict elsewhere. | Return the architecture residual and keep the ethical conflict distinct. | `C.30.ILC`, `D.3` |
 | A proposal would cause harm or leave consequential harm unresolved. | Identify who would bear the remaining harm and what alternatives are available. Explain the grounds for proceeding or refusing. If a decision was made, identify who made it and whose interests and views were considered. Include the authority, responsibility, plan, commitment, permission, planned assignment or return condition that this decision relies on, preserving each claim's status and any unresolved condition. For a claim about a particular Work, establish its occurrence under A.15.1 and its performers under A.13 at the scale the claim requires. Use F.6 for an attribution to a precise assignment. | `C.11`, `B.3`, `D.5`, A.2.1, A.13, A.15.1, and F.6 as applicable |

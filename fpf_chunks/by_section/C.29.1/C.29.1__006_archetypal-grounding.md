@@ -6,12 +6,12 @@ section_id: "C.29.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.1/C.29.1__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.29.1 — Mathematical Result Transfer"
   - "C.29.1:5 — Archetypal Grounding"
-line_start: 79906
-line_end: 80134
+line_start: 80084
+line_end: 80312
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -56,7 +56,7 @@ The operation conditions also agree: U is defined exactly when F(n,r) ≥ 1, whi
 
 For n = 5 and r = 2, the source becomes (5,3), and the display moves from 3 to 2. After k reservations, the same reasoning gives available stock a − k, for integer 0 ≤ k ≤ a. Each intermediate reservation is allowed; the next reservation at k = a is not.
 
-**Returned result.** Available stock is sufficient to decide and update this reservation operation. It does not determine n and r separately: (5,2) and (7,4) both give a = 3. If the next question asks how many items are reserved, retain that distinction. If the next operation is shipment or cancellation, recover its definition and compare it separately. Correct transfer of the reservation equation does not establish that a physical stock count is accurate. Return to [§4.3](https://fpf.tools/C.29.1:4.3) for the new update and [§4.4](https://fpf.tools/C.29.1:4.4) for the distinctions to keep.
+**Returned result.** Available stock is sufficient to decide and update this reservation operation. It does not determine n and r separately: (5,2) and (7,4) both give a = 3. If the next question asks how many items are reserved, retain that distinction. If the next operation is shipment or cancellation, recover its definition and compare it separately. Before relying on an actual display, check the display rule. If possible, trace a reservation made while the stock on hand stayed fixed. Check which total the display reads and when it updates. Establish separately how the count of physical items was checked. Return to [§4.3](https://fpf.tools/C.29.1:4.3) for the new update and [§4.4](https://fpf.tools/C.29.1:4.4) for the distinctions to keep.
 
 #### C.29.1:5.2 - Separate route cost, minimum cost and a relaxation bound
 
@@ -77,7 +77,7 @@ The equality holds because the same continuation is available after both alterna
 
 **Change the compatibility premise.** Now r is allowed only after q; taking p consumes a permission needed for r. The two arrivals at B have the same location but different permitted continuations. The allowed complete route is q followed by r, with cost 6.
 
-The arithmetic min(1,4)+2 = 3 still holds. Its use as the attainable minimum fails because its selected prefix p cannot be followed by r. Equality of locations did not preserve route composition.
+The arithmetic min(1,4)+2 = 3 still holds. Its use as the attainable minimum fails because its selected prefix p cannot be followed by r. Recording just the location at B hid the loss of permission after p.
 
 Repair the state at B by retaining whether the continuation permission remains. Let p arrive at (B,0) and q at (B,1). Only (B,1) has the r transition to C. Minimizing over the allowed complete routes in this expanded account yields 4 + 2 = 6. Returning q followed by r supplies an allowed source witness.
 
@@ -160,7 +160,7 @@ Compute rational bounds:
 
 Squaring is increasing on the positive reals, so the root lies between those endpoints. Choose the rational setting `x = 1.414` and check the requested result: `|x² − 2| = 0.000604 ≤ 0.01`. The returned setting and its error calculation answer the original question. C.29.2 develops a procedure when obtaining such bounds requires one.
 
-Now change the requirement to a rational setting with `x² = 2`. Suppose `x = p/q` is in lowest terms, with integers p and nonzero q. Then `p² = 2q²`, so p is even. Substituting `p = 2r` shows that q is also even, contradicting lowest terms. The real root therefore has no rational counterpart. Return that obstruction; the requester can retain a tolerance or change the allowed number domain.
+Now ask for a rational setting with `x² = 2` exactly. Suppose `x = p/q` is in lowest terms, with integers p and nonzero q. Then `p² = 2q²`, so p is even. Substituting `p = 2r` shows that q is also even, contradicting lowest terms. The real root therefore has no rational counterpart. Report that obstruction. For a revised task, check whether the calculation can use a rational approximation within tolerance or accept a setting from a larger domain containing the root.
 
 The extension supports a useful approximation and an existence argument in the larger domain. Which result can be returned depends on the requested property and the allowed source settings. Check the range of the correspondence in [§4.2](https://fpf.tools/C.29.1:4.2) before carrying an existence claim back.
 

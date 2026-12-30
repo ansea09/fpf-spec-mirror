@@ -6,12 +6,12 @@ section_id: "F.18:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.18/F.18__002_use-this-when.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.18 — Local-First Unification Naming Protocol"
   - "F.18:0 — Use This When"
-line_start: 152199
-line_end: 152219
+line_start: 152626
+line_end: 152646
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -54,7 +54,7 @@ Use `F.18` when a name must become stable, public, Core-facing, reusable under m
 
 **First useful move.**
 
-1. Start with what the intended reader must distinguish when using the name. Recover the value meant there and the pattern that defines or tests it. For terminology that must work in reasoning across disciplines or model levels, take the complete naming mantra in §4.3.1.
+1. Take a distinction the reader needs in the work. Use the name in a sentence where the distinction matters. Could it pick out a nearby alternative (§4.3)? Recover the value and the pattern that defines or tests it. For reasoning across disciplines or model levels, work through §4.3.1 and use its naming mantra for recall.
 2. Decide whether ordinary local wording is enough or later use needs a durable name.
 3. For a durable name, reuse a current naming settlement that already covers this value and use. Otherwise compare the plausible names and record the Tech label, any Plain designation needed for a stated didactic use, the selection reason and the condition for reconsidering the choice in a `NameCard`.
 

@@ -6,12 +6,12 @@ section_id: "A.2.5:6"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.5/A.2.5__009_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.5 — SystemRoleAssignmentStateRelation - Assignment-State Recognition for Work Admission"
   - "A.2.5:6 — Archetypal Grounding"
-line_start: 7587
-line_end: 7651
+line_start: 7683
+line_end: 7747
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -77,7 +77,7 @@ A calibration report can support this assertion through A.2.4. It cannot supply 
 
 #### A.2.5:6.2 - Drive Motor in a Pump Assembly
 
-`Motor-M1` is the holder of a pump-maintenance assignment whose assigned local kind is `DriveMotorSystemRole`. The current Work claim needs `DriveReady`, whose predicate names the exact supply relation, torque capability-fit relation, thermal band, and installed-connection relation.
+Take the equipment assignment in A.2.1 §5.3. `Motor-M1` is assigned as the drive for `PumpAssembly-A` under `DriveMotorSystemRole`. The current Work claim needs `DriveReady`, whose predicate names the exact supply relation, torque capability-fit relation, thermal band, and installed-connection relation.
 
 The pump assembly grounds those direct claims; it is not a mandatory context slot. No scheme or `BoundedModelUseStructure` is required because the direct predicate clauses determine the state. Torque capability can remain while a missing supply relation makes `DriveReady` false. An affirmative `DriveReady` assertion states the assignment's condition; use A.15.1 for any claim that pumping Work occurred.
 

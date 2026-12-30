@@ -6,12 +6,12 @@ section_id: "A.3.1.QM:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.QM/A.3.1.QM__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.1.QM — Qualify a Method for Its Intended Contribution"
   - "A.3.1.QM:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 11842
-line_end: 11851
+line_start: 11961
+line_end: 11970
 dependencies:
   - "A.3.1"
   - "A.3.1.CC"
@@ -31,5 +31,5 @@ keywords:
 | “All individual Methods pass, so the architecture is compatible.” | State the unresolved combined structure and use C.32.MWA.PP only when it changes the decision. |
 | “The adapter works, so integration is solved.” | Bound the adapter-feasibility result; use C.32.MWA.PP for placement, versioning, responsibility or failure questions only when the combined arrangement changes the decision. |
 | “Use the same checklist for every subject.” | Ask only applicable questions but preserve the common result positions needed by the decision. |
-| “More evidence is always safer.” | Select evidence by consequence and claim; stop when the bounded decision can be made on sufficient grounds. |
+| “More evidence is always safer.” | Select evidence by consequence and claim; stop gathering optional evidence when the bounded decision has sufficient grounds. Complete any separately required test or finding (§4.1.1). |
 

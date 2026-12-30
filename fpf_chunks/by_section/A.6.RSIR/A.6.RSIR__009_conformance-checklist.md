@@ -6,12 +6,12 @@ section_id: "A.6.RSIR:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RSIR/A.6.RSIR__009_conformance-checklist.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.RSIR — Relation, Signature, Interface, Role, and Slot Precision Restoration"
   - "A.6.RSIR:7 — Conformance Checklist"
-line_start: 26185
-line_end: 26198
+line_start: 26317
+line_end: 26330
 dependencies:
   - "A.10"
   - "A.15"
@@ -59,7 +59,7 @@ keywords:
 
 1. The repair starts with project concern, not with a replacement word.
 2. The EntityOfConcern or claim kind is named before a subject pattern is applied.
-3. Stop when the applicable rule and next action are clear for every claim the decision needs.
+3. Stop when the applicable rule and next action are clear for every claim the task requires.
 4. When reusable relation declaration is current, slot discipline uses `A.6.5` and states one complete `SlotSpec = <SlotKind, ValueKind, refMode>` inside one `RelationSignature`; actual participants and representation positions remain outside it.
 5. An assignment claim uses its declared U.SystemRoleAssignment species and participant meanings. A positive claim needs facts satisfying that predicate; add explicit occurrence identity when the receiving use needs it. A governed negative claim creates no obtaining assignment. Apply A.2.5 for a state claim, A.2.7 for a structure among kinds, and the applicable rule for capability, Method or Work. Do not repeat a settled result through RSIR.
 6. Evidence-use and status-use cases are not represented through `U.SystemRoleAssignment` for epistemes. Apply `E.10.ROLE` once to bare *role*; if it recovers evidence use, status use, or another direct object, apply that object's rule and leave RSIR closed.

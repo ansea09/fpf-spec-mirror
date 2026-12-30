@@ -6,12 +6,12 @@ section_id: "C.32.PAD:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.PAD/C.32.PAD__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.PAD — Project Architecture Decision After Candidate Synthesis"
   - "C.32.PAD:5 — Archetypal Grounding"
-line_start: 92648
-line_end: 92664
+line_start: 92788
+line_end: 92861
 dependencies:
   - "A.1.STM"
   - "A.10"
@@ -65,7 +65,64 @@ keywords:
 ### C.32.PAD:5 - Archetypal Grounding
 
 
-**Software service architecture.** To decide what to fix across teams, trace which exchanges can wait and which decisions depend on a reply. In the order system, fulfilment can receive an order event later, but the seller has agreed to confirm payment authorization before accepting an order. The platform team compares synchronous calls, event delivery and a shared kernel. It wants to replace a fulfilment service without changing the order service. Under the Q3 charter it chooses a stable order event for the handoff, keeps the payment check on the acceptance path and adopts the joint review in §4.3. Teams can choose internal implementations that preserve those agreements. The platform team accepts the extra work of coordinating schema versions and reopens the payment design if payment volume leaves the assessed range or the measured delay exceeds the agreed limit. See §4.3 for the decision and its effect on later choices.
+**Software service architecture.** To decide what to fix across teams, trace which exchanges can wait and which decisions depend on a reply. In the order system, fulfilment can receive an order event later, but the seller has agreed to confirm payment authorization before accepting an order. The platform team compares synchronous calls, event delivery and a shared kernel. It wants to replace a fulfilment service without changing the order service. Under the Q3 charter it chooses a stable order event for the handoff, keeps the payment check on the acceptance path and adopts the joint review specified below. Teams can choose internal implementations that preserve those agreements. The platform team accepts the extra work of coordinating schema versions and reopens the payment design if payment volume leaves the assessed range or the measured delay exceeds the agreed limit. For the general test of what to keep in the account, see §4.3.
+
+**Example of a decision that fixes both an interface and a procedure.** In this project the platform team has authority under the Q3 project charter to decide how services exchange orders and how teams change the shared schema. The seller’s agreement with customers governs when it can accept an order. Changing the seller’s agreement falls outside the platform team’s authority. Here is a compact account of its decision.
+
+```text
+ArchitectureDecisionRelation@OrderFlow:
+  decisionId: OrderFlowArchitectureDecision-2026Q3
+  projectWorkOccurrenceRef: ProductFamilyQ3OrderArchitectureWork, exact admitted composite U.Work
+  decisionSubjectRef: order-integration architecture for product-family Q3
+  describedHolonRef: product-family order-flow system
+  decisionQuestion: which candidate architecture should guide Q3 order-flow implementation?
+  intendedDecisionUse: direct the Q3 implementation work while preserving the stated refinement boundary
+  claimScopeRef: order-flow architecture for ProductFamilyQ3OrderArchitectureWork
+  decisionWindowRef: accepted for Q3 implementation; reopen on a listed trigger or superseding decision
+  candidateBasisRefs: [C32CandidatePalette:order-flow-2026-06]
+  selectedArchitectureOptionRefs: [event-carried integration with payment exception]
+  selectedStructureEffects:
+    - structureKindRef: module structure
+      selectedStructureRef: order events between service modules
+      decisionEffect: choose the event boundary to support service replacement under the agreed event meanings and delivery conditions, and accept the cost of coordinating schema changes
+  architectureCharacteristicTradeoffs:
+    - architectureCharacteristicRef: substitutability
+      criteriaRowRef: C.32.ACS order-flow substitutability criterion
+      expectedGain: service replacement without order-flow rewrite
+      acceptedLoss: additional schema-version coordination
+      guardrailRef: version-skew eval band
+  rationaleRefs: Q3 charter and platform team decision to coordinate schema changes across independently deployed services
+  consequenceRows: retain the payment check before order acceptance and review schema changes across supported versions
+  methodUseInstructions:
+    - methodDescriptionRefOrPatternRef: Q3 joint review of schema changes before deployment
+      expectedStructureEffect: compatible event schemas across service modules
+      intendedPerformerSystemRef: Orders team, proposed in the Q3 plan
+      intendedPerformerKindRef: ServiceTeamDeveloperSystemRole
+      intendedPerformerClassificationRef: existing classification of the Orders team under ServiceTeamDeveloperSystemRole
+      plannedAssignmentRef: plan to assign the Orders team to the review before implementation starts
+      workBoundaryRef: schema refinement left open inside the event boundary fixed by the decision
+  architectDeveloperSplit:
+    decisionFixedStructureRefs: [event boundary, payment exception]
+    openRefinementScopeRefs: [schema fields inside approved event boundary]
+    sourceReturnCondition: return to PAD when a field change would break an accepted order, the payment exception, the event boundary or the version-skew band
+  holonTransitionOrBOSCTriggerRefs?: [B.2.P: no new operational whole claimed for team-local schema refinement]
+  architectureDescriptionRefs: [C.30.AD: event-flow view omits deployment and rollout structure; source-return keeps the model refs recoverable]
+  publicationProjectionRef?: C.32.ADR:order-flow-adr
+  reopenConditions: [payment volume outside the assessed range, payment latency guardrail crossed, schema-version coordination cost guardrail crossed]
+  status: acceptedForDeveloperWork
+```
+
+The decision fixes the joint review. A team may propose another way to check compatibility, but the platform team would have to amend its decision before the team could dispense with that review. The Q3 plan names a team for the review. Check the assignment in force before relying on that team to do the review.
+
+**Example of deriving a limit on local changes.** To add optional detail within the agreed event boundary, check that the service would still accept every form of order allowed by the contract. Keep the payment check, stay within the allowed differences between versions and make sure the required joint review of the change is complete before deployment. A newly required field can exclude a previously valid order even if the service name and version label stay the same. Check that ordinary and exception orders still have a route through the new schema.
+
+Suppose the contract leaves the size of an internal note open. Today the sender emits at most 40 bytes and the receiver accepts up to 120. The sender proposes raising its limit to 100. The receiver proposes lowering its limit to 60. Each change works with the other service as it stands. Together they would let the sender issue an order with an 80-byte note that the receiver rejects.
+
+For independent deployment, agree how large a note every supported receiver will accept and keep every sender within that bound. A project that controls which versions can run together can instead check each permitted pairing. If the project will use only one agreed pair, checking that pair suffices for this compatibility question. Return any change to a fixed commitment to the party authorized to amend it.
+
+The decision determines what teams may change. Inspect the deployment to find which schema is in use. To judge whether adoption made service replacement easier, identify the replacement work and a supported comparison with the previous arrangement. The deployed schema could already have been present before adoption.
+
+**Must the order service be able to call fulfilment?** Consider a further proposal to let fulfilment collect orders only through a queue. The project wants to replace fulfilment without changing the order service. Trace a replacement. If the sending team must enter the new service’s address in its own configuration, the handover still requires that team to act. With a queue that keeps the same address and terms, only the new consumer might need setting up. Check which orders it can read, including those already waiting. A ban on direct calls alone would leave this route open. A rule against passing order data to fulfilment at all would rule it out. Neither rule follows from seeing no direct call on the drawing. Use the decision and its grounds to establish what the teams may change.
 
 **Manufacturing fixture architecture.** To decide which products can share a fixture, trace how each part will be held and which surfaces the tool has to reach. An adapter can locate a part accurately and still block the tool. The architect compares dedicated fixtures, one base with interchangeable adapters and a mixed cell. The decision uses the common base where the adapters preserve location accuracy and tool access together within the setup time available. Products outside that range keep dedicated fixtures. Sharing the base avoids buying a dedicated fixture for each product that can use it. In exchange, the architect accepts extra setup time within the production schedule and asks cell designers to check location and tool access together. They can choose the adapter design. If adapter complexity exceeds the agreed limit or additional adjustment or maintenance of a more complex adapter takes the cell beyond its available time, reopen the choice between a shared base and a dedicated fixture for that product.
 

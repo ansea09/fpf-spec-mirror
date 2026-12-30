@@ -6,12 +6,12 @@ section_id: "C.11:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11/C.11__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.11 — Decision Theory (Decsn-CAL)"
   - "C.11:4 — Solution"
-line_start: 63945
-line_end: 64317
+line_start: 64103
+line_end: 64477
 dependencies:
   - "A.10"
   - "A.13"
@@ -88,11 +88,11 @@ Apply the `ChoiceRule` to the available `OptionSet`. A completed comparison yiel
    Distinguish the chooser from participants who provide evidence, advice or execution. Use `A.13` for a disputed claim about agency and the applicable assignment or mandate for a claim about who can decide.
 
 2. **Freeze the current option set.**
-   Establish which alternatives the commission allows and which it asks you to compare. Use the available alternatives in the current comparison as one `OptionSet`. For a claim about the whole permitted domain, establish what an omitted option could change. One eligible option shown to meet the requirements can settle a request for a workable option. To claim a greatest option under the governing preference, establish that it is at least as preferred as every eligible alternative. Under a partial order an eligible option is nondominated when no eligible alternative strictly dominates it. To name all options attaining a best value, account for other alternatives that could tie (§5.4).
+   Start with the choice at hand. Check what the chooser may select and which alternatives the task calls for comparing. Treat the available alternatives in this comparison as one `OptionSet`. For a claim about the whole permitted domain, establish what an omitted option could change. For one workable option, show how an eligible option achieves the intended result with the means available and complies with the applicable rules. To claim a greatest option under the governing preference, establish that it is at least as preferred as every eligible alternative. Under a partial order an eligible option is nondominated when no eligible alternative strictly dominates it. To name all options attaining a best value, account for other alternatives that could tie (§5.4).
    If the rows are only labels or fragments and the question is several complete ways to obtain the same result, stop here and apply `C.38`. Use `C.39` when a way to obtain the result still needs explanation, or `C.40` when usable material needs feasible variation and examination. Use `C.18` when generation-account or archive/front claims are needed.
 
 3. **Make the comparison basis explicit.**
-   State the preference or measure, current facts and uncertainty, and the `OutcomeModel` used to estimate each option’s consequences. Identify the use for which the options must qualify and any condition that excludes an option regardless of its score. Apply the same interpretation, horizon and material assumptions across options.
+   Recover the chooser’s aims and deadlines from the assignment or operating rule, or ask the chooser where possible. To identify what is at stake, follow the work to what could change for those affected. Check their priorities with them where possible and establish which priorities govern the choice. If the rule is open, compare what each eligible option gains or loses on those aims. Where a trade-off could change the result, put the alternatives and the size of the differences to whoever can settle it. For instance, would avoiding a day of testing justify one more expected miss per hundred cases (§5.1)? Leave any missing priority open until settled. State the preference or measure, current facts and uncertainty, and the `OutcomeModel` used to estimate each option’s consequences. Trace how each option would be used. Check what could prevent it from working there and which rules or commitments would bar it regardless of its score. A preference can affect the ranking without ruling an option out. Apply the same interpretation, horizon and material assumptions across options.
    The comparison is not usable if some options are being judged under one belief state and other options under one later, unmarked update.
    Compare the same options under each credible model. Which choices survive a change of model? Find the assumption on which any reversal depends. A measurement may inform a parameter or test that assumption. A disputed preference or mandate requires its own decision.
 
@@ -107,7 +107,7 @@ Apply the `ChoiceRule` to the available `OptionSet`. A completed comparison yiel
    After a probe, update the comparison with what actually happened. With the action fixed, use A.15.2 to coordinate intended work or `C.24` to plan tool or service calls.
 
 6. **Apply the `ChoiceRule` and report what it supports.**
-   Give the grounds, conditions and result (§§4.2.3–4.2.4). For a retained set, which choice, if any, remains before acting? When another party must decide, send the supported comparison even if the choice remains open.
+   Report what the rule supports, why, and which assumptions and limits on use the recipient must retain (§§4.2.3–4.2.4). For a retained set, which choice, if any, remains before acting? When another party must decide, send the supported comparison even if the choice remains open.
 
 ##### C.11:4.2a - Receive heterogeneous premises without relabeling them as signals
 
@@ -161,13 +161,15 @@ The following are not admissible in this `C.11` body:
 
 **What does keeping several options mean?** A rule can treat two options as equally good or leave them incomparable even with complete information. With incomplete information, compare the results the rule would give under the possible resolutions of the missing facts. For a requested set, which options belong under every resolution, and which under at least one? If these two sets agree and there is at least one possible resolution, the set is settled even if some pairwise comparisons remain open. If they differ, take an option in the difference. Find what admits it on one account and excludes it on another. That difference matters to the set. A requested explanation or a single choice can call for further distinctions.
 
+**Will the ranking survive a change in the mix of work?** For a difference of averages, divide the new workload into groups so that each case counts exactly once. Use the same group shares for both options. Estimate or bound the difference within each group on comparable cases. Include groups absent from the earlier comparison. Multiply the bounds by each group’s share and add the lower and upper bounds separately. If the resulting interval settles the comparison, stop there. Otherwise check which differences can occur together before claiming that the order can reverse. If only one group lacks data, work back from a tie to the difference in that group that would cancel the advantage elsewhere (§5.2).
+
 Establish which options the rule retains and why. When the recipient requires one course, identify the applicable priority, tie-break or decision still needed. A request for a set can be settled while the choice of one member remains open (§5.4).
 
 ##### C.11:4.2.2 - Probe-worthiness rule
 
 *What could I do now? What could I find out, and how? Who could act on the answer with the means left then? Would a different test, a different report or a change before testing let us do better?*
 
-**Work from the later choice.** Try the response that would make the inquiry worthwhile. Can the chooser still take it after the test? Check separately what the inquiry could establish about the earlier situation and what the chooser could achieve afterwards (§5.1).
+**Work from the later choice.** Start from a choice still open, an option you had to set aside or a proposed inquiry that might open another option. Trace the case for or against it back to a premise in doubt or a consequence you still need to work out. Work out which finding could change the choice or supply missing grounds. Check who could obtain it and by when. Try the response that might then justify the inquiry. Can the chooser still take it after the test? Check separately what the inquiry could establish about the earlier situation and what the chooser could achieve afterwards (§5.1).
 
 * Start with what you could do without the probe, including any permitted stop. A binding test still governs the use it covers. For each proposed probe, work out what it leaves available, including any new options. Include what it would take to recover a lost option ([C.11.CRC:4](https://fpf.tools/C.11.CRC:4)).
 * Group the possible outcomes by everything the **chooser** could distinguish in time, including a missing report if possible. Seek one response the chooser could select and carry out in every case in the group. For a guarantee it must also secure the result in every case. If even a fully informed chooser could fail for lack of a suitable action, change the means or the probe if that guarantee is required. For a promised chance of success, keep every case that can arise and check the chances under one rule below. If the difficulty arises only on grouping, try conveying the missing distinction or moving the choice ([C.43:4.2–4.3](https://fpf.tools/C.43:4.2)).
@@ -199,7 +201,7 @@ Sum these extra losses over the disjoint groups. One group covering all rows rep
 
 **A report worth receiving can come from a test worth declining.** Before ordering a test, compare three attainable courses from the same starting point, including costs. Let their least expected losses be `N` without testing, `H` after testing with the result withheld, and `R` after testing with the result reported. The gain from ordering the test with its report is `N − R = (H − R) − (H − N)`. The gain from arranging disclosure, `H − R`, can be outweighed by the cost of testing and the opportunities it removes (§5.1). If the test has already taken place, use what is known now and compare the remaining choices. If one course is impossible, compare the feasible alternatives directly.
 
-**What should the tester send?** If the tester knows the row and this message is the chooser's only clue, mark every minimizing response in each row. Find response columns that cover all rows with marks. To preserve the minimum, the response chosen for each message must be marked in every row using it. Conversely the tester can send the name of a covering column marked in the actual row. If any such assignment can be sent and used, the smallest cover gives the least number of distinct messages ([C.39:4.3.4](https://fpf.tools/C.39:4.3.4)). For a later revision, take rows receiving the same message. With the evidence the recipient would still have, could the changed conditions require different responses? Restore the distinction before it disappears ([C.11.DBR §4.2](https://fpf.tools/C.11.DBR:4.2)). A separate demand for grounds can require more even when the response stays the same.
+**What should the tester send?** If the tester knows the row and this message is the chooser's only clue, mark every minimizing response in each row. Find response columns that cover all rows with marks. To preserve the minimum, the response chosen for each message must be marked in every row using it. Conversely the tester can send the name of a covering column marked in the actual row. If any such assignment can be sent and used, the smallest cover gives the least number of distinct messages ([C.39:4.3.4](https://fpf.tools/C.39:4.3.4)). For a later revision, take rows receiving the same message. Compare the responses still available in those rows, updating the losses for any change in the facts, probabilities or priorities. Mark the minima again. Group the rows by what the recipient could still tell at the time of choice. If a group has no response marked throughout it, find out what evidence could still separate it into groups that do. Secure that evidence before it disappears ([C.11.DBR §4.2](https://fpf.tools/C.11.DBR:4.2)). A separate demand for grounds can require more even when the response stays the same.
 
 For a given grouping one scan of the table suffices to exclude unavailable responses and total the losses by group and column. Finding a smallest cover can cost much more. Try a known rule before optimizing. Any cover gives an upper bound. Rows with pairwise disjoint sets of marks require separate messages. Stop when the bounds settle the choice. Include the work of obtaining the entries and using the rule. If reporting changes rights, means or deadlines, rebuild the comparison.
 
@@ -212,7 +214,7 @@ For a given grouping one scan of the table suffices to exclude unavailable respo
 * If the tester sends one fixed message per reading and the chooser can implement each prescribed response, find a best rule using the fewest distinct responses. Sending the response as the message attains that count. Fewer messages cannot specify that many different actions or distributions.
 * If the tester can also draw, try a list of messages with one permitted response per message. For each reading, can the tester mix those responses in permitted proportions to give the distribution required by the rule? Every such arrangement gives that mixture by conditioning on the message. Conversely the tester can send a message with its assigned probability and the chooser can carry out its response, using an independent draw if needed. With unrestricted proportions, the shortest list whose mixtures give all the required distributions for **one** best rule suffices and is necessary. For fixed actions at the receiving end, that rule needs one message for every action used with positive probability anywhere (§5.5).
 
-Check that the messages can actually be used and sent in time. A shared draw available to both parties, a need to justify each action or a requirement on several actions together can change the comparison. In that case work from what each party can tell and what the complete arrangement must preserve.
+Check that the messages can actually be used and sent in time. A shared draw available to both parties, a need to justify each action or a rule governing several actions together or the probabilities of their selection can change the comparison. In that case work from what each party can tell and what the complete arrangement must preserve.
 
 This test concerns one further inquiry. For a sequence of observations and actions, preparation across several decisions or separate choosers, construct and compare whole continuations (C.43). Use C.24 when the answer affects only how to plan tool or service calls for an action already chosen.
 
@@ -224,7 +226,7 @@ Apply §4.2.4 to obtain one of four results. “Keep thinking” leaves the comp
 
 ##### C.11:4.2.4 - Closure rule over the current `OptionSet`
 
-**Close a local choice** on a stable `OptionSet` under common grounds, prerequisites and rule. Establish why no available optional inquiry in scope, including one that could reverse a rejection, warrants its cost (§4.2.2). A bound may settle many at once. For expected loss with unchanged actions and consequences include in the state every distinction bearing on losses that the inquiries could reveal. Subtract the expected loss of choosing optimally with full knowledge of the state from the loss expected on acting now. No informed response beats the minimum in the actual state, so information alone can save at most this difference. Compare with costs in the same units. Check ties under the full rule. Recalculate if inquiry changes what can be done.
+**Close a local choice** on a stable `OptionSet` under common grounds, prerequisites and rule. Before choosing now or rejecting the set, establish why no available optional inquiry in scope, including one that could reverse a rejection, warrants its cost (§4.2.2). A bound may settle many at once. For expected loss with unchanged actions and consequences include in the state every distinction bearing on losses that the inquiries could reveal. Subtract the expected loss of choosing optimally with full knowledge of the state from the loss expected on acting now. No informed response beats the minimum in the actual state, so information alone can save at most this difference. Compare with costs in the same units. Check ties under the full rule. Recalculate if inquiry changes what can be done.
 
 * `choose now`. Give the eligible preferred option or the set the task accepts and the grounds for retaining it. Distinguish ties and incomparable pairs. Which comparisons depend on unresolved facts? Could they change the requested set or its use? Retain the outcome of a live inquiry comparison and any limitation the recipient needs.
 * `reject current set`. Show why each option fails. Reasons may differ. If work continues, identify the question to take up next.
@@ -314,7 +316,7 @@ Do not invoke this line only because one agent is acting in the world. Invoke it
 
 Bring the quantum-like line into view when context effects, order effects, response-replicability tension, or incompatible-question structure change the comparative state enough that one simple commutative probability reading no longer fits.
 
-Compare the rankings in each relevant order or frame. Recover the premises available at each judgement. Distinguish new information from the effect of asking an earlier question. What order, if any, does the decision require?
+Compare the rankings in each relevant order or frame. Recover the premises available at each judgement. Recover what the first question revealed. If possible, compare the next judgement with one made on the same facts without that prompt. Use the reasons given at each step, the information shown and the options still available then to investigate whether attention, priorities or available actions changed. Keep rival accounts open when those traces do not distinguish them. The later answer alone can leave the initial preference open. What order, if any, does the decision require?
 
 This minimal choice doctrine keeps the branch at that measurement-sensitive recognition point. It does not yet claim one full quantum-like state-space package inside `C.11`; it claims only that the live comparison may need one explicit measurement-class or order-sensitive repair rather than one plain commutative reading.
 
@@ -327,7 +329,7 @@ These approaches can model the same choice under different assumptions. A causal
 
 Use `C.11` while the question remains: from this current `OptionSet`, what should the `DecisionSubject` choose, and is another probe worth its cost before commitment?
 
-Return the `ChoiceResult` with the evidence, information and action conditions on which it depends. Under C.43, a change of goal, means or observation can reopen just the affected part of a course of action. The whole control problem need never become one fixed option set.
+Return the `ChoiceResult` with the supporting evidence. Identify what the chooser would need to know by each choice and which actions would still have to be available then. Under C.43, a change of goal, means or observation can reopen just the affected part of a course of action. The whole control problem need never become one fixed option set.
 
 Reroute immediately when the question changes:
 

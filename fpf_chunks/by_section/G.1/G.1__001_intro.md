@@ -6,12 +6,12 @@ section_id: "G.1:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.1/G.1__001_intro.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.1 — Author a Reusable CG-Frame Generator and Selector Kit"
   - "G.1:intro — Intro"
-line_start: 154633
-line_end: 154651
+line_start: 155119
+line_end: 155137
 dependencies:
   - "A.10"
   - "A.15.2"
@@ -61,7 +61,7 @@ keywords:
 **Stage.** *design‑time* authoring of a generator‑kit with a *run‑time* execution façade (policy‑governed; edition‑aware)
 **Primary output.** Publish the six cards `M1…M6` as a reusable CG‑Frame kit. The versioned **kit manifest**, identified by `CGKitId`, binds all six by their card ids.
 **Primary hooks.** see **§12 Relations** (notably `G.Core`, `G.0`, `G.2`, `G.5`, `G.10`, `G.11`)
-**Working model.** Explain how the kit answers the user’s selection question. Show a particular run where it makes the connection between the rules and the returned candidates easier to see. Use a formal check when the decision, risk or terms of the order require it (E.8).
+**Working model.** Try the work once from a request a user could receive. Trace where each candidate comes from, what would let the user include or exclude it and what they could return. Explain how the same kit answers the selection question across the jobs it promises to cover (§4.2). Show a run where it helps readers see the connection between the rules and the result. Identify a proposed example as such when there has been no run. Use a formal check when the decision, risk or terms of the order require it (E.8).
 
 
 **Start here when.** You are authoring a reusable generator, selector, or set-result scaffold rather than a one-off plan, one-off comparison, or tool-specific method recipe. For a single declaration of agreed members, use G.5:4.4b directly.

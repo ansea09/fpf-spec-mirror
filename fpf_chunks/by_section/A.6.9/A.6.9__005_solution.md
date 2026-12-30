@@ -6,12 +6,12 @@ section_id: "A.6.9:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.9/A.6.9__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.9 — Cross-Context Sameness Disambiguation - Restoring the claim behind \"same\", \"equivalent\", and \"align\" (RPR-XCTX)"
   - "A.6.9:4 — Solution"
-line_start: 29031
-line_end: 29185
+line_start: 29168
+line_end: 29322
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -57,7 +57,7 @@ keywords:
 
 ### A.6.9:4 - Solution
 
-Recover **what must be the same and for which action**. Take the applicable branch for each claim the sentence makes:
+Recover **what must be the same and for which action**. Look for the first step where one thing would be used in place of the other, or where a claim about both would be made. Which difference could matter to the answer, the grounds or the work still possible there? Take the applicable branch for each claim the sentence makes:
 
 1. **Ordinary designation inside one semantic bounded context.** If both expressions resolve to the same `<ReferenceScheme, LocalSenseClaim>` projection, use ordinary designation. This settles the sense question without an F.9 Bridge. Use F.18 only when a durable name is needed. If the extent of a claim is also at issue, compare the two sets of slices under A.2.6 §7.6. A refit leaves the set unchanged. A revision can add slices, remove them or do both.
 2. **Lane or reference-plane repair.** If the sentence confuses Object, Description, Carrier, or `CHR:ReferencePlane`, restore the kinds under A.7 or the governing plane rule.
@@ -126,7 +126,7 @@ Only the two endpoint cells fill the direct relation's participant slots. Use co
 
 #### A.6.9:4.3 - Judgement and change
 
-State the F.9 kind warranted by the correspondence or difference at issue: `Equivalence`, `Narrower-than`, `Broader-than`, `Partial-overlap`, `Disjoint`, or one declared cross-family relation kind. The kind settles relation semantics only.
+For membership comparisons on a common range, work from the two definitions. Can a case meet both, only the first, only the second? Try satisfying one definition while breaking a condition of the other. To rule a combination out, show why it is impossible throughout that range. Use the actual profile condition for any further claim about meaning. State the F.9 kind warranted by the correspondence or difference at issue: `Equivalence`, `Narrower-than`, `Broader-than`, `Partial-overlap`, `Disjoint`, or one declared cross-family relation kind. The kind settles relation semantics only.
 
 If a Bridge obtains and a use is proposed, judge that use separately:
 
@@ -135,7 +135,7 @@ If a Bridge obtains and a use is proposed, judge that use separately:
 * `Equivalence` is symmetric, but `A -> B` and `B -> A` are different use claims.
 * For inclusion, try two cases the broader rule treats alike. One may meet a narrower condition that the other fails. Membership in the narrower class entails membership in the broader. Established exclusion from the broader excludes from the narrower. Missing evidence establishes neither. Use the direction that preserves the inference the action needs, then check the rule, tolerance and reliance for that use.
 * For a broader-to-narrower use, establish the target conditions required by that use. This may require fresh classification, a bounded use restricted to qualifying cases, or refined cells with a separately tested Bridge. Merely changing a profile cannot make an unsupported use safe.
-* Type-structure reuse requires a separate claim naming the structural rule and loss tolerance. Matched invariants can support that claim; no `CL` number grants it.
+* Type-structure reuse requires a separate claim naming the structural rule and loss tolerance. For each relation you use, check whether its counterpart must hold in the other account. For an operation, compare acting before and after translating the inputs. For a subtype link, identify what corresponds to each kind and compare the conditions for membership on both sides. Would each instance the receiving subtype admits also meet the receiving supertype's conditions? Check any additional laws that the proposed inference needs. A `CL` number cannot settle this.
 
 `CL` may remain optional evidence shorthand: `0` contradicted, `1` weakly comparable, `2` bounded support with counterexamples, `3` matched stated invariants with no current material counterexample. It is neither profile identity nor a suitability threshold.
 
@@ -162,7 +162,7 @@ When normative or decision-carrying wording leaves its meaning unresolved, expos
 | cross-family semantic interpretation | “Use A to explain B by rule R.” | Test the cross-family Bridge and the separate explanation-use claim. State a non-use restriction only when its independently grounded contrast changes this use. |
 | naming convenience | “Use the label ‘actor’ in this comparison; keep account and customer eligibility distinct.” | Obtaining Bridge plus a C.2.1 claim naming direction, label rule, and zero tolerance for eligibility transfer. |
 | directional substitution | “For calculation X, read A as B by rule R within tolerance T.” | Obtaining Bridge, affirmative claim for `<X,A->B,R,T>`, and current A.10 `pass` or, for a named assurance claim, B.3 `supported-for-use` for X. A proposed reverse use requires its own claim. |
-| type-structure reuse | “Reuse this subtype row only while invariants I remain true and loss stays within T.” | Obtaining Bridge plus a separately warranted structural-use claim. |
+| type-structure reuse | “Use this row to infer membership of the broader kind only where the receiving rules warrant inclusion and any loss stays within T (§4.3).” | Obtaining Bridge plus a separately warranted structural-use claim. |
 | contrast | “These senses differ in this stated way.” | An obtaining Disjoint or Partial-overlap Bridge can support the contrast. Judge any proposed substitution separately under its rule and tolerance; contrast alone supplies no blanket prohibition. |
 | unresolved proposal | “The mapping is available, but the semantic relation is not established.” | Candidate card or plain stop naming the missing endpoint, predicate fact, or dependency. |
 
@@ -176,7 +176,7 @@ Keep clear same, align or map wording, including in technical prose. Add a non-i
 | “Align A and B” | Shared label, comparison, substitution, or structure use? | name the proposed action; test F.9 only if a semantic-correspondence claim remains | mapping score alone establishes neither relation nor use |
 | “Map A to B” | Semantic reading or operational transformation? | operational only: use its defining operation rule, with Work only when performance is claimed; semantic as well: keep code or ETL as potential evidence and test F.9 | code direction is not use suitability |
 | “Same ID/key/one-to-one” | What is equal or one-to-one: identifiers, index targets, a mapping, or local senses? | apply that relation's rule; use A.6.6 when its relation or participants are hidden, and F.9 only for a remaining cross-local semantic claim | collision-free ids do not establish sense identity |
-| “B is a view/projection of A” | View membership, representation, or sense reuse? | E.17.0 for View membership; the applicable representation pattern for construction; C.29 for an unresolved mathematical-lens choice, correspondence, or transfer question | dropped constraints block stronger use claims |
+| “B is a view/projection of A” | View membership, representation, or sense reuse? | E.17.0 for View membership; the applicable representation pattern for construction; C.29 for an unresolved mathematical-lens choice, correspondence, or transfer question | try satisfying the retained conditions while breaking an omitted one. If possible, check whether the loss affects the intended inference or exceeds tolerance. Then limit the affected use or restore what it needs |
 | “Equivalent” | Which local senses and relation predicate; if a use is proposed, what action, direction, rule, and tolerance? | test the claimed relation directly; assess another F.9 kind when the receiving question needs it | symmetry alone grants no use |
 
 #### A.6.9:4.6 - Mapping witnesses are not Bridges
@@ -204,7 +204,7 @@ Assess a mapping witness's content and grounds against the F.9 predicate. Recove
 
 Use this branch only when the receiving question depends on the organization of actual subject crossings among several bounded model-use structures. First recover every participating `BoundedModelUseStructure` independently under A.1.1/A.22: one model episteme, its admitted model-use holons, the obtaining applicability, actual-use, and fixed-content model-expression-coherence occurrences, the applied constraint claims, and one named bounded-model-use frame. A shared system, model, episteme, scope, or other participant does not merge two selected structures and proves neither overlap nor parthood.
 
-Next enumerate every obtaining subject-crossing occurrence selected for the proposed organization. For each one, name its participants, relation kind and predicate, direction when asymmetric, applicability, obtaining result, occurrence identity, and recurrence rule, and test them against the pattern that defines those relation rules. An F.9 Bridge relates local senses only. Context labels, edge labels, Cards, registry rows, references, Views, diagrams, and common participants may help locate the proposed crossing's objects or evidence; only an occurrence satisfying its direct governor establishes that crossing. If no current pattern defines a required crossing, stop through A.6.RCD at the missing-governor question; do not replace it with a vague edge family.
+To find candidate crossings, follow an input, decision or update needed in one use back to what would supply or constrain it in another. Check the reverse dependencies too. Next enumerate every obtaining subject-crossing occurrence selected for the proposed organization. For each one, name its participants, relation kind and predicate, direction when asymmetric, applicability, obtaining result, occurrence identity, and recurrence rule, and test them against the pattern that defines those relation rules. An F.9 Bridge relates local senses only. Context labels, edge labels, Cards, registry rows, references, Views, diagrams, and common participants may help locate the proposed crossing's objects or evidence; only an occurrence satisfying its direct governor establishes that crossing. If no current pattern defines a required crossing, stop through A.6.RCD at the missing-governor question; do not replace it with a vague edge family.
 
 Only then apply A.22's conditional cross-structure rule for one named receiving or crossing-analysis use. Declare the substrate as the independently selected `BoundedModelUseStructure` values; the selected relation organization as the obtaining crossing occurrences; the applied constraints and invariants; and the use frame as the question, admissible conclusion or action and necessary use boundary. Those are the four A.22 discriminators. Include an explanatory forbidden reading only under the F.19:4 guard test. The A.22-local label `CrossContextRelationStructure` serves only as a retrieval aid under that rule; A.6.9 gives it no public-vocabulary use. The resulting `U.Structure` is the dependent organization identified by those four discriminators. Container or holon identity, context grouping, and the crossing occurrences remain governed separately. Any `U.View`, Context Map, diagram, Card, or publication that depicts, packages, or carries the organization retains its own identity and relation to it.
 

@@ -6,12 +6,12 @@ section_id: "C.39.RO:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RO/C.39.RO__012_sota-echoing.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.RO — Turn a Construction into a Reusable Operation"
   - "C.39.RO:11 — SoTA-Echoing"
-line_start: 100708
-line_end: 100719
+line_start: 101064
+line_end: 101075
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -28,7 +28,7 @@ keywords:
 
 [Mayer, Kunčak and Chugh, *Bidirectional Evaluation with Direct Manipulation*, §§1–2 and §3.1.5](https://lara.epfl.ch/~kuncak/papers/MayerETAL18BidirectionalEvaluation.pdf#page=2) find candidate program repairs from output edits. Recalculation saves storing a trace at the cost of time. Their Theorem 3.6 concerns conservative updates. The optimistic merge can return a proposal even when two revisions conflict. We adapt the backward search in §4.3 and require a forward check of the proposed change on every affected use. If the original conditions cannot be reproduced, keep the evidence needed to revisit that performance.
 
-For a reusable correction we derive the choice and its limit from the same conditions (§4.4). Copying a setting is sufficient while that setting still meets the requirement. Finding the extremes does extra work that can settle optimality or show that no constant setting will do (§5.1).
+For a reusable correction we derive the choice and its limit from the same conditions (§4.4). If all you need in §5.1 is a timing correction within tolerance, you can reuse the old setting when it is still available and keeps the error within tolerance at every marker. Finding the extremes does extra work that can settle optimality or show that no constant setting will do (§5.1).
 
 For a limit on the number of changes, §§4.5.1 and 5.1 adapt the one-dimensional interval algorithm described by [Agarwal et al., *Fast Approximation Algorithms for Piercing Boxes by Points*, before Lemma 3.5](https://arxiv.org/pdf/2311.02050#page=17). After joining positions that must stay together, each incompatible stretch of blocks requires a switch in the interval of gaps it spans. Choose the last allowed gap of the first interval to end. With unrestricted shifts the two extreme offsets detect a conflict without listing all pairs. The proof uses the order of gaps and equal cost per change. In §4.5.1 we extend the argument to opportunities shared by several runs. The earlier choice must remain available and the information used to choose it must still be known. Free grouping in §5.2 has no such order.
 

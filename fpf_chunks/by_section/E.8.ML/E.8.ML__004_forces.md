@@ -6,12 +6,12 @@ section_id: "E.8.ML:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.8.ML/E.8.ML__004_forces.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.8.ML — Construct a Pattern Language for Connected Methods"
   - "E.8.ML:3 — Forces"
-line_start: 121495
-line_end: 121504
+line_start: 121915
+line_end: 121924
 dependencies:
   - "A.3.2.DE"
   - "B.1.5"

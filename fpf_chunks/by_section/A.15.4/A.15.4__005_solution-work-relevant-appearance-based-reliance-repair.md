@@ -6,12 +6,12 @@ section_id: "A.15.4:3"
 section_title: "Solution - Work-Relevant Appearance-Based Reliance Repair"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.4/A.15.4__005_solution-work-relevant-appearance-based-reliance-repair.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.15.4 — Work-Relevant Appearance-Based Reliance Repair"
   - "A.15.4:3 — Solution - Work-Relevant Appearance-Based Reliance Repair"
-line_start: 35484
-line_end: 35615
+line_start: 35607
+line_end: 35738
 dependencies:
   - "A.10"
   - "A.13"
@@ -65,7 +65,7 @@ Treat an irreversible use or one with external impact as high-impact. For severa
 
 The reliance appearance may be a tile, credential view, approval-looking memo, generated explanation, copied review, provenance mark, API wording, functional-description publication, or composed source-relation chain. The A.15.4 check asks whether every direct object required by the attempted use resolves and meets the posture and currentness predicates defined for that object, not merely whether a project-side reference is named or the reliance appearance is impressive, fluent, easy to inspect, or visually salient.
 
-**Choose the worksheet detail by use.** The questions below help recover the distinctions required by the attempted use and each prerequisite's own rule. Such a rule may require assignment identity, assignment state, credential status, assurance, currentness, revocation, or cross-context detail. Keep that detail available in whichever expression serves the use. The fields can help an ordinary note or a separately identified C.2.1 account.
+**Choose the worksheet detail by use.** The questions below help recover the distinctions required by the attempted use and each prerequisite's own rule. Such a rule may require assignment identity, assignment state, credential status, assurance, currentness, revocation, or cross-context detail. Keep that detail available in whichever expression serves the use. Read the rows you need from both ends. For a status dispute, find which entry the display actually reads. Use the rule for the proposed action to locate the entry that governs it. A check for revocation can leave suspension open (§3.1). The fields can help an ordinary note or a separately identified C.2.1 account.
 
 | Field | Working question |
 | --- | --- |
@@ -136,7 +136,7 @@ Keep the reason for an unresolved repair claim precise under A.6.RCD: use `missi
 
 **Where can we prevent the same loss next time?** Follow the decision and its grounds through each selection, copy and presentation to the agent that must act. Try two source states calling for different actions, explanations or remedies. With everything else the recipient can learn in time, where can they first lose the distinction? Restore access there or arrange a timely answer from someone who can still tell. Would a repeat query reach the changed source? Establish separately who may disclose the grounds, correct the source and change the decision.
 
-**Can the affected party obtain a correction in time?** When apparent authority could affect an assignment, status, access, responsibility, release, compliance claim or safety, establish the route for challenging the claim before relying on it. What is disputed? Which use could cause harm? Who can request a review, where, and on what grounds? What evidence or argument can the reviewer consider? What change of fact, authority or interpretation would warrant a different decision or reopen a settled one?
+**Can the affected party obtain a correction in time?** When apparent authority could affect an assignment, status, access, responsibility, release, compliance claim or safety, establish the route for challenging the claim before relying on it. Follow the disputed claim to the action that could cause harm. Use the review procedure to identify who can challenge it and where. Check which reasons for the decision are available. If necessary, ask which facts, interpretation or authority it rested on. Compare the answers you have with the grounds on which the reviewer can change or reopen it. Check whether a challenge can proceed without the missing reasons. Use those grounds to select evidence or an argument the reviewer can consider.
 
 For each consequence still preventable, work back from the last opportunity to prevent it. Allow time for the remedy, notification, reconsideration and submission of evidence. Under the access conditions of each source, who can keep the grounds available until they can be considered? If access ends earlier, arrange an earlier review or secure a permitted account that the reviewer can use. If neither works, identify what will be lost. If timely review is in doubt, who can suspend the disputed step or provide interim relief? Check how the answer will reach the affected party and anyone still relying on the earlier decision [even after access changes](https://fpf.tools/A.15.4:3.1).
 

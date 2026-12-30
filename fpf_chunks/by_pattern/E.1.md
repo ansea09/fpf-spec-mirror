@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.1.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.1 — Vision & Mission"
-line_start: 114941
-line_end: 115053
+line_start: 115325
+line_end: 115437
 dependencies:
   - "E.2"
 keywords:
@@ -71,14 +71,14 @@ FPF expresses these shared grounds and reusable contributions through:
 5. three **core invariants** that every artefact must honour
 
    * **Evolvability** — change is expected and governed;
-   * **Cross‑Scale Coherence** — preserve shared distinctions across scales and qualify each part–whole algebra for its subject and the structure it preserves;
+   * **Cross‑Scale Coherence** — keep the shared distinctions when reasoning about a part and its whole. For each rule of composition, identify the kinds of part and whole, what the parts contribute and how they interact. Derive the property of the whole. Show what someone who knows that result can still tell about the parts and how they interact, and which differences the rule hides;
    * **Didactic Transparency** — each element exposes its reasoning path.
 
 Start with one affected use of a proposed rule or artifact. For a claim across uses, apply E.2 §4 to the other uses and the grounds they share.
 
-1. Identify whose work the proposal would change, the finding, decision or action at issue, and the failure it addresses. If the intended benefit is a capability, say who could then do what, with which support.
+1. Identify whose work the proposal would change, the finding, decision or action at issue, and the difficulty it addresses or the opportunity it opens. What would the practitioner do with the proposal that was previously difficult, unreliable or out of reach? If the intended benefit is a capability, say who could then do what, with which support.
 2. For a normative rule, name at least one core invariant and explain the rule's contribution in that use. A copied invariant label is insufficient; if the contribution is unresolved, retain the proposal and return the missing argument or case before treating it as charter-conformant.
-3. State the artifact's intended measurable benefit, its comparison basis and how it could be checked, or the reason a benefit statement is inapplicable. Distinguish an aim or supported prediction from an observed result. Withdraw an unsupported outcome claim or obtain the evidence needed by that claim; do not substitute conformance for benefit.
+3. State the artifact's intended measurable benefit, its comparison basis and how it could be checked, or the reason a benefit statement is inapplicable. To find a measure, try the work with the proposed rule and with a feasible alternative. Find where they first differ for the intended beneficiary. Follow that difference through to the intended benefit. Try counting, timing or otherwise observing what improves and what it costs. Could the reading improve while the intended result gets worse? Distinguish an aim or supported prediction from an observed result. Withdraw an unsupported outcome claim or obtain the evidence needed by that claim; do not substitute conformance for benefit.
 4. Apply only the additional feasibility and lexical conditions that the claim activates. State any remaining gap and the next useful action. A changed benefit basis or invariant argument reopens the affected claim, not unrelated conclusions.
 
 ### E.1:5 - Conformance Checklist
@@ -103,13 +103,13 @@ An in-principle feasibility claim does not assert that production occurred. Work
 
 #### E.1:5.2 - Decide a proposed reuse rule and its benefit
 
-An engineer proposes instruction R1: “Before reusing a result, compare its subject/edition, question/use, relied sources/dependencies and qualification/currentness with this decision. Reuse only if they still answer the concern; reopen the affected question otherwise.” The artifact is a short instruction with that comparison and a filled case.
+An engineer proposes instruction R1: “Trace the earlier conclusion to the subject or edition examined, the use it supported and the grounds it relied on. Follow those grounds back to their sources and other contributions. Compare the earlier subject and edition, question and use, sources and dependencies, and the evidence of validity and currentness with what this decision requires. Reuse the result for the parts of this decision those grounds still support. Reopen the question where they fail or may no longer hold.” The artifact is a short instruction with that comparison and a filled case.
 
 R1 supports **Didactic Transparency** by making the reason for reuse or reopening inspectable, and **Evolvability** by identifying which changed premise reopens the result. Its intended measurable benefit for the engineer is fewer invalid reuse decisions than the simpler rule “reuse the result with the same label.” The scope of the following evidence is only this stipulated desk comparison:
 
 | Same task: decide whether the result may be reused | Label-only rule | R1 |
 | --- | --- | --- |
-| The label and all four relevant conditions match. | Reuse. | Reuse after the comparison. |
+| The label matches. The earlier finding was adequately supported for this very use. Its subject, edition, question and sources are unchanged, and all the grounds it depends on still hold. | Reuse. | Reuse after the comparison. |
 | The label matches. The claim concerns night-shift access, but the only supporting observation now covers day-shift staff and the service they used closes before the night shift begins. | Reuse the claim about night-shift access. | Reopen night-shift access before relying on the claim. |
 
 There is one invalid reuse under the label-only rule and none under R1 in these two cases. This supports the stated failure-prevention argument; it is not an observation of reader behavior or proof that review is faster. The added comparison has a cost. If a receiver claims “R1 makes all reviews 20% faster” without observations, remove that outcome claim and retain the bounded aim, or select a task-matched inquiry before making it. If the proposed rule merely requires a new label and says “supports Evolvability,” return the missing continuity or change-handling contribution; the label alone does not satisfy CC-Vision.2.

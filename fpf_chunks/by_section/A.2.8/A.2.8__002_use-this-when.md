@@ -6,12 +6,12 @@ section_id: "A.2.8:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.8/A.2.8__002_use-this-when.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.8 — U.Commitment — Individual Duties to Act or Refrain"
   - "A.2.8:0 — Use This When"
-line_start: 9281
-line_end: 9292
+line_start: 9379
+line_end: 9390
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -43,7 +43,7 @@ keywords:
 
 Use this pattern to decide whether an actual system or party has a duty to perform or avoid a specified action within a stated scope and time. The modality distinguishes obligation, recommendation-as-duty, and prohibition.
 
-**Does this bearer have this duty now?** Identify the bearer, content and applicable prescriptions. Test the basis each requires (§4.2). One current `U.Commitment` can establish the duty. To rule it out, cover the other possible grounds too.
+**Does this bearer have this duty now?** Start with the action or outcome at issue. Look up the rules for the activity. Find what puts a person or system under that duty, such as an agreement, an appointment or an event specified by those rules. If the terms name an office, check who held it when the duty arose and what happened at any handover (§4.3). If a ticket names a team, find out whether routing the ticket put that team under a duty. Identify the bearer and content under each applicable prescription. Test the basis each requires (§4.2). One current `U.Commitment` can establish the duty. To rule it out, cover the other possible grounds too.
 
 **What goes wrong if missed.** A policy sentence, system-role kind, assignment, publication, ticket, interface description, or complete-looking record is treated as the duty itself. A named office is called responsible without a responsibility predicate. Evidence is made constitutive merely because the duty is auditable.
 

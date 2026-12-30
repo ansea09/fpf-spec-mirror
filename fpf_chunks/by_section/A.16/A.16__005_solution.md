@@ -6,12 +6,12 @@ section_id: "A.16:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16/A.16__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.16 — Language-State Moves: Choose the Next Publication and Use of a Cue or Claim"
   - "A.16:4 — Solution"
-line_start: 39001
-line_end: 39101
+line_start: 39040
+line_end: 39140
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -71,7 +71,7 @@ This is the canonical move table. Later examples apply it; they do not define an
 | `stabilize` | the noticed cue needs a steadier local shape before route or endpoint choice | `PreArticulationCuePack` or an equivalent early form may become admissible | cue nucleus, anchors, contrasts, witnesses, and preservation rationale |
 | `route` | a stabilized cue has several plausible downstream directions or one route must be selected | `RoutedCueSet` or another route-bearing publication makes plurality and any selection explicit | live routes, selected route if any, selection reason, and reopen condition |
 | `projection` | one aspect of an explicit route must be foregrounded without claiming endpoint admission | a typed route-bounded partial publication on an existing MVPK face | what is foregrounded, what is omitted or lost, and how reopen remains possible |
-| `formalize` | articulation or closure can increase under a named later rule | a more explicit symbolic, slot, or normal-form publication | the rule used, changed facets, and any new evidence-generating Work boundary |
+| `formalize` | articulation or closure can increase under a named later rule | a more explicit symbolic, slot, or normal-form publication | the rule used, which properties of the expression changed, what the reader can now interpret or check, what they must still decide and any new work needed to obtain evidence (§4.5). Show any change in what the account asserts separately (§4.3) |
 | `operationalize` | selected content is ready to face a method, Work, gate, or other operational question | the recipient uses the pattern governing the intended task to test whether the episteme or project record supplies the required input | the downstream contribution, its guard, and any world-facing Work boundary |
 | `reopen` | the inquiry or intended use remains appropriate, but closure was over-committed | the publication expresses the reopened alternatives and reduced closure claim | reopened rivals, retained witnesses, and which prior endpoint-use or current-use claim no longer holds |
 | `sketchBackoff` | an endpoint-bound or operational form over-commits the available grounds | an exploratory cue-bearing form becomes admissible again | retained anchors and witnesses, withdrawn closure, and the next safe question |
@@ -102,7 +102,7 @@ The same discipline applies to project records through their own identity patter
 
 #### A.16:4.4 - Minimum content for a move
 
-**What must the next reader be able to test?** Could two sets of observations support the same published account but yield different answers to the reader's question? If so, retain enough to recover the answer or narrow the use (C.29.1 §4.4). Check what the selection itself reveals. For instance, did an analyst pick out two conflicting reports or receive them already paired? To credit the choice, recover what the analyst received and selected before the pairing was pointed out (A.15.9 §4.1).
+**What must the next reader be able to test?** Work back from that test to a fact it uses. Try varying the fact, along with any other observations that would have to change with it, while keeping the published account fixed. Where the facts would change the answer, give the reader a way to recover the difference in time or narrow the use. Check which observations must concern the same subject and how the reader can establish that match (§5.1, C.29.1 §4.4). For a choice among several acceptable actions, look for one that works in all the cases still open to the reader. Check what the selection itself reveals. To credit someone with finding a comparison, establish which inputs and hints they received before the choice and what they selected themselves (A.15.9 §4.1).
 
 In the publication or a short note make the following recoverable to the extent needed for that use.
 
@@ -119,7 +119,7 @@ Add an `EpistemePublicationRelation` occurrence only when bounded availability m
 
 #### A.16:4.5 - Work crossing and actual relation changes
 
-A `formalize` or `operationalize` move can just re-express content. If it needs measurement, experiment, instrument installation or use, or other execution, identify the pending action or establish it and its result under the applicable pattern. For a distinct dated `U.Work`, establish the A.13 basis and independent A.15.1 admission before using F.6 for any required assignment-bound attribution.
+A `formalize` or `operationalize` move can just re-express content. Take the same question and admissible inputs in both forms. Look for an input on which one rule would admit an answer the other excludes. Try the reverse direction too. For a threshold, check equality at the boundary. Even if the answers agree throughout, trace each input back to what the user can identify or obtain. Could the user apply the right test to the wrong subject? Show how to follow the source back to the subject and check the required matches before applying the rule (§5.1). Compare the rules of expression (C.2.3 §4.3), which answers each model allows (B.5.MR §4.2), and what the operator has to work out (A.6.3.RT.OE.LR §4.4.1). If the move needs measurement, experiment, instrument installation or use, or other execution, identify the pending action or establish it and its result under the applicable pattern. For a distinct dated `U.Work`, establish the A.13 basis and independent A.15.1 admission before using F.6 for any required assignment-bound attribution.
 
 A recipient may already have authority to act. Establish any change of authority, responsibility, permission or commitment separately under A.2, A.2.1 and the governing pattern. Identify the participants in that relation's roles, including any required giving and receiving admitted systems and the `U.SystemRoleAssignment` occurrences through which they participate. Specify the object or action, scope, effective interval and any required act of assignment, institution, revocation or supersession.
 
@@ -145,7 +145,7 @@ Open route plurality is not a lineage fork. A multi-route state keeps several di
 
 **What must the history still let us establish?** For each permitted later question, identify which source occurrences could settle it. May a different occurrence answer each part, or must one occurrence support the whole conclusion? In the second case intersect the sets of suitable occurrences before choosing what to keep. Each set can be nonempty while their intersection is empty.
 
-If the question will be chosen later, preserve an answer for each allowed combination that the original evidence could settle. For a finite family where any subset of the tests may remain, compare occurrences by the tests each fails. Another occurrence failing only a subset can stand in whenever the first qualifies. [A.15.9 §4.3](https://fpf.tools/A.15.9:4.3) derives which representatives to retain and how independent losses change the requirement. When the question names the occurrence itself, a substitute may supply the same verdict but cannot establish that history.
+If the question will be chosen later, preserve an answer for each allowed combination that the original evidence could settle. For a finite family where any subset of the tests may remain, compare occurrences by the tests each fails. Another occurrence failing only a subset can stand in whenever the first qualifies. [A.15.9 §4.3](https://fpf.tools/A.15.9:4.3) derives which representatives to retain and how independent losses affect how many to keep. When the question names the occurrence itself, a substitute may supply the same verdict but cannot establish that history.
 
 Local publication content is sufficient when the move or short chain is reconstructible without extra lineage machinery. Use `A.16.0` only when at least one of these is load-bearing:
 

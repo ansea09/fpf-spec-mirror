@@ -6,12 +6,12 @@ section_id: "A.1.CSD:10"
 section_title: "Conditional Consumer Boundary"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.CSD/A.1.CSD__012_conditional-consumer-boundary.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.1.CSD — Discovering Systems That May Bear Consequences"
   - "A.1.CSD:10 — Conditional Consumer Boundary"
-line_start: 4760
-line_end: 4774
+line_start: 4852
+line_end: 4866
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -45,7 +45,7 @@ The core account ends before stronger neighboring claims. Continue only when the
 | --- | --- |
 | Does evidence support a retained claim, and may it be relied on now? | `A.10`, with `C.27` for temporal adequacy and `B.3` for assurance. |
 | Does a claimed effect, intervention, or counterfactual have adequate causal support? | `C.28`. |
-| Does a mathematical scale, aggregation, optimization, or representation lens preserve what the receiver needs? | `C.29`; use `C.30.ILC` only for a current cross-scope architecture residual. |
+| What must a scale, aggregation, optimisation or other representation tell us about the change for a System or the whole? Can we justify that inference, including when different changes give the same reported result (§4.1, steps 4 and 8)? | `C.29`; use `C.30.ILC` only for a current cross-scope architecture residual. |
 | Would a particular further inquiry warrant its full attainable burden? | `C.11.DUA`; `A.15.9` for a selected outside-practice contribution. |
 | How does a finite configuration change compare, and what is chosen? | `C.11.CRC`, then `C.11`. |
 | Does a later question concern value, benefit, harm, responsibility, admissible sacrifice, or a conflict between ethical claims? | Enter through `D.1`; use `D.2` for who may benefit or bear harm, `D.3` for an actual conflict description, `D.4` for mediation or decision use, and `D.5` for its bounded audits. Use `D.6` to decide what to pursue and whether to take part when constituents and wholes change one another’s prospects. |

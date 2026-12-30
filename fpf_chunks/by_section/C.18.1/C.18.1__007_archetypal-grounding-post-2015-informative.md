@@ -6,12 +6,12 @@ section_id: "C.18.1:9"
 section_title: "Archetypal Grounding (post-2015; informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.18.1/C.18.1__007_archetypal-grounding-post-2015-informative.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.18.1 — Scaling‑Law Lens Binding (SLL)"
   - "C.18.1:9 — Archetypal Grounding (post-2015; informative)"
-line_start: 69216
-line_end: 69227
+line_start: 69371
+line_end: 69382
 dependencies:
   - "C.16"
   - "C.17"
@@ -42,9 +42,9 @@ keywords:
 
 ### C.18.1:9 - Archetypal Grounding (post-2015; informative)
 
-The learning-system cases compare performance as a specified resource budget changes. The compute and data allocations in the first example show why two reported scaling curves need a common comparison basis.
+Which comparison do the allocations support (§4.4)?
 
-* **LLM scaling.** Historical Kaplan-style and **Chinchilla-optimal** regimes illustrate different compute/data allocations. **Mixture-of-Experts** and **retrieval-augmented** families require their own capacity and inference-budget account.
+* **LLM training.** Two runs under the same compute limit can allocate it differently between model size and the amount of data processed. Comparing the results can inform that allocation. For an empirical claim about increasing the compute limit, compare performance at a second limit and recover the allocation used there. If only some components run on each request, distinguish total capacity from computation per request. For a claim about use of the trained model, include inference and any retrieval costs on the same basis.
 * **RL/Planning.** A controller can spend more time anticipating the effect of its own actions and leave less time to act (C.43 §4.1.1). Measure the effect by the same decision deadline. Give the earlier observations and later actions that each computation budget permits under the same operating constraints.
 * **QD/OEE.** To compare the coverage of two retained candidate sets, assign their candidates to the same behavior descriptors, ranges and grid. Merging two cells can change the fraction occupied while all candidates stay the same. For a claim about every cell visited during each run, use the visit records or establish that the retained sets preserve those visits on the chosen grid.
 

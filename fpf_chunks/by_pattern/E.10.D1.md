@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.10.D1.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.10.D1 — Recovering What “Context” Means in Use"
-line_start: 126279
-line_end: 126456
+line_start: 126700
+line_end: 126877
 dependencies:
   - "A.1.1"
   - "A.2.6"
@@ -73,7 +73,7 @@ Treating these uses as one `Context` participant, `ContextId`, or two-part `Sens
 Start with the sentence and the practical use that makes it matter.
 
 1. Mark the phrase containing *context*. State which answer, explanation or action depends on its interpretation.
-2. Use the smallest branch in `E.10.D1:4.1` that settles the receiving question. If a phrase combines different conditions, recover the ones needed together. For example, restarting a pump may require both the authorized procedure for this site and the operating conditions that procedure permits.
+2. Use the smallest branch in `E.10.D1:4.1` that settles the receiving question. If a phrase combines different conditions, recover the ones needed together. Trace each to its source. What has to match across the sources for the conditions to apply together? If a rule applies only under certain operating conditions, establish which rule governs here and whether the conditions it specifies hold for this use.
 3. Apply the named subject pattern and recover its value, relation, claim, or situation. For source-local meaning, reuse an adequate current `F.0.1` result or apply `F.0.1` only when that meaning remains unclear. Do not create a generic Context participant as an intermediate step.
 4. Rewrite the sentence with the recovered content and state the next action or stop.
 5. If the same defect recurs across framework contributions, use the shared method in `E.10.ARCH`. Keep this pattern as the word-specific branch and keep the recovered content in its subject pattern or DPF.
@@ -121,11 +121,11 @@ The bracketed words are prompts, not a public schema. Delete them in the final p
 
 If the source-local meaning were still unclear, the author would apply `F.0.1` first. `F.1`, `F.9`, and `F.0.2` remain closed unless source selection, a cross-local relation, or comparison of several source ontologies becomes a live question.
 
-**Model-use decision.** A note says, “The controller change stays inside the press-control context.” Does `PressControlModel-5` still apply to `Press-3`? Compare the changed configuration and intended use with the model’s applicability conditions. A change beyond a required operating limit defeats applicability. When the changed setting is unknown and could straddle the limit, leave the decision open. State the supported `ModelApplicabilityRelation` where the conditions hold.
+**Model-use decision.** A note says, “The controller change stays inside the press-control context.” Does `PressControlModel-5` still apply to `Press-3`? For a proposed change, check the design. For a claim about the installed press, check the actual configuration and settings on the equipment or in records that cover the period at issue. Compare them and the proposed use with the model’s conditions across the required scope. Violation of any required limit defeats applicability for that scope. If one setting could fall on either side of its limit, leave the decision open unless other evidence settles it. State the supported `ModelApplicabilityRelation` where the conditions hold.
 
 If release review depends jointly on model applicability, actual assigned-Work use, fixed-content coherence, applied constraints, and one selection-use frame, the engineer selects their A.1.1 `BoundedModelUseStructure`. The word *context* does not decide between those branches.
 
-**Claim boundary.** A review says, “The comparison is valid in this context.” Name the compared bearers, comparison basis, applicability conditions, evidence basis, and intended use. When those conditions and the calculation settle the question, stop. If the receiving rule requires A.2.6 scope membership, identify the required scope and slice and apply its guard; retain any qualification window required by that use.
+**Claim boundary.** A review says, “The comparison is valid in this context.” Name the compared bearers, comparison basis, applicability conditions, evidence basis, and intended use. When those conditions and the calculation settle the question, stop. If the receiving rule requires A.2.6 scope membership, identify the required scope and slice and apply its guard; retain any qualification window required by that use. Suppose the model above applies to the proposed controller change in the design for Press-3. What warrants using it for the same comparison on the installed press? Trace the settings on which it depends to the actual configuration for the period in question. An unchanged design alone leaves that use open.
 
 **Ordinary non-use.** A source quotation says, “Context mapping is collaborative.” If the current claim is only that the source uses this phrase, keep the quotation and cite the source. Open A.1.1, F.9, or another branch only when the receiving text relies on a model-use structure, semantic relation, or other recovered content.
 

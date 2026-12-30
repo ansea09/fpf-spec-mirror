@@ -6,12 +6,12 @@ section_id: "C.43:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.43 — Control a Process: Coordinate Planning and Correction"
   - "C.43:1 — Problem frame"
-line_start: 109843
-line_end: 109860
+line_start: 110207
+line_end: 110226
 dependencies:
   - "A.12"
   - "C.11"
@@ -32,7 +32,9 @@ Use this when you have to **control a process while it keeps changing**. What ca
 
 A forecast can be accurate and leave no time to act. A local correction can use the capacity needed for the next commitment. Even when you can explain the response so far, the next change of reference may defeat the regulator.
 
-**First useful move.** Under the commands already in force, where could the process depart from the plan, exceed a limit or use up a reserve? Work back from each threat. How soon could we lose the means or the time to correct it (§§4.1.5, 4.5)? Could the next change of plan take effect in time? If not, what could the controller already in place do? Follow that action through to the next choice. Did the correction use up a reserve, change the estimate or make a planned move impossible? Use the answer before issuing the next command.
+**First useful move.** Start from what is still possible given the observations and earlier actions, or from the allowed starting conditions before the first observation. Follow what the process could do under commands already issued, including those still taking effect. For a short list, try each possibility. For a range, use the process dynamics to bound how far it could move over the period you need to cover. A bound can cross a limit even if the process never does. If the limit must hold in every allowed case, one allowed course of events that breaches it refutes the guarantee. If the probability of a breach must be at most a stated value, compare the probability with that cap. A justified upper bound within the cap suffices. A lower bound above it proves the risk too high. An upper bound above it leaves that question open on its own. To report an actual breach, establish what happened. If there is no controller yet, consider what could happen without intervention. Allow for disturbances. Compare these courses of events with the required behaviour, limits and reserves (§§4.1–4.2, 4.5).
+
+Work back from each threat to when a correction could still take effect (§§4.1.5, 4.5). Check whether you can revise the plan and put it into effect within that time. If you might be too late, try what the present controller can do. If there is none, look for an intervention you can still arrange or a way to prevent the threatened situation (§4.5). Follow any proposed action up to the next choice. Account for any reserve it spends, any change to the estimate and any planned move it puts out of reach before issuing the next command.
 
 If there is time for one decision, work out what to do with what you can know by then (§4.2). If several decisions have to run at different rates, work out what each can leave to the others (§4.1.5). Check what you can guarantee. If the decision permits risk, compare the consequences and their chances (§§4.4, 5.1).
 

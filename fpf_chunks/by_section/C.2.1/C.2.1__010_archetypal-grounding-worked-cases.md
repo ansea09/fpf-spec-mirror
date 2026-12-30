@@ -6,12 +6,12 @@ section_id: "C.2.1:9"
 section_title: "Archetypal Grounding — Worked Cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.1/C.2.1__010_archetypal-grounding-worked-cases.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2.1 — U.Episteme: Constitution, Empirical Grounding, and Edition Relations"
   - "C.2.1:9 — Archetypal Grounding — Worked Cases"
-line_start: 58811
-line_end: 58893
+line_start: 58873
+line_end: 58991
 dependencies:
   - "A.1"
   - "A.10"
@@ -49,7 +49,7 @@ For the same pump `P`, the classification episteme changes identity only with it
 
 #### C.2.1:9.2 - Medicine
 
-A diagnostic model concerns one patient-state entity or one admitted patient cohort under a scheme that defines observations, measurements, and diagnostic interpretations. Each `EpistemeEmpiricalGroundingRelation` identifies the exact covered diagnostic-claim subgraph, grounding holon, mapping to the required current observation, measurement, or test relations, and maximal continuous interval of complete coverage; it grounds no unlisted claim. If a threshold revision changes claim content or the effective reference scheme, that changed discriminator identifies another episteme; moving the unchanged model to another screen changes only the exact publication or representation object that actually changed.
+A diagnostic model concerns one patient-state entity or one admitted patient cohort under a scheme that defines observations, measurements, and diagnostic interpretations. Each `EpistemeEmpiricalGroundingRelation` identifies the exact covered diagnostic-claim subgraph, grounding holon, mapping to the required current observation, measurement, or test relations, and maximal continuous interval of complete coverage; it grounds no unlisted claim. A report gives the proportion of a cohort whose observations met a stated criterion. Does it tell you whether one particular member met it? Try exchanging that member’s result with a different result in the same cohort, respecting the recorded facts. If both assignments fit, seek the observation linked to that member or keep the individual conclusion open. If a threshold revision changes claim content or the effective reference scheme, that changed discriminator identifies another episteme; moving the unchanged model to another screen changes only the exact publication or representation object that actually changed.
 
 #### C.2.1:9.3 - Competence claims, teaching Work, and learner-facing views
 
@@ -64,6 +64,10 @@ For a claim about one learner, a team, or a learner using particular assistance,
 Simulation model `M` is one episteme. Review `R` concerns `M`, so the EntityOfConcern in `R` is the episteme `M`, not the physical system modeled by `M`. Claims in either episteme may cite separately governed evidence-use relations concerning the simulated or physical system. Publishing `R` does not revise `M`.
 
 A theory episteme is recognized through its claim-bearing constitution and inferential characteristics of the whole. A textbook publication can make one edition of that theory available, but the publication occurrence, form, and carrier are not constituents of the theory and do not establish its holonhood.
+
+**What can the summary tell us about the original timetable, and what would establish actual occupancy?** If a summary of a timetable gives only class times, try assigning two simultaneous classes to the same room, then to different rooms. If both original timetables fit the summary and the scheduling rules, the times alone cannot tell you whether the timetable double-books a room. Check the original assignments or seek a rule or other evidence that settles it.
+
+If the timetable uses room numbers, check which room the number designates, including the building if numbers repeat. Read the timetable’s booking for that room under its scheduling conventions. To predict when the room will actually be free, check what connects bookings to occupancy. For example, compare past bookings with arrivals, overruns and unbooked use in comparable periods. Check which conditions still hold. Even without a history, look for who can occupy the room without a booking. For certainty, establish what keeps the room free for the required period or limit the forecast.
 
 #### C.2.1:9.5 - Edition succession
 
@@ -85,7 +89,7 @@ In [Rodin's astronomical reconstruction](https://philsci-archive.pitt.edu/12116/
 
 Wiring-model episteme `E1` concerns exact harness `H` under reference scheme `S1`, which resolves connector designators, pin identities, and connection predicates. If only layout changes in a wiring-diagram representation, identify the exact representation transition and preserved connector, pin, and connection correspondence; `E1` remains the same. If instead only an exact publication form, carrier, or rendering changes, identify that E.17/E.24.PUB object and relation; `E1` again remains the same. If a connection claim is removed from `E1`'s ClaimGraph or the legend changes the effective reference scheme, the changed claim content or scheme identifies episteme `E2`.
 
-The wiring-diagram representation under its stated diagram scheme represents the connectivity of `H`; its mapping resolves connector marks and pin marks to the independently identified connectors and pins. A layout-only transition preserves connector identity, pin identity, and connection predicates. If the diagram omits a connection that remains in `E1`'s ClaimGraph, that representation loses one connection predicate. If a revised legend no longer resolves an earlier mark to its connector, that mark-to-connector reference is lost. The diagram remains admissible for maintenance diagnosis only while the connections on which that diagnosis depends are preserved and recoverable; stop that use or return to the source relation structure when they are not.
+The wiring-diagram representation under its stated diagram scheme represents the connectivity of `H`; its mapping resolves connector marks and pin marks to the independently identified connectors and pins. A layout-only transition preserves connector identity, pin identity, and connection predicates. If the diagram omits a connection that remains in `E1`'s ClaimGraph, that representation loses one connection predicate. If a revised legend no longer resolves an earlier mark to its connector, that mark-to-connector reference is lost. For diagnosis, trace the suspected fault to the pins and connections the maintainer needs to check. If only the symptom is known, use the operating description to find the response that was expected. Trace the signals it requires back to their sources. Can the maintainer identify the pins and connections to check from the diagram and legend? If not, stop using the diagram for that purpose or return to the corresponding claims in `E1`. To tell how `H` is actually wired, check the fitted harness against the applicable build record or obtain the relevant inspection or continuity test results. A break in the wire could be the fault.
 
 For a concrete typed receiving use, let local kind `K_H` admit already identified epistemes about H whose complete content consists of affirmative or negative physical-connectivity claims between identified pins under S1. The criterion excludes other subjects, proximity readings, and additional claim families; it classifies whole epistemes, not claim-content or scheme individuals. C.3.2 judges candidates against that criterion. Let E1 assert that pin P1 is connected to pin P2.
 
@@ -100,17 +104,49 @@ A readability score can improve while the diagram makes the connections needed f
 
 #### C.2.1:9.8 - Trained or probe-derived representation and tool-using inference
 
-A distributed activation pattern observed during inference is a system-side phenomenon. A trained probe or decoded rendering can represent it for a declared use through an identified correspondence. Use `A.6.3.RT` for a same-subject transition and `C.29` for mathematical lens choice, transfer or reliance. To identify the probe report as an episteme, recover what it claims about that phenomenon and the effective interpretation. A readable label alone leaves this open (`E.10.LRN`).
+A distributed activation pattern observed during inference is a system-side phenomenon. To interpret a trained probe or decoded rendering, trace the reported result back to the activations, the run and the step recorded. For a rendering of recorded values, check the mapping from the recorded values to what is shown. To test whether a predictive probe works on new cases, use independent answers and cases held out from fitting and selecting it. To investigate whether the model used the distinction, predict how replacing the activation pattern for one alternative with that for another would change a later answer. Where a controlled test is possible, compare the response with that prediction and check for effects on other information the answer needs (§14.1). Successful prediction alone leaves use by the model open. Use `A.6.3.RT` for a same-subject transition and `C.29` for mathematical lens choice, transfer or reliance. To identify the probe report as an episteme, recover what it claims about that phenomenon and the effective interpretation. A readable label alone leaves this open (`E.10.LRN`).
 
 For an inference or tool call as Work, see §4.0. If the trace occupies an `A.6.1` result position, identify that binding. If it makes claims about the call, identify the episteme through those claims, that Work and the effective reference scheme. Use §4.9 only for a question about first existence.
 
-**Who chose the check?** In §4.0.11, a trace can show that a solver returned a 7 m route given the entered widths. If an inspection of B–D was requested, what was the agent given? Which inspections did it have the means and authority to request? Whose choice determined the request (A.15 §4)? Trace who measured the clearance and which finding the dispatcher used. A test report can establish how a proposed solution scored. To rely on the solution, check the grounds for its claims. Grounding the clearance claim requires the observation mappings in §4.3.
+**Who chose the check?** In §9.10, a trace can show that a solver returned a 7 m route given the entered widths. If an inspection of B–D was requested, what was the agent given? Which inspections did it have the means and authority to request? Whose choice determined the request (A.15 §4)? Trace who measured the clearance and which finding the dispatcher used. A test report can establish how a proposed solution scored. To rely on the solution, check the grounds for its claims. Grounding the clearance claim requires the observation mappings in §4.3.
 
 If changing tools changes inference, locate the change in Method, Work or representation and its evidence. Update the grounding occurrence if its coverage predicate changes. Reidentify the episteme only if claim content, EntityOfConcern or effective reference scheme changes.
 
 #### C.2.1:9.9 - Develop a naming claim in writing
 
-A naming note starts with a concern that the proposed name hides a distinction. Following C.2.4:4.6, the author writes competing interpretations, identifies what the name would designate, and states the reason for preferring one reading. The note helps obtain the claim; a completed NameCard is useful only when the naming work needs its arrangement and comparison. Identify the resulting claim-bearing whole under :4.1.1 once its content, subject, and interpretation are recoverable.
+A naming note starts with a concern that the proposed name hides a distinction. Following C.2.4:4.6, the author puts the name back into the instructions. What would a practitioner try to do on seeing it? Look at how practitioners use the term, if it is in use. For a new name, try applying it to the intended subject and to a nearby alternative the wording could also suggest. Write out the competing readings, what each would name and the grounds for the intended reading. To find out how readers take it, observe a first attempt before suggesting either reading. The note helps obtain the claim; a completed NameCard is useful only when the naming work needs its arrangement and comparison. Identify the resulting claim-bearing whole under :4.1.1 once its content, subject, and interpretation are recoverable.
 
 Suppose the designation claim in that card stays the same, but `SelectionRationale` now asserts a different reason for the choice. The complete asserted content changed, so the card's episteme changed. Merely reordering fields or making the same reason easier to read can preserve it. A newly asserted reason needs its own support; preserving the designation does not transfer the earlier justification. If only an external evidence-use relation changes while every assertion in the card stays fixed, reconsider that relation and reliance without automatically changing the card's episteme.
+
+#### C.2.1:9.10 - Connected case and changes in its conditions
+
+A warehouse team maintains an account of passages used by a robot. For one passable route the dispatcher needs connected passages wide enough in the same arrangement. To promise the shortest, the dispatcher must also rule out shorter routes, for example by bounds on length. Check how the surveyor chose the junctions and what qualified for an edge. Can the robot get through the successive passages and make the turns? Match the exit position and heading from each move to the next move. Check clearances or use established bounds. Suppose these are all the passages and other operating conditions are settled. Admit a passage exactly when its clear width is at least 1.0 m.
+
+| Passage | Length | Clear width |
+|---|---:|---:|
+| A–B | 3 m | 1.2 m |
+| B–D | 4 m | 1.1 m |
+| A–C | 5 m | 1.3 m |
+| C–D | 5 m | 1.3 m |
+
+The subject is this warehouse arrangement. The route viewpoint calls for the length and clear width of each passage and the condition for admitting it. The table expresses the claims. The interpretation fixes endpoints, quantities and units. In the corresponding graph, remove inadmissible edges and add lengths along each route. With these widths, A–B–D is 7 m long and A–C–D is 10 m. A robot-readable record and a meeting diagram can express the same result for different uses. A publication supplies a particular expression on an identified carrier under stated access conditions.
+
+**Who used the survey?** The dispatch justification admits B–D because 1.1 m exceeds the 1.0 m limit. The maintenance register records receipt and links the same file. Correcting the width reopens the route decision. The receipt date can stand. If all you find is “route approved”, recover how the dispatcher decided before crediting that comparison.
+
+**What changed?** A check reveals that the survey recorded 0.8 m for B–D. The table copied it as 1.1 m. Verify the passage, measurement meaning and conditions. The warehouse system inspected is the grounding holon. The survey report supplies evidence. Correct the claim and table. B–D is excluded, leaving A–C–D. The viewpoint, layout and a separate calculation using lengths alone can stand. If B–D narrowed *after* the survey, preserve the earlier observation. Narrowing from 0.8 m still rules out B–D. Narrowing from a correctly reported 1.1 m may leave today's verdict open. Use a sufficient current bound or inspect again if needed.
+
+**Return to the original table.** Suppose instead the survey team withdraws the only evidence for B–D and the clearance could lie on either side of the limit. We can still offer A–C–D. To promise the shortest route we must resolve whether B–D is at least 1.0 m wide. An independent measurement of that clearance in this arrangement can settle it if its uncertainty leaves only one verdict. Now suppose the same “1.1 m” denotes the nominal opening on the plan. Under that interpretation we have a different claim. To infer clearance from that figure, bound construction tolerances and obstructions.
+
+**Which check would settle the choice?** Suppose the recipient must offer the shortest route and can inspect one passage before dispatch. For a feasible route alone, A–C–D already suffices. If the evidence for both widths on A–B–D is withdrawn and all combinations are possible, either inspection might rule out that route. A pass still leaves the other passage in doubt. A common survey explains how both widths could lose their support at once. It gives us no reason to infer one clearance from the other. With separate evidence that at least one fails, we can already choose the 10 m route without locating the obstruction.
+
+A current inspection may settle today's dispatch while leaving yesterday's clearance open.
+
+Other changes call for different checks.
+
+- **Dynamic source.** A dashboard can replace a width while the screen and service persist. Recover the state and claim the calculation used. A redraw preserves that input if the interpreted claim stays the same.
+- **Several materials in a release.** Identify the claims and expressions of both accounts. Delivering the maintenance report and route account together says nothing about how their conclusions relate.
+- **New audience and shortening.** “A–B–D is available” can lose the condition on clear width. Restore it or justify a new qualification and revise the advice.
+- **Machine use.** When reformatting, preserve how the parser relates fields, units and passages. Check the operation it serves.
+- **Normative account.** Compare a drawing requiring at least 1.0 m with an inspection finding 0.8 m. Establish where that minimum applies, what the inspector measured and whether the report accurately states what the drawing prescribes.
+- **Small correction.** For a spelling fix in “clear width”, check the heading still means the same and any parser accepts it. Revisit publication only if that use changes.
 

@@ -6,12 +6,12 @@ section_id: "G.10:4"
 section_title: "Solution — SoTA‑Pack(Core) as the shipping object and publication kit"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.10/G.10__005_solution-sota-pack-core-as-the-shipping-object-and-publication-kit.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.10 — SoTA Pack Shipping"
   - "G.10:4 — Solution — SoTA‑Pack(Core) as the shipping object and publication kit"
-line_start: 159288
-line_end: 159573
+line_start: 159774
+line_end: 160059
 dependencies:
   - "A.10"
   - "A.15.3"
@@ -206,7 +206,7 @@ The `selectorOutcomeKind`, `setResultFamily`, `handoffKind`, `sourceSetFamily`, 
 
 #### G.10:4.3 - Shipping procedure (normative)
 
-Work backwards from what the recipient has to do with the shipment. To replay a selection, the recipient needs the records that governed that selection. To decide a new case using the same method, the recipient needs the rule, its conditions and a way to obtain the inputs that can change in the new case. A past shortlist with the records needed to reconstruct its selection can meet the first commission while leaving the second open. Reuse one source for both when it supplies both. When the result depends on several contributions, trace how the recipient needs to combine them. Include the relations and grounds that allow that combination (§8). Deliver a separate source directly when that is all the recipient needs. For a pack, preserve the cited definitions as follows:
+Work backwards from what the recipient has to do with the shipment. To replay a selection, recover the candidates, the information and rules the selector used and the choices actually made, including any draw that broke a tie (G.5 §4.4a). Take the recipient’s route back through the references. Check that the versions they can obtain supply these inputs. A link to the latest edition can leave an earlier selection impossible to reconstruct. To decide a new case using the same method, the recipient needs the rule, its conditions and a way to obtain the inputs that can change in the new case. A past shortlist with the records needed to reconstruct its selection can meet the first commission while leaving the second open. Reuse one source for both when it supplies both. When the result depends on several contributions, trace how the recipient needs to combine them. Include the relations and grounds that allow that combination (§8). For an existence claim, show that at least one member satisfies all the required conditions together. A bound on the overlap can suffice. When the recipient also needs to identify or verify a particular member, supply the evidence linking all those findings to it. To establish absence, cover the whole claimed range or give a reason that rules out every possible witness. A retained subset may suffice for one direction alone (§7 and G.8 §6). Deliver a separate source directly when that is all the recipient needs. For a pack, preserve the cited definitions as follows:
 
 1. **S‑1 — Gather & pin.** Collect upstream artefact ids and verify the **required pins** implied by the linkage manifest (edition pins, policy pins, UTS/Path pins).
 2. **S‑2 — Compose `SoTA‑Pack(Core)` + MOO disclosure.** Assemble the pack object. For shipped outcomes intended for downstream use, attach a **`MOOManifest`** with the applicable method, mechanism and policy ids and editions supported by the record. For an agreed set, cite the basis on which its members were included. A decision can establish the membership even when its proposer is unknown. Identify any missing execution or policy evidence that the recipient needs for a requested replay. Keep semantics with the governing definitions.
@@ -214,7 +214,7 @@ Work backwards from what the recipient has to do with the shipment. To replay a 
 4. **S‑4 — Anchor and publish citations.** Preserve the A.10 source and finding needed for downstream use, including the direct references in a C.23 `AdmissibilityLedger`. Publish or record the `PathId/PathSliceId` when that relied-on finding is addressable under G.6. The same distinction applies when a changed finding reopens a dependent decision.
 5. **S‑5 — Expose CrossingBundle.** For each GateCrossing relevant to the shipped artefacts, expose the required `CrossingBundle` references (fail fast on missing or non‑conformant bundles when required).
 6. **S‑6 — Emit telemetry pins for refresh planning.** Whenever illumination increases or archive/OEE pin state changes, emit PathSlice‑keyed telemetry with policy‑id and the active `…Ref.edition` pins (and QD `EmitterPolicyRef`/`InsertionPolicyRef` when applicable).
-7. **S‑7 — Publish to UTS (twin labels).** Complete S‑8 first where applicable. Mint/refresh UTS Name Cards needed to cite the pack and shipped heads (Tech/Plain twins when required); a claimed cross-context semantic correspondence cites its F.9 relation, separate bounded-use claim and reliance. Retain the loss notes and any G.7 calibration used. Apply E.16-S6 to rows carrying an autonomy claim. A commission to prepare the pack can finish with the prepared edition. To issue it, establish who may release it, perform the applicable E.24.PUB publication and verify that its intended audience can obtain that edition. Receipt or use by a particular partner needs evidence for that further claim.
+7. **S‑7 — Publish to UTS (twin labels).** Complete S‑8 first where applicable. Mint/refresh UTS Name Cards needed to cite the pack and shipped heads (Tech/Plain twins when required); a claimed cross-context semantic correspondence cites its F.9 relation, separate bounded-use claim and reliance. Retain the loss notes and any G.7 calibration used. Apply E.16-S6 to rows carrying an autonomy claim. A commission to prepare the pack can finish with the prepared edition. To issue it, establish who may release it, make the edition available under E.24.PUB and check access with the intended audience’s permissions. Open the delivered form and follow the references required for that use. Check the content reached against the intended edition. Receipt or use by a particular partner needs evidence for that further claim.
 8. **S‑8 — Optional interop citation.** Include the required `G.13` annotations before issue. Pin the external index editions used and cite `InteropSurface@Context`.
 
 #### G.10:4.4 - Interfaces & hooks (selector‑ and audit‑facing)
@@ -327,7 +327,7 @@ For a derived tradition view, retain `derivedViewKind`, `basePaletteRef` and its
 
 ##### G.10:4.7.1 - Worked publication slice
 
-The planner in §7 needs the eligible alternatives. Cite the G.5 §0.5 declaration. If the pack also cites an archived trial of a third method, keep it separate from the shortlist.
+For a selection alongside other results, distinguish the members actually included from the rest of the shipment (§7).
 
 - If the visible surface is one tradition front under the declared `Q`, publish `sourceSetFamily=Front`, `derivedViewKind=TraditionFront`, and identify the palette it was derived from with `basePaletteRef=SoTAPaletteDescriptionId`. Publish `selectorOutcomeKind` only when a G.5 selector outcome is also shipped, and `setResultFamily` only for its `SetResultOutcome` branch.
 - If an unordered shortlist is emitted from that derived tradition front, publish `selectorOutcomeKind=SetResultOutcome`, `setResultFamily=Shortlist`, `sourceSetFamily=Front`, `derivedViewKind=TraditionFront`, `basePaletteRef=SoTAPaletteDescriptionId`, and the named `lensId` together.

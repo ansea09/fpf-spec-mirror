@@ -6,12 +6,12 @@ section_id: "A.6.M:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.M/A.6.M__007_bias-annotation.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.M — Module and Interface Claim Repair"
   - "A.6.M:6 — Bias-Annotation"
-line_start: 27610
-line_end: 27621
+line_start: 27745
+line_end: 27756
 dependencies:
   - "A.10"
   - "A.20"

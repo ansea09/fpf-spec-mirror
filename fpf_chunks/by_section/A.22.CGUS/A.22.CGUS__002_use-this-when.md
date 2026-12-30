@@ -6,12 +6,12 @@ section_id: "A.22.CGUS:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.22.CGUS/A.22.CGUS__002_use-this-when.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.22.CGUS — Which Continuations Are Available? — Constraint-Governed Unfolding Structure (CGUS)"
   - "A.22.CGUS:0 — Use This When"
-line_start: 46103
-line_end: 46116
+line_start: 46154
+line_end: 46167
 dependencies:
   - "A.10"
   - "A.15"
@@ -49,7 +49,7 @@ Use this pattern to work out which continuations the conditions of a case allow,
 
 > Must I establish that this particular continuation is available, that some continuation exists, or which continuations make up the full set? If I must choose a way to proceed, what will let me identify and use it in time?
 
-Use the required result, the choices open to the actors and the governing constraints to find potential continuations. A named way needs its own conditions. An existence claim can also follow from a rule covering the possible cases. A claim to give all the available ways, or to exclude them all, needs grounds covering the allowed range. Mark a candidate `unknown` when a missing fact or rule prevents deciding it. One established blocking condition can already exclude it. Stop when the answer supplies the requested use.
+To find a continuation, take one contribution the result needs. Look for an available source or combine several contributions to supply it. Trace what would have to hold through the remaining work. If someone must choose, check what they can tell and do in time (§4.1). For a proposed way, show how the performers can obtain the inputs and use the means it needs. An existence claim can also follow from a rule covering the possible cases. A claim to give all the available ways, or to exclude them all, needs grounds covering the allowed range. Mark a candidate `unknown` when a missing fact or rule prevents deciding it. One established blocking condition can already exclude it. Stop when the answer supplies the requested use.
 
 Open the formal branch when a named use needs the identity and qualification of the unfolding organization as a CGUS. A `ConstraintGovernedUnfoldingStructure` (CGUS) is one A.22 `U.Structure` whose locally named loci, constituents, obtaining relations, and constraints define at least two potential continuations across the cases allowed by those constraints. A separate result says which alternatives are enabled, disabled, unknown, or error for one case and time window.
 

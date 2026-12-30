@@ -6,12 +6,12 @@ section_id: "F.4:7"
 section_title: "Worked Cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.4/F.4__009_worked-cases.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.4 — SystemRoleKindDescription — Describing an Exact System-Role Kind"
   - "F.4:7 — Worked Cases"
-line_start: 146169
-line_end: 146210
+line_start: 146601
+line_end: 146642
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -53,7 +53,7 @@ keywords:
 
 `PlantA-PumpInspector-KindSignature-v4` and `Plant-A-Maintenance-Scheme` state the current definition and interpretation. Plant A provenance locates that definition; it does not identify the kind. The same kind continues through an aligned edition while the candidate range and two-part distinction continue; a material change to either calls for another kind.
 
-To apply this definition establish what the system actually did. Recover a missing predicate under A.6.RCD (`missing-governor`) or seek the missing decisive facts. While they are unavailable, leave a judgement under a defined applicable rule `unknown`. Use A.6.F if the source hides the claims behind *function*.
+To apply this definition, match the readings to the pump and inspection and trace their use in the judgement returned. A team might have taken fresh readings but sent a judgement copied from the previous inspection. Recover a missing predicate under A.6.RCD (`missing-governor`) or seek the missing decisive facts. If the rule applies, leave the answer `unknown` only while the missing facts could change it (§4.1). For a rule that requires the team to take readings, proof that it took none already rules the team out. Use A.6.F if the source hides the claims behind *function*.
 
 The description says the kind concerns pump-condition inspection and does not denote repair. It may cite pump-inspection capability conditions or an inspection Method when a receiving Work claim needs them. Its boundary says that an inspection report is an episteme used through evaluation, evidence, source, or publication relations, not a system-role holder.
 
@@ -65,7 +65,7 @@ The description makes `PumpInspectorSystemRole` recognizable. It does not say th
 
 `PatternReview-2026-Reviewer-KindSignature-v2` states the current condition. The PatternReview source locates that definition; it does not identify the kind. The same kind continues only while the candidate range and substantive-review distinction continue under aligned editions.
 
-This criterion requires evidence that the system made the comparison and returned the judgement. A prior appointment alone leaves both open. Compare A.2’s JournalReview case, where the criterion asks whether the candidate can supply the judgement. A candidate can satisfy that condition before doing this review. If a required predicate lacks a definition, return `missing-governor` under A.6.RCD. For missing facts apply §4 to the remaining evidence.
+This criterion requires evidence that the system made the comparison and returned the judgement. To check this, follow the reasons in the returned review back to the scales and the claims assessed. For attribution, use drafts, work records or witness accounts to check who made the comparisons and returned the judgement. If someone else sent it, establish whose judgement they were delivering and whether delivery counted as a return by that system. A prior appointment alone leaves both open. Compare A.2’s JournalReview case, where the criterion asks whether the candidate can supply the judgement. A candidate can satisfy that condition before doing this review. If a required predicate lacks a definition, return `missing-governor` under A.6.RCD. For missing facts apply §4 to the remaining evidence.
 
 Alice's classification under that kind, any review appointment she holds, any dated review Work she performs, and any report used as evidence remain four separate claims. This compact description names none of their occurrence identities.
 
@@ -81,7 +81,7 @@ The report is not a system-role holder and does not acquire an “evidence role.
 
 #### F.4:7.3 - Standard Used as a Specification or Source
 
-The sentence “Standard S has the architecture-standard role in this Work” misclassifies the standard if it treats that episteme as a system-role holder. State the use instead: the exact edition of Standard S is used as a specification, external rule, premise, or source for named claims. A standard may constrain or support a claim through that direct relation. If a separate claim classifies the system applying the standard, establish that it satisfies the stated system-role kind. If an assignment is claimed, identify the assignment separately.
+The sentence “Standard S has the architecture-standard role in this Work” misclassifies the standard if it treats that episteme as a system-role holder. Establish which edition and clause the work uses. The designer could derive a limit from that clause. A reviewer could use it to check an independently proposed limit. Neither use tells us whether an applicable agreement or other authority requires compliance. If a separate claim classifies the system applying the standard, establish that it satisfies the stated system-role kind. If an assignment is claimed, identify the assignment separately.
 
 #### F.4:7.4 - Access Role Is Not Automatically a System Role
 

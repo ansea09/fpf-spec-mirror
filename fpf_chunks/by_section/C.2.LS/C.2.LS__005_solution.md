@@ -6,12 +6,12 @@ section_id: "C.2.LS:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.LS/C.2.LS__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2.LS — Language-State Facet Profile: Publish Readings and Use Conditions Together"
   - "C.2.LS:4 — Solution"
-line_start: 60462
-line_end: 60503
+line_start: 60594
+line_end: 60635
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -77,9 +77,9 @@ When the receiving use relies on a threshold, make its condition and input readi
 Can a reviewer find the assessed edition, scope, facet selection, readings, any chart and relied-on source or use claims, here or in an applicable source? Can they recover the threshold and inputs for each use? Link informative notes and overlays to the explicit facets. Apply the governing test to each claimed move, Bridge, gate state or downstream result.
 
 #### C.2.LS:4.3 - Composite readings
-Begin with the judgement hidden in the description. Could someone recover the question and every proposed answer yet still have no grounds for choosing among them? Compare what the expression distinguishes with what the evidence excludes. For a diagnosis, derive what each explanation requires, then identify which requirements conflict with the observations. A clearer question may leave the same explanations open. New evidence can settle the choice without changing the original message. Assess the revised account separately. If the judgement depends on how the signal was encoded, examine that encoding at its source. The symbols a reader sees can be produced from different internal codes.
+Begin with the judgement hidden in the description. Could someone recover the question and every proposed answer yet still have no grounds for choosing among them? Compare what the expression distinguishes with what the evidence excludes. For a diagnosis, derive what you could observe under each explanation. Rule out an explanation when no prediction it permits fits the observations at the available precision. A clearer question may leave the same explanations open. New evidence can settle the choice without changing the original message. Assess the revised account separately. If the judgement depends on how the signal was encoded, examine that encoding at its source. The symbols a reader sees can be produced from different internal codes.
 
-**Can we use an earlier report under a changed rule?** Which inputs does the new rule use? Which of them can you recover from the old report and other sources? With the recipient’s other information fixed, could two inputs give the same report but call for different findings or decisions now ([C.2.2a §4.10](https://fpf.tools/C.2.2a:4.10))? If so, look for the distinction at its source. If the old rule also determined which cases were recorded, apply the comparison to the omitted cases too. Even a complete account of each selected case can leave it impossible to identify newly eligible ones. Use the [changes under consideration](https://fpf.tools/C.40:4.2.10) to derive what to capture before selection. Who can change what is captured there ([C.40 §4.2](https://fpf.tools/C.40:4.2))?
+**Can we use an earlier report under a changed rule?** Which inputs does the new rule use? Which of them can you recover from the old report and other sources? Hold the report and the recipient’s other information fixed. Vary the inputs they leave open within the applicable rules. Check whether the verdict or its required justification could change. If an action is due, try each permitted one and strike it out if a compatible case defeats it ([C.2.2a §4.10](https://fpf.tools/C.2.2a:4.10)). If the grounds or verdict can change, or no action remains, look for the missing distinction at its source. If the old rule also determined which cases were recorded, apply the comparison to the omitted cases too. Even a complete account of each selected case can leave it impossible to identify newly eligible ones. Use the [changes under consideration](https://fpf.tools/C.40:4.2.10) to derive what to capture before selection. Who can change what is captured there ([C.40 §4.2](https://fpf.tools/C.40:4.2))? See §13.1 for a change that divides the reported cases and another that admits previously omitted ones.
 
 #### C.2.LS:4.4 - Corridor map note
 For a map of the related language-state patterns, see `C.2.2a:15`.

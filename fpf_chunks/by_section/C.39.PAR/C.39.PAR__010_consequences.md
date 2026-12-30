@@ -6,12 +6,12 @@ section_id: "C.39.PAR:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.PAR/C.39.PAR__010_consequences.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.PAR — Change How You Devise Methods"
   - "C.39.PAR:9 — Consequences"
-line_start: 98007
-line_end: 98010
+line_start: 98299
+line_end: 98302
 dependencies:
   - "B.5.QD"
   - "C.39"
@@ -29,5 +29,5 @@ keywords:
 
 ### C.39.PAR:9 - Consequences
 
-You can invest in a different operation, change how you look for uses of a familiar one or keep the present method. Building in a condition saves repeated checking while its grounds hold. It can also hide uses that would require relaxing it. Return to what justified the condition when the purpose changes.
+You can invest in a different operation, change how you look for uses of a familiar one or keep the present method. If an operation guarantees an outcome, you may be able to dispense with checking it each time, while the guarantee holds and the job permits it. Linking two adjustments to make the parts fit can hide a later need to adjust just one part. When the purpose or the means change, check what has to fit and whether it still makes sense to link the adjustments.
 

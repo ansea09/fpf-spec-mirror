@@ -6,12 +6,12 @@ section_id: "E.10.D2:5"
 section_title: "Naming discipline"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.D2/E.10.D2__006_naming-discipline.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.10.D2 — EntityOfConcern, Description Episteme, and Specification-Use Discipline"
   - "E.10.D2:5 — Naming discipline"
-line_start: 126554
-line_end: 126569
+line_start: 126975
+line_end: 126990
 dependencies:
   - "A.7"
   - "C.2.1"
@@ -44,7 +44,7 @@ keywords:
 
 **Relation language.** Prefer the direct governing verb: a description carries claims about an entity; a publication occurrence makes an edition available; a carrier bears a particular expression; a representation corresponds under a scheme; evidence supports an assertion; an admitted system performs work. Do not turn those verbs into one generic description link.
 
-**Ambiguous role language.** When source wording says that a description, source, standard, requirement, evidence item, publication, dashboard, or view “has a role,” recover its exact evidence-use, source-use, standard-use, requirement-use, publication-use, assurance-use, or gate-use relation. For a claimed Work use, name the exact premise, governed reference, decision-use relation, or A.6.1 operation-argument binding and its actual participants.
+**Ambiguous role language.** When source wording says that a description, source, standard, clause, evidence item, publication, dashboard, or view “has a role,” identify its actual use, for example as evidence, a source, a standard, a publication, assurance or grounds for a gate decision. For a clause, establish what it states and how someone uses it. A proposed test can guide a trial. If a party is said to be bound, identify the agreement, rule or act that makes the clause apply to them (§4.1.3). For a claimed Work use, name the exact premise, governed reference, decision-use relation, or A.6.1 operation-argument binding and its actual participants.
 
 For a missing relation, try a supported combination under A.6.RCD §4.7. Return `missing-governor` for a predicate or distinction still without a rule. Do not assume a general description-to-Work relation.
 

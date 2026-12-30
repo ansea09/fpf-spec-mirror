@@ -6,12 +6,12 @@ section_id: "C.39.QR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.QR/C.39.QR__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.QR — Return Results to the Original Question"
   - "C.39.QR:5 — Archetypal Grounding"
-line_start: 99674
-line_end: 99750
+line_start: 100026
+line_end: 100102
 dependencies:
   - "C.11.DUA"
   - "C.39"
@@ -73,7 +73,7 @@ Apply [§4.2](https://fpf.tools/C.39.QR:4.2). An editor has two candidate argume
 
 Now change the list so it tells the learner only where to record the answer. Check whether that advice, its timing or the occasion could still reveal the omission. If none of them could, the shared reason for withholding the list and questioning the evidence falls away. Other reasons may remain. The editor has shown what a common premise can explain and what changing it reopens. To attribute that explanation to the author, the editor still needs evidence from the author’s work. For the choice of tests see [C.39.RQ §5.2](https://fpf.tools/C.39.RQ:5.2).
 
-**What must the next editor work out?** Give the editor the two versions of the list, the aims of the lesson and the records the assessor will receive. Before suggesting any comparison, see whether the editor revisits both the lesson and the assessment. Then keep the original lesson and change only the assessor’s access to the time of the prompt. A rule that calls for changing both practices whenever anything changes would now send the teacher back to work unnecessarily. If you asked the editor to compare the two versions, that leaves open whether they would have thought of making the comparison (§4.3).
+**What must the next editor work out?** If finding the pair is part of the job, observe the editor’s first attempt with the available material still unpaired. To test what the editor does with a given pair, supply both versions of the list, the aims of the lesson and the records the assessor will receive. Presenting this pair can itself suggest a comparison. Before giving a further hint, see whether the editor revisits both the lesson and the assessment. Then keep the original lesson and change only the assessor’s access to the time of the prompt. A rule that calls for changing both practices whenever anything changes would now send the teacher back to work unnecessarily. If you asked the editor to compare the two versions, that leaves open whether they would have thought of making the comparison (§4.3).
 
 **Who found the connection?** The editor reads the author’s dated instructions. The publisher had already specified when to show the checklist. The instructions follow that timing. They could have been written without seeing why it matters for assessment. Suppose the author’s earlier draft, written before that request, explains how the checklist could reveal the omission and derives both the teaching order and the limit on the assessor’s conclusion. The draft contains the reasoning before the publisher asked for that timing. To credit the author with finding it, which choices can we trace to the author before any suggestion? A record of applying someone else’s reasoning can establish application alone. To see whether the author could discover the issue again, leave the occasion for noticing it open on unfamiliar work ([§4.3](https://fpf.tools/C.39.QR:4.3)).
 
@@ -85,7 +85,7 @@ Apply [§4.1.1](https://fpf.tools/C.39.QR:4.1.1). A trainer says, “Everyone kn
 
 **“Test both services on both shifts.”** The complete log of tests performed shows just two entries, dispatch by day and returns at night. Both services appear. Both shifts appear. If each service runs on both shifts and every pairing is required, we still owe tests of dispatch at night and returns by day. If each service runs only on the shift where it was tested and the order covers only operating hours, the two entries cover all required pairings.
 
-A dispatcher who reliably routes each job can spare specialists the choice between methods. If the specialists will instead receive both kinds of job without warning, someone must still make that choice. Can they obtain a decision in time or will they need to learn to make it ([§4.4](https://fpf.tools/C.39.QR:4.4))?
+A dispatcher who reliably routes each job can spare specialists the choice between methods. Suppose the specialists now receive either kind of job without warning. Try a permitted procedure on both. Include any later choice and check what they could tell by then. One procedure that works for both without an initial choice between them shows that the specialists can do this work without advance routing. To rule out a common procedure, account for all permitted alternatives. If one kind of job cannot be done even when identified in advance, find what prevents it. Develop another way if that is your task. If the kinds can be handled separately but no common procedure works, find out who could distinguish them and who may decide in time. Could a decision reach the specialists before they have to commit? Could they obtain the information, authority and skill to choose for themselves ([§4.4](https://fpf.tools/C.39.QR:4.4))?
 
 **Does one exception defeat the claim?** One confirmed failure in the group refutes “Every participant succeeded.” If the criterion is success for at least 95%, one failure in nineteen rules it out and one in twenty still permits it. With twenty participants, the other nineteen must all succeed. This is a count of the group itself. Section 5.3 uses a sample to make a different judgement.
 

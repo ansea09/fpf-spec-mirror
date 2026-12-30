@@ -6,12 +6,12 @@ section_id: "F.11:11"
 section_title: "Worked examples"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.11/F.11__012_worked-examples.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.11 — Distinguish Method, MethodDescription, Work and Outputs"
   - "F.11:11 — Worked examples"
-line_start: 149073
-line_end: 149103
+line_start: 149501
+line_end: 149531
 dependencies:
   - "A.13"
   - "A.15"
@@ -59,7 +59,7 @@ Tuesday's effective plan selects CanaryGuide-v3. The guide requires restoring th
 #### F.11:11.2 - Industrial furnace control
 
 * **Method:** PID with feed-forward.
-* **MethodDescription:** controller tuning sheet and program description.
+* **MethodDescription:** the account of this control method in the program description. Check separately whether the tuning sheet describes this method, explains how to tune it or just records settings.
 * **Work:** the PLC cycles from 18:00 to 18:30, using the recorded gains, setpoint and measured temperature.
 * **Outputs:** PWM valve-duty commands from this loop. Its input setpoint can be an output of an identified higher loop. Attribute a tuning result to the work that selected the gains.
 * **Evidence:** temperature observations and their scale and unit basis.

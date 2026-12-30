@@ -6,12 +6,12 @@ section_id: "G.13:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.13/G.13__001_intro.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.13 — External Interop Hooks for SoTA Discipline Packs (conceptual)"
   - "G.13:intro — Intro"
-line_start: 160437
-line_end: 160449
+line_start: 160919
+line_end: 160931
 dependencies:
   - "A.18"
   - "A.19"
@@ -47,7 +47,7 @@ keywords:
 
 ## G.13 - External Interop Hooks for SoTA Discipline Packs (conceptual)
 
-**Use this when.** A SoTA author or downstream consumer needs to derive an FPF input from an external scholarly source. Name the source and the input the recipient needs. Do the records and source definitions support this input? Under what conditions would the mapping work again? A sufficient direct source citation needs no interop kit.
+**Use this when.** A SoTA author or downstream consumer needs to derive an FPF input from an external scholarly source. Start at the step where the recipient will use the result. Name the fact, quantity or other input they need. If you already have a source, identify its edition. If you need to find one, look for work where someone obtains this input or records what you could derive it from (G.2 §4.3). Compare what the source records with what the recipient needs to establish. Use §4.3.1 to find out where the same transformation would work again. A sufficient direct source citation needs no interop kit.
 
 Use §4.3 to establish what follows from the source definitions and records. For a reusable mapping, show how to recover the source edition, transformation, outputs and conditions. Publish the required cards and revisions under §4.3.2. Provider-specific ingestion, embedding and entity-resolution methods retain their own grounds; the extensions below identify their required wiring.
 

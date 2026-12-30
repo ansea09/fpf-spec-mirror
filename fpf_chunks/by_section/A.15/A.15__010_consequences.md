@@ -6,12 +6,12 @@ section_id: "A.15:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15/A.15__010_consequences.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.15 — System-Role–Method–Work Alignment"
   - "A.15:9 — Consequences"
-line_start: 33936
-line_end: 33947
+line_start: 34065
+line_end: 34074
 dependencies:
   - "A.10"
   - "A.13"
@@ -71,7 +71,5 @@ keywords:
 | Simple assignments stay simple while commission-, position-, or locus-sensitive assignments preserve their participants. | Each bounded vocabulary must admit the direct species and local system-role-kind domain it uses. |
 | MethodDescription, WorkPlan, Work, result, and evidence can change independently. A MethodDescription can be revised without rewriting past Work; to replace a holder, check classification, assignment and capability fit together with the authority, information and means needed for handover and performance (§4). | A decision-relevant case may need several short direct claims instead of one overloaded record. |
 | Responsibility, authority, permission, capability, assignment state, and result stay available without being inferred from assignment. | The receiving use must say which of those additional relations it needs. |
-| The chef analogy and ordinary first sentence make the distinction teachable. | Readers still need one concrete direct-species example so the analogy does not hide assignment identity. |
-
-For example, `AuditorSystemRole` can be the local kind used by an audit-assignment species. A particular assignment names its holder System, but this precise attribution still requires F.6 to relate `ApprovalWork-17` to that same assignment and confirm holder equality with the A.13-qualified performer after A.15.1 independently admits the Work. Any decision authority, responsibility, gate effect, Method, capability fit, result, and evidence are separate claims. The kind name and assignment prove none of them.
+| A short account can name the holder and the work without repeating the assignment rules. | For precise attribution, establish through F.6 that the performer acted under that assignment, even when only one is known (§§4.2, 5). Approval authority and any resulting gate decision still need their own grounds. |
 

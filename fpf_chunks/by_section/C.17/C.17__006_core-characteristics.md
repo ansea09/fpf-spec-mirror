@@ -6,12 +6,12 @@ section_id: "C.17:4"
 section_title: "Core characteristics"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.17/C.17__006_core-characteristics.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.17 — Characterising Generative Novelty and Value"
   - "C.17:4 — Core characteristics"
-line_start: 68201
-line_end: 68252
+line_start: 68356
+line_end: 68407
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -61,7 +61,7 @@ Novelty describes supported difference from a finite corpus. Suppose the declare
 
 Use a nonempty set of comparable members. Establish the maximum directly or bound every remaining similarity by an attained value. Otherwise report bounds or name the subset assessed. For an empty corpus a value requires a separate initialization rule. For normalization to `[0,1]` name the source Scale and transformation. On another Scale give its own coordinate construction and resulting Scale.
 
-When comparing representations or observations, identify the bearers and what was compared. How does the description, projection or measurement support a claim about those bearers? Use compatible representations or give the mapping and its loss. Direct comparison of like epistemes needs no such step.
+When comparing representations or observations, identify the bearers and what was compared. Trace a difference of interest from the designs, acts or results through the encoding to the comparison. Try changing only the expression of the same content, then changing the feature in question and encoding it again. If the first change affects the comparison or the second goes undetected, check the original work or other evidence for the claimed difference. State what the comparison actually supports. Use compatible representations or give the mapping and its loss. If you compare like epistemes directly, there may be no intervening projection to check. For novelty of a claim, put the terms of earlier claims into correspondence and compare what follows under which assumptions (§9.5). For novelty of expression, the wording itself may be the feature of interest.
 
 Identify the Characteristic and Scale editions, corpus and inclusion rule, source editions, window, Method, model or encoder edition, distance definition, invariances, calibration, uncertainty, ClaimScope, evidence and use. A change to a premise changes the comparison basis or result edition (§8). To reproduce it, who can obtain the inputs and run the Method?
 
@@ -73,7 +73,7 @@ These extra values serve to recover one maximum. A top-k measure such as a mean 
 
 Use-Value, historically also called `ValueGain`, reports the bearer's supported usefulness or contribution to one declared objective or acceptance criterion. An ordinary usefulness statement may use an ordinal Scale such as `Fail | Partial | Pass`; it does not need a counterfactual merely because the bearer is useful for the stated purpose.
 
-For a gain, compare the candidate with what could be done without it under the same requirements. When it would join a set, include what the set already supplies, what the candidate enables in combination and what it would displace (C.11.CRC). For a change over time, `metric_after − metric_before` describes a difference when the Scale admits subtraction and the measurements have comparable grounds, including windows. To attribute the change, establish what would have happened over that period without the candidate (C.28). A prediction needs its model, baseline, uncertainty and conditions for revision. Cite the measurements, Work or other evidence for the comparison you made.
+For a gain, compare what the recipient could achieve with and without the candidate for the same objective, starting from the same circumstances and respecting the same binding limits. When it would join a set, include what the set already supplies, what the candidate enables in combination and what it would displace (C.11.CRC). For a change over time, `metric_after − metric_before` describes a difference when the Scale admits subtraction and the measurements have comparable grounds, including windows. To attribute the change, establish what would have happened over that period without the candidate (C.28). A prediction needs its model, baseline, uncertainty and conditions for revision. Cite the measurements, Work or other evidence for the comparison you made.
 
 Use-Value may be one member of a declared Q-set, but it is not the whole Q-set by default. If it stays outside Q, name its use as a side condition or tie-breaker. Do not silently promote Novelty, Surprise, `DeltaDiversity_P`, or Illumination into dominance.
 
@@ -85,7 +85,7 @@ Novelty and Surprise answer different questions. A bearer may be unlike the sele
 
 #### C.17:4.4 - ConstraintFit: which must-criteria hold?
 
-ConstraintFit reports satisfaction of the declared must-constraints under their predicates and source epistemes. Use `E.5`, `D.1`-`D.5`, or a service-acceptance pattern only when it supplies the predicate or source for the current must-criterion. A ratio such as `passed applicable must-constraints / all applicable must-constraints` is allowed when the applicable set is nonempty and the count treats each condition equally. State separately which applicable conditions are unverified and which failed. A weighted result needs its own declared rule and weights. If no must-constraint applies, omit the ratio and state that fact when the receiving use needs it; other eligibility conditions remain to be satisfied.
+ConstraintFit reports satisfaction of the declared must-constraints under their predicates and source epistemes. Where eligibility depends on being able to perform several operations together or in sequence, trace what each needs, consumes or leaves available. Establish that the same permitted arrangement supports the complete use (§9.1). Use `E.5`, `D.1`-`D.5`, or a service-acceptance pattern only when it supplies the predicate or source for the current must-criterion. A ratio such as `passed applicable must-constraints / all applicable must-constraints` is allowed when the applicable set is nonempty and the count treats each condition equally. State separately which applicable conditions are unverified and which failed. A weighted result needs its own declared rule and weights. If no must-constraint applies, omit the ratio and state that fact when the receiving use needs it; other eligibility conditions remain to be satisfied.
 
 An unresolved must-criterion leaves any admission requiring its satisfaction unestablished. Keep any usable conditional comparison. A failing must-constraint makes the bearer ineligible for the affected use unless the receiving constraint or decision pattern recognizes an independently obtaining exception or waiver effect. A waiver speech act alone does not change eligibility. If no pattern defines the needed effect, return the missing relation rather than treating communication as authorization.
 

@@ -6,12 +6,12 @@ section_id: "C.26.3.OR:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.3.OR/C.26.3.OR__013_relations.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.26.3.OR — Choose Observations and Responses within a Shared Reserve"
   - "C.26.3.OR:12 — Relations"
-line_start: 75713
-line_end: 75718
+line_start: 75867
+line_end: 75872
 dependencies:
   - "C.26.3"
   - "C.27.RTA"

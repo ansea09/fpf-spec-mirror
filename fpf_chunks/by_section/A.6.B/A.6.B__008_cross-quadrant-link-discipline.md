@@ -6,12 +6,12 @@ section_id: "A.6.B:6"
 section_title: "Cross‑quadrant link discipline"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.B/A.6.B__008_cross-quadrant-link-discipline.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.B — Boundary Norm Square (Laws / Admissibility / Deontics / Work‑Effects)"
   - "A.6.B:6 — Cross‑quadrant link discipline"
-line_start: 17066
-line_end: 17155
+line_start: 17186
+line_end: 17275
 dependencies:
   - "A.10"
   - "A.2.3"
@@ -59,18 +59,19 @@ keywords:
   - "direct obtaining conditions"
   - "entry predicates"
   - "evaluated findings"
-  - "evaluation"
+  - "finding"
   - "individual institution"
   - "laws"
   - "not a duty.)"
   - "observable effects and evidence"
+  - "observed condition or support relation it reports"
   - "or (iii) assert evidence existence or measurement outcomes (those are E-*)"
   - "or (iii) assign responsibility or enforcement (that is D-*)"
   - "or MAY) as operators inside the law or definition itself"
-  - "or observation that settles it and any evidence used for reliance"
   - "responsibility"
   - "then establish the E result under its own predicate"
   - "they report adjudicable results rather than obligations"
+  - "what establishes it and any evidence used for reliance"
   - "”) used as operators inside L- or A- predicates (should be D- that references L-/A-)"
 ---
 
@@ -104,7 +105,7 @@ plan alone supplies no actual E result.
 
 ##### A.6.B:6.2.3 - (D → E) Prescription-or-duty-to-evidence linkage
 
-For a `D-*` claim about evidence production, retention, exposure or measured performance, trace the generic prescription to its policy or the individual duty to its bearer and commitment. Identify the separate `E-*` claim that reports what happened. Does it cover the required subject, criterion, period and exclusions? [Compare the observation with the undertaking](https://fpf.tools/A.6.B:8.4.3.2).
+For a `D-*` claim about evidence production, retention, exposure or measured performance, trace the generic prescription to its policy or the individual duty to its bearer and commitment. For a question about performance, look for a separate `E-*` claim reporting what happened. If none is available, seek the relevant observations under §5.4 or leave performance open. Does the report cover the required subject, criterion, period and exclusions? [Compare the observation with the undertaking](https://fpf.tools/A.6.B:8.4.3.2).
 
 This separates a **generic prescription or individual duty** (D) from its **adjudication** (E).
 
@@ -114,7 +115,7 @@ When a gate predicate or measurement relies on definitions or invariants:
 
 * `A-*` / `E-*` references `L-*` that define terms or metrics.
 
-This prevents “metric drift” and “definition drift” across views.
+Compare how each view gets its values with the cited definition. Could a change of units, population or timing change the outcome even with the same reference? Restore the governing meaning where the two diverge.
 
 ##### A.6.B:6.2.5 - (D → L) Governance-to-definition linkage
 
@@ -122,7 +123,7 @@ When a generic prescription or individual obligation relies on precise term or m
 
 * `D-*` references `L-*` that define the terms or metrics it uses.
 
-This keeps governance text from accidentally redefining semantics in prose.
+Compare what falls under the definition with what the prose covers. Try changing one qualifying fact, including a value at a limit or the condition for an exception. Would applying the prose instead change who owes what, or what would count as fulfilment? If so, restore the intended meaning (§4.4).
 
 ##### A.6.B:6.2.6 - (A → D/E) Normative or evaluated input to a gate
 

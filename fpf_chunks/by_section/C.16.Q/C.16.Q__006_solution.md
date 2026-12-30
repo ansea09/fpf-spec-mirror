@@ -6,12 +6,12 @@ section_id: "C.16.Q:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.Q/C.16.Q__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.16.Q — Quality-Term Precision Restoration"
   - "C.16.Q:4 — Solution"
-line_start: 67358
-line_end: 67724
+line_start: 67518
+line_end: 67883
 dependencies:
   - "A.10"
   - "A.16"
@@ -49,15 +49,15 @@ Inspect quality wording when its sense, bearer, comparison or consequence is unc
 
 #### C.16.Q:4.0a - Operational repair sequence
 
-1. **Read the whole assertion.** Recover what the sentence claims or asks. Retain its wording when an inspectable before/after comparison is needed.
+1. **Read the whole assertion.** Recover what the sentence claims or asks. When you replace a quality term, read the entire claim again. If it asserts a change, sequence or dependence, what establishes that relation? Keep any unresolved part of the claim in view (§5.3). Retain its wording when an inspectable before/after comparison is needed.
 2. **Recover the subject being described or evaluated.** Distinguish the EntityOfConcern being described from its description, publication face or carrier when that distinction changes the claim. If the question could concern a component, the operation of several components together or the encompassing whole, identify the kind of whole and the relation the judgement depends on. A Method can prescribe what its parts must do together. A record of Work can establish which parts were performed together on this occasion. Keep the component result fixed and vary the others or their arrangement. If the requested conclusion can change, restore the relation between the assessed subject and the subject of the original question. An applicable common rule or a direct assessment of the required whole can settle the question. Keep ordinary non-governed wording ordinary.
-3. **Distinguish the plausible interpretations.** For each one, state what could change the judgement. Could the same subject receive a different appraisal if only its description, the assessor’s purpose or the comparison rule changed? Would a change in the subject show up under that rule? Recover which differences the assessment actually used and which matter to the recipient. Use a sufficient existing explanation directly. Keep a short Candidate-Set Note only when unresolved alternatives have to remain inspectable.
+3. **Distinguish the plausible interpretations.** For an account of an experience or a signal, look for the occasion and what was noticed or registered (§4.5). If it led to the choice of a measure, check what the measure is supposed to tell you and how it relates to that occasion (§4.7). For an evaluation, what did the assessor examine and what did they ask of it? Look for their question, examples or criteria and any comparison they made. Use what you find to test possible readings of the words. For each reading of an evaluation, state what could change the judgement. Could the same subject receive a different appraisal if only its description, the assessor’s purpose or the comparison rule changed? Would a change in the subject show up under that rule? Recover which differences the assessment actually used and which matter to the recipient. Use a sufficient existing explanation directly. Keep a short Candidate-Set Note only when unresolved alternatives have to remain inspectable.
 4. **Follow the recovered question.** For action-oriented wording, a relation, evidence, a gate or another non-quality question, apply its subject rule. Use A.6.A, A.6.P, C.16.P or another recovery pattern only while the corresponding meaning is still unclear. An adequately expressed question can finish without a `QualitySense`.
 5. **Choose a sense when a transitional ascription is needed.** Select the applicable `QualitySense` and retain consequential rival interpretations while they remain unresolved. Explain a rejected alternative only when that distinction helps recover the intended claim.
 6. **State the supported interpretation.** Use ordinary language when it suffices. For a known endpoint use its form. To keep rival readings inspectable in the transitional form use one ascription per represented reading (§4.1). Add result, evidence, grounding or cross-local references only for independently established relations used by that reading.
 7. **Apply conditions for a further use.** A clarified quality statement can contribute to a decision, evidence claim or other result. Establish the connection to that result under its own rule.
 
-**What if both the work and the requirements changed?** To compare two versions for the present task, apply today’s requirements to both where possible. For coverage, take each required question. Could the recipient answer it with the earlier version and the same available help? With the later one? Retain newly answerable questions and losses separately. A higher count can conceal the loss of a required answer. If requirements changed between assessments, check which earlier findings still answer today’s questions. Where results are missing, compare only the part the evidence covers or establish bounds on what the missing answers could change.
+**Can we compare the versions for the work people do now?** Follow that work to what the recipient needs from each version. Recover the criteria in force today and check whether meeting them would suffice for that use. Where possible, compare both versions on that use under the same criteria. For coverage, take each required question. Could the recipient answer it with the earlier version and the same available help? With the later one? Retain newly answerable questions and losses separately. A higher count can conceal the loss of a required answer. If the intended use or criteria have changed since the earlier assessment, check which earlier findings still answer today’s questions. Where results are missing, compare only the part the evidence covers or establish bounds on what the missing answers could change.
 
 #### C.16.Q:4.1 - Transitional repair frame: quality-sense interpretation anchored by `qualityTermAscription(...)`
 
@@ -105,7 +105,7 @@ qualityTermAscription :=
 
 The record designates, but does not embed, a viewpoint. A non-`none` `viewpointRef` is one `U.ViewpointRef` whose governed resolution yields an exact viewpoint episteme; the reference, the viewpoint episteme, and the evaluator remain different objects.
 
-`qualityResultClaimRef` is not assessment work, while witness refs and an A.10 evidence-provenance path establish neither a result nor empirical grounding. Cite `empiricalGroundingRelationRef` only for a separately obtaining C.2.1 relation between the identified episteme and exact holon under governed observation, intervention, measurement, test, or evaluation relations.
+`qualityResultClaimRef` is not assessment work, while witness refs and an A.10 evidence-provenance path establish neither a result nor empirical grounding. Cite `empiricalGroundingRelationRef` only for a separately obtaining C.2.1 relation between the identified episteme and exact holon through the observations, interventions, measurements or tests named in C.2.1 §4.3. Count an evaluation here only when the mapping specifies its use in that test.
 
 Likewise, cite an F.9 Bridge occurrence and bounded-use claim only when each independently exists. Cite a Card only when that optional package exists. Cite a stance note only when its reference resolves a C.2.1 episteme whose `EntityOfConcern` is that exact use claim.
 
@@ -126,8 +126,7 @@ The checked bearer, any dated assessment work, the resulting claim episteme, wit
 `qualityTermAscription` is bearer-centred.
 Keep the subject of the evaluation in the bearer position. Publish `evaluatorRef` and `viewpointRef` separately, using `none` when the corresponding reference is absent. When an existing account names a policy as evaluator, establish whether the reference identifies a service acting in the case or the policy that supplies the rule. Put the rule in the assessment frame and identify an assessing system only on evidence for that attribution. A known endpoint retains its own form and the same participant distinctions.
 
-* When the evaluating architects are identified as `ArchitectureReviewBoard`, a transitional reading of “Architects rate the system highly” can take the form `qualityTermAscription(bearerTuple={System}, evaluatorRef=ArchitectureReviewBoard, viewpointRef=none, …)`.
-* When `BenchmarkPolicy` gives the scoring rule, “The benchmark says model quality is high” can mean that the model scores highly under that rule. To keep this possible reading for inspection, use `qualityTermAscription(bearerTuple={Model}, probeOrModelFrameRef=BenchmarkFrame, evaluatorRef=none, viewpointRef=none, …)` with `BenchmarkPolicy` identified in `BenchmarkFrame`. If an assessment service actually assigned the score, identify that service in `evaluatorRef` on the grounds for its work.
+Compare the assessments attributed to a board in §5.3a with the value reported under a policy in §5.4. In the latter case, can you establish who assigned it?
 
 There is no inverse token that silently makes the evaluator the bearer.
 If inverse wording is used in Plain prose, rewrite it into the bearer-centred form, or use the explicit inverse form supplied by the applicable pattern.
@@ -201,9 +200,9 @@ A declared local use under one effective ReferenceScheme MAY operationalize one 
 * In NQD, QD or selector use, the evaluative Q head defaults to `QS.UseValue` unless another sense is explicitly declared.
 * Resolve an engineering quality claim to an explicit `U.Characteristic` with its CSLC Scale or a `Bundle` (§4.5).
 * Description of experienced phenomenal character uses `QS.PhenomenalCharacter`; preconceptual fit or felt rightness uses `QS.PreconceptualFit`.
-* A claim about distributed fit in a learned representation uses `QS.LatentFit`. For `QS.ControlAdequacy`, identify what the model helps the controller distinguish and what the policy can do with that distinction. Does it change a choice, including revision of a plan, in time to affect the controlled result ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1))? Two representations can lead to identical actions despite different assessments of fit. To compare control, establish the consequences for the closed loop over the required horizon. The phrase “model quality” alone selects neither claim.
+* A claim about distributed fit in a learned representation uses `QS.LatentFit`. For `QS.ControlAdequacy`, identify what the model helps the controller distinguish and what the policy can do with that distinction. Does it change a choice, including revision of a plan, in time to affect the controlled result ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1))? Two representations can lead to identical actions despite different assessments of fit. To compare control, establish the consequences for the closed loop over the required horizon. To attribute a change in control to the model, establish what changing the model would do under comparable policies and conditions, or obtain other grounds that distinguish its contribution (C.28, §5.2). The phrase “model quality” alone selects neither claim.
 * Evaluation of an explanation's epistemic merit uses `QS.ExplanatoryMerit`. A different claim, such as readability of its presentation, retains its own subject and criteria.
-* For architecture wording, distinguish the bearer first. Engineering quality of the system and fitness of its architecture description use different subjects and criteria; the latter uses `QS.ArchitecturalDescriptionFitness`.
+* For architecture wording, distinguish the bearer first. Engineering quality of the system and fitness of its architecture description use different subjects and criteria; the latter uses `QS.ArchitecturalDescriptionFitness`. Try answering the intended questions from the description. For a claim about actual performance, trace the events in scope to evidence of their outcomes. Could a failure also prevent an event from being recorded (§5.3a)?
 
 #### C.16.Q:4.4 - Required slots for a conforming `qualityTermAscription`
 
@@ -240,7 +239,7 @@ A conforming `qualityTermAscription` SHALL make explicit:
     When it matters to this use, identify the representation language of the selected expression of the quality-term ascription. If the use depends on reading a source expression or a separately obtained result claim, identify the language of that expression in its own right. Retain the effective interpretation rules of the ascription. A viewpoint-specific decoding convention or an embodied-kinesthetic, latent-distributed, symbolic-local or hybrid substrate may also matter. Name each when omission changes interpretation.
 
 11. **Witnesses, evidence use, and empirical grounding when relied on.**
-    Name the witnesses relied on for this use. If an evidence-provenance path is relied on, use A.10 for its descriptive account and cite each obtaining direct relation under the pattern that defines it. When empirical grounding is at issue, independently cite an obtaining `EpistemeEmpiricalGroundingRelation`, or state `none`; witness or record presence does not create that relation.
+    Name the witnesses relied on for this use. If an evidence-provenance path is relied on, use A.10 for its descriptive account and cite each obtaining direct relation under the pattern that defines it. When empirical grounding is at issue, independently cite an obtaining `EpistemeEmpiricalGroundingRelation`, or state `none` if no such reference is supplied. Say when the relation itself remains unestablished. A witness or record alone does not create that relation.
 
 12. **Cross-local and endpoint boundaries.**
     Cite an exact F.9 Bridge occurrence and bounded-use claim only when they independently exist. Cite a Card only when that optional package exists, and cite an F.9.1 stance note only when its `EntityOfConcern` is that claim. State the endpoint pattern or endpoint source relation, the admissible use, and necessary applicability or stop conditions. Add an explanatory non-admissible-use guard only under F.19:4's independent-ground, plausible-reader, contribution, and smallest-clear-correction test.
@@ -320,7 +319,7 @@ Add an F.9.1 stance note only when a short interpretive cue helps a reader under
 
 These tokens are optional reading labels inside a stance note. They are not Bridge kinds, direct relations, result claims, or substitutes for the Bridge, bounded-use claim, evidence, or loss account.
 
-Examples:
+**Which distinctions must survive a change of use?**
 
 * `QS.PreconceptualFit` and `QS.LatentFit` are usually only candidates for partial correspondence. If the proposed use depends on correspondence between their exact cross-local F.17 cells, test an F.9 kind such as `Partial-overlap`; an optional `partialAnalogy` note may help read the resulting bounded-use claim but cannot establish identity.
 * A progression from `QS.PreconceptualFit` to `QS.PhenomenalCharacter` needs its exact direct relation or bounded-use account; shared articulation history does not make the senses identical.
@@ -384,7 +383,7 @@ In **Tech and normative prose**:
 
   * a source-local term whose cited standard or tradition supplies its meaning, with F.9 used only for a needed semantic correspondence, or
   * a family label immediately resolved to one explicit `U.Characteristic` or `Bundle` under §4.5.
-* a claim using **quality requirement or quality requirements** SHALL make the required head and its requirement or acceptance relation recoverable. Use the applicable rule for that claim; a named Characteristic, Q-Bundle head or objective can supply the evaluated content. The phrase itself establishes no requirement or acceptance result;
+* a claim using **quality requirement or quality requirements** SHALL identify what is being judged and how the judgement is made. A named Characteristic, Q-Bundle head or objective can supply the evaluated content. Distinguish a proposed target and its grounds in use from a limit imposed by a rule or agreement. For a claim about acceptance, identify the applicable criterion. To say it was met or missed, give the grounds for that finding.
 * **architecture quality or architectural quality** MUST NOT appear without an explicit bearer lane (`EntityOfConcern being described`, `description` or another `episteme`, publication face, or carrier when the carrier itself is described or evaluated) and, when omission changes meaning, an explicit `referencePlane`;
 * when **quality** denotes a QD or NQD selector's Q head, use **`QS.UseValue`** by default. For wording about the reliability of a recorded input, recover what the recording procedure established;
 * preconceptual uses MUST NOT be presented as if they were already Characteristics;

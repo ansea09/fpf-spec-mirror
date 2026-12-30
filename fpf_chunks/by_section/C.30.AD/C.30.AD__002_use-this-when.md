@@ -6,12 +6,12 @@ section_id: "C.30.AD:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.AD/C.30.AD__002_use-this-when.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.30.AD — Architecture Description Adequacy"
   - "C.30.AD:0 — Use this when"
-line_start: 82240
-line_end: 82307
+line_start: 82420
+line_end: 82487
 dependencies:
   - "A.1"
   - "A.10"
@@ -76,7 +76,7 @@ keywords:
 
 ### C.30.AD:0 - Use this when
 
-Use this pattern when work must create, inspect, compare, reuse, or rely on an architecture description, a set of such descriptions, a generated view of architecture relations, or a description used as a specification. First name what the description is about: one holon, one `ArchitectureRelation` occurrence that obtains, or one selected `U.Structure`.
+Use this pattern when work must create, inspect, compare, reuse, or rely on an architecture description, a set of such descriptions, a generated view of architecture relations, or a description used as a specification. Start from the task. Trace a connection the recipient needs through the description or the work it is to describe. For an existing description, use its names, version and interpretation rules to establish which whole, connection or arrangement it concerns. For a new one, choose the subject and explain how the recipient will recognise it. The subject of each architecture description is one holon, one `ArchitectureRelation` occurrence that obtains, or one selected `U.Structure`.
 
 Use it to answer:
 

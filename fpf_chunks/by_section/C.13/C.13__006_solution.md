@@ -6,12 +6,12 @@ section_id: "C.13:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.13/C.13__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.13 — Constructional Mereology (Compose‑CAL)"
   - "C.13:4 — Solution"
-line_start: 65674
-line_end: 65753
+line_start: 65834
+line_end: 65913
 dependencies:
   - "A.1"
   - "A.14"
@@ -33,7 +33,7 @@ keywords:
 
 Choose the form by the relation you need to explain. Use `sum` for an assembly, `set` for membership in a collection, and the appropriate `slice` for an aspect or a bounded portion. The same object can enter both an assembly and a collection. Establish its connection to each under the corresponding rule ([§5.2](https://fpf.tools/C.13:5.2)).
 
-**Which sources belong to the assembly?** Trace the required characteristic back to what the proposed constituents must do together. Hold those constituents fixed and vary a connection. If this changes the result, recover the connection on which the result depends. Then hold the result fixed. Could a source outside the assembly supply the same contribution? If so, identify what the construction rule requires of the source itself for inclusion. Establish whether those relations obtain. Even when every way of achieving the result uses the same source, it could supply all of them from outside ([§5.1](https://fpf.tools/C.13:5.1)).
+**Which sources belong to the assembly?** Trace the required characteristic back to how the proposed constituents combine. For a system, follow the contribution to the connections the assembly rule requires. For an episteme, identify the content incorporated under its composition rule. The same conclusion may rely on material that remains outside that content ([§5.3](https://fpf.tools/C.13:5.3)). Hold those constituents fixed and vary a connection. If this changes the result, recover the connection on which the result depends. Then hold the result fixed. Could a source outside the assembly supply the same contribution? If so, identify what the construction rule requires of the source itself for inclusion. Establish whether those relations obtain. Even when every way of achieving the result uses the same source, it could supply all of them from outside ([§5.1](https://fpf.tools/C.13:5.1)).
 
 Apply the identity rule separately to the whole and to any constituent that must continue through a change. When the whole itself must fit into a larger assembly, check whether the proposed connections there preserve what constitutes this whole here ([A.1 §4.2.1](https://fpf.tools/A.1:4.2.1)).
 
@@ -75,7 +75,7 @@ When B.3.5 is elected for the PortionOf assertion, link `tv:groundedBy` to the C
 * **C13-N4 — Mereological discipline.** Direct part patterns and A.14 govern acyclicity, antisymmetry, transitivity where applicable, recurrence, and occurrence identity. C.13 does not strengthen a direct relation by calculus convention.
 * **C13-N5 — Trace separation.** A materialized trace is a C.2.1 episteme. Its notation or publication alone establishes neither the described entities and relations, their construction and identity rules, nor holonhood.
 * **C13-N6 — A collection account is not component assembly.** `set` supports a collection account; it does not imply integrated assembly, `ComponentOf`, system agency, or A.1 recognition. Use `sum` only when constructive part relations and assembly are independently grounded.
-* **C13-N7 — Elected assurance grounding stays with B.3.5.** A direct structural Working-Model edge may be published without a C.13 trace. When that publication elects B.3.5 or a named current requirement demands the profile, follow B.3.5 for the required `tv:groundedBy` link and declared `validationMode`; C.13 supplies the reconstructible trace content. Evidence, warrant, currentness, and reliance remain separate, and neither the link nor the mode replaces the direct construction or identity facts.
+* **C13-N7 — Elected assurance grounding stays with B.3.5.** A direct structural Working-Model edge can be used without a C.13 trace. For publication, check the commission, rules and agreements. If they call for a construction account, supply it even if no profile is elected. Where no such terms or assurance profile call for a trace, the direct edge may be published without one. Supply any other grounds the recipient needs. Check who may choose the profile for this claim. The terms may leave that choice to the publisher or give it to the recipient. If an authorised party has selected B.3.5 for the claim or an applicable rule, agreement or commission prescribes it, follow B.3.5 for the required `tv:groundedBy` link and declared `validationMode`. C.13 supplies the reconstructible trace content. Evidence, warrant, currentness, and reliance remain separate, and neither the link nor the mode replaces the direct construction or identity facts.
 * **C13-N8 — Subject owners remain authoritative.** Method, work, and discipline construction may use C.13 only after their direct patterns identify parts and whole-forming relations. A selected dependent `U.Structure` does not become a whole, collection, aspect, or holon by selection or name.
 * **C13-N9 — Transformation composition stays fail-closed.** A C.13 entity-construction trace, method decomposition, work decomposition, common changed referent, or temporal subdivision establishes neither transformation parthood nor a composite transformation. Without a direct transformation-composition governor, retain the independently identified changes and the blocker; infer neither composition nor atomism.
 
@@ -101,9 +101,9 @@ The readable label and the trace answer different questions. The label states wh
 
 #### C.13:4.4 - Structural CT2R Typing-Grounding Use
 
-When a target kind or logical representation must reuse both a `Γ_m` construction account and an independently grounded Working-Model relation, explain their correspondence and which mereological structure the target preserves or loses. The `StructuralCT2RTypingGroundingUnfoldingStructureBlock` from `B.3.5` is an optional way to record that account.
+When a target kind or logical representation must reuse both a `Γ_m` construction account and an independently grounded Working-Model relation, start with what the recipient must establish about the whole. Trace the relevant connection, membership, facet or boundary back to the facts and rule that establish it (§§5.1–5.2). Show what the trace, model and target rule each express about that relation. Could the relation differ between two admissible constructions that look the same in the target representation? If so, identify what the recipient can no longer establish. The `StructuralCT2RTypingGroundingUnfoldingStructureBlock` from `B.3.5` is an optional way to record that account.
 
 Use `A.22` when the receiving question needs a selected structure and `A.22.CGUS` when potential continuations and their conditions are at issue. C.13 supplies the subject-side construction relations. Recover any required bridge, kind intent, proof, empirical evidence and admissible reuse under their governing patterns. Apply `A.7.1` when an inadequate working account must be diagnosed against the subject construction.
 
-Use this split especially when a readable relation label such as ComponentOf, a collection's belongs-to predicate, AspectOf, ConstituentOf, or RepresentationOf is being reused beyond what its sentence warrants. The label does not by itself prove constructive grounding or a wider structural projection. Name the construction trace and Working-Model relation, the target kind or logical representation, any bridge used, the structure preserved and collapsed, and the proof or evidence relation required by the stronger claim. If the evidence instead diagnoses a mismatch that requires revision of the working ontology, apply `A.7.1`.
+Use this split especially when a readable relation label such as ComponentOf, a collection's belongs-to predicate, AspectOf, ConstituentOf, or RepresentationOf is being reused beyond what its sentence warrants. The label does not by itself prove constructive grounding or a wider structural projection. Name the construction trace and Working-Model relation, the target kind or logical representation, any bridge used, the part relations, membership or boundaries the recipient can recover, the distinctions they have lost, and the proof or evidence relation required by the stronger claim. If the evidence instead diagnoses a mismatch that requires revision of the working ontology, apply `A.7.1`.
 

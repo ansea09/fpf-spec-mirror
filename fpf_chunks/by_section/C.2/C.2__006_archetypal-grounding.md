@@ -6,12 +6,12 @@ section_id: "C.2:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2/C.2__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2 — Epistemic holon composition (KD-CAL)"
   - "C.2:5 — Archetypal Grounding"
-line_start: 57968
-line_end: 57983
+line_start: 58054
+line_end: 58073
 dependencies:
   - "A.1"
   - "A.10"
@@ -54,5 +54,9 @@ keywords:
 
 **Now suppose the next team can still check a calibration.** They have kept A through D. C and D are confirmed. A and B each depend on approval of the same calibration. No further withdrawals are possible. The team must say whether it holds a valid report for a setting to be named later and supply one if so. Low and high are covered. Only medium needs a check. One verdict on that calibration settles both reports. If A and B instead depend on separate calibrations and all outcomes are possible, either approval suffices but one refusal leaves the other decisive. Secure both answers if you have to ask in advance. A confirmed E would save both inquiries (C.29.1 §4.4.2). A new trial could support the temperature claim. Check whether the recipient may accept a new report.
 
-**Episteme case.** A water authority asks about mean summer air temperature in its river basin in 2041–2060 under a specified forcing scenario. In this climate projection the basin’s climate is the EntityOfConcern. The equations and parameterisations supply claims about it. The reference scheme fixes the basin boundary, aggregation period and meaning of the reported temperature. A separate `U.ClaimScope` names historical forcings, resolution, and assumptions. Any empirical-grounding occurrence names the grounding holon and covered claim subgraph separately. Its representation may include domain equations and a tabular schema; reasoning between them uses their correspondence and any preservation limits. When composing radiation, cloud, and ocean-mixing contributions, identify which assumptions the projection requires and what each hindcast tests. Shared models or data do not establish independent confirmation. An aggregate R needs the domain quantity and dependency model; otherwise retain the separate tests, assumptions, scope limits, and any disagreements. F describes the required expression properties of the essential constituents and their connections, including the interpretation of the coupled equations.
+**Episteme case.** A water authority asks about mean summer air temperature in its river basin in 2041–2060 under a specified forcing scenario. In this climate projection the basin’s climate is the EntityOfConcern. The equations and parameterisations supply claims about it. The reference scheme fixes the basin boundary, aggregation period and meaning of the reported temperature. A separate `U.ClaimScope` states the scenario, resolution and assumptions of the projection. Specify the historical forcings for each hindcast. Any empirical-grounding occurrence names the grounding holon and covered claim subgraph separately. Can the authority get the basin mean from the table? Trace a column to the temperature in the equations and find out how the values were averaged. For an area mean, find how much of each cell lies in the basin. Check whether the cell’s reported mean applies to that portion, or estimate its mean separately on stated grounds. Multiply each applicable mean by its share of the basin area and add the products. Check that the pieces cover the basin once and that the summer periods and time weights agree. With only unweighted totals for unequal areas, check whether the model determines the missing contributions. If they still matter, seek the underlying values or a justified estimate. When composing radiation, cloud, and ocean-mixing contributions, identify which assumptions the projection requires and what each hindcast tests. Shared models or data do not establish independent confirmation. An aggregate R needs the domain quantity and dependency model; otherwise retain the separate tests, assumptions, scope limits, and any disagreements. F describes the required expression properties of the essential constituents and their connections, including the interpretation of the coupled equations.
+
+**Selecting or combining.** Selecting the stronger of two comparable arguments can identify one argument to present. It leaves their combined support to be established under §4.3.
+
+**Changing notation (§4.1).** Suppose a translation makes some variables explicit but drops a required type invariant. Do the remaining rules together still entail it? If they do not, identify the loss. The translation falls below CL 3 for type-structure substitution. Check separately which proofs still go through without the invariant. A claim of correspondence between fields needs grounds for the mapping, and a more explicit notation alone supplies no empirical gain.
 

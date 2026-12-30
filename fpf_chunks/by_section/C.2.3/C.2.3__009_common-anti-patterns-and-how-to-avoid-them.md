@@ -6,12 +6,12 @@ section_id: "C.2.3:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.3/C.2.3__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2.3 — Formality of an Episteme"
   - "C.2.3:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 60221
-line_end: 60231
+line_start: 60341
+line_end: 60351
 dependencies:
   - "A.16"
   - "A.18"
@@ -42,7 +42,7 @@ keywords:
 | Status leakage | Approved content is assumed to have a precise interpretation. | Inspect the terms, conditions and inferences needed for the use. |
 | Tool prestige | A prover or fashionable foundation is named in place of a demonstrated property. | Inspect the expression and the relevant checking evidence. |
 | Appendix inflation | A formal annex is used to describe the whole argument as formally derived. | Assess the essential connecting inferences as well as the annex. |
-| One ladder for different capabilities | Execution, hybrid modeling and higher-order proof receive successively higher ranks. | Separate their contributions and test the receiving requirement. |
+| One ladder for different capabilities | Execution, hybrid modeling and higher-order proof receive successively higher ranks. | Try the work with each expression. Identify what the recipient can interpret, compute or check with it. |
 | Profile as one Coordinate | Several characteristics are concealed inside one atomic F slot. | Declare a slot for each Characteristic or use an ordinary structured assessment. |
 | Assessment replaces improvement | A larger scorecard is produced while a necessary predicate remains unstated. | Supply the missing expression and repeat its receiving use. |
 

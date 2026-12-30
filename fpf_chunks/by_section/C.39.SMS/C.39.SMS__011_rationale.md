@@ -6,12 +6,12 @@ section_id: "C.39.SMS:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__011_rationale.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:10 — Rationale"
-line_start: 98892
-line_end: 98895
+line_start: 99238
+line_end: 99241
 dependencies:
   - "B.5.MR"
   - "C.36"

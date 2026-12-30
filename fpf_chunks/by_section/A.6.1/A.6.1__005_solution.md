@@ -6,12 +6,12 @@ section_id: "A.6.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.1/A.6.1__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.1 — U.Mechanism - Reusable Law-Governed Operation Declaration"
   - "A.6.1:4 — Solution"
-line_start: 20255
-line_end: 20578
+line_start: 20377
+line_end: 20700
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -150,7 +150,7 @@ A.6.5 SlotSpecs declare participant meanings only inside a `RelationSignature` f
 
 Keep neighboring facts outside mechanism identity-bearing content. Cite an F.9 Bridge only when two `SchemeSenseCell` values are being related across semantic contexts and its predicate obtains. Cite an actual application binding only when the downstream claim asserts which value the application used or returned. Evaluation, subject participation, evidence use, and realization each require their own obtaining predicate.
 
-**What does each call determine?** When laws constrain several values together, fix what is supplied, impose all the laws and find which assignments of values remain. Check that some assignment exists. To claim that the laws determine a particular result, the result must be defined and the same in every such assignment. Other values may still vary. A rule that chooses among possible results needs its own grounds. The order of equations alone supplies no such rule. [What does a connection determine?](https://fpf.tools/A.6.1:5.1)
+**What does each call determine?** When laws constrain several values together, fix what is supplied, impose all the laws and find which assignments of values remain. For finite ranges, try the combinations allowed by the supplied values and discard each that breaks a law. In equations, substitute known values and try expressing one unknown in terms of the others and substituting that expression. Keep every admissible branch, including cases in which the step would be invalid. If a factor could be zero, treat that case before dividing by it. Check that some assignment exists. To claim that the laws determine a particular result, the result must be defined and the same in every such assignment. Other values may still vary. A rule that chooses among possible results needs its own grounds. The order of equations alone supplies no such rule. [What does a connection determine?](https://fpf.tools/A.6.1:5.1)
 
 When a bound depends on argument values, retain each bound with its conditions. For several operations check which values can arise together, including dependencies on earlier results. For additive costs sum the applicable bounds along each possible execution. A common allowance covering all those sums suffices. To prove that less cannot suffice, establish attainable costs or costs approaching the limit. [How much comparison time should we allow?](https://fpf.tools/A.6.1:5.3)
 
@@ -194,7 +194,7 @@ A changed effective `ReferenceScheme` identifies another mechanism episteme thro
 
 If the project also claims that a plane transition or model-use change relation occurred, name its admitted predicate and participants or stop that claim.
 
-For any comparison or change relation claimed, name its source and target objects, the comparison or relation asserted, and the meaning or structure it preserves and loses. Any reliability claim, including its Formality and Guarantee, remains under its direct reliability relation.
+For any comparison or change relation claimed, name its source and target objects, the comparison or relation asserted, and which inputs, operations, conditions or conclusions have counterparts there. Identify the participants and relations on which the conclusion depends. Trace their counterparts and check which differences the other account can still express. Where inputs are available, follow one to the possible results in each account. Establish which conclusions carry over, in which direction and over what range. Any reliability claim, including its Formality and Guarantee, remains under its direct reliability relation.
 
 Use A.19 and the applicable measurement and scale patterns for numeric comparison or aggregation. Identify the permitted operations and any order they require before use, make units compatible where the operation requires it, and identify the governing scalarization relation for a reduction to one score.
 
@@ -231,7 +231,7 @@ If the declaration lacks the predicate, extent rule or identity rule needed at t
 
 An *operation-application binding* is an occurrence of one declaration-local binding predicate under that application. Its direct participants are the application occurrence and the bound entity or value. The mechanism episteme and the named argument or result declaration govern the predicate; they are not substituted for the actual value.
 
-An argument binding obtains only when the value participates in P under the declared argument meaning, resolves under the binding designation rule, satisfies the declared ValueKind and cardinality, and lies within P's governed extent.
+To investigate a binding, trace the value from the caller to the point where the operation could use it. Check for replacement, defaulting or reuse of a prior result. For a return, establish what left this application. If receipt matters or a display is your evidence, trace what reached the recipient and what could have intervened (§4.5.1). An argument binding obtains only when the value participates in P under the declared argument meaning, resolves under the binding designation rule, satisfies the declared ValueKind and cardinality, and lies within P's governed extent.
 
 A result binding obtains only when P returns that value under the declared result meaning; type compatibility, a planned filling, a method-description field, a stored reference, or a matching token establishes neither binding.
 
@@ -245,7 +245,7 @@ Any additional enactment, participation, resource-use, continuity or Work-mereol
 
 ##### A.6.1:4.5.1 - Did the selector consider the missing candidate?
 
-Which candidates did the team need to consider? Recover the requirement or the original proposals independently of the shortlist. If the requirement covers every feasible design, try to construct one that the generator could never offer (C.40 §4.2). For a claim about submitted proposals, match the submissions to the candidates used for comparison. Trace a missing candidate through the admission tests to the inputs of the operation. Work back from the reported result as well. What did the operation return? Which part did the recipient get in time to choose? At which step did the candidate first disappear?
+Which candidates did the team need to consider? Find what was being compared and for what use. Establish which designs belonged in that comparison from the task, any request and the rules in force at the time. For a question about submissions, recover the original proposals. Look for grounds independent of the shortlist. If the comparison covers every feasible design, try to construct one that the generator could never offer (C.40 §4.2). For a claim about submitted proposals, match the submissions to the candidates used for comparison. Trace a missing candidate through the admission tests to the inputs of the operation. Work back from the reported result as well. What did the operation return? Which part did the recipient get in time to choose? At which step did the candidate first disappear?
 
 If the candidate reached the comparison, check whether the results justify its exclusion under the rule applied there. To explain a past rejection, establish what led to it at the time. A valid reason discovered later can justify a new decision. If the candidate never reached the comparison, check how the proposals were generated, filtered and passed on.
 
@@ -272,7 +272,7 @@ The relation has these positions when typed reuse needs them:
 
 Within the stated scope and interval the realizing entity must provide the declared operations, enforce the admission rule on proposed uses and preserve the laws on admitted uses. Together these conditions establish realization. Check also the proposals the rule excludes. A correct result on every admissible input can conceal an invalid admission.
 
-**What can a test distinguish?** Start from [the behavior expected in use](https://fpf.tools/SYSE.2:4.0). Find a change of conditions that should change admission or a required effect. Also vary what should leave the effect unchanged. Reproduce the conditions and compare what the proposed realizer actually permits and produces. One counterexample within scope can refute realization. Passing the selected tests warrants a general conclusion only with grounds covering the remaining uses.
+**What can a test distinguish?** Start from [the behavior expected in use](https://fpf.tools/SYSE.2:4.0). Take the admission rule and the declared effects in turn. Trace what each depends on, including earlier calls (§4.4). Vary arguments or histories within scope, together if necessary. Look for a pair of cases the declaration treats differently. Also try a change that should leave the effect unchanged. Use whichever comparisons the declaration admits. For each case you can reproduce, compare what the proposed realizer permits and produces with what the declaration allows. One counterexample within scope can refute realization. Passing the selected tests warrants a general conclusion only with grounds covering the remaining uses.
 
 If an operation temporarily changes which actions are possible, follow what happens within its scope and what resumes outside it. Which actions or resources must cease to be available on exit? Which earlier choices must survive? Check early exits and work passed on for later execution. When a returned value can cause further work, establish which conditions apply when that work actually runs. [What could a deferred comparison change?](https://fpf.tools/A.6.1:5.3)
 
@@ -308,7 +308,7 @@ Planned assignment and actual `enactsMethod` remain separate claims. For a dated
 
 #### A.6.1:4.8 - State comparison claims among mechanism declarations
 
-State a mechanism-declaration comparison only when its predicate is defined and the case facts satisfy it. A relation label alone admits neither a relation kind nor an occurrence.
+State a mechanism-declaration comparison only when its predicate is defined and the case facts satisfy it. To propose a correspondence, take the same job to both declarations. Match what the callers supply and what they need back, following wrappers and references to what they designate. Try a call close to an admission limit and a repetition of that call. Where do the permitted inputs, the possible returns or the number of applications differ? Test the proposed mapping over the scope of the claim. A relation label alone admits neither a relation kind nor an occurrence.
 
 | Current comparison claim | Preservation test |
 |---|---|
@@ -342,7 +342,7 @@ A replacement may serve the intended use even when historical continuity fails. 
 
 `transport` is not a generic A.6.1 mechanism relation. If the current question is cross-context `SchemeSenseCell` correspondence, identify the two F.17 cells, test the direct F.9 predicate, and cite a Bridge only when it obtains; infer neither mechanism identity nor equivalence from it. A changed effective reference scheme identifies another episteme; changed `CHR:ReferencePlane` or model-use organization requires its subject pattern. Compare mechanism content only after those endpoints and relations have been recovered.
 
-When a quotient, product, categorical morphism or similar construction serves as a mathematical lens, C.29 governs that use and its preserved and lost structure. A formal construction or notation in its own subject domain retains that domain's rules; its mere presence does not establish a lens use, application, binding, realization occurrence or mechanism kind.
+When a quotient, product, categorical morphism or similar construction serves as a mathematical lens, use C.29. Trace a change in the input through the construction. For a quotient, take inputs represented by the same class. To assign one output class to an input class where the operation must always work, establish that every input admits the operation, that a result is assured and that all possible results lie in that output class. If rejection or silence is allowed, account for it too (§4.8). Check separately whether the caller needs the particular result returned. A formal construction or notation in its own subject domain retains that domain's rules; its mere presence does not establish a lens use, application, binding, realization occurrence or mechanism kind.
 
 #### A.6.1:4.9 - Keep description, representation, and publication separate
 

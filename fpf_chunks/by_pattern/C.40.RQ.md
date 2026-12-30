@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.RQ.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.40.RQ — Requalify Changed Opportunities"
-line_start: 106998
-line_end: 107234
+line_start: 107358
+line_end: 107594
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -100,7 +100,7 @@ Suppose the records describe the same fixed population of `N` cases, with `s` su
 
 Treat inclusion in the new scope and success as [two conditions on the same completed work](https://fpf.tools/C.2.2:4.3). If at least `t` retained cases must have succeeded and there were `s` successes in all, at most `s − t` successes may lie outside. Subtracting the outside successes leaves exactly the number inside. With `s < t` the target is impossible. If at most `s − t` cases were excluded, it is assured.
 
-If those checks leave the answer open, how much more must we learn? Suppose we know the outcomes of some excluded cases. Let `a` count their successes and `u` count the remaining excluded cases with unknown outcomes. The number of outside successes ranges from `max(a, s − m)` to `min(a + u, s)`. For any whole number in that range we can place the extra outside successes among the unknown cases and the rest inside. This assumes no other restrictions on placement. An empty range signals inconsistent premises. Stop as soon as the whole range lies at or below `s − t` or wholly above it (§5.1). For a change of weights see [C.16.IR §4.4.1](https://fpf.tools/C.16.IR:4.4.1). These conclusions concern the original records. Changing the work can change outcomes even for the same people.
+If those checks leave the answer open, how much more must we learn? Suppose we know the outcomes of some excluded cases. Let `a` count their successes and `u` count the remaining excluded cases with unknown outcomes. The number of outside successes ranges from `max(a, s − m)` to `min(a + u, s)`. For any whole number in that range we can place the extra outside successes among the unknown cases and the rest inside. This assumes no other restrictions on placement. An empty range signals inconsistent premises. For this threshold alone, stop as soon as the whole range lies at or below `s − t` or wholly above it (§5.1). An exact count or a required review of each trial can still be due. For a change of weights see [C.16.IR §4.4.1](https://fpf.tools/C.16.IR:4.4.1). These conclusions concern the original records. Changing the work can change outcomes even for the same people.
 
 Use C.11.CRC for the changed finite comparison. Consider the results, resources, effects on other systems and their distribution, and protected conditions on a common basis. Keep the scale and direction of each. What other work falls on the same means over the same interval? [Test the combined demand](https://fpf.tools/C.40.JF:4.3) after the change. If an earlier plan left the recipient a later choice, [check that the choice survives](https://fpf.tools/C.40.JF:4.4). A request for either result leaves it open until the answer is available.
 

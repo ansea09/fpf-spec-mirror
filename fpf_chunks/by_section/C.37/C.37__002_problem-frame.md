@@ -6,12 +6,12 @@ section_id: "C.37:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37/C.37__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.37 — Select and Use Representations for One Action"
   - "C.37:1 — Problem frame"
-line_start: 94568
-line_end: 94589
+line_start: 94782
+line_end: 94803
 dependencies:
   - "A.10"
   - "A.2.4"
@@ -40,13 +40,13 @@ keywords:
 
 **Plain name.** Selecting and using representations for one action.
 
-**Use this when.** A person, team, organization or other System must act and it is unclear what a diagram, table, model, record or other result can support in that decision. Do several accounts supply the needed grounds together? Does one already suffice?
+**Use this when.** A person, team, organization or other System needs to act, explain something or answer a question. It is unclear what they can learn from a diagram, table, model, record or other result. One account may suffice. Several might supply the needed grounds together.
 
 This is the one-use selection branch of representation work. Decide how the receiver may use independently governed candidate results for that action. C.37 does not decide what those results are, whether their subject-side claims obtain, whether an episteme is a view, whether a graph is mathematically admitted, whether evidence may be relied on, or whether the receiving action is authorized. Those answers remain with the patterns that govern those claims.
 
 **Primary working reader.** A practitioner deciding which claims to rely on and what they leave open for this action.
 
-**First useful move.** Name the receiver and what they must decide or do. Try applying the rule with the information they have. At the first choice it leaves open, what could still be true that would defeat the proposed action? Which records, read together, could settle that question?
+**First useful move.** Start with the work the recipient needs to do. Try the first step using what they can already find out. If you rely on a rule, check which one applies to that occasion. At a step you cannot justify, vary a fact the material leaves open, together with whatever must change with it. Follow the consequences. Trace a missing fact back to the work that could supply it. Could several records establish it together (§4.1)? With only the representation, try applying an operation it shows, reconstructing an event or comparing what two participants could do. This can suggest the question (A.6.3.RT.OE §4.1.1).
 
 **First useful result.** For one receiving System and one action or decision, give a use-bounded representation-selection account. For each candidate, state the claim, its grounds, any material loss and whether you select, decline or leave its use unresolved. Say what the claims you can use together support or rule out for this action and what remains open. The account can be an immediate answer unless a later use needs a table or a record.
 

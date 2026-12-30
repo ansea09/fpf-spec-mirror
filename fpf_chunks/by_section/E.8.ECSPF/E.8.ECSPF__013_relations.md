@@ -6,12 +6,12 @@ section_id: "E.8.ECSPF:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.8.ECSPF/E.8.ECSPF__013_relations.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.8.ECSPF — Author an FPF Pattern from an Accepted Evaluation CharacteristicSpace Specification"
   - "E.8.ECSPF:12 — Relations"
-line_start: 121944
-line_end: 121963
+line_start: 122364
+line_end: 122383
 dependencies:
   - "A.19.ECS"
   - "C.25"
@@ -44,5 +44,5 @@ keywords:
 | `C.11` | Supplies the general `ChoiceResult` form when an evaluation informs a choice. An evaluation result does not by itself select an option. |
 | `A.15` | Supplies the distinctions needed when the claim depends on the identity of a `MethodDescription`, `Method`, assignment, or performed `Work`. Ordinary pattern use needs no such identity unless the receiving claim turns on it. |
 | `C.17`, `C.18`, `C.19`, `G.5`, `G.9`, `G.11` | `C.17` governs novelty and diversity readings; `C.18` governs generation, front and archive records; `C.19` governs pool treatment; `G.5` declares selector-facing results; `G.9` supplies parity results and `G.11` governs currentness and refresh. Use each only for its current contribution. |
-| `C.29` | Tests whether a mathematical lens is admissible, including which structure is preserved or lost and what stopping bounds follow. Use it only when such a lens supports the coordinate or comparison rule. |
+| `C.29` | Use it when a coordinate or comparison relies on a mathematical representation. Trace the values to the objects assessed and the rule used. What can you infer about them from the mathematical result, and when must you stop? Try varying a property the assessment needs while keeping the values fixed. If you can, seek more evidence, change the representation or limit the conclusion. |
 

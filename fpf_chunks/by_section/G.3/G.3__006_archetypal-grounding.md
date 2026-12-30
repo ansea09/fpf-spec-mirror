@@ -6,12 +6,12 @@ section_id: "G.3:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.3/G.3__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.3 — CHR Authoring for a CG‑Frame: Characteristics, Scales, Levels, Coordinates"
   - "G.3:5 — Archetypal Grounding"
-line_start: 156001
-line_end: 156034
+line_start: 156503
+line_end: 156538
 dependencies:
   - "A.10"
   - "A.15.2"
@@ -90,5 +90,7 @@ A composer asks whether an archive offers both sparse and dense rhythms **per be
 *System:* a quality-diversity search system supplies an archive or front. In the CG-Frame, that set is the source for a declared set-result outcome under `G.5`.
 *CHR authoring:* declare which Characteristics play Q/D/QD‑score roles and pin the metric definitions (descriptor map, distance definition, method editions) so archives are reproducible across runs and refresh can be triggered on edition changes. CHR does not scalarize partial orders; set‑return semantics are pinned through `G.Core`.
 
-**AG‑4 — Library requests.** A reader waits from placing a request until the book is ready. Two staff members can prepare the book and arrange access at the same time. Starting both preparations together can shorten the wait while using the same staff hours. Changing minutes to seconds leaves the unit of observation unchanged.
+**AG‑4 — Library requests.** A reader waits from placing a request until the book is ready. Two staff members can prepare the book and arrange access at the same time. Starting both preparations together can shorten the wait while using the same staff hours. Changing minutes to seconds leaves the unit of observation unchanged. For a report on all requests placed this month, include requests still waiting at the end of the month. The time already spent waiting gives a lower bound on the eventual wait if the request is fulfilled.
+
+**AG‑5 — Grading two batches.** Inspectors have rated one item poor and one good in A, both fair in B. Half of A and all of B reach fair or better. Half of A and none of B reach good. To favour A by mean code, make the upper gap larger. With codes 1, 2, 4 the means are 2.5 and 2. With codes 1, 3, 4 the means are 2.5 and 3. If A’s poor item had instead earned fair, A would tie at the first mark and lead at the second under the same grading rule. Now A would lead under every increasing coding (§4.3 S5). If the purchaser accepts a batch only when every item reaches at least fair, check the lowest grade in each batch.
 

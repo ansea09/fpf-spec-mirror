@@ -6,12 +6,12 @@ section_id: "C.25:18"
 section_title: "Bundle Decomposition and Comparison Law"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__019_bundle-decomposition-and-comparison-law.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:18 — Bundle Decomposition and Comparison Law"
-line_start: 73753
-line_end: 73773
+line_start: 73905
+line_end: 73925
 dependencies:
   - "A.15"
   - "A.18"
@@ -41,7 +41,7 @@ keywords:
 Align each measure with the corresponding measure, each scope with its scope, and likewise mechanisms, statuses, windows and evidence. Check the relation between them. A mechanism on one side cannot stand in for measured performance on the other.
 
 #### C.25:18.2 - Narrow slice versus whole family
-Identify a published slice as one contributor to the source claim. **What would the summary have to preserve?** Take two realizable cases with the same summary. If the answer or required justification differs, keep the distinction or restrict the use. Show how to obtain the required result from the summary throughout the proposed range (§13).
+Identify a published slice as one contributor to the source claim. **What must readers still be able to tell from the summary?** Trace how the summary was made. Look for two possible cases giving the same summary. If it pools test results, try moving a failure from one reply to another without changing the totals (§5). For other summaries, vary a feature the calculation omits or change several contributions so their effects cancel. Check that both cases can occur and still give the same summary. If the answer or required justification differs, keep the distinction or restrict the use. Show how to obtain the required result from the summary throughout the proposed range (§13).
 
 **Can one service replace another across different continuations?** Compare services supplying the same usable result, followed by the same work requiring `k` free units of an interchangeable resource. Each service needs `h` units at its peak, then keeps `d` of them through the remaining work, with `0 ≤ d ≤ h`. With sequential use and these as the only limits, the requirement is `max(h, d + k)` (C.24 §4.1). Assume exact requirements and a fixed pair for each service throughout the family.
 

@@ -6,12 +6,12 @@ section_id: "A.15:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15/A.15__001_intro.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.15 — System-Role–Method–Work Alignment"
   - "A.15:intro — Intro"
-line_start: 33618
-line_end: 33668
+line_start: 33747
+line_end: 33797
 dependencies:
   - "A.10"
   - "A.13"
@@ -69,7 +69,7 @@ keywords:
 > **Status:** Stable
 > **Normativity:** Normative unless marked informative
 
-**At a glance.** Use this pattern to coordinate future work or to establish who did what. For a future undertaking, start with what someone needs to receive and choose the contributions, Methods, intended performers and conditions that make it possible. For an occurrence, identify the performer and the Method enacted. When one system acts through another, §4 shows how to establish each contribution. A precise actual-performer claim reuses the A.13 core and A.15.1 independently admits the dated Work. F.6 uses that same obtaining assignment when precise assignment-bound attribution is required. An agency characteristic profile remains conditional on its receiving use.
+**At a glance.** Use this pattern to coordinate future work or to establish who did what. For a future undertaking, start with what the recipient needs to do. Work back to what must reach them and when. Choose contributions, Methods and intended performers that can supply it together, allowing for what you can arrange and what lies outside your control. For an occurrence, identify the performer and the Method enacted. When one system acts through another, §4 shows how to establish each contribution. A precise actual-performer claim reuses the A.13 core and A.15.1 independently admits the dated Work. F.6 uses that same obtaining assignment when precise assignment-bound attribution is required. An agency characteristic profile remains conditional on its receiving use.
 
 **Use this when.** Use A.15 when you need to connect classification or assignment, Method, capability, planning and performed Work while keeping the claims distinct. For planning, work back from what someone needs to receive and by when. At each handoff, what must the next performer be able to use? For past work, start with the claim to be checked. What would the operation have left behind, and who could have observed it? Consider which accounts fit the evidence (§4).
 

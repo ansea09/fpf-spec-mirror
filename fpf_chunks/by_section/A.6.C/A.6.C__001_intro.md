@@ -6,12 +6,12 @@ section_id: "A.6.C:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.C/A.6.C__001_intro.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.C — Contract Unpacking for Boundaries"
   - "A.6.C:intro — Intro"
-line_start: 17691
-line_end: 17709
+line_start: 17811
+line_end: 17829
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -66,7 +66,7 @@ keywords:
 
 **Use this when.** Use `A.6.C` when words such as *contract*, *promise*, *guarantee*, *SLA*, or *interface agreement* leave a consequential ambiguity about what was promised, instituted, governed, performed, produced, delivered, accepted, or evidenced. Also use it when several clear statements and acts have to be connected to decide whether an order is complete or who still owes work. When a recipient needs a result by a deadline, §4.3.1 helps test whether every way of meeting the terms will suffice and to derive what to ask of a missing supplier.
 
-**First useful move.** For a wording problem, rewrite the relevant assertion to identify its subject, predicate, operands and governing source. Keep the participants, values and conditions on which the assertion depends. For a decision about an order, begin with the undertaking in force and the facts that could change the recipient's decision. Use the corresponding questions in §4.1.
+**First useful move.** For a wording problem, rewrite the relevant assertion to identify its subject, predicate, operands and governing source. Keep the participants, values and conditions on which the assertion depends. To interpret an order or an existing agreement, recover what the recipient needs to establish or decide. Use the governing rule to find which terms took effect and what triggered any duties. Compare any requests and replies with those terms, including later changes (§4.1). For a proposed guarantee start with the result needed and any applicable deadline (§4.3.1). Use the corresponding questions in §4.1.
 
 **What changes in practice.** A reader can identify the source and subject of each claim under `A.6.B`, decide what remains due under the terms in force and find choices that could defeat a proposed guarantee. Familiar contract language can remain in Plain prose.
 

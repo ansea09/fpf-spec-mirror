@@ -6,12 +6,12 @@ section_id: "G.8:9"
 section_title: "Common Anti‑Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.8/G.8__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.8 — Package Method-Family Admissibility Rules and Evidence (SoS-LOG)"
   - "G.8:9 — Common Anti‑Patterns and How to Avoid Them"
-line_start: 158590
-line_end: 158606
+line_start: 159076
+line_end: 159092
 dependencies:
   - "A.10"
   - "A.21"
@@ -45,17 +45,17 @@ keywords:
 ### G.8:9 - Common Anti‑Patterns and How to Avoid Them
 
 * **Anti‑pattern:** Embedding thresholds inside SoS‑LOG rules or evidence descriptions.
-  **Avoid:** thresholds live in `G.4` Acceptance; bundle only cites clause ids.
+  **Repair.** Find the applicable thresholds in `G.4` Acceptance. If one is missing, have it set there by the responsible party. In the bundle cite the clause ids and leave the thresholds with their source.
 
 * **Anti‑pattern:** Treating illumination/QD telemetry as a hidden scalar score that changes dominance.
-  **Avoid:** keep telemetry report‑only unless explicitly promoted by a governing-pattern policy pin.
+  **Repair.** Keep telemetry report‑only unless explicitly promoted by a governing-pattern policy pin.
 
 * **Anti‑pattern:** Publishing a bundle that implies a correspondence or receiving-use conclusion without its required grounds, or omits CL/Φ pins required by the actual calibration, receiving rule, loss calculation or named assurance use.
-  **Avoid:** retain the actual channel and receiving-use grounds under G.Core:4.2.3, using `G.8:Ext.BridgeReuseWiring` for F.9 reuse. Missing required grounds block the dependent use.
+  **Repair.** Retain the actual channel and receiving-use grounds under G.Core:4.2.3, using `G.8:Ext.BridgeReuseWiring` for F.9 reuse. Missing required grounds block the dependent use.
 
 * **Anti‑pattern:** Re‑defining `PortfolioMode`/`DominanceRegime` defaults in the bundle text.
-  **Avoid:** cite each default's governing definition through `G.Core.DefaultGoverningDefinitionIndex`.
+  **Repair.** Cite each default's governing definition through `G.Core.DefaultGoverningDefinitionIndex`.
 
 * **Anti‑pattern:** Recording RSCR “reasons” as prose labels only.
-  **Avoid:** emit canonical `RSCRTriggerKindId` values per `G.Core`.
+  **Repair.** Emit canonical `RSCRTriggerKindId` values per `G.Core`.
 

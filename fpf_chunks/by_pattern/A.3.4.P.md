@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.4.P.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.4.P — Transformation Wording Repair: Recover Objects and Claims"
-line_start: 15272
-line_end: 15520
+line_start: 15394
+line_end: 15642
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -114,7 +114,7 @@ Restore the change situation in this order.
 4. **Recover the neighboring claims the passage needs.** A way of doing, performed Work, a flow structure and evidence for a result require different objects and relations. Use the selection table in 4.2 for those questions.
 5. **Use the governing relation for each neighboring value.** A neighboring object keeps its own kind and governor; state its relation to the transformation, changed referent, work, architecture candidate, or receiving use instead of placing it inside a transformation record.
 6. **Rewrite after kind and relation recovery.** Keep ordinary domain wording when it conveys the recovered kind and relation unambiguously. Keep quoted source wording within its supported source use. Use F.19 to preserve the complete claim while removing unnecessary apparatus; an unresolved meaning leaves the dependent wording unresolved.
-7. **Make the next use recoverable.** The reader should be able to use the identified object or claim under its subject pattern, retain the bounded source use, or recognize the missing basis that limits the claim.
+7. **Make the next use recoverable.** Try the rewritten sentence in the reader’s job. What could they trace, calculate or decide from it? Compare their grounds with what the source actually offers. For an account of a change, follow the report back to how it was produced. If the report sums changes over an interval, distinguish the net result from whether a change occurred at any point. Check what could have offset it and whether the record would reveal that sequence. Could a different event, or no change at all, have produced it (§4.4.1, A.3.4 §4.1.1)? Can the reader tell which event occurred, or see why that question is still open? Keep the route back to the applicable rule, original use or missing evidence.
 
 #### A.3.4.P:4.1 - TransformationWordingRepair note
 
@@ -143,7 +143,7 @@ TransformationWordingRepair:
 
 Use the actor and influence tests in 4.4 only for the claims represented in those fields.
 
-If an episteme asserts possible, intended, planned, modelled, predicted, or actual change, identify that episteme separately through C.2.1 when the passage concerns that assertion. Empirical grounding remains optional and, when used, has its own relation; neither the assertion nor its grounding relation substitutes for the actual transformation basis. Use the governing subject pattern's requirements when creating a project record, gate decision, work plan, or work occurrence.
+If an episteme asserts possible, intended, planned, modelled, predicted, or actual change, identify that episteme separately through C.2.1 when the passage concerns that assertion. Empirical grounding remains optional and, when used, has its own relation; neither the assertion nor its grounding relation substitutes for the actual transformation basis. Use the governing subject pattern to establish what to record for a project, how to decide whether an action may proceed, how to plan the work or how to establish what actually took place.
 
 #### A.3.4.P:4.2 - Subject pattern selection
 
@@ -209,7 +209,7 @@ A diagram or report, for example, may describe a transformation, state a claim a
 
 A design reader wants to trace the connections on a single-stage vapour-compression schematic. Its arrows show the refrigerant path. Its caption says, “The refrigeration circuit moves heat through the cycle.” An operator may read the same words while asking whether heat actually left the compartment during a particular interval.
 
-For the design reader, identify the compressor, condenser, expansion and evaporator loci and their connections in the selected `TransformationFlowStructure`. The same schematic can describe a unit that stood idle throughout the operator’s interval. For the operating question, establish the relevant heat transfer over that interval from the operating conditions and evidence that can distinguish the answer. Where the use of the caption is unknown, retain those readings until the surrounding account or the recipient identifies the intended claim.
+For the design reader, identify the compressor, condenser, expansion and evaporator loci and their connections in the selected `TransformationFlowStructure`. The same schematic can describe a unit that stood idle throughout the operator’s interval. To relate the schematic to the installation, check what the arrowheads mean in the drawing and follow the actual connections at the evaporator. In normal operation the refrigerant circulates. Heat can enter it there from the compartment and leave it at the condenser. For the operating question, establish whether heat left the compartment during that interval. To credit the circuit, check the transfer from the compartment to the evaporator (§5.5). Where the use of the caption is unknown, retain those readings until the surrounding account or the recipient identifies the intended claim.
 
 #### A.3.4.P:5.2 - Neural-network block
 
@@ -244,7 +244,7 @@ TransformationWordingRepair:
   RemainingReaderUse: use `E.18` for `RefrigeratorHeatTransferFlowStructure-1`; open the applicable subject pattern when an additional claim is needed.
 ```
 
-For the designer, the repaired caption reads “Follow the refrigerant from the compressor to the condenser, through the expansion device to the evaporator, and back to the compressor.” If the supplied drawing shows only the four positions, identify them and obtain the connections before claiming a path. To determine whether heat left the compartment during the operator’s interval, use observations of heat transfer or an applicable account relating the observed conditions to heat transfer. A compressor can run with the evaporator out of thermal contact with the compartment. Its motor log alone leaves the operator’s question open.
+For the designer, the repaired caption reads “Follow the refrigerant from the compressor to the condenser, through the expansion device to the evaporator, and back to the compressor.” If the supplied drawing shows only the four positions, identify them and obtain the connections before claiming a path. To decide whether the evaporator removed heat over the interval, use a directional measurement or a model connecting the observed conditions to that transfer. An energy balance on the compartment can give the net transfer to the evaporator if the change in stored energy and all other transfers are known. To detect a shorter episode of removal even if a reverse flow could cancel it, look for observations within the interval. For example, if the only transfers are a known heat gain and heat leaving through the evaporator, subtract the increase in stored energy from the gain. Check for other transfers, such as warm goods brought in. A steady temperature alone can be consistent with removal balancing a heat gain. A compressor can run with the evaporator out of thermal contact with the compartment. Its motor log alone leaves the operator’s question open.
 
 ### A.3.4.P:6 - Bias-Annotation
 

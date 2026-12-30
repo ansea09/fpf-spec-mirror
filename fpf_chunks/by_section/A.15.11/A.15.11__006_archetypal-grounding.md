@@ -6,12 +6,12 @@ section_id: "A.15.11:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.11/A.15.11__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.15.11 — Make Methods Noticeable in Work"
   - "A.15.11:5 — Archetypal Grounding"
-line_start: 38198
-line_end: 38261
+line_start: 38239
+line_end: 38302
 dependencies:
   - "A.15"
   - "A.15.7"
@@ -53,7 +53,7 @@ At the existing model-review step, the organization makes a question available: 
 
 The assistant obtains the relevant modeling instruction. For that record, it evaluates the proposed model's probability of a value below 5 instead of treating 5 as an observed value.
 
-If the documentation instead says that values below 5 are absent from the dataset, the receiving calculation changes. The cue has exposed a condition to investigate; the modeling method determines the calculation. If documentation is unavailable, the result is a missing fact, not a guessed observation procedure.
+If the documentation instead says that values below 5 are absent from the dataset, there is no “below 5” row to count. Suppose every value at least 5 is retained and nothing else affects selection. For a probability among retained values, keep only the part of the requested range at or above 5. Divide its model probability by the model probability of a value at least 5, provided that denominator is positive. If the number omitted is also known, it supplies further information about the original population. The cue has exposed a condition to investigate; the modeling method determines the calculation. If documentation is unavailable, the result is a missing fact, not a guessed observation procedure.
 
 The assistant's access to this question is part of the configured work. This case establishes neither parameter learning nor recognition without the provided question.
 

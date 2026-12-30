@@ -6,12 +6,12 @@ section_id: "C.45:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.45/C.45__013_relations.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.45 — Design How Signs Guide Thought and Action"
   - "C.45:12 — Relations"
-line_start: 112078
-line_end: 112085
+line_start: 112454
+line_end: 112461
 dependencies:
   - "A.15.11"
   - "A.16.1"

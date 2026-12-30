@@ -6,12 +6,12 @@ section_id: "C.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2/C.2__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2 — Epistemic holon composition (KD-CAL)"
   - "C.2:4 — Solution"
-line_start: 57909
-line_end: 57967
+line_start: 57995
+line_end: 58053
 dependencies:
   - "A.1"
   - "A.10"
@@ -60,7 +60,7 @@ keywords:
 
 **KD-CAL substitution constraint:** plane preservation and **CL ≥ 2** are necessary for a substitution under this calculus; substituting **type‑structure** additionally requires **CL = 3**. These conditions do not establish suitability for the proposed use.
 
-State the substitution, direction, correspondence rule, and tolerated loss under the pattern governing the proposed use, and establish reliance separately.
+Name the account to replace and its proposed substitute. Trace the recipient’s inference back to the quantities, relations and rules it uses. Work from what the substitute supplies to what the recipient needs. State the direction of transfer. Establish what corresponds to each required item or how to obtain its contribution another way. Try the inference within the precision and exceptions allowed for this use. State the correspondence rule and tolerated loss under the governing pattern. Check the grounds for relying on the account separately.
 
 When local meanings cross semantic contexts, first test the F.9 Bridge predicate on the F.17 cells for those local meanings; keep the obtaining Bridge, bounded-use claim, and reliance result distinct. A CL value establishes no local system-role-kind membership or assignment.
 
@@ -83,7 +83,7 @@ Let **Γ_epist** compose epistemes `{Eᵢ}` for one declared claim and use. B.1.
 * **G (Claim scope).** Intersect the conditions that required premises place on the same slice. For successive stages, trace the reachable outputs into the next stage. To guarantee delivery, show how the participants can choose and finish with the information, means and authority they will have, meeting any promised deadline (A.2.6 §7.2). Keep the grounds for each supported area. Use `SpanUnion({G_path})` for independently supported areas under A.2.6 §7.3 and C.2.2's type-before-scope rule. Stronger support on the same slices leaves G unchanged. Exclude unsupported slices. Identify any gains and losses (§4.2).
 * **CL (Congruence).** Keep each traversed mapping and the ordered meaning of its declared CL visible. A chain minimum is usable where that relation's congruence rule justifies it. A notation, scope-translation, kind, plane, source-local, model-use, or evidence-reuse relation contributes only its own warranted loss. A numerical Φ needs its receiving model; a monotone table or clipped output does not supply one.
 
-When both conditions are necessary for success, their joint probability bounds the probability of success **from above**. Every success lies in the overlap. If the two conditions together suffice, every occasion in the overlap is a success. [B.1.3 §4.3](https://fpf.tools/B.1.3:4.3) derives the bounds when dependence or sufficiency is uncertain. For two independent conditions of probability 0.9 each, the overlap has probability 0.81.
+When both conditions are necessary for success, their joint probability bounds the probability of success **from above**. Every success lies in the overlap. If the two conditions together suffice, every occasion in the overlap is a success. [B.1.3 §4.3](https://fpf.tools/B.1.3:4.3) derives the bounds when dependence or sufficiency is uncertain. Independence permits multiplication for the overlap. For that product to give the probability of success when both conditions are necessary, the overlap must also suffice up to events of probability zero.
 
 A limited complementary source need not weaken existing grounds. Reconsider affected conclusions in light of contrary evidence. A proof of `A ⇒ P` can stand when evidence against A defeats its application.
 

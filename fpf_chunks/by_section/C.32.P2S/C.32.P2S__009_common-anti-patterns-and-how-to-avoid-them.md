@@ -6,12 +6,12 @@ section_id: "C.32.P2S:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.P2S/C.32.P2S__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.P2S — Problem-to-Structure Architecturing Unfolding"
   - "C.32.P2S:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 88783
-line_end: 88795
+line_start: 88971
+line_end: 88983
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -36,7 +36,7 @@ keywords:
 | Anti-pattern | Symptom | Repair |
 |---|---|---|
 | Description stop | The project stops after producing a view set, diagram, ADR-like record, or architecture description although the assignment also calls for a candidate, decision, realization or feedback path still missing. | Resume at the missing contribution. Use steps 2–5 for structures and candidates, 6–7 for comparison and decision, 9–10 for realization and 11 for feedback. |
-| Relation index P2S | The P2S artifact lists neighboring patterns but does not tell the architect what to do from pressure to subject-side actual structures recovered from facts that obtain. | Use the P2S action sequence to explain only the currently relevant links: pressure, structural uncertainty, candidates, retention or selection, decision, descriptions, method and work handoff, Work, actual changes, subject-side actual structures, feedback, and a return selected for the next question. |
+| Relation index P2S | The P2S artifact lists neighboring patterns but does not tell the architect what to do from pressure to subject-side actual structures recovered from facts that obtain. | Start with the action or answer the recipient needs. Follow its prerequisites back to the first missing connection. Use the P2S steps to explain how to supply it and follow its effects forward through the relevant links among pressure, structural uncertainty, candidates, retention or selection, decision, descriptions, method and work handoff, Work, actual changes, subject-side actual structures, feedback, and a return selected for the next question. |
 | Eval-as-decision | An eval result, score, metric, telemetry event, or dashboard value selects the architecture. | Use `C.32.ACE` for the eval, `C.16` for measurement, and `C.25` for composite quality; check other required outcomes for losses and apply step 11 if performance falls short. Use comparison, selected-set, local-choice, or `C.32.PAD` if selection or decision is current. |
 | Hidden architecture-influence basis | The transformed-side candidate is designed as if no typed Work, communication, tool, method, deployment, evidence, selected-structure, or architecture-side source constrains it. | Open the architecture-influence branch and `C.32.CONWAY`; recover every source's kind and obtaining direct relation or provisional disposition, then add candidate families that change the influence-source side, transformed side, both, or a bounded mismatch while keeping actor, Work, changed-referent, and transformation facts separate. |
 | Lost structure left silent | The description, decision, method handoff, or eval report compresses away distinctions needed for later work. | Try two arrangements consistent with the same account. If they require different conclusions, grounds or actions, find what would distinguish them (§4, step 3). Explain what the current description retains and when stronger inspection of the selected or expected structure is needed; use the structural-information slots if a record helps. |

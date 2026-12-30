@@ -6,12 +6,12 @@ section_id: "E.17.AUD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.AUD/E.17.AUD__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.17.AUD — Keep a Publication Unit Stable (PublicationUnit Stability Discipline)"
   - "E.17.AUD:4 — Solution"
-line_start: 134643
-line_end: 134757
+line_start: 135061
+line_end: 135175
 dependencies:
   - "A.16.0"
   - "A.7"
@@ -35,7 +35,7 @@ keywords:
 
 > Recover the question the unit was meant to answer. Read what it actually asks the reader to understand or do. If the two questions differ, decide what the passage contributes to the original one (C.39.QR:4.1). Name its subject, the move it carries and any boundary that changes the reader’s use. A request confined to identifying what a passage says can end with that reading.
 
-A joint decision may require two subjects and the relation between them. Keep that connection readable. A note assessing agreement between the catalog and checkout must let the reader compare the responses the catalog can return with those checkout can handle. The connected claims can share one short passage or occupy marked sections that the reader can use together. For a scope notice, simply identifying the subjects and the question can suffice.
+For a joint judgement, try answering the reader’s question from the claims about each subject. Could those claims hold and the answer change with how the subjects are related? Where one supplies the other, compare what can reach the recipient with what it can handle in the same circumstances (§4.8). Make the needed relation and its grounds recoverable, or show what is still open. The connected claims can share one short passage or occupy marked sections that the reader can use together. For a scope notice, simply identifying the subjects and the question can suffice.
 
 #### E.17.AUD:4.0 - Plain working terms
 
@@ -61,8 +61,8 @@ Check whether the reader can recover:
 
 If the publication unit changes any of those four without saying so, its interpretation has shifted, however polished the sentences look.
 
-#### E.17.AUD:4.2 - Publication-unit stability vs whole-unit requirement
-**Ordinary result.** Choose one of the following responses.
+#### E.17.AUD:4.2 - When to check the whole publication unit
+**Ordinary result.** Choose a response according to what the reader can establish and what still blocks their use. Check the whole unit when resolving a local phrase still leaves it unclear what the unit is about, what it says or where its use ends.
 - `stable for current use` when this reading settles the interpretation the reader needs,
 - `local lexical-head repair`: apply `E.17.AUD.LHR` to the overloaded head;
 - `whole-unit stabilization`: apply `E.17.AUD.OOTD` to the unit;
@@ -135,7 +135,7 @@ Working rule:
 
 #### E.17.AUD:4.8 - Keep a needed model or rationale visible
 
-If the reading depends on a model or rationale, provide its needed part here or direct the reader to a source accessible in time. Use a fuller publication or neighboring pattern when the unit cannot carry the explanation.
+Follow the reader’s question through the passage. Where a conclusion depends on a model or rationale, look for the premises and the rule that links them to the conclusion. What does each entry describe and what justifies it? For example, a list might give the responses a catalog is permitted to send, those its implementation can send or those recorded in a test. Check the applicable agreement, implementation or test records for the claim at issue. Give the needed model, interpretation and reasoning here or through a source accessible in time. Use a fuller publication or neighboring pattern when the unit cannot carry the explanation.
 
 #### E.17.AUD:4.9 - Keep stronger claims separate
 

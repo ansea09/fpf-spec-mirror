@@ -6,12 +6,12 @@ section_id: "B.5.SD:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.SD/B.5.SD__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.SD — Construct an Answer through Substantive Discussion"
   - "B.5.SD:5 — Archetypal Grounding"
-line_start: 57773
-line_end: 57802
+line_start: 57859
+line_end: 57888
 dependencies:
   - "A.3.1"
   - "B.5.RA"
@@ -30,13 +30,13 @@ The integrator asks the relevant specialist which parameter changed and whether 
 
 The participants construct three continuations. They could test the joint configuration, narrow the acceptance claim to the already supported use, or redesign the interface so the earlier evidence becomes applicable under justified conditions. A qualified engineer supplies the required model and test judgement. The lab can provide a window for the first option, and the decision maker accepts the inquiry cost.
 
-The reviewer can support the component claims under their test conditions. C7's joint behaviour remains open. Suppose C7 limits interface deflection under a 100 N load on the assembly. The proposed test applies that load, measures the deflection and compares it with the limit.
+The reviewer can support the component claims under their test conditions. C7's joint behaviour remains open. Suppose the acceptance rule for C7 specifies a maximum deflection at the interface when the assembly carries a load of 100 N. The proposed test applies that load, measures the deflection and compares it with the limit.
 
 Now another participant objects. “Our only gauge tops out at 80 N. How will you know you reached 100 N?” Assume the reading stays at 80 N for every higher load. The reviewer's conclusion stands. The proposed test changes. Running both modules together with a reading of 80 N would still leave loads of 80 and 100 N indistinguishable. Obtain a suitable gauge or an independent way to establish the load before using the window.
 
 Back in the original case, if the window disappears, revisit a narrower claim, another provider or a later release. The component results keep their original uses.
 
-Suppose instead a C6 test had established the required joint behaviour. To reuse it for C7, show that C7 preserves the relevant conditions or establish how the result transfers despite the changes. Checking just one module may suffice for a claim confined to it if the comparison establishes that its test conditions still hold. Joint evidence can also depend on its neighbour and their interface.
+Suppose instead a C6 test had established the required joint behaviour. Trace how the load reached the interface in C6 and what the instruments measured. Compare the load path, connections and measurements with those needed to judge C7. Where they differ, show how the C6 result still establishes the claim for C7 or identify what remains to be checked. Checking just one module may suffice for a claim confined to it if the comparison establishes that its test conditions still hold. Joint evidence can also depend on its neighbour and their interface.
 
 #### B.5.SD:5.2 - A community disagrees over an explanatory article
 

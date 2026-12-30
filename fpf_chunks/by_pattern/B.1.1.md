@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.1.1.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.1.1 — Dependency Structure and Relation Grounding"
-line_start: 46678
-line_end: 46879
+line_start: 46731
+line_end: 46932
 dependencies:
   - "A.1"
   - "A.10"
@@ -38,7 +38,7 @@ keywords:
 
 Use this pattern when a claim about an assembly, its architecture or its assurance depends on connections among parts, members, phases, portions or outside suppliers. A single arrow can stand for order, mapping, parthood, supply of a resource or several relations at once.
 
-**First useful move.** What change could alter the conclusion, its grounds or the decision? Identify the participants and the relation that could transmit the difference (§4.3). For instance, if a supplier stops approving releases, will the team also lose an input it needs to test them?
+**First useful move.** Take the conclusion or decision at issue. In the design, records or argument, follow a step needed to reach that conclusion. What connects it to earlier work or to another part? Try changing what the connection carries or when it holds. For a supply, trace the input back to its source and try dropping or delaying it. Follow the consequences for the result and its grounds. Check which relations could carry the effect (§§4.2–4.3). For instance, if a supplier stops approving releases, will the team also lose an input it needs to test them?
 
 **What this buys.** You can tell which dependency a change removes and what the remaining arrangement can still supply. Use §4.4 to check a handover.
 
@@ -116,7 +116,7 @@ DependencyGraphRepresentation@Context:
   publicationOrViewRef?
 ```
 
-Acyclicity, reachability, cutsets, weak links and flow are properties to examine on the graph. To use a finding about the subject, state the correspondence, what it preserves or loses and where it holds. For unresolved questions of mathematical representation, transfer or reliance use C.29.
+Acyclicity, reachability, cutsets, weak links and flow are properties to examine on the graph. To interpret a path, check the rule for drawing each edge against what the participants can supply, use or do in the work. For a delivery, follow the same item or its required transformation through the handovers. Verify that they can occur together and in time. To rule delivery out because no path exists, establish that every permitted route would appear as a path. State the correspondence and limits needed for your conclusion. For unresolved questions of mathematical representation, transfer or reliance use C.29.
 
 #### B.1.1:4.3 - Relation Grounding Guide
 
@@ -135,7 +135,7 @@ Acyclicity, reachability, cutsets, weak links and flow are properties to examine
 
 Apply a graph test only where its correspondence holds. Adjacency alone establishes no parthood. Separate paths imply independence only under a rule that warrants it. A planned step gives no evidence of execution by itself. Whole reidentification needs B.2, and an architecture claim needs the holon, selected structure and architecture relation.
 
-**What could we still produce without the supplier?** Trace a required result back to the operations that can produce it. Which inputs does each operation need **together**? Keep alternative ways separate. Can the successor carry out each proposed operation with those inputs? For example, a supplier approved proposals and provided expected answers for testing. Waiving approval lets the proposals through. If the service ends, where will the expected answers come from? Even with the answers, obtaining a test report differs from obtaining a pass.
+**What could we still produce without the supplier?** Trace a required result back to the operations that can produce it. Which inputs does each operation need **together**? Keep alternative ways separate. Can the successor carry out each proposed operation with those inputs? If you waive an approval, check which inputs the approver also supplied and whether they remain available. For the loss of a supply when an operation stops, see §5.3. Distinguish obtaining a finding from obtaining a favourable one.
 
 **What can we build from here?** Take finitely many reusable inputs, products and operations. Include versions and origins that affect use. Given the inputs together, an authorised performer can always make the product. Results stay available together and extra items cannot interfere.
 
@@ -202,7 +202,7 @@ The shop foreman needs to know whether this bracket can go to paint. In the rout
 
 | Anti-pattern | Symptom | Repair |
 | --- | --- | --- |
-| DependencyGraph as ontology | The graph is treated as the thing being built. | Name the dependency structure and relations first. |
+| DependencyGraph as ontology | The graph is treated as the thing being built. | Check what the line stands for against the design or the assembly, or follow the work it depicts. Use §4.2 for the inference from the graph and §4.3 for the relation you find. |
 | External supplier as part | Drawing a supplier inside the product is used to justify parthood. | Apply §4.3. To unpack contract wording use `A.6.C`. |
 | Mapping as parthood | A model, dashboard or digital twin is counted as a part solely because it represents the asset. | Recover the representation, publication, architecture-description or evidence relation. Check any parthood claim separately (§4.3). |
 | Order as component | A subsequent step is represented as a component of an earlier step. | Use the pattern that defines the order, method, description, or Work-occurrence claim. |

@@ -6,12 +6,12 @@ section_id: "E.17.AUD.OOTD:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.AUD.OOTD/E.17.AUD.OOTD__008_conformance-checklist.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.17.AUD.OOTD — Clarify the Primary Subject of a Publication Unit (PublicationUnit Primary-Subject Discipline)"
   - "E.17.AUD.OOTD:7 — Conformance Checklist"
-line_start: 135503
-line_end: 135525
+line_start: 135910
+line_end: 135932
 dependencies:
   - "A.10"
   - "A.15"
@@ -58,7 +58,7 @@ keywords:
 7. **CC-OOTD-7 - Neighboring-pattern boundary is explicit.**
    If an entityOfConcernRef-preserving transform, explanation, bridge, comparative-review, ontology, gate, approval, or execution claim becomes primary, use the neighboring pattern that defines or constrains that claim.
 8. **CC-OOTD-8 - Claim-bearing lens is stated when needed.**
-   If a claim or downstream use materially depends on a minimal modeling lens, `C.2.1` projection, or downstream-decision policy, state that lens, projection, or policy.
+   If a claim or downstream use materially depends on a minimal modeling lens, `C.2.1` projection, or downstream-decision policy, state the part the reader needs. When using a model, show how to identify what it describes and how the modeled relation bears on this claim (E.17.AUD §4.8). For the projection, identify the same entity on both sides (§4.1.b). For a policy, show which provision applies and why.
 9. **CC-OOTD-9 - Choose a suitable unit architecture at justified cost.**
    Retaining one unit, declaring a transition, keeping a sectioned multi-subject unit, or splitting is chosen from the current reader, use, reuse, dependencies, authority requirements, risks of misreading and costs. The author does not split to satisfy a count and does not retain a vague umbrella to avoid a necessary split.
 

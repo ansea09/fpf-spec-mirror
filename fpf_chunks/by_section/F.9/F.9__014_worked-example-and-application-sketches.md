@@ -6,12 +6,12 @@ section_id: "F.9:12"
 section_title: "Worked example and application sketches"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9/F.9__014_worked-example-and-application-sketches.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.9 — Relate Local Meanings across Contexts (Alignment and Bridge)"
   - "F.9:12 — Worked example and application sketches"
-line_start: 148013
-line_end: 148068
+line_start: 148441
+line_end: 148496
 dependencies:
   - "A.10"
   - "A.13"
@@ -87,7 +87,7 @@ Because this is an ordinary bounded evidence use and no assurance claim is made,
 
 #### F.9:12.2 - Behavioral participant and access role
 
-In a given population and period compare parties represented as BPMN participants with parties assigned the named RBAC role. Use those two readings for the cells. For `Partial-overlap` establish that one party belongs to both groups, another only to the first and a third only to the second. A separate bounded-use claim proposes the label "actor" for one glossary row, in the stated direction, under a rule that preserves assignment moment, enforcement locus, multiplicity, and accountability differences, with zero tolerance for reading the label as a local system-role kind or assignment occurrence. Current evidence can support that label use under A.10.
+In a given population and period compare parties represented as BPMN participants with parties assigned the named RBAC role. Use those two readings for the cells. Recover which parties each participant designation covers. If it names only a partner role, seek the evidence identifying the parties in the period or leave their identities open. Independently recover the parties assigned the access role. Match in both directions, keeping unmatched parties on each side. For `Partial-overlap` establish that one party belongs to both groups, another only to the first and a third only to the second. For each exclusion, check that the relevant source would have shown membership or establish absence on other grounds. A separate bounded-use claim proposes the label "actor" for one glossary row, in the stated direction, under a rule that preserves assignment moment, enforcement locus, multiplicity, and accountability differences, with zero tolerance for reading the label as a local system-role kind or assignment occurrence. Current evidence can support that label use under A.10.
 
 When a later claim uses the RBAC source word *role*, apply `E.10.ROLE` and first say whether it concerns access, permission, authority, a work-facing classification, an assignment, or performed Work. For access, permission, or authority, use the direct pattern for that relation. Use A.2.8.PER for granted permission while keeping actual access separate. If access wording still hides the subject or relation, use A.6.P:4.11a; if the participants and predicate are clear but no direct pattern defines the relation, return A.6.RCD `missing-governor[direct access relation]`.
 
@@ -101,9 +101,9 @@ Use F.6 only when the Bridge account or receiving use explicitly represents prec
 
 #### F.9:12.3 - Subtype notions in one structural row
 
-The endpoint senses are `OWL2:SubClassOf` under a cited OWL profile and curated-taxonomy `is-a` under one named taxonomy edition. To test `Equivalence`, align the domain and class interpretation, compare which inclusions each sense admits, and test the relevant intensional criteria in §6.1. If the profile also requires acyclicity and antisymmetry, check both. When the full equivalence test passes and its dependencies are current, the Bridge obtains.
+The endpoint senses are `OWL2:SubClassOf` under a cited OWL profile and curated-taxonomy `is-a` under one named taxonomy edition. To test `Equivalence`, align the domain and class interpretation, compare which inclusions each sense admits, and test the relevant intensional criteria in §6.1. If the profile also requires acyclicity and antisymmetry, specify the objects and relation for each check. Under [OWL 2 Direct Semantics, §2.3.1](https://www.w3.org/TR/owl2-direct-semantics/#Class_Expression_Axioms), subclass inclusion allows a class to include itself and distinct names to have equal extensions. Try a path back to the starting class. A cycle among names need not be a cycle of strict inclusions. Check what grouping equal extensions would lose before using that grouping. When the full equivalence test passes and its dependencies are current, the Bridge obtains.
 
-A second premise is still required. The C.2.1 claim names the proposed type-structure row, its source-to-receiving direction, the rule that preserves the three invariants, and zero material-loss tolerance. Only an affirmative current claim with passing A.10 reliance, or, when an actual named assurance claim is current, a B.3 `AssuranceResult` for the same use with `disposition=supported-for-use`, supports relying on the row.
+A second premise is still required. The C.2.1 claim names the proposed type-structure row, its source-to-receiving direction, the rule for carrying class inclusion and any further properties this profile prescribes for the relation, such as acyclicity and antisymmetry, and zero material-loss tolerance. Only an affirmative current claim with passing A.10 reliance, or, when an actual named assurance claim is current, a B.3 `AssuranceResult` for the same use with `disposition=supported-for-use`, supports relying on the row.
 
 A contradicted relation invariant makes the Bridge predicate false; a use-specific tolerance failure can instead make the bounded-use claim negative while the Bridge remains unchanged.
 

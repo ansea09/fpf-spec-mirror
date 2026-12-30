@@ -6,12 +6,12 @@ section_id: "A.16.0:14"
 section_title: "Filled history: a restart incident loses its scope"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16.0/A.16.0__015_filled-history-a-restart-incident-loses-its-scope.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.16.0 — Keep an Episteme's Language-State and Publication History Recoverable"
   - "A.16.0:14 — Filled history: a restart incident loses its scope"
-line_start: 39467
-line_end: 39482
+line_start: 39506
+line_end: 39521
 dependencies:
   - "A.16"
   - "A.16.1"
@@ -54,7 +54,7 @@ Here an incident note continues S0 exactly when it uses S0, keeps that System an
 | S1, a briefing composed from S0 | “Checkout is permanently undersized; add replicas.” The note specifies the intervention (AE3) and settles for now on one diagnosis (CD3). It omits both the restart window and the later success, and drops the rival explanations. | S1 has changed claim content and fails the stated edition-continuity rule. Record that failed continuation claim rather than linking it as the next valid edition. Its polish and closure establish no stronger warrant. |
 | S2, a corrected note composed directly from S0 after S1's loss is found | Retains both observations and rivals. It asks “What could explain the three timeouts after this restart? Which observation would distinguish the two proposed explanations?” It withdraws the permanent-shortage conclusion. Its explicit diagnostic structure gives `ValueSet(AE)={AE3}`; restored rivals give `ValueSet(CD)={CD2}`. | C.2.1 continuation from S0 to S2 obtains: distinct content, actual source use, same System/scheme, retained observations and an explicitly changed question satisfy the stated rule. Do not infer continuation from S1. |
 
-Recovering S0 exposes the lost scope and discarded rivals. This warrants reopening the diagnosis under A.16. Here a note at AE2 or above that preserves both rivals and the observation window suffices to start framing the diagnostic question under B.5.2.0. S2 qualifies. Check B.5.2.0 separately before claiming a `U.AbductivePrompt`. Measurement remains to be planned and performed under its own rule. Admit distinct Work when claimed. No authority to add replicas follows.
+Recovering S0 exposes the lost scope and discarded rivals. This warrants reopening the diagnosis under A.16. Here a note at AE2 or above that preserves both rivals and the observation window suffices to start framing the diagnostic question under B.5.2.0. S2 qualifies. To see how a reader could proceed, trace where each account predicts a delay. For each affected request look for a cache miss and time spent waiting for a database connection. If a miss leads to a query, both can occur. Did the wait for a connection even begin before that request timed out? If the records cannot tell, plan to capture the timings on a comparable restart. Keep the diagnosis of the original incident open where those observations cannot settle it. Check B.5.2.0 separately before claiming a `U.AbductivePrompt`. Plan and perform any further measurement the inquiry needs under its own rule. Admit distinct Work when claimed. No authority to add replicas follows.
 
 **Who omitted the alternatives?** S0 and S1 locate the loss between notes. Suppose an editor prepared S1 from a draft based on S0. Both rivals could already be missing from the draft. Compare the draft as delivered with the editor's changes. S0 alone lets the next shift reopen both explanations even if the editor's part remains unknown. If one local note already answers the receiving question, stop there (§4.3). No successor publication, fork, responsibility transfer or history of H17 is needed.
 

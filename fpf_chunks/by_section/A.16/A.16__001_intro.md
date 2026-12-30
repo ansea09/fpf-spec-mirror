@@ -6,12 +6,12 @@ section_id: "A.16:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16/A.16__001_intro.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.16 — Language-State Moves: Choose the Next Publication and Use of a Cue or Claim"
   - "A.16:intro — Intro"
-line_start: 38958
-line_end: 38979
+line_start: 38997
+line_end: 39018
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -65,7 +65,7 @@ keywords:
 
 **Start here when.** You have a cue or claim-bearing episteme and need to choose its next publication or use, including reopening or retiring it. For an early cue, preserve what is available without claiming that it already meets a downstream pattern's entry conditions.
 
-**First useful move.** Identify the cue or claim-bearing episteme and the work for which someone may use it. When the next use is still to be chosen, ask which decision, explanation or further inquiry each available publication would support, and whether the recipient needs one use, several uses together or a choice among them. For each proposed move, establish which identity case applies.
+**First useful move.** Identify the cue or claim-bearing episteme and the work for which someone may use it. If you have only the cue, return to the occasion when someone noticed it. Follow what they were trying to do and what they might now want to check or explain. If you have a claim but no intended use yet, follow one conclusion it supports. Look for work in which someone needs that conclusion or has to check it. Try each available publication there. If none supplies what is needed, use the missing contribution to design one (§4.4). Find out whether the recipient needs one use, several uses together or a choice among them. For each proposed move, establish which identity case applies.
 
 1. a precursor cue or witness is being preserved in its first typed publication;
 2. the same episteme edition is being reused as issued, reissued on another carrier or presented in another form, or

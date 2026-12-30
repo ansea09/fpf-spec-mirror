@@ -6,12 +6,12 @@ section_id: "C.33:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.33/C.33__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.33 — Assess Structural Information for Architecture Use"
   - "C.33:1 — Problem frame"
-line_start: 93298
-line_end: 93365
+line_start: 93501
+line_end: 93568
 dependencies:
   - "A.22"
   - "A.6.3.NAR"
@@ -54,11 +54,11 @@ keywords:
 
 Use this pattern when you must decide what a description or observation establishes about the organization of something and whether it answers the next architecture question. A missing connection in a diagram could be absent from the system, omitted by the diagram’s author or outside the scope of the observation. The proposed use determines whether those possibilities need to be distinguished. To rule out a connection, [check what the source covered and what would have appeared](https://fpf.tools/C.33:4).
 
-Use the same pattern when the carrier is a narrative rendering or principle-framework publication for architecture work: the carrier may preserve a problem-to-structure ordering, problem-situation architecture, solution-move architecture, candidate trade-off, decision rationale, or missing-structure cue, but it may also hide selected structures that the next architecture use still needs.
+Use the same test when reading a narrative or a framework. Trace what makes the problem difficult, how each proposed step addresses it and why the resulting arrangement was worth trying. If there is no proposal yet, check which constraints and missing contributions the account reveals. A summary may show how the parts work together, why one option was chosen or what remains to be investigated. To compare it with a rejected option you may also need the earlier designs and the grounds for the trade-off.
 
-Trace the particular connection you need through the account in hand. Which source structures does the underlying architecture description select? Which of those does the published view carry through? Recover the description, its source or an observation of the actual subject at the first point where their difference could change your answer.
+To find the connection to look for, follow one step the reader needs to take. Who or what would have to supply its input, make a choice or put it into effect? Check each dependency first against the account at hand. Where it matters, compare what the view shows with what the description includes and with what the designers or operators observed. A dependency can go missing at any of these steps (§4).
 
-Primary working reader: whoever must use one carrier or observation in architecture work without letting it stand for the whole architecture, the project decision, evidence sufficiency, or realized structure.
+The working reader may have only a description, a report, a diagram or a single observation. Here *carrier* refers to what conveys the account. A record can show that the team chose an arrangement. To find out whether it was built, look for evidence of the installation (§5).
 
 Typical entry phrases:
 
@@ -70,7 +70,7 @@ Typical entry phrases:
 "The operation observation shows the system diverged; what structure is visible enough to return to synthesis?"
 ```
 
-The first useful result states which captured structure supports the intended architecture use and which missing structure would limit it. An ordinary explanation can suffice; `StructuralInformationAdequacyNote@Context` is an optional working form. A measurement, assurance conclusion, project decision or architecture description has its own requirements. If an existing account already answers the question for this use, use it directly.
+The first useful result states what the reader can establish about the arrangement from the account, which conclusions or actions this supports and what remains unknown that could matter to that work. An ordinary explanation can suffice; `StructuralInformationAdequacyNote@Context` is an optional working form. A measurement, assurance conclusion, project decision or architecture description has its own requirements. If an existing account already answers the question for this use, use it directly.
 
 When the structured form helps, include the values needed for the intended use:
 
@@ -108,7 +108,7 @@ StructuralInformationAdequacyNote@Context:
   receivingClaimKind?:
 ```
 
-After using C.33, another practitioner can recover the captured structure and the use it supports. State missing structure, excluded uses and the question or test needed to recover it when they affect that use or a plausible continuation. Record a stable reference only when that next use must travel independently.
+Explain what you can establish about the arrangement (§4, step 4). For a connection give the participants and the relationship. If you use the form, put this account in `capturedSelectedStructure`. An arrow may tell a colleague which station sends a result to which other station. Read the legend and check how the author obtained that information before treating it as evidence of a transfer. Explain what the colleague can use this information for. If a missing connection matters now or in further work, say which use it prevents and how to check for it. Record a stable reference only when that next use must travel independently.
 
 A partial view can settle where a result must go while leaving open who can change the rule that sends it there.
 

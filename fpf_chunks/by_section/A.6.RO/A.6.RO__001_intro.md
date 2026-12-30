@@ -6,12 +6,12 @@ section_id: "A.6.RO:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RO/A.6.RO__001_intro.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.RO — Choose Which Reporting Options to Offer Together"
   - "A.6.RO:intro — Intro"
-line_start: 18891
-line_end: 18896
+line_start: 19013
+line_end: 19018
 dependencies:
   - "A.4"
   - "A.6"
@@ -23,6 +23,6 @@ keywords:
 ## A.6.RO - Choose Which Reporting Options to Offer Together
 
 > **Type:** Method pattern
-> **Status:** Draft
+> **Status:** Stable
 > **Normativity:** Guidance within the stated applicability
 

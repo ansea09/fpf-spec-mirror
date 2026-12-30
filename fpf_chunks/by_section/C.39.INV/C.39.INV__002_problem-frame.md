@@ -6,12 +6,12 @@ section_id: "C.39.INV:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.INV/C.39.INV__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.INV — Invent a Method"
   - "C.39.INV:1 — Problem frame"
-line_start: 97581
-line_end: 97590
+line_start: 97823
+line_end: 97832
 dependencies:
   - "B.5.2"
   - "B.5.2.1"
@@ -33,11 +33,11 @@ keywords:
 
 ### C.39.INV:1 - Problem frame
 
-**Use this when** you can recognise a useful result but cannot see how to produce it. Perhaps every way you know depends on the same thing you lack. Perhaps you found out why someone else succeeded and still cannot do what they did.
+**Use this when** you can recognise a useful result but cannot see how to produce it. Perhaps every way you know depends on the same thing you lack. Perhaps you found out why someone else succeeded and still cannot do what they did. If you still have to decide what would help, [follow the work with the people involved](https://fpf.tools/C.39.INV:4.1) where possible. Look for a delay, a repeated effort or something they have to undo. What might they gain or lose if it disappeared? If you start with a means and no use in mind, [find an effect it could produce](https://fpf.tools/C.39.INV:4.2) and [look for a use](https://fpf.tools/C.40.NU:4.2).
 
 A way to improve a familiar step can leave every attempt stuck. Which other step could supply its useful effect? Could you change the work so that nobody needs the missing step?
 
-**Where does the work stop?** If you have an attempt, stop just before the first step you cannot take. Imagine supplying a substitute, even a result made by hand. [Would preparing it give away a choice or use up the only chance to compare](https://fpf.tools/C.39.INV:4.5)? If so, first work out what you can try without losing that opportunity. Which contribution can you remove and still proceed? If you have only the intended result, [start with the properties it must have or what someone must be able to do with it](https://fpf.tools/C.39.INV:4.1).
+**Where does the work stop?** If an attempt stalls, go back to the first step you cannot take. Imagine supplying a substitute, even a result made by hand. [Would preparing it give away a choice or use up the only chance to compare](https://fpf.tools/C.39.INV:4.5)? If so, first work out what you can try without losing that opportunity. Which contribution can you remove and still proceed? If you have only the intended result, [start with the properties it must have or what someone must be able to do with it](https://fpf.tools/C.39.INV:4.1).
 
-You can stop with a proposal specific enough to try and a reason to expect it to work. You can also locate a condition that defeats a whole family of attempts and use it to redirect the search. If you already have a suitable method, [check what you can use directly](https://fpf.tools/C.39:4.1). If you first need to decide which opportunities merit work, [explore those uses](https://fpf.tools/C.40.NU:4).
+You can stop with a proposal specific enough to try and a reason to expect it to work. You can also redirect the search by ruling out a family of attempts. If you prove that every finite sequence of moves in that family preserves an obstacle to success, look for an existing or new action that can remove it (§4.4.1). If you already have a suitable method, [check what you can use directly](https://fpf.tools/C.39:4.1). If you first need to decide which opportunities merit work, [explore those uses](https://fpf.tools/C.40.NU:4).
 

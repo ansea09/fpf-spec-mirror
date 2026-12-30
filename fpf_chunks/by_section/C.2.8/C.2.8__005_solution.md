@@ -6,12 +6,12 @@ section_id: "C.2.8:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.8/C.2.8__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2.8 — ExtractableStructuralInformation — Structure This Reader Can Recover"
   - "C.2.8:4 — Solution"
-line_start: 61549
-line_end: 61660
+line_start: 61683
+line_end: 61800
 dependencies:
   - "A.17"
   - "A.18"
@@ -76,7 +76,7 @@ Recover the relation’s participants, predicate, polarity, modality and consequ
 
 A reader can correctly recover an unsupported assertion. To count warranted relations about the subject we need grounds in that subject. Credit a correction from memory to the reader. Prior knowledge also supplies vocabulary, notation and inference. ESI includes familiar structure the expression exposes. For attribution preserve the first response, actual help and returns to source.
 
-**What can the reader recover without the illustration?** Set the demonstration aside. Starting with the information the work provides, recover how to select the relevant relation, apply it and justify the result. Follow any explanation the reader is directed to and can use. Where did a required step come from? If the demonstration alone supplies it, express the step and the conditions that warrant it in the general account. Restore the demonstration to show how to recognize or apply that step. To judge how much it helps readers, compare actual readings under §4.5.
+**What can the reader recover without the illustration?** Set the demonstration aside. Starting with the information the work provides, recover how to select the relevant relation, apply it and justify the result. Follow any explanation the reader is directed to and can use. Where did a required step come from? If the demonstration alone supplies it, express the step and the conditions that warrant it in the general account. Preserve any evidence, proof or counterexample in the passage for what it establishes. Show how to recognise or apply the step when the task calls for a demonstration or a prepared reader could still miss it. To judge how much it helps readers, compare actual readings under §4.5.
 
 **Does a clearer presentation leave the intended choice open?** Work back to the first selection the reader should make. Who supplied the material, paired the items and proposed the comparison? If the arrangement already selects what to compare, observe what the reader can do with that selection. To assess who found the distinction, [return to the work before the selection](https://fpf.tools/Library.Reference:9.3.2.2). Improving one result can remove the occasion for observing the other (§§5.1, 5.5).
 
@@ -84,7 +84,7 @@ A reader can correctly recover an unsupported assertion. To count warranted rela
 
 Keep track of **which relations** the reader recovers correctly. Under comparable conditions ESI improves if the reader recovers every selected relation as before and adds another. If each adds something, keep the trade-off unless a justified scale resolves it. Equal counts may hide a decisive loss.
 
-**What can I measure on the next reading?** Choose the required distinctions before seeing the responses. Trace each distinction to the step that uses it. Try changing a participant, condition or direction there while keeping the other requirements compatible. Derive the answer again. Where possible, contrast a change that alters the inference with a nearby one that leaves it intact. If no such pair is admissible, state which comparison remains untested. Check the participants, direction, condition and consequence recovered. If the reader needs relations together, include the combined inference as a separate question. Count it once even when repeated.
+**What can I measure on the next reading?** Choose the required distinctions before seeing the responses. Trace each distinction to the step that uses it. Try changing a participant, circumstance or direction there. Keep the case possible under the rules and dependencies of that work, including any changes that must go together. Derive the answer again. Where possible, contrast a change that alters the inference with a nearby one that leaves it intact. If no such pair is admissible, state which comparison remains untested. Check the participants, direction, condition and consequence recovered. If the reader needs relations together, include the combined inference as a separate question. Count it once even when repeated.
 
 **Who knows the question while choosing the material?** To assess one selection for several requests, keep it fixed as requests change. Suppose the reader takes the first statements up to a limit, and each requested result needs a known set of statements which together suffice. Each statement occurs once. Mark the union of those sets. Every adequate prefix must contain all the marks. A writer free to reorder can put them first, so their number gives the minimum. With fixed order, read through the last mark or stop immediately if none are required. If the writer knows the request in advance, mark only what that request needs (§5.3). If another derivation is possible, check necessity again.
 
@@ -106,13 +106,19 @@ For unaided recognition keep the first response before helping. For a cold readi
 
 For each reader and expression record which distinctions they recovered. Compare expressions for equally prepared readers doing the same work with comparable access. To compare preparation, hold expression, work and access steady. If one reading teaches the next, compare first readings in similar groups or study the sequence as a lesson.
 
+**Did the passage supply the rule?** Before testing the reader, work out what the instruction should let them do. Where possible, establish this independently. Use the agreement, the way an instrument works or the procedure that produced the record. If the issue is what the author meant, seek the author's directions or earlier work. When all you have is the passage, you can still test which readings it allows. Leave open any question about the author’s intentions that these readings leave unsettled.
+
+Set the comparison to match the claim. Change the words alone to try another way to explain the same work. Change the rule to see whether readers follow the difference. For a comparison without the passage, work out which answers the remaining material warrants. Ask what the reader can establish from that material alone and why. If the rule is missing and different rules give different answers, recognising that gap can be the right result. A guess can match the omitted rule by chance. Shuffling the words can leave clues too. If readers already succeed without the passage, it might still save time or help them explain their choice. Check the benefit you claim. To investigate the effect of the instruction, allow for differences between readers, tasks and earlier exposure. For instance, within groups with comparable preparation, assign versions at random, keep the other material and time available alike and estimate how uncertain the observed differences are (for study design see [RMP.2 §4.4](https://fpf.tools/RMP.2:4.4), for analysis [RMP.5 §4.2](https://fpf.tools/RMP.5:4.2)).
+
+For the comparison with a different rule, start where a reader must act or give reasons. Trace that step back to what the passage tells them. Try reversing who gives something to whom, changing who can see it or moving the event across the time when it is needed. Choose a change the practice allows. Work through both versions independently and find a job in which following the two rules would lead to different actions or require different reasons. Check that each version makes sense on its own. Give each reader the material for one version before showing any alternative. To test discovery of a rule, give access to evidence from which it can be inferred. When the evidence leaves several rules open, find where their consequences differ and check whether the reader has grounds for distinguishing them. To test recognition of the need to investigate, leave even that inquiry for the reader to initiate. [Section 5.6](https://fpf.tools/C.2.8:5.6) illustrates the comparison.
+
 If access to help is at issue, compare the same difference in assistance at each level of relevant prior knowledge. Keep track of what the help supplied. Did it supply a missing premise, make a connection visible or teach a way to seek it? To assess the last claim, look for use of that way on fresh material. Distinguish a change of particulars from a change in the relation the reader has to recognise (§5.1).
 
 Recovery of every required relation reaches the upper limit for that reading. One success alone cannot establish reliability across readers. A failed attempt leaves untried alternatives open. Derive bounds from the procedure where possible. For transfer or robustness seek a derivation or comparison covering the variation. Obtain a further reading if commissioned or still needed. Success with help establishes only the assisted result.
 
 #### C.2.8:4.6 - Relation to epiplexity and MDL
 
-To estimate ESI by a coding model, map the episteme and expression to data D, the observer’s operations to a model class and the selected structure to what the model term measures. What survives the mapping (C.29)? How is prior knowledge given? Conditional program length may omit familiar structure the reader recovers.
+To estimate ESI by a coding model, map the episteme and expression to data D, the observer’s operations to a model class and the selected structure to what the model term measures. Check that the model term captures the dependency the observer needs (C.29). For example, vary the rule for when the operator must wait for confirmation. A program that predicts the familiar wording under either rule may leave that choice open. How is prior knowledge given? Conditional program length may omit familiar structure the reader recovers.
 
 Finzi et al.'s computational epiplexity selects a time-bounded probabilistic program by a two-part coding criterion. Writing D for the model's data variable gives:
 

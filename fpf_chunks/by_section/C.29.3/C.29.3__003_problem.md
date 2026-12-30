@@ -6,12 +6,12 @@ section_id: "C.29.3:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.3/C.29.3__003_problem.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.29.3 — Computational Realization"
   - "C.29.3:2 — Problem"
-line_start: 80683
-line_end: 80690
+line_start: 80861
+line_end: 80868
 dependencies:
   - "A.3.3"
   - "A.6.1"
@@ -23,7 +23,7 @@ keywords:
 
 ### C.29.3:2 - Problem
 
-An abstract operation can be well defined while its proposed execution changes the question. The integer 63,662 can be the right calculated command and be delivered as -1,874 by an overflowing signed field. A circuit can correctly average two voltages while its user reads that average as their sum. Two attendants can each follow the same capacity rule while admitting twice the intended number of visitors through duplicated stocks.
+An abstract operation can be well defined while its proposed execution changes the question. Check which input distinctions reach the system (§5.1). Derive the operation it performs and interpret its output (§5.2). For simultaneous uses, trace what is shared and what each user can still do (§5.3).
 
 The failure can occur before execution, during intermediate actions or when the result is interpreted. More arithmetic at the middle of the calculation leaves those failures in place. A successful trace of one input can also leave another required input outside the representable range, or omit an interleaving that breaks a shared-state assumption.
 

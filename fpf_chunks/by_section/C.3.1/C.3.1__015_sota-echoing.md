@@ -6,12 +6,12 @@ section_id: "C.3.1:13"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.1/C.3.1__015_sota-echoing.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.3.1 — Kind Identity and Subkind Relations (U.Kind and U.SubkindOf)"
   - "C.3.1:13 — SoTA-Echoing"
-line_start: 62500
-line_end: 62503
+line_start: 62654
+line_end: 62657
 dependencies:
   - "A.1"
   - "A.11"
@@ -44,5 +44,5 @@ keywords:
 
 ### C.3.1:13 - SoTA-Echoing
 
-For a closed inventory the exhaustive branch can use records that cover every possible exception (§4.1). [Incremental checking of SQL assertions](https://doi.org/10.1016/j.is.2025.102550) treats changes to stored data. In §5 the rule itself may change. Derive the affected cases from what the change means. A single change to the key may affect an entire plant. An open-domain claim still needs criterion entailment.
+For a closed inventory the exhaustive branch can use records that cover every possible exception (§4.1). [Incremental checking of SQL assertions](https://doi.org/10.1016/j.is.2025.102550) treats changes to stored data. In §5 the rule itself may change. Derive the affected cases from what the change means. One change to a shared condition can affect every candidate (§7). An open-domain claim still needs criterion entailment.
 

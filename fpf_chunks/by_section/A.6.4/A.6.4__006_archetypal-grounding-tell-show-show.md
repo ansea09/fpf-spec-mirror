@@ -6,12 +6,12 @@ section_id: "A.6.4:5"
 section_title: "Archetypal Grounding (Tell-Show-Show)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.4/A.6.4__006_archetypal-grounding-tell-show-show.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.4 — EntityOfConcern Retargeting: Judge a Bounded Use Across Different Entities"
   - "A.6.4:5 — Archetypal Grounding (Tell-Show-Show)"
-line_start: 24226
-line_end: 24247
+line_start: 24358
+line_end: 24379
 dependencies:
   - "A.10"
   - "A.15"
@@ -54,7 +54,7 @@ In a finite table, `TestedRowProjection : X -> Y` matches named inputs and takes
 
 **Does a Fourier transform change the object under discussion?** A time series and its transform can both concern sampled signal `Signal-17` (A.6.3.RT). Parseval’s equality under the applicable normalization supports an energy comparison. Use C.29 if the correspondence or its limits are in doubt.
 
-Suppose instead the receiving episteme concerns a distinct spectral distribution `Spectrum-17`. How was the distribution obtained? How does r relate claims about `Signal-17` to those about `Spectrum-17`? Which peak comparison would q allow despite lost time localization? Equal total energy leaves peak location open. Two spectra can concentrate it in different bins. Check the bins and their frequency scales before judging q.
+Suppose instead the receiving episteme concerns a distinct spectral distribution `Spectrum-17`, giving only the squared magnitudes of a discrete Fourier transform. Consider a record with a single unit sample and zeros everywhere else. Move the unit to a different position in the record. Each Fourier coefficient still has the same magnitude, since only one term contributes and its phase factor has magnitude one. The full complex transform with its sampling convention would distinguish the records. The squared magnitudes cannot tell us when the pulse occurred. For a frequency peak, check how `r` assigns frequencies to bins. If `q` concerns comparing the strongest bins of two records in general, we need their relative strengths and comparable frequency scales. Equal total energy alone leaves the peak frequency open. Two spectra can concentrate that energy in different bins.
 
 **When can a prediction stand in for an observation?** A technician wants to use fitted model M to report deflection at two calibration loads. The acceptance procedure allows the substitution if the prediction at each load lies within 0.25 mm of a held-out measurement. Dataset D records held-out readings of 4.0 and 8.0 mm at those loads. M predicts 4.1 and 8.2 mm. The two discrepancies, 0.1 and 0.2 mm, satisfy the procedure, so the technician may use M for that report. For a certificate requiring the measured values, read them from D. To extend the substitution to another load, establish its accuracy there.
 

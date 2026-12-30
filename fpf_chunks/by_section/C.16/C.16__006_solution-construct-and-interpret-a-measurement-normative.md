@@ -6,12 +6,12 @@ section_id: "C.16:5"
 section_title: "Solution - Construct and interpret a measurement (Normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16/C.16__006_solution-construct-and-interpret-a-measurement-normative.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.16 — Measurement & Metrics Characterization (MM‑CHR)"
   - "C.16:5 — Solution - Construct and interpret a measurement (Normative)"
-line_start: 65966
-line_end: 66087
+line_start: 66126
+line_end: 66247
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -65,9 +65,9 @@ If a fact needed for that interpretation is unavailable, state which conclusion 
 
 #### C.16:5.1 - Name the measurand and measurement subject
 
-**M‑SUB‑1.** What must the recipient establish, explain or do? Identify the subject, the quantity or other Characteristic sought and the conditions it must describe. Which places, times and participants does the question cover? If the question leaves a choice of composition scales or levels of model abstraction, use [C.39.SA §4](https://fpf.tools/C.39.SA:4).
+**M‑SUB‑1.** What must the recipient establish, explain or do? If you must choose the quantity, take the question the recipient needs to settle. Follow the intended use to the comparison or calculation that needs a value. Try varying where, when or over what interval you would measure it. Check which variation could affect the conclusion or the work. If a limit applies throughout an interval, try varying the values within it while keeping the reported mean fixed. Could a violation go undetected (§8.3)? Identify the subject, the quantity or other Characteristic sought and the conditions it must describe. Which places, times and participants does the question cover? If the question leaves a choice of composition scales or levels of model abstraction, use [C.39.SA §4](https://fpf.tools/C.39.SA:4).
 
-**Could the same indication give different answers?** Vary what the procedure leaves open, keeping the indication and the established conditions fixed. For a claim about a whole, derive how observations of its parts constrain the required result ([C.13 §4.1.1](https://fpf.tools/C.13:4.1.1)). Check that the readings and conditions admit at least one case ([C.16.IR §4.4](https://fpf.tools/C.16.IR:4.4)). An upper bound at or below a permitted maximum then settles compliance with that maximum. To estimate the maximum actually reached, establish how far below that bound it could be. The same units and scale can serve both questions. If observations leave part of the subject open, find a relation that bounds what could happen there, extend the observations to that part or narrow the claim. For a result about a maximum, how would you obtain both an upper and a lower bound (§8.3)?
+**Could the same indication give different answers?** Vary what the procedure leaves open, keeping the indication and the established conditions fixed. For a claim about a whole, derive how observations of its parts constrain the required result ([C.13 §4.1.1](https://fpf.tools/C.13:4.1.1)). Check that the readings and conditions admit at least one case ([C.16.IR §4.4](https://fpf.tools/C.16.IR:4.4)). An upper bound at or below a permitted maximum then settles compliance with that maximum. To estimate the maximum actually reached, establish how far below that bound it could be. The same units and scale can serve both questions. If observations leave part of the subject open, find a relation that bounds what could happen there, extend the observations to that part or narrow the claim. A lower bound on a value in scope, or on an average of values in scope with nonnegative weights of total mass one, also bounds the maximum from below. For an estimate within a stated tolerance, check whether one permitted estimate would serve for every compatible maximum ([C.16.RM §4.3](https://fpf.tools/C.16.RM:4.3), §8.3).
 
 **M‑SUB‑2.** Preserve arity. An entity Characteristic has one subject; a relation Characteristic has the exact ordered tuple required by A.17. A relation reading is not silently rewritten as a unary property of one participant.
 
@@ -77,7 +77,7 @@ If a fact needed for that interpretation is unavailable, state which conclusion 
 
 **M‑CSLC‑1.** One measurement specification binds exactly one Characteristic to exactly one Scale. A reading names its Coordinate or value on that Scale, and a Level when the Scale supplies that named category or tier.
 
-**Specification identity and resolution.** Identify the specification by its operative content: the selected Characteristic and Scale, applicable unit convention, method/model requirements, applicability, calibration and uncertainty rules, and time interpretation. A description expresses that content; its filename or template label does not identify it. A changed requirement produces a changed specification.
+**Specification identity and resolution.** Identify the specification by its operative content: the selected Characteristic and Scale, applicable unit convention, method/model requirements, applicability, calibration and uncertainty rules, and time interpretation. A description expresses that content; its filename or template label does not identify it. Changing any of those rules or definitions changes the specification. A new use may call for a different specification even when the old one still applies to the original work.
 
 An application can instead bind a new specimen, instrument, calibration instance or observation window under an unchanged specification when its rules permit that variation. Retain those actual bindings in the measurement account. A `DHCMethodRef`, when used as a measurement-definition reference, resolves to this exact specification and any requested description edition, rather than to the enacted Method or dated Work.
 

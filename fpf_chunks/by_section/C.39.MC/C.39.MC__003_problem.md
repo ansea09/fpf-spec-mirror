@@ -6,12 +6,12 @@ section_id: "C.39.MC:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MC/C.39.MC__003_problem.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.MC — Continue Method Development from Changed Conditions"
   - "C.39.MC:2 — Problem"
-line_start: 101935
-line_end: 101940
+line_start: 102291
+line_end: 102296
 dependencies:
   - "A.15.7"
   - "A.22.CGUS"
@@ -26,5 +26,5 @@ keywords:
 
 A Method engineer receives knowledge in different forms: candidate accounts, source dossiers, qualified contributions, architecture proposals, descriptions, and review results. A convenient pattern sequence can hide the distinction between a result that exists, a claim awaiting support, and a next action that somebody must choose.
 
-When one condition changes, two errors follow. The practitioner may carry a stale composition or authority claim into the next action, or reopen every result because “the situation changed.” Both lose useful work: the first by relying beyond its basis, the second by repeating unaffected judgements.
+When the work, the evidence or a participant’s authority changes, either of two mistakes can cost us the benefit of earlier findings. The practitioner may carry a stale composition or authority claim into the next action, or reopen every result because “the situation changed.”
 

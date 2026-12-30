@@ -6,12 +6,12 @@ section_id: "C.39.GA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.GA/C.39.GA__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.GA — Restore a Missing General Argument"
   - "C.39.GA:5 — Archetypal Grounding"
-line_start: 100167
-line_end: 100182
+line_start: 100519
+line_end: 100534
 dependencies:
   - "C.39.RO"
   - "C.39.SA"
@@ -28,7 +28,7 @@ A guide promises to teach when an earlier inspection can support a later accepta
 
 **A different way to lose the same comparison.** Suppose the guide instead says “Check that the evidence still applies.” A title correction and a change in load both call for that check. The reader still has to invent the comparison. What did the inspection establish about the component, and what does the revised order now require?
 
-A repair the recipient can use is to identify the property that acceptance depends on, the item inspected, the conditions the inspection covered and the evidence the acceptance agreement calls for. Compare these with the changed order. If the earlier evidence establishes the required property under the conditions now in force and satisfies the agreement, use it. If the load changed, an inspection that already covered the new load can still suffice. If the earlier result leaves performance there open, obtain the missing grounds before accepting. An order for a fresh inspection creates a further obligation. The title correction illustrates one way the earlier grounds can remain sufficient. The reason for reuse also covers changes that leave those grounds sufficient in other ways. If the reader must learn to choose which property matters, let them examine the changed order and give their grounds before identifying the load for them.
+Read the revised order and the provisions it takes over by reference. Find which properties and evidence the parties agreed to use for acceptance. Where the intended use matters to that judgement, work out what the component must withstand or deliver in that use. From the inspection records recover the item inspected, the conditions covered and what was established. Compare those findings with the revised order, the agreement and any conditions of use they depend on. Reuse the evidence for each judgement it still supports on those terms. If the load changed, an inspection that already covered the new load can still suffice. If the earlier result leaves performance there open, obtain the missing grounds before accepting. An order for a fresh inspection creates a further obligation. The title correction illustrates one way the earlier grounds can remain sufficient. The reason for reuse also covers changes that leave those grounds sufficient in other ways. If the reader must learn to choose which property matters, let them examine the changed order and give their grounds before identifying the load for them.
 
 **What did the author keep the same?** The order allows the supplier to choose two parts independently. The guide claims that any two approved parts can be mounted together. Each inspection certifies the mounting positions available on that part. A common position is necessary and sufficient. The author picks two parts of the first type. Each has just positions 1 and 2. “Pick any approved part. A second one like it will fit.” What did “like it” supply?
 

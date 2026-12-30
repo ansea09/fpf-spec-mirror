@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.19.2.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.19.2 — Use-Bounded Apparatus Application"
-line_start: 69988
-line_end: 70173
+line_start: 70142
+line_end: 70327
 dependencies:
   - "A.15.1"
   - "A.15.2"
@@ -91,7 +91,7 @@ A person or an AI system can read these instructions and also perform the work. 
 
 **Decide what earlier work can supply.** Identify the result needed now. For a conclusion, trace it back to the quantities, observations or assumptions that support it. Which of them could have changed since the earlier application? Use the method to determine how the change could affect the conclusion. For a decision at a threshold, for example, current bounds may place all the values on the same side of the threshold even when the earlier estimate is out of date. That can settle the decision. A request for a new estimate would still call for a value with the stated precision.
 
-When only part of the result is known, try two possible inputs that agree on the available evidence. Could they call for different answers? If so, changing how that evidence is displayed cannot settle the question. Look for an observation whose possible readings separate the inputs at the available precision (C.16.IR §4). Can it still be made? To settle the whole question, check that the available observations together separate all cases that require different answers. If the required distinction is already recorded, expose it through the existing apparatus and check that the recipient can use it.
+When only part of the result is known, vary what the evidence leaves open. For example, try changing who approved a record while keeping its submitter fixed (§5). If incompatible answers still fit, changing the display cannot settle the question. Trace the difference to the input, assumption or act it depends on. Look for evidence or a timely observation that distinguishes the cases at the available precision (C.16.IR §4). To guarantee an exact answer, check that the available evidence together separates all cases requiring different answers. To guarantee a usable response, find one acceptable response for each entire group the recipient still cannot distinguish. Pairwise agreement can fall short. If the required distinction is already recorded, expose it through the existing apparatus and check that the recipient can use it.
 
 **Check what was commissioned.** An agreement can specify a result, an operation or both. An independent repeat, for example, can supply evidence about reproducibility. Use the earlier result for comparison and perform the repeat as agreed. Where a different procedure would serve the purpose, check whether the terms allow it and who can agree to a change (A.11.OP §4.4).
 
@@ -154,11 +154,11 @@ The extra 38 setup hours cost 2,280 minutes. At 8 minutes saved per handoff, bot
 
 **What work does the cost estimate cover?** In this example a maintenance-information System performs the configuration and application Work. A maintenance-decision System separately performs the decision Work using the selected Method. For each claim about dated Work, assume the performing System has been identified under A.13 and the Work independently admitted under A.15.1. Include the staff time for both kinds of work in each estimate, counting any shared work once. The cost comparison needs no assignment details. For a later question about who acted in a particular assignment, use F.6 with that A.13 assignment.
 
-In the example’s account of the result under A.6.1, the team identifies `MaintenanceDecisionApplication-1` as an application of `DecideMaintenance` declared by `MaintenanceDecisionMechanism-E1`. The application returns `AuditedMaintenanceDecision-1` under `DecisionResult`. Establishing which Work produced a particular record would take evidence of that production. To check the savings forecast, compare the setup and effort per comparable audited handoff with the estimates and verify the promised guarantees. Revisit the choice if the evidence changes the comparison.
+To establish what a particular application returned, identify the declared operation and establish independently which application took place. Use A.6.1 to check the binding between that application and the audited decision it returned. To attribute the record’s production, establish the Work (§4.1) and how it created that record (A.15.PROD). To check the savings forecast, compare the setup and effort per comparable audited handoff with the estimates and verify the promised guarantees. Revisit the choice if the evidence changes the comparison.
 
-**Example of using one method for a local naming decision.** A team already distinguishes the agent that submitted a record from the agent that approved it. A column headed “owner” is used only to look up the submitter. The team verifies that the column identifies the submitting agent, including when another agent approved the record. The team labels the column “submitted by” in that view. This reversible change uses the existing distinction without opening a choice among methods. If another team later needs the approver too, check whether the records identify that agent independently. A new label can expose an existing distinction. Collecting a missing observation is a different job.
+**Example of using one method for a local naming decision.** A team already distinguishes the agent that submitted a record from the agent that approved it. A column headed “owner” is used only to look up the submitter. The team traces the value written at submission and checks what an approval or later edit does to it. It confirms that the column still identifies the submitter even when another agent approved the record. The team labels the column “submitted by” in that view. This reversible change uses the existing distinction without opening a choice among methods. If another team later needs the approver too, check whether the records identify that agent independently. A new label can expose an existing distinction. Collecting a missing observation is a different job.
 
-**If the approver was never recorded,** check what evidence of approval survives before configuring a second view (§4.2).
+**If the approver was never recorded,** look for evidence linking the approval to an agent, such as a witness who saw that person approve this record. If the evidence establishes only that it was approved, the approver’s identity remains open (§4.2).
 
 ### C.19.2:6 - Bias-Annotation
 

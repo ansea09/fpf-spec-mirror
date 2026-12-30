@@ -6,12 +6,12 @@ section_id: "A.3.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1/A.3.1__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.1 — U.Method: Reusable Way of Doing with Explicit Applicability"
   - "A.3.1:5 — Archetypal Grounding"
-line_start: 11033
-line_end: 11115
+line_start: 11148
+line_end: 11230
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -44,7 +44,7 @@ keywords:
 Across the slices below, recognize a `U.Method` by a stable project answer to this question:
 
 ```text
-For these kinds of participants and conditions, what reusable way should a future enactment follow, what result or preserved condition is intended, and when should it stop?
+For which kinds of participants and circumstances should this way work? How should the performer proceed, to achieve what? Which actions are required or forbidden, what must remain possible or within limits, and when should the performer stop?
 ```
 
 **Example of identifying a comparison method.** `DuplicateDefectReportComparison` applies to two defect reports for the same product and release. Both must include symptom and version data. Stop if either is missing. Comparing symptoms and versions alone can leave repeated incidents indistinguishable. Which comparison can settle the question?
@@ -59,11 +59,11 @@ Manufacturing, optimization, proof, graph or query overread, and clinical triage
 
 **Situation.** A fab process engineer must decide whether two current SOP editions describe the same alumina-etch method before either description is cited in a work plan. The engineer needs a reusable method identification.
 
-**Reusable way and applicability.** `Etch_Al2O3` applies to alumina-coated silicon wafers whose substrate class and coating range satisfy `RecipeWindow-Al2O3-3`, using a qualified `PE-4` plasma-etcher family and the gas-mixture range declared by that window. Its generic participants are the wafer surface, qualified etcher, admitted gas mixture, and target-depth parameter. A future enactment holds the admitted pressure and temperature envelopes, adjusts exposure until the declared target-depth stop, and preserves the substrate and maximum-temperature conditions.
+**Reusable way and applicability.** `Etch_Al2O3` applies to alumina-coated silicon wafers whose substrate class and coating range satisfy `RecipeWindow-Al2O3-3`, using a qualified `PE-4` plasma-etcher family and the gas-mixture range declared by that window. Its generic participants are the wafer surface, qualified etcher, admitted gas mixture, and target-depth parameter. Suppose the recipe sets limits on silicon loss at the end and on pressure and temperature throughout exposure. The operator keeps pressure and temperature in the specified ranges and adjusts exposure to reach the target depth within the limit on silicon loss. A temperature reading at the stop alone could miss an earlier peak.
 
-**Preconditions and stop.** The method is applicable only when the wafer material and coating range are known, the selected `PE-4` calibration is current for the planned use, the admitted gas mixture is available, and the safety interlocks required by `RecipeWindow-Al2O3-3` are part of the intended setup. If the recipe fails to state the material/coating range, calibration requirement, gas mixture, target-depth stop, or preservation limits needed to identify the way, keep `alumina etch` as a method cue until that meaning is recovered. If a particular wafer or setup fails the stated range or calibration requirement, retain the identified Method and stop that planned use under its applicable admission or gate rule.
+**Preconditions and stop.** The method is applicable only when the wafer material and coating range are known, the selected `PE-4` calibration is current for the planned use, the admitted gas mixture is available, and the safety interlocks required by `RecipeWindow-Al2O3-3` are part of the intended setup. If the recipe fails to state the material/coating range, calibration requirement, gas mixture, target-depth stop, or limits on silicon loss, pressure and temperature needed to identify the way, keep `alumina etch` as a method cue until that meaning is recovered. If a particular wafer or setup fails the stated range or calibration requirement, retain the identified Method and stop that planned use under its applicable admission or gate rule.
 
-**Visible identification result.** Under effective `FabProcessScheme-2026`, where `Al2O3`, `target depth`, and `substrate preservation` have the local senses used above, the engineer can write:
+**Visible identification result.** Under effective `FabProcessScheme-2026`, where `Al2O3`, `target depth`, and `substrate preservation` refer here to the coating material, the specified removal depth and the specified limit on silicon loss respectively, the engineer can write:
 
 ```text
 MethodRef: Etch_Al2O3
@@ -73,10 +73,10 @@ GenericParticipantMeanings: wafer surface; qualified etcher; admitted gas mixtur
 MethodConcern: remove the admitted alumina layer to the declared target-depth stop
 ReusableAction: hold pressure and temperature within the declared limits, adjust exposure and stop at the target depth
 Preconditions: material and coating range known; calibration current; gas and safety setup available
-IntendedResultOrPreservedCondition: target depth reached; substrate and maximum-temperature bounds preserved
+IntendedResultOrPreservedCondition: reach target depth with silicon loss within the stated limit at the stop. Keep pressure and temperature in range throughout exposure.
 ```
 
-To finish the comparison, inspect what each instruction tells the operator to do. Suppose the first SOP tabulates the limits of `RecipeWindow-Al2O3-3` and directs the operator to end exposure at the declared target depth. The second incorporates that same window by reference and expresses the same operation and stop in prose. Both designate `Etch_Al2O3` and preserve its material, calibration, gas, temperature and substrate conditions. The two editions describe the same Method for this plan. If the second merely says “etch for the set time”, establish whether the time setting implements the same target-depth rule throughout the admitted window or prescribes a different stop. Until that relation is known, the plan cannot treat the two descriptions as interchangeable on that basis.
+To finish the comparison, inspect what each instruction tells the operator to do. Suppose the first SOP tabulates the limits of `RecipeWindow-Al2O3-3` and directs the operator to end exposure at the declared target depth. The second incorporates that same window by reference and expresses the same operation and stop in prose. Both designate `Etch_Al2O3` and specify the same substrate class, coating range, calibration, range of gas mixtures and limits on pressure, temperature and silicon loss, including when each applies. The two editions describe the same Method for this plan. If the second merely says “etch for the set time”, establish whether the time setting implements the same target-depth rule throughout the admitted window or prescribes a different stop. Until that relation is known, the plan cannot treat the two descriptions as interchangeable on that basis.
 
 For another pair of instructions, compare their operative choices and constraints at the variation that matters for the plan. A.3.2 determines whether each episteme qualifies as a MethodDescription. Authorization, actual Work, wafer change and metrology retain their own grounds under the corresponding patterns.
 
@@ -90,13 +90,13 @@ The MILP formulation and solver configuration are `U.MethodDescription` or forma
 
 #### A.3.1:5.3 - Proof or derivation
 
-`Gauss_Elimination` applies to a matrix and right-hand side over a declared algebraic domain in which the required row operations and pivots are valid. A mathematician or proof system applies equivalence-preserving row operations until solved or echelon form is reached. For a variant that normalizes each pivot by an invertible row operation, a pivot of 2 can be normalized by multiplying the row by ½ over the rationals. Over the integers, 2 has no multiplicative inverse. An implementation restricted to invertible integer row operations needs another permissible step or must stop. An unspecified domain leaves the method identification incomplete. The visible result here is a method identification that a later derivation may enact.
+`Gauss_Elimination` applies to a matrix and right-hand side over a declared algebraic domain in which the required row operations and pivots are valid. A mathematician or proof system transforms the equations to solved or echelon form. After each row operation, every solution must still solve the transformed system and every solution of the transformed system must solve the previous one. For instance, add a multiple of one equation to another, including its right-hand side. Every solution meets the new equation. Subtract the same multiple to justify the converse. For a variant that normalizes each pivot by an invertible row operation, a pivot of 2 can be normalized by multiplying the row by ½ over the rationals. Over the integers, 2 has no multiplicative inverse. An implementation restricted to invertible integer row operations needs another permissible step or must stop. An unspecified domain leaves the method identification incomplete. The visible result here is a method identification that a later derivation may enact.
 
 Recover the claim-bearing episteme expressed by a textbook explanation, proof-assistant script, or formal rule set; apply A.3.2's membership test for `Gauss_Elimination`. A concrete proof-assistant run is Work, and the algebraic structure may be a formal substrate. Using the resulting proof for a project decision additionally needs an evidence or assurance relation.
 
 #### A.3.1:5.4 - Graph or query overread
 
-A graph path, SQL query, checklist predicate, or dashboard table may itself be the current direct object or may represent a relation, state, evidence structure, provenance structure, or publication face. It supports a method identification only when the project can state the reusable action, admissible inputs, intended result, and any branch or stop condition that changes that identification. A query can itself express a reusable way to find the highest valid inlet reading recorded during a shift. Select those readings and return their maximum if any. Inferring the physical peak also needs grounds that the measurements captured it. A maintainer can recover those choices from the query and its field definitions. Running it on Monday’s shift supplies Monday’s result.
+A graph path, SQL query, checklist predicate, or dashboard table may itself be the current direct object or may represent a relation, state, evidence structure, provenance structure, or publication face. It supports a method identification only when the project can state the reusable action, admissible inputs, intended result, and any branch or stop condition that changes that identification. A query can itself express a reusable way to find the highest valid inlet reading recorded during a shift. Select those readings and return their maximum if any. A maintainer can recover those choices from the query and its field definitions. Running it on Monday’s shift supplies Monday’s result. To assess the physical peak, find out where the sensor was, when it sampled, how it was calibrated and which readings the query dropped. Could a short surge fall between samples, or could the validity filter remove the highest reading? Use justified limits on change and measurement error to bound the peak. For example, suppose every instant of the shift is within two seconds of a valid inlet sample taken during that shift. Allow up to three units of change over any such gap and one unit of measurement error. At any instant the true value is at most `3 + 1 = 4` units above the nearest such reading. So the peak is at most four units above the largest valid reading. At the instant of that largest reading the true value was at least the reading minus one. This gives a lower bound on the peak. Check the ends of the shift and any gaps left by filtering. Claim the peak itself only as precisely as that evidence warrants.
 
 Ordinary wording such as a graph “routes” or a query “calls” is usable when the operation and its participants are recoverable. Apply C.2.P.DR when a representation's form or layout is treated as sufficient to establish method order, dated Work, gate passage, or authority.
 

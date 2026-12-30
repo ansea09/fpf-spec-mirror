@@ -6,12 +6,12 @@ section_id: "C.3.4:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.4/C.3.4__002_use-this-when.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.3.4 — KindUseAdaptationDeclaration — Tailor the Use of an Existing Kind"
   - "C.3.4:0 — Use This When"
-line_start: 63002
-line_end: 63019
+line_start: 63158
+line_end: 63175
 dependencies:
   - "A.2.6"
   - "C.2.1"
@@ -25,7 +25,7 @@ keywords:
 
 ### C.3.4:0 - Use This When
 
-Use C.3.4 when a procedure needs a named local way of using an existing kind without claiming another kind. What would dropping a requirement do to an earlier refusal (§5)? Typical cases include accepting `Vehicle` candidates only when they have ABS, requiring each participant to use the same declared binding of `X-Auth` to `AuthHeader`, or combining a candidate constraint with vocabulary bindings.
+Use C.3.4 when a procedure needs a named local way of using an existing kind without claiming another kind. To reconsider an earlier refusal, recover its grounds. To assess a change that drops an extra condition, check whether the remaining conditions hold (§5). New evidence can also settle a condition left open under the same rule. Typical cases include accepting `Vehicle` candidates only when they have ABS, requiring each participant to use the same declared binding of `X-Auth` to `AuthHeader`, or combining a candidate constraint with vocabulary bindings.
 
 Pin the base `KindSignature` and name the local constraints or bindings. For a candidate, establish admissibility under both declarations before evaluating the conditions. Stop when that gives the required result. For a new stable kind use C.3.1.
 

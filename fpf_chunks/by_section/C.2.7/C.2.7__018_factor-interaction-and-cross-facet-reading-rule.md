@@ -6,12 +6,12 @@ section_id: "C.2.7:17"
 section_title: "Factor Interaction and Cross-Facet Reading Rule"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.7/C.2.7__018_factor-interaction-and-cross-facet-reading-rule.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2.7 — LanguageStateRepresentationFactorBundle — How Is the Representation Organized?"
   - "C.2.7:17 — Factor Interaction and Cross-Facet Reading Rule"
-line_start: 61481
-line_end: 61491
+line_start: 61615
+line_end: 61625
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -44,5 +44,5 @@ Before inferring one factor from another give the relation and the code or model
 A symbolic account can still be unclear (C.2.4), leave a choice open (C.2.5) or require acknowledgement by an operator (C.2.6).
 
 #### C.2.7:17.3 - Bridge reminder
-If a representation shift matters in transport across contexts, note that the shift may alter what is preserved or salient. Use `F.9` for the Bridge and its bounded-use claim when the receiving use needs a semantic relation between local senses from different contexts; use `F.9.1` only for a separate optional stance note about that claim.
+When a representation changes across practices, take a distinction the recipient needs. Interpret the source and its counterpart under their respective conventions. Can the recipient still make that distinction? For alarm codes, compare what the two decoders report and which check each instruction calls for. For a shift card, use the code list in force for the receiving shift. Will the dispatcher using `R2` direct the call to the intended crew (§13.2)? To find out what a new display draws attention to, observe what the recipient notices before prompting them. Use `F.9` for the Bridge and its bounded-use claim when the receiving use needs a semantic relation between local senses from different contexts; use `F.9.1` only for a separate optional stance note about that claim.
 

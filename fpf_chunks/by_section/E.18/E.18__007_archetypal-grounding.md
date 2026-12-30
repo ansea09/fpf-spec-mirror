@@ -6,12 +6,12 @@ section_id: "E.18:6"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18/E.18__007_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.18 — Transformation Flow Structure"
   - "E.18:6 — Archetypal Grounding"
-line_start: 136080
-line_end: 136169
+line_start: 136489
+line_end: 136578
 dependencies:
   - "A.15.1"
   - "A.15.PROD"
@@ -82,7 +82,7 @@ The actual dependence closure contains A, B, J, the consuming gate use and depen
 
 If recalculation is chosen, new A18/B18 use rM17 and C4. Their returns are (44 A,true) and (44 A,false). J18 consumes those result bindings and returns false; the new GP1 application returns block. Selecting the new occurrences yields another S18 under A.22, not a rewritten episode 17.
 
-Mixed rA18/rB17 with known different calibration editions yields false under JP1 even if both individual recognition values are true. With admissible identified arguments but an unavailable deciding value, JP1 returns unknown; with an unresolved required argument, the application is not yet established. GP1 retains that distinction while blocking continuation. Refreshing only the first detected slice cannot produce the required joint result.
+Mixed rA18/rB17 with known different calibration editions yields false under JP1 even if both individual recognition values are true. With admissible identified arguments but an unavailable deciding value, JP1 returns unknown; with an unresolved required argument, the application is not yet established. GP1 retains that distinction while blocking continuation. The mismatch alone settles failure of the same-edition test. Neither this inference nor a mixed-edition run supplies a joint application to two refreshed inputs. When such an application is due, follow both branches (§5.13).
 
 A useful short note is enough for immediate coordination:
 
@@ -99,7 +99,7 @@ A new uncertainty or suitability valuation may preserve S; substituting a select
 
 *Cooling-loop first use.* Did the loop stabilize under the emergency load, or is the reviewer asking how the team plans to test it? For the planned test, follow the WorkPlan to the specified load, measurements and setting changes. For the outcome of an actual run, find which load the loop experienced, how stabilization was defined and which observations establish whether it occurred. If the question is what brought about stabilization, trace the control-law mechanism through the commands actually applied and the response. Establish the work-to-change relation under its direct predicate or the local claim route stated in the Intent. A response also compatible with a fall in load leaves the cause open. Use the relations supported for the question to select the structure under §5.1. Locate the needed path or slice. Stop at that first useful selection when no crossing, launch, publication, comparison, cycle, refresh or assurance claim is current. An emergency-load model valuation can reuse S only while its selected constituents and obtaining relations remain unchanged.
 
-*Supply chain.* To decide whether a delivered lot can enter stock, follow that lot from receipt to its applicable incoming-inspection condition. Identify what arrived, what was checked and which result the receiving decision uses. Receipt is dated `U.Work`; the receipt record can help identify the lot. An inspection made after delivery can inform a later supplier choice if its findings apply to the supplies then being compared. To explain the choice for the order already placed, look for the information available when that choice was made. If revised quality data change a comparison or plan, follow their actual uses and update the affected publication faces.
+*Supply chain.* To decide whether a delivered lot can enter stock, follow that lot from receipt to its applicable incoming-inspection condition. Identify what arrived, what was checked and which result the receiving decision uses. Receipt is dated `U.Work`; the receipt record can help identify the lot. An inspection made after delivery can inform a later supplier choice if its findings apply to the supplies then being compared. To explain the choice for the order already placed, check what the buyer could know at the time and which grounds they actually used. Compare the order with the offers, correspondence or reasons recorded then. If revised quality data change a comparison or plan, follow their actual uses and update the affected publication faces.
 
 Suppose the receipt profile requires a gate for transfer to internal QC. When an incoming lot moves from the supplier-receipt position to the internal-QC position and its locality binding changes, record the crossing with `CrossingRef`, the A.2.6 locality fact, the rule that permits the change, and the A.21 gate. If the two labels also use different local senses, identify their F.17 cells and test the F.9 Bridge, the C.2.1 bounded-use claim, and current reliance separately.
 
@@ -119,7 +119,7 @@ E.18 defines each member's internal structure; its 5.13 refresh rule covers ever
 
 In a filling plant, metering, blending and filling can be grouped by what they contribute to the batch. To establish that one group supplied the next, trace which material or result passed between them. Two dosing pumps can supply the same blend without either waiting for the other. Where liquid recirculates, trace the return in the operating mode of interest. For the batch under investigation, follow the material through the connections actually used.
 
-The same plant can transform representations. A flowmeter produces pulse readings, a counter converts them to a volume, and a display presents that volume. To investigate an early valve closure, find which value the controller actually used, which rule selected the close command and whether the valve responded (C.43:4.1.1). Changing a display caption can correct the operator’s reading. If a process controller interprets a function-block diagram, the conversion factor in the loaded revision can change when the valve closes and how much syrup enters the vessel. To attribute a change to that setting, compare command selection at the two settings for the same input, holding other relevant conditions fixed. Link the actual command to the running revision and the batch observations. To attribute a difference in amount, follow both settings through valve response and feedback under comparable external conditions. A separate cutoff could end both deliveries at the same point. E.18.2 describes a selected flow mathematically when that is the result needed.
+The same plant can transform representations. A flowmeter produces pulse readings, a counter converts them to a volume, and a display presents that volume. If this value is used to dose by mass, check the volume calibration and the conversion to mass at the syrup density applicable to this batch. If the unit weighs the syrup directly, establish how the volume display relates to its control, if at all. To investigate an early valve closure, find which value the controller actually used, which rule selected the close command and whether the valve responded (C.43:4.1.1). Changing a display caption can correct the operator’s reading. If a process controller interprets a function-block diagram, the conversion factor in the loaded revision can change when the valve closes and how much syrup enters the vessel. To attribute a change to that setting, compare command selection at the two settings for the same input, holding other relevant conditions fixed. Link the actual command to the running revision and the batch observations. To attribute a difference in amount, follow both settings through valve response and feedback under comparable external conditions. A separate cutoff could end both deliveries at the same point. E.18.2 describes a selected flow mathematically when that is the result needed.
 
 **Which change requires approval (§5.1)?** An analytical use can change its unit binding from metres to centimetres using the applicable conversion and the actual source values. Retain those from/to values and the conversion basis. A gate is needed only if a current profile governs that change. A regulated calibration change before launch retains its applicable gate, required checks and any separate authorization. An unavailable case value remains missing information. If no governing rule states the conversion, return missing-governor.
 

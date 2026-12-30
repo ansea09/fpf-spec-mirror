@@ -6,12 +6,12 @@ section_id: "F.7:6"
 section_title: "The table"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.7/F.7__007_the-table.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.7 — Display Source-Local Comparisons in a Concept-Set Table"
   - "F.7:6 — The table"
-line_start: 147074
-line_end: 147091
+line_start: 147502
+line_end: 147519
 dependencies:
   - "A.6.9"
   - "B.3"
@@ -39,7 +39,7 @@ keywords:
 
 ### F.7:6 - The table
 
-Choose columns that make the current argument recoverable. Try removing one. Which comparison would the reader lose?
+Take the conclusion the reader needs and trace it back to the claims and conditions used together (§7). Put the distinctions the reader has to compare in adjacent columns, or start with the headings below. Try removing one column and reconstruct the argument from what remains. Restore any lost grounds or link to them where the reader can use them in time.
 
 | Comparison or use | Exact source-local entries | Obtaining relations and direction | Loss and boundary | Basis and evidence | Receiving-use conclusion |
 | --- | --- | --- | --- | --- | --- |
@@ -52,6 +52,6 @@ For a teaching contrast, **none asserted** and **keep distinct** can suffice. Fo
 2. **Relations stay direct.** For each relation, cite the pattern that defines, constrains, or tests it and the evidence supporting the claim.
 3. **Use stays separate.** “These may be compared for this report” is a claim with its own basis, not a property of the row.
 4. **Unknown stays unknown.** A blank or unresolved relation is not an invitation to infer similarity.
-5. **Loss stays visible.** If the limit needs more than one line, link to the underlying relation or evidence rather than compressing it away.
+5. **Loss stays visible.** If the limit needs more than one line, state where the comparison stops and link to the underlying relation or evidence. Include the necessary explanation if the reader must use the table on its own.
 
 

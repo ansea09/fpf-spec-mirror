@@ -6,12 +6,12 @@ section_id: "C.27.RTA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27.RTA/C.27.RTA__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.27.RTA — Relate the Timing of Work across a System and Its Creators"
   - "C.27.RTA:5 — Archetypal Grounding"
-line_start: 76534
-line_end: 76587
+line_start: 76688
+line_end: 76741
 dependencies:
   - "A.1.STM"
   - "A.15.8"
@@ -44,7 +44,7 @@ keywords:
 
 **Change the work in the same example.** A team developing the shop's checking method can make a verified two-minute check available before the first possible arrival. Even a file arriving at 11:37 can then be checked by 11:39. Printing the copies is both the operation of the shop and the creation of the client's copies. In methodological time we ask how the developers equipped the shop to check the file faster. If the shorter check becomes available only after the run, today's promise still lacks support.
 
-**Counterexample to equating the start with the choice.** Suppose instead that the first two minutes of the run are common to both designs and can overlap the original check. The team can start at 11:39, commit at 11:41 and finish the remaining 18 minutes at 11:59. The file can arrive just as late. The team has moved the point at which it needs to know the design.
+**Counterexample to equating the start with the choice.** Now suppose the shop may begin two minutes of preparation common to both designs while the original check is still in progress. These two minutes count toward the run. Only the remaining printing must await a completed check. The team can start at 11:39, commit at 11:41 and finish the remaining 18 minutes at 11:59. The file can arrive just as late. The team has moved the point at which it needs to know the design.
 
 **Remembering in the same example.** Return to the press that needs a choice at the start. Now a supplier offers a second press that can do the job in 18 minutes. A paid reservation takes one minute to arrange and must be confirmed by 11:37. Either press can start immediately after the same check. With the four-minute check the supervisor decides to reserve the second press if the file has not arrived by 11:36. Even the latest check ends at 11:41, leaving 19 minutes. An alert at 11:36 works only if the supervisor can act immediately. If recovering the decision takes another minute, the supervisor needs to prepare earlier. With the two-minute check the original press suffices. Withdraw the old instruction before it triggers an unnecessary charge.
 

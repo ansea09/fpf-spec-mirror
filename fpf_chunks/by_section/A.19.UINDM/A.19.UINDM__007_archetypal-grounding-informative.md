@@ -6,12 +6,12 @@ section_id: "A.19.UINDM:5"
 section_title: "Archetypal Grounding (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.UINDM/A.19.UINDM__007_archetypal-grounding-informative.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.19.UINDM — Indicatorization: Select Indicators Under a Declared Policy"
   - "A.19.UINDM:5 — Archetypal Grounding (informative)"
-line_start: 43545
-line_end: 43579
+line_start: 43598
+line_end: 43632
 dependencies:
 keywords:
   - "CHR suite stage indicatorize"
@@ -28,7 +28,7 @@ keywords:
 
 Resolve the policy for this use against the declared basis (§4.1). The result identifies positions. A projection to those positions retains their values and Scale meanings.
 
-Who chose the policy, and who applied it? Before passing on just the projection, vary omitted values together over admissible profiles that agree on the projection. Would it change which method you develop next (A.19.CHR:4.5.1)? Check that the two profiles are possible. In §5.4, for instance, the two temperatures describe the same reading in different units.
+If attribution matters, distinguish who chose the policy for this use, who approved it if approval was needed, and who applied it. Trace the choice to the plan, settings or act that selected the policy. Compare these and any approval with the edition and arguments actually used (§4.1, Audit). The calculation record alone may leave the choice unattributed. A manager may specify the weekly report and a program may select its columns. Before passing on just the projection, vary omitted values together over admissible profiles that agree on the projection. Would it change which method you develop next (A.19.CHR:4.5.1)? Check that the two profiles are possible. In §5.4, for instance, the two temperatures describe the same reading in different units.
 
 #### A.19.UINDM:5.2 - Show (U.System) — cross‑unit engineering dashboard
 
@@ -46,7 +46,7 @@ Downstream mechanisms can now be held to the invariant: **they may only score/co
 A research lead wants indicators for model robustness under distribution shift (different hospitals, sensors, geographies).
 
 * The declared characteristic-space basis includes many candidate metrics (accuracy slices, calibration, subgroup error, OOD detection quality).
-* The indicator choice policy is “invariance-driven”: prefer indicators whose meanings remain applicable across the selected environments; deprioritize proxies with an established environment-sensitive interpretation. For example, a constructed policy retains subgroup-error positions only when the subgroup definition, target label and error criterion match the intended comparison in each environment.
+* The indicator choice policy is “invariance-driven”: prefer indicators whose meanings remain applicable across the selected environments; deprioritize proxies with an established environment-sensitive interpretation. Trace how a case enters a subgroup and how its outcome becomes known at each site. If one site follows up only flagged cases, distinguish errors among those cases from errors in the whole subgroup. Check which cases enter the denominator and what grounds, if any, support an estimate for cases without follow-up. For example, a constructed policy retains subgroup-error positions only when the subgroup definition, target label and error criterion match the intended comparison in each environment.
 * UINDM returns the positions resolved by that policy. An unresolved choice between different position sets yields no selection. Once the positions are resolved, insufficient evidence follows the declared degrade/abstain rule. Keeping the same error definition does not establish stable model performance under distribution shift; the later evaluation needs the values and evidence for that claim.
 
 #### A.19.UINDM:5.4 - One Characteristic at two Scale positions

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.TU.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.TU — Construct a Use of an Unfamiliar Theory"
-line_start: 55376
-line_end: 55602
+line_start: 55460
+line_end: 55686
 dependencies:
   - "A.15.9"
   - "A.6.3.RT"
@@ -89,7 +89,7 @@ When a step is obscure, look up the terms in the source and read the step again.
 
 #### B.5.TU:4.2 - Recover what the theory lets you work with
 
-For this application, identify the objects, relations, given information, permitted constructions and inferential rules. Read a definition together with an operation that uses it. Ask what can be supplied as an input, what can be produced, and which property or conclusion the rule establishes.
+For this application, identify the objects, relations, given information, permitted constructions and inferential rules. Read a definition with an operation that uses it. If none is given, try applying the defining conditions to a proposed instance, or work out what the conditions imply together (§4.1). Ask what can be supplied as an input, what can be produced, and which property or conclusion the rule establishes.
 
 Follow the needed result backward to its prerequisites. Keep shared prerequisites and jointly required inputs visible. When a description names a construction without showing how to perform it, B.5.RC recovers its producing operations. When an inference remains unclear, B.5.RA recovers the reason and transitions needed by the receiving use.
 
@@ -123,7 +123,7 @@ Read the answer back in the terms of the intended use. For a construction, estab
 
 For a maximum, a valid upper bound over a wider range still holds for all eligible choices. If the allowed values are discrete, tighten the bound to the greatest allowed value at or below it when one exists. A feasible choice reaching the bound proves optimality. A target above it is excluded even if the calculation produced no usable choice (§5.3).
 
-Examine the correspondence where it matters to the required answer or action. Does a feasible mathematical answer violate a receiving condition? Could the formulation merge cases that need different answers or admit no single workable action across the group? If so, restore the distinction, change the formulation, or keep a weaker answer that remains useful.
+Examine the correspondence where it matters to the required answer or action. For a solution the theory permits, trace on paper how you would carry it out. Compare what each step would use and produce with what the job allows and the recipient could use. For a bound or an impossibility claim, check that the model covers every case to which you apply the conclusion. Could the formulation merge cases that need different answers or admit no single workable action across the group? If so, restore the distinction, change the formulation, or keep a weaker answer that remains useful.
 
 For a new physical reliance, address the model assumptions whose failure could change that use. Reuse adequate knowledge and observations. Choose further checking or acquisition under C.11.DUA when their benefit and burden are the live decision; an unresolved stronger claim need not displace a sufficient conditional answer.
 
@@ -161,7 +161,7 @@ The mechanical rule selects paths of stationary action: for every small path var
 
 Let the carriage pass `q=0` at time `0` and `q=d` at positive elapsed time `T`. Recover the operations hidden by “calculate the action”: choose a position function `q(t)`, differentiate it to obtain velocity, evaluate `L` on those values, then integrate over time. This is the constructive use developed in [SICM, §§1.3–1.4](https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/9579/sicm_edition_2.zip/chapter001.html). The following one-dimensional case uses it.
 
-Start with `q_0(t)=d*t/T`, and try paths
+To obtain a first path, try a line. The endpoint at time zero fixes its intercept at zero and the other fixes the slope at `d/T`. Thus `q_0(t)=d*t/T`. To vary it without moving the endpoints, multiply a factor vanishing at the start by one vanishing at the finish. Using dimensionless factors `t/T` and `1-t/T`, try paths
 `q_a(t)=d*t/T + a*(t/T)*(1-t/T)`, where `a` is a length. Every path has the endpoint positions. Its velocity is `v_a(t)=(d+a*(1-2*t/T))/T`. Substitution and integration give
 `S_a = m*(d*d+a*a/3)/(2*T)`.
 For `m=1 kg`, `d=2 m` and `T=1 s`, the straight path has action `2 J s`; `a=1 m` gives `13/6 J s`.
@@ -170,7 +170,7 @@ This comparison favors the straight path within the chosen family. The general a
 
 A nonzero `eta` with these endpoints has a nonzero derivative somewhere and, by continuity of the derivative, on a whole interval. Write the resulting positive change as `K`. Along the paths `q_0+c*eta`, the action is `S[q_0]+c*c*K`, whose derivative at `c=1` is `2*K>0`. Thus a nonzero displacement from `q_0` cannot be stationary. The selected motion has constant velocity `d/T`.
 
-The application has an interpreted answer: under the adopted model, passing those endpoint positions in that time entails constant velocity. A computational implementation must evaluate the path derivative in the velocity argument before integrating. It can reproduce the numerical action comparison; the displayed argument supplies the wider conclusion.
+In the adopted model, stationary action selects the constant-velocity motion between the given endpoints in the given time. To compute the action by integrating the stated Lagrangian, supply the path derivative as its velocity argument. For the family above you can instead evaluate `S_a` directly from `m`, `d`, `a` and `T`. The `a*a/3` term accounts for the variation in velocity that you would miss by using just the average `d/T`. Evaluating `S_a` reproduces the two numerical values. The argument with arbitrary `eta` supplies the wider conclusion.
 
 Suppose the engineer asks whether the same undriven model permits the two-metre trip to begin and end at rest. Its constant velocity would have to be zero throughout, so it cannot produce that displacement. This answers the feasibility question. If the engineer must also design a carriage that makes the trip, identify how it could accelerate and decelerate, model the forces available, and check the design against the required endpoints and time. A finer calculation in the undriven model would preserve the original obstruction.
 
@@ -207,7 +207,7 @@ Familiar terminology can make a supplied interpretation look independently recov
 | --- | --- |
 | Reuse a composition while overlooking how many inputs it consumes. | Recover the permitted operations and supply their inputs; in the cartesian case in §5.1, copying the input `x` supplies both arguments. |
 | Evaluate a familiar-looking expression before filling its arguments. | Construct the path, derivative and substitution required by the operation, as in :5.2. |
-| Improve a computation whose formulation omits the receiving condition. | Recover that condition. The undriven model rules out the requested trip from rest to rest. A design for making the trip must account for how the motion changes. |
+| Improve the calculation of a path while overlooking how the carriage has to start and finish. | Work the proposed calculation back to the motion it permits. Compare the velocities as well as the positions at the start and finish. The undriven model rules out the requested trip from rest to rest. A design for making the trip must account for how the motion changes. |
 | Discard an infeasible optimizer together with its valid bound. | Interpret each result separately; :5.3 retains the exclusion of value 7. |
 | Require the same depth of study for using and altering a result. | Locate the contribution the work needs, then recover or obtain the reasoning that enables it. |
 

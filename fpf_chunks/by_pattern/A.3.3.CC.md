@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.3.CC.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.3.CC — Construct a Configuration Description under Constraints"
-line_start: 14061
-line_end: 14305
+line_start: 14185
+line_end: 14429
 dependencies:
   - "A.17"
   - "A.18"
@@ -92,14 +92,14 @@ Compare the following forms using the operation the reader needs.
 | Form | How to construct and use it | When it becomes inconvenient |
 | --- | --- | --- |
 | Variables with implicit constraints | Keep the participant values and equations or predicates between them. Test a proposed tuple by substitution. | Finding a satisfying tuple can require solving coupled conditions. |
-| Parametrization | Choose parameters u and a reconstruction q = f(u) that satisfies the constraints. Perform the calculation in u and reconstruct the required participant values. | The chosen parameters may cover only part of the admitted set, repeat a configuration or become singular. |
+| Parametrization | Try solving a constraint for one participant’s value using the others. Where there is more than one solution, include the choice among them. Restrict the remaining values so that every reconstructed combination satisfies all the constraints. For a planar rigid link with a fixed endpoint, vary its angle within the permitted range and locate the other end one link length away (§5.1). Use the remaining choices as parameters u to reconstruct q = f(u). Perform the calculation in u and reconstruct the required participant values. | The chosen parameters may cover only part of the admitted set, repeat a configuration or become singular. |
 | Explicit finite set | Generate candidate tuples, retain those satisfying the conditions and inspect or compare the resulting set. | The product of value sets can become too large to enumerate. |
 
 For a parametrization, establish the coverage its use needs. If the task claims to represent every admitted configuration, explain how each can be obtained, possibly using several charts or cases. State when two parameter values represent the same configuration. A full turn of an angle repeats an orientation; treating its endpoints as unrelated can break a continuity calculation.
 
-Keep redundant coordinates when they preserve useful structure or avoid difficult elimination. To count freely variable coordinates on a smooth patch, subtract independent regular equalities and check whether the other constraints restrict the patch further. A count alone supplies neither a parametrization nor global coverage.
+Keep redundant coordinates if they make a connection easier to use, for instance the length constraint when calculating the force in the link (§5.1), or if eliminating them would be difficult. If the equalities near a configuration determine k of the n coordinates uniquely from the others, with those others free to vary nearby, you have n − k local parameters. Check any remaining restrictions. For smooth equations this count applies where the k equations have independent gradients and no further equation constrains the patch. A count alone supplies neither a parametrization nor global coverage.
 
-When replacing one representation with another, reconstruct the participant values and compare the receiving result. C.29.1 supplies a fuller transfer comparison when the replacement can change an operation or lose information. Group configurations as equivalent only when every member gives the same required answer and the required operations preserve that grouping. This mathematical construction is called a quotient. For an operation on the groups, check that choosing another member of the same group gives an equivalent result. Keep differently labeled endpoints distinct when exchanging them changes the answer.
+When replacing one representation with another, reconstruct the participant values and compare the receiving result. C.29.1 supplies a fuller transfer comparison when the replacement can change an operation or lose information. To recover an exact answer from each group, check that all its members give that answer. To find just one workable action, different lists of options can suffice if they share an action (§4.3.1). To form a quotient by an equivalence relation, put two configurations in the same group exactly when they are equivalent. To carry an operation over to those groups, check that replacing inputs by others in the same respective groups never changes whether the operation is defined or, where defined, which group contains the result. Keep differently labeled endpoints distinct when exchanging them changes the answer.
 
 ##### A.3.3.CC:4.3.1 - Which readings would let us act without knowing the whole configuration?
 
@@ -113,11 +113,11 @@ A designer can describe a configuration more precisely than the operator can obs
 
 **Why keep several cases for one configuration?** Different readings can put it in different groups. The operator can respond differently to each reading. Joining groups just because they share a possible configuration can hide a working rule. Conversely, treating all the readings possible in one configuration as if they arrived together can credit the operator with information that no single observation supplies.
 
-**Choose what to measure.** Suppose there are finitely many cases, measurements and actions. You must select the measurements in advance. Check that dropping a measurement only hides its result. The other readings, the possible configurations, and the actions and their effects must remain the same. If even one case on its own has no workable action, change the means of acting or revisit the requirement first.
+**Choose what to measure.** Suppose there are finitely many cases, measurements and actions. You must select the measurements in advance. Check that dropping a measurement only hides its result. The other readings, the possible configurations, and the actions and their effects must remain the same. If even one case on its own has no workable action, first look for another way to act or check whether changing the intended outcome would still help and who could agree to the change.
 
 1. Try a selection. If each group has a common action, you have a working rule. Otherwise take a group with no common action. For each action in turn, keep one case in that group where it would fail. A single case may rule out several. Even on this smaller set, no single action works.
 2. Which measurements give different readings somewhere among the cases you kept? Every successful selection must include at least one of those measurements. If none differs, even all the measurements together would leave the conflict.
-3. Try a selection that meets every such requirement found so far. Regroup the cases and test again. C.39 §4.3.4.2 shows how to use those requirements to find a least-cost selection when the costs are known.
+3. For each conflict found so far, include at least one measurement that distinguishes some of its cases. A measurement can serve several conflicts. Regroup the cases and test again. C.39 §4.3.4.2 shows how to use those sets of distinguishing measurements to find a least-cost selection when the costs are known.
 
 **Why this works.** Each case specifies one result for every proposed measurement. If the selected readings were identical throughout the cases you kept, the operator would have to give one response where none works. The designer can reason with the whole row. The operator has to succeed with the selected readings and whatever else is already known. If the choice of measurements changes the situation, or readings describe different times, construct the changes under A.3.3.TR §4.3.2.
 
@@ -129,7 +129,7 @@ For a small finite product, generate a tuple, evaluate the conditions and retain
 
 For equations or inequalities, solve them to the extent needed and substitute the result into the retained relations. If numerical computation is used, interpret its tolerance against the modeled condition. A small residual has a different use from a proof of equality or an established margin from a collision boundary.
 
-A configuration rejected by one condition identifies a premise to inspect. An empty admissible set under the chosen premises is also useful: it can return the task to a size, capacity, connection or requirement decision. Failure of an incomplete search to find a tuple leaves the existence question open.
+A configuration rejected by one condition identifies a premise to inspect. An empty admissible set under the chosen premises is also useful: check the assumed sizes, capacities and connections, then reconsider what the configuration is meant to make possible if that choice is open. Failure of an incomplete search to find a tuple leaves the existence question open.
 
 #### A.3.3.CC:4.5 - Carry the result into use and revise it when needed
 
@@ -214,7 +214,7 @@ Make the interpretation recoverable to the next participant, including when a co
 - Can the receiving operation obtain its required tuple, set, range or conditional impossibility from the description? Is an unfinished search reported as unfinished?
 - Are restrictions on configurations distinguished from any rate or transition conditions used?
 - When the question changes, are newly relevant quantities, identities or order retained?
-- For a guaranteed choice, could the operator take one workable action in every case that still fits the readings and other information available at the time?
+- For a guaranteed choice, when two or more cases look the same to the operator at the time of choice, can the operator take the same action in all of them and still get the required result? Check each case the operator can recognise on its own too.
 - Is support for physical reliance supplied to the extent that the decision needs, with further inquiry chosen by its possible effect on that decision?
 
 ### A.3.3.CC:8 - Common Anti-Patterns and How to Avoid Them
@@ -252,7 +252,7 @@ Lynch and Park's [Modern Robotics, section 2.3.2](https://modernrobotics.northwe
 
 **When should a finite constraint set be solved by enumeration?** Poole and Mackworth's [Artificial Intelligence: Foundations of Computational Agents, third edition, section 4.1](https://artint.info/3e/html/ArtInt3e.Ch4.S1.html) makes variables, value domains, assignments and constraints explicit. Their [section 4.2](https://artint.info/3e/html/ArtInt3e.Ch4.S2.html) compares complete-assignment testing with search that rejects a partial assignment once a relevant constraint fails. Sections :4.2-:4.4 adopt those operational forms. For the two-buffer case, nine combinations make full enumeration inexpensive; a large product calls for a solving Method that exploits its constraints. Early rejection saves search without changing the satisfying set; the remaining search can still be costly.
 
-**Which readings are needed for one choice?** Azad, Chikalov, Moshkov and Zielosko, [*Tests for Decision Tables with Many-Valued Decisions—Comparative Study*, pp. 272–273](https://annals-csis.org/proceedings/2012/pliks/140.pdf#page=2), allow several acceptable decisions per row. For an exact test, the selected columns must split every minimal collection of rows without a common decision. Section 4.3.1 first constructs the rows from the possible combinations of configuration and readings. For this test a conflict can supply a requirement even before it is minimal. The procedure in C.39 §4.3.4.2 can use conflicts as they arise, as in the [implicit hitting set method of Chandrasekaran and colleagues, §2.1](https://arxiv.org/pdf/1102.1472#page=5). The fewest readings, the least costly selection and the quickest sequence of requests can be different design questions.
+**Which readings are needed for one choice?** Azad, Chikalov, Moshkov and Zielosko, [*Tests for Decision Tables with Many-Valued Decisions—Comparative Study*, pp. 272–273](https://annals-csis.org/proceedings/2012/pliks/140.pdf#page=2), allow several acceptable decisions per row. For an exact test, the selected columns must split every minimal collection of rows without a common decision. Section 4.3.1 first constructs the rows from the possible combinations of configuration and readings. Even a conflict that has not been reduced to a minimal one tells you to select at least one column on which its rows differ. The procedure in C.39 §4.3.4.2 can use conflicts as they arise, as in the [implicit hitting set method of Chandrasekaran and colleagues, §2.1](https://arxiv.org/pdf/1102.1472#page=5). The fewest readings, the least costly selection and the quickest sequence of requests can be different design questions.
 
 Together these sources supply complementary ways to construct a configuration description. Reconsider the representation when the needed operation, configuration coverage, contact condition, participant distinctions or computational budget changes. A faster solver cannot recover a physical distinction omitted from its input.
 

@@ -6,12 +6,12 @@ section_id: "A.3.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.2/A.3.2__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.2 — U.MethodDescription: Description Episteme for a Way of Doing"
   - "A.3.2:4 — Solution"
-line_start: 13217
-line_end: 13341
+line_start: 13340
+line_end: 13465
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -56,7 +56,7 @@ keywords:
 
 #### A.3.2:4.1 - Definition
 
-`U.MethodDescription` is a same-individual dependent kind of `U.Episteme`. Membership holds when the already identified episteme has one admitted `U.Method` as its `EntityOfConcern` and its claims, interpreted under the effective `ReferenceScheme`, make at least one substantive claim about that method as a way of doing. Such a claim may state the method's transformation or enactment concern, generic participant meanings, applicability, precondition, intended effect or preserved condition, bound, or internal method composition. These are claims about method semantics, not planned assignments or actual participation. Naming the method, giving bibliographic metadata, or stating approval alone does not establish membership.
+`U.MethodDescription` is a same-individual dependent kind of `U.Episteme`. Membership holds when the already identified episteme has one admitted `U.Method` as its `EntityOfConcern` and its claims, interpreted under the effective `ReferenceScheme`, make at least one substantive claim about that method as a way of doing. Such a claim may state the method's transformation or enactment concern, generic participant meanings, applicability, precondition, intended effect, a rule for acting, a condition on what must remain possible or stay within limits during the work, a property that holds throughout an operation or at specified points in it, a bound, or internal method composition. These are claims about method semantics, not planned assignments or actual participation. Naming the method, giving bibliographic metadata, or stating approval alone does not establish membership.
 
 The C.2.1 claim content, `EntityOfConcern`, and effective `ReferenceScheme` remain the identity discriminators of the episteme; A.3.2 adds no second identity. Whether the claims are detailed, current, or reliable enough for a particular planning, enactment, comparison, audit, revision, publication, or teaching use is a separate evaluation. A new receiving use alone neither creates a new method description nor removes membership.
 
@@ -66,7 +66,7 @@ An assertion or description episteme about one dated Work occurrence may cite `m
 
 #### A.3.2:4.2 - Representation-agnostic stance
 
-Begin with the claim-bearing episteme, then distinguish how its claims are made available:
+Pick a claim in the expression. Use the legend, definitions or a worked example to tell which action, participant or condition it concerns. Where the expression shows how to obtain a result, follow an input through it. What use, if any, does the author give for that result (A.3.1.DR §4.1.2)? Keep any use you devise separately. Once you have identified the claim-bearing episteme, distinguish how its claims are made available:
 
 * an expression can represent claims through an identifiable correspondence; A.6.3.RT and A.6.3.RT.OE explain its construction, and C.29 applies only when a separate mathematical-representation choice, transfer or reliance question remains;
 * an `E.24.PUB` publication expression conveys the selected episteme for one bounded use and can conform to a reusable publication form;
@@ -89,7 +89,7 @@ Name the receiving use before asking whether this method-description edition is 
 | enacting or recording dated work | A.15.1 is the pattern for the Work occurrence; its assertion may cite `methodDescriptionRef` when the edition matters | does this edition state the method claims used by that enactment or record? Actual participants and results need their own relations. |
 | comparing, revising, or auditing claim content | C.2.1 identifies each episteme and any persisted comparison or audit result; the concrete evaluation, evidence, or assurance claim stays with its subject pattern | which method claims are preserved, absent, stale, or incompatible for this comparison or audit? |
 | revising the method | A.3.1 §4.5.1 tests what can be derived from the present method. A.3.2.DE §4.1.1 shows how to describe the choices involved. | Can the developer recover which alternatives the method permits and how the author chose among them? Would the proposed change affect the selection? |
-| publishing or teaching | C.2.1 is the pattern for the claim-bearing or teaching episteme; E.24.PUB is the pattern for publication occurrence and form; use A.15.1 only for teaching Work that happened | does this edition preserve the method distinctions needed by this audience or teaching use? |
+| publishing or teaching | C.2.1 is the pattern for the claim-bearing or teaching episteme; E.24.PUB is the pattern for publication occurrence and form; use A.15.1 only for teaching Work that happened | Which distinctions does this audience need? Try the task with the reader’s expected preparation and available help. Can the reader find the grounds for each choice and stop? For actual use, check evidence of that attempt. For independent recognition, look before any hint supplied the choice (A.3.1.WT §4.1.2). |
 
 Name the concrete receiving object and the pattern that defines or tests the current claim about it.
 
@@ -98,10 +98,11 @@ Then inspect the claim concerns that matter for that named use:
 | Claim concern | Question for the named receiving use |
 | --- | --- |
 | Method described | Which admitted `U.Method` is the episteme's `EntityOfConcern`, and under which effective reference scheme is it identified? |
-| Transformation or enactment concern | What way of changing, producing, deciding, learning, or checking does the method organize? |
+| Transformation or enactment concern | What are performers to work on? What should they do with it, decide or learn? Include work such as making, testing or maintaining something. |
 | Generic participant and boundary meanings | Which kinds of entities, resources, conditions, or interfaces may participate in a future enactment, and what method-side meaning does each have? These are semantic claims, not `RelationSignature` SlotSpecs, `OperationAlgebra` positions, planned fillers, or actual participants. |
-| Preconditions | Under which states, guards, invariants, participant conditions, or environmental conditions can the method be used? |
-| Intended effects | Which postconditions, intended effects, preserved conditions, and failure semantics are claimed for the method? |
+| Preconditions | What must be true of the participants, their circumstances and the environment for the work to start? Check the rules for starting. If the same property must hold at every repetition (an invariant), identify the first point where it is required. Show how the starting conditions or preparation establish it there (A.3.1 §4.1). |
+| Intended effects | What is to be achieved, including at each relevant exit? What counts as a failure and what follows then? |
+| Actions and limits during the work | What has to continue or stay within limits, at which steps or over what interval? Which operations does the description require or forbid (A.3.1 §4.1)? |
 | Bounds | Which latency, precision, cost, safety, reliability, uncertainty, or other local bounds constrain the method? |
 | System-role kinds and capabilities | Which local system-role kinds and capability thresholds matter for enactment? |
 | Parameters | Which values may vary between work occurrences, over which ranges, and when are they bound? |
@@ -134,7 +135,7 @@ For A.3.2 ask only: is this episteme about one admitted Method, and does at leas
 Use these claim checks instead of forcing distinct claims into one generic relation:
 
 * A **method-description membership judgment** identifies one admitted `U.Method` as the episteme's `EntityOfConcern` and finds at least one substantive claim about that method as a way of doing.
-* A **method claim** states the reusable way of doing, its participant meanings, applicability, conditions, intended result or preserved condition, and bounds.
+* A **method claim** states the reusable way of doing, its participant meanings, applicability, conditions, intended results, rules for acting, limits during the work and other bounds.
 * A **formal-substrate claim** concerns the selected formal object, structure, invariant, or mathematical declaration used for reasoning.
 * A **mechanism-declaration claim** concerns the law-governed operation family, direct subject and range fields, operation algebra, law set, admissibility predicates, and applicability. Transport, audit, realization, evaluation, and evidence-use relations remain separately governed neighboring claims.
 * A **work claim** concerns one dated occurrence independently admitted under A.15.1: each performing System with its A.13 core, including an obtaining assignment of a separately declared species, the enacted Method, temporal extent, and containing System.
@@ -159,11 +160,11 @@ Across these cases, identifying the claim and described Method allows different 
 
 A method description can express a rule declaratively, for example through a set of constraints, a graph pattern, a state predicate, a query or a policy. It may also use an e-graph or a monoidal diagram. Which order of actions, if any, does the rule require? The author of an instruction may choose an order for applying the rule. To claim that the method requires that order, show where the requirement follows from the method description.
 
-Even a representation that runs or is internally consistent may have more than one sound interpretation. If a comparison depends on variables and their bindings, surrounding context, or an e-graph kept across compiler stages, say what counts as equal. Agreement under one such rule does not by itself show whether the Method is the same, whether the claims are equivalent, or whether one episteme edition continued into another.
+Even a representation that runs or is internally consistent may have more than one sound interpretation. If a comparison depends on variables and their bindings, surrounding context, or an e-graph kept across compiler stages, say what counts as equal. Follow a variable to the declaration that gives it meaning at each use. After a rewrite, does the same occurrence still refer to the same input? Changing a bound name consistently can leave that link intact. Reusing the name of a free input can inadvertently bind it to a local value. Agreement under one such rule does not by itself show whether the Method is the same, whether the claims are equivalent, or whether one episteme edition continued into another.
 
 Use `C.2.P.DR` when a graph path, evidence path, query plan, predicate, checklist, publication face, or neighboring-pattern relation is treated as an action route by its form or layout alone. Recover the direct object or relation and any separate representation use, then check whether the source asserts the proposed order. State an ordered Method or WorkPlan as its own subject assertion with the ordering and conditions its claim defines.
 
-To turn a rule into instructions, identify the choices the rule leaves open and check what the proposed procedure still lets the performer obtain (A.3.2.DE §4.1.1). If the procedure adds a requirement, use A.3.1 §4.7 to decide which method it describes.
+To turn a rule into instructions, identify the choices the rule leaves open and check what the proposed procedure still lets the performer obtain (A.3.2.DE §4.1.1). If the procedure prescribes an extra step, fixes an order or adds any other constraint beyond the rule, use A.3.1 §4.7 to decide which method it describes.
 
 #### A.3.2:4.8 - Composite methods and independent method structures
 

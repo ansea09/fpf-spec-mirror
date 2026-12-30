@@ -6,12 +6,12 @@ section_id: "A.2.6:16"
 section_title: "Playbooks (Informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.6/A.2.6__017_playbooks-informative.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.6 — Unified Scope Mechanism (USM): Test Scope Membership and Combine Scopes"
   - "A.2.6:16 — Playbooks (Informative)"
-line_start: 8456
-line_end: 8509
+line_start: 8554
+line_end: 8607
 dependencies:
   - "A.1.1"
   - "A.15.1"
@@ -35,7 +35,7 @@ keywords:
 
 #### A.2.6:16.1 - Using a scope
 
-1. **Name the claim and exact scope.** Do not start from a context label or table.
+1. **Name the claim and exact scope.** If you have only a label or table, follow it back to the rule that put a job there (§14). Find the claim and its stated limits before judging coverage. If those limits are missing, distinguish any proposed scope from what the author actually claimed.
 2. **Name the target slice.** Bind the full independently identified slice as `targetSlice`; put the selector resolutions and translation inputs needed by this evaluation in `interpretationBasis`.
 3. **Translate only when needed.** Use ordinary designation resolution first. If the membership predicate needs translation between exact local senses, name the obtaining F.9 Bridge and the separate affirmative C.2.1 claim for this translation's direction, rule, and tolerance. Derive the scope for the target reference scheme and establish its A.10 or B.3 reliance branch before using the returned scope.
 4. **Evaluate membership.** Use the returned translated scope when step 3 derived one; otherwise use the named scope. True admits the scope condition; false stops it; unknown calls for abstention, obtaining the missing input, or narrowing the attempted use.
@@ -44,7 +44,7 @@ keywords:
 
 #### A.2.6:16.2 - Declaring and combining scopes
 
-* **Make membership conditions explicit.** Name the parameters, ranges and standard editions that affect membership. Ordinary prose can express the predicate when its meaning is recoverable; name `gammaTime` only when time affects membership.
+* **Make membership conditions explicit.** Start with the claim or use you want to cover. Trace the proposed or observed work, the argument for the claim or the intended publication back to the conditions each requires. Include restrictions on who may use the publication (§6.5). Vary conditions together where necessary. Recheck any premise that could fail. Supply other grounds there or limit the claim. Name the parameters, ranges and standard editions that affect membership. Ordinary prose can express the predicate when its meaning is recoverable; name `gammaTime` only when time affects membership.
 * **Factor common conditions.** Use Refit to normalize units and factor shared predicates while preserving membership.
 * **Partition support lines.** If you plan a **SpanUnion**, document independence up front.
 * **Publish supported scope.** Identify lost uses and justify every added slice (ΔG+), including in a revision that also removes slices.

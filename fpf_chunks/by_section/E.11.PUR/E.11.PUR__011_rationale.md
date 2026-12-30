@@ -6,12 +6,12 @@ section_id: "E.11.PUR:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.PUR/E.11.PUR__011_rationale.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.11.PUR — Pattern-Use Applicability, Recommendation, and Coordination"
   - "E.11.PUR:10 — Rationale"
-line_start: 128982
-line_end: 128993
+line_start: 129403
+line_end: 129414
 dependencies:
   - "A.10"
   - "A.15"
@@ -40,7 +40,7 @@ A set of candidate pattern uses can be unordered, partially ordered, or totally 
 
 A prerequisite-result edge can be established from the required content and selected supplier basis before the result exists. The actual result and its category-correct basis are required for current readiness, including through a reusable earlier result. A PUA closure finding makes that basis addressable when a named later reliance needs it.
 
-The alternative enabled-only edge would leave the known planning dependency unstated. This preserves graph structure without turning every explanation into a chain or minting a generic result relation.
+When one use requires a result from another, show that dependency as soon as you can justify it under §4.4. Waiting until the dependent work could start would hide the need to arrange the first contribution. For instance, planners can allow time for the test that must supply a finding, even while the result is unknown. Uses with no such order can remain unordered.
 
 Result reuse answers another question: whether an already obtained answer still serves the present concern. The direct result pattern supplies that comparison; A.10 supplies any later reliance account; and G.11 supplies currentness when it matters. Keeping those contributions separate avoids both duplicate work and a generic reuse relation that would hide why the result remains applicable.
 

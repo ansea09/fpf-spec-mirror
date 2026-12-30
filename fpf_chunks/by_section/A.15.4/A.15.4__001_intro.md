@@ -6,12 +6,12 @@ section_id: "A.15.4:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.4/A.15.4__001_intro.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.15.4 — Work-Relevant Appearance-Based Reliance Repair"
   - "A.15.4:intro — Intro"
-line_start: 35394
-line_end: 35451
+line_start: 35517
+line_end: 35574
 dependencies:
   - "A.10"
   - "A.13"
@@ -58,15 +58,15 @@ keywords:
 > **Status:** Stable
 > **Normativity:** Normative unless marked informative
 
-**At a glance.** Use `A.15.4` when a display, copied approval or generated explanation is about to justify work or reliance, but the prerequisite for that use is unclear. Ask three questions: **What am I about to do or rely on? Which fact, relation, decision, or result would warrant that use? Can I check that it holds for this case and time?** Keep the appearance at the lightest safe use until that prerequisite can be checked.
+**At a glance.** Use `A.15.4` when a display, copied approval or generated explanation is about to justify work or reliance, but the prerequisite for that use is unclear. Name the action or conclusion you want the display or text to support. For an action, look in the procedure or agreement for what entitles you to act. For a conclusion, identify what must have happened or be true for it to hold. Check what evidence each claim needs. Use §3.5 to locate the check. Trace the display to its source and compare what the source establishes with what you need for this case and time. Keep the appearance at the lightest safe use until that prerequisite can be checked.
 
 **Use this when.** Use this pattern only while appearance hides the direct object and test needed for one attempted use. If the direct question and the pattern that defines or tests it are already known, apply that pattern directly.
 
-**First output.** Start with one ordinary sentence:
+**First output.** Say what the reader wanted to establish, what the visible item can support now and what would let them go further.
 
-> This green tile points to `GateDecision-42`, but its link is stale. Use the tile only to find the current decision; do not deploy `Release-42` until that decision says `pass` for this release, target, scope, and window.
+> The link on this tile is stale, so use it to find the decision and withhold the gate-passage claim until you can establish a current pass for this release, target, scope and window (§3.1).
 
-That sentence is a complete first result for this one-prerequisite use: it identifies the attempted use, appearance, missing prerequisite, allowed use now and return condition. If the prerequisite is recovered immediately, omit the note and apply its direct rule.
+This settles what to do with the tile. The action itself may have other prerequisites or another sufficient basis. If you can recover the prerequisite immediately, omit the note and apply its direct rule.
 
 When a short worksheet is useful, unpack the same result without adding ontology:
 
@@ -103,7 +103,7 @@ These rows represent prerequisites defined by their subject patterns. When the a
 2. Name the attempted use and the subject that use concerns.
 3. What would suffice under the governing rule? Name a missing prerequisite and its test. It can stop a proposed route. If the rule offers alternatives, check them before concluding that none permits the use.
 4. Keep each independently required claim, instituted effect, relation occurrence, result, decision, assignment, evidence relation, currentness relation, or plan separately recoverable. Choose typed rows when their arrangement helps comparison or inspection.
-5. Establish one sufficient combination for the same action, participants, scope and time. Test its prerequisites together, each with its own reliance basis. Reuse applicable results and recheck changed, missing or expired premises.
+5. Establish one sufficient combination for the same action, participants, scope and time. Work back from that action to what must already hold when each participant acts. Test the prerequisites together, each on its own grounds. Check coverage over the times they must hold together (§9.1). If the source states a rule, establish both access to it and its applicability wherever the two matter separately (§3.2). Reuse applicable results and recheck changed, missing or expired premises.
 6. A relevant permission or norm conflict, gate decision, or work-entry-readiness result remains a separate prerequisite. An unresolved conflict blocks only the affected use and does not make an independently obtaining grant cease.
 
 **Not this pattern when.** Stay in A.15 when the question is only separation among the acting System, local system-role kind, classification judgment, direct `U.SystemRoleAssignment` species, `U.Method`, `U.MethodDescription`, `U.WorkPlan`, and `U.Work`. Stay in `A.15.2` for WorkPlan construction, `A.15.3` for declaration-local planned-filling content, and `A.15.5` for full-kit condition or work-entry readiness. Stay in `A.16.1` and `C.2.4` for pre-articulation cue preservation, `C.16.Q` for ambiguity about what ‘dynamic quality’ means, `A.6.A` for an action invitation, and E.17 for publication-face exposure. When the direct evidence, gate, constraint, boundary, permission, authority, Work, or other claim is already known, use the pattern and test selected by the §3 lookup instead of A.15.4.

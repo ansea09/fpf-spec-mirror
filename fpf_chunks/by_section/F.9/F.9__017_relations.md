@@ -6,12 +6,12 @@ section_id: "F.9:15"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9/F.9__017_relations.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.9 — Relate Local Meanings across Contexts (Alignment and Bridge)"
   - "F.9:15 — Relations"
-line_start: 148181
-line_end: 148200
+line_start: 148609
+line_end: 148628
 dependencies:
   - "A.10"
   - "A.13"
@@ -68,8 +68,8 @@ keywords:
 * **A.2.6.** Scope translation may use an obtaining Bridge only together with an affirmative claim naming the exact direction, scope-correspondence rule, and loss tolerance. Use A.2.6 for the translated scope and membership.
 * **A.6.1.** Use it to identify any actual operation application. The `u` designation in a Bridge claim names a proposed use and is not an application binding.
 * **A.6.5.** Relation-position labels and SlotSpec claims remain governed by slot discipline.
-* **C.29.** Mathematical-lens use may cite a Bridge and bounded-use claim; C.29 still governs its mathematical object, preserved and lost structure, and actual lens use.
-* **C.34.** Structural correspondence or morphism adequacy may cite an obtaining Bridge and a bounded-use claim but states its own preserved and lost architecture structure.
+* **C.29.** Mathematical-lens use may cite a Bridge and bounded-use claim; C.29 still governs the mathematical object, how its elements represent the subject, which operations or inferences that representation supports, what it leaves out and any actual use of it.
+* **C.34.** Structural correspondence or morphism adequacy may cite an obtaining Bridge and a bounded-use claim but must establish which relations and constraints still warrant the intended architectural inference or operation in the proposed direction. Distinguish a lost connection from one the description leaves open.
 * **A.6.REL.** Applies the F.9 recurrence and occurrence-identity rule only when a receiver must distinguish or reference the occurrence.
 * **C.2.1.** Independently constitutes assertions, modal proposals, occurrence-description epistemes, and filled Cards; none supplies the Bridge predicate or occurrence identity.
 * **E.24.PUB.** Use it for any `EpistemePublicationRelation` occurrence, particular expression, any selected reusable publication form, and actual presentation carrier for a selected description/Card edition. Publishing creates neither Bridge nor receiving use.

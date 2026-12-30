@@ -6,12 +6,12 @@ section_id: "A.2.8.PER:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.8.PER/A.2.8.PER__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.8.PER — Granted Permission, Exercise, and Non-Prohibition"
   - "A.2.8.PER:4 — Solution"
-line_start: 9664
-line_end: 9872
+line_start: 9762
+line_end: 9970
 dependencies:
   - "A.10"
   - "A.13"
@@ -97,7 +97,7 @@ NonViolationFinding@Context <: U.Episteme
   evaluationWorkRef?: WorkRef             # when the account asserts this dated evaluation Work
 ```
 
-For `nonProhibited`, establish that no applicable prohibition bars this use. For `nonViolating`, establish that the Work breached none. Each needs a frame that is current and sufficiently complete for the stated purpose. If coverage is uncertain, the absence finding is `unresolved`. A controlling prohibition can still settle the action. Report an established prohibition or breach under the governing norm. Neither absence finding grants permission.
+For `nonProhibited`, establish that no applicable prohibition bars this use. For `nonViolating`, establish that the Work breached none. Each needs a frame that is current and sufficiently complete for the stated purpose. From the rules governing the participants, action, place and time, trace who could impose restrictions, including temporary ones. Check which sources would show them and whether the sources cover that period, including any amendments. If coverage is uncertain, the absence finding is `unresolved`. A controlling prohibition can still settle the action. Report an established prohibition or breach under the governing norm. Neither absence finding grants permission.
 
 Every `ClaimAddress` in this pattern means the reusable `C.2.1 ClaimAddress`: an exact episteme-edition reference plus an intrinsic claim identity declared by that edition's ClaimGraph. A heading, row number, file location, or printed token is insufficient.
 
@@ -217,7 +217,7 @@ PermissionNormConflictFinding@Context <: U.Episteme
   reopenConditionClaimAddress: ClaimAddress
 ```
 
-Create the finding only when the grant and current prohibition or commitment concern the same beneficiary/action content, overlapping scope/window, and incompatible practical conclusions. Check that match directly from the two claims and their participants. Permission and an obligation to perform the same action are not automatically in conflict.
+Create the finding only when the grant and current prohibition or commitment concern the same beneficiary/action content, overlapping scope/window, and incompatible practical conclusions. Check that match directly from the two claims and their participants. Identify the step the prohibition bars or the duty the proposed action would prevent the bearer from meeting. If the aim is to finish the job, try another time, location or way of doing that part. Check that the alternative meets the terms of the job and that all necessary rights hold together. It can avoid the conflict while the question about the original action remains open. Permission and an obligation to perform the same action are not automatically in conflict.
 
 An unresolved finding may omit `governingPrecedencePolicyRef` when no governing precedence policy has been identified. Keep the disposition unresolved and retain the missing input and what would reopen the question. A settled finding identifies the governing policy and the applicable rule or independently grounded decision result. For a proposed action, `blockedWorkOrRelianceRef` identifies the action or its WorkPlan under the applicable subject rule; it does not designate a future Work occurrence.
 

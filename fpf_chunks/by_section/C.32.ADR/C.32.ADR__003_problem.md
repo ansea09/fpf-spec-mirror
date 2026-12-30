@@ -6,12 +6,12 @@ section_id: "C.32.ADR:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ADR/C.32.ADR__003_problem.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.ADR — Architecture Decision Record Projection"
   - "C.32.ADR:2 — Problem"
-line_start: 92826
-line_end: 92837
+line_start: 93023
+line_end: 93034
 dependencies:
   - "A.10"
   - "A.15"
@@ -50,7 +50,7 @@ C.32.ADR treats ADR as a publication projection. The project decision relation b
 
 For a principle framework, use C.32.ADR only in the exceptional case where the accepted framework-architecture answer is also a project architecture decision with the `ArchitectureDecisionRelation@Project` and `ArchitectureDecisionDescription@Project` required by this pattern. Its prior basis may then cite the accepted answer and the exact `E.9` DRR that records it. Apply the governing terms to establish whether the authorized selection also gave the answer effect or a further decision was required. `E.4.PFAD` profiles the framework-specific content. An ADR-like publication may project the question, selected answer, alternatives, rationale, consequences, status, links, and supersession conditions for declared readers. That projection remains separate from the answer, its acceptance, the DRR, framework realization, pattern quality, and publication adequacy. When the principle-framework answer is not a project architecture decision, publish the selected decision episteme or reader-specific projection through `E.24.PUB`, with `E.17` when its face/source-return conditions apply; do not use C.32.ADR.
 
-Which questions must this publication answer for its readers? Test the headings against that use. Where a reader needs to check an implementation or reconsider the decision, follow the record through to the required evidence, conditions for revision and source of authority.
+Which questions must this publication answer for its readers? Start with one task a reader needs to perform. From the headings try to locate what the reader needs for that task, even if it is just the status and scope of a decision. Repeat for the other intended uses. Where a reader needs to check an implementation or reconsider the decision, follow the record through to the required evidence, conditions for revision and source of authority.
 
 Engineering trade studies, safety-certification rationales, design review memos, BIM decision logs and method-governance records can each carry a proposal or an effective decision. Identify what the intended reader can review, authorize or act on and what gives the document that effect. Choose the sections that supply the grounds for that use.
 

@@ -6,12 +6,12 @@ section_id: "A.6.RCD:5"
 section_title: "Archetypal Grounding — Worked Cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RCD/A.6.RCD__007_archetypal-grounding-worked-cases.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.RCD — Relation Claim Derivation and Relation-Kind Admission"
   - "A.6.RCD:5 — Archetypal Grounding — Worked Cases"
-line_start: 25837
-line_end: 25912
+line_start: 25969
+line_end: 26044
 dependencies:
   - "A.11"
   - "A.6.0"
@@ -103,7 +103,7 @@ A practice proposes a primitive relation. If the accepted constructions use only
 
 Suppose the test record establishes that the expected answers were copied from the previous release. Did the evaluator intend to detect a change, check the specification or do both? Recover the instruction actually followed (§4.5a). If two documents carry the same selected rule, we can establish the content even when the copy consulted is unknown. If the specification changes to require more than 10, the old answers cease to represent it. The new release then meets the revised requirement on these inputs and still differs from its predecessor.
 
-**Did the second check run?** Now require both checks on those inputs. The checker first compares the responses with the applicable specification. If that check fails, it reports failure and stops. If it passes, the checker compares the responses with the saved answers and reports the outcome of this second check. On its own, an overall failure establishes that the first check ran. Either check could have failed.
+**Did the second check run?** Suppose an overall pass on those inputs needs both agreement with the specification and agreement with the saved answers. The checker first compares the responses with the applicable specification. If that check fails, it reports failure and stops. If it passes, the checker compares the responses with the saved answers and reports the outcome of this second check. On its own, an overall failure establishes that the first check ran. Either check could have failed.
 
-Apply this procedure under each specification, using the same three responses. Under the original specification the first comparison fails at 10. The checker stops. Under the revised specification the first comparison passes and the second fails at 10. The same overall verdict accompanies different work. In the first run we can work out what the second comparison would have shown. We cannot credit the checker with making it. If the first condition is withdrawn, [recover the second finding or make the missing comparison](https://fpf.tools/C.39.MC:4.4.1) while the necessary evidence is available.
+Apply this procedure under each specification, using the same three responses. Under the original specification the first comparison fails at 10. The checker stops. Under the revised specification the first comparison passes and the second fails at 10. The same overall verdict accompanies different work. In the first run we can work out what the second comparison would have shown. We cannot credit the checker with making it. If both comparisons were ordered, the first run left work undone. If agreement with the specification ceases to be a criterion for this verdict and agreement with the saved answers still matters, [recover the second finding or make the missing comparison](https://fpf.tools/C.39.MC:4.4.1) while the necessary evidence is available.
 

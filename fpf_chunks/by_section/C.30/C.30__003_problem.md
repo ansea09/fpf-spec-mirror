@@ -6,12 +6,12 @@ section_id: "C.30:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30/C.30__003_problem.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.30 — Architecture and Selected-Structure Adequacy"
   - "C.30:2 — Problem"
-line_start: 81575
-line_end: 81597
+line_start: 81755
+line_end: 81777
 dependencies:
   - "A.1"
   - "A.10"
@@ -88,12 +88,12 @@ Engineering teams use "architecture" for several different things:
 
 These uses are all useful in ordinary engineering speech, but they cannot carry the same FPF claim. The core distinction is the one used across FPF: actual subject-relation occurrences; the A.22 structure selected from them; the `ArchitectureRelation` that may obtain between that structure and one holon; a C.2.1 claim about the holon, relation, or structure; the Description episteme or view; the representation and publication objects; and any project decision about changing architecture are different objects.
 
-The first-minute practitioner asks four questions:
+**Start with the work behind the names.** If you have a diagram, take one link. Read its legend or check the convention against a documented connection. If you have only a difficulty with the work, find where the job stalled or the outcome fell short. Trace what was needed there and how it could have been supplied. For a proposed service with no attempt yet, start from what it must provide. If the diagram or the work suggests an exchange, look for what the parties send, receive and use. For a proposal, try arranging that exchange. For a claim about existing work, check the records or watch an occurrence. The four questions below can then remind you which claims you can make.
 
 1. Are we recovering an actual architecture relation, considering a candidate structure, or only reading a representation?
 2. For an actual architecture claim, which subject relations obtain and which A.22 structure is selected from them?
 3. Which structure kind is in view—function, flow, control, module, Work, system-role-kind or assignment, enactor, information, data, placement, deployment, scale, or a declared logical structure—and which adjacent interface, evidence, or assurance relations matter?
 4. How is the inspected material being used: as claim content, description, view, representation, publication form, decision, source relation, or mathematical lens?
 
-The useful result preserves the distinctions needed by the architecture question. A module diagram may omit a control or flow relation that changes the next action. Conversely, a candidate statement may settle the question before an actual relation or full description is available.
+Compare what the recipient could do on the strength of the diagram with what the work requires. A module diagram may omit a control or flow relation that changes the next action. Conversely, a candidate statement may settle the question before an actual relation or full description is available.
 

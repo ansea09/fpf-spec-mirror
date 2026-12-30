@@ -6,12 +6,12 @@ section_id: "C.21:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.21/C.21__002_use-this-when.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.21 — Field Health & Structure (Discipline-CHR)"
   - "C.21:0 — Use This When"
-line_start: 70617
-line_end: 70629
+line_start: 70771
+line_end: 70783
 dependencies:
   - "A.10"
   - "A.17-A.18"
@@ -54,7 +54,7 @@ Use this pattern when you need to characterize the health, maturity, or structur
 
 **What this buys.** The practitioner can state and interpret a bounded health claim, compare compatible readings and identify what additional measurement or correspondence a proposed use needs.
 
-**First useful move.** Start with the question about the field and what the recipient will do with the answer. Which practitioners, claims or occasions does the answer concern? Take a condition the recipient must establish and find a Characteristic that bears on it (§4.1). Hold the proposed reading fixed. Could a change in who did what, which cases were observed or when the work took place change the answer or its grounds? If so, recover the missing distinction. State the population or corpus and period covered. If the recipient needs several conditions to hold together, establish which must hold for the same units or at the same time. Report the supported answer. A single reading or a bound can settle the question. Complete any further check or explanation due.
+**First useful move.** Start with the question about the field and what the recipient will do with the answer. Which practitioners, claims or occasions does the answer concern? Try two possible answers. Trace what you would observe about the work in each case. Look for a Characteristic whose values would distinguish the answers (§4.1). Hold the proposed reading fixed. Could a change in who did what, which cases were observed or when the work took place change the answer or its grounds? If so, recover the missing distinction. State the population or corpus and period covered. If the recipient needs several conditions to hold together, establish which must hold for the same units or at the same time. Report the supported answer. A single reading or a bound can settle the question. Complete any further check or explanation due.
 
 **Not this pattern when.** Use C.20 to decide whether the candidate is a discipline, C.16 to construct a measurement, A.19 for comparison or aggregation work, F.9 only when the use relates distinct local senses, E.24.PUB for audience availability, G.12 for a reusable dashboard view, and G.4 for a selected formal acceptance interface. C.21 supplies none of those results merely by naming a health Characteristic.
 

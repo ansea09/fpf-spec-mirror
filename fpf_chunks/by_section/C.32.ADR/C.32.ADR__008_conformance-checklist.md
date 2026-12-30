@@ -6,12 +6,12 @@ section_id: "C.32.ADR:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ADR/C.32.ADR__008_conformance-checklist.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.ADR — Architecture Decision Record Projection"
   - "C.32.ADR:7 — Conformance Checklist"
-line_start: 92912
-line_end: 92923
+line_start: 93109
+line_end: 93120
 dependencies:
   - "A.10"
   - "A.15"
@@ -49,7 +49,7 @@ keywords:
 | `CC-ADR-1` | The projection identifies the proposal under discussion or the decision in force. A claim of adoption cites the decision relation or makes the act, authority, scope and effect recoverable by value. |
 | `CC-ADR-2` | The record's publication carrier, intended readers, scope, and status are explicit. |
 | `CC-ADR-3` | Needed decision functions are recoverable through headings or carrier positions; an explicit mapping is added only when useful. |
-| `CC-ADR-4` | For the stated use, can readers recover the question, status and any outcome reached, and the grounds, consequences, options, checks and update conditions they need? Can they distinguish requirements from the writer’s suggestions? |
+| `CC-ADR-4` | For the stated use, can readers recover the question, status and any outcome reached, and the grounds, consequences, options, checks and update conditions they need? Can they tell what the decision fixes, which rules or commitments apply and what remains a proposal, including any suggestion by the writer? |
 | `CC-ADR-5` | When the record guides implementation, can developers recover what the decision fixes and what they can decide locally, including when another team can also make changes? For a prescribed method, can they identify who required it and under what authority? |
 | `CC-ADR-6` | Architecture descriptions, views, evidence, assurance, gate, method, work, and publication claims exit to their subject patterns. |
 | `CC-ADR-7` | The record does not create new candidate options, new architecture-description adequacy, or new evidence authority by prose. |

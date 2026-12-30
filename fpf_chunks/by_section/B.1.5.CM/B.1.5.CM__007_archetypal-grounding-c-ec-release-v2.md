@@ -6,12 +6,12 @@ section_id: "B.1.5.CM:5"
 section_title: "Archetypal Grounding — C-EC-Release-v2"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.CM/B.1.5.CM__007_archetypal-grounding-c-ec-release-v2.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.1.5.CM — Construct and Qualify a Composite Method"
   - "B.1.5.CM:5 — Archetypal Grounding — C-EC-Release-v2"
-line_start: 48752
-line_end: 48800
+line_start: 48801
+line_end: 48849
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -33,11 +33,11 @@ The proposed account states:
 | --- | --- |
 | intended result | a release-authorizable evidence and integration state for one safety-relevant change |
 | situation family | internal or supplier-originated hardware/software changes with versioned provisional or signed pinout evidence |
-| invariant | provisional evidence may support reversible early integration, but signed evidence and repeated checks are required before safety closure and release authorization |
+| invariant | on every route, obtain signed evidence before safety closure and authorization to release. Before closure reconcile the exact evidence edition used with the integration bundle and link the safety clauses to the applicable implementation revisions and verification results. After early integration on provisional evidence, allow for rollback, compare the two editions, repeat affected checks and perform any newly needed ones before closure |
 | participants | identified `M-HW-Verify`, `M-SW-Integrate`, `M-Supplier-Approve`, and `M-Release-Authorize`; candidate reconciliation accounts remain separate |
 | permitted variation | A only before integration. After early integration under B2, enter R if signed evidence is missing at the agreed `D-8` checkpoint. With the signature present but comparison or verification incomplete, withhold release and check feasibility and authority for any rescheduling. No R on that ground. |
 | bounds and stops | confidentiality, human authority, at most `3.20 h` of safety-engineer work for this release per day (40% of eight hours), including verification and rework, signed evidence before closure and rollback within one hour until `D-1` |
-| reidentification | preserve the intended result, invariant, participant-status boundary, evidence-version guard, authority, and A/B2/R branch meanings |
+| reidentification | compare the intended result, the invariant above, the status of each contribution as an identified method or a proposal, which evidence editions count for each use, who may decide what and when to stop, and the A/B2/R alternatives. A material change to any of these calls for a different account |
 
 The four participant Methods are identified, but the proposed whole is not. Their co-use and the proposed order do not establish that they are Method parts. The relation sets therefore remain proposed:
 
@@ -58,7 +58,7 @@ After two distinct failed trials the authorized response is to return B2 for rev
 
 #### B.1.5.CM:5.1 - Finish a Design Comparison Before a Trial Is Available
 
-Suppose an earlier design use asks whether this release-coordination proposal preserves signed-before-closure, confidentiality and the A/B2/R distinctions well enough to compare with another proposal. The sources support that account, but whole identity and composition relations remain unresolved, and the team has no rig access, allocated effort or trial window. Return the traceable prospective account with those identity and relation limits. The receiving designer can compare the proposals and finish that question on the available content.
+Suppose an earlier design use asks whether a designer can compare two proposals for release coordination. For each proposal, establish when the team needs signed evidence, what it must keep confidential and when it can wait (A), integrate early (B2) or enter recovery (R). The sources support that account, but whole identity and composition relations remain unresolved, and the team has no rig access, allocated effort or trial window. Return the traceable prospective account with those identity and relation limits. The receiving designer can compare the proposals and finish that question on the available content.
 
 If the assignment is instead to devise a release procedure, start from what the release decider must establish at closure. Early integration from provisional information leaves a possible difference from the signed edition. Work back to the need to detect that difference, determine which checks it affects and supply their results before authorization. Use §4.1 to identify the observations still usable in that comparison. Repeat every check required at closure even where its result is predictable. Waiting for signed evidence can remove the provisional-to-signed comparison while changing the time available for integration. Choose an arrangement that satisfies the applicable time, access and authority conditions. State which evidence can be supplied from outside the Method and which verification the proposed rule requires within it.
 
@@ -66,7 +66,7 @@ A later opportunity with useful obtainable observations can warrant implementati
 
 #### B.1.5.CM:5.2 - Can we reuse a result after a change to the test generator’s inputs?
 
-A test generator consulted the approved requirement because it found no local override. Adding an override can change the generated test even though the approved text is intact. By §4.1 the earlier negative finding was one of the inputs. Run the search with the override in place. Which test inputs and expected answers would the generator now supply? If only the latter changed and the program ran independently of them, compare the recorded responses again. If the program itself changed, establish which responses carry over separately.
+The team’s test generator uses the approved specification unless it finds a local rule that takes precedence. On this run it found none and used the delay limit in the specification. Adding an override can change the generated test even though the approved text is intact. By §4.1 the earlier negative finding was one of the inputs. Run the search with the override in place. Which test inputs and expected answers would the generator now supply? If only the latter changed and the program ran independently of them, compare the recorded responses again. If the program itself changed, establish which responses carry over separately.
 
 Suppose the override lowers the permitted delay from ten seconds to eight. It leaves the stimulus and the program’s response unchanged. A recorded nine seconds changes the decision from pass to fail. A record that says only “passed” leaves the new decision open. Both seven seconds and nine would have passed. Recover the earlier timing or derive what that run established. Otherwise leave its revised verdict open. A new trial may answer a question about the current version. Run it if required or if its expected contribution warrants the cost (§4.1).
 

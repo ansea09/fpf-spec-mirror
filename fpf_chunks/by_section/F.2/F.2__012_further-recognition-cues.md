@@ -6,12 +6,12 @@ section_id: "F.2:11"
 section_title: "Further recognition cues"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.2/F.2__012_further-recognition-cues.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.2 — Source-Local Term Harvesting & Normalisation"
   - "F.2:11 — Further recognition cues"
-line_start: 145625
-line_end: 145649
+line_start: 146057
+line_end: 146081
 dependencies:
   - "A.11"
   - "A.7"
@@ -45,13 +45,13 @@ Use the completed PROV-O note as one source-backed input. The BPMN, SOSA/SSN and
 * **IEC 61131-3.** For `task` check which invocations the applicable runtime clause covers (§8).
 * **ITIL Foundation: ITIL 4 Edition (AXELOS, 2019), §5.2.5, Incident management** — `incident`. The source defines it as “An unplanned interruption to a service or reduction in the quality of a service.” A qualifying interruption may be unreported. If a contract starts its response clock at notification, establish that event separately.
 
-For the reported fault, establish whether the service suffered the interruption or reduction in quality described by the source. A record of an outage alone can fit both a planned stop and an unplanned interruption. If that difference decides the classification, establish whether this outage was the scheduled stop. An unrelated failure can coincide with a scheduled stop. For a contractual question about the response clock, apply its agreed start condition.
+For the reported fault, establish whether the service suffered the interruption or reduction in quality described by the source. A record of an outage alone can fit both a planned stop and an unplanned interruption. If that difference decides the classification, compare the authorised maintenance window and equipment with the operator’s actions and the events that interrupted the service. An unrelated failure can coincide with a scheduled stop. For a contractual question about the response clock, apply its agreed start condition.
 
 #### F.2:11.3 - Kind, method, and knowledge sources
 
 * **OWL 2 profile source** — `subClassOf`; Plain **class inclusion**; claim: “Every instance of the first class is an instance of the second.”
 * **Formal concept analysis.** Under the incidence relation, a `formal concept` pairs a set of objects with all their shared attributes and includes all objects with those attributes.
-* **SPEM 2.0 and ISO 24744.** Recover what each source means by `method` separately. Would ‘way of doing’ preserve both claims?
+* **SPEM 2.0 and ISO 24744.** Recover what each source means by `method` separately. Try ‘way of doing’ in the rules or examples that rely on each meaning. Check which operations, conditions and distinctions a user could still recover. If the source distinguishes a reusable description from the way it describes, does the gloss still tell the reader which one is at issue?
 * [SOSA/SSN (2017), §4.8.2.1](https://www.w3.org/TR/2017/REC-vocab-ssn-20171019/#SOSAProcedure). The label “observation recipe” narrows `sosa:Procedure`. The reusable instructions can also specify how to take a sample or operate an actuator.
 
 Classifying an FCA concept as a root kind or identifying a Method from a procedure description requires a separate claim under the relevant pattern. Once recovered, the source meanings can inform those judgements.

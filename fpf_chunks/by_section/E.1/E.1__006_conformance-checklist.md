@@ -6,12 +6,12 @@ section_id: "E.1:5"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.1/E.1__006_conformance-checklist.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.1 — Vision & Mission"
   - "E.1:5 — Conformance Checklist"
-line_start: 114997
-line_end: 115031
+line_start: 115381
+line_end: 115415
 dependencies:
   - "E.2"
 keywords:
@@ -48,13 +48,13 @@ An in-principle feasibility claim does not assert that production occurred. Work
 
 #### E.1:5.2 - Decide a proposed reuse rule and its benefit
 
-An engineer proposes instruction R1: “Before reusing a result, compare its subject/edition, question/use, relied sources/dependencies and qualification/currentness with this decision. Reuse only if they still answer the concern; reopen the affected question otherwise.” The artifact is a short instruction with that comparison and a filled case.
+An engineer proposes instruction R1: “Trace the earlier conclusion to the subject or edition examined, the use it supported and the grounds it relied on. Follow those grounds back to their sources and other contributions. Compare the earlier subject and edition, question and use, sources and dependencies, and the evidence of validity and currentness with what this decision requires. Reuse the result for the parts of this decision those grounds still support. Reopen the question where they fail or may no longer hold.” The artifact is a short instruction with that comparison and a filled case.
 
 R1 supports **Didactic Transparency** by making the reason for reuse or reopening inspectable, and **Evolvability** by identifying which changed premise reopens the result. Its intended measurable benefit for the engineer is fewer invalid reuse decisions than the simpler rule “reuse the result with the same label.” The scope of the following evidence is only this stipulated desk comparison:
 
 | Same task: decide whether the result may be reused | Label-only rule | R1 |
 | --- | --- | --- |
-| The label and all four relevant conditions match. | Reuse. | Reuse after the comparison. |
+| The label matches. The earlier finding was adequately supported for this very use. Its subject, edition, question and sources are unchanged, and all the grounds it depends on still hold. | Reuse. | Reuse after the comparison. |
 | The label matches. The claim concerns night-shift access, but the only supporting observation now covers day-shift staff and the service they used closes before the night shift begins. | Reuse the claim about night-shift access. | Reopen night-shift access before relying on the claim. |
 
 There is one invalid reuse under the label-only rule and none under R1 in these two cases. This supports the stated failure-prevention argument; it is not an observation of reader behavior or proof that review is faster. The added comparison has a cost. If a receiver claims “R1 makes all reviews 20% faster” without observations, remove that outcome claim and retain the bounded aim, or select a task-matched inquiry before making it. If the proposed rule merely requires a new label and says “supports Evolvability,” return the missing continuity or change-handling contribution; the label alone does not satisfy CC-Vision.2.

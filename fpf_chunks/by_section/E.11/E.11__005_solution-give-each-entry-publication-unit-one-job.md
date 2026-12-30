@@ -6,12 +6,12 @@ section_id: "E.11:4"
 section_title: "Solution - Give Each Entry Publication Unit One Job"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11/E.11__005_solution-give-each-entry-publication-unit-one-job.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.11 — First-Practical Entry and Pattern-Use Discoverability Discipline"
   - "E.11:4 — Solution - Give Each Entry Publication Unit One Job"
-line_start: 126920
-line_end: 127458
+line_start: 127341
+line_end: 127879
 dependencies:
   - "A.22.CGUS"
   - "C.2.1"
@@ -194,7 +194,7 @@ Keep four moments distinct. **Recognize** why the ordinary situation matches thi
 
 Keep the entry short enough to consult in the work. Give the situation, the distinction the practitioner needs, what the direct pattern can yield and where to go on a wrong turn. A first result can complete a lookup. If it supplies a premise for a wider explanation or design, show how to use that premise and where the remaining work belongs.
 
-- **An obtaining relation must be referred to, and perhaps distinguished from a repeated episode.** First name the exact participants and the readable direct relation, then open the pattern whose content defines or tests that relation. A current assertion can stop there when later work only needs to know whether the relation obtains.
+- **An obtaining relation must be referred to, and perhaps distinguished from a repeated episode.** Ask what would have to happen between whom or what for the claim to be true. If all you have is a clue, keep what you noticed and why it matters. For a decision about publishing it before its meaning is settled, see [A.16.1 §4](https://fpf.tools/A.16.1:4). To choose the next move, see [A.16 §4](https://fpf.tools/A.16:4) and the comparison in §5.8. If you suspect a relation but still need to identify its participants or what would establish it, follow the work from the passage or record where it matters (`A.6.P` §4.1). Open the rule for the relation once you can name it and the participants. A current assertion can stop there when later work only needs to know whether the relation obtains.
 
   If history, comparison, another relation, or a declared operation application must distinguish this occurrence from another of the same kind, use `A.6.REL` and the relevant direct pattern's same-versus-new-occurrence rule before naming or referencing it.
 
@@ -208,7 +208,7 @@ Keep the entry short enough to consult in the work. Give the situation, the dist
   When a source says *target system*, recover whether it means the product System of an extended enterprise under A.1.STM:4.1. Use **system-of-interest** for that role in the resulting English account; the phrase alone establishes neither identity nor the role.
 
   Keep plans, decisions, work-to-system relations, system-role classifications, assignments, participation, responsibility, and authority separate. If *role* still hides the claim, use `E.10.ROLE`. Stop when the recovered subject and claim answer the decision; use `A.1.SCR` only if systemhood still changes the answer.
-- **A claimed bounded context may be only a label, boundary picture, team, or subsystem.** Open `A.1.1` with the engineering decision, one exact model edition, and its exact use locus. Recover the smallest direct applicability, assigned-Work use, or fixed-content coherence relation first and stop there when it answers the decision.
+- **A claimed bounded context may be only a label, boundary picture, team, or subsystem.** Ask what the practitioner needs to establish or decide. If all you have is a team name, ask to see a piece of work the team handles or consult its instructions. Which rule or calculation does it use or propose there? Trace that rule back to the model that supplies it. Open `A.1.1` with the question, model edition and place of use. Recover the smallest direct applicability, assigned-Work use, or fixed-content coherence relation first and stop there when it answers the decision.
 
   Select a `BoundedModelUseStructure` under `A.22` only when the joint organization itself changes the decision and all four discriminators are exact: independently identified constituents, selected obtaining relation occurrences, applied constraints, and one named selection-use frame. The smallest result is therefore one direct relation or that optional selected structure; a missing constituent, occurrence, constraint, or use frame blocks selection of that structure.
 
@@ -219,9 +219,9 @@ Keep the entry short enough to consult in the work. Give the situation, the dist
 
   The smallest result is an ordinary actual-problem sentence naming condition and value, criterion, entity and use, and applicability window, or an honest non-PFR classification or blocker when the condition, applicability, adverse input, or required PFR rule is missing. Stop as soon as the later use can distinguish actuality from problem-side claim material.
 
-  Use `C.22.2` for a reviewable problem formulation. A `ProblemCard` can describe a relation that does not obtain. Finding a method can change solvability. If unavailability was itself the adverse condition, reassess it. Establish the participants, identity and whether the PFR obtains on their own grounds.
+  Use `C.22.2` for a reviewable problem formulation. If two instructions appear to conflict, trace what it would take to follow both in the same job before acting. At the first impeded action, compare what the performer needs with what the two instructions allow. Describe the result the performer should be able to obtain and how to recognise it. Keep a first signal for inquiry even when the criterion is still open. A `ProblemCard` can describe a relation that does not obtain. Finding a method can change solvability. If unavailability was itself the adverse condition, reassess it. Establish the participants, identity and whether the PFR obtains on their own grounds.
 
-- **The present work succeeds, but another useful continuation may be possible.** The framework Readme's `WORK-OPPORTUNITY` entry connects bounded exploration, needed method contributions and the worth of advice. Begin with the available material or action; a changed constraint is not required. Select `C.40`, `C.39` or `C.11.DUA` by the contribution the decision needs. A supported possibility can settle a request for an idea. For a decision about the proposed change, apply that finding to its value, burden and outstanding conditions. Continuing the present work without a new recommendation is a normal outcome.
+- **The present work succeeds, but another useful continuation may be possible.** The framework Readme's `WORK-OPPORTUNITY` entry connects bounded exploration, needed method contributions and the worth of advice. Begin with the available material or action; a changed constraint is not required. Select `C.40`, `C.39` or `C.11.DUA` by the contribution the decision needs. A supported possibility can settle a request for an idea. For a decision about the proposed change, use the finding to compare the benefit and burden for those affected and identify what the change would still take, including any agreement needed. Continuing the present work without a new recommendation is a normal outcome.
 
 #### E.11:4.2 - Public helper epistemes
 These helper epistemes are optional authoring or named-reliance support. Do not open them when the short public entry and direct pattern already make the result and boundary truthful. A pattern reference locates the FPF pattern episteme whose content is needed; classify it as a `U.MethodDescription` only when the A.3.2 criterion passes and the current use depends on that classification.
@@ -408,7 +408,7 @@ If direct reading suffices, [start again from the work](https://fpf.tools/E.11:4
 
 **How will a local question lead to a synthesis?** Use the words and objects of the practice. Give practitioners two ways in, through a difficulty they can describe before choosing a method and through a method they already use. Put the connection in the passage the practitioner or agent actually retrieves.
 
-* What can the local method settle? Find a change it leaves open that could alter the answer. Name the sign of that difficulty while a choice is still possible.
+* What can the local method settle? Compare the local result with what the next person still needs to know or do. If something is missing, trace that step to a condition the local method leaves open. Try changing the condition while keeping the local answer fixed. Would the practitioner have to act or justify the result differently? Name the sign of that difficulty while a choice is still possible.
 * Link that question directly to the shared reasoning in the pattern or the connected account. Identify which local objects, relations and operations play which roles there. Show how to obtain the inputs locally. A familiar word can refer to a different thing.
 * Bring the result back. What choice does it change here? What evidence or capability must this practice still supply? If the local result suffices, let the inquiry end there.
 
@@ -503,7 +503,7 @@ Keep these comparisons distinct:
 | Full bodies or search windows | What the available passages let this reader recover; the result includes any body explanation actually supplied. |
 | Indexed or retrieved fragments | What the consuming system can find and show from the fields and context it actually receives. |
 
-Test discovery from the task and re-finding by a useful technical term. Include plausible neighbours and an ordinary case where the method is unnecessary. Keep the task and preparation comparable. Preserve the first response before offering help. Check the result and limits in the chosen body. Retain useful routes to an answer, a corrected choice or a justified stop.
+Test discovery from the task and re-finding by a useful technical term. When readers want a particular illustration back, try the combination of details they remember. Check that they can reach that passage. For a method, check instead whether the entry leads to the operation and its grounds. The same topic can serve either search. Use the task to distinguish them or report both readings if the aim is unknown. Include plausible neighbours and an ordinary case where the method is unnecessary. Keep the task and preparation comparable. Preserve the first response before offering help. Check the result and limits in the chosen body. Retain useful routes to an answer, a corrected choice or a justified stop.
 
 For titles alone, withhold fuller cues and the intended answer. For AI retrieval, inspect indexed fields, headings, passage boundaries and the text actually returned. Compare scanning, search and contextual retrieval separately. Does a changed heading or parent context reach the index, the reader or both? Separate its effect from that of new body content.
 
@@ -523,7 +523,7 @@ When a short entry and the candidate's `Problem frame` still leave two different
 
 Use the worked comparisons in `E.11:5.7–5.14` only when their working question resembles yours. Each shows a discriminating fact, the direct `Solution` worth opening, and an ordinary stop or return. They are examples, not a complete pattern catalogue or a reading sequence. A sufficient compact cue can bypass them.
 
-Compare the plausible entries against the fact: what would each help you obtain first, and what would make that result premature or irrelevant? Obtain the fact from the task material or the inspected source. If it is unavailable, name the missing fact and the choice it prevents; an attractive example supplies no missing project evidence.
+Compare the plausible entries against the fact: what would each help you obtain first, and what would make that result premature or irrelevant? Obtain the fact from the task material or the inspected source. If it is unavailable, consider the different facts still possible. What could you learn by inspecting each passage? A passage that can help on each reading may already be worth inspecting. Otherwise say which fact or limit prevents the choice. An attractive example supplies no missing project evidence.
 
 When the comparison points to a promising direct pattern, open its `Solution` and check the inputs and boundary stated in that pattern. If that body changes your understanding of the question, revise only the affected comparison and keep earlier useful reading.
 
@@ -541,7 +541,7 @@ Before watching the search, decide from the work what a useful passage must let 
 
 **Was the search itself part of the handover?** Keep the immediate job, access and help the same. Change only what the recipient must be able to do afterwards. Compare solving this case, repeating the work under the same conditions, handling a changed case and finding a method on unfamiliar ground. Asking explicitly for search guidance can reveal whether readers can locate it. It also tells them to look. Keep such requests separate from occasions when they had to recognise the need. Look for the first use that mattered, even after the first subject answer. Readers may get all they need from a short entry. To claim a successful transfer, follow the next person’s work with the help they actually retained.
 
-To judge the advice itself, start with what the reader can tell at each choice. Could two jobs look the same there but require different next moves? Show how to get the distinction in time or take a move that works for both. If no affordable sequence of steps can distinguish the jobs in time and no move serves both, the advice cannot guarantee the right choice for both. A skilled reader may silently fill a gap. If the needed choice was supplied by another participant, keep their contribution visible.
+To judge the advice itself, start with what the reader can tell at each choice. Could two jobs look the same there but require different next moves? Try one move for all the jobs that still look alike, including the pair. Can the reader still finish after each possible response, delay or silence, choosing at each step with what they will know then (E.11.FIND §4.5)? If a distinction is needed, show how to get it in time. If every affordable way to proceed leaves some group without a common move in time, there is no guarantee for the whole task. This can happen even when each pair has a move in common. A skilled reader may silently fill a gap. If the needed choice was supplied by another participant, keep their contribution visible.
 
 **2. With that method available, can the reader find the needed contribution?** Use the same episode where it shows the method in use. To examine this question independently, give comparable new readers just the search guidance with the work. Leave them to choose the terms, path and passage. A browsed link can work as well as a query.
 
@@ -568,7 +568,7 @@ Give counts with their denominators, including misses and known refusals. For a 
 
 #### E.11:4.7 - Replay and currentness
 
-Replay one public entry first from its recognizable situation, practical question, first useful result or blocker, direct pattern or plausible set, boundary, and readable walkthrough. Consult the exact helper fields only when the entry uses them for truth, disambiguation, or named reliance. The guidance remains current only while its situation and question still point to the same use.
+Replay one public entry first from its recognizable situation, practical question, first useful result or blocker, direct pattern or plausible set, boundary and any walkthrough it uses. Consult the exact helper fields only when the entry uses them for truth, disambiguation, or named reliance. The guidance remains current only while its situation and question still point to the same use.
 
 Recheck the smallest affected entry slice when its recognizable situation, question, first result or blocker, direct `Solution`, selection condition, stop, return, or true consumer changes, or when use evidence shows a recurrent wrong turn. Recheck exact result and basis fields only when the changed entry uses them. Use `G.11` for edition, telemetry, currentness-window, and decay orchestration; E.11 supplies the entry-specific values and change conditions that orchestration inspects.
 

@@ -6,12 +6,12 @@ section_id: "C.39.SMS:8"
 section_title: "Common Anti-Patterns"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__009_common-anti-patterns.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:8 — Common Anti-Patterns"
-line_start: 98880
-line_end: 98887
+line_start: 99224
+line_end: 99233
 dependencies:
   - "B.5.MR"
   - "C.36"
@@ -27,6 +27,8 @@ keywords:
 ### C.39.SMS:8 - Common Anti-Patterns
 
 **Mistake a jump in abstraction for a synthesis.** Recover what the schools now explain or construct together. Changing from a control problem to a theorem about sets can lose the design of the observations (§5.2).
+
+**Drop the work along with the term.** When you decide that one school’s concept is too narrow, go back to the step it helped someone take. Explain how to take it from the common account and the resources of that school. Try the other practice too. Make sure the explanation still allows a practitioner there to do without that step wherever the work permits it (§§4.2, 4.4).
 
 **Treat a better demonstration as a better method.** Without the demonstration, can a practitioner still recover the relation and derive the methods of the schools? Restore any missing reasoning in the explanation. Use a demonstration where it helps readers follow a step.
 

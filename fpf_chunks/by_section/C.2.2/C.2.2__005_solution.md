@@ -6,12 +6,12 @@ section_id: "C.2.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.2/C.2.2__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2.2 — Reliability R in the F–G–R triad"
   - "C.2.2:4 — Solution"
-line_start: 59568
-line_end: 59734
+line_start: 59670
+line_end: 59827
 dependencies:
   - "A.2.6"
   - "A.21"
@@ -64,7 +64,7 @@ where:
 
 For this exact claim state each condition affecting interpretation or use separately. No generic `K` or Context value enters the tuple. Distinguish assurance at design and run time (`S ∈ {design, run}`). Give the applicable `ReferencePlane`, effective scheme, model use, working situation, evidence basis and validity window. Plane crossings apply `CL^plane` to **R only**.
 
-**Mode and assurance contribution.** When a Working-Model publication elects B.3.5 or another requirement calls for it, declare the profile's `validationMode` and grounding (E.14). B.3.5 governs its modes. Judge the actual contributions needed under B.3.3 (§4.6).
+**Mode and assurance contribution.** When an authorised party chooses B.3.5 for a Working-Model claim or an applicable rule or agreement prescribes that profile for the claim, declare the profile's `validationMode` and grounding (E.14). B.3.5 governs its modes. Judge the actual contributions needed under B.3.3 (§4.6).
 
 **Formal-input rule.** Keep the proof and its conclusion under the stated axioms. Empirical R may be N/A. Never substitute `R_proxy := F` in a warrant calculation. Converting F to another quantity requires a justified meaning, scale, conversion and assumptions for this use. Neither `line=formal`, a postulative mode nor rescaling F to [0,1] turns checkability into a probability about a real system.
 
@@ -88,9 +88,9 @@ For claim `c`, distinguish required premises, sufficient alternatives, complemen
 
 **What difference could dependence make?** If the conclusion needs a quantity, express it in terms of the contributions. Use compatible scales and a justified model (B.3). Trace repeated observations, data and common causes of error back to their sources. Keep each shared unknown the same wherever it enters the calculation. Can it cancel? If it remains, find how far it can change the result and which comparison could settle the question.
 
-For two conditions, count occasions when neither holds. Subtracting both failure probabilities from one subtracts simultaneous failures twice, so add their probability `q` back. With each condition holding with probability 0.9, both hold with probability `0.8 + q`. Independence gives 0.81. The marginals alone give [0.8, 0.9]. A target of at least 0.85 for the conjunction thus requires `q ≥ 0.05`. To infer the same lower bound for success from the conjunction alone, establish that the two conditions together suffice ([B.1.3 §4.3](https://fpf.tools/B.1.3:4.3)).
+For two conditions, count occasions when neither holds. Subtracting both failure probabilities from one subtracts simultaneous failures twice, so add their probability `q` back. For marginal probabilities `p` and `r` the overlap is `p + r − 1 + q`. To reach `h`, `q` must be at least `h + 1 − p − r`. Independence would give overlap `pr`. To infer the same lower bound for success from the conjunction alone, establish that the two conditions together suffice ([B.1.3 §4.3](https://fpf.tools/B.1.3:4.3)).
 
-**What can you still find out about a particular lot?** Now take two tests A and B, each applied once to the same *n* units. Given *a* passes on A and *b* on B, what is the number *x* of units that passed both? At most the smaller count. Even if all *n − a* units failing A passed B, at least *b − (n − a)* B passes would still have to be among the A passes. Hence
+**What can you still find out about a particular lot?** Now take two tests A and B, each intended for one application to each of the same *n* units. Check this against the lot roster and the rules for missing results and retests. For an incomplete list, check whether a missing result leaves an unknown outcome or means the test never took place. Apply the lot rule to untested units. For each test, bound the total on a fixed roster by counting unknown outcomes first as failures, then as passes. For the paired results, count confirmed passes on both as a lower bound for the overlap. For an upper bound count units that could still have passed both, including confirmed joint passes. With only bounds for the two totals, use their lower limits in the lower bound below and their upper limits in the upper one. Joint constraints may tighten these bounds. For the following calculation suppose both tests cover all *n* units once. Given *a* passes on A and *b* on B, what is the number *x* of units that passed both? At most the smaller count. Even if all *n − a* units failing A passed B, at least *b − (n − a)* B passes would still have to be among the A passes. Hence
 
 `max(0, a + b − n) ≤ x ≤ min(a, b)`.
 
@@ -98,7 +98,7 @@ If any pairing is possible, every integer in this interval works. Put *x* of the
 
 You can use the same return to failures on a fixed lot. Let *y* count units failing both tests. Then `x = a + b − n + y`. To decide whether `x ≥ h`, compare *y* with `h + n − a − b`. When the bounds leave this open, a list of failures on one test lets you look up the other result for just those units. With only the totals, opening paired results can take all but one unit ([C.29.1 §4.4.1](https://fpf.tools/C.29.1:4.4.1)).
 
-For 90 passes on each test out of 100, at least 85 passed both exactly when at least five failed both. The list of ten A failures cuts the worst case from 99 paired reads to ten B lookups. If all failures are known to lie within one batch of 15, the other 85 passed both and no lookup is needed. A probability for future production needs its own grounds.
+If all failures lie in a known subset, every unit outside it passed both tests. Apply the bounds to the subset and include the known passes. A probability for future production needs its own grounds.
 
 **Before access ends**, find who can still make the comparison and what they can return. To apply that one threshold, a warranted verdict suffices. To answer for any threshold chosen later, retain *x* or a way to recover it. Two possible counts separated by a later threshold require different answers. For separate decisions by batch retain that information per batch. To identify a failed unit retain the relevant links. Credit the choice of comparison, the match and the use of the result separately (C.2.P §4.1.3).
 
@@ -140,18 +140,9 @@ Translate scope explicitly (A.2.6). Any widening needs grounds of its own. A sem
 
 Record the relations on each path. Stop the affected reuse if a required relation or operation is missing, unresolved or inapplicable.
 
-#### C.2.2:4.4.A - Worked micro-example: scope revision and evidence reuse
+#### C.2.2:4.4.A - Scope revision and evidence reuse
 
-A materials-lab claim says:
-
-> `c_lab:` "Adhesive X on Al6061 retains at least 85% of its initial tensile strength throughout exposure at 120–150 °C for up to two hours."
-
-The lab accepts tests from rig `Calib-v3` for one year after testing. How can an engineer use the claim at Plant B?
-
-1. **Restrict the scope** `G_lab` under A.2.6. Assume `|T_actual − T_reported| ≤ 2 °C` throughout operation (C.16). With Al6061 and the same exposure limit, readings confined to [122,148] °C keep actual temperatures in range. A reading of 149 °C could mean 151 °C. Two copies of that reading leave the same possibility. To include 149 °C on this ground, establish that the instrument underreads by at most 1 °C there (C.16.IR §4.3). A further safety restriction to [125,145] °C would be a separate ΔG− decision.
-2. **Judge support.** Which tests used that rig? Are they current and applicable to the material, load and measurement conditions at the plant? The temperature argument establishes coverage. Strength still needs evidence. A fit of `CL=2` describes the reuse relation. State its actual limitation. A numerical change to `R_eff` needs a model for that quantity and loss. Otherwise keep the separate grounds and qualified conclusion.
-
-If reuse depends on a correspondence between local senses of a material term in different semantic contexts, establish the F.9 Bridge between the exact F.17 cells and check its suitability for the proposed use. Keep its semantic loss separate from calibration and from the judgement about the tests. In general, revise each assessment only on its own grounds.
+Does the scope cover a whole interval? A claim at the observation times may leave intermediate values open. Cover each instant, including the endpoints, by a reading within time `d`. If the reading error is at most `e` and the quantity can change by at most `v` times the elapsed time in either direction, its deviation from that reading is at most `e + vd` by addition of the two bounds. Allow that margin inside each applicable limit. For a one-sided limit, bound only the deviations towards it. If this test fails, check which deviations can occur together before inferring a possible breach (C.16.IR §4.3). Establish the evidence for the claim within that scope separately (§5.3).
 
 #### C.2.2:4.5 - Effective reliability under reuse: a justified loss model
 

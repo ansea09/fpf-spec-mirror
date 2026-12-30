@@ -6,12 +6,12 @@ section_id: "A.15.5:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.5/A.15.5__001_intro.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.15.5 — Work-Entry Readiness and Full-Kit Preparation"
   - "A.15.5:intro — Intro"
-line_start: 35859
-line_end: 35880
+line_start: 35904
+line_end: 35925
 dependencies:
   - "A.10"
   - "A.15"
@@ -52,17 +52,17 @@ keywords:
 > **Status:** Stable
 > **Normativity:** Normative unless marked informative
 
-**At a glance.** Work back from the promised result to what must be secured before work begins. This gives whoever admits jobs a criterion for the intended range. To judge one proposed start, apply the criterion to that WorkPlan and PlanItem at the relevant time. Keep the grounds for the verdict available to the recipient. Identify a separate checking Work when its occurrence is claimed.
+**At a glance.** Work back from the intended result and any commitments to what must be secured before work begins. This gives whoever admits jobs a criterion for the intended range. To judge one proposed start, apply the criterion to that WorkPlan and PlanItem at the relevant time. Keep the grounds for the verdict available to the recipient. Identify a separate checking Work when its occurrence is claimed.
 
 **Use this when.** Can I start? If I can, what could still interrupt the work before I obtain the result? Use [§4.2](https://fpf.tools/A.15.5:4.2) to design an entry rule, even before individual jobs have been planned. For a verdict on a particular proposed start under a given rule, use [§4.1](https://fpf.tools/A.15.5:4.1).
 
 **Primary EntityOfConcern.** The C.2.1 readiness-result episteme has the `U.WorkPlan` being judged as its exact EntityOfConcern. Its ClaimGraph designates the relevant `PlanItem`, intended performance, criterion, evaluated facts, verdict, and applicability window. Preserve the plan's exact intended-work kind or work-family classification when that distinction is current; it remains ClaimGraph content and does not instantiate a dated `U.Work`. The plan may specify a Method family. Identify the exact `U.Method` if the criterion needs it. Cite a separately constituted `U.MethodDescription` episteme only when the readiness criterion or planned use relies on that exact description. The intended-performance designator, intended-work kind, plan item, method, and description are not a dated target `U.Work` occurrence.
 
-**What to return.** For a criterion, give the conditions on which entry depends and why they cover the promised work across the intended range (§4.2). For a readiness verdict, identify the WorkPlan, PlanItem, intended performance, criterion, evaluation time, readiness value, inputs and their validity intervals, reliance window and stop or recheck condition. Identify a checking Work when that occurrence matters.
+**What to return.** For a criterion, give the conditions on which entry depends and why they cover the intended work and any commitments across the intended range (§4.2). For a readiness verdict, identify the WorkPlan, PlanItem, intended performance, criterion, evaluation time, readiness value, inputs and their validity intervals, reliance window and stop or recheck condition. Identify a checking Work when that occurrence matters.
 
-**Ordinary route.** Work back from what the recipient is promised. If you are designing the entry rule, establish which combinations of demand it must cover, what must be secured at entry and what may be obtained later in time. The resulting rule can answer this commission. When judging a particular start, apply the agreed criterion to that plan item and its current inputs. Return `ready`, `readyWithKnownGaps`, `notReady` or `unknown` with its reliance window. Add a separate checking Work, gate, permission or assurance claim when the receiving use needs it.
+**Ordinary route.** Work back from what the recipient needs to obtain, when and for what use. Include what has already been promised, even where the recipient could proceed without it. If you are designing the entry rule, establish which combinations of demand it must cover, what must be secured at entry and what may be obtained later in time. The resulting rule can answer this commission. When judging a particular start, apply the criterion in force to that plan item and its current inputs. Return `ready`, `readyWithKnownGaps`, `notReady` or `unknown` with its reliance window. Add a separate checking Work, gate, permission or assurance claim when the receiving use needs it.
 
-When support loss, handoff or recovery can affect entry, use `A.15.8` to establish what the service requires under those conditions. In designing a criterion, carry the resulting conditions into the admission rule. For a verdict on a proposed start, use the present-WorkPlan branch to assess the intended configuration.
+When support loss, handoff or recovery can affect entry, use `A.15.8` to find what the recipient would need through the interruption and what could be restored in time. In designing the admission rule, identify the support to secure before starting. For a verdict on a proposed start, use the present-WorkPlan branch to assess the intended configuration.
 
 **What this buys.** A team can decide the next bounded move—start no work yet, prepare a missing input, recheck, or submit declared checks to a gate—under the criterion and the entry conditions required.
 

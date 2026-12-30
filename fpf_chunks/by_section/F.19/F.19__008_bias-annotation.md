@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "F.19"
-pattern_title: "Ontology-First Plain Technical Rewriting"
+pattern_title: "Rewrite Technical Prose So Readers Can Use It"
 section_id: "F.19:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__008_bias-annotation.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
-  - "F.19 — Ontology-First Plain Technical Rewriting"
+  - "F.19 — Rewrite Technical Prose So Readers Can Use It"
   - "F.19:6 — Bias-Annotation"
-line_start: 153686
-line_end: 153697
+line_start: 154163
+line_end: 154174
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -34,7 +34,7 @@ keywords:
 
 ### F.19:6 - Bias-Annotation
 
-`F.19` favors direct technical prose that its reader can use. The protected value is kind-preserving clarity, not brevity by itself. A longer rewrite is better when it restores a participant, relation, boundary, or operational detail that the declared use needs.
+`F.19` favours direct technical prose. Readers must be able to tell which thing a claim concerns and what they can do on the strength of it. A longer rewrite can help by restoring a participant, relation, limit or operation the reader needs.
 
 | Likely bias | Failure | Countermove |
 |---|---|---|

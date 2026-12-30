@@ -6,12 +6,12 @@ section_id: "E.19:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.19/E.19__002_use-this-when.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.19 — Pattern Quality Gates: Review and Refresh Profiles"
   - "E.19:0 — Use this when"
-line_start: 138397
-line_end: 138432
+line_start: 138817
+line_end: 138852
 dependencies:
   - "A.15.1"
   - "A.6.1"
@@ -31,8 +31,12 @@ dependencies:
   - "U.SubkindOf"
 keywords:
   - "(see H-8)"
+  - "Invariant: or Well‑formedness constraint: as appropriate. When checking conformance"
+  - "follow E.8 H-8 and CC-SG.4 on citing the predicate in a CC item. If the rule calls for a check"
+  - "for rules governing what an agent may"
+  - "including any applicable validator response. Identify who must check it when responsibility matters"
   - "inside the predicate)"
-  - "under E.8 H-8 and CC-SG.4"
+  - "state separately how to handle the result"
   - "where a non-deontic Invariant: predicate is required)"
 ---
 
@@ -64,7 +68,7 @@ Review collapses into heading compliance or personal taste. A draft can pass bec
 
 | What the reviewer sees | Risk-selected move | First useful result |
 | --- | --- | --- |
-| A safety-critical subsystem-deployment pattern adds a condition in prose but not in its Solution or Conformance Checklist, introduces scope-hiding terms, and treats matching cross-team labels as identity. | Apply `PCP-BASE`, `PCP-NORM`, and `PCP-TERM`; add `PCP-BRIDGE` only if the text claims a relation across contexts. | Repair and recheck the requirement, terms, and identity claim, or return one actionable findings set. Solution and checklist constrain the same system claim; project deployment permission remains under its own governing rule. |
+| A safety-critical subsystem-deployment pattern mentions a new limit on the use of the subsystem in prose but not in its Solution or Conformance Checklist, introduces scope-hiding terms, and treats matching cross-team labels as identity. | Apply `PCP-BASE`, `PCP-NORM`, and `PCP-TERM`; add `PCP-BRIDGE` only if the text claims a relation across contexts. | Establish when the limit applies. Repair and recheck the rule for applying it, the terms and the identity claim, or return one actionable findings set. Solution and checklist constrain the same system claim; project deployment permission remains under its own governing rule. |
 | An episteme or publication pattern still reads smoothly, but its sources are stale, its Relations use superseded names, or a carrier is treated as the claim it carries. | Apply `PCP-BASE` and `PCP-REFRESH`; add `PCP-TERM` for the claim, publication, or carrier confusion. | Update and verify the affected Solution, source use/currentness, publication/carrier distinctions, and Relations, or return complete findings. Handle historical-only evidence as lineage under E.8. |
 | A Method pattern says that the Method or checklist performed dated work, leaving the acting system, Work, and result hidden. | Apply `PCP-BASE` and `PCP-TERM`; add `PCP-MOD` only if the text mixes guidance with an actual occurrence. | Restore plain Method guidance and state the acting system, Work, and result separately only when an actual occurrence is claimed. |
 

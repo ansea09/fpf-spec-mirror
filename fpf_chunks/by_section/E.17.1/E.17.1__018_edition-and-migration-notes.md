@@ -6,12 +6,12 @@ section_id: "E.17.1:17"
 section_title: "Edition and Migration Notes"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.1/E.17.1__018_edition-and-migration-notes.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.17.1 — Viewpoint Bundle Library - Reusable Viewpoint Reference Bundles"
   - "E.17.1:17 — Edition and Migration Notes"
-line_start: 132212
-line_end: 132234
+line_start: 132629
+line_end: 132651
 dependencies:
   - "A.16.0"
   - "A.22"
@@ -45,7 +45,7 @@ Renaming an external alias can leave L unchanged. Changing a family designator i
 
 For a legacy `MultiViewDescribing` list, migrate the groupings worth reusing:
 
-1. Identify the recurring viewpoints and recover their selection grounds and exceptions.
+1. Start with the recurring references in the lists. Compare their coverage rules, the questions the authors intended them to serve and, where available, the questions and grounds in earlier uses. Which viewpoints were selected together, which did the work require and why? Trace exceptions back to the conditions that made a different choice possible or necessary.
 2. To constitute a family, establish every member’s admitted viewpoint edition, their collection and the catalogue declaration.
 3. On import resolve the referenced editions you need. Name any omitted positions in a partial import. Keep earlier references resolvable and preserve exceptions and selection grounds.
 

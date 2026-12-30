@@ -6,12 +6,12 @@ section_id: "G.3:4"
 section_title: "Solution — CHR authoring kit and publication surface"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.3/G.3__005_solution-chr-authoring-kit-and-publication-surface.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.3 — CHR Authoring for a CG‑Frame: Characteristics, Scales, Levels, Coordinates"
   - "G.3:4 — Solution — CHR authoring kit and publication surface"
-line_start: 155680
-line_end: 156000
+line_start: 156178
+line_end: 156502
 dependencies:
   - "A.10"
   - "A.15.2"
@@ -126,7 +126,7 @@ RSCRTriggerKindId.BaselineBindingEdit
 * `CHR.LegalityMatrix` *(admissible operations per scale type / unit / polarity regimes)*
 * `CHR.AggregationSpecs` *(when published, with typed aggregators or comparators, proof references and applicable editions, §4.3 S7)*
 * `UTS` publication bundle: Name Cards with designations under F.17/F.18, public-id continuity notes, and (when applicable) bridge and loss notes
-* RSCR artefacts: `RSCRTestId[]`, worked examples and their source/proof/measurement provenance, with applicable plane, path and policy pins
+* RSCR artefacts: `RSCRTestId[]`, worked checks, any illustrative examples and their source/proof/measurement provenance, with applicable plane, path and policy pins
 
 **Mandatory provenance pins (conceptual, notation‑independent):**
 
@@ -141,7 +141,7 @@ RSCRTriggerKindId.BaselineBindingEdit
 **S1 — Charter the measurement scope (scope anchor).**
 If the needed characteristics are not established, use `A.19.ECS:4.2` to derive them from the receiving use and consequential success/failure cases. `G.0:4.5.1` connects that construction to the frame’s comparison and evidence requirements.
 
-**What should count as one observation?** Start with the occasion on which the recipient can judge the result. Which events belong to that same occasion? What could make an eligible occasion leave no record or several? Recover the population from the work, the period and the inclusion rule. For a time to completion, trace the interval from the required start to readiness, including waits and allowing for overlap. For total staff time, add the time each person spent on the work. Count that time once even when their work serves several requests. Changing the time unit leaves both questions intact. [Derive what to observe](https://fpf.tools/C.16:5.3.1) for the chosen quantity.
+**What should count as one observation?** Trace one request, attempt or exposure from the point at which it qualifies for the measurement. Follow it even if no one can yet judge the result. Check when the result can be judged. Match the events to the same occasion under the counting rule, even if one order produces several attempts or one operation serves several orders. Trace how people or instruments would record it, including a possible interruption or retry. This can reveal both missing occasions and duplicate records. Recover the population from the work, the period and the inclusion rule. For a time to completion, trace the interval from the required start to readiness, including waits and allowing for overlap. For total staff time, add the time each person spent on the work. Count that time once even when their work serves several requests. Changing the time unit leaves both questions intact. [Derive what to observe](https://fpf.tools/C.16:5.3.1) for the chosen quantity.
 
 Identify the exact declared CG-frame (the framing episteme). For this CHR work, state the bearer or bearers and identify each as an `entityOfConcern`. Also state the scope, any applicable qualification and evaluation windows, `ReferencePlane`, evidence basis, intended downstream use, currentness conditions relevant to that use, and any contested expression whose reuse may require an actual `F.9` relation. Output a design-time `MeasurementCharter` and `KindMap`.
 When the receiving use depends on currentness, apply B.3.4 to the exact claim and use. Retain any binding calibration, regulatory or qualification window; use `G.3:Ext.DecayWiring` when pinning a currentness or decay model or policy.
@@ -190,13 +190,13 @@ CharacteristicCard := ⟨
   Stability/Reliability notes,
   RoleDecls? := RoleDecl[] (wiring‑only; each role declaration names its governing pattern + required pins; see `G.3:4.5`),
   QD.Role? ∈ {Q, D, QD-score} (interop alias for `RoleDecl` with `GoverningPatternId = C.18`; see `G.3:Ext.QD_OEE_Wiring`),
-  Micro-examples (source/proof/measurement anchors; G.6 paths and lane tags when applicable)
+  Worked checks or references to shared checks, with illustrations as needed (source/proof/measurement anchors; G.6 paths and lane tags when applicable)
 ⟩
 ```
 
 Actual C.16 measurement results retain the time stance, measurement Work and interpretation basis required by C.16:5.2–5.5.
 
-`Polarity` gives the preferred direction for `IntendedDownstreamUse`: ↑ means higher-is-better, ↓ lower-is-better, and ⊥ no preferred direction assigned. Use ⊥ for a descriptive measurement. A target, range or other preference that has no single direction uses the applicable evaluation predicate and its Method; the Scale retains its measurement meaning under A.17/A.18.
+`Polarity` gives the preferred direction for `IntendedDownstreamUse`: ↑ means higher-is-better, ↓ lower-is-better, and ⊥ no preferred direction assigned. Use ⊥ for a descriptive measurement. For a target, a range or another preference with no single direction, cite the rule for judging a value in that use (the evaluation predicate) and the Method for applying it. Keep acceptance thresholds in G.4 (CC‑G3‑12); the Scale retains its measurement meaning under A.17/A.18.
 
 Where `RoleDecl := ⟨ roleLabel, GoverningPatternId, EditionPins?, PolicyPins? ⟩` (wiring-only; the value of `GoverningPatternId` names the FPF pattern that governs the role declaration semantics).
 
@@ -216,27 +216,31 @@ Rules (CHR‑governed intent, semantics governed by cited definitions where indi
 * If a characteristic is intended to be *promoted into* `CG‑Spec`, the linkage is explicit and edition‑pinned (wiring lives in an Extension; semantics governed by `G.0`).
 
 **S4 — Define `ScaleCard` and `LevelCard` (lawful measurement).**
-Publish the scale type and admissible transforms, plus levels or orders when applicable. Could another allowed coding reverse the comparison? Convert each threshold on the scale of what it limits and check what survives. Cite the MM‑CHR definitions that justify those operations for the frame’s characteristics.
+Publish the scale type and admissible transforms, plus levels or orders when applicable. Take a comparison someone will actually make. Re-express the readings in another allowed code or unit and convert each threshold on the scale of what it limits. Try to reverse the comparison. One reversal defeats a claim that the scale alone settles the order. To establish such a claim, work out the comparison for an arbitrary allowed change (A.18 §4.2 and S5 below). Cite the MM‑CHR definitions that justify those operations for the frame’s characteristics.
 
 Represent the distinctions needed by the measurement. A scale type may be combined with counting, exposure or cyclic constraints:
 
 * **Nominal / categorical:** equality + counting; transforms are permutations.
-* **Ordinal:** order‑preserving transforms; no arithmetic that presupposes intervals.
+* **Ordinal:** use a strictly increasing recoding of totally ordered grades. For a partial order also respect incomparability. Only the order, including ties, is given. Differences between codes alone cannot measure the gaps between grades.
 * **Interval:** differences are meaningful. Under x′ = ax + b with a > 0 a difference and its limit scale by a alone. Ratios of differences with nonzero denominator persist. Justify a mean separately.
 * **Ratio:** changing the common unit by a positive factor preserves ratios with nonzero denominator. Check units for products and sums. For sums establish additivity and account for overlap.
 * **Counts and rates:** define what counts and the exposure or time base. Convert to comparable units. Divide only by positive exposure. Combine counts and exposure on the same basis before computing a pooled rate.
 
   **Could a change of mix explain a change of rate?** Divide the exposure into disjoint groups covering the population. Each group contributes its rate times its exposure to the total count. Dividing by total exposure gives a sum of group rates weighted by their shares of exposure. Keep the rates fixed and change the shares. Moving a share `s` from group A to group B changes the total rate by `s × (rate B − rate A)`. To compare rates at a common mix, apply the same agreed shares to both sets of group rates. Establish that each rate applies at that mix before predicting the effect of changing the work. Use the actual mix for the rate experienced across the whole population. A group with no observed exposure supplies no rate. It contributes nothing at zero target share. At a positive target share, bound its contribution using any justified limits on the rate. Check whether the comparison holds throughout the remaining possibilities (for proportions, see Library.Reference §1.1.9). If several rates or shares are uncertain, keep their joint constraints, including that the shares sum to one.
-* **Cyclic:** state the period and principal interval. Choose directed displacement or shortest separation and account for wraparound.
+* **Cyclic:** state the period and principal interval. Recover from the use whether the direction matters and whether complete turns count. For two readings in the same half-open principal interval and a forward move of less than one turn, subtract the start from the finish and add one period if the difference is negative. To measure a reverse move of less than one turn, exchange the readings and use the same calculation for its length. For shortest separation take the smaller of the forward distance and its complement to one period. The end readings alone leave any extra turns unknown.
 
 **S5 — Define `CoordinatePolicy` (encodings without hidden cardinalization).**
-When a numeric coordinate/embedding is used for convenience or tooling, CHR MUST publish:
+First identify the relation people can establish in the work. Trace how the measurement represents it and how a program encodes that value. If distinct objects have the same reading, identify what the observation still lets you distinguish about them. Distinct identifiers alone cannot restore a distinction the measurement lost. To use their order, establish how they were assigned. When a numeric encoding or embedding is used for convenience or tooling, CHR MUST publish the following information.
 
-* what invariants are preserved (order only / ratios / topology / wrap‑around),
-* what remains illegal,
-* what proof hooks are required if a structure with higher scale-type commitment is claimed.
+* Which relations the encoding lets a user recover and under what changes (the invariants), such as order alone, ratios, neighbourhoods in a topology or the cyclic order across the end of a period.
+* Which operations the user cannot justify with these codes.
+* Which proof the user must supply to justify stronger claims about the scale and where to check it.
 
-Use the coordinate only for operations justified by the preserved invariants. A claim to stronger measurement structure needs the proof specified by the governing MM‑CHR definitions.
+Use the codes only for operations justified by those relations. A claim to stronger measurement structure needs the proof specified by the governing MM‑CHR definitions.
+
+**Can we still compare two groups on an ordinal scale?** Take two nonempty groups graded by the same rule on a finite, totally ordered scale. Suppose any common strictly increasing numerical coding is allowed. At each grade above the lowest, compare the fractions of each group reaching at least that grade. If A’s fraction is never smaller and is larger for at least one mark, A has the higher mean code under every allowed coding. This is first-order stochastic dominance. If all fractions agree, the distributions agree. If the leads change sides, the ranking by mean code depends on the coding.
+
+**Why these counts suffice.** Start everyone at the lowest code. For each step up add the gap between successive codes to everyone who reached that step. In a group mean that addition contributes the gap times the fraction who reached it. Every gap is positive. This proves the first comparison. Where the leads change sides, keep the other gaps fixed and increase the gap at a mark favouring A until A leads overall. Do the same from the original coding at a mark favouring B. Both rankings are possible. With further restrictions on the gaps, use only the permitted changes. None of these comparisons measures how much better anyone is.
 
 **S6 — Publish legality + guard surfaces (Guard Macros + LegalityMatrix).**
 CHR publishes a `CHR.LegalityMatrix` and a `CHR.Guards` surface that downstream operators can reference.
@@ -260,10 +264,10 @@ CHR may publish typed aggregation/comparison specs whose admissibility follows f
 Publish the CHR pack and associated Name Cards to UTS. Attach:
 
 * RSCR tests that check legality and guard coverage and reject illegal ops,
-* worked examples with recoverable source, proof or measurement grounds; G.6 paths when used or required,
+* worked checks and any illustrative examples with recoverable source, proof or measurement grounds; G.6 paths when used or required,
 * applicable currentness and refresh conditions, plus deprecations with lexical continuity.
 
-The pack supplies tests, examples and refresh conditions to the RSCR loop. `G.11` governs its orchestration.
+The pack supplies tests, their worked checks, any illustrations and refresh conditions to the RSCR loop. `G.11` governs its orchestration.
 
 #### G.3:4.4 - Interfaces (normative)
 
@@ -276,7 +280,7 @@ The pack supplies tests, examples and refresh conditions to the RSCR loop. `G.11
 | **G.3‑5 Define_CoordinatePolicy**   | Scale/Level + use‑case constraints                | `CHR.Coordinate[]` + legality annotations                        |
 | **G.3‑6 Publish_GuardsAndLegality** | Scale/Level/Coordinate set                        | `CHR.Guards`, `CHR.LegalityMatrix`                               |
 | **G.3‑7 Publish_AggregationSpecs**  | CHR set + legality hooks + (optional) metric refs | `CHR.AggregationSpecs` (+ proofs/refs + pins)                    |
-| **G.3‑8 Publish_CHRPack**           | all CHR artefacts + tests/examples                | `CHR Pack@CG‑Frame` + UTS rows + RSCR tests                      |
+| **G.3‑8 Publish_CHRPack**           | all CHR artefacts + tests, worked checks and any illustrations                | `CHR Pack@CG‑Frame` + UTS rows + RSCR tests                      |
 
 #### G.3:4.5 - Extensions (pattern‑scoped; non‑core)
 

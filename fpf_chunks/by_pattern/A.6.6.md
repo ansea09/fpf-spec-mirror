@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.6.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.6 — Base Declaration Discipline: Say What Something Depends On"
-line_start: 28072
-line_end: 28512
+line_start: 28209
+line_end: 28649
 dependencies:
   - "A.10"
   - "A.14"
@@ -203,7 +203,7 @@ Different local kinds, F.17 senses, scopes, or ReferencePlanes are handled by th
 
 #### A.6.6:4.4a - Claim-scoped non-kind predicate-base branch
 
-When one identified derivation or criterion-selection claim uses claim content as its base, reuse A.6.6's endpoint, scope, time, witness, Bridge/loss, change, and overread discipline without claiming that a new relation kind or special base-declaration occurrence has been admitted. Identify the dependent ClaimGraph and selected nonempty base subgraph as by-value `NonemptyClaimContent` values under C.2.1:4.1.2. State the `derive` or `evaluate` mode, derivation or evaluation-and-selection claim identity, bounded receiving use, and effective reference scheme. Add an A.2.6 ClaimScope, temporal policy/domain, source or witness qualification, or cross-scheme Bridge and loss account only when that independently varying fact changes the assertion.
+When one identified derivation or criterion-selection claim uses claim content as its base, reuse A.6.6's endpoint, scope, time, witness, Bridge/loss, change, and overread discipline without claiming that a new relation kind or special base-declaration occurrence has been admitted. Work back from a conclusion to the premises that warrant each inference, or from the judgement to the criterion against which it was made. Check the derivation or evaluation with just those rules and the case facts. A reconstruction that works shows a possible basis. To attribute that choice to the source, check its argument, selection or records. Identify the dependent ClaimGraph and selected nonempty base subgraph as by-value `NonemptyClaimContent` values under C.2.1:4.1.2. State the `derive` or `evaluate` mode, derivation or evaluation-and-selection claim identity, bounded receiving use, and effective reference scheme. Add an A.2.6 ClaimScope, temporal policy/domain, source or witness qualification, or cross-scheme Bridge and loss account only when that independently varying fact changes the assertion.
 
 The assertion is ordinary C.2.1 claim content under `derivedUsingRuleContent` or `evaluatedAgainstRuleContent`. The dependent and base are predicate parameters, not automatically A.6.5 SlotSpecs, participants of a reusable relation occurrence, or an intrinsic `rule-bearing` classification. Same-scheme use adds no Bridge. A source edition, designation, acceptance/currentness fact, trace, or witness qualifies the assertion but does not enter semantic-base identity. Equal graphs under the same scheme count as one semantic base with multiple qualifications; a changed graph is another base.
 
@@ -255,7 +255,7 @@ Operation classes (conceptual):
 
 #### A.6.6:4.7 - Disambiguation guide for selecting the direct relation
 
-When umbrella wording leaves the relation unclear, start with the action, property or conclusion described. What is it about? What does the source use to specify, obtain or justify it? Try replacing the broad word with each plausible reading below or one used in the field. Where the readings would require different facts, check the source for those facts or ask the author which connection was meant. Keep unresolved readings open.
+When umbrella wording leaves the relation unclear, start with the action, property or conclusion described. What is it about? What does the source use to specify, obtain or justify it? Try replacing the broad word with each plausible reading below or one used in the field. If the bases can vary independently, try changing one while keeping another fixed. Otherwise trace where each enters the rule or argument. Which step would have to change or lose its grounds? Where the readings differ, check what the passage actually asserts or ask the author. Several connections may hold, even if only one was meant. Keep unresolved readings open.
 
 | Colloquial intent | Direct relation or reading (illustrative) | Participants and conditions | Typical supporting material, when needed |
 | --- | --- | --- | --- |
@@ -297,8 +297,8 @@ If the sentence is not basedness, use the matching ontology:
 | an episteme bears on a claim | the A.2.4 evidence-use relation; use A.10 when provenance, currentness, rival explanations, or bounded reliance must be replayed |
 | a claim is acceptable for material reliance | A.10 for the bounded-reliance basis; B.3 only for a separately identified assurance claim, with the evidence-use relations kept separate |
 | a causal or counterfactual conclusion is warranted, including one drawn from a simulation | C.28. For the output of a simulation alone, establish what the run produced. |
-| a mathematical lens exposes preserved or lost structure | C.29 for that lens; C.26 only for its quantum-like/contextual-model case; F.9 only for a separately obtaining correspondence between local sense cells; the direct mathematical pattern for the mathematical object or rule |
-| a condition enables work | identify the condition and the action it makes possible |
+| a mathematical representation supports an inference | Match the mathematical objects and operations to the work. Trace the conclusion back to a relation it depends on. Check that the corresponding relation holds in the direction needed. Try changing the situation while keeping the representation fixed. Check which conclusions still follow. Use C.29 for that comparison, C.26 only for its quantum-like/contextual-model case; F.9 only for a separately obtaining correspondence between local sense cells; the direct mathematical pattern for the mathematical object or rule |
+| something enables work | Trace the action back to what the performer could use at the time. Show how it made the action possible. To claim it was indispensable, rule out other ways of performing the action in that situation. |
 | a participant offers or provides help | say whose intended result the offer or contribution serves, what the participant proposes or provides, and what remains with the recipient if they have a choice or work to do. Ordinary wording can convey the whole relation. |
 | a file, section, packet or companion helps a reader | Name the step the reader needs to understand and what the passage shows. An observation or argument in it needs its own grounds (E.7 §4.1). Use E.11 for publication design or E.17 for views. |
 | a source, model, diagram, or view describes something | A.7, C.2.1, E.17, and the direct describing or source-use relation |
@@ -311,7 +311,7 @@ Do not create `SupportRelation`, `SupportBasis`, `SupportRecord`, `validatedBy`,
 
 A lab instrument channel `TC‑17` is described as “anchored to ITS‑90”. Later, the reference standard is swapped, the phrase “still anchored” is kept, and the applicability window silently expands. Downstream work disagrees and nobody can reconstruct what changed.
 
-Which reference was used? `TC-17 was calibrated against CalStd-2025-09 on ITS-90 for rig R3 over 0–200 °C during the stated calibration interval.` Apply the rule in that scope. Stop if it answers the question. For an assertion edition used again, retain the same qualifications.
+Which reference was used? Match the channel and calibration event to the recorded comparison with a particular standard, including the range and conditions. For calibration in the sense of §11, check the uncertainties on both sides of the comparison and how it gives a rule for obtaining a measurement result from an indication. Suppose this establishes the following. `TC-17 was calibrated against CalStd-2025-09 on ITS-90 for rig R3 over 0–200 °C during the stated calibration interval.` Apply the rule in that scope. Stop if it answers the question. For an assertion edition used again, retain the same qualifications.
 
 ```
 BD#Calib_TC17_v5 :=
@@ -325,23 +325,23 @@ gammaTime          = interval[2025-09-01, 2026-03-01] 〉
 
 When a later decision relies on this assertion, identify the calibration-certificate episteme and its A.2.4 evidence-use relation to the assertion. Use A.10 when the decision needs a bounded-reliance judgment or the producing Work, operation result, carrier, provenance or currentness path. Distinguish changes by what changed:
 
-* A replacement standard changes the base of this calibration claim. **Rebase** and establish the new evidence use. Keep the historical claim. The same scale preserves only a condition here. A separate claim whose base is the scale can retain that base. Check the evidence for the new calibration.
-* The certificate ends on 1 March. To use TC-17 in April, establish which calibration covers the new date. If the later use instead calls for 250 °C, look for evidence covering that temperature. Extending the dates keeps the original 0–200 °C range.
+* Replacing the standard in the lab leaves the earlier calibration unchanged. To claim calibration against the replacement, recover a comparison with it and the resulting calibration rule (§11). Establish the evidence use for the new assertion. If the receiver needs the change history, classify the change of base from the earlier assertion as **rebase** (§4.6). Keep the historical claim. The same scale preserves only a condition here. A separate claim whose base is the scale can retain that base. Check the evidence for the new calibration.
+* Suppose the certificate too expires on 1 March. To use TC-17 in April, establish which calibration covers the new date. If the later use instead calls for 250 °C, look for evidence covering that temperature. Extending the dates keeps the original 0–200 °C range.
 * Relation-kind change (“not calibration, just normalisation”) ⇒ **changeDirectRelationKind** is not an edit; mint a new assertion or declaration. Claim continuity with the prior episteme only when that history is needed and C.2.1:4.5's rule and case facts establish it.
 
 #### A.6.6:5.2 - Episteme archetype: an evaluation result used as evidence
 
 A report says that model M improved accuracy by 4%. The team points to `EvalRun-2025-10-12`, but that Work occurrence is neither the claim nor an evidence relation, and its log carrier does not become evidence merely by being attached.
 
-First recover the accuracy measure, comparator, populations or conditions compared and whether 4% means a relative gain or four percentage points from the reported comparison. If those operands cannot be recovered, the 4% comparison claim remains unidentified; stop before relying on that numerical target. Once they are recovered, identify the result episteme that states the measured comparison and the target claim about the 4% improvement. State the A.2.4 evidence-use relation between that episteme and claim, including the ClaimScope, polarity, window, and receiving use. If the decision also needs replayable source, carrier, provenance, currentness, or bounded-reliance information, use A.10 to cite the evaluation Work, its operation-result binding, the result episteme, the log carrier, and their independently obtaining direct relations.
+First recover the accuracy measure, comparator, populations or conditions compared and whether 4% means a relative gain or four percentage points from the reported comparison. When the two rates are available, compare their difference in percentage points and, for a nonzero baseline, their difference divided by that baseline as a percentage. Allow for rounding. If both readings fit, find the intended convention or keep both open. If neither fits, check the figures and comparison basis. Without the meaning of the comparison, stop before relying on the 4% figure. Once that meaning is clear, even if the rates needed for an independent calculation are missing, identify the result episteme that states the measured comparison and the target claim about the 4% improvement. State the A.2.4 evidence-use relation between that episteme and claim, including the ClaimScope, polarity, window, and receiving use. If the decision also needs replayable source, carrier, provenance, currentness, or bounded-reliance information, use A.10 to cite the evaluation Work, its operation-result binding, the result episteme, the log carrier, and their independently obtaining direct relations.
 
 Stop with the short evidence-use statement when it answers the question. No `validatedBy(claim, Work)` edge or scoped base-declaration record is required. If a project later needs a reusable evidence-relation declaration, that direct relation must first have its own participant meanings, predicate, applicability, and occurrence-identity rule.
 
 #### A.6.6:5.3 - Structural archetype: constructive grounding of a model edge
 
-Suppose a B.3.5 assurance requirement for this publication requires a recoverable constructor trace. A structural edge is published (“A componentOf B”) without that trace. It becomes treated as “obvious”, while the construction chain is not recoverable. Ordinary parthood does not require this trace; the failure here concerns the selected hypothetical assurance requirement.
+Suppose the publication agreement applies B.3.5 to the assertion “A componentOf B”. A diagram shows this structural edge as obvious. No reader can recover the construction trace from it. A direct assertion of parthood can suffice for another use. Here the agreement also calls for the trace.
 
-Locate the required constructor trace and test the direct `tv:groundedBy` predicate for the model edge and trace. If the trace remains unavailable, retain that gap and stop the dependent assurance claim. For illustration, suppose `ComposeCAL#c17` is recovered and the case facts satisfy the grounding predicate for `Edge:componentOf#17`. The short affirmative assertion may be enough; a publication needing a stable assertion edition with its qualifiers can represent it as:
+Follow the assertion about the edge to its `tv:groundedBy` link or search the assembly records for the stated part and whole. Check that the current trace describes their construction in the form required for this assertion (B.3.5 §4, S‑3). If the trace remains unavailable, retain that gap and stop the dependent assurance claim. For illustration, suppose `ComposeCAL#c17` is recovered and the case facts satisfy the grounding predicate for `Edge:componentOf#17`. Here `Edge:componentOf#17` names the assertion. Under B.3.5 link this assertion through `tv:groundedBy` to the current C.2.1 construction account (`sum` or `slice` as applicable) and declare `tv:validationMode=axiomatic`. A short statement can record the link. For a stable edition of the grounding assertion with its qualifiers, a publisher can use the following form.
 
 ```
 BD#EdgeGrounding_ComponentOf_17 :=

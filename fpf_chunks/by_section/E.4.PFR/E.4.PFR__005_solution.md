@@ -6,12 +6,12 @@ section_id: "E.4.PFR:3"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.PFR/E.4.PFR__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.4.PFR — Pattern-Framework Relation and Edition Discipline"
   - "E.4.PFR:3 — Solution"
-line_start: 118845
-line_end: 119080
+line_start: 119231
+line_end: 119466
 dependencies:
   - "A.10"
   - "A.6.0"
@@ -163,7 +163,7 @@ The form of FPF uses E.4.FPF and its `FPFEditionRebuildabilityRecord`. A manifes
 | Access relation | Describes bounded access to selected framework content or guidance through a skill pack, MCP-backed service, retrieval route, or assistant integration. | `E.24.PUB` for the exact availability claim, `E.11` for entry and `E.17` for what the presentation carries. Use `C.35`, `A.15`, `A.10`, `B.3`, `E.9`, or `G.11` only when their distinct output is current |
 | Framework edition dependency | States that one dependent edition's content or result for a named use requires exact content from one relied-on edition. Removing that content or changing it in a way relevant to the use would invalidate the dependent content/result or require that use to be reopened. The dependency assertion makes no compatibility claim. | E.4.PFR:3.4 for the defining predicate, `E.5.3` only for allowed direction and Core acyclicity, and `G.11` only for currentness and refresh |
 | Framework edition compatibility | States whether the two editions in the pair support a named overlapping use across a stated difference or interface, with its impact and reopen condition. If the basis is insufficient, make no positive compatibility claim. | C.2.1 assertion identity and E.4.PFR:3.4 |
-| Preservation relation | States that one carrier, edition, profile, or projection preserves selected structure for a licensed use. | `C.34`, with `C.33` for local carrier loss |
+| Preservation relation | States which parts, relations and constraints in the source the reader can recover from the carrier, edition, profile or projection, and which conclusions that match warrants in each direction for the licensed use. If a step requires approval, can the reader still tell whose approval it requires? | `C.34`, with `C.33` for local carrier loss |
 | Generated-result architecture-use admission | States whether an exact generated or discovered result may enter the intended architecture use, with its truthful kind, the organization concerned and the status of the actual or proposed claim, including any unresolved basis, next-use condition, and limit and return. | `C.35` |
 | Quality framing, evaluation, or improvement | Frames a question, evaluates FPF/DPF/pattern adequacy, or records repeated improvement. | `E.22`, `E.2.DA`, `E.4.DPF.DA`, `E.21`, `E.23` as selected for the object being framed, evaluated or improved |
 | Selected-set result declaration | States the selector-facing result kind, exact scope, selection or inclusion conditions, members, ordering, named use when required, and basis pins. It establishes no availability occurrence. | Use `G.5` for this declaration. If publication is separately current, use `E.17` for a source-backed face and return to source and `E.24.PUB` for the publication occurrence and audience availability. |
@@ -196,7 +196,7 @@ Several grounds may support the same decision. Establish which grounds must hold
 
 E.5.3 tests the permitted direction and acyclicity of the identified imports. G.11 governs the edition pin, currentness and refresh condition. A permitted direction, joint publication or a shared use of two editions is insufficient to establish a dependency.
 
-Compatibility answers whether the two editions in the pair can support an overlapping use despite a stated difference or interface. State it separately and only when current:
+Compatibility answers whether the two editions in the pair can support an overlapping use despite a stated difference or interface. Trace the operation for which compatibility matters. Are the editions to be used together or is one to replace the other? In the latter case, try the same job with each, keeping the required result fixed. What does each supply, require or permit at their point of contact? Vary what the difference leaves open. For joint use, trace what each edition supplies to the operation that uses both. Check whether the meanings, timing and limits of use there allow the practitioner to use both contributions together. For replacement, compare what the practitioner can still do or justify with each edition. Can they obtain the intended result throughout the claimed range while keeping any agreements that apply? To refute a guarantee try a permitted case where they cannot. State the compatibility claim separately and only when current:
 
 > `Domain@D` and `FPF@C` are compatible for framework review across relation-semantics interface I. Difference X changes no admitted review operation within boundary B; reopen when I, X, B, or either edition changes.
 
@@ -225,7 +225,7 @@ Use `evaluatedAgainstRuleContent(dependentContent, baseContent)` only when one i
 
 `RuleContentBasisFindingDefinition@R7` declares both predicates. Definition, constraint, applicability, consultation, influence, source use, evidence, evaluation Work, result, sufficiency, assurance, reliance, permission, and publication are independent.
 
-Each positive or negative actual-use assertion is an ordinary C.2.1 episteme. It names exact subject `S`, dependent graph `U`, base subgraph `B`, mode, exact derivation or evaluation-and-selection claim identity, bounded receiving use, effective scheme, and only independently current scope, time, interpretation, source, or witness qualifications.
+For a derivation, find the inference and the premises it used. For an evaluation, find which criterion was selected in the assessment or the record governing it (A.6.0 §4.6a). A different criterion may have given the same result. If the evidence leaves actual use open, say so. Each positive or negative actual-use assertion is an ordinary C.2.1 episteme. It names exact subject `S`, dependent graph `U`, base subgraph `B`, mode, exact derivation or evaluation-and-selection claim identity, bounded receiving use, effective scheme, and only independently current scope, time, interpretation, source, or witness qualifications.
 
 A same-scheme use invents no Bridge. The serialized form is a representation, not a relation occurrence or new kind.
 
@@ -237,7 +237,7 @@ One analysis is one C.2.1 episteme identified by `<AnalysisClaimGraph, BasisAnal
 
 The question includes every independently current discriminator: `S`, `U`, derive/evaluate mode, bounded receiving use, the identities of the actual-use claims, the effective scheme, optional exact ClaimScope, and the exact temporal-policy branch. Include the receiving edition whenever changing it can change candidate applicability, cell disposition, receiver’s action, requested family or grounds.
 
-The analysis ClaimGraph carries a finite candidate universe for the requested result. Keep bases that matter individually or jointly to the disposition, action or requested family and its grounds. Check proposed exclusions together. It carries a closure claim only when the enumeration rule, source boundary, completeness evidence, qualification window, and exclusion argument are exact.
+The analysis ClaimGraph carries a finite candidate universe for the requested result. If you must find candidates, start with a rule that could yield the conclusion or a criterion that could decide the evaluation. Work back to its premises and look for those claims in the permitted sources. Try other applicable rules and combinations. When the task calls for all candidates, account also for sufficient extensions within the declared range (§4.5). Keep bases that matter individually or jointly to the disposition, action or requested family and its grounds. Check proposed exclusions together. It carries a closure claim only when the enumeration rule, source boundary, completeness evidence, qualification window, and exclusion argument are exact.
 
 Each candidate is a finite nonempty set of semantic-base subgraphs used conjunctively. Each `CandidateEvaluation` keeps exactness, applicability, acceptance, witness, sufficiency and minimality independent, with supporting claim refs and a reconsideration condition for every unresolved or negative axis.
 

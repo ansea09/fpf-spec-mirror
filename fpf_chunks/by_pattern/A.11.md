@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.11.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.11 — Ontological Parsimony"
-line_start: 32115
-line_end: 32279
+line_start: 32250
+line_end: 32414
 dependencies:
   - "A.6.P"
   - "A.6.RCD"
@@ -77,13 +77,13 @@ A useful project word, slot-position label, publication form, diagram element, m
 
 ### A.11:2 - Solution
 
-Work back from the required claim or action to the distinctions the expression must carry. To build a first expression, state the conditions that would warrant the claim or action without using the proposed term. Look up how the subject patterns identify the things involved and test those conditions. Try a direct expression first. Where several rules contribute, match the subjects, scope and time their joint use requires. Vary a fact the proposed distinction turns on. Can the reader still tell which claim or action is warranted? Where a difference disappears, look for an existing rule or value that carries it. Use the strongest applicable combination you can justify. Show how to use it. If it suffices, the ontology question can stop here unless a complete assessment is required. When deciding how to teach a recurring method built with these terms, [ask whether practitioners need to recognise and select that method as a whole](https://fpf.tools/E.4.CM:4.5). If the existing expression fails, could a different combination repair the loss? Identical descriptions alone cannot justify different answers for two systems. If the work needs different answers, identify what else it must distinguish. A limit on one family of descriptions leaves alternatives outside that family open.
+Work back from the required claim or action to the distinctions the expression must carry. To build a first expression, state the conditions that would warrant the claim or action without using the proposed term. Look up how the subject patterns identify the things involved and test those conditions. Try a direct expression first. Where several rules contribute, match the subjects, scope and time their joint use requires. Vary a fact the proposed distinction turns on. Can the reader still tell which claim or action is warranted? Where a difference disappears, look for an existing rule or value that carries it. Use the strongest applicable combination you can justify. Show how to use it. If it suffices, the ontology question can stop here unless a complete assessment is required. When deciding how to teach a recurring method built with these terms, [ask whether practitioners need to recognise and select that method as a whole](https://fpf.tools/E.4.CM:4.5). If the existing expression fails, could a different combination repair the loss? For the same question and rules, two cases cannot be distinguished on the information in identical descriptions alone. If the work needs different answers, identify what else it must distinguish. A limit on one family of descriptions leaves alternatives outside that family open.
 
 For a positive parsimony finding or a complete assessment, apply all four tests to the same candidate, use and facts. Take any admission question to E.24/E.24.UK or the subject-kind governor.
 
 | Gate | Test question | Pass condition |
 | --- | --- | --- |
-| Composition | What necessary claim, boundary or admissible use would be lost? | Establish why the loss persists across applicable compositions. If coverage is incomplete, limit the finding to the alternatives ruled out. |
+| Composition | What necessary claim, boundary or admissible use would be lost? | Show why the loss persists across the compositions under consideration. One way to rule out a family of expressions is to find two cases that require different answers. Show that every expression you can start with gives the same information in both, and that each permitted way of combining expressions uses only that information. Then no number of those combinations can tell the cases apart. Check for rules that can consult additional facts. If coverage is incomplete, limit the finding to the alternatives ruled out. |
 | Non-redundancy | How far does the candidate overlap an existing governed value or relation, and what discriminates the remainder? | Pass only when the bounded remainder changes an admissible claim for the same use. |
 | Action-facing contribution | Which claim or action becomes admissible because this addition exists? | Pass only when that contribution reaches the named use rather than supplying naming comfort or source prestige. |
 | Boundary | What is the one-sentence inclusion test, and which nearest case is excluded? | Pass only when both cases can be distinguished from stated facts without private author intent. |
@@ -118,6 +118,8 @@ Possible continuations of the parsimony finding:
 
 These are continuation alternatives, not a single admission-result vocabulary. A U-kind decision uses E.24.UK:4.1–4.2: `root`, `same-individual-dependent`, `identity-dependent`, `reuse`, `local-kind`, or `reject`. Only the first three are positive admissions after the complete test; the remaining three are non-admission exits.
 
+**When would the addition cease to earn its place?** Recover a distinction for which it was retained. Try the best current alternative on the uses that still need the distinction, including combinations of uses. If it now works, check what existing users would have to change to recover the same result. State when to reopen the finding and admission under the governing rule. Reconsider them when an existing expression now suffices, use declines sharply, overlap emerges, a boundary becomes unclear or the wording conceals the claim. Schedule a review only where it could detect such a change.
+
 ### A.11:2.1 - Archetypal Grounding - Maintenance
 
 | Candidate claim | Parsimony result | Why |
@@ -130,8 +132,6 @@ These are continuation alternatives, not a single admission-result vocabulary. A
 **Worked case: retain a local classification.** A maintenance inventory needs to select the installed pumps whose specified function is coolant circulation in Loop-L. The stated project facts admit P-17 as a `U.System` and establish that it is an installed pump with that function. P-18 is also an installed pump, but its only specified function is fuel supply. The project already has a C.3.2 declaration of the local kind `CoolingPumpInLoopL` whose membership rule is the inventory selection condition; its classification admits P-17 and excludes P-18.
 
 The proposal is to add a root `U.CoolingPumpInLoopL` with the same membership rule. The four gates give one result. Composition already expresses the selection without loss; the proposed extension coincides with the local kind; the new root admits no additional claim or maintenance action; and the P-18 boundary is already supplied by the local rule. Retain that local classification. If the proposal is carried into an E.24.UK decision, record `local-kind` through the existing C.3.2 declaration. If later work needs a claim the local classification cannot express, reopen that loss and the applicable admission test; the useful project label remains available in the meantime.
-
-**When would the addition cease to earn its place?** Recover a distinction for which it was retained. Try the best current alternative on the uses that still need the distinction, including combinations of uses. If it now works, check what existing users would have to change to recover the same result. State when to reopen the finding and admission under the governing rule. Reconsider them when an existing expression now suffices, use declines sharply, overlap emerges, a boundary becomes unclear or the wording conceals the claim. Schedule a review only where it could detect such a change.
 
 ### A.11:4 - Bias-Annotation
 
@@ -154,7 +154,7 @@ It also corrects false-parsimony bias. A compact ontology is not achieved by ref
 
 * **Slot label becomes kind.** A system-role designation, transformation-participant label, source-maintenance position, carrier position, or boundary slot is renamed as if the label created a new universal kind; recover the admitted System, local system-role kind or direct relation, any separately obtaining assignment, and Work only when each is current.
 * **Publication form becomes ontology.** The appearance of a card, record, view, dashboard, figure, or report title does not establish a new durable kind or make a depicted relation obtain. Recover what the claim selects: claim-bearing content, a publication form, a carrier, or another subject. Use C.2.1/E.24.PUB when that distinction changes the claim; a form can be a legitimate subject, and a view-episteme remains distinct from its carrier.
-* **Mathematical lens becomes object.** A graph, tuple, algebra, metric, coordinate, or threshold does not establish a new durable kind by mathematical appearance. Recover its object and predicate. Use C.29 when a question about choosing, transferring, or relying on a mathematical representation remains unresolved; identify the represented subject, correspondence, and preservation/loss boundary needed for that question. An ordinary threshold, measurement, formal declaration, or other governed claim stays with its subject rule.
+* **Mathematical lens becomes object.** A graph, tuple, algebra, metric, coordinate, or threshold does not establish a new durable kind by mathematical appearance. Trace its construction and its use to identify the object and the claim about it. In a maintenance graph, a vertex inherited by a replacement pump may designate a mounting position. Check the installation records and the rule for updating the graph. To take the position count as the pump count on this basis, establish that each counted position holds exactly one pump in scope and that each pump in scope occupies exactly one counted position at the time in question. Use C.29 when a question about choosing, transferring, or relying on a mathematical representation remains unresolved; say what the mathematical objects stand for, which comparisons a user can still make and which distinctions they can no longer recover. An ordinary threshold, measurement, formal declaration, or other governed claim stays with its subject rule.
 * **Local project name becomes kernel vocabulary.** A useful project label is promoted to durable FPF vocabulary before composition and pattern expression are tried.
 * **Overlap is ignored.** A candidate is admitted even though an existing pattern already carries the same claim with clearer boundaries.
 * **Parsimony as refusal.** A new value is rejected because "fewer kinds is better" even though existing composition loses a distinction users need to claim, compare, repair, stop, or rely on.

@@ -6,12 +6,12 @@ section_id: "A.15.7:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.7/A.15.7__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.15.7 — Situation-Responsive Work Steering and Next-Action Selection"
   - "A.15.7:1 — Problem frame"
-line_start: 36598
-line_end: 36633
+line_start: 36643
+line_end: 36674
 dependencies:
   - "A.10"
   - "A.13"
@@ -43,11 +43,7 @@ keywords:
 
 For a reversible local choice, ordinary project language is enough. When a use needs to cite, compare, audit, or rely on an identified claim, use an existing sufficient episteme or identify one under C.2.1. Preserve access when later reliance requires it. The answer states the supported result and its grounds.
 
-**Three recognition cases.**
-
-- A DJ is already performing. The current track is ending, the room response has changed, a promised genre constraint applies, and several known tracks remain possible. The question is what to play next, who will make the transition, and what cue would make the DJ abandon it.
-- A case worker is handling an open case. New evidence may make the displayed case state stale, while policy and authority bound the allowed response. The question is whether to refresh, take the safe fallback, compare several live actions, or stop.
-- A robotic maintenance system receives a recommendation during inspection. A sensor state has changed since the recommendation was produced. The question is whether the recommendation remains usable, needs refresh, or must give way to a safe response.
+**What could change the choice now?** A new cue may favour a different action within the same limits (§§5.1–5.2). A change in the world can also leave a previously sound report or recommendation unusable now (§§5.3–5.4). If the means of finding out or acting in time have changed, check what is still possible (§§5.5–5.6).
 
 **What goes wrong if missed.** A plan, policy, score, case file, recommender output, dashboard, trace, or pattern body is treated as the chooser. Every cue is forced into a heavy decision record, or every adjustment is called improvisation. The team may also invent an option set after the real issue has become stale information, missing authority, missing capability, or no current Work at all.
 
@@ -65,5 +61,5 @@ For a reversible local choice, ordinary project language is enough. When a use n
 - For intended-work content or plan revision before or during Work, use `A.15.2`; return here when current facts require a next-action choice.
 - For retrospective Method recovery, use `A.3.1.MR`.
 
-**Adapt to the domain.** Apply the steering Method to the domain facts, constraints and intended result that can change the next action. For example, a DJ tests a transition against the promised genre and live response; a maintenance practitioner tests an intervention against the equipment state and applicable safety conditions. The same steering operations can yield different actions because their domain premises differ.
+**Adapt to the domain.** Apply the steering Method to the domain facts, constraints and intended result that can change the next action. Find the limits on variation in the promises made and in the rules for this work. Check what must remain true while you change course as well as what must hold at the end (§4.1).
 

@@ -6,12 +6,12 @@ section_id: "C.34:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.34/C.34__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.34 — Assess Structural Correspondence for Architecture Use (Equivalence and Morphisms)"
   - "C.34:5 — Archetypal Grounding"
-line_start: 93626
-line_end: 93655
+line_start: 93831
+line_end: 93860
 dependencies:
   - "A.22"
   - "A.6.3.NAR"
@@ -60,7 +60,7 @@ For a proposed change, could the unresolved wiring affect a dependency the chang
 
 Use `A.6.M` for substitutability, `A.6.F` for a function or bearer question, `C.31` for changed coupling, `C.30` for the changed structure and `C.32.PAD` for the affected decision as each question requires.
 
-Neural substitution case. A candidate replaces an attention block with an SSM block. C.34 asks which selected structures are preserved: sequence dataflow, routing interface, memory access, latency envelope, training resource boundary, or inference resource boundary. Shape sameness or benchmark improvement does not by itself preserve the architecture relation needed by the next claim.
+Neural substitution case. A candidate replaces an attention block with a state space model (SSM) block. Start with the operation the receiving block must perform. Trace which earlier inputs can affect it, how it gets the relevant information and when it must have it. Compare the routes, the information passed across the interface and access to stored state under both designs. Matching tensor shapes alone settles none of these questions. Where timing or capacity matters, check latency and resource use under the workloads at issue. Distinguish running the model from training it. A higher benchmark score may accompany a change in any of them.
 
 Selected source structure and narrative structure case. An architecture narrative uses the order “pressure, alternative, trade-off, decision, residual.” To recover the grounds for a decision, match the option, condition and reason in the narrative to the source. Suppose the source records that B was selected because it met the custody condition and also gives the evaluations of the alternatives. The brief narrative preserves B and its reason and omits those evaluations. The resulting account includes the following.
 

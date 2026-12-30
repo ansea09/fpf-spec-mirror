@@ -6,12 +6,12 @@ section_id: "C.26.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.1/C.26.1__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.26.1 — Probe-Coupled Boundary Interaction"
   - "C.26.1:5 — Archetypal Grounding"
-line_start: 74593
-line_end: 74642
+line_start: 74745
+line_end: 74796
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -21,6 +21,7 @@ dependencies:
   - "A.6.P"
   - "B.3"
   - "C.16"
+  - "C.16.MR"
   - "C.25"
   - "C.26"
   - "C.26.2"
@@ -42,7 +43,7 @@ keywords:
 
 A team runs a service-boundary workshop after a series of incidents. The first map says “Payments is separate from Checkout.” During the meeting, participants agree that failure to update a customer's payment status will enter checkout incident triage. The signed decision records the new triage rule. The next week's incident log cites it when two such incidents are redirected.
 
-The meeting record establishes the new agreement. The later log shows two applications. To decide whether earlier incidents of the same kind already went to checkout triage, examine earlier routing records for failures to update payment status. Payments can be a separate service while Checkout handles those incidents. Establish the service boundary from the relevant interfaces and responsibilities if the decision requires it. The records leave open whether a different question order would have changed the agreement.
+The meeting record establishes the new agreement. The later log shows two applications. To decide whether earlier incidents of the same kind already went to checkout triage, examine earlier routing records for failures to update payment status. Check when the labels were applied. If old entries were reclassified, look for the original dispatches and acknowledgements before the workshop. Payments can be a separate service while Checkout handles those incidents. Establish the service boundary from the relevant interfaces and responsibilities if the decision requires it. The records leave open whether a different question order would have changed the agreement.
 
 Use the recorded rule for the handoff it governs. If another team will apply it, compare which incidents each team calls a failure to update payment status and whether a difference changes routing. Use `F.9` for a cross-context correspondence when needed.
 
@@ -62,6 +63,8 @@ Use the recorded rule for the handoff it governs. If another team will apply it,
 
 Suppose an API request measures a cold-cache response and then fills the cache. The first response time can still support a cold-cache claim. A later response time cannot be used as that same cold-cache observation without further grounds. Recover the cache initialization, write point and measured interval from the procedure or trace. When those are unavailable, the unresolved point is which cache regime the timing represents. If the trace shows the sample was taken before the write and passed unchanged into the response, the response preserves the earlier value (§4.4).
 
+These cases stipulate the effects.
+
 | Case | Supported C.26.1 use | Near miss and neighboring-pattern handoff |
 | --- | --- | --- |
 | Readiness dashboard | The readiness score changes team behavior: teams stop surfacing borderline failures because the dashboard is watched by release management. The score is probe-coupled evidence, not a passive readiness copy. | If the dashboard only reports a well-defined measure with no behavior-changing or frame-changing effect, use `C.16` and the direct pattern for any evidence claim that is current. |
@@ -71,7 +74,7 @@ Suppose an API request measures a cold-cache response and then fills the cache. 
 | Service split | To learn how Checkout normally handles failures, the team separates Checkout and Payment during a trial. Its routing log then records recovery under the split. To apply that reading to the original service, establish which recovery paths the trial preserved or use evidence from the original arrangement. | A prediction of how a proposed split would affect support load can be assessed under the boundary and quality patterns. |
 | Incident metric | Publishing "cache failover is the primary risk" shifts attention, staffing, and reproduction work. | If the metric is only a report of already-carried evidence, use `A.10` for any source-recovery or bounded-reliance question, and `B.3` only for a named assurance claim. |
 
-These cases stipulate the effects. Establish any effect in your own work from the interaction (§4.4). Use an adequate ordinary explanation directly. Retain QL only for a contextual-model obstruction that survives the ordinary explanation and changes what can be inferred or done (C.26 §4).
+Establish any effect in your own work from the interaction (§4.4). Use an adequate ordinary explanation directly. Retain QL only for a contextual-model obstruction that survives the ordinary explanation and changes what can be inferred or done (C.26 §4).
 
 **Would a stable score be the best choice (§4.8)?** A course can publish one of two forecasts for the chance that a study group will form. People are more likely to enrol when they expect a group. Suppose on comparable offerings a forecast of 0.3 leads to group formation in 40% of cases and 0.7 in 90%. Score the forecast by its mean squared error against outcomes of zero or one. For this comparison suppose retraining picks a forecast with the least loss at the given frequencies.
 

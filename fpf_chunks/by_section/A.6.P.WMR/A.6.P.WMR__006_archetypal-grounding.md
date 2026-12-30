@@ -6,12 +6,12 @@ section_id: "A.6.P.WMR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P.WMR/A.6.P.WMR__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.P.WMR — Relation Recovery for Method and Work Claims"
   - "A.6.P.WMR:5 — Archetypal Grounding"
-line_start: 25363
-line_end: 25491
+line_start: 25495
+line_end: 25623
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -52,7 +52,7 @@ The sentence about `CF-17` already makes a positive historical claim about a par
 
 A later measurement-result episteme `R-204`, diagnostic finding, evaluation verdict, or accepted-deliverable claim is a separately governed claim; delivery or physical transfer of continuing `WP-204`, and transfer or publication of `R-204`, are separate again. Shared chronology and one machining case entail none of them: each current claim needs its own direct governor and facts.
 
-Now withhold the consumption fact. Suppose the log has no entry for `CF-17`. Would every consumption of that quantity by `W-204-MACHINE` during `I-204` have required an entry? If so, a complete log establishes non-consumption. A gap that could hide the entry leaves it open. A diameter recorded in `R-204` settles neither fluid use nor the identity of the inspector.
+Now withhold the consumption fact. Suppose the log has no entry for `CF-17`. Would every consumption of that quantity by `W-204-MACHINE` during `I-204` have produced a retrievable entry? Check how consumption was detected and entered, including any use outside the usual feed. If all such use would appear, its absence from the complete log establishes non-consumption. A gap that could hide the entry leaves it open. A diameter recorded in `R-204` settles neither fluid use nor the identity of the inspector.
 
 Suppose the upper tolerance limit for the diameter is 20.00 mm. One rule accepts measured values up to that limit. Another uses a guard band of 0.02 mm and accepts up to 19.98 mm. At 19.99 mm the verdict changes with the rule. Given the measurement and a rejection, could we recover the rule? Yes, if the inspector applied exactly one of these rules correctly and rejection depended solely on this comparison. At 20.01 mm both would reject. Look for the decision rule and its source in the certificate. To assess the risk behind the margin, recover the uncertainty information and the grounds for that choice (§4.7).
 
@@ -63,7 +63,7 @@ Suppose the upper tolerance limit for the diameter is 20.00 mm. One rule accepts
 | `MachiningWorkConsumesResource` | consumed resource quantity, Work individual admitted under `U.Work`, and `Γ_time` | the quantity was consumed by that Work during the named extent; applicable only to Plant-7 machining Work |
 | `MachiningWorkCausesGeometryChange` | Work, independently A.3.4-grounded geometry transformation, and governed extent | that Work caused that transformation at the extent; applicable only to the named Plant-7 case |
 
-Separate case facts establish that `CF-17` was consumed by `W-204-MACHINE` during `I-204` and that this Work caused `T-WP204-GEOMETRY`. Merely identifying the declaration, Work, transformation, chronology or assertion epistemes `MFG-RU-CF17-W204` and `MFG-WC-W204-TWP204` would not supply those facts. Assertion content and evidence can support them under the governing predicates. Comparing rule and case facts yields the ordinary sentences above and distinguishes the three failure reasons.
+Suppose `W-204-MACHINE` was the Plant-7 machining job to which both predicates apply. The case facts establish that it consumed `CF-17` and caused `T-WP204-GEOMETRY` during `I-204`. Merely identifying the declaration, Work, transformation, chronology or assertion epistemes `MFG-RU-CF17-W204` and `MFG-WC-W204-TWP204` would not supply those facts. Assertion content and evidence can support them under the governing predicates. Comparing rule and case facts yields the ordinary sentences above and distinguishes the three failure reasons.
 
 #### A.6.P.WMR:5.2 - ETL data: direct participation, then a receiving-use stop
 

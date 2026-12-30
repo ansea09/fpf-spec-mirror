@@ -6,12 +6,12 @@ section_id: "A.14:6"
 section_title: "Choosing a relation (decision table)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.14/A.14__007_choosing-a-relation-decision-table.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.14 — Mereology: Components, Portions, Aspects & Phases"
   - "A.14:6 — Choosing a relation (decision table)"
-line_start: 33397
-line_end: 33410
+line_start: 33526
+line_end: 33539
 dependencies:
   - "A.1"
   - "A.15"
@@ -56,7 +56,7 @@ keywords:
 
 | You want to say... | Use | Why |
 | --- | --- | --- |
-| “This is a piece of the same stuff or extent.” | **PortionOf** | One extensive measure and conservation rule govern the claim. |
+| “This is a piece of the same stuff or extent.” | **PortionOf** | Establish both holons and parthood of the same stuff or content within one boundary. Use one extensive measure and compatible units. For a proper portion check `0 < μ(x) < μ(y)` separately (§5.1). Apply any relevant conservation rule. |
 | “This is a discrete structural part inside the whole.” | **ComponentOf** | The part is structurally integrated; amount and facet selection do not decide it. |
 | “This is a logical or content part of a conceptual whole.” | **ConstituentOf** | The claim concerns conceptual or epistemic assembly. |
 | “This dependent structural part is one aspect of this bearer under this facet rule.” | **AspectOf** | Name the aspect, bearer, facet rule, occurrence, and identity rule; a Characteristic, view, projection, partition, or time window is not enough. |

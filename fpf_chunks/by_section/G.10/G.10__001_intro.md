@@ -6,12 +6,12 @@ section_id: "G.10:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.10/G.10__001_intro.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.10 — SoTA Pack Shipping"
   - "G.10:intro — Intro"
-line_start: 159242
-line_end: 159255
+line_start: 159728
+line_end: 159741
 dependencies:
   - "A.10"
   - "A.15.3"
@@ -57,7 +57,7 @@ keywords:
 
 > **Status:** Stable
 
-**Use this when.** Part-G output must reach a selector, auditor or maintainer as one citable, editioned shipment. Start from that receiving use, collect the required upstream references and preserve the conditions for interpreting their results. You can cite a sufficient existing result directly. Create a new pack only when the receiving use calls for a shipment.
+**Use this when.** Part-G output must reach a selector, auditor or maintainer as one citable, editioned shipment. Start with the work the recipient will do. Follow one required finding or input back to its source. Repeat for the others and include what the recipient needs to recover and use them together under the right conditions (§4.3). You can cite a sufficient existing result directly. Create a new pack only when the receiving use calls for a shipment.
 
 For an independently applicable `E.18` flow crossing or `A.21` gate, carry its required CrossingBundle or gate anchors into the shipped pack.
 

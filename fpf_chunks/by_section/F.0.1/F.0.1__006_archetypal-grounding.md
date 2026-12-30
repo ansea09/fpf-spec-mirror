@@ -6,12 +6,12 @@ section_id: "F.0.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.1/F.0.1__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.0.1 — Source-Local Meaning Recovery"
   - "F.0.1:5 — Archetypal Grounding"
-line_start: 144256
-line_end: 144328
+line_start: 144688
+line_end: 144760
 dependencies:
   - "E.10"
   - "E.10.D1"
@@ -89,7 +89,7 @@ Keep the formal reading and the open question separate.
 - **Stance check.** If one source describes a design and another a performed occurrence, state that difference before any relation or row use.
 - **Direction check.** Preserve the direction and limits of the actual relation; a reverse or broader reading needs its own support.
 - **Chain check.** Keep intermediate meanings and accumulated loss visible; test a direct endpoint relation separately when needed.
-- **Contradiction check.** Incompatible relation claims about the same cells remain explicit rather than being averaged into a vague alignment.
+- **Contradiction check.** Keep incompatible claims about the same cells explicit. Check the direction and conditions of each. If the dispute matters to the work, try the proposed use on each reading and identify the step that still needs grounds (§4.1).
 - **Row check.** A teaching contrast in F.7 can keep the entries distinct without asserting a relation. For a claim that relies on an F.9 relation, establish it and assess the intended use separately. Neither a shared label nor a confidence score can do that work.
 
 #### F.0.1:5.4 - Quick reference
@@ -100,5 +100,5 @@ Keep the formal reading and the open question separate.
 - **Different local meanings:** keep the readings distinct. Use separate cells when exact addresses are needed and F.9 to test a required correspondence.
 - **Source selection:** F.1; **synthesis:** F.0.2; **naming:** F.18; **subject reasoning:** the defining or testing rule for the recovered claim.
 
-> What does the reader need from this passage? Identify its source and edition, locate the expression and give the reading or readings the passage supports. If that settles the question, finish there. If the question concerns the subject described, use the recovered meaning to establish the relevant claim. Give the meaning a durable address when a later use needs one.
+> What does the reader need from this passage? Identify its source and edition, locate the expression, use its context to suggest possible readings and try them in the source’s own instructions, examples or claims (§4.1). Give the reading or readings the passage supports. If that settles the question, finish there. If the question concerns the subject described, use the recovered meaning to establish the relevant claim. Give the meaning a durable address when a later use needs one.
 

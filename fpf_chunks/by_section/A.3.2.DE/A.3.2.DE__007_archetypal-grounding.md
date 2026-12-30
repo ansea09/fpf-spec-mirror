@@ -6,12 +6,12 @@ section_id: "A.3.2.DE:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.2.DE/A.3.2.DE__007_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.2.DE — Describe a Method for Its Intended Use"
   - "A.3.2.DE:5 — Archetypal Grounding"
-line_start: 13587
-line_end: 13642
+line_start: 13711
+line_end: 13766
 dependencies:
   - "A.3.2"
   - "C.37"
@@ -24,13 +24,13 @@ keywords:
 
 #### A.3.2.DE:5.1 - Stop at the Candidate Whole
 
-`C-EC-Release-v2` is a prospective account of a possible release-coordination whole. It proposes waiting for signed supplier evidence before software integration, or integrating from a versioned provisional edition and reconciling it with signed evidence before safety closure. It also specifies recovery after failed closure, authority boundaries, confidentiality, reversibility and stops. The Method identity of this proposed whole remains unresolved; `B.1.5.CM:5` gives the full case.
+`C-EC-Release-v2` is a prospective account of a possible release-coordination whole. It proposes waiting for signed supplier evidence before software integration, or integrating from a versioned provisional edition and reconciling it with signed evidence before safety closure. It also specifies recovery when signed evidence is missing at the agreed checkpoint after early integration, who may decide, what must stay confidential, how long rollback must remain possible and when to stop. The Method identity of this proposed whole remains unresolved; `B.1.5.CM:5` gives the full case.
 
 Improve the claims required for selection or trial planning and retain the unresolved Method-identification condition. The result remains a candidate account.
 
 #### A.3.2.DE:5.2 - A Bounded Description of an Admitted Constituent Method
 
-For the admitted constituent `M-HW-Verify`, suppose the named use is preparing safety-verification Work for one EC-417 release. A description edition can state the applicable safety-relevant change family, the distinction between provisional and signed evidence, the comparison and affected-verification actions, the signed-before-closure bound, confidentiality conditions, and the mismatch or stale-edition stop. The use-coverage account says that it exposes those Method claims but omits dates, assignees, actual evidence versions, actual verification results, and release authority decisions.
+For the admitted constituent `M-HW-Verify`, suppose the named use is preparing safety-verification Work for one EC-417 release. A description edition can state the applicable safety-relevant change family, the distinction between provisional and signed evidence, the comparison and affected-verification actions, the requirement for signed evidence before safety closure, confidentiality conditions, and the mismatch or stale-edition stop. The use-coverage account says that it exposes those Method claims but omits dates, assignees, actual evidence versions, actual verification results, and release authority decisions.
 
 The planner may cite that edition when constructing a WorkPlan. Supply separate claims about the Work schedule, the assignment of `SafetyReviewer-17`, the required capability, closure authorization, and whether verification occurred whenever the plan or later Work relies on them.
 
@@ -38,14 +38,14 @@ The planner may cite that edition when constructing a WorkPlan. Supply separate 
 
 In this constructed case, a stock-reconciliation Method has already been identified. Its working rule is available, but the draft for a new storekeeper says only: "Reconcile stock and investigate discrepancies." The reader can add and subtract counts; they still need to know which counts to compare and what the difference means.
 
-The author recovers the rule's inputs and dependencies. For one item, unit and interval, an opening stock count plus receipts minus issues gives the expected closing count, provided the movement account includes every change once. A physical count at the closing boundary supplies a different input. The author writes this instruction:
+The author recovers the rule's inputs and dependencies. For one item, unit and interval, an opening stock count plus receipts minus issues gives the expected closing count, provided the movement account includes every change once. A physical count at the closing boundary supplies a different input. Here the store records only receipts and issues. The author gives the following instructions.
 
 1. Select the item, counting unit and interval. Obtain the opening count, receipts and issues for that same scope, and the physical count at its closing boundary. Resolve a missing movement class, unit conversion or mismatched boundary before treating the balance as complete.
-2. Calculate expected closing stock as opening stock plus receipts minus issues. The additions and subtractions represent movements into and out of the selected stock.
+2. Calculate expected closing stock as opening stock plus receipts minus issues. A receipt adds units to this stock and an issue takes them out. At a different store, first check how every gain or loss enters the records. A transfer between shelves in the same stock leaves the total unchanged. Subtract a recorded loss from breakage if it reduces the stock and has not already been counted as an issue.
 3. Subtract expected stock from the physical count. Return the difference with the counts and scope used. A negative difference means fewer units were counted than the movement account predicts; it does not identify the cause.
-4. If the counts disagree, return the discrepancy for checking the movements and counts. Do not change a source count merely to force agreement.
+4. If the counts disagree, report the discrepancy. Look for independent counts at the same times and for evidence of receipts, dispatches and other changes. Match entries to events and events to entries. Try correcting a suspected omission, duplicate, timing or counting error on paper. Recompute both the expected stock and the difference. Would the correction explain all or part of the difference? Check the events themselves and possible combinations of errors. Identify any checks that still need access or evidence. Report any remaining uncertainty. Do not change a source count merely to force agreement.
 
-With opening stock 48, receipts 12, issues 17 and a closing physical count of 41, the expected count is 43 and the discrepancy is -2. The description now supplies an operation, its operands, their origins, the reason for their combination and a useful return. Its authoring result is the instruction, not evidence that a storekeeper performed it.
+With opening stock 48, receipts 12, issues 17 and a closing physical count of 41, the expected count is 43 and the discrepancy is -2. If an unrecorded issue of two units would account for the difference, so would counting two units twice at opening. Check the dispatch and the opening count separately. The description now supplies an operation, its operands, their origins, the reason for their combination and a useful return. Its authoring result is the instruction, not evidence that a storekeeper performed it.
 
 The receiving-use check asks the reader to recover that calculation and return from the description. If the opening figure is in boxes while movements are in individual units and the conversion is unknown, a numerical balance remains unavailable. A comparison-only description could legitimately omit this enactment detail; this edition promises the storekeeper a way to perform the reconciliation. For a reader asked to design a reconciliation, give the stock decision and available records before supplying a formula. Let the reader decide what discrepancy matters, what to compare and why the comparison answers the storekeeper's question. Equal counts can conceal the replacement of one item by another. If the decision concerns which individual items are present, comparing their identities can settle it. If the commission specifies a movement balance, the design choices left open may concern the unit, interval and movements to include.
 
@@ -55,7 +55,7 @@ A stakeholder map can keep the same boxes and labels while the way of constructi
 
 The receiving use is a facilitator's preparation of a handover review. Available inputs are the proposed routine, the two-shift role roster, the information each role's holders supply or need, and the known limits of those accounts. The author writes the proposed instruction:
 
-1. Start from the handover information that must reach the next shift and identify the roles whose holders produce or use it in their work. Include a role because of that working dependency, even when its holder has little influence over rollout approval. Use supplied facts; mark an uncertain dependency for clarification.
+1. Take a job the next shift must start, resume or monitor. In thought follow it without the handover. At each choice or check, what could the operator still tell in time? Trace each missing fact to whoever could supply it, on the outgoing shift or elsewhere. Check the roster and operators’ accounts for other jobs and handovers, including relief cover. Use these dependencies to find what must reach the next shift and identify the roles whose holders produce or use it in their work. Include a role because of that working dependency, even when its holder has little influence over rollout approval. Use supplied facts; mark an uncertain dependency for clarification.
 2. For each included role, obtain an account of the information its holders need, the action that information enables and a relevant missing-information case. Distinguish what a participant or work record supplies from the facilitator's assumption. A manager's approval does not supply another role's working account by itself.
 3. Relate those needs to the proposed routine. Show which handover action supplies each needed result and which dependency remains uncovered or unknown. Influence can help arrange contact; it does not remove a required receiving role from this check.
 4. Return the map with the supported coverage and the missing account or handover contribution. Stop a claim of complete coverage when a material dependency remains unresolved. The result can guide a correction or a bounded trial; it does not itself authorize rollout or show that the routine works.

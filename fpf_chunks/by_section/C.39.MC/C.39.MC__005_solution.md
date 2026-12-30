@@ -6,12 +6,12 @@ section_id: "C.39.MC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MC/C.39.MC__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.MC — Continue Method Development from Changed Conditions"
   - "C.39.MC:4 — Solution"
-line_start: 101952
-line_end: 102103
+line_start: 102308
+line_end: 102459
 dependencies:
   - "A.15.7"
   - "A.22.CGUS"
@@ -24,17 +24,17 @@ keywords:
 
 ### C.39.MC:4 - Solution
 
-**What are we still trying to make possible?** Which result do we already have? What would we do next on its strength? What has changed, who can tell, and when could it change the answer, the choice or its grounds? What can we keep, which earlier choice must we reopen, and what can we still find out before the evidence disappears?
+**What are we still trying to make possible?** Start from what the recipient needs to establish, explain or do next. Try it with what you already have. Trace any change to the first step or conclusion it affects and keep what still holds (§4.3). Check whether you come to a fact you can no longer count on, a choice you cannot make or an action you cannot carry out. If so, find who can establish the fact, make the choice or restore the means to act. Check what you can still learn before access ends (§4.4.1).
 
-A Method may be sound, its description too thin to use and the means to carry it out about to change. Ask which of these matters to the next result. The work itself can change the conditions for later steps. Trace those changes back to the choices that produced the Method and forward to the people who will use it. Use [C.39](https://fpf.tools/C.39:4.1) when you need to devise a missing way to get the result. Stop when an existing answer supplies all the recipient needs.
+A Method may be sound, its description too thin to use and the means to carry it out about to change. Ask which of these matters to the next result. One step can supply what a later step needs or use up the only opportunity to obtain it. Trace those changes back to the choices that produced the Method and forward to the people who will use it. Use [C.39](https://fpf.tools/C.39:4.1) when you need to devise a missing way to get the result. Stop when an existing answer supplies all the recipient needs.
 
 #### C.39.MC:4.1 - Find the Missing Method-Architecture Result
 
-Name the receiving problem and the result it needs. Distinguish an unavailable result from an available result that is not currently applicable. Use the following returns only when their question is present; they are alternatives, not a prescribed sequence.
+Find who will use the result and what they need it for. If you have a way of producing it, work out what it would supply in the circumstances they face now. Would that still help them? A finding can be available and still concern the wrong use. If someone has also commissioned a particular result, check what is due under that agreement. Use the entries below for the difficulties you encounter, in whatever order the work calls for.
 
 | Current difficulty | Contribution to use | First result retained here |
 | --- | --- | --- |
-| The required result has changed. What should we work on, or how should we judge success? | [C.39.MF](https://fpf.tools/C.39.MF:4) for the focus, [C.39.RQ](https://fpf.tools/C.39.RQ:4) for the criteria. | Use the new focus or criteria to revisit the choices and qualifications that depend on them. |
+| Someone needs a different outcome or has changed the assignment. What should we work on, or how should we judge success? | [C.39.MF](https://fpf.tools/C.39.MF:4) for the focus, [C.39.RQ](https://fpf.tools/C.39.RQ:4) for the criteria. | Use the new focus or criteria to revisit the choices and qualifications that depend on them. |
 | The relevant alternatives or source editions are unknown. | C.39.RP; A.3.1.DR for documentary recovery, A.3.1.MR and, when needed, an applicable research Method for occurrence-evidence recovery. | A bounded repertoire, dossier, candidate account, or gap, with its source and status. |
 | One Method or individually scoped candidate needs qualification. | A.3.1.QM and the applicable A.3.1 identity question. | The individual qualification or unresolved identity condition; not a verdict on a whole. |
 | Several possible arrangements differ in relations, combined demand, or burden. | C.32.MWA.PP. | The compared arrangements and architecture decision, preserving proposed versus obtaining relations. |
@@ -45,14 +45,14 @@ Name the receiving problem and the result it needs. Distinguish an unavailable r
 
 Retrieve the selected pattern through E.11.PUA/PUR and read its Solution and boundary. Use a sufficient current result in the receiving work. Stop when it settles the commissioned continuation. When it settles the supplier’s question alone, carry it forward and develop the contribution still owed. A title match or search result is not a substitute for that check.
 
-**Does the practitioner know enough to take the next step?** Start with what the instructions give them. What must they recognise in this situation? What knowledge would let them tell whether the step applies and interpret the result? If the same words can call for different actions, establish where the practitioner can get the distinguishing information or how to supply the missing instruction. Keep the part of the Method that still works.
+**Does the practitioner know enough to take the next step?** Start with what the instructions give them. Try applying the step from those instructions. Find what the practitioner has to recognise and what they need to know to interpret the result. If the same words fit different situations, look for a permitted move that works across the situations the practitioner still cannot tell apart. Try justifying it by cases, allowing different reasons in different cases. If every move fails somewhere or the job requires establishing which case occurred, trace the difference back to what the practitioner could observe or whom they could ask in time. Supply the missing instruction or explain what remains open. Keep the part of the Method that still works.
 
 #### C.39.MC:4.2 - Make the Present Continuation Usable
 
 1. **Carry the result boundary forward.** In ordinary language name the Method, candidate account, proposed relation, description, or other subject under decision. Retain which claims are established, proposed, contradicted, or unresolved and which source or result supports them.
-2. **Expose only relevant continuations.** For each alternative state the result it could obtain, the condition it needs, the facts known now, and whether it is available, blocked, or unknown. Name the first missing fact or rule. Do not add alternatives merely to make the account branch.
+2. **Which ways forward are available now?** Trace each way from the first action to the result it could give you. Compare what each step relies on with what the performer will have at that point. Say what you know and how you know it. Identify what blocks a step or which fact or rule you still need to establish to decide. Include only alternatives that matter to the work.
 3. **What determines the order?** Try taking a later step first. What would be missing? What could you still do, but no longer observe or change afterwards? Keep an order when each step creates conditions the next one needs, including the opportunity to choose. If only some relations matter, specify those constraints. Who must consult whom, by what means and before which decision? Leave the rest open where the practitioner can complete the work in any of the orders left available. Check the whole sequence when effects accumulate.
-4. **Return the choice to A.15.7.** During ongoing Work, the deciding System uses the available facts and the domain Method's limits to choose the next action. Identify the chooser. State who will act, jointly if necessary, or what the decision leaves for later allocation. Check that any later choice can still meet the commitment. Include the stop or feedback condition needed for the continuation. Establish capability, access, permission or authority when the action depends on it.
+4. **Return the choice to A.15.7.** During ongoing Work, the deciding System uses the available facts and the domain Method's limits to choose the next action. Identify the chooser. State who will act, jointly if necessary, or what the decision leaves for later allocation. If you leave a choice for later, check that the performer will still be able to obtain the result in time and honour any commitments. Specify when to stop or what feedback to get before going on. Establish capability, access, permission or authority when the action depends on it.
 
    If Work is blocked by a missing performer, support, or continuation-state relation, use A.15.8's actual-Work configuration branch before returning to choice. An assistant's recommendation is input to that choice.
 
@@ -64,7 +64,7 @@ Retrieve the selected pattern through E.11.PUA/PUR and read its Solution and bou
 
 #### C.39.MC:4.3 - Localize a Situation Change
 
-Compare the new fact with the claims and uses currently being relied on. Check applicability or preconditions; alternatives; constraints or interfaces; resources or capability; assignment, access, permission, or authority; evidence/currentness; expected result, stop, or risk; and the decision-relevant situation boundary. For the affected work, inspect what could change a required result, its grounds or the action. Carry out any further checks required.
+Start with a claim or action that relied on what changed. Work out where the old reasoning or action would now lead. Check where the Method still applies, which alternatives remain, how the parts connect and what constrains their use. Trace any change in resources, capability, assignment, access, permission or authority to the steps that rely on it. Review the evidence for the expected outcome and the risks. Does it still cover the people and circumstances at issue? If someone now values a different outcome, reconsider what to aim for even if the old prediction still holds. Revisit the grounds for proceeding or stopping. Carry out any further checks the applicable rules or commitments prescribe.
 
 | What changed | What to reopen | What is not changed merely by this observation |
 | --- | --- | --- |
@@ -91,17 +91,17 @@ The profile/language episteme, a description of one Method, a selected structure
 
 ##### C.39.MC:4.4.1 - When should I go on checking a method I have already ruled out?
 
-A method has failed a requirement. If every requirement must be met, that settles today's choice about this method. What if another developer must reconsider the method after a change, by which time the evidence will be gone? **Which changes could remove every reason you have found for ruling it out?** The answer can tell you when to stop testing and what to pass on.
+A method has failed one check. If the rule in force today admits only methods that pass every check, we can rule this one out for now. Complete any checks owed for another reason. What if another developer must reconsider the method after a change, by which time the evidence will be gone? **Which changes could remove every reason you have found for ruling it out?** The answer can tell you when to stop testing and what to pass on.
 
 Start with the changes the developer needs to handle. Which earlier findings could each change overturn together? Consider two possible histories with the same report. Could the developer receive the same new evidence in both, including anything available from other sources, yet have to reach different verdicts (C.29.1 §4.4)? If so, obtain a finding that distinguishes the histories while you can or arrange to recover it. Repeating an inexpensive check later may cost less. Allow time for it and honour any requirement to perform a particular check (C.11.DUA §4.2).
 
-**When every check must pass.** Suppose you want to decide which candidates qualify now and after any one of several possible revisions. Each candidate faces a fixed finite set of checks. Each would give a definite answer today and running one leaves the others unchanged. For each revision you know which checks will get fresh answers in time for the new decision. The other findings will still hold.
+**When every check must pass.** Suppose you want to decide which candidates qualify now and after any one of several possible revisions. Each candidate faces a fixed finite set of checks. Each would give a definite answer today and running one leaves the others unchanged. For each revision you know which findings it retains and which checks it replaces or drops. Retained findings still hold. You will get fresh answers for the replacements in time. A candidate qualifies exactly when it passes all the checks that count under the version in force.
 
 1. List the possible revisions, including leaving everything unchanged. Work on one candidate at a time.
 2. Pick a check you have yet to consider. Would any revision still on the list keep today's result for this check? If none would, skip it. Otherwise use the result if you already know it or run the check. If it fails, cross out every revision that would keep that failure. If it passes, keep the list as it is.
-3. Stop when you have considered all the checks, the list is empty or every revision still on it will supply fresh answers for all the checks left to consider. Otherwise repeat step 2. Tell the developer which revisions remain, even when the answer is “none”. For any revision still on the list the candidate qualifies exactly when all the fresh answers are favourable. If leaving everything unchanged remains on the list, the candidate qualifies today.
+3. Stop when you have considered all the checks, the list is empty or no revision still on it would keep a finding you have yet to consider. Otherwise repeat step 2. Tell the developer which revisions remain, even when the answer is “none”. For any revision still on the list the candidate qualifies exactly when all the fresh answers are favourable. If leaving everything unchanged remains on the list, the candidate qualifies today.
 
-Why can you stop? Each revision you crossed out leaves at least one failure. At the stopping point, every finding that a remaining revision would keep is known to be favourable. This lets you skip a check that every remaining revision would replace. If you cannot get a needed finding, keep the verdict open unless another finding settles it. Section 4.5 treats unknown results and errors when you model the alternatives explicitly.
+Why can you stop? Each revision you crossed out leaves at least one failure. At the stopping point, every finding that a remaining revision would keep is known to be favourable. For this verdict you can skip a check that every remaining revision would replace or drop. If you cannot get a needed finding, keep the verdict open unless another finding settles it. Section 4.5 treats unknown results and errors when you model the alternatives explicitly.
 
 **How much must the next developer know?** Give the developer the surviving revisions. For each, today's retained results all pass. A revision outside the list retains a failure. Use one message per distinct possible list. This minimizes the number of distinct messages for deciding qualification under these conditions. The message is fixed before the revision is known, and the developer has no other evidence about the old results. For each revision the same fresh answers passing all its new checks must be possible with any old results. Two different lists disagree about some revision. Choose it and let every fresh check pass. The two verdicts now differ, so the lists cannot share a message. If some combinations are impossible, use the possible histories below.
 
@@ -113,7 +113,7 @@ Under the same conditions, suppose any set of at most k checks may be replaced, 
 
 Suppose you must choose all the orders before seeing any results. Each run tests the same candidate and reports the first failed check or that all passed. Neither repetition nor order affects a check's answer. The next developer will know the orders and have only those reports about the old tests.
 
-For each possible revision, take the set of checks whose old results it will keep. Include the unchanged requirements if you also need today's verdict. Can you guarantee an answer about whether the candidate passed every check in the set?
+For each possible revision, take the set of checks whose old results it will keep. If you also need today’s verdict, include the original set in full as another case. Can you guarantee an answer about whether the candidate passed every check in the set?
 
 * In each order, mark the checks from the beginning up to the first check outside the set. Leave that check and all later ones unmarked. If all checks in the order belong to the set, mark them all.
 * Look across the orders. If every required check has at least one mark, the reports suffice. A reported failure within the set settles the answer. Otherwise every marked check must have passed. Any earlier failure that could have hidden it would itself have been a failure within the set.
@@ -126,7 +126,7 @@ For a changed check, ask whether the original observation suffices under the new
 
 **Dropping any one check.** Suppose every run uses all checks in any chosen order, the reports are the only evidence and every combination of results is possible. Suppose any one check may be dropped. Either member of any pair may then be dropped. Each must therefore precede the other in some run. With at least two checks this requires two runs. Any order and its reverse suffice. Whichever check is dropped, every other check precedes it in one run.
 
-**Dropping several checks at once.** Under the same assumptions, each retained check has to precede *all* the dropped checks in at least one run. If two dropped checks fail, neither an order nor its reverse can reach a check lying between them. For each permitted group of dropped checks and each check to retain, mark the orders putting that retained check first among them. Choose orders covering every such demand ([C.39.RO §4.6](https://fpf.tools/C.39.RO:4.6)). If you may leave any one check as the sole requirement and each run uses the whole list, you need a run starting with each check. Those runs suffice for all the other groups too.
+**Dropping several checks at once.** Under the same assumptions, each retained check has to precede *all* the dropped checks in at least one run. If two dropped checks fail, neither an order nor its reverse can reach a check lying between them. For each permitted group of dropped checks and each check to retain, mark the orders putting that retained check first among them. Choose orders covering every such demand ([C.39.RO §4.6](https://fpf.tools/C.39.RO:4.6)). If any one check can be the only one that still counts and each run uses the whole list, you need a run starting with each check. Those runs suffice for all the other groups too.
 
 **What could we save by deciding the next order after each run?** Keep the same assumptions except for when orders are chosen. Let there be n checks and allow any set of at most d to be dropped, with 0 ≤ d < n. Assume the tester receives each report in time to send a new order and can send the findings to the developer. The following rule needs at most d + 1 runs.
 
@@ -142,9 +142,9 @@ To see why the bound is necessary, choose any d + 1 checks. Each must precede th
 
 **Back to development.** Decide what the next developer needs to recover. A verdict on a fixed proposal can leave out the very fault a designer would need to repair it. If revisions can follow one another, try the whole sequence. Two failures that no single revision could remove might disappear in successive revisions. When the developer has to produce new candidates, recover how the earlier search excluded them and what it would take to try them now (C.40 §4.2). Compare the cost of a longer examination now with the value of the later choice. Who can run the additional tests in time, who can retrieve the findings and who can act on them?
 
-**What if there are several ways to qualify?** For a revision that only drops requirements from a list of mandatory checks, use C.29.1 §4.4.2. With alternative ways to qualify, a failure can eliminate one way and leave another open. For each permitted revision, including the unchanged rule, distinguish old checks whose results carry over from checks that will get fresh answers. Assume definite results and that an extra pass can never disqualify the candidate.
+**What if there are several ways to qualify?** For a revision that only removes checks from a mandatory list, use C.29.1 §4.4.2. With alternative ways to qualify, a failure can eliminate one way and leave another open. For each permitted revision, including the unchanged rule, distinguish old checks whose results carry over from checks that will get fresh answers. Assume definite results and that an extra pass can never disqualify the candidate.
 
-**Can you stop testing today?** Fix a revision and the fresh answers. Keep the known results. Establish that at least one history is compatible with them and the fresh answers. In one copy of the rule count all outstanding old checks as failures, in another as passes. For a rule built from joint requirements and alternatives, every intermediate verdict lies between these two. Agreement settles this input in two evaluations, even if an extreme is impossible. Disagreement shows that old results matter if both extremes are possible. For disagreement at an impossible extreme, or a rule giving no verdict there, use the joint check below. If the verdicts agree for every permitted fresh input, give the developer the simplified rule and the meaning of each check. Across inputs, simplify shared parts before searching. For one fresh input, two feasible completions with different verdicts already defeat the general claim, even if the search later times out.
+**Can you stop testing today?** Fix a revision and the fresh answers. Keep the known results. Establish that at least one history is compatible with them and the fresh answers. In one copy of the rule count all outstanding old checks as failures, in another as passes. For a rule built by combining checks with ‘all of these must pass’ and ‘at least one must pass’, every intermediate verdict lies between these two. Agreement settles this input in two evaluations, even if an extreme is impossible. Disagreement shows that old results matter if both extremes are possible. For disagreement at an impossible extreme, or a rule giving no verdict there, use the joint check below. If the verdicts agree for every permitted fresh input, give the developer the simplified rule and the meaning of each check. Across inputs, simplify shared parts before searching. For one fresh input, two feasible completions with different verdicts already defeat the general claim, even if the search later times out.
 
 For short lists of minimal sufficient sets (B.5.RR:4.3.1), you can also construct distinguishing answers. In each copy cross out sets containing a failure. Remove known or assumed passes from the rest, leaving fresh checks. Discard duplicates and strict supersets. One empty set guarantees qualification. An empty list rules it out.
 
@@ -166,7 +166,7 @@ The plain alternatives-and-conditions answer often suffices. Use A.22.CGUS when 
 
 A structure requires its constituents, selected obtaining relations, applied constraints, and named use frame; its CGUS membership requires at least two potential continuations across allowed cases. Zero or one currently enabled continuation is compatible with that potential branching.
 
-For a Method-architecture continuation use, the local frame name Situated-Method-Architecture-Continuation denotes this question: which continuation can obtain the next bounded Method-architecture result or stop? Its admissible actions are to select a continuation, retain alternatives, request the first missing fact, or stop. The stop is the first decision-usable result or a missing condition that prevents it. Naming this frame does not establish the structure or choose the action.
+For a Method-architecture continuation use, the local frame name Situated-Method-Architecture-Continuation denotes this question: which continuation can obtain the next bounded Method-architecture result or stop? Its admissible actions are to select a continuation, retain alternatives, request the first missing fact, or stop. Stop when the result answers the question the recipient needs settled, or when you can explain what stands in the way and what it would take to resume (§4.2). Naming this frame does not establish the structure or choose the action.
 
 Use A.22.CGUS's complete basis for each formal judgement, retaining condition evaluation separately from an obtaining relation.
 

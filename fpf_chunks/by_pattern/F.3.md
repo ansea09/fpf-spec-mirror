@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.3.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.3 — Source-Local Sense Clustering"
-line_start: 145712
-line_end: 145970
+line_start: 146144
+line_end: 146402
 dependencies:
   - "A.11"
   - "A.7"
@@ -98,9 +98,9 @@ If spelling variants, abbreviations, or explicit synonyms are interchangeable in
 
 #### F.3:6.2 - Split incompatible argument patterns
 
-Which role does each argument play, and what kind of participant does the source require in that role? Split when the required roles, kinds or uses in the source’s propositions differ materially. Changing only the participant need not change the meaning.
+Find what the source asserts about the item and what it relates to. This can include what someone can do with it or what it can do. Identify the part each participant plays and try a participant from one passage in that place in the other. Check what kind of participant the source requires there (§9). Split when the required roles, kinds or uses in the source’s propositions differ materially. Changing only the participant need not change the meaning.
 
-In one manual, ‘event’ can denote a node in a process diagram and an occurrence in the account of an outage. The diagram editor moves the node. The outage can interrupt service.
+For the difference between what a symbol depicts and what a practitioner can do to the symbol, see §12.1. For two names of one class, see §12.2.
 
 #### F.3:6.3 - Split divergent entailments
 
@@ -112,7 +112,7 @@ If one use entails occurrence in time and another entails a design structure or 
 
 Merge candidates when the recovered source uses establish that they are interchangeable for the receiving question and preserve every relevant conclusion. A failed attempt to find a distinction is insufficient when the source basis is too weak to decide. State which comparison remains unresolved. Test the proposed grouping across all the uses it would cover. If it admits a counterexample, narrow the claim or split the uses where the source supports distinct meanings.
 
-Two distinct meanings can support the same action today. Ask whether, under the source’s own rules, one expression could correctly occupy the other’s place in the claim. A work order fixes the target at 20, and the observed value happens to be 20. A different observation changes the comparison while the order keeps the same target. One decision can use that comparison while keeping the two meanings distinct.
+Two distinct meanings can support the same action today. Ask whether, under the source’s own rules, one expression could correctly occupy the other’s place in the claim. Try varying one of the quantities or facts the expressions refer to. If one can change under the source rules while the other stays fixed, agreement today cannot license the substitution (§12.3).
 
 #### F.3:6.5 - Keep labels honest
 
@@ -149,7 +149,7 @@ Use these claims as reference points for reasoning. They can be stated in ordina
 
 * **Same-conclusion test.** Do the source uses establish the same relevant meaning and preserve the conclusions needed here? If so, merge. If the available passages cannot settle the comparison, retain the unresolved difference and identify the missing basis.
 * **Argument probe.** Match roles and try a participant of the required kind from one use in the other. Split when this exposes incompatible source-required participant kinds or semantic roles. A false instance alone does not establish another sense: “Alice is licensed” and “Bob is licensed” can differ in truth while using `licensed` with the same meaning.
-* **Entailment probe.** Does one use imply an occurrence while the other implies a description, kind, or status? Split.
+* **Entailment probe.** Keep the facts fixed. Split when the expression itself requires an occurrence in one use and a description, kind or status in the other (§13).
 * **Label inversion.** When a Plain label is used, read it alone. Check for lost as well as added conditions and uses.
 * **Test a counterexample.** Use a source-grounded excluded use when it matters to the receiving question. If that use falls inside the claim, refine the boundary.
 * **Memory rule.** Poor recall is a cue to inspect the partition for needless splits. Retain every source-grounded distinction that changes the receiving use.
@@ -189,7 +189,7 @@ Section 12.2 supplies one source-grounded clustering case. The other entries are
 
 #### F.3:12.1 - BPMN 2.0
 
-**Process (workflow graph).** Claim: a graph of flow nodes and sequence flows that specifies orchestration among participants. Supporting expressions may include *process*, *process model*, and *business process* where the cited passages use them for the diagram. Counterexample: “this process took five minutes” describes an occurrence, not this design claim.
+**Process.** In [BPMN 2.0 ch. 10, p. 145](https://www.omg.org/spec/BPMN/2.0/PDF#page=175), a Process consists of flow elements. Together they describe how activities proceed in an organization. A graph depicts those elements. Moving a symbol on the page can leave the sequence of activities unchanged. Changing a sequence flow can alter which activity may follow another. To say what actually took five minutes, identify an occasion when the work was done. Group *process*, *process model* and *business process* only where the passages use them interchangeably.
 
 **Event (node).** If the passage uses *event* for a typed node marking a start, end or intermediate occurrence in a diagram, keep that meaning separate from a statement about what happened. “The outage event happened at 13:05” tells the reader when an occurrence took place. The two uses call for different answers even if the diagram depicts that outage.
 
@@ -207,7 +207,7 @@ The namespace expansion supports the alias consolidation; the temporal-occurrenc
 
 #### F.3:12.3 - ITIL 4
 
-**Service-level objective and SLO.** One claim may consolidate the full form and abbreviation when the cited edition uses them interchangeably: a target value or range for a service characteristic. Counterexample: an observed availability value is evidence, not the target.
+**Service-level objective and SLO.** One claim may consolidate the full form and abbreviation when the cited edition uses them interchangeably: a target value or range for a service characteristic. An observed availability value may meet the target today. It could fall tomorrow while the same target remains in force. The observation supplies evidence for the comparison.
 
 **Incident.** Claim: an unplanned interruption or reduction in service quality. Counterexample: a plant sensor fault that causes no service interruption or reduction in service quality.
 

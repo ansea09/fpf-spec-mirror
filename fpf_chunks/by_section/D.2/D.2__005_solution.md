@@ -6,12 +6,12 @@ section_id: "D.2:2"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.2/D.2__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "D.2 — Identify Who May Benefit or Bear Harm"
   - "D.2:2 — Solution"
-line_start: 113513
-line_end: 113565
+line_start: 113891
+line_end: 113943
 dependencies:
   - "A.1"
   - "A.15"
@@ -33,7 +33,7 @@ keywords:
 
 What would change, and for whom? Start from the action or arrangement and any benefit it promises. Use an existing account if it identifies the affected parties and explains the consequences that matter here. Otherwise trace the changes in work, use or dependency to the entities that may experience their effects. Say which connections already exist, which the proposal would create, and which effects are observed or predicted. If you cannot tell who might experience an effect or how it would reach them, use `A.1.CSD` to investigate and state what remains unknown.
 
-**Whose loss might look like success?** Start with what improved for one constituent. Follow what it now takes from, contributes to or stops others contributing to the whole. What condition does the whole supply in return, and who else relies on it? Find out whether that condition will still be available when the same choice is repeated or made by others. Start also from an improvement for the whole. Who has to keep providing it, and who loses an option or has to leave? Include people whose absence makes the reported result look better. Identify a possible loss as such until its occurrence is supported.
+**Whose loss might look like success?** Start with what improved for one constituent. Follow what it now takes from, contributes to or stops others contributing to the whole. Find what the whole makes possible or easier for that constituent. Trace the help to its providers and other users. Compare what they could supply and receive if the same choice were repeated or made by others. Start also from an improvement for the whole. Find who would have to sustain it. Who might have to leave or lose an option even if the workload stayed the same? For a service, compare who could use it before and after the change, including those who can no longer get in or no longer have a way to report a problem (A.1.CSD §4.1). Their absence can make the reported result look better. Identify a possible loss as such until its occurrence is supported.
 
 Connect each material consequence to the party or entity affected, the value premise that makes it matter and the conditions under which the change could produce it. If the claim concerns a whole, establish how the effects on its constituents bear on the property in question. A saving for one office may be extra work for another. For a claim about a constituent, trace the change back to its own circumstances. The aggregate alone can conceal a redistribution. If the claim concerns other settings, establish which conditions of that explanation hold there. State any question that remains. Use D.3 when the sides and their tension need describing. When an adequate account of the conflict already exists, it can go directly into the D.4 comparison.
 

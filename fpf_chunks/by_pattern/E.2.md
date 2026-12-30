@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.2.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.2 — FPF's Eleven Pillars and Bitter-Lesson Preference (BLP)"
-line_start: 115054
-line_end: 115192
+line_start: 115438
+line_end: 115576
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -79,7 +79,7 @@ FPF rests on **eleven binding pillars**. Follow the proposed change through the 
 | **P‑10** | **Open‑Ended Evolution**       | Keep justified improvement, revision, replacement and branching possible. Choose continuation under the use’s cost and safety constraints; permit retention, local stopping and retirement with explicit reasons and reopen conditions.               |
 | **P‑11** | **State‑of‑the‑Art Alignment** | The kernel and extension domain-specific patterns track reliable contemporary knowledge and update when the SoTA advances.                     |
 
-A pillar-impact argument can use ordinary accepted mathematical theory. Use `C.29` when a separate question remains about choosing a mathematical representation, transferring a result, or relying on the represented structure. State the correspondence, preserved and lost structure, and limits needed for that use; `E.2` continues to govern the pillar claim.
+A pillar-impact argument can use ordinary accepted mathematical theory. Use `C.29` when a separate question remains about choosing a mathematical representation, transferring a result, or relying on the represented structure. Trace the terms and relations to the measurements, definitions or choices that supply them. Follow a connection the argument needs, such as who can supply whom. Can the practitioner recover the direction and conditions of supply from the diagram? For a calculation, try two ways of getting the same number. If they warrant different claims or lead practitioners to act differently, identify what the representation leaves out and limit the conclusion accordingly. `E.2` continues to govern the pillar claim.
 
 > A proposed FPF rule that conflicts with a pillar can be revised to respect it. To proceed with the conflicting proposal, the body empowered to change the constitution must enact the pillar amendment first. The DRR states the grounds and Pillar Impact Analysis.
 
@@ -114,7 +114,7 @@ A pillar-impact argument can use ordinary accepted mathematical theory. Use `C.2
 
 **BLP-5 — Separately authorized adaptation.** Enable, require or prohibit adaptation under the product's objective, evidence, permission, change authority and risk/Guard-Rail conditions. A fixed method needs no BLP adaptation waiver solely for remaining fixed. A product policy that requires adaptation or its review retains that obligation and its exception rule.
 
-**BLP‑6 — Precedence & Safeguards.** BLP combines governance and architectural principles; classify each compared principle under E.3 rather than assigning one class to the whole policy. It is instantiated by Pillars **P‑10 (Open‑Ended Evolution)**, **P‑11 (SoTA Alignment)**, **P‑7 (Pragmatic Utility)**, and **P‑1 (Cognitive Elegance)**. It does **not** override applicable safety and ethics requirements, **E.5** Guard‑Rails, or E.3 precedence rulings; where BLP conflicts with Guard‑Rails, **Guard‑Rails prevail**. When **NQD/E/E‑LOG** elevates illumination to dominance for exploration mandates, BLP **adopts that lens** rather than overriding it.
+**BLP‑6 — Precedence & Safeguards.** BLP combines governance and architectural principles; classify each compared principle under E.3 rather than assigning one class to the whole policy. It is instantiated by Pillars **P‑10 (Open‑Ended Evolution)**, **P‑11 (SoTA Alignment)**, **P‑7 (Pragmatic Utility)**, and **P‑1 (Cognitive Elegance)**. It does **not** override applicable safety and ethics requirements, **E.5** Guard‑Rails, or E.3 precedence rulings; where BLP conflicts with Guard‑Rails, **Guard‑Rails prevail**. When **NQD/E/E‑LOG** policy explicitly includes illumination in dominance for an exploration mandate, apply the comparison the policy specifies for that report, such as a coverage map or a quality-diversity score (C.17 §5.1, BLP‑1e). Outside dominance, follow any declared tie-break rule. Require no result for an unused optional tie-breaker (C.19 §4).
 
 BLP applies to comparisons such as prompt programming versus fine-tuning and model-based planning versus hand-tuned control when they make the scale or generality claims specified above. Their tasks and receiving conditions determine the comparison; G.5/G.9 apply when their selector/parity contracts hold.
 
@@ -126,7 +126,7 @@ BLP applies to comparisons such as prompt programming versus fine-tuning and mod
 | **CC‑BLP.2** | A Scale-Audit is required only when selected by the claim/risk or an independently applicable profile; it retains BLP-1a–e responses, uncertainty and pins. | Matches audit burden to the claimed use. |
 | **CC‑BLP.3** | A scale-based comparison identifies the BLP-2 result and the applicable precedence rules. Retain `no scale-based preference` and its grounds when equivalence or a trade-off is established or the ordering remains open. If a local rule also decides the choice, record that decision and its separate basis. | Keeps the performance comparison available after the project chooses. |
 | **CC‑BLP.4** | A heuristic meeting BLP-4's activated debt conditions is logged with scope, review, expiry and de-hardening plan. | Keeps durable overrides inspectable. |
-| **CC‑BLP.5** | Prescription form follows the task/control requirement; adaptation follows its product policy, permission, change authority and guards. | Preserves warranted procedures and bounded autonomy. |
+| **CC‑BLP.5** | The choice of a procedure or a prohibition is justified by what the work must achieve or the control must prevent, subject to any prescribed procedure; adaptation follows its product policy, permission, change authority and guards. | Preserves warranted procedures and bounded autonomy. |
 | **CC‑BLP.6** | Decision-material resource accounts use A.15.1, A.15.2, B.1.6, C.16 and A.10; an assurance claim uses B.3. A separately activated stronger profile retains its required accounts and oversight. | Preserves applicable resource and assurance duties. |
 | **CC‑BLP.7** | The response comparison records evidence-appropriate uncertainty; stochastic trial claims retain the replicate/seed and interval basis. | Prevents unsupported superiority. |
 
@@ -137,7 +137,7 @@ These constructed cases distinguish the rule; they are not empirical findings ab
 * **Bounded arithmetic:** summing one known finite list with a fixed procedure makes no scale or generality claim. Use the correct arithmetic and task budget; no scale audit, heuristic-debt entry or adaptation waiver follows from the availability of a general learner.
 * **Positive safety procedure:** a product's applicable isolation-and-verification procedure remains required for the named maintenance action. Its task/control basis warrants its positive steps. BLP neither replaces it with prohibitions nor demands a waiver merely for its form.
 * **Response versus slope:** for budget b in [1,10], A(b)=10+2b ranges from 12 to 30, while B(b)=90+0.1b ranges from 90.1 to 91. With the receiving quality floor 80, A fails everywhere despite its larger slope. B satisfies that floor; any broader preference still respects the other declared objectives, uncertainty and admissibility conditions. The floor is this use's condition, not a BLP constant.
-* **Non-dominance:** at the same declared task, one admissible option has quality 95 and cost 10; another has quality 85 and cost 2. With quality maximized and cost minimized, neither dominates. BLP returns no scale-based preference. A declared generality policy may choose only within the options left lawful by higher rules and must identify that policy basis.
+* **Non-dominance:** Suppose the claim is that one search method dominates the other throughout the range of computing time available for this task. At one budget in that range both methods are admissible on the same task with equal assurance. Take the following results as exact. One scores 95 on quality and costs 10 monetary units, the other scores 85 and costs 2. Higher quality and lower cost are preferred. Each loses on one objective at this budget, so neither dominates throughout the range. BLP returns `no scale-based preference` on grounds of a trade-off. A declared generality policy may choose only within the options left lawful by higher rules and must identify that policy basis.
 
 ### E.2:8 - Relations
 

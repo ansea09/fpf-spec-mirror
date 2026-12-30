@@ -6,12 +6,12 @@ section_id: "A.1.STM:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.STM/A.1.STM__013_sota-echoing.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.1.STM — Connect Project Reasoning (System-Thinking Long Mantra)"
   - "A.1.STM:11 — SoTA-Echoing"
-line_start: 5267
-line_end: 5285
+line_start: 5359
+line_end: 5377
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -47,8 +47,8 @@ keywords:
 | Levenchuk, *Methodology for Engineers and Managers* (R7; source manuscript `Methodology2025_guide_with_assignments_22apr25.docx`), the system-mantra passage in “Life cycle 2.0: from work stages to development methods” and “Creator graph” | R7 uses a graph to represent how a builder, during its own period of use, creates or develops another system. Both enterprises and simple tools can be builders. | The recursive step in 4.3 preserves this connection; actual production, participation, performer and Work claims keep their respective FPF predicates. |
 | Levenchuk, [“Organizational-development mantras”](https://systemsworld.club/t/mantry-organizaczionnogo-razvitiya/23391), 13 March 2025; *Checklists/canvases/“systems of equations”/mantras/plots for organizational development*, slide-deck edition dated 15 May 2025 on its cover, slide 12 | The article explains that mantras retain a logical direction while inquiry is continuously refined; its short system-thinking mantra connects intended value, construction, ways of obtaining it, capable contributors and their cooperation. Slide 12 explains the equation analogy: answers constrain one another across several mantras and creator systems, and changes in the situation require revisiting their joint fit. | Section 4.3.1 adapts this account into an FPF method for assembling and revising a jointly workable account across connected inquiries. The teaching order remains distinct from actual inquiry and Work. FPF uses the equation analogy for mutual constraints; it does not adopt the source's restriction of mantra answers to types or claim a universal solver. The source's fixed ordering of particular improvement priorities is not generalized here. |
 | E.18 and E.18.NET | Build-the-builder reasoning must consider operation, production, identity inception, later change, feedback, and builder branches together, while independently identifying the TFS or nested-network members and relations behind any diagram. | The conditional network branch in section 3, section 4.4 and the production continuation in 5.1.2 require exact cross-member occurrences and endpoint bindings when that network claim is needed. Shared identity, a `creates` label, or temporal adjacency does not admit a network or connect two members. |
-| A.15.6, E.18, and E.18.NET | A project team needs both the longer project dependency and a bounded local concern, with separate claims for project Work, network selection, case subject, closure, and later use. | Section 4.4 step 2 connects the exact closure question to its rule and grounds. In section 5.1.2 these can close the controller-production case. Installation and later operation have their own requirements, so the project can continue to address them while the production case stays closed. |
-| Deutsch, [*Constructor Theory*](https://arxiv.org/abs/1210.7439v1), arXiv:1210.7439v1 (2012), §1.1, pp. 1–4, read with current A.3.4, A.15.PROD, and E.18 | Possible production or change depends on substrate attributes and constructor conditions. | The conditional actual-relations branch in section 3, forward trace and section 5.1.2 distinguish one continuing changed referent, production participation, identity inception, later use and system-side participation. Do not infer actual production or change from a requirement, Method, or Work alone. A not-yet-existing system is not transformed. |
+| A.15.6, E.18, and E.18.NET | A project team needs both the longer project dependency and a bounded local concern, with separate claims for project Work, network selection, case subject, closure, and later use. | Section 4.4 step 2 connects the exact closure question to its rule and grounds. In section 5.1.2 these can close the controller-production case. The project can still investigate how to install that controller and how it will work there while the production case stays closed. |
+| Deutsch, [*Constructor Theory*](https://arxiv.org/abs/1210.7439v1), arXiv:1210.7439v1 (2012), §1.1, pp. 1–4, read with current A.3.4, A.15.PROD, and E.18 | Possible production or change depends on substrate attributes and constructor conditions. | The conditional actual-relations branch in section 3, forward trace and section 5.1.2 distinguish one continuing changed referent, production participation, identity inception, later use and system-side participation. Do not infer actual production or change from the result sought, the Method chosen or the Work performed alone. A not-yet-existing system is not transformed. |
 
 The combination used by this attention map is an FPF synthesis.
 

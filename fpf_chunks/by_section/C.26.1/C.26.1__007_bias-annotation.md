@@ -6,12 +6,12 @@ section_id: "C.26.1:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.1/C.26.1__007_bias-annotation.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.26.1 — Probe-Coupled Boundary Interaction"
   - "C.26.1:6 — Bias-Annotation"
-line_start: 74643
-line_end: 74648
+line_start: 74797
+line_end: 74802
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -21,6 +21,7 @@ dependencies:
   - "A.6.P"
   - "B.3"
   - "C.16"
+  - "C.16.MR"
   - "C.25"
   - "C.26"
   - "C.26.2"

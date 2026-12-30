@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.16.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.16 — Measurement & Metrics Characterization (MM‑CHR)"
-line_start: 65914
-line_end: 66289
+line_start: 66074
+line_end: 66449
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -116,9 +116,9 @@ If a fact needed for that interpretation is unavailable, state which conclusion 
 
 #### C.16:5.1 - Name the measurand and measurement subject
 
-**M‑SUB‑1.** What must the recipient establish, explain or do? Identify the subject, the quantity or other Characteristic sought and the conditions it must describe. Which places, times and participants does the question cover? If the question leaves a choice of composition scales or levels of model abstraction, use [C.39.SA §4](https://fpf.tools/C.39.SA:4).
+**M‑SUB‑1.** What must the recipient establish, explain or do? If you must choose the quantity, take the question the recipient needs to settle. Follow the intended use to the comparison or calculation that needs a value. Try varying where, when or over what interval you would measure it. Check which variation could affect the conclusion or the work. If a limit applies throughout an interval, try varying the values within it while keeping the reported mean fixed. Could a violation go undetected (§8.3)? Identify the subject, the quantity or other Characteristic sought and the conditions it must describe. Which places, times and participants does the question cover? If the question leaves a choice of composition scales or levels of model abstraction, use [C.39.SA §4](https://fpf.tools/C.39.SA:4).
 
-**Could the same indication give different answers?** Vary what the procedure leaves open, keeping the indication and the established conditions fixed. For a claim about a whole, derive how observations of its parts constrain the required result ([C.13 §4.1.1](https://fpf.tools/C.13:4.1.1)). Check that the readings and conditions admit at least one case ([C.16.IR §4.4](https://fpf.tools/C.16.IR:4.4)). An upper bound at or below a permitted maximum then settles compliance with that maximum. To estimate the maximum actually reached, establish how far below that bound it could be. The same units and scale can serve both questions. If observations leave part of the subject open, find a relation that bounds what could happen there, extend the observations to that part or narrow the claim. For a result about a maximum, how would you obtain both an upper and a lower bound (§8.3)?
+**Could the same indication give different answers?** Vary what the procedure leaves open, keeping the indication and the established conditions fixed. For a claim about a whole, derive how observations of its parts constrain the required result ([C.13 §4.1.1](https://fpf.tools/C.13:4.1.1)). Check that the readings and conditions admit at least one case ([C.16.IR §4.4](https://fpf.tools/C.16.IR:4.4)). An upper bound at or below a permitted maximum then settles compliance with that maximum. To estimate the maximum actually reached, establish how far below that bound it could be. The same units and scale can serve both questions. If observations leave part of the subject open, find a relation that bounds what could happen there, extend the observations to that part or narrow the claim. A lower bound on a value in scope, or on an average of values in scope with nonnegative weights of total mass one, also bounds the maximum from below. For an estimate within a stated tolerance, check whether one permitted estimate would serve for every compatible maximum ([C.16.RM §4.3](https://fpf.tools/C.16.RM:4.3), §8.3).
 
 **M‑SUB‑2.** Preserve arity. An entity Characteristic has one subject; a relation Characteristic has the exact ordered tuple required by A.17. A relation reading is not silently rewritten as a unary property of one participant.
 
@@ -128,7 +128,7 @@ If a fact needed for that interpretation is unavailable, state which conclusion 
 
 **M‑CSLC‑1.** One measurement specification binds exactly one Characteristic to exactly one Scale. A reading names its Coordinate or value on that Scale, and a Level when the Scale supplies that named category or tier.
 
-**Specification identity and resolution.** Identify the specification by its operative content: the selected Characteristic and Scale, applicable unit convention, method/model requirements, applicability, calibration and uncertainty rules, and time interpretation. A description expresses that content; its filename or template label does not identify it. A changed requirement produces a changed specification.
+**Specification identity and resolution.** Identify the specification by its operative content: the selected Characteristic and Scale, applicable unit convention, method/model requirements, applicability, calibration and uncertainty rules, and time interpretation. A description expresses that content; its filename or template label does not identify it. Changing any of those rules or definitions changes the specification. A new use may call for a different specification even when the old one still applies to the original work.
 
 An application can instead bind a new specimen, instrument, calibration instance or observation window under an unchanged specification when its rules permit that variation. Retain those actual bindings in the measurement account. A `DHCMethodRef`, when used as a measurement-definition reference, resolves to this exact specification and any requested description edition, rather than to the enacted Method or dated Work.
 
@@ -283,7 +283,7 @@ Suppose a separate analysis establishes that pressure at every location througho
 
 **Internal-combustion-engine test bench.** One dated test-bench work occurrence binds the engine, dynamometer, fuel batch, ambient conditions, method, model, and calibration records. Torque, exhaust temperature, and emissions are three Characteristics with separate Scales and result epistemes; their input quantities, output quantities, covariance where relevant, and uncertainties remain separately recoverable. Aggregation work may later construct a declared performance summary, and evaluation work may apply an emissions criterion. Neither the summary nor the pass/fail verdict is the torque or emissions measurement result. A higher exhaust temperature means hotter. Whether that is preferable requires other grounds (§5.2).
 
-**Architecture coupling.** The measurement subject is the exact ordered module pair under a declared dependency census window, not either module alone. The Characteristic is Coupling on an ordinal Scale. The method description defines generic dependency classes; dated work binds the actual codebase edition and pair. The result episteme states the Level and basis. A later release decision may rely on it, but the dashboard tile and decision record do not establish the census work.
+**Architecture coupling.** The measurement subject is the exact ordered module pair under a declared dependency census window, not either module alone. The Characteristic is Coupling on an ordinal Scale. The method description defines generic dependency classes; the assessor checks which dependencies the census can detect in this edition and follows each reported link to the modules, direction and type of use it stands for. A declaration can remain after the last call has been removed. Check whether the measurement specification counts declarations, calls or both, and how it assigns the Level. The dated work binds the actual codebase edition and pair. The result episteme states the Level and basis. A later release decision may rely on it, but the dashboard tile and decision record do not establish the census work.
 
 #### C.16:8.3.1 - A voltmeter changes the voltage it reads
 
@@ -340,7 +340,7 @@ For a proposed model, apply the subject, scale, model and applicable calibration
 - **Scale drift.** A template id is reused as though changed Scale, model, unit, or calibration requirements preserved the same specification. Publish a successor and state the relation; do not mutate historical readings.
 - **Arithmetic on ordinal.** Encoded levels are averaged or ratio-compared. Stay with order-preserving operations or introduce a separately governed scoring method and Scale.
 - **Multi-Characteristic stuffing.** A vector combines independent attributions as one reading. Keep a profile of the readings (§5.5.1) and declare any later aggregation.
-- **From a reading to acceptance.** Compare the result and its uncertainty with the applicable criterion. If satisfying that criterion gives the result binding effect under the operative rule, establish those conditions. If an authorized party must also accept the item, establish that party’s decision before reporting acceptance.
+- **From a reading to acceptance.** Compare the result and its uncertainty with the applicable criterion. If the rule gives a passing result binding effect, establish that the rule covers this item and occasion and that the result passes by that rule. If an authorized party must also accept the item, establish that party’s decision before reporting acceptance.
 
 ### C.16:13 - Consequences
 
@@ -382,7 +382,7 @@ These sources contribute different parts of measurement interpretation. Their qu
 
 **Architecture measurement boundary.** `C.32.P2S`, `C.32.PAD`, and `C.32.ADA` may cite C.16 readings only after the characteristic, bearer, scale, coordinate, value, unit when relevant, and admissible use are declared. C.16 readings do not become architecture characteristics, decision criteria, eval programs, evidence, gates, or decision authority by themselves.
 
-**Structural-information measurement boundary.** `C.33`, `C.34`, and `C.35` may name captured structure, lost structure, similarity, preservation, entropy, epiplexity estimate, compression, generated-carrier adequacy, or search-output context. When a claim about any of those uses a value, score, coordinate, threshold, dashboard reading, or eval result, state the measurement construction and admissible-use assertions under the C.16 and evaluation/criteria predicates, with their subject patterns used as locators.
+**Structural-information measurement boundary.** `C.33`, `C.34`, and `C.35` may name captured structure, lost structure, similarity, preservation, entropy, epiplexity estimate, compression, generated-carrier adequacy, or search-output context. Trace the recipient’s use back to the connections or choices it requires. Try omitting or changing one where the expression permits it. What could the recipient still recover? If a score is used, recompute it and compare the change with the effect on the work. The same score may conceal the loss of a necessary relation (C.2.8 §4.4). When a claim about any of those uses a value, score, coordinate, threshold, dashboard reading, or eval result, state the measurement construction and admissible-use assertions under the C.16 and evaluation/criteria predicates, with their subject patterns used as locators.
 
 **Precision-restoration relation.** `C.16.P` is the first-stage wording-use restoration pattern for characteristic, scale, coordinate, score, metric, axis, dimension, and related characterization wording when the measurement object is not yet recoverable. Once the wording is resolved, use C.16 for the measurement-chain question or the pattern for the recovered non-measurement claim.
 
@@ -405,7 +405,7 @@ These sources contribute different parts of measurement interpretation. Their qu
 
 ### C.16:15a - Measurement and probe note for quantum-like readings
 
-For a sensor indication, survey response, dashboard value, score or model coordinate, establish what the receiving question asks about it. A question about a proposed probe can be answered by a model of what the probe changes. A claim about an observed effect of probe order needs grounds for the performed comparison. For example, if the first survey item reveals information needed to answer the second, their wording and order show how the two administrations differ. Whether that information changed respondents' answers requires evidence about their responses.
+For a sensor indication, survey response, dashboard value, score or model coordinate, establish what the receiving question asks about it. A question about a proposed probe can be answered by a model of what the probe changes. A claim about an observed effect of probe order needs grounds for the performed comparison. Trace what the first probe makes available to the next. A change in available information can follow from the procedure alone. To attribute a change in responses to the order, compare responses on grounds that distinguish its effect from other differences. To attribute it specifically to the information gained, distinguish that explanation from other effects of going second (C.28, §8.3.2).
 
 Use the subject or measurement account as far as this question requires. For an obtained result, recover the measurand, subject, Scale, Unit where applicable, time and uncertainty, with the method, model, calibration and provenance that support the intended inference (§5). Name the particular performer or Work occurrence when that attribution matters. Distinguish the indication, attributed value and any verdict. For a model prediction, state what follows under its premises.
 

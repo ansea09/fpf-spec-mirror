@@ -6,12 +6,12 @@ section_id: "E.24:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.24/E.24__002_use-this-when.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.24 — U.Ontic and Ontic Introduction Discipline"
   - "E.24:0 — Use This When"
-line_start: 142039
-line_end: 142088
+line_start: 142467
+line_end: 142516
 dependencies:
   - "A.19.ECS"
   - "A.6.0"
@@ -72,7 +72,7 @@ If a separate `U.MethodDescription` claim matters, apply A.3.1 and A.3.2 to iden
 
 **Working concern and viewpoint.** From the FPF-authoring viewpoint, preserve the subject's exact relations, assertions, and defining or constraining `ClaimGraph` sources without duplicating kinds or promoting a claim-bearing episteme for one named use into durable ontology.
 
-**First useful move.** Recover the receiving question from the work that prompted it. Which subjects have to be distinguished or related for someone to answer it? For the introduction decision, identify one candidate entity, proposal episteme or source construct before judging it. State its identity rule and keep it as that decision episteme’s EntityOfConcern. Record source provenance when the decision relies on a source.
+**First useful move.** Recover the receiving question from the work that prompted it. Try to carry out an instruction, answer a question or justify a claim with what the recipient has. Vary what the words could refer to or how the subjects might be related. Where would the answer or action change? At a step that would have to change if two records referred to different equipment, for instance, trace both references back to the equipment. A need to identify or relate the subjects can first appear there. Use E.24.CD when the candidate itself is still unclear. For the introduction decision, identify one candidate entity, proposal episteme or source construct before judging it. State its identity rule and keep it as that decision episteme’s EntityOfConcern. Record source provenance when the decision relies on a source.
 
 Then run Checks 1–4: reuse existing exact predicates and `ClaimGraph` sources, test exact identity, recover the needed direct relations or constitution, and test dependent reuse without duplicate ontology. Use a supported existing distinction or assessment when it already answers the receiving question. Derive the typed disposition from the tests that apply. To establish authorship, independent judgement or formal admission, identify who supplied the distinction, who evaluated it and which act or rule made the decision effective, as each claim requires. One System may have made several contributions. The disposition’s direct, bounded, durable, or unresolved payload never replaces the decision subject. If no exact candidate or source construct can be identified, keep inquiry material and do not fabricate a decision episteme.
 

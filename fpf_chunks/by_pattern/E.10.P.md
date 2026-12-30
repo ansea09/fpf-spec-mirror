@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.10.P.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.10.P — Conceptual Prefixes policy & registry"
-line_start: 126246
-line_end: 126278
+line_start: 126667
+line_end: 126699
 dependencies:
   - "A.10"
   - "A.14"

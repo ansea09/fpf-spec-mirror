@@ -6,12 +6,12 @@ section_id: "C.39.INV:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.INV/C.39.INV__003_problem.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.INV — Invent a Method"
   - "C.39.INV:2 — Problem"
-line_start: 97591
-line_end: 97594
+line_start: 97833
+line_end: 97836
 dependencies:
   - "B.5.2"
   - "B.5.2.1"

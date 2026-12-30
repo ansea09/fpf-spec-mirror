@@ -6,12 +6,12 @@ section_id: "A.15.PROD:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.PROD/A.15.PROD__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.15.PROD — Production Work, Entity-Identity Inception, and Production Completion Recovery"
   - "A.15.PROD:5 — Archetypal Grounding"
-line_start: 38644
-line_end: 38828
+line_start: 38683
+line_end: 38867
 dependencies:
   - "A.1"
   - "A.10"
@@ -150,7 +150,7 @@ A negative claim additionally needs the applicable non-obtaining criterion or co
 
 **Stop.** If the affected vessel or process already exists and no production-completion criterion is current, the result records the Work, the transformation, and their obtaining Work-to-change predicate. The production-work-participation, entity-inception, and completion branches remain unopened.
 
-#### A.15.PROD:5.5 - PumpSkid assembly before PumpSkid identity
+#### A.15.PROD:5.5 - Can we date first existence without composing the PumpSkid changes?
 
 **Actual Work and change.** Mounting, wiring, fluid-connection, and whole-configuration changes may each be independently identified under A.3.4, and work parts may be grounded under A.15.1.
 

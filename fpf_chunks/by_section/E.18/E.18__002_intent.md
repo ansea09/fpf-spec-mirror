@@ -6,12 +6,12 @@ section_id: "E.18:1"
 section_title: "Intent"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18/E.18__002_intent.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.18 — Transformation Flow Structure"
   - "E.18:1 — Intent"
-line_start: 135600
-line_end: 135650
+line_start: 136007
+line_end: 136057
 dependencies:
   - "A.15.1"
   - "A.15.PROD"
@@ -41,7 +41,7 @@ keywords:
 
 E.18 helps a practitioner understand the organization of a situation in which a result is produced or used. Ask which independently identified things participate, which relations connect them in this case, which values the use in question assigns, and which dependent decisions must be reconsidered after a change. A TransformationFlowStructure is one selected A.22 structure under the flow-use conditions in this pattern. Its constituents and relations retain their own kinds and identity rules.
 
-For a method of batch production, say which submethods it includes and when each is called for (B.1.5). For a **creation flow**, name the systems whose work produced or changed the result. When the way of working matters, identify the methods they applied. A toolmaker finished a mandrel and a storekeeper accepted it into stock. The assembly order was cancelled before the mandrel was issued. The stores receipt can settle the question of transfer. To establish actual use, identify an operation that used the mandrel and what it did. A plan for a future job can specify where the mandrel could be used and what must be available then. Section 5.1 follows an actual transfer and use in a filling plant.
+For a method of batch production, say which submethods it includes and when each is called for (B.1.5). For a **creation flow**, name the systems whose work produced or changed the result. When the way of working matters, identify the methods they applied. A toolmaker finished a mandrel and a storekeeper accepted it into stock. The assembly order was cancelled before the mandrel was issued. The stores receipt can settle the question of transfer. To establish actual use, identify an operation that used the mandrel and what it did. A plan for a future job can specify where the mandrel could be used and what must be available then. Section 5.1 gives the method. Follow the syrup into the batch in §6.
 
 **Use E.18 when** a question or decision requires that selected organization, several valuations of it, a revisitable internal portion, or a path, crossing or refresh scope whose connection to the real participants matters. Begin with the practical question about production, transfer or use and who needs the answer. For a claim of use, identify the actual source of the result and the operation that used it. A readable note can be sufficient: “Both checks used the value calculated from this sensor reading with calibration C. The corrected calibration changes the value. Reconsider each check against its own threshold, then the decision that uses both results.” Use A.6.1 to establish an actual operation binding and A.21 for a gate decision when those are the questions. A note need not first become a TFS or a complete record.
 

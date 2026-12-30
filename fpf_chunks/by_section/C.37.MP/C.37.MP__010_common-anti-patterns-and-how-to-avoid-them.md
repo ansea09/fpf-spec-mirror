@@ -6,12 +6,12 @@ section_id: "C.37.MP:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MP/C.37.MP__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.37.MP — Maintain a Method Representation Profile"
   - "C.37.MP:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 95085
-line_end: 95096
+line_start: 95301
+line_end: 95312
 dependencies:
   - "A.10"
   - "A.3.1"
@@ -32,5 +32,5 @@ keywords:
 | “The current publication proves this row may be used.” | Record publication as an availability fact; establish the required subject and reliance grounds and the receiving rule's conditions on this use. |
 | “The planned trial is already visible as performed process Work.” | Retain a WorkPlan representation until Work exists and satisfies the direct view or Work criterion. |
 | “Combine all views into one Method structure.” | Keep rows separate unless direct composition and `A.22` selection-use results independently obtain. |
-| “The graph proves the workflow order.” | Recover the mathematical object and the correspondence that warrants the order claim. Use an adequate domain result directly, or `C.29` for the remaining representation or transfer question; retain an ordinary drawing without an unsupported mathematical claim. |
+| “The graph proves the workflow order.” | Find what each arrow stands for. If it denotes a message, check whether any rule makes its arrival a prerequisite for the next step. For a graph argument, identify the vertices, edges and path rule and how they justify the order claim. Use an adequate domain result directly, or `C.29` for the remaining representation or transfer question; retain an ordinary drawing without an unsupported mathematical claim. |
 

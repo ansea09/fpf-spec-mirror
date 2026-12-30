@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.7.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2.7 — LanguageStateRepresentationFactorBundle — How Is the Representation Organized?"
-line_start: 61318
-line_end: 61512
+line_start: 61452
+line_end: 61646
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -42,7 +42,7 @@ keywords:
 
 **Plain-name.** Language-state representation-factor bundle.
 
-**Use this when** choosing a code, comparing representations or deciding what a recipient must be able to read. Identify the representation and its units. Describe them directly if that suffices.
+**Use this when** choosing a code, comparing representations or deciding what a recipient must be able to read. Start with what the recipient has to tell apart. For an existing code, follow a signal from the equipment or message to the recipient. When designing a code, try assigning distinct signals to two cases the recipient must distinguish, using the units they can read. What can the recipient inspect together, and how does the device or procedure turn the readings into a report? Identify the representation and its units at the step you are comparing (§4.1). Describe them directly if that suffices.
 
 **What goes wrong if missed.** Two codes with the same fraction of units active can call for very different observations. A label such as “symbolic” can conceal a missing interpretation.
 
@@ -206,7 +206,7 @@ Before inferring one factor from another give the relation and the code or model
 A symbolic account can still be unclear (C.2.4), leave a choice open (C.2.5) or require acknowledgement by an operator (C.2.6).
 
 #### C.2.7:17.3 - Bridge reminder
-If a representation shift matters in transport across contexts, note that the shift may alter what is preserved or salient. Use `F.9` for the Bridge and its bounded-use claim when the receiving use needs a semantic relation between local senses from different contexts; use `F.9.1` only for a separate optional stance note about that claim.
+When a representation changes across practices, take a distinction the recipient needs. Interpret the source and its counterpart under their respective conventions. Can the recipient still make that distinction? For alarm codes, compare what the two decoders report and which check each instruction calls for. For a shift card, use the code list in force for the receiving shift. Will the dispatcher using `R2` direct the call to the intended crew (§13.2)? To find out what a new display draws attention to, observe what the recipient notices before prompting them. Use `F.9` for the Bridge and its bounded-use claim when the receiving use needs a semantic relation between local senses from different contexts; use `F.9.1` only for a separate optional stance note about that claim.
 
 ### C.2.7:18 - Review Matrix and Extension Tests
 

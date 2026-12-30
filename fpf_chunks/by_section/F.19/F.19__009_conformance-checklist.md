@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "F.19"
-pattern_title: "Ontology-First Plain Technical Rewriting"
+pattern_title: "Rewrite Technical Prose So Readers Can Use It"
 section_id: "F.19:7"
 section_title: "Conformance checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__009_conformance-checklist.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
-  - "F.19 — Ontology-First Plain Technical Rewriting"
+  - "F.19 — Rewrite Technical Prose So Readers Can Use It"
   - "F.19:7 — Conformance checklist"
-line_start: 153698
-line_end: 153731
+line_start: 154175
+line_end: 154208
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -54,13 +54,13 @@ These questions guide one connected reading; they do not require separate record
 | `CC-F19-14` | After apparatus removal, the reader can recover every complement and distinction needed to determine what was selected, changed, compared, transformed, published, evaluated, relied on, started, stopped, ordered, limited, or excepted. |
 | `CC-F19-15` | Ordinary practitioner action and instrumental “use pattern X” wording stays ordinary when it does not assert identity-bearing dated Work. When it does, point to the basis: A.13 first, independent A.15.1 Work admission second, and F.6 afterward only for precise assignment-bound attribution. Open `E.10.ROLE` or `A.6.F` when ordinary reading leaves the role- or function-shaped claim unresolved; use only the recovery it needs. `U.MethodDescription` appears only after the `A.3.2` test passes. |
 | `CC-F19-16` | A heterogeneous list is split when its members need different heads or predicates; the rewrite uses the coordination-and-list move in F.19:4 instead of inventing one umbrella head, with `E.10:0.2c.17` only for an unresolved FPF kind or relation. |
-| `CC-F19-17` | A negative alternative remains only when it passes F.19:4's full independent-ground, plausible-reader, contribution, and smallest-clear-correction test. Without that ground and contribution, the sentence states the positive object, relation, action, or result directly. Problem statements, disputes, material polarity, and documented anti-patterns remain content. |
+| `CC-F19-17` | A negative alternative remains only when it passes F.19:4's full independent-ground, plausible-reader, contribution, and smallest-clear-correction test. A reader can tell which decision a practical warning affects and what to do or leave open (§4.4). Without that ground and contribution, the sentence states the positive object, relation, action, or result directly. Problem statements, disputes, material polarity, and documented anti-patterns remain content. |
 | `CC-F19-18` Governing message | The intended reader and use are clear, and the governing object, claim, event, action, or distinction appears before optional apparatus. |
-| `CC-F19-19` Semantic completeness | The predicate, required participants or operands, relational-noun complements, and local referents are recoverable without author memory or a reference puzzle. |
+| `CC-F19-19` Semantic completeness | The predicate, required participants or operands, relational-noun complements, and local referents are recoverable without author memory or a reference puzzle. In a practical argument, check how readers can identify what the quantities and relations stand for and justify using the result, even when the mathematics is expressed in words (§4.3.1). |
 | `CC-F19-20` Predicate and kind fit | Interpret the complete predicate with its negation and modality. Positive assignments are kind-compatible under the intended literal or metonymic reading; a denial of a type mistake passes the grounded-contribution test. Preserve object kind, claim or relation kind, slot, relation position, use, and publication boundary where they change meaning. |
 | `CC-F19-21` Meaning and loss preservation | The rewrite preserves every live term, polarity, quantity, threshold, temporal or ordering condition, criterion, tolerance, exception, applicability boundary, and other action-changing detail. Any accepted change of kind, relation, scope, currentness, or use has its own decision. |
 | `CC-F19-22` Grounded contribution | Every optional guard, contrast, modifier and coordinated member changes recognition, understanding, evidence, decision, safety, stop, reliance, or action for a plausible intended reader. An illustration helps this reader understand an identifiable step. A negative alternative has an independent local ground and is the smallest clear correction. |
-| `CC-F19-23` Coordination and foregrounding | The span makes recoverable the proposition or action served by a series, its scope, membership semantics and needed closure. The relation between examples and the general claim is clear in the chosen order of explanation. Shortening or removing the series preserves that claim, its needed grounds and the distinctions required for use. Coordination and modifiers contribute without postponing the governing message. |
+| `CC-F19-23` Coordination and foregrounding | Readers can tell what claim or action a list serves, which cases it covers and how the items go together. When a list claims to be complete, readers can tell what belongs on it and what rules out further items. Readers can obtain the answers the next step requires with the preparation, information and assistance available then. The relation between examples and the general claim is clear in the chosen order of explanation. Shortening or removing the series preserves that claim, its needed grounds and the distinctions required for use. Coordination and modifiers contribute without postponing the governing message. |
 | `CC-F19-24` Plain result | Using the material actually supplied, a cold intended reader can recover each explanation and action required by the commission, including their connection when both are needed. Apply F.19:4's selected evidence basis and coverage. Where the reader is to choose how to proceed, check what the wording and available assistance leave for that reader to choose. Keep an adequate passage. If it needs repair, return the repaired text or identify the unresolved meaning. No form or ledger is mandatory. |
 | `CC-F19-25` Local revalidation | Reread changed wording or syntax with the passages on which its meaning depends and check directly affected uses. Reuse an earlier semantic judgement only for unchanged text whose meaning and use remain unaffected. |
 | `CC-F19-26` Connected reasoning | Where conclusions share a premise, the reader can recover the connection at each needed use. The wording preserves the choices the method leaves open. A change in the premise leads the reader to reconsider the affected conclusions. |

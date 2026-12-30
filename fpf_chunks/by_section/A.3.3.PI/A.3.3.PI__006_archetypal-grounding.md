@@ -6,12 +6,12 @@ section_id: "A.3.3.PI:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.PI/A.3.3.PI__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.3.PI — Retain the Information Needed for Prediction"
   - "A.3.3.PI:5 — Archetypal Grounding"
-line_start: 14737
-line_end: 14822
+line_start: 14861
+line_end: 14946
 dependencies:
   - "A.3.3"
   - "A.3.3.CC"
@@ -50,7 +50,7 @@ With only y_0, nonnegativity yields the bound
 
     y_0/4^n <= y_n <= y_0/2^n, for integer n >= 0.
 
-For y_0 = 1 kg, the next total is at most 0.5 kg. This settles a requirement at most 0.6 kg without learning the composition. A limit of 0.4 kg remains unresolved by that bound.
+For y_0 = 1 kg, the next total is at most 0.5 kg. This settles compliance with a limit of 0.6 kg even if we do not know the composition. A limit of 0.4 kg remains unresolved by that bound.
 
 Now suppose the two readings each have absolute error at most epsilon kilograms while the retention law is fixed. The reconstructed a_0 can err by at most 5\*epsilon, and b_0 by at most 6\*epsilon. The formula for y_2 has error at most (7/8)\*epsilon from those two reading errors: add the absolute contributions (3/4)\*epsilon and (1/8)\*epsilon. At epsilon = 0.01 kg this gives 0.00875 kg. A marginal threshold decision must account for that interval; a recovered negative mass calls for checking the measurement uncertainty and the model assumptions.
 
@@ -66,7 +66,7 @@ A modeled device has hidden states A, B and C, with fixed transition probabiliti
 | B | 0.1 | 0.2 | 0.7 |
 | C | 0.2 | 0.3 | 0.5 |
 
-The readout is 0 in A or B and 1 in C. A current 0 leaves next-1 probabilities from 0.1 to 0.7, depending on the hidden state. A single value such as their unweighted mean would add an unsupported assumption about which state is present.
+The readout is 0 in A or B and 1 in C. Given a current 0, state A predicts 0.1 for the next 1 and state B predicts 0.7. A weighted mixture can give any value in between if the corresponding weights are possible. A single value such as their unweighted mean would add an unsupported assumption about which state is present.
 
 For this calculation, take the initial distribution to be the stationary distribution (19/54,13/54,22/54). After observing 1, the current state is C. Its next-state weights are (0.2,0.3,0.5). Observing 0 next removes C and gives current A/B weights (2/5,3/5). The probability of the following 1 is
 

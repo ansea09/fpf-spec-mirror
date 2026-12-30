@@ -6,12 +6,12 @@ section_id: "C.27:3"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27/C.27__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.27 — Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change"
   - "C.27:3 — Solution"
-line_start: 75766
-line_end: 75875
+line_start: 75920
+line_end: 76029
 dependencies:
   - "A.10"
   - "A.3.3"
@@ -57,7 +57,7 @@ Establish the temporal conclusion the recipient needs. An explanation of the obs
 1. Recover the temporal claim from the available account, keeping its subject, quantity or condition and relevant time explicit. Cite an exact episteme or ClaimAddress when that identity is consumed by the use.
 2. Resolve what the timing means: a dated observation, elapsed duration, order, recurring cadence, validity condition or another temporal property. Use `C.27.TA` if this is unclear; a separate temporal-aspect artifact is unnecessary when the claim already states it adequately.
 3. Classify the claim as Dyn0, Dyn1 or Dyn2. For a schedule, derive the interval from the events it specifies. To establish when the events occurred, use observations that cover them. Two dated counts of the same stock under the same counting rule can establish its net change. Separate corrections to the record from changes to the stock. To infer one flow from a net change, account for the other flows across that boundary (§3.1). The endpoints alone need not determine the course in between (§3.5). To attribute a change to an action, compare what the relevant quantity would do under that action and under its alternative.
-4. For Dyn0 or Dyn1, return an adequately grounded snapshot, duration or rate when that answers the question. An agreed start and finish time can settle whether one completed case met its deadline. When a shared window or end-to-end guarantee must be derived from the activities, use C.27.TA to relate their timings and handovers to the time promised for the whole. Use C.16 when the measurement is still in question.
+4. For Dyn0 or Dyn1, return an adequately grounded snapshot, duration or rate when that answers the question. For one completed case, compare the established times of the events the deadline refers to with the time allowed. When a shared window or end-to-end guarantee must be derived from the activities, use C.27.TA to relate their timings and handovers to the time promised for the whole. Use C.16 when the measurement is still in question.
 5. For Dyn2, connect the proposed input to the claimed temporal effect. Recover the baseline, relevant window and resistance or cost; identify whether the basis is observation, a planning assumption, a model consequence or a causal result. Reuse adequate grounds. When the effect is the unresolved causal question, use C.28 and its construction or mechanism-replacement method as needed.
 6. Return the supported conclusion. If resistance or another premise is unknown, narrow the result or keep the question open. Stop when the remaining detail cannot change the answer.
 
@@ -65,7 +65,7 @@ Establish the temporal conclusion the recipient needs. An explanation of the obs
 
 A compact account states the input, proposed temporal change, relevant window, resistance or cost and grounds. Its length follows the explanation needed by the receiving use.
 
-**Would a higher rate here suffice?** Start from the condition due at the end of the interval. For a backlog, add new entries and returns to the starting count. Subtract items leaving by other routes and the permitted remainder. The positive part is the number of completions required for those flows (C.29.BB). Use one counting rule and flows possible together. If work returns, distinguish completions from distinct items. Can a second visit start only after the first finishes? Counting every permitted withdrawal gives only a lower bound if some may never occur. Recalculate for the proposed intervention if it changes who enters, which work returns or what qualifies as complete.
+**Would a higher rate here suffice?** Start from what must have been achieved by the end of the interval. For a backlog, use the recipients’ deadlines or the applicable service rule to determine which items may still wait and how many. If some items have earlier deadlines, apply the count up to each of those deadlines too. Add new entries and returns to the starting count. Subtract items leaving by other routes and the permitted remainder. The positive part is the number of completions required for those flows (C.29.BB). Use one counting rule and flows possible together. If work returns, distinguish completions from distinct items. Can a second visit start only after the first finishes? Counting every permitted withdrawal gives only a lower bound if some may never occur. Recalculate for the proposed intervention if it changes who enters, which work returns or what qualifies as complete. To establish feasibility with different deadlines, check that the same plan completes the right items by each deadline. If each item takes one slot, include every item that must be complete by the end of the period and choose enough of the others to meet any overall target. Match the selected items to distinct slots that start no earlier than readiness and finish by the applicable deadlines. Check the matches together. To rule out meeting the target, show why no permitted selection and assignment works.
 
 **When must the work be ready?** Take a shared stage with a finite schedule of free slots that can all be used together. Each slot can finish one item by the deadline. Any item ready by its start can take it. Ready items can wait. To finish at least `n` distinct items, take the last `n` slots in order of start. Fewer than `n` rules out the target. By the start of the `i`th of those slots, at least `i` items must have become ready, including those already taken. At a tie test the last position with that start. Only `n − i` slots start later, so fewer ready items would leave too few completions. These conditions suffice too. Assign the first `n` items in order of readiness to the chosen slots.
 
@@ -73,7 +73,7 @@ A compact account states the input, proposed temporal change, relevant window, r
 
 Suppose we can freely advance any dates without delaying anything else. Take that many items with the latest readiness dates and have them ready by the first chosen start. At each tested start we gain the full number unless fewer items were due later. In that case all `N` are now ready by then. So the greatest shortfall suffices. Advancing one item can cover shortfalls at several starts ([§4.1](https://fpf.tools/C.27:4.1)). With limits on preparation, different qualifications or competing demands, try the actual feasible assignments (C.39.SA). The shortfalls still give necessary counts for those slots.
 
-Bring these requirements back to planning (C.43 §4.1.1). Can a change still release enough work by the affected starts, or would you have to move the slots themselves? Compare the possible completions under each plan. A forecast returned in time to alter the plan can prevent the predicted shortfall. To attribute the difference to the change, recover what would have happened under the earlier plan (C.28).
+Show the planners how many items must be ready by each tested start, how many the current plan would supply by then and where it falls short (C.43 §4.1.1). Can a change still release enough work by the affected starts, or would you have to move the slots themselves? Compare the possible completions under each plan. A forecast returned in time to alter the plan can prevent the predicted shortfall. To attribute the difference to the change, recover what would have happened under the earlier plan (C.28).
 
 The optional record below is useful when separately identified claims must be referenced or reviewed:
 
@@ -138,7 +138,7 @@ Identify the assessment's subject as in §3.1. In `activeNeighborResults` give e
 
 #### C.27:3.5 - Did the limit hold between readings?
 
-**How far can each reading carry the claim?** Which quantity had to stay within which limit and over what period? A device that records a peak can answer a question that spot readings leave open. Check its response to a short excursion. For spot readings, find what limits the change between them. A slope fitted to the readings needs separate grounds before you can use it as a speed limit.
+**How far can each reading carry the claim?** Which quantity had to stay within which limit and over what period? A device that records a peak can answer a question that spot readings leave open. Check its response to a short excursion. For spot readings, trace what can change the quantity, such as relative motion of two print units (§4.5). Use the operating constraints or a supported model to bound how much those changes could add up to during the gap. Include effects of sampling itself (C.26.1 §4.4). A slope fitted to the readings needs separate grounds before you can use it as a speed limit.
 
 Suppose an error must stay at or below `B`. It can change in either direction by at most `Lh` in any elapsed time `h`, with `L > 0`. Take a finite record. Each reading at time `s` places the error in a closed range `[l,u]` ([C.16.IR](https://fpf.tools/C.16.IR:4)). Use the same time reference, units and subject throughout. If the reference signal jumps, check both sides and use the rate bound only where it holds.
 

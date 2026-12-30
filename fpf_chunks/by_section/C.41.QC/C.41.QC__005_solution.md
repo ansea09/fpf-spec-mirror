@@ -6,12 +6,12 @@ section_id: "C.41.QC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.QC/C.41.QC__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.41.QC — Qualify Checklist Criteria and Checking Means"
   - "C.41.QC:4 — Solution"
-line_start: 109278
-line_end: 109341
+line_start: 109638
+line_end: 109701
 dependencies:
   - "A.10"
   - "C.41"
@@ -36,13 +36,13 @@ Identify the agent, procedure or tool used for the check. What does it observe? 
 
 For a model judge, include the supplied evidence and instructions, the criteria grouped in each call, and any rule combining repeated verdicts when these can change the relied-on answer.
 
-**Which judgement could be wrong?** First recover what would let the recipient do the work and what the agreement requires. Where these differ, keep both judgements. For each, compare what would satisfy the requirement with what meets the criterion. If meeting the criterion always suffices, a correctly established pass warrants acceptance on that requirement. If every satisfactory result meets the criterion, a correctly established failure warrants rejection. For both decisions show both directions.
+**Which judgement could be wrong?** First recover what would let the recipient do the work, what the parties agreed and which rules govern the work. Keep the judgements separate where their grounds differ. For each judgement, compare what counts as satisfactory with what passes the check. If every passing result is satisfactory on that basis, a correctly established pass warrants acceptance on that basis. If every satisfactory result meets the criterion, a correctly established failure warrants rejection. For both decisions show both directions.
 
 Now consider the checker. Could someone produce the signal it accepts while bypassing a required operation? Could a permitted alternative leave no such signal? A signal that warrants investigation can still be too weak for either final verdict.
 
 #### C.41.QC:4.2 - Construct a discriminating challenge
 
-**Derive the limit before choosing a test.** Start from the answer the checker issues. Work back through the rule to the observations that could produce that answer, then to what could have produced the observations. Which of those possibilities would make the conclusion wrong? Work forward from a requirement the recipient cannot afford to miss. Where could evidence of its violation disappear? Follow that loss to the verdict.
+**Derive the limit before choosing a test.** Start from the answer the checker issues. Work back through the rule to the observations that could produce that answer, then to what could have produced the observations. Which of those possibilities would make the conclusion wrong? For each judgement at issue, trace how the work could fall short in use, breach the agreement or violate an applicable rule. Find where evidence of that failure could disappear and follow the loss to the verdict.
 
 * If the same available input can come from a satisfactory result and from a failure, a checker confined to that input cannot always decide correctly. Obtain an observation that separates them, allow an unresolved answer or narrow the scope. [C.41 §4.3](https://fpf.tools/C.41:4.3) applies the same reasoning to the questions taken together.
 * To guarantee a sound pass, show that every path to a pass excludes the relevant failures. Include defaults, errors and any ways of skipping the observation. A single admissible path from a failure to a pass defeats that guarantee. For rejection, reverse the inquiry. If every case needs a decision, account for paths that return no usable answer as well. Distinguish the rule as specified from the means actually in use.
@@ -60,15 +60,15 @@ Distinguish what the checker could inspect, what it identified, what reached the
 
 **Should we group questions or combine answers?** Recover the effect of each answer on the decision. Can an unrelated success hide a decisive failure? For an equally weighted average, replacing one scored item by several gives the group as many votes as there are items, while every unchanged item keeps one. If that division serves presentation alone, aggregate the contributions within the original condition on its own terms and retain its original weight. Check missing answers, duplicate contributions and any condition with a veto.
 
-For a combined verdict, find which sets of mistaken answers would suffice to overturn it. Could one missing source, wrong instruction or shared judgement affect that whole set? Repeating a judgement from the same evidence can preserve the same error. If grouping may save effort, compare each answer with its grounds both alone and in the proposed group. Keep the relevant evidence fixed. Try a change that should alter one answer and leave another intact. Allow for variation within each arrangement before attributing a difference to grouping. Compare consequential errors and total effort.
+For a combined verdict, derive the verdicts the evidence warrants. Substitute a possible erroneous answer to one question and recompute the verdict. Try joint errors too, allowing only combinations that can arise together. For a complete assessment on a finite list, cover all those combinations by argument or by trying them. For each unwarranted verdict recover the errors that produced it. Could one missing source, wrong instruction or shared judgement account for those errors together? Two reviewers can repeat the same mistake when they rely on the same faulty evidence. If grouping may save effort, compare each answer with its grounds both alone and in the proposed group. Keep the relevant evidence fixed. Try a change that should alter one answer and leave another intact. Allow for variation within each arrangement before attributing a difference to grouping. Compare consequential errors and total effort.
 
 Where a numerical aggregate is needed, [FPF A.19.ULSAM](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a19ulsam---unified-lawful-scale-aggregation-mechanism) governs the admitted measures and lawful aggregation; a convenient average does not supply its justification.
 
-Use a direct comparison when it settles the question. For interpretation or relative merit, consider a selective rubric or a pairwise judgement. To decide absolute suitability, recover the grounds for each candidate against the requirement. Qualify the arrangement on evidence independent of the answer being assessed. Include the cost of obtaining those grounds as well as any cost per judgement.
+Use a direct comparison when it settles the question. For interpretation or relative merit, consider a selective rubric or a pairwise judgement. For an absolute judgement, check each candidate separately against what would enable the intended use, what the parties agreed to supply or the applicable rule, as the question calls for. Give the grounds for each conclusion. Qualify the arrangement on evidence independent of the answer being assessed. Include the cost of obtaining those grounds as well as any cost per judgement.
 
 Broader reliance may call for representative cases, independent judgement, executable observation or a field trial through [A.3.1.WT](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a31wt---design-and-interpret-a-method-work-trial). Recover what must be independent. Trace the judgements to the observations and those observations to their sources. If a conclusion depends on a second observation at the source, a fresh judgement on the first observation leaves that condition unmet. If it depends on independent judgement, establish how each evaluator reached their answer and what they could learn from one another beforehand (§5).
 
-**Could an improved score conceal a loss?** Find what the performer can change to earn a higher score. Trace which of those changes also preserves each result the recipient needs. Look for a permitted substitution that improves the score and removes one such result. Recover evidence of the work beyond the signal used for selection. For repeated tuning, compare earlier and later results on the same requirements. Use fresh work from the intended setting to test whether the gain carries over. After editing a rubric, try the old and new judgement on the same target work. Which newly accepted results fail its requirements? Which newly rejected ones still meet them?
+**Could an improved score conceal a loss?** Find what the performer can change to earn a higher score. Trace which of those changes also preserves each result the recipient needs. Look for a permitted substitution that improves the score and removes one such result. Recover evidence of the work beyond the signal used for selection. For repeated tuning, compare earlier and later results on the same basis (§4.1). Use fresh work from the intended setting to test whether the gain carries over. After editing a rubric, apply both versions to the same work. For each changed verdict, check independently whether the result would serve the intended use and whether it meets any applicable agreement or rule. Identify both newly admitted failures and newly excluded successes on each basis.
 
 A stronger second model can help investigate disagreement, but its score needs grounds and does not become ground truth by rank.
 

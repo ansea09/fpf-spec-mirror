@@ -6,12 +6,12 @@ section_id: "C.31.ASAP:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31.ASAP/C.31.ASAP__013_relations.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.31.ASAP — Which Architecture Is Preferable Under Scale? (Scale Amenability)"
   - "C.31.ASAP:12 — Relations"
-line_start: 87129
-line_end: 87166
+line_start: 87323
+line_end: 87360
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -59,7 +59,7 @@ keywords:
 | --- | --- |
 | Module-interface relation repair. | `A.6.M` |
 | Architecture and selected-structure questions. | `C.30`, `C.30.ASV`, `C.30.LCA`, and `C.30.ILC` |
-| Scale-amenability material needs captured-structure, lost-structure, preservation, or correspondence adequacy before candidate use. | `C.33` and `C.34` |
+| Before relying on a candidate, check which connections the account shows, which it may hide and whether the comparison carries over to the proposed arrangement. | `C.33` and `C.34` |
 | The generated or discovered result's kind and adequacy for candidate use. | `C.35` |
 | Scale-amenability pressure must continue through problem-to-structure architecturing. | `C.32.P2S` |
 | The pressure is represented as a distinct project criteria row. | `C.32.ACS` |

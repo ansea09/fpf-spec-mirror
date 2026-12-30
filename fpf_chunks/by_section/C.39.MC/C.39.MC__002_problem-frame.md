@@ -6,12 +6,12 @@ section_id: "C.39.MC:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MC/C.39.MC__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.MC — Continue Method Development from Changed Conditions"
   - "C.39.MC:1 — Problem Frame"
-line_start: 101917
-line_end: 101934
+line_start: 102273
+line_end: 102290
 dependencies:
   - "A.15.7"
   - "A.22.CGUS"
@@ -28,7 +28,7 @@ keywords:
 
 **Which Method-architecture result do we need now?** What could the recipient do next with what you have so far? What would they still need to know or be able to do (§4.1)? If several steps seem possible, imagine taking one before the others. What would that make possible or prevent you from checking later? Which fact could change the order or the result you need (§4.2)? For example: “We can review the candidate description, but cannot yet claim that its proposed Methods form one whole. Which result should we obtain, and what stays valid when the missing evidence arrives?”
 
-The first useful answer can be spoken: “Review these unchanged claims through A.3.1.QM; keep the whole claim unresolved under B.1.5.CM; publication remains blocked by its separate condition. Reopen the whole claim when its missing relation basis arrives.” During ongoing Work, the deciding System uses A.15.7 to choose the next action and identify any feedback needed. State who will act or when that choice can be made.
+A first answer might be “Review the unchanged claims about the individual Methods now, using A.3.1.QM. Leave the claim about the whole open under B.1.5.CM until you can check how its parts go together. Use the construction rule when you have it. Which parts does it require, leave open or exclude? Compare the proposed arrangement with the rule. For a claim about an existing whole, establish which of the proposed relations actually hold. Revisit the claim and say what remains uncertain. We still need a decision authorising publication.” During ongoing Work, the deciding System uses A.15.7 to choose the next action and identify any feedback needed. State who will act or when that choice can be made.
 
 The practical gain is continuity across Method-development questions. Each new fact returns to the result it can change; the practitioner need not restart qualification, comparison, description, and support work together or reconstruct their boundaries from a reading sequence. When today's rejection could conceal a useful candidate after a change, §4.4.1 helps decide how far to check it now.
 

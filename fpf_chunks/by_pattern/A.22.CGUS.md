@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.22.CGUS.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.22.CGUS — Which Continuations Are Available? — Constraint-Governed Unfolding Structure (CGUS)"
-line_start: 46097
-line_end: 46464
+line_start: 46148
+line_end: 46517
 dependencies:
   - "A.10"
   - "A.15"
@@ -54,7 +54,7 @@ Use this pattern to work out which continuations the conditions of a case allow,
 
 > Must I establish that this particular continuation is available, that some continuation exists, or which continuations make up the full set? If I must choose a way to proceed, what will let me identify and use it in time?
 
-Use the required result, the choices open to the actors and the governing constraints to find potential continuations. A named way needs its own conditions. An existence claim can also follow from a rule covering the possible cases. A claim to give all the available ways, or to exclude them all, needs grounds covering the allowed range. Mark a candidate `unknown` when a missing fact or rule prevents deciding it. One established blocking condition can already exclude it. Stop when the answer supplies the requested use.
+To find a continuation, take one contribution the result needs. Look for an available source or combine several contributions to supply it. Trace what would have to hold through the remaining work. If someone must choose, check what they can tell and do in time (§4.1). For a proposed way, show how the performers can obtain the inputs and use the means it needs. An existence claim can also follow from a rule covering the possible cases. A claim to give all the available ways, or to exclude them all, needs grounds covering the allowed range. Mark a candidate `unknown` when a missing fact or rule prevents deciding it. One established blocking condition can already exclude it. Stop when the answer supplies the requested use.
 
 Open the formal branch when a named use needs the identity and qualification of the unfolding organization as a CGUS. A `ConstraintGovernedUnfoldingStructure` (CGUS) is one A.22 `U.Structure` whose locally named loci, constituents, obtaining relations, and constraints define at least two potential continuations across the cases allowed by those constraints. A separate result says which alternatives are enabled, disabled, unknown, or error for one case and time window.
 
@@ -88,22 +88,17 @@ The opposite repair is also harmful: authors replace the simple decision questio
 
 #### A.22.CGUS:4.1 - Ordinary branch
 
-Decide what would let this recipient act or answer. For example, a venue confirms a room for tomorrow's rehearsal. The booking exists. If boarding commits the musicians to one building, the organizer needs to know which building before they board. If asked for a booked room by name, the organizer can answer on confirmation of East. West might also be booked. A complete list needs evidence covering all rooms. Confirmation of East as the only booking settles existence, identity and completeness. The organizer may still need directions.
+Decide what would let this recipient act or answer. Does the recipient need to know that a continuation exists, identify one, have a way to take it or recover the complete set?
 
 1. State the question, the relevant case and time, and the range of results and circumstances it covers. For a decision someone must make, establish who can decide and by when. A question about whether a continuation exists can already have an answer even if no chooser has been designated.
-2. For a specified move, take it as the candidate. When finding a way forward is your task, work back from the result each move must make possible. Which change of arrangement, source, timing or actor would provide a genuinely different way under the constraints? Build or reuse candidate continuations on that basis. Where the route leaves a choice, establish who can choose and which information will be available in time. A continuation can also be fixed by its conditions or a schedule.
+2. For a specified move, take it as the candidate. When finding a way forward is your task, work back from the result each move must make possible. Take a contribution the result requires. Compare that need with what available people, equipment or methods can supply in time. Where none suffices, try combining what they provide or changing a step that falls short. To find another way, vary the source, timing, actor or arrangement. Check which choices or effects differ under the constraints and follow the change into the rest of the work. If the final choice depends on information still to come, try a first move that keeps a usable continuation open in each case. Find when a switch would still leave time to finish, including whether the boundary counts. Check what remains possible if the information never arrives. Where the route leaves a choice, establish who can choose and which information will be available in time. A continuation can also be fixed by its conditions or a schedule.
 3. State what must hold for each continuation on which the answer relies. Retain the distinctions that change availability or the grounds the recipient must explain, including dependencies between constituent actions under §4.1.1.
-4. Apply the conditions to the facts for this case and window. For a guaranteed choice, group the cases by what the chooser can tell in time. Does each group admit one action with a way to continue throughout that group as more becomes known (C.39 §4.3.4)? To test a proposed rule, look for a reachable case where its prescribed continuation is blocked. For a promise to finish, also exclude reachable courses under the rule that never deliver or deliver too late. A common bound may settle a whole range. Check that the chooser can compute the response from what is available then (A.3.1.QM:4.1.1).
+4. Apply the conditions to the facts for this case and window. For a guaranteed choice, group the cases by what the chooser can tell in time. Within each group rule out actions that fail in even one case. Try one surviving action per group. At later choices regroup the cases using what the next chooser can tell then, even if no new information arrives. If the resulting choices fail, revisit the earlier ones. Check that the choices work together (§4.1.1, C.39 §4.3.4.9). To test a proposed rule, look for a reachable case where its prescribed continuation is blocked. For a promise to finish, also exclude reachable courses under the rule that never deliver or deliver too late. A common bound may settle a whole range. Check that the chooser can compute the response from what is available then (A.3.1.QM:4.1.1).
 5. Return the conclusion requested. For an identified candidate, give `available`, `blocked` or `unknown` with its grounds. One enabled candidate suffices to establish existence. A rule may also establish existence without identifying the same available action in every case. For a complete set, justify that the candidates or the generating rule cover every admissible continuation and determine which satisfy the conditions. Report a partial set or the outstanding distinction where the grounds fall short. An evaluation error retains its own status.
 
-For example, suppose the rules of a design review permit exactly two review outcomes, acceptance and repair. The team wants the current status of both. Enable acceptance exactly when both checks pass. Enable repair exactly when at least one fails and the repair proposal concerns this design.
+See §5 for a comparison where a known obstacle rules out one alternative and a missing relation leaves another open.
 
-| Alternative | Present facts | Result shown on the card |
-| --- | --- | --- |
-| Accept the design | Thermal check failed; service check passed. | `blocked — thermal check failed` |
-| Repair the design | A check failed and a repair proposal exists, but the proposal-to-design relation has not been established. | `unknown — proposal target not established` |
-
-Keep both alternatives visible. If the card travels separately, include both rules or provide access to them. For reconsideration or later comparison, keep the rules, facts and result together or retrievable. Use §4.2 for claims about CGUS identity or membership.
+In a comparison, keep each alternative in scope and its result recoverable. If you send a comparison card separately, include the applicable rules or provide access to them. For reconsideration or later comparison, keep the rules, facts and result together or retrievable. Use §4.2 for claims about CGUS identity or membership.
 
 ##### A.22.CGUS:4.1.1 - Conditions through constituent and encompassing work
 
@@ -113,7 +108,7 @@ Check conditions at entry, during combined performance and at the point of use. 
 
 Failure of a necessary condition blocks that continuation. A missing fact leaves it unknown if the answer turns on that fact. Identify whose capability under which conditions is needed (A.2.2). Obtaining help or changing the arrangement may itself be a continuation. Can the performer secure that support in time?
 
-In the formal branch, express these dependencies with the existing constituents, selected relations, applied constraints and continuation judgements. A temporal edge alone cannot express that one action constitutes part of another ongoing work. Nor does a nested flow position establish Method or Work parthood. A diagram may show the relations together when their meanings remain recoverable.
+In the formal branch, express these dependencies with the existing constituents, selected relations, applied constraints and continuation judgements. A temporal edge alone cannot express that one action constitutes part of another ongoing work. Nor does a nested flow position establish Method or Work parthood. A diagram may show the relations together when their meanings remain recoverable. See §5.1 for a constituent performance during another action.
 
 A constituent's postcondition supports the encompassing conclusion only through the relevant composition and result-use conditions. An expected postcondition is not an observed result. If the displayed account omits conditions needed to perform the whole, state the narrower question it answers. A constituent hierarchy without potential alternatives does not require CGUS qualification.
 
@@ -208,11 +203,11 @@ CurrentContinuationSetResult:
 
 A claim reference identifies the claim being applied; it does not show that the test applies or that its condition is satisfied. An obtaining relation is not a condition claim. Keep these two basis branches distinct and derive the case result only from completed judgements. Apply the candidate’s condition logic: for example, one false required conjunct can establish `disabled` despite another unknown conjunct. Retain that unknown basis value; it is not thereby satisfied. An evaluation failure yields `error` under the applicable test, not an invented fact about the candidate.
 
-An empty list of known enabled candidates need not settle existence. In §4.1 the booking can be certain while the organizer still cannot name a room. Keep the covering rule or evidence with the existence finding. To report that no continuation is available, rule out the entire range.
+An empty list of known enabled candidates need not settle existence. A rule can ensure at least one continuation in every case without identifying any single continuation available in them all (§4.1). Keep the covering rule or evidence with the existence finding. To report that no continuation is available, rule out the entire range.
 
 #### A.22.CGUS:4.3 - Four separate decisions
 
-| Decision | Passing basis | Lower result |
+| Question | What would establish the result? | What to do if the grounds fall short |
 | --- | --- | --- |
 | A.22 identity and CGUS membership | The four A.22 discriminators identify one structure; its local loci, relations, and constraints define at least two potential continuations across allowed cases. | Name the missing discriminator, binding, relation, constraint, or candidate. Keep the artifact as an explanation. |
 | Continuation result for this case | Each candidate retains its condition-evaluation and obtaining-relation basis rows as applicable. A condition-evaluation row keeps the test, applicability, inputs, required polarity, and observed outcome; an obtaining-relation row keeps the definition, occurrence, and ordered participants. Keep the relevant facts or evidence, time window, and an `enabled`, `disabled`, `unknown`, or `error` result. | Mark the affected candidate unknown when the gap prevents deciding its condition; retain an independently established disabled result. Do not revoke an independently established structure. |
@@ -227,7 +222,7 @@ An ordinary explanation keeps the subject designated by its claims. When its epi
 
 After qualification, a whole-structure description may describe loci, bindings, relations, constraints, potential branches, case results, and relevant omissions. A separate demonstrative slice may show one traversal for a declared teaching or comparison use. That slice is a C.2.1 episteme: its claim content, the qualified CGUS as `EntityOfConcern`, and its effective reference scheme jointly recover its identity. `DemonstrativeUnfoldingSlice@Context` is readable lineage for this possibility, not a `U.Kind` or a slice by itself. The slice neither creates nor reidentifies the structure. Use C.33 only when hidden or lost structure in its carrier matters to a declared architecture use within C.33's scope.
 
-Where a slice shows one selected pattern use, it may recall the difficulty through the pattern's `Problem frame` or `Problem`, or recall the way of addressing it through the `Solution`. To show that same use in either form, preserve the selected pattern, working subject and question or proposed use, current conditions, expected result, stop or continuation, and relevant locus bindings. Changing between those formulations changes only the description when the selected pattern use and the qualified structure remain the same. A.22 structure identity still depends on its constituents, selected obtaining relations, applied constraints and named selection-use frame; CGUS membership additionally depends on its locus bindings and at least two potential continuations. Question or action labels establish neither.
+Where a slice shows one selected pattern use, it may recall the difficulty through the pattern's `Problem frame` or `Problem`, or recall the way of addressing it through the `Solution`. To show that same use in either form, preserve the selected pattern, working subject and question or proposed use, current conditions, expected result, stop or continuation, and relevant locus bindings. Changing between those formulations changes only the description when the selected pattern use and the qualified structure remain the same. A.22 structure identity still depends on its constituents, selected obtaining relations, applied constraints and named selection-use frame; CGUS membership additionally depends on its locus bindings and at least two potential continuations. Question or action labels establish neither. When teaching how to find a continuation, show how to work back from what is needed and forward from what is available (§4.1). A reminder can point back to a method already taught. To test an independent proposal, give the task and the available facts first. Obtain the learner’s attempt before naming a promising contribution or showing the derivation.
 
 Displayed words such as *move*, *next*, and *path* remain ordinary language unless a stronger claim requires another kind. A proposed action, a plan item, a `U.WorkPlan`, dated `U.Work`, and an actual `U.Transformation` are different values. Use `E.10.MOVE`, A.15, and A.3 only when that distinction changes the claim; a display performs and authorizes nothing.
 
@@ -241,15 +236,22 @@ If a durable name or a relation between local senses is the question, use F.17, 
 
 **What changed?** Recheck identity if a constituent, selected relation occurrence, applied constraint or use frame changed. Recheck membership if a locus binding or potential continuation changed. For a new fact, test result, evidence item or time window, replay the affected judgements and current set from their basis rows (CC-CGUS-4). For a changed omission, reconsider the use of the description. Check a changed neighboring claim under its own pattern.
 
-**What will lifting a restriction make possible?** Start with the first choice the restriction could have changed. Which proposals could that choice now produce or let through? A complete list of submissions can omit proposals withheld during generation. For successive decisions to pass a proposal unchanged or stop it, [C.40 §4.2.1](https://fpf.tools/C.40:4.2.1) shows which answers can be inferred and which to obtain before losing access. For a change in restrictions on the proposed action see [A.21 §4.6](https://fpf.tools/A.21:4.6).
+**What will lifting a restriction make possible?** Follow the restriction back through tests, instructions and the means of producing proposals. Locate the earliest choice it could affect, including whether anyone would start. Recover what the proposer had to work with then. Vary what the restriction used to exclude. Check what could now be proposed or admitted and follow it through the remaining constraints. For a prediction under current conditions, update the inputs as well. A newly feasible proposal may never have been submitted. A complete list of submissions can omit proposals withheld during generation. For successive decisions to pass a proposal unchanged or stop it, [C.40 §4.2.1](https://fpf.tools/C.40:4.2.1) shows which answers can be inferred and which to obtain before losing access. For a change in restrictions on the proposed action see [A.21 §4.6](https://fpf.tools/A.21:4.6).
 
 If the only change is to relax a necessary condition, each previously available continuation still meets it and all its other conditions. If the step itself will go, set aside its outputs too. Did it supply a finding, a reservation or the occasion for someone to act? Follow each lost contribution to the first decision or performance that used it. Could another source supply what is needed in time? If only the refusal needs to change, try retaining the operation that supplied the contribution.
 
-Can the successor produce the missing input, arrange the trials and use the findings in time? A prediction may settle which proposal to pursue. If the agreement calls for every trial, establish each performance even when the first failure settles the verdict.
+Work back from when the successor must act. For each contribution still needed, allow time to obtain or produce it and put it to use. If trials are needed, include arranging and running them and interpreting their findings. Compare what each step requires with what the successor can do, unaided or with support they can still obtain. Check access, permission and shared resources when needed. A prediction may settle which proposal to pursue. If the agreement calls for every trial, establish each performance even when the first failure settles the verdict.
 
 ### A.22.CGUS:5 - Complete Worked Case
 
-Return to the design review in §4.1. Suppose the team has now established that the proposal concerns this design. Will a new edition of the rules change the qualified structure?
+For example, suppose the rules of a design review permit exactly two review outcomes, acceptance and repair. The team wants the current status of both. Enable acceptance exactly when both checks pass. Enable repair exactly when at least one fails and the repair proposal concerns this design.
+
+| Alternative | Present facts | Result shown on the card |
+| --- | --- | --- |
+| Accept the design | Thermal check failed; service check passed. | `blocked — thermal check failed` |
+| Repair the design | A check failed and a repair proposal exists, but the proposal-to-design relation has not been established. | `unknown — proposal target not established` |
+
+Suppose the team has now established that the proposal concerns this design. Will a new edition of the rules change the qualified structure?
 
 ```text
 selectedCGUSRef: DesignReviewAlternatives@DR-27
@@ -359,7 +361,7 @@ When the coordination can be sustained, return to what the dancer is asked to pe
 | **CC-CGUS-4 Current continuation result.** | Each judgement retains its basis rows with the values required by each applicable condition-evaluation or obtaining-relation branch in `4.2`, the relevant case inputs and facts or evidence, dependent occurrences, window, continuation result, and reason. A result for a named candidate or for existence can suffice on its own. Reporting the complete enabled set, including an empty set, requires covering the candidate domain as well as establishing availability. | Apply the candidate’s condition logic; mark it unknown only when the missing value prevents deciding the result, and retain evaluation errors separately. |
 | **CC-CGUS-5 Separate decisions.** | Identity and membership, case result, description adequacy, and each neighboring claim are judged separately. | Reopen only the affected decision. |
 | **CC-CGUS-6 Work-order boundary.** | The selected structure and display expose branches and conditions. | Put any prescribed or performed Work order under the Method, work-plan, or Work pattern that establishes it. |
-| **CC-CGUS-7 Graph-shaped coverage.** | Branches, joins, cycles, partial order, and live alternatives are preserved or explicitly omitted for the declared use. | Keep a chain provisional or state what its demonstrative slice omits. |
+| **CC-CGUS-7 Graph-shaped coverage.** | Branches, joins, cycles, partial order, and live alternatives are preserved or explicitly omitted for the declared use. | Follow the conditions at each choice, at steps requiring several contributions and at possible returns. Show which alternatives remain open together and which steps, if any, must precede others. Keep the displayed chain provisional or state what the demonstration omits. |
 
 ### A.22.CGUS:8 - Common Anti-Patterns And Repairs
 

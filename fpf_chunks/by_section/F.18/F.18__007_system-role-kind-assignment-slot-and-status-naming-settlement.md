@@ -6,12 +6,12 @@ section_id: "F.18:5"
 section_title: "System-Role-Kind, Assignment, Slot, and Status Naming Settlement"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.18/F.18__007_system-role-kind-assignment-slot-and-status-naming-settlement.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.18 — Local-First Unification Naming Protocol"
   - "F.18:5 — System-Role-Kind, Assignment, Slot, and Status Naming Settlement"
-line_start: 152817
-line_end: 152946
+line_start: 153240
+line_end: 153369
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -112,7 +112,7 @@ F.18 settles a durable name only after one of those exact objects has been recov
 
 System-role-kind-relation expressions remain ordinary expressions or direct relations unless their exact local kinds and relation predicates are already admitted. A mathematical description can represent a selected `SystemRoleKindRelationStructure`; distinguish that description from the object it represents.
 
-First recover what the name is for:
+First recover what the name is for. Read the expression in a rule or claim that uses it. For substitution, find which kind the receiving rule requires and which kind it could admit instead. Check which way the source reads the sign. Test the candidate and required kinds in that order under the rule. For a particular admission, also check the actual assignments and any required states (A.2.7 §4.2). For a diagram or algebra, match the relevant elements to their counterparts in the work and try a change the rule must detect (C.29 §4.1). For a representation of a choice, vary what the performer can tell in time while leaving the displayed alternatives unchanged (C.29 §4.1.2 and §7.2a below).
 
 | Expression or source phrase | What can be named | Naming rule |
 | --- | --- | --- |

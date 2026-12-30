@@ -6,12 +6,12 @@ section_id: "F.9.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9.1/F.9.1__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.9.1 — Bridge Stance Note — Clarify a Bounded Use"
   - "F.9.1:5 — Archetypal Grounding"
-line_start: 148477
-line_end: 148508
+line_start: 148905
+line_end: 148936
 dependencies:
   - "A.10"
   - "A.6.3.CSC"
@@ -46,11 +46,11 @@ In the training exercise consider signals received by one operator. In the signa
 
 For this training use, a current A.10 reliance judgment says the available evidence supports relying on that narrow claim.
 
-A trainer who has seen learners treat every alarm as a command could add, “The first alarm calls for intervention. For the second, log it.” The stance `operationalizes` concerns this trigger only.
+A trainer who has seen learners treat every alarm as a command could add, “The first alarm calls for intervention. For the second, the exercise instructions call only for a log entry.” The stance `operationalizes` concerns this trigger only.
 
 #### F.9.1:5.3 - Projection into a report
 
-The Bridge relates the two local senses. The bounded-use claim says that this relation suits a weekly report showing one aspect of the operations concept. The claim names the report use, direction, correspondence rule, and tolerated omission. A `projection` stance note may foreground that the report keeps only queue age and drops causal and capacity distinctions.
+The Bridge relates the two local senses. The bounded-use claim says that this relation suits a weekly report showing one aspect of the operations concept. The claim names the report use, direction, correspondence rule, and tolerated omission. Trace the reported age back to the event that starts the clock. A single stalled request and a surge of new requests could leave the oldest request waiting equally long. If that is the only figure carried over, a `projection` note can tell readers that the report gives the age of the oldest request while the cause and available capacity remain open.
 
 If readers must return to the source account before making a staffing or release decision, follow A.6.3.CSC: identify what should prompt a return, where to recover the missing distinctions in time and which uses must wait. The report may still tell readers when to look. The stance note alone cannot set that boundary.
 
@@ -64,5 +64,5 @@ An affirmative bounded-use claim says that the Bridge is suitable for placing tw
 
 #### F.9.1:5.6 - Anti-case: the gloss comes first
 
-“The dashboard metric is basically a projection of operational resilience.” First ask what the reader needs from the sentence. To choose staffing for the next shift, establish which demand the staff must cover and what capacity will be available. A gloss about the metric could leave both open. To explain what the displayed value preserves from a source account, establish the correspondence and what it permits the reader to infer. Apply A.6.3.CSC if a controlled reduction is needed. Add the stance only where a remaining ambiguity affects the reader.
+“The dashboard metric is basically a projection of operational resilience.” First ask what the reader needs from the sentence. To choose staffing for the next shift, establish which demand the staff must cover and what capacity will be available. A gloss about the metric could leave both open. To explain what the displayed value tells you about the operation, follow the calculation back to its inputs and their meanings. For a report of events, check how the records relate to what happened (§5.3). Establish the correspondence needed to interpret the display. Compare what the reader can infer from it with what the source account supports. Apply A.6.3.CSC if a controlled reduction is needed. Add the stance only where a remaining ambiguity affects the reader.
 

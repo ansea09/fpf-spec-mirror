@@ -6,12 +6,12 @@ section_id: "G.6:4"
 section_title: "Solution — cite independently governed objects and relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.6/G.6__005_solution-cite-independently-governed-objects-and-relations.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.6 — Evidence Graph and Provenance Ledger: Citable Evidence-Provenance Paths"
   - "G.6:4 — Solution — cite independently governed objects and relations"
-line_start: 157440
-line_end: 157603
+line_start: 157920
+line_end: 158087
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -77,7 +77,7 @@ Create an `EvidenceGraph` only after the relied-on claim or bounded use and its 
 | Durable episteme that states a local result | `C.2.1`; it remains distinct from the domain result |
 | Outcome, later action, acceptance, gate passage, permission, or decision | its exact work and domain governor, including `C.11` or `A.21` when applicable |
 | Source publication, carrier, copy, extraction, or publication occurrence | `E.17` for a source-backed face and source return; `E.24.PUB` for an obtaining publication occurrence; the direct rule for each copy, extraction or source relation |
-| Representation correspondence | `C.29` |
+| Representation correspondence | `C.29` for a mathematical representation. To check what a reformulation lets a reader recover, compare the two accounts under `A.6.3.RT.OE.LR` §4.4.1. |
 | Correspondence, loss or transfer | `F.9` for source-local meanings, `C.3.3` for kinds, `G.7` for calibration. Check the inference under the rule for the receiving use. |
 | Transformation-flow structure distinct from performed work | `E.18` and `E.18.2` |
 | First evidence/status use, provenance and bounded reliance, currentness, or assurance | `A.2.4`, `A.10`, `B.3.4` or `B.3` respectively. Use `G.11` for refresh. |
@@ -90,7 +90,7 @@ Do not add a local `U.EvidenceRole` or turn proof, measurement, benchmark, sourc
 
 #### G.6:4.2 - EvidenceGraph as a representation
 
-An `EvidenceGraph` is a typed directed graph used for provenance citation and replay. It may project a dependency-closed slice of independently governed objects and relations.
+An `EvidenceGraph` is a typed directed graph used for provenance citation and replay. It can show just the part needed for a claim, including everything on which that part relies (§4.3). Check how each relation is represented. If a judgement uses a measurement of a particular batch under a particular revision of a procedure, keep those participants together in the same assertion. Separate lists of batches and revisions can suggest combinations nobody used.
 
 Minimal graph fields:
 
@@ -146,7 +146,11 @@ G.6 defines no fallback core edge vocabulary. Legacy or display labels such as `
 
 Bind the citation to the exact graph edition, represented relations and qualifications used. A `PathId` identifies one claim-local path inside an `EvidenceGraph`. A `PathSliceId` identifies the same path under a declared time window, reference plane, bounded context, edition, bridge, policy, or selected object/relation subset.
 
-To choose the contents of a slice, work back from the inference its recipient must replay. At each step, [compare the claim supplied with the premise needed](https://fpf.tools/A.10.1:4.2). Do the subject, conditions and applicable edition match? Where they differ, identify the correspondence or transformation that would preserve this premise and include its grounds. Where several sources contribute, which premises are needed together? Which could substitute for one another? Trace shared inputs back to the same observation or assumption. Check the conditions for using the contributions together at each point where their paths meet. For a claimed guarantee, could everything cited still hold while the conclusion fails? For a statistical claim, recover the assumptions and uncertainty needed for the stated inference. Supply the missing support or narrow the conclusion.
+To choose the contents of a slice, work back from the inference its recipient must replay. At each step, [compare the claim supplied with the premise needed](https://fpf.tools/A.10.1:4.2). Compare the subjects, conditions and editions. Where they differ, follow the copy, translation or change in the work. Check on both sides the particular fact the inference needs. Give the correspondence or transformation and the grounds for using the earlier result here. For several sources, recover the rule that combined them. Set one contribution aside and try establishing the conclusion from the others. Check combinations of omissions too. You may be able to dispense with either source but still need at least one. Trace shared inputs back to the same observation or assumption. Check the conditions for using the contributions together at each point where their paths meet. For a claimed guarantee, could everything cited still hold while the conclusion fails? For a statistical claim, recover the assumptions and uncertainty needed for the stated inference. Supply the missing support or narrow the conclusion.
+
+**What follows from a path?** Suppose two records point to the same conclusion. If both are required, withdrawing either defeats this argument. If either suffices, withdrawing one leaves another way to the conclusion. An unlabelled drawing can look identical in the two cases. Recover the connections from the calculation, instructions or reasoning that governed the work. For a historical question also establish which evidence the performer actually used.
+
+**How to check many such dependencies.** Consider a finite calculation with no circular steps, where extra support cannot defeat an inference. You can represent alternative and joint derivations as a Boolean circuit, as in [ProvSQL’s Boolean interpretation of query provenance](https://provsql.org/docs/user/semirings.html). Mark each premise available or unavailable for the argument under examination. Use AND where all inputs are needed and OR where any one suffices. For other such rules with finitely many premises, list all sufficient combinations or just the minimal ones. For a short list of premises, try subsets in order of increasing size, starting with the empty set. Apply the inference rule to each. Once a subset suffices, skip all its supersets if you need only the minimal combinations. Each sufficient combination includes a minimal one, and adding premises to a sufficient combination keeps it sufficient. Require all members of a minimal set together (AND) and accept any such set (OR). Work forward from the premises. Each step then tells you whether the cited derivation is available, within the alternatives represented. Reuse the same mark at every occurrence of a shared premise. If support is uncertain, compare the combinations consistent with the evidence. Failure to derive the claim this way does not by itself refute it. If new material can overturn a conclusion, apply the rule for that evidence as well (§4.5).
 
 Use this compact record:
 

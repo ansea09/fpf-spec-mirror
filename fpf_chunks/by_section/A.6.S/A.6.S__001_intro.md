@@ -6,12 +6,12 @@ section_id: "A.6.S:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.S/A.6.S__001_intro.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.S — TargetSignature and optional ConstructorSignature - demand-driven signature engineering"
   - "A.6.S:intro — Intro"
-line_start: 29332
-line_end: 29350
+line_start: 29469
+line_end: 29487
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -51,7 +51,7 @@ keywords:
 
 **Do not use this pattern** merely because an edit, direct assertion, view or carrier write occurred. Apply its direct rule. A single revision alone gives no reason to add a ConstructorSignature.
 
-**First useful move.** Say what to construct or change in ordinary language ([§5](https://fpf.tools/A.6.S:5)). Identify the signature at issue and any change in what it declares. Distinguish the operation application, System, Work, result or edition relation when they matter to that account. Then ask who needs a reusable declaration of the constructor operations.
+**First useful move.** Say what to construct or change in ordinary language (§§4.0–4.1, illustrated in [§5](https://fpf.tools/A.6.S:5)). Identify the signature at issue and any change in what it declares. Distinguish the operation application, System, Work, result or edition relation when they matter to that account. Then ask who needs a reusable declaration of the constructor operations.
 
 **What goes wrong if missed.** At one extreme, the signature, the operation description, and the Work that changes or publishes it collapse into one “contract/editing” story. At the other, every small edit acquires a second signature, a pair object, two operation lexicons, and a full attribution package.
 

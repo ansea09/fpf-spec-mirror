@@ -6,12 +6,12 @@ section_id: "A.10.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.10.1/A.10.1__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.10.1 — Revalidate Affected Uses When a Relied-on Source Changes"
   - "A.10.1:4 — Solution"
-line_start: 31822
-line_end: 31974
+line_start: 31957
+line_end: 32109
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -66,7 +66,7 @@ If the same source episteme is merely republished on a new carrier, update the g
 
 #### A.10.1:4.3 - Bound the Search Frame and Make Coverage Reproducible
 
-These fields apply when affected-use discovery is selected. Set the frame before treating found candidates as the universe. Keep it in the existing result or working source at the detail needed to interpret the search. A harmless reference repair opens none of these fields. A claim of no impact across a frame does require adequate coverage and support for that frame.
+These fields apply when affected-use discovery is selected. Derive the scope from the question or obligation. Establish from those terms which subjects and uses count, independently of what turns up in the search. Compare that scope with what the records cover. Retain possible members whose status remains open. Trace what each recipient needs back to the calculations, instructions and choices that could use the source. Check which of these you can inspect. Set the frame before treating found candidates as the universe. Keep it in the existing result or working source at the detail needed to interpret the search. A harmless reference repair opens none of these fields. A claim of no impact across a frame does require adequate coverage and support for that frame.
 
 | Search-frame field | Minimum useful content |
 | --- | --- |
@@ -103,7 +103,7 @@ A citation, a present or missing trace, storage, indexing, carrier co-location, 
 
 Follow the direct uses to the result the recipient relies on. Establish which premises changed in the applicable edition and how the receiving rule uses them together. Replace the affected premises in that rule and derive what it now supports. Trace apparently separate grounds back to any premise they share. Two grounds can each suffice for the same decision. If the edition withdraws both, keeping either old ground in a one-at-a-time comparison would conceal the change. If one valid ground remains, the decision may stand while its justification needs revision. Follow the consequences through later uses as far as they can change a required result, its conditions, its grounds or the action it permits.
 
-**What if only a summary of the changes reaches us?** Recover the possible changes consistent with the summary and the other evidence available at the decision. First check that at least one fits. For a question with one required answer, establish that answer by cases if all agree. If two require different answers, find what would distinguish them. If any one of several actions will do, look for one permitted action you can carry out with the means available and that achieves the required result in every remaining case. Different pairs can have different actions in common and leave none for the whole group. When the choice still depends on missing evidence, determine which cases must be distinguished and who can still supply that evidence. For withdrawals, [test whether counts by source or by contribution suffice](https://fpf.tools/B.1.3:4.5). If the decision must cite a particular surviving argument, [check that argument throughout the possibilities](https://fpf.tools/B.3:4.8). A justified action can still leave the history of reliance unresolved (§5.1).
+**What if only a summary of the changes reaches us?** Recover the possible changes consistent with the summary and the other evidence available at the decision. First check that at least one fits. For a question with one required answer, establish that answer by cases if all agree. If two require different answers, find what would distinguish them. If any one of several actions will do, look for one permitted action you can carry out with the means available and that achieves the required result in every remaining case. Different pairs can have different actions in common and leave none for the whole group. If no action works because a case lacks any solution, better evidence alone cannot make it feasible. Otherwise, where a distinction is needed, find who could observe and communicate it. Consider what each available inquiry could reveal before asking. Group the cases by what the person choosing will learn in time, including the possibility of silence. Look again for a common action in each group, allowing for time and resources spent on the inquiry. For a sequence of choices follow A.7.2 §4.1 step 4. This shows which distinctions are needed and who could supply them in time. For withdrawals, [test whether counts by source or by contribution suffice](https://fpf.tools/B.1.3:4.5). If the decision must cite a particular surviving argument, [check that argument throughout the possibilities](https://fpf.tools/B.3:4.8). A justified action can still leave the history of reliance unresolved (§5.1).
 
 **Did the source decide what we would see?** Find the first selection that used it. Work from the candidates before that choice. Which would pass under one rule and fail under the other? Derive the difference from the rules or apply both to the earlier inputs. If only the accepted list remains, what else could the old rule have excluded? Two possible original collections giving that same list but different revised answers show [what the list cannot settle](https://fpf.tools/A.9:4.1). Seek evidence from before selection that distinguishes them. If its absence leaves both answers possible, keep the question open. If the rule can change who comes forward, compare the possible populations under each rule.
 

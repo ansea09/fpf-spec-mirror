@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.OCN.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.40.OCN — Construct a Bounded Opportunity"
-line_start: 104974
-line_end: 105261
+line_start: 105334
+line_end: 105621
 dependencies:
   - "A.15.9"
   - "C.11"
@@ -35,7 +35,7 @@ keywords:
 
 Use this method when you are deciding **what might be worth making possible**. A new capability has appeared, a restriction has changed or familiar options leave someone’s work unfinished. You may be exploring your own future work. A separate adviser is optional.
 
-**Where to start.** Where does work stall? What must someone obtain before the next step? If a restriction has changed, revisit work it used to prevent. For a new capability, name an effect it could produce. Look for signs of that effect or its absence in instructions or accounts of failed attempts (C.40.NU §4.2). Who might do what differently with the contribution you propose? Could its supplier provide it in the conditions where the difference matters? Look for the first place where the answers pull apart. Changing what is offered can reveal another use. Changing the use can reveal a simpler offer.
+**Where to start.** Work back from the result a job requires. Try starting each step with what would be available then, even before a first attempt. Look also for a step that waits, repeats work or uses costly help. Compare what that step needs with what its performer can obtain in time. If a restriction has changed, revisit work it used to prevent. For a new capability, name an effect it could produce. Look for signs of that effect or its absence in instructions or accounts of failed attempts (C.40.NU §4.2). Who might do what differently with the contribution you propose? Could its supplier provide it in the conditions where the difference matters? Look for the first place where the answers pull apart. Changing what is offered can reveal another use. Changing the use can reveal a simpler offer.
 
 Return a possible contribution, the conditions under which it would matter and what it would take to obtain it. A conditional possibility with one decisive question can already be useful. Establish separately any commitment, actual provision and benefit. For advice to a client, a strategic decision or procurement, use the relevant professional method and authority.
 
@@ -59,7 +59,7 @@ Someone can show a need and someone else a working method, yet the method may wo
 
 *Whose work could change? → What difference would matter there? → What could supply it? → Would it work there, in time? → What could we change on either side? → Which uncertainty is still worth settling?*
 
-Work from either end. From a receiving difficulty, derive what someone would have to supply. From available means, derive which effects a practitioner could obtain. **Bring the answers together under the same conditions.** For each proposed contribution, keep the circumstances in which the change matters and those in which the holder can make it with the support available. Carry the circumstances shared by both into the next step. If the two cannot coincide, locate the requirement or dependency that separates them. Change it or drop that proposal. A known overlap establishes a possible use within those conditions. If overlap is unknown, ask what would establish it (§§4.3–4.5).
+Work from either end. From a receiving difficulty, derive what someone would have to supply. From available means, derive which effects a practitioner could obtain. **Bring the answers together under the same conditions.** For each proposed contribution, keep the circumstances in which the change matters and those in which the holder can make it with the support available. Carry the circumstances shared by both into the next step. If the two cannot coincide, trace what prevents the contribution from reaching the user where and when it would help. Try changing the means or the use. Where a proposal would change agreed terms, check whose consent it needs. Use the terms in force until the change takes effect. Set the proposal aside if the obstacle remains. A known overlap establishes a possible use within those conditions. If overlap is unknown, ask what would establish it (§§4.3–4.5).
 
 The investigator, the holder whose work could change, the receiver of the contribution and those supplying evidence can be different people or systems. One person can also explore a change for their own use. Locate these roles closely enough to identify the work, horizon and protected conditions. Who will actually perform the work can remain open.
 
@@ -106,7 +106,7 @@ Begin in the direction the receiving question leaves open. Work from an affected
 | Neighboring characteristic | Could a different latency, reliability, reversibility, accessibility, interpretability or burden create a useful contribution even without a new technology? |
 | Combination or changed support | Could a known contribution become useful through different access, review, interfaces, resources or a bounded sequence of supported steps? |
 
-**Where might the first list have missed a direction?** Ask what matters to each affected party and why. Which ends would still matter if the proposed means became unavailable? Take each end in turn, including one the current offers serve poorly. If you were free to pursue that end, what could someone do differently? Work back to a contribution that would let them do it. When people are likely to follow the first suggestion, let each generate possibilities before discussing the joint list. Ask what each separate proposal neglects. Could an operation devised for one end remove an obstacle to another? Return the proposals to all the requirements together. This uses [Keeney’s value-focused brainstorming](https://pubsonline.informs.org/doi/10.1287/deca.1120.0251) and the comparison in [§11](https://fpf.tools/C.40.OCN:11). It can reveal a different use for a familiar ability ([§5.2](https://fpf.tools/C.40.OCN:5.2)).
+**Where might the first list have missed a direction?** Ask what matters to each affected party and why. Which ends would still matter if the proposed means became unavailable? Take each end in turn, including one the current offers serve poorly. If you were free to pursue that end, what could someone do differently? Work back to a contribution that would let them do it. When people are likely to follow the first suggestion, let each generate possibilities before discussing the joint list. Ask what each separate proposal neglects. Could an operation devised for one end remove an obstacle to another? Compare each proposal against all those ends together. Trace what it would enable or hinder for each affected party, and check the commitments already made. This uses [Keeney’s value-focused brainstorming](https://pubsonline.informs.org/doi/10.1287/deca.1120.0251) and the comparison in [§11](https://fpf.tools/C.40.OCN:11). It can reveal a different use for a familiar ability ([§5.2](https://fpf.tools/C.40.OCN:5.2)).
 
 Keep the change that produced the lead, its source and date, the search boundary and the reason for stopping. What would be different for the recipient? Finding something unfamiliar can prompt that question.
 
@@ -117,7 +117,7 @@ Stop widening when the inquiry has enough materially distinct leads to expose th
 
 #### C.40.OCN:4.3 - Turn a lead into a problem and a proposed promise
 
-**What can we offer?** Start at the moment a receiver would use it. Which decision or action is now blocked? What would become possible if the contribution arrived? What would still be missing? Work back to the content, timing and quality the receiver would need, then to what a supplier can undertake to provide and how the receiver could check it. Where the receiver could obtain the same result already, compare the cost, reach or dependence that would change. If nothing of value changes, set that lead aside.
+**What can we offer?** Take one question the receiver wants answered or one operation they need to perform. Locate when they would need that answer or be in a position to act. Compare how far they could get with the proposed contribution and without it. Trace any shortfall to the first condition still unmet. Work back to the content, timing and quality the receiver would need, then to what a supplier can undertake to provide and how the receiver could check it. Where the receiver could obtain the same result already, compare the cost, reach or dependence that would change. If nothing of value changes, set that lead aside.
 
 The **niche** is this possible fit. The **problem** explains why the foregone result matters. The **proposed promise** covers what someone could supply. Identify who could establish each link, including whether the work would actually change. In research, settling a worthwhile question can itself be the contribution.
 
@@ -175,7 +175,7 @@ When choosing which opportunity or question to consider next, declare the receiv
 
 **Which question is worth answering?** Take the next choice that could close a route. Hold the known facts fixed and find plausible answers that would change what can still be offered or what the receiver could use. Who could tell those answers apart before the choice? Compare the gain with delay, effort, risk and displaced work (C.11.DUA, A.15.9). Include what investigating could itself change or foreclose. Return the unresolved condition when we lack authority or the answer would come too late or cost too much. A proposed inquiry places no order.
 
-**Have we explored enough for this choice?** Ask the people affected what still troubles them about the proposed directions. What would change if an omitted consideration mattered, a forecast were wrong or two demands coincided? Try the change with them. If it alters the next worthwhile action or reveals another use, revise the account and test that difference. If it leaves the next step intact, reserve the issue for the choice it could affect. People may reach clarity while a necessary fact remains unknown. They may also be ready to investigate and still disagree about what to choose. State what can be done now and what the person responsible must still settle (§5.2).
+**Have we explored enough for this choice?** Ask the people affected what still troubles them about the proposed directions. If they are unavailable, look for unmet conditions in the work itself and keep any unconfirmed preferences open. What would change if an omitted consideration mattered, a forecast were wrong or two demands coincided? Where you can, work through the change with them. Otherwise compare its consequences under each plausible assumption that affects the choice. If it alters the next worthwhile action or reveals another use, revise the account and test that difference. If it leaves the next step intact, reserve the issue for the choice it could affect. People may reach clarity while a necessary fact remains unknown. They may also be ready to investigate and still disagree about what to choose. State what can be done now and what the person responsible must still settle (§5.2).
 
 #### C.40.OCN:4.7 - Return the opportunity and reopen the affected premise
 

@@ -6,12 +6,12 @@ section_id: "C.40.JD:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JD/C.40.JD__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.40.JD — Develop a Way, Its Holder and Its Provision Together"
   - "C.40.JD:5 — Archetypal Grounding"
-line_start: 107693
-line_end: 107730
+line_start: 108053
+line_end: 108090
 dependencies:
   - "A.12"
   - "C.32.MWA.PP"
@@ -59,7 +59,7 @@ The teams can share a way of requesting and interpreting specialist answers whil
 
 **How much specialist time do we need?** Four teams can initially use one two-hour session. Each needs a further half-hour of individual review. The specialist has six hours in the period and owes two hours of other work. The timing is flexible. The proposed work fits exactly, since 2 + 4 × 0.5 + 2 = 6.
 
-Now confidential material rules out a session for all four. May two pairs meet separately? If so, two sessions require four hours, and the reviews and existing work bring the total to eight. If each team must meet separately, the four sessions alone take eight hours and the total is twelve. Neither arrangement fits. Could the specialist use material cleared for all four in one session, leaving confidential judgements to the individual reviews? The original six hours suffice only if that material supports the common work and each review still fits half an hour. Otherwise find a different division, more time or a change to the commitments ([§4.5](https://fpf.tools/C.40.JD:4.5)).
+Now confidential material rules out a session for all four. May two pairs meet separately? If so, two sessions require four hours, and the reviews and existing work bring the total to eight. If each team must meet separately, the four sessions alone take eight hours and the total is twelve. Neither arrangement fits. Could the specialist use material cleared for all four in one session, leaving confidential judgements to the individual reviews? The original six hours suffice only if that material supports the common work and the individual reviews together fit the two remaining hours, for instance half an hour each as before. Otherwise find a different division, more time or a change to the commitments ([§4.5](https://fpf.tools/C.40.JD:4.5)).
 
-Suppose this is a tunnelling company. It can obtain specialist tunnelling expertise elsewhere and ask the development adviser to help the leads recognise when to consult a geologist. The geologist can retain the technical investigation. Would the leads still identify the occasion if the adviser stopped selecting the sites for discussion? That question changes what the adviser should leave to the leads ([§4.5](https://fpf.tools/C.40.JD:4.5)). An AI assistant that flags each site could reduce the cost of finding one. Its success would still leave the leads’ own judgement untested.
+A specialist from outside the company can assess the estimates once consulted. Who noticed the need to ask? An adviser or an AI assistant might save time by selecting the promises to compare. The lead may still judge them correctly. To assess recognition, let the lead see the ordinary commitments before anyone singles out the pair ([§4.3](https://fpf.tools/C.40.JD:4.3)). This changes what the adviser should leave to the lead ([§4.5](https://fpf.tools/C.40.JD:4.5)).
 

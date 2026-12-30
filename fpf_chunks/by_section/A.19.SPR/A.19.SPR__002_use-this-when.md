@@ -6,12 +6,12 @@ section_id: "A.19.SPR:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SPR/A.19.SPR__002_use-this-when.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.19.SPR — Repair State and Status Wording"
   - "A.19.SPR:0 — Use this when"
-line_start: 40924
-line_end: 40948
+line_start: 40969
+line_end: 40993
 dependencies:
   - "A.10"
   - "A.16"
@@ -53,7 +53,7 @@ Use this pattern when a phrase such as “the system is ready”, “the source 
 
 > What item is this sentence about, what does it say about that item, and which rule or criterion gives the statement its meaning?
 
-**Repair.** Write the answer as one ordinary technical sentence. Name the item, the value, relation, result, or claim, and the rule or criterion only when the reader needs it to understand or act. If that sentence is clear and safe for the intended use, stop. Do not create a repair note or list every claim the sentence does not make.
+**Repair.** If the wording leaves this open, trace who or what supplied the label, what had to happen for it to appear and what use is intended. Check past use separately when it matters (§4.1). Write the supported answer as one ordinary technical sentence. Name the item, the value, relation, result, or claim, and the rule or criterion only when the reader needs it to understand or act. If that sentence is clear and safe for the intended use, stop. Do not create a repair note or list every claim the sentence does not make.
 
 **What this buys.** A reader can understand the statement and its next use without learning a hidden status vocabulary.
 

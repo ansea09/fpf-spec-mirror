@@ -6,12 +6,12 @@ section_id: "B.2.3:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.3/B.2.3__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.2.3 — Meta-Holon Transition With Episteme Result"
   - "B.2.3:4 — Solution"
-line_start: 50013
-line_end: 50073
+line_start: 50064
+line_end: 50126
 dependencies:
   - "A.1"
   - "A.10"
@@ -42,7 +42,9 @@ Use B.2.3 as the `U.Episteme` specialization of B.2. Reuse its existing whole, c
 
 Start with B.2's candidate designated as a `U.Entity`, proposed for the already admitted `U.Episteme` kind. If the candidate is given, assess it directly. To construct an account, begin with what its recipient needs to conclude. What would have to hold together, for whom, under which arrangement and when? Work back to what each source establishes. Match the designations for the subject, conditions and occasions. Conclusions about successive stages need a connection between those stages. A total can settle a threshold for the whole while leaving open which individuals qualified. Separate findings for groups need an account of their overlap before you can infer what holds for the same individuals.
 
-**What is missing between the premises and the conclusion?** For a claimed deduction, keep the interpreted premises true and try to make the required conclusion false. One case allowed by those premises and meanings that does so refutes entailment. Locate the step where the argument would have to exclude it. Which fact or relation would justify that step? Obtain its grounds, state it as a condition or weaken the conclusion. Check the resulting argument from consistent premises. An unsuccessful search for a counterexample still leaves the derivation to supply.
+If one account lacks a premise, see what another establishes about the same subject under matching conditions, or justify the correspondence. Where accounts compete, vary a disputed condition while preserving their common findings. Use what both warrant and qualify the remaining conclusions by the assumptions on which they depend (§5.2).
+
+**What is missing between the premises and the conclusion?** For a claimed deduction, keep the interpreted premises true and try to make the required conclusion false. Trace the conclusion to what it requires of a particular case. Try denying one such condition while keeping the others and the premises true. If this fails, try a different combination. A single case allowed by the premises and meanings that falsifies the conclusion refutes entailment. Locate the step where the argument would have to exclude it. Which fact or relation would justify that step? Obtain its grounds, state it as a condition or weaken the conclusion. Check the resulting argument from consistent premises. An unsuccessful search for a counterexample still leaves the derivation to supply.
 
 If the current account suffices, give the inference. If the commission requires a unified account, preserve the claims and the inferences that connect them under one effective interpretation. A consulted source can supply a premise without becoming a constituent. To decide whether the result is a different episteme, compare the three participants below. Failure to derive a conclusion tells you where to work, but only a change to the interpreted claim content, subject or effective reference scheme changes identity under this criterion.
 

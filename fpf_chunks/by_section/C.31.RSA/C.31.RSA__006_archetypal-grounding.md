@@ -6,12 +6,12 @@ section_id: "C.31.RSA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31.RSA/C.31.RSA__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.31.RSA — Reusable Structure Accounting"
   - "C.31.RSA:5 — Archetypal Grounding"
-line_start: 86359
-line_end: 86469
+line_start: 86551
+line_end: 86661
 dependencies:
   - "A.10"
   - "A.19"
@@ -59,17 +59,17 @@ Each customer delivery still repeats approval work and bespoke integration excep
 
 Start with the delivery instructions, completed approval material and integration exceptions. The ordinary variants use the same component interfaces and test procedure within the package's stated operating envelope. One customer's approval adds an on-site witness required by its contract; another delivery repeats an adapter workaround because its input format falls outside the shared interface grammar.
 
-Comparing those cases with their requirements separates three contributions:
+Trace what each delivery involved back to the agreement, the test procedure and the fit of the interfaces. Three contributions emerge.
 
 - a reusable test procedure within its conditions;
 - a necessary customer-specific witness; and
 - an unresolved design choice about accommodating the input format.
 
-Where the record does not explain a difference, recover that condition from the provider or governing requirement before deciding whether to remove it.
+If the delivery record does not explain an extra step, compare the order, applicable rules and interfaces with the provider’s account where available. Leave the reason open if those sources do not settle it. Before dropping the step, check what still depends on it and whether anyone still owes it.
 
 Apply §4.0 to the adapter. Suppose the first site can take versions A or B, the second B or C, the third A or C. Each pair could use one version. None serves all three. If the supplier may vary the version and can distinguish the third site in time, it can issue B to the first two and A to the third. Count the common interface design separately from the versions built. If engineering and delivery both record the same hour of adaptation, the work took one hour. After an interface change, check again where the work is actually done.
 
-Who designed the adapter? A workshop might cut it to a drawing from a bureau, from a design service or from its own engineer. The cutting record alone leaves all three origins possible. Completion before the bureau’s drawing arrived rules out its use but leaves the other sources open. If the workshop chose and justified the flange geometry alone, that supports a comparable flange assignment. Establish the remaining choices before entrusting the entire design to it.
+Who designed the adapter? An installation record can leave open who chose how to translate the input format. Recover what the supplier specified and what the installer still had to decide. A specification received after installation could not have guided the initial work through that copy. Check for earlier drafts or instructions before ruling out the supplier’s design. Credit the installer for the choices they made and justified. For a new assignment compare those choices with the ones still open (§4.0).
 
 The next contract calls for the on-site witness. Keep the common test preparation and arrange the visit. Suppose the adapter changes an input signal. The old component test can still settle the response to the old signal. Compare the new signal with the range actually covered. If it falls outside, qualify the changed path or choose a covered configuration. If acceptance still calls for a trial at the site, run the service with the adapter in place. Return to §4.5 to compare changing the shared interface with retaining the local work.
 
@@ -147,5 +147,5 @@ To transfer RSA from product-line architecture to neural-network architecture, u
 - benchmark gain is not reusable-structure accounting by itself;
 - establish evidence and causal claims under their direct rules; use `A.10` for a needed replayable source-to-use account, `G.6` for a needed citable provenance path, and `C.28` for causal-use recovery. Use `C.29` for an unresolved mathematical representation choice, transfer or reliance question.
 
-Admissible move: record which recovered structural locus was reused, what changed, what source distinctions must remain reachable, and which pattern defines or tests each benchmark, evidence, causal-use, or mathematical-lens claim. Non-admissible move: treat "block replacement improved the architecture" as RSA proof.
+Report what crossed from the previous design into this one. For example, if the team reused the test harness but changed the cache layout, count reuse of the harness on its own terms. Identify the change, what to look up again if another model is proposed and which rule tests each benchmark, evidence, causal or mathematical claim. A higher score alone leaves the reuse question open.
 

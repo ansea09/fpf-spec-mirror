@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.3.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.3 — Interpret Domain Vocabulary for an FPF Claim (Domain-Concept Bridge)"
-line_start: 57207
-line_end: 57300
+line_start: 57293
+line_end: 57386
 dependencies:
   - "A.13"
   - "A.15"
@@ -68,8 +68,8 @@ How can teams keep their vocabulary and still say which FPF kind or relation a c
 
 1. Start from the expression, source, edition and passage. Recover the source-local claim (F.0.1). What did the author include? For an exchange, locate both ends relative to the chosen boundary. An exchange crossing one boundary can be internal to a larger whole. For a duration, recover the events that start and end it. Would the proposed reading change what the investigator would need to explain?
 
-   Find a possible account of the observation. Can you vary the contribution in question while keeping that observation fixed? Where a total is the sum of that contribution and the rest, subtract the change in the rest from the change in the total. A rise in the total establishes a rise in the contribution if every compatible increase in the rest falls short of the total rise. If the rest could account for the whole rise, the term used for the total cannot settle the issue. Seek the missing distinction ([B.5.QD §4.2](https://fpf.tools/B.5.QD:4.2)). Recover the investigator’s own question before crediting them with that choice.
-2. If the local claim suffices, stop. For an FPF claim, identify the value or relation needed and use the pattern that defines it. For example, “sensor” might lead to a claim about a System, measurement capability, publication or system-role assignment.
+   When the claim interprets an observation, try reconstructing it from the events and measurement rule. Can any account fit the observation and the other known conditions together? If none can, revisit those premises before drawing an inference. Can you vary the contribution in question while keeping that observation fixed? Where a total is the sum of that contribution and the rest, subtract the change in the rest from the change in the total. A rise in the total establishes a rise in the contribution if every compatible increase in the rest falls short of the total rise. If the rest could account for the whole rise, the term used for the total cannot settle the issue. Seek the missing distinction ([B.5.QD §4.2](https://fpf.tools/B.5.QD:4.2)). Recover the investigator’s own question before crediting them with that choice.
+2. If the local claim suffices, stop. For an FPF claim, read the expression with what the source says was done, could be done or had to hold. Trace a reported effect to the participants and the link they need. For a definition, check what the source classifies. For a statement about how something should work, find the behaviour at issue and whose work depends on it. Check what the source proposes, predicts or prescribes, what each claim concerns and how it is used. Use these distinctions to find the defining pattern and check the proposed reading (B.5.4 §4).
 3. For a kind, recover the candidate domain and membership distinction (C.3). Use E.24.UK for another durable public FPF U-kind. When *role* matters, distinguish a local system-role kind, classification, assignment, participation, responsibility or ordinary language (E.10.ROLE, A.2).
 4. Recover any F.17 cell the claim needs and test its basis relation. For two expressions of one local meaning under the same scheme, check designation and scope. To relate distinct local meanings, test the proposed Bridge between their cells ([F.9 §4](https://fpf.tools/F.9:4)). Check the named use separately under F.9:4.2, including direction, rule of correspondence, tolerated loss, polarity and what change would reopen it. Evidence reliance needs the A.10 path, obtaining relations and local RelianceDisposition for that use. Apply B.3 for a named assurance claim.
 
@@ -80,7 +80,7 @@ The result can be one sentence. A note, card or durable term row (F.17) can help
 An engine report uses “system” for the working gas. The equipment register uses it for the engine. Which energy transfers belong in the engineer’s balance? First recover the boundary used in the source.
 
 * During a closed-valve part of the cycle a fixed mass of gas expands against the piston. For a balance on that gas, work done on the piston crosses the system boundary. For a balance on gas and piston together, the same exchange is internal. Use the boundary of the subject whose energy change the engineer needs.
-* “Macrostate” can denote a state description or characteristic bundle over pressure, volume, temperature and particle amount. State the scheme and units.
+* “Macrostate” can denote a state description or characteristic bundle over pressure, volume, temperature and particle amount. State the scheme and units. For a balance, trace each value to its observation, derivation or assumption. For each state of the fixed mass of gas, check that the values describe that sample at the intended time. Convert units and reconcile conventions before combining values. Keep the balance conditional on any assumptions.
 * In [Reynolds and Colonna's control-volume formulation](https://www.cambridge.org/core/books/abs/thermodynamics/control-volume-energy-analysis/420AFDFE9F5A1CA8ACE69378F42A4F2A), "control volume" denotes a selected region of space. Identify its boundary and the matter and energy transfers across it considered by the model. An engineer could say, “If we choose the outer surface of this casing as part of our control-volume boundary, heat leaving through that surface counts as an outward transfer in our energy balance.”
 
 
@@ -111,7 +111,7 @@ Here the increase is 32 ms. An upper bound below 32 ms on the increase in the re
 | Anti-Pattern | What it looks like | Better FPF move |
 | :--- | :--- | :--- |
 | **Subtype explosion** | Every domain expression becomes a new root kind. | Keep the source-local wording when it suffices. Use C.3 for a needed kind and E.24.UK for a proposed durable public FPF U-kind. |
-| **Magic synonym** | A table says "sensor = component" and is treated as identity or permission. | Recover each local claim and the FPF value used. If two distinct cells must be related, test the F.9 relation and judge the named use separately. |
+| **Magic synonym** | A table says "sensor = component" and is treated as identity or permission. | Recover each local claim and the FPF value used. Does “sensor” identify the device, a measurement capability, a publication about the sensor or the assignment of a system to the sensing role? If two distinct cells must be related, test the F.9 relation and judge the named use separately. |
 | **Role-for-everything** | Evidence, status, local meaning, responsibility, and document use are all called roles. | Apply E.10.ROLE, then name the value or relation and use the pattern that defines or constrains it. A local system-role kind or assignment is only one possible result. |
 | **Description collapse** | A diagram label is treated as the entity, interface, or method. | Keep entity, description episteme, conventions for reading the representation, and publication form distinct. |
 
@@ -119,7 +119,7 @@ Here the increase is 32 ms. An upper bound below 32 ms on the increase in the re
 
 | Benefits | Trade-offs / Mitigations |
 | :--- | :--- |
-| **Domain language stays usable.** Experts can keep familiar words. | Recover the local claim and the FPF value at each consequential use, including in views, requirements and simulations. |
+| **Domain language stays usable.** Experts can keep familiar words. | Recover the local claim and the FPF value at each consequential use, including in views, design proposals, acceptance rules and simulations. |
 | **Kind claims have grounds.** | Split different values hidden by one word before using them. |
 | **Cross-document clarity:** Accounts can be compared while keeping their represented values and uses distinct. | **Need for a use boundary:** Do not reuse a source-local claim or semantic relation in another project, scheme, scope, or action without checking the changed values, tolerated loss, and reliance basis. |
 

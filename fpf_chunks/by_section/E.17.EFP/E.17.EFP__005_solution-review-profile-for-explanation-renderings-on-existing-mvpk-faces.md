@@ -6,12 +6,12 @@ section_id: "E.17.EFP:4"
 section_title: "Solution — review profile for explanation renderings on existing MVPK faces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.EFP/E.17.EFP__005_solution-review-profile-for-explanation-renderings-on-existing-mvpk-faces.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.17.EFP — ExplanationFaithfulnessProfile — explanation-use discipline over existing MVPK faces"
   - "E.17.EFP:4 — Solution — review profile for explanation renderings on existing MVPK faces"
-line_start: 133379
-line_end: 133644
+line_start: 133802
+line_end: 134067
 dependencies:
   - "A.10"
   - "A.15"
@@ -163,7 +163,7 @@ A publication-side reviewer starts with five questions:
 4. Which E.24.PUB expression or applicable A.6.3.RT representation expresses the identified episteme, and what, if anything, does its class change for the reader’s conclusion or action?
 5. Has the expression begun carrying another unsupported claim, relation, reliance or deliberately coarsened use that must return to its direct pattern?
 
-**How do I find a missing condition?** Start where the source gives a reason for a choice. Hold the other grounds fixed where possible and ask what the source warrants if that reason fails. If several conditions must change together, follow the permitted change. Could the shortened text stay true while the explanation for this choice fails? Recover what distinguishes those situations and show the reader where to establish it.
+**How do I find a missing condition?** Trace the answer the reader needs back to the grounds the source gives for it. For an observation, how was the result obtained and what did it cover? For a choice, what reason does the source give? Take a condition on the observation, the inference or the choice. Hold the other grounds fixed where possible and ask what the source warrants if the condition fails. If several conditions must change together, follow the permitted change. Could the shortened text stay true while the reader loses the grounds for the answer? Recover what distinguishes those situations and show the reader where to establish it.
 
 A record can explain why somebody chose one method on one occasion. If readers must choose on another occasion, look for the rule connecting their circumstances to the alternatives while the choice is open. Can they establish which conditions hold and what follows in each branch without supplying a choice from the illustration? Give the general argument or a usable route to it. Where the source establishes only the earlier decision, state what is still missing for the later one.
 
@@ -179,7 +179,7 @@ When reader fit materially changes the explanation class, bounded use, blocked u
 
 These names are optional prompts, not a five-field publication block. They serve only to show the reader-fit difference that changes the present use.
 
-When the bounded use depends on how much selected structure the reader can recover, use `C.2.8` with the relevant preparation, access and budget. Compare recovered structure separately from explanation faithfulness. Keep the exact episteme identified by the first screen: a content change requires its own target, even if the revised explanation is easier to use. The ordinary source-linked note remains sufficient whenever it meets EFP's non-use condition.
+If the use depends on how much of the account a reader can reconstruct, try their task with what they bring to it. Which distinctions, relations and combinations would they need to recover from the expression? For instance, can they tell which operating conditions the observations cover and which conclusions rest on those observations? Use `C.2.8` with the relevant preparation, access and budget. Check separately whether those connections agree with the source. Keep the exact episteme identified by the first screen: a content change requires its own target, even if the revised explanation is easier to use. The ordinary source-linked note remains sufficient whenever it meets EFP's non-use condition.
 
 #### E.17.EFP:4.3 - Explanation class set
 
@@ -251,13 +251,13 @@ When a new claim is established as such, constitute its exact target episteme un
 
 This matrix assigns no evidence relation. An ordinary EFP result needs no A.10 path. Exact evidence, trace, pin, or provenance details open only when a named claim, dispute, derivative transformation, or receiving reliance consumes them and its applicable pattern or project record requires them.
 
-`ExplanationFaithfulnessProfile` ordinarily stays on `publication face/form`. Any appearance on `interop publication form` remains source-pinned and structure-preserving, and cannot introduce explanation-specific semantics into interop publication. Didactic or speculative restrictions are use-profile restrictions over existing faces, not new face kinds.
+`ExplanationFaithfulnessProfile` ordinarily stays on `publication face/form`. On an `interop publication form`, identify the exact source. Establish which differences, connections and operations the receiving system relies on. Show how to recover each from what arrives. Try the operation using the received material. Check them over the promised range, including what readers must be able to recover later. The expression cannot introduce explanation-specific semantics into interop publication. Didactic or speculative restrictions are use-profile restrictions over existing faces, not new face kinds.
 
 Source-pinned explanation on `AssuranceLane`-facing publication is exceptional. Unless the exact face or source policy permits that use with visible evidence carriers, source pins, and no added semantics, reviewers treat `AssuranceLane`-facing explanation rendering as blocked.
 
 `DidacticRetelling` may carry analogy, scaffolding, or reader orientation without asserting a domain fact. Every domain claim it does express belongs either to the exact source ClaimGraph or to an identified target episteme with an obtaining source-to-target relation. Marking prose non-canonical or trace-free does not erase claim content, create its episteme, or establish that relation.
 
-When such analogy or scaffolding sits beside technical content, box or otherwise visibly separate it so readers do not merge it into the technical source. That cue limits likely use but does not establish episteme identity or a source relation.
+When an analogy or scaffold sits beside technical content, make its role visibly distinct. For a method explanation, keep the reader’s starting material, including any answer they must check. Set the worked solution aside. Can the reader recover the required step and its grounds (§4.2.b)? If an argument needed for that step occurs only in the illustration, expose it or point directly to it and state where its premises hold. If it supports only that instance, retain the limit. A visual cue establishes neither episteme identity nor a source relation.
 
 To return to a source or decision, a locator resolving that exact source or decision suffices. Publish exact claim IDs, pins, trace paths, provenance details, or an A.10 evidence relation only when a named claim, dispute, derivative transformation, or receiving reliance consumes them. A reopenable locator does not by itself establish an evidence path.
 

@@ -6,12 +6,12 @@ section_id: "E.4.DPF.DA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.DPF.DA/E.4.DPF.DA__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.4.DPF.DA — Evaluate a DPF or LPF Package for Its Declared Use (Package-Adequacy CharacteristicSpace)"
   - "E.4.DPF.DA:5 — Archetypal Grounding"
-line_start: 118621
-line_end: 118689
+line_start: 119007
+line_end: 119075
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -65,9 +65,9 @@ Suppose a subject expert checks the coverage of the proposed framework and an in
 
 Separately cite an A.6.1 application only if the evaluation uses one exact operation declared by a separately admitted Mechanism and the result depends on its bindings; Work admission does not supply that application.
 
-Once all twelve values are justified, the aggregate C.2.1 result can state local status `seedOnly`, with high coordinate claims for first-entry utility and low claims for source currentness, heterogeneous probes, relation records, or refresh. The prompt output, evaluator action, any Work, any attribution, any Mechanism-operation application, result episteme, and local status remain distinct. The status gives the package-use result and points to the next repair. It does not itself admit the package.
+Once all twelve values are justified, the aggregate C.2.1 result can state local status `seedOnly`, with high coordinate claims for first-entry utility and low claims for source currentness, grounds for the claimed transfer, relation records, or refresh. The prompt output, evaluator action, any Work, any attribution, any Mechanism-operation application, result episteme, and local status remain distinct. The status gives the package-use result and points to the next repair. It does not itself admit the package.
 
-A domain DPF all-in-one publication carrier contains domain patterns, a source-use map, a Core-bridge map, relation records, and heterogeneous acceptance cases for several user situations. `E.4.DPF.DA` asks whether those cases require the pattern set to solve different domain problems, which sources warrant keeping or changing a pattern obligation, whether maps are reachable during work, and whether the package's local evaluation pattern can feed `E.22` and `E.23` without becoming a hidden Core dependency.
+A domain DPF all-in-one publication carrier contains domain patterns, a source-use map, a Core-bridge map, relation records, and heterogeneous acceptance cases for several user situations. `E.4.DPF.DA` asks which promised choices the cases illuminate and what warrants the method across the stated range, which sources warrant keeping or changing a pattern obligation, whether maps are reachable during work, and whether the package's local evaluation pattern can feed `E.22` and `E.23` without becoming a hidden Core dependency.
 
 A proposed systems-management DPF promises help with service launch, cross-team coordination, incident response, and feedback-based improvement. `D12` checks whether the selected pattern sets and their actual relations serve all four problem families, whether one service-launch case needs patterns from more than one set, what remains omitted, and where later authors return to the sources.
 
@@ -99,7 +99,7 @@ Three accounts present the same substantive headings and direct source returns. 
 
 | Account condition | Supported first result | What the evaluator learns |
 | --- | --- | --- |
-| A or C: the common limit is absent | All three require 21 hours, but the reader must obtain the missing common condition before promising them. Individual or narrower uses remain available on their own qualified basis. | The account lets the reader identify the missing condition and use direct entries. It cannot support the promised plan for the whole set. Requesting the absent fact is a correct reader response. More prose has not supplied it. |
+| A or C: the common limit is absent | All three require 21 hours, but the reader must obtain the missing common condition before promising them. Individual or narrower uses remain available on their own qualified basis. | The account lets the reader identify the missing condition and use direct entries. Until the reader obtains the common limit, the account alone cannot establish whether all three fit. Requesting the absent fact is a correct reader response. More prose has not supplied it. |
 | B: eighteen hours and the joint consequence are supplied | A task-relevant pair requires 14 hours and leaves four; all three require three additional hours. No preferred pair follows without the receiving evidence question. | A concise account can supply the complete relation needed here. Its precise public returns are useful inherited support, not automatically missing explanation. |
 | Changed condition: thirteen hours, with no sharing | At most one seven-hour activity fits, leaving six. A pair needs one more hour; all three need eight more. Earlier meanings and compatible performance evidence remain, but earlier pair feasibility does not establish current feasibility. | A meaningful change tests whether the reader can revise the whole-set consequence while preserving unaffected contributions and evidence. |
 

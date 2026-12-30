@@ -6,12 +6,12 @@ section_id: "B.5.TC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TC/B.5.TC__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.TC — Compare Theoretical Accounts for a Question"
   - "B.5.TC:5 — Archetypal Grounding"
-line_start: 55710
-line_end: 55755
+line_start: 55794
+line_end: 55839
 dependencies:
   - "B.5.RA"
   - "B.5.RR"
@@ -51,7 +51,7 @@ Suppose a computation appears to disagree. Take m = k = a = 1 and use the forwar
 
 `(Q − q)(Q + q) + (V − v)(V + v)`
 
-Make the terms cancel. Use the average of the two velocities instead of just the initial velocity, and likewise for position. Set `Q − q = h(V + v)/2` and `V − v = −h(Q + q)/2`. With `s = h/2`, solving gives
+To cancel the products, try making each difference proportional to the other sum, with opposite signs and the same factor. For a short step those sums approach `2v` and `2q`. A factor `h/2` then gives the required initial rates `v` and `−q`. This uses the average of the two velocities instead of just the initial velocity, and likewise for position. Set `Q − q = h(V + v)/2` and `V − v = −h(Q + q)/2`. With `s = h/2`, solving gives
 
 `Q = ((1 − s²)q + 2sv)/(1 + s²)`
 
@@ -67,7 +67,7 @@ The new step rotates clockwise by `2 arctan(s)`, as the double-angle identities 
 
 An indicator X and an output Y always follow a binary controller command U. Two causal hypotheses explain the observed pairs: A uses X := U and Y := X; B uses X := U and Y := U. In A, the indicator drives the output. In B, the controller drives both directly. Both yield X = Y = U in ordinary operation.
 
-The question is what happens when X is forced to 1 while U remains 0. Represent this intervention by replacing the assignment to X. A gives Y = 1; B gives Y = 0. The same observed pairs leave that difference unresolved.
+The question is what happens when X is forced to 1 while U remains 0. In both models replace the assignment to X. For the device, identify the signal represented by X and trace the input to Y back to its source. Does it pass through X or come directly from U? Check whether the proposed change would set X while leaving U and the other mechanisms alone. Editing a display may leave the working signal unchanged. A gives Y = 1; B gives Y = 0. The same observed pairs leave that difference unresolved.
 
 The next contribution could be the circuit description, an available intervention result or a worthwhile discriminating test. If the work only predicts the observed indicator from U in unchanged operation, this causal difference need not be settled for that use. If it proposes controlling Y through X, retain the unresolved consequence until the needed causal premise is supplied. C.28 governs that intervention claim.
 

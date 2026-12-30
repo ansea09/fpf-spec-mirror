@@ -6,12 +6,12 @@ section_id: "F.4:6"
 section_title: "Reasoning Primitives"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.4/F.4__008_reasoning-primitives.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.4 — SystemRoleKindDescription — Describing an Exact System-Role Kind"
   - "F.4:6 — Reasoning Primitives"
-line_start: 146137
-line_end: 146168
+line_start: 146569
+line_end: 146600
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -67,7 +67,7 @@ Assignment A relates admitted holder system X to K
 ```
 
 ```text
-D cites capability requirement CapReq or Method requirement MReq
+D cites what the holder must be able to do and under which circumstances (CapReq) or a rule prescribing a Method (MReq)
   -> apply A.2.2 or the direct Method pattern; the citation proves neither result.
 ```
 

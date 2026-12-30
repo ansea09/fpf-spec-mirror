@@ -6,12 +6,12 @@ section_id: "C.3.2:9"
 section_title: "Required Worked Cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.2/C.3.2__011_required-worked-cases.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.3.2 — Kind Intent, Membership Judgment, and Extension"
   - "C.3.2:9 — Required Worked Cases"
-line_start: 62653
-line_end: 62688
+line_start: 62807
+line_end: 62844
 dependencies:
   - "A.14"
   - "A.2.6"
@@ -33,6 +33,8 @@ keywords:
 
 `CoolingPumpSignature-2` admits physical pump candidates and applies in plant slice `S-14`. Pump #14 is independently identified as a physical pump, so the request is admissible. Governed flow, heat-transfer, and operating-state conditions satisfy the criterion; a calibrated measurement result supports that claim without becoming the pump or its performance. The result is `true`. A maintenance-query extension may represent Pump #14 but does not create its classification.
 
+**Does the old survey cover the new selection (§7)?** A maintenance team needs the pumps that circulated coolant in the last 24 hours and have replaceable seals. If the old survey identified exactly the pumps that circulated coolant then, check their seals. If the supplier checked only the day shift, look for night records that could identify pumps used only at night. A fresh run might settle what a pump can do now without settling what it did last night.
+
 **Can we identify which pumps circulated coolant?** Use [§7](https://fpf.tools/C.3.2:7). We know each pump’s circuit and model and which pumps have replaceable seals. We have exact counts of pumps that circulated coolant through the required part of their circuit in the last 24 hours, once by circuit and once by model. Which pumps with replaceable seals circulated coolant?
 
 * A circuit with one pump settles that pump. Subtract its contribution from the model count.
@@ -41,7 +43,7 @@ keywords:
 
 #### C.3.2:9.2 - Episteme and publication form
 
-Maintenance-instruction episteme `MI-22` is admissible for `DiagnosticInstructionKind` and is evaluated through its claim-bearing content and governed subject. `MI-22-PDF-Layout` and `MI-22-HTML-Layout` are different publication forms for the chosen episteme edition; files that bear them are presentation carriers. Arrangement, form, carrier, or encoding alone changes neither the episteme, criterion satisfaction, kind, nor judgment.
+Maintenance-instruction episteme `MI-22` is admissible for `DiagnosticInstructionKind` and is evaluated through its claim-bearing content and governed subject. `MI-22-PDF-Layout` and `MI-22-HTML-Layout` are different publication forms for the chosen episteme edition; files that bear them are presentation carriers. Suppose the criterion asks whether the instruction tells a maintainer how to distinguish two faults. Find the observation it calls for and how its result distinguishes them. Changing only layout or carrier preserves the episteme and kind. With the same access to the relevant claims and the same grounds, the judgement stands. A reader unable to access the relevant part may still have to withhold a positive judgement (§§6, 8).
 
 #### C.3.2:9.3 - Non-entity temperature value
 
@@ -49,7 +51,7 @@ Value `87 °C`, with declared scale, unit, interpretation, and time, is admissib
 
 #### C.3.2:9.4 - Schema label
 
-A row carries label `Customer`, but the claim asks whether account holder #441 is a contractual customer. If the kind admits account-holder Systems or persons rather than database rows, the row itself is not an admissible candidate. For the account holder, the label may support recovery of the governed contractual relation but does not make that relation obtain. A different row-shape kind could make the row admissible under its own criterion.
+A row carries label `Customer`, but the claim asks whether account holder #441 is a contractual customer. If the kind admits account-holder Systems or persons rather than database rows, the row itself is not an admissible candidate. For the account holder, use the account identifier or the recorded party details to find the applicable agreement. Check whether the holder is the customer under its terms at the time in question. The row label alone need not establish that relation. A contact listed for that party need not be the customer. A different row-shape kind could make the row admissible under its own criterion.
 
 #### C.3.2:9.5 - Unavailable measurement
 

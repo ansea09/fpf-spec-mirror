@@ -6,12 +6,12 @@ section_id: "F.11:16"
 section_title: "Didactic distillation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.11/F.11__017_didactic-distillation.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.11 — Distinguish Method, MethodDescription, Work and Outputs"
   - "F.11:16 — Didactic distillation"
-line_start: 149160
-line_end: 149163
+line_start: 149588
+line_end: 149591
 dependencies:
   - "A.13"
   - "A.15"
@@ -45,5 +45,5 @@ keywords:
 
 ### F.11:16 - Didactic distillation
 
-> “What does the reader need to establish? Use the relevant questions. What is the **Method**, the way of doing? Which **MethodDescription** has that one Method as its exact `EntityOfConcern`? Which substantive claim does it make about the Method? A precondition can suffice. Which edition, if any, did the performer use? What dated **Work** occurred? Which particular control or transformation output matters, if any? These are not four universal boxes. Work is the occurrence, not its record. MethodDescription membership adds no binary relation. Every admitted Work enacts at least one Method. Identify the Method or Methods supported by the performance history. Establish the A.13 performer at the scale claimed and independently admit the occurrence under A.15.1. A personal or joint contribution under a particular assignment needs its corresponding F.6 link. For an outcome, check what the governing rule and evidence establish. Use F.9 for a question about correspondence between distinct local meanings.”
+> “Start with what the reader needs to establish. To recover the **Method**, follow how the result is to be obtained or the condition maintained. If you have only a record of actions, start at §6.1. A **MethodDescription** concerns that one Method as its exact `EntityOfConcern` and makes a substantive claim about it. A precondition can suffice. To establish what happened, trace dated **Work** to any control or transformation output the question concerns. For a claim about the edition used, check which instructions reached the performer and guided the work (§6.5). These are not four universal boxes. Work is the occurrence, not its record. MethodDescription membership adds no binary relation. Every admitted Work enacts at least one Method. Identify the Method or Methods supported by the performance history. Establish the A.13 performer at the scale claimed and independently admit the occurrence under A.15.1. A personal or joint contribution under a particular assignment needs its corresponding F.6 link. For an outcome, check what the governing rule and evidence establish. Use F.9 for a question about correspondence between distinct local meanings.”
 

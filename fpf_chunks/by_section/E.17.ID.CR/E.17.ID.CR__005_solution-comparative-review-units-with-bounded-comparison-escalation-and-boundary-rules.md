@@ -6,12 +6,12 @@ section_id: "E.17.ID.CR:4"
 section_title: "Solution - comparative review units with bounded comparison, escalation, and boundary rules"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.ID.CR/E.17.ID.CR__005_solution-comparative-review-units-with-bounded-comparison-escalation-and-boundary-rules.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.17.ID.CR — Compare Sources Within a Shared Review Frame (ComparativeReviewUnit)"
   - "E.17.ID.CR:4 — Solution - comparative review units with bounded comparison, escalation, and boundary rules"
-line_start: 133946
-line_end: 134267
+line_start: 134369
+line_end: 134685
 dependencies:
   - "A.15"
   - "A.15.2"
@@ -47,7 +47,7 @@ Make one bounded comparison from the claims the reviewed sources support. Start 
 
 ##### E.17.ID.CR:4.1.1 - Obtain the comparison from the available material
 
-**Recover the question and its criterion.** Identify what the receiving review needs to distinguish and why: for example, the restoration time a release plan can guarantee, the populations covered by two studies, or the conditions under which two Methods can be used. Read the request, applicable requirement and surrounding review context for the object, situation and consequence that make a difference relevant.
+**Recover the question and its criterion.** Identify what the receiving review needs to distinguish and why: for example, the restoration time a release plan can guarantee, the populations covered by two studies, or the conditions under which two Methods can be used. Trace the comparison to what someone is trying to establish or do and what would change for them. Use the review brief where available. Distinguish the comparisons someone has asked for from those a rule or agreement calls for.
 
 Turn the difference into a question you can put to each source. For a comparison of the accounts themselves, you can ask what each covers or emphasises. State what you are comparing. Look for any required conditions or priorities in the request and the rules that apply.
 
@@ -63,7 +63,7 @@ When a source is silent, report the missing coverage. Infer absence only when an
 
 Recover a missing interpretation from the source's definitions or cited basis. Use the subject's comparison Method for the claim being compared: C.16 for measurement conditions, for example, or F.9 when a required semantic correspondence connects distinct local senses. If the correspondence or required fact remains unavailable, split the contrast into what each source establishes and state the exact missing basis for the stronger comparison. Different conditions can themselves be the useful contrast.
 
-If the sources concern different constituents or give models at different levels of abstraction, recover what each establishes for the same review question. To judge whether their results hold together, identify the shared conditions or the relation under which one result constrains the other (C.37.MM:4.1.1). One source can supply sufficient grounds for the whole contrast when it compares both alternatives under that criterion. A claim about one alternative can also settle a request for one eligible option.
+If the sources concern different constituents or give models at different levels of abstraction, recover what each establishes for the same review question. To judge whether their results hold together, identify the shared conditions or the relation under which one result constrains the other (C.37.MM:4.1.1). Before settling for separate findings, check how they can fit together. Hold the reported facts fixed and try to satisfy them together. If no combination fits, revisit the premises. Otherwise derive what follows across the possible combinations (C.37.MM §4.2). A bound may answer the question even when the exact joint result is missing (§12a). One source can supply sufficient grounds for the whole contrast when it compares both alternatives under that criterion. A claim about one alternative can also settle a request for one eligible option.
 
 **Derive and bound the result.** State what follows from the aligned claims and show the reason that connects them. For textual emphasis, identify the content or allocation of discussion that warrants the contrast; this alone says nothing about the described alternatives' actual performance.
 
@@ -75,18 +75,13 @@ For a claim about the subject, preserve its applicable comparison rule and evide
 
 The resulting note can say: “A states an upper bound of ten minutes at L; B reports six minutes once at 0.2L. Neither statement establishes the required eight-minute production bound. A may have a tighter supported bound; B needs support for a bound at L. These notes do not establish which rollback is faster in production.”
 
-The comparison identifies the next inquiry: inspect A's bound derivation for an applicable tighter result, or obtain B's qualified bound at L from its validation or analysis. Select further testing only if the available support cannot answer the receiving question and that answer is still needed.
+The comparison identifies the next inquiry: inspect A's bound derivation for an applicable tighter result, or obtain B's qualified bound at L from its validation or analysis. Consider optional further testing only for a question still open and worth settling. A separately required trial remains due.
 
 Now suppose B supplies a qualified seven-minute upper bound at L with the same restoration endpoint and applicable conditions. The comparison can establish that B supplies a bound meeting the eight-minute requirement while A's stated bound does not establish that fit. If the brief asks for one plan with an established bound, this result supports putting B forward. Choosing B under a standing rule to use the first plan with a demonstrated bound meeting that requirement needs that rule, which may already be in the brief. Ranking actual execution times would require different evidence.
 
 If B instead says nothing about restoration time, the result is a source-coverage gap. The same construction applies to non-numerical sources: align the claims and their conditions, then state only the contrast that those claims support.
 
-In plain working terms, this pattern is for a review unit that says something like:
-- `this option write-up foregrounds integration pressure more than that one`;
-- `these two available source epistemes or source publications are useful together, but their equivalence remains open`;
-- `this dashboard view helps triage one contrastive question, but it is not yet a release decision or a root-cause claim`;
-- `this research synthesis foregrounds uncertainty more than that one, but it is not yet a method choice`;
-- `this program brief foregrounds continuity risk more than that one, but it is not yet a funding decision`.
+For comparisons of emphasis, point to the claims each account develops, merely mentions or leaves out. A change in the subject can leave this textual contrast intact while changing a conclusion that relied on the earlier facts (§5.4.6.c).
 
 If your review needs this kind of comparison, keep the ordinary minimum recoverable. If the first move is no longer bounded comparison over pinned sources, name the crossed claim and let its governing pattern carry that claim before this unit is used.
 
@@ -216,7 +211,7 @@ If the first question is what the review unit is about, what move it carries, an
 
 #### E.17.ID.CR:4.3.c - Fuller Declaration Extension Guidance
 
-A fuller declaration record becomes warranted only when a local condition changes the first action: reader fit changes how the comparison can be used, overread risk is high, a mixed case depends on `A.6.3.*` or `E.17.EFP`, or a bridge-mediated relation is live. Resolve remaining subject or move instability through `E.17.AUD.OOTD` before choosing the declaration weight, as below.
+A fuller declaration record becomes warranted when the receiving use requires it or a local condition changes the comparison, its grounds or how the reader can use it: reader fit changes how the comparison can be used, overread risk is high, a mixed case depends on `A.6.3.*` or `E.17.EFP`, or a bridge-mediated relation is live. Resolve remaining subject or move instability through `E.17.AUD.OOTD` before choosing the declaration weight, as below.
 
 The fuller declaration extension can inherit already-declared case ids, source pins, and provenance references instead of restating them inline. When recorded as a claim-bearing review unit, that extension normally captures the ordinary minimum block plus only the neighboring-pattern fields that govern the mixed case.
 
@@ -250,7 +245,7 @@ The `sameEntityComparisonClass` value is a special case for comparisons where th
 
 A positive proposed use requires affirmative polarity; when A.10 or B.3 is triggered, current reliance must support that use. After a downgrade retain only the use still supported. Negative, abstaining, reopened, evidence-needed, blocked, or mismatched results stop this bridge-mediated use.
 
-The pattern that directly constrains the proposed comparison decides authorization, and evidence of the comparative-review Work says whether it occurred.
+When the comparison requires authorization, check whether a standing rule permits this reviewer to make this comparison for this use. Where a separate grant is required, identify who may give it and check its extent and effect. To establish that the review took place, trace the relevant comparison to the sources examined and what the reviewer did with them (A.15.1).
 
 A `bridgeCardRef` remains optional packaging. A `bridgeStanceRef` is also optional and is admissible only when it resolves a separate F.9.1 episteme whose `EntityOfConcern` is that same bounded-use claim. None of these references can substitute for another.
 Use the main comparison question and the neighboring patterns’ boundaries to select the FPF pattern or project-side FPF kind and reference by value.

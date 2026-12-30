@@ -6,12 +6,12 @@ section_id: "C.2.5:18"
 section_title: "Review Matrix and Reopen Tests"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.5/C.2.5__019_review-matrix-and-reopen-tests.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2.5 — Language-State Closure Degree — How Fixed Is the Current Candidate Space?"
   - "C.2.5:18 — Review Matrix and Reopen Tests"
-line_start: 61097
-line_end: 61116
+line_start: 61229
+line_end: 61248
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -38,7 +38,7 @@ keywords:
 #### C.2.5:18.1 - Review matrix
 An assurance reader should ask:
 
-- what was narrowed;
+- which alternatives remain open and what, if anything, was narrowed;
 - what evidence, choice or applicable rule supports that narrowing, with a `governingPatternRef`, `authoritySourceRef` or guard when one is used;
 - what would reopen it;
 - which gate, release, work, evidence-use, assurance, policy, or adjudication claims depend on the stated closure conditions and remain supported;

@@ -6,12 +6,12 @@ section_id: "E.11:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11/E.11__004_forces.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.11 — First-Practical Entry and Pattern-Use Discoverability Discipline"
   - "E.11:3 — Forces"
-line_start: 126906
-line_end: 126919
+line_start: 127327
+line_end: 127340
 dependencies:
   - "A.22.CGUS"
   - "C.2.1"
@@ -44,6 +44,6 @@ keywords:
 | Bounded search | Several entries may remain plausible, so comparison needs a stop and a recoverable wrong-turn return rather than one perfect first guess. |
 | Durable reliance | Only a named later review, replay, audit, automation, or costly decision justifies addressable comparison history. |
 | No duplicate canon | README, architectural reference, ToC, retrieval, expanded cases, and local `Problem frame` sections keep different jobs. |
-| Didactic continuity | A public entry gives a readable example or walkthrough, not only a PatternID list. |
+| Didactic continuity | A practical entry lets the reader recognise the question, see what can be obtained and choose where to start. A walkthrough can clarify a choice still open after the short entry. |
 | Corpus evolution | Repair the smallest affected entry and the publications or uses that depend on it when a direct pattern's result, boundary, or recognition condition changes. |
 

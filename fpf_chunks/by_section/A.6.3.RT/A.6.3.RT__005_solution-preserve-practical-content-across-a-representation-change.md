@@ -6,12 +6,12 @@ section_id: "A.6.3.RT:4"
 section_title: "Solution — preserve practical content across a representation change"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT/A.6.3.RT__005_solution-preserve-practical-content-across-a-representation-change.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.3.RT — Representation Transition: Change Representation of the Same EntityOfConcern"
   - "A.6.3.RT:4 — Solution — preserve practical content across a representation change"
-line_start: 22376
-line_end: 22578
+line_start: 22498
+line_end: 22700
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -51,11 +51,11 @@ keywords:
 
 #### A.6.3.RT:4.1 - Ordinary representation move
 
-Start with the supplied target if there is one. Build or repair only what the intended use requires.
+Start with the supplied target if there is one. With only a representation, compare the same mark or connection in other positions or nearby material. Try a reading that fits those uses. Where possible, trace how it was made and what someone does with it. Try changing it in a copy. Apply each plausible reading and look for a difference in what someone would do or observe. Check the intended meaning against the source convention and actual performance against the work or its traces. Without that link, offer the reading as a proposal and identify an observation that could test it. Keep supported alternatives and the question they raise (§5.2.b, A.6.3.RT.OE §4.1.1). Build or repair only what the intended use requires.
 
 1. What does the user need to compare, inspect, traverse, calculate, communicate or replay? Can they read the notation?
 2. Locate the source. Recover the givens and unfinished work, including constraints, claims, commitments, uncertainties and references that matter. Keep unknowns visible.
-3. Which operation could the user perform in a familiar form and medium? Work back from its result. What would the inputs have to mean for that result to answer the question? Can you obtain them from the source without already knowing the answer?
+3. For an open question, try arranging the material by time, source or participant and follow a gap or unexpected grouping (A.6.3.RT.OE §4.1.1). For a given question, try an operation the reader already uses for a similar result. Trace it back to its inputs. What would the inputs have to mean for that result to answer the question? Can you obtain them from the source without already knowing the answer?
 4. Choose the form and medium. Arrange the inputs so the user can [recognise and combine them](https://fpf.tools/A.6.3.RT.OE:4.3). Show how to form and read the expression, including any unfamiliar use of position, timing or marks. For a physical arrangement or learned representation, what warrants the reading here?
 5. Compare with the source. What survived? What stands out, moved, disappeared or became harder to recover? Which apparent links did the representation introduce?
 6. Follow the operation through to the conclusion or decision the user needs. For a general claim, show how it follows from the subject rules under the stated conditions. Where a trial can settle a remaining question about use, perform the operation under the conditions that matter. Which part of the arrangement helped or got in the way?
@@ -66,11 +66,11 @@ For a supplied target a grounded judgement can suffice. For a new one provide th
 
 **What should I put together?** Trace a comparison back to where you had to search for its other term. Group the entries by the relation you used to find it. What else must match for the comparison to hold? Keep that condition with the entries. If finding the relation itself takes most of the work, [prepare the part that stays fixed across uses](https://fpf.tools/C.40:4.6). What change would require you to do it again?
 
-**From a practice to a formula and back.** Which part of the work could you do with a formal rule? What did you have to decide to write the rule? To explain it, start with what the practitioner will have before making those decisions. [Recover those decisions and the choices that follow](https://fpf.tools/A.6.3.RT.OE.LR:4.4.1). When the task is to discover what to require, beginning the explanation with the requirement gives the reader the answer.
+**From a practice to a formula and back.** Which part of the work could you do with a formal rule? What did you have to decide to write the rule? To explain it, start with what the practitioner will have before making those decisions. [Recover those decisions and the choices that follow](https://fpf.tools/A.6.3.RT.OE.LR:4.4.1). If readers must decide what the rule should specify, follow the work it will guide. Vary a feature the proposed rule ignores. If the same answer now prevents someone from proceeding, trace the difficulty to what they could have noticed before choosing. Showing the finished rule first can make that decision for them.
 
 **Which way should I read the relation?** Suppose you know which outcomes each action could produce under which conditions. Group the entries by outcome, keeping their conditions. You can now look up candidate explanations of an observed result or means to a desired end. To guarantee the end in one step, return to the entries for each candidate action. Can you take it in time in every situation still possible? Must it finish with an acceptable result in each? A missing entry rules out a possibility only where the source is complete. If no single step suffices, [work back from what would let you finish](https://fpf.tools/C.39.INV:4.3).
 
-If the language cannot express a needed distinction, change languages or design signs and formation rules. Use A.6.0 for reusable terms and laws, A.6.1 to declare operations.
+If the language cannot express a needed distinction, look for cases that would appear alike but need different answers or share no usable action. Which difference would rule out an otherwise possible answer or action? Try a separate position, a mark or an added condition for it. Say when to use it, how it combines with existing signs and what the reader can infer. Try the cases together and include one where the information is missing if that can happen. Change languages if necessary. Use A.6.0 for reusable terms and laws, A.6.1 to declare operations.
 
 The following questions can guide a compact note; retain only entries needed to interpret or use the target:
 
@@ -219,7 +219,7 @@ What does silence about a condition mean? An extract may leave joint operation t
 
 ##### A.6.3.RT:4.5.c - Decode-mediated entry
 
-For a decoder, recover the source about the same concern, the decoding or access relation and evidence of recovery for this use. Which comparison could the decoder itself have supplied? Vary what it contributes while holding the encoded material fixed. A successful reading alone cannot locate that ability in the encoder.
+For a decoder, recover the source about the same concern, the decoding or access relation and evidence of recovery for this use. Which comparison could the decoder itself have supplied? Trace the answer back through the decoder to its inputs and learned or supplied rules. Could the same decoder obtain it without the feature credited to the encoder? Where a comparison is possible, vary the decoder while holding the encoded material fixed. With the decoder fixed, try changing the relevant input distinction while keeping other clues comparable. Identify what each change actually tests. A successful reading alone cannot locate that ability in the encoder.
 
 A latent region, embedding, probe, rendering or publication may suggest where to look. Bound use by the evidence (§4.1). Some readings remain exploratory, report-only or unavailable. For exact reliance establish C.2.1 identity at both ends and recover `v` and its source dependencies (§4.2).
 

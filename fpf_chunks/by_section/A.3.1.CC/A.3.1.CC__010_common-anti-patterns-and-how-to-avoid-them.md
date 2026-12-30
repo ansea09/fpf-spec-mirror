@@ -6,12 +6,12 @@ section_id: "A.3.1.CC:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.CC/A.3.1.CC__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.1.CC — Check the Coherence of a Method Claim"
   - "A.3.1.CC:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 12368
-line_end: 12377
+line_start: 12487
+line_end: 12496
 dependencies:
   - "A.10"
   - "A.15.8.MS"

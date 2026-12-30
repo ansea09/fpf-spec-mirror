@@ -6,12 +6,12 @@ section_id: "A.3.1.MI:5"
 section_title: "Archetypal Grounding - Workplace Introduction and Revision"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MI/A.3.1.MI__007_archetypal-grounding-workplace-introduction-and-revision.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.1.MI — Introduce a Method into Practice and Decide What to Keep or Change"
   - "A.3.1.MI:5 — Archetypal Grounding - Workplace Introduction and Revision"
-line_start: 13044
-line_end: 13085
+line_start: 13143
+line_end: 13208
 dependencies:
   - "A.3.1"
   - "A.3.1.FT"
@@ -62,4 +62,28 @@ The adaptation account records when the joint-review change was chosen and when 
 **Example of one change affecting both the review and how newcomers learn it.** Suppose a service can now check every report and sends reviewers only the entries it flags. The service selects what to investigate. Newcomers practising on that queue lose the opportunity to decide where to look in a complete, unmarked report. Check the incoming reports independently. Include reports absent from the queue and unflagged entries in reports that did reach it. Did a discrepancy escape both the service and the reviewer? Separately, can a newcomer detect a discrepancy before seeing the flags? If independent detection matters, test it even if the service has caught every error observed so far.
 
 A team that still needs independent review could keep the service in use and reserve some complete reports for supervised practice before revealing the flags. Keep the qualified release review in place. Check whether the team can do both jobs in time. If the service is intended to take over detection permanently, reconsider what each reviewer must still be able to do, including during an outage.
+
+#### A.3.1.MI:5.3 - Which review completed the introduction?
+
+Here `Calibration-Team-B` wants to reduce mixed-unit release escapes. It selects admitted target Method `M-Unit-Review-1` from A.3.1.MV for a D30–D60 bounded attempt; candidate target `C-M-Unit-Review-Approx-1` remains outside. The changed target subjects are MethodDescription edition 4, its repaired representation, verified conversion-table System `ConversionTable-B`, and the assigned pre-release review Work. Separate claim-bearing results state the intended local selection and support conditions. No new organizational System or selected structure is inferred from the team label.
+
+The introduction strategy is separately admitted Method `M-Introduce-Unit-Review-1`: configure the description and representation, establish and check table access, brief the reviewer on the changed distinctions, and observe one review. `MethodDescription-Intro-B-1` has that admitted Method as its one `EntityOfConcern`, and A.3.2 classifies it as a `U.MethodDescription`; `WorkPlan-Intro-B-1` separately schedules this bounded use. Neither episteme is the target Method or the later review Work.
+
+`CDI-R22-1` names holder `Reviewer-22`, calibration-report-review Work, the mixed-unit report envelope, baseline detection results, target four-of-four seeded unit cases, supervised practice and representative transfer Work, qualification evidence, and currentness through D60. A.3.1.MI consumes this result; it neither treats attendance as capability nor performs the development.
+
+`MethodEngineer-B` is independently admitted as an Agent for local Method-configuration Work. `ASG-Intro-B-1` is an obtaining occurrence of the declared `MethodConfigurationAssignment` species: its holder is `MethodEngineer-B`, and its assigned-kind participant is `MethodConfigurationRoleKind` from the species' admitted local kind domain. Its extent is D30–D60 and covers `W-Intro-B-1`; the species' predicate and identity conditions are assumed satisfied in this constructed case. Independently obtaining permission `PERM-Intro-B-1` permits `MethodEngineer-B` to configure `MethodDescription-4`, `Representation-4`, and `ConversionTable-B`. In this example the local review rules also permit `MethodEngineer-B` to brief `Reviewer-22` and observe the subsequent review within the D30–D60 window. Release authority remains with `ReleaseDecider-B`; neither assignment nor permission transfers it to the reviewer, engineer, or tool.
+
+`W-Intro-B-1` is admitted as authorized Work by `MethodEngineer-B` in the containing System `Calibration-Team-B`. It enacts `M-Introduce-Unit-Review-1`. The engineer configures the selected description and representation, establishes access to `ConversionTable-B`, briefs the reviewer and records the assignment and authority boundary. To finish the introduction, the engineer must still observe a review. If access configuration fails, the attempt still took place but the intended access was not established. If the briefing or sequence proves unusable while the target Method remains adequate, check the introduction Method, its description `MethodDescription-Intro-B-1` and the schedule in `WorkPlan-Intro-B-1` to locate the problem.
+
+In `Calibration-Team-B`, `Reviewer-22` enacts `M-Unit-Review-1` in `W-B-Review-1`, detects a seeded discrepancy after unit conversion and stops the release recommendation. The review takes fourteen minutes and one lookup. Observing this independently admitted Work completes the engineer’s `W-Intro-B-1`.
+
+One reviewer used the Method and caught the discrepancy. Did the reviewer find the Method acceptable? Was the report corrected? In this example the reviewer also endorsed the procedure and the team verified the corrected report. Neither step required adapting the Method. This shows feasibility for the observed review during introduction. Sustained use remains unknown.
+
+Would the next review still fit the available time? Return `keep` for the D30–D60 attempt if the conditions for continuing in §4.1 still hold. Fourteen minutes on one review gives no upper bound for the next. Whether either Method reduced release escapes requires a causal comparison (C.28).
+
+If table access failed, return the support-gap account and any warranted correction to the maintained A.15.8.MS result. If the introduction sequence or briefing failed, return the observation to the maintained claim in `M-Introduce-Unit-Review-1`, `MethodDescription-Intro-B-1`, or `WorkPlan-Intro-B-1` and keep the target result separate. After `CDI-R22-1` expires, check what the next review requires. Another current qualification for the same reviewer and mixed-unit reports can support the assignment if the applicable rule accepts it. A use that requires `CDI-R22-1` itself must wait for a valid basis for that use. Qualifying the reviewer today leaves the cause of any capability change open. If later Work changed reusable target or introduction semantics, reopen A.3.1.MV for the affected Method.
+
+If the failed lookup path has two proposed later repairs that the available evidence cannot distinguish, and no useful comparative observation is obtainable before the current decision, return both options with that limit and keep the failed support route stopped. Return the account of the support failure, any contradicted claim and the options to A.15.8.MS. This completes the current introduction decision. Check what comparison is already due before weighing the value of any additional study against its full burden.
+
+For `Reviewer-23`, `CAP-R23-1` already covers the Work, mixed-unit reports, detection measure and time window with representative evidence (`A.2.2`). The engineer repairs and checks table access under configuration permission. Separately observed later review Work uses that access successfully. Keep the repair where these conditions suffice. No capability change is required or claimed here, so no CDI result is due. Recheck an expired qualification under `A.2.2`. Open development separately if a change of Work requires it.
 

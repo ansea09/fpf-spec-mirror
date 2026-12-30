@@ -6,12 +6,12 @@ section_id: "C.35:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.35/C.35__003_problem.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.35 — Assess Generated or Discovered Results for Architecture Use"
   - "C.35:2 — Problem"
-line_start: 93856
-line_end: 93869
+line_start: 94061
+line_end: 94074
 dependencies:
   - "A.22"
   - "A.6.M"
@@ -57,7 +57,7 @@ These results can expose candidate decompositions, relation gaps, hidden invaria
 
 C.35 handles the gap between result identity and architecture use. It first asks what the result is; which claim, represented object, or proposed organization it carries; whether representation or publication distinctions matter; and which architecture use is proposed. It then asks only the questions belonging to the result's branch:
 
-- A transformation names its source and result objects, trace, preservation, and loss.
+- For a transformation, identify the source and result. Compare what a recipient could infer or do using each. Trace the steps between them to establish what carried over and locate any loss (§4).
 - A discovery names its observation or extraction basis, what is observed, inferred, or unknown, the covered and unexplored region, uncertainty, and validation.
 - A generative proposal names its constraints, proposed organization or claim content, known omissions, and validation needs; identify the source of a constraint when its authority or edition matters to the recipient. A claim to preserve structure also needs an identified baseline.
 

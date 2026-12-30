@@ -6,12 +6,12 @@ section_id: "C.36:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36/C.36__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.36 — Cultural Evolution and Cultural-Evolution Engineering"
   - "C.36:5 — Archetypal Grounding"
-line_start: 94366
-line_end: 94468
+line_start: 94577
+line_end: 94681
 dependencies:
   - "A.1"
   - "A.10"
@@ -65,7 +65,7 @@ For example, a dance school asks how earlier festival feedback might change what
 
 **Example of choosing where to intervene in transmission.** A music school wants new ensemble leaders to be able to bring players in silently at a concert. The method uses a preparatory gesture that lets the players anticipate the beat on which they enter. In rehearsal a spoken count also works. Six of twelve leaders use the gesture in their recorded rehearsals. Should the school change which rehearsals trainees observe, change the teaching or keep the present arrangement?
 
-Suppose the school gives trainees recordings of the twelve rehearsals. If the camera shows only the players, it leaves the six silent cues out of view. Check what other opportunities they have to see the leader. With only those recordings, changing the camera angle can make the gesture available. That change addresses access. It still leaves the school to find out what the trainees can do.
+Suppose the school gives trainees recordings of the twelve rehearsals. If the camera shows only the players, it leaves the six silent cues out of view. Check what other opportunities they have to see the leader. If these are the only views, the old recordings cannot show the missing gestures. For a new rehearsal, frame the leader as well as the players and check that the preparation is visible when a silent cue occurs. That change addresses access to the new performance. It still leaves the school to find out what the trainees can do.
 
 Suppose instead that all twelve recordings show the leaders clearly. In a trial with the players, trainees imitate the downbeat but omit the preparation. The players enter late. The complete cue was visible. To tell whether trainees noticed the preparation then, look for evidence from that viewing. On a new recording ask what lets the players time their entry, before mentioning the preparation. Naming it first tests prompted recognition. Have them compare entries with and without the preparation, then conduct a new entrance and listen to the result.
 
@@ -91,7 +91,7 @@ A festival uses “contemporary” for performances, a way of teaching and a bod
 
 Identify the variant in the festival archive. Agree with teachers which features students must practise for the class to count. If the point is to coordinate a duet lift, a class practising only the floorwork in the same clip does not qualify. Recover from lesson records which classes taught the lift. Check the correspondence again if the choreography or syllabus changes (§4.1).
 
-The programme also uses labels such as “prog”, “post-prog”, “hip-hop”, “battle” and “TikTok dance”. Does “school” identify the institution or what it teaches? What counts as “technique” or enters the “canon”? For a poster series, the jury asks for a new scene in the earlier visual style. A designer depicts the same scene in a different style. The designer has preserved the subject while changing what the jury asked to retain. Ask which features the jury will judge (§4.1). A trend in timing need not track a trend in pitch intervals.
+For a festival listing by school, check which entries go together. Would the same institution qualify if it taught a different technique? Would another institution teaching this technique qualify? For a poster series, the jury asks for a new scene in the earlier visual style. A designer depicts the same scene in a different style. The designer has preserved the subject while changing what the jury asked to retain. Ask which features the jury will judge (§4.1). A trend in timing need not track a trend in pitch intervals.
 
 Suppose the festival needs six of its eight partner classes to teach the variant before it commissions a shared rehearsal. The timetable lists all eight classes, the archive records 90 plays of the clip, and judges scored the festival performance highly. These records can support scheduling, a report on recorded plays and an account of jury recognition. To make the rehearsal decision, count distinct partner classes in which the variant was taught during the agreed period. If six distinct partner classes document teaching it, the festival can commission the rehearsal on that criterion. Two confirmations and six outstanding reports justify saying that at least two classes taught it. After the period closes, suppose three classes confirmed teaching and three established that they taught no session using the variant. Even if both remaining classes taught it, the total could reach only five. The target was missed. If the period is still open, check which classes have time to teach and which share an instructor or a session before committing the festival. To credit the clip with a change, trace which part teachers used and how it changed their teaching. They might already have taught that way.
 
@@ -161,4 +161,6 @@ A reviewer explains when to seek new sources (C.39.SMS §5.1). Each new author s
 Can we expect explanations in at least three fifths of the new reviews? For the earlier overlap `t` in §4.2, the response rates were `2t` and `1−2t`. At the proposed exposure the expected share is `1/4 + t`. With the rates fixed, it suffices to establish whether at least 35% of all authors both saw and supplied an explanation. If each new review instead becomes equally likely to serve as the next model, repetition carries the difference in starting shares forward. Reversal preserves its size but reverses its sign at every step.
 
 An author may learn to explain the choice while a specialist does the searching. To study independent action, vary whether a new source is needed and keep access comparable. Observe who decides to seek new sources and who does the searching before offering a prompt (E.23.CDI §4.2.2).
+
+Now suppose the reviews often ask, “Which earlier designs did you miss?” but give newcomers no way to find them. Try removing the question from the examples. Authors might still be instructed to flag omissions and turn the instruction itself into a question. Keep the job of helping new designers examine the alternatives the same. Try two instructions, each with and without the example. One tells reviewers to flag omissions. The other tells them to check for omissions and show how they searched, including when they found none. Compare first drafts before any corrections. A reviewer might trace the chosen feature back to the first proposal that introduced it and inspect competing proposals from that stage. To test transfer, give the next author a different project to review before mentioning omissions. Check what they notice and how they look. Then, if needed, ask them to look specifically for missed designs. Compare with what they could already do under comparable conditions and account for other help before attributing a gain to the review. Use project records to check for omissions. Some projects may already cover the alternatives. Count an unwarranted addition as well as a missed design. Punctuation alone tells us little about what the successor can do.
 

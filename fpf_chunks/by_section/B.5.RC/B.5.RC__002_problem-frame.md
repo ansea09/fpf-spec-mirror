@@ -6,12 +6,12 @@ section_id: "B.5.RC:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RC/B.5.RC__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.RC — Recover a Construction from Its Description"
   - "B.5.RC:1 — Problem frame"
-line_start: 54055
-line_end: 54064
+line_start: 54115
+line_end: 54124
 dependencies:
   - "A.6.3.RT"
   - "B.5"
@@ -28,7 +28,7 @@ Use this pattern when a description points to a result you need, but you cannot 
 
 Here, a **construction** is a way of obtaining an object by applying operations to given objects. In a mathematical construction, those operations form mathematical objects. In an assembly method, they may produce a design or a physical assembly; identify which result the description promises. The relevant practice supplies the operations and their application conditions.
 
-**First useful move.** What must the recipient be able to use? Find where the description first takes that result for granted. Go back to the last point where it was missing. What changed between those two points, and which operation could make that change?
+**First useful move.** What must the recipient be able to use? Look for the first step that needs the result. Try that step with what the description has supplied so far. See which inputs or instructions you still lack. If the result is assumed from the start or only its desired properties are stated, compare what the task supplies with what the recipient needs (§4.4). Look for a permitted operation that could supply the difference (§§4.1–4.3).
 
 This method needs access to the description and enough subject knowledge to interpret its objects and rules. Use an adequate known construction. If you must invent a method, start from the first effect the missing operation must supply ([C.39.INV §4](https://fpf.tools/C.39.INV:4)).
 

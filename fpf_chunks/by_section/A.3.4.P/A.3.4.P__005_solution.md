@@ -6,12 +6,12 @@ section_id: "A.3.4.P:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.4.P/A.3.4.P__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.4.P — Transformation Wording Repair: Recover Objects and Claims"
   - "A.3.4.P:4 — Solution"
-line_start: 15321
-line_end: 15419
+line_start: 15443
+line_end: 15541
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -66,7 +66,7 @@ Restore the change situation in this order.
 4. **Recover the neighboring claims the passage needs.** A way of doing, performed Work, a flow structure and evidence for a result require different objects and relations. Use the selection table in 4.2 for those questions.
 5. **Use the governing relation for each neighboring value.** A neighboring object keeps its own kind and governor; state its relation to the transformation, changed referent, work, architecture candidate, or receiving use instead of placing it inside a transformation record.
 6. **Rewrite after kind and relation recovery.** Keep ordinary domain wording when it conveys the recovered kind and relation unambiguously. Keep quoted source wording within its supported source use. Use F.19 to preserve the complete claim while removing unnecessary apparatus; an unresolved meaning leaves the dependent wording unresolved.
-7. **Make the next use recoverable.** The reader should be able to use the identified object or claim under its subject pattern, retain the bounded source use, or recognize the missing basis that limits the claim.
+7. **Make the next use recoverable.** Try the rewritten sentence in the reader’s job. What could they trace, calculate or decide from it? Compare their grounds with what the source actually offers. For an account of a change, follow the report back to how it was produced. If the report sums changes over an interval, distinguish the net result from whether a change occurred at any point. Check what could have offset it and whether the record would reveal that sequence. Could a different event, or no change at all, have produced it (§4.4.1, A.3.4 §4.1.1)? Can the reader tell which event occurred, or see why that question is still open? Keep the route back to the applicable rule, original use or missing evidence.
 
 #### A.3.4.P:4.1 - TransformationWordingRepair note
 
@@ -95,7 +95,7 @@ TransformationWordingRepair:
 
 Use the actor and influence tests in 4.4 only for the claims represented in those fields.
 
-If an episteme asserts possible, intended, planned, modelled, predicted, or actual change, identify that episteme separately through C.2.1 when the passage concerns that assertion. Empirical grounding remains optional and, when used, has its own relation; neither the assertion nor its grounding relation substitutes for the actual transformation basis. Use the governing subject pattern's requirements when creating a project record, gate decision, work plan, or work occurrence.
+If an episteme asserts possible, intended, planned, modelled, predicted, or actual change, identify that episteme separately through C.2.1 when the passage concerns that assertion. Empirical grounding remains optional and, when used, has its own relation; neither the assertion nor its grounding relation substitutes for the actual transformation basis. Use the governing subject pattern to establish what to record for a project, how to decide whether an action may proceed, how to plan the work or how to establish what actually took place.
 
 #### A.3.4.P:4.2 - Subject pattern selection
 

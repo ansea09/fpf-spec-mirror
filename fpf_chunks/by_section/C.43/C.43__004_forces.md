@@ -6,12 +6,12 @@ section_id: "C.43:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__004_forces.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.43 — Control a Process: Coordinate Planning and Correction"
   - "C.43:3 — Forces"
-line_start: 109869
-line_end: 109881
+line_start: 110235
+line_end: 110247
 dependencies:
   - "A.12"
   - "C.11"

@@ -6,12 +6,12 @@ section_id: "G.13:5"
 section_title: "Extensions (pattern‑scoped; non‑core)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.13/G.13__006_extensions-pattern-scoped-non-core.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.13 — External Interop Hooks for SoTA Discipline Packs (conceptual)"
   - "G.13:5 — Extensions (pattern‑scoped; non‑core)"
-line_start: 160629
-line_end: 160698
+line_start: 161111
+line_end: 161180
 dependencies:
   - "A.18"
   - "A.19"
@@ -92,7 +92,7 @@ Use `GPatternExtension` blocks with stable **PatternScopeId**s for provider- and
 
 **Notes (wiring-only):**
 
-* A selected embedding-based method supplies the transformation and its qualification for the receiving relation. Cite that method and its edition with the applicable `ScaleEmbeddingSpec` and `NormalizationMethod` references.
+* A search by similarity can suggest records worth examining. To evaluate a matching rule, have the relation judged from the sources independently of the proposed matches. Compare those judgements with the matches. Include cases on the same topic that differ in the claim, its direction or the conditions of use. To look for omissions, take a sample from the source collection without using the search results. Judge relevance from the records, then check which relevant ones the search missed. Limit the finding to the cases examined unless you can justify extending it. Give the transformation and the grounds for using it for this relation. Cite that method and its edition with the applicable `ScaleEmbeddingSpec` and `NormalizationMethod` references. To test sensitivity to evidence, hold the claim fixed, vary its support enough to change the warranted conclusion and compare the responses. If the task also tests finding the claim and its evidence unaided, first give the source without identifying either passage and check what the reader finds (§12).
 
 #### G.13:5.3 - `G.13:Ext.EntityResolutionAndAliasDocking`
 

@@ -6,12 +6,12 @@ section_id: "A.3.1.QM:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.QM/A.3.1.QM__002_use-this-when.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.1.QM — Qualify a Method for Its Intended Contribution"
   - "A.3.1.QM:0 — Use This When"
-line_start: 11699
-line_end: 11719
+line_start: 11816
+line_end: 11836
 dependencies:
   - "A.3.1"
   - "A.3.1.CC"
@@ -39,7 +39,7 @@ Do not use qualification wording to admit a candidate account as a Method, to es
 | --- | --- |
 | identified Method subject | A Method already identified under `A.3.1`; A.3.1.QM judges bounded use without repeating identity. |
 | candidate-account subject | An episteme about a possible Method whose unresolved identity conditions remain visible throughout qualification. |
-| individual contribution | The result or preserved condition expected from enacting the Method or proposed reusable way under the stated use, rather than the success of a whole arrangement. |
+| individual contribution | What the Method or proposed way itself is expected to deliver, enable or keep within limits in this use, including when each is needed. Success of the whole arrangement is a separate question. |
 | local connection | An input/result, schema-correspondence, or adapter-feasibility claim whose truth does not depend on choosing one whole synthesis. |
 | individual qualification | A bounded result covering contribution, applicability, inputs/results, attributable time or burden, capability, support, authority/access, evidence, source limits, and stop. |
 | architecture question | A claim about combined allocation, timing, composition, Work overlap, provider arrangement, authority distribution, or another several-structure relation. Use C.32.MWA.PP when such a question needs resolution. |

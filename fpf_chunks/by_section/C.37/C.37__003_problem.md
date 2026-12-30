@@ -6,12 +6,12 @@ section_id: "C.37:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37/C.37__003_problem.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.37 — Select and Use Representations for One Action"
   - "C.37:2 — Problem"
-line_start: 94590
-line_end: 94603
+line_start: 94804
+line_end: 94817
 dependencies:
   - "A.10"
   - "A.2.4"
@@ -40,7 +40,7 @@ keywords:
 
 Representations are useful because they foreground different things. A workflow diagram may expose order while hiding effort. A work plan may expose intended timing while saying nothing about actual performance. A work record may expose an observed breakdown while saying nothing about whether a proposed change will repair it. A graph may support traversal or calculation while omitting distinctions needed by a receiving decision.
 
-The practical question is therefore not “which representation is best?” It is “which candidate result may this receiver use for this action, for which claim, under which limits, and what result makes that use available?”
+Suppose the team must promise a finish date. A drawing gives the order of the steps. Even a good duration estimate for each step may leave out the time spent waiting for a shared machine. The team needs to know which sources can support the promise together and what to find out before making it.
 
 Five recurrent shortcuts substitute other facts for the grounds the use requires:
 

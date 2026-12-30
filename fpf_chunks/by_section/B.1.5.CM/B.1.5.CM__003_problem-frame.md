@@ -6,12 +6,12 @@ section_id: "B.1.5.CM:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.CM/B.1.5.CM__003_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.1.5.CM — Construct and Qualify a Composite Method"
   - "B.1.5.CM:1 — Problem Frame"
-line_start: 48686
-line_end: 48691
+line_start: 48735
+line_end: 48740
 dependencies:
   - "A.3.1"
   - "B.1.5"

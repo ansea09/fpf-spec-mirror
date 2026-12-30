@@ -6,12 +6,12 @@ section_id: "B.3:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.3/B.3__011_consequences.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.3 — Is This Claim Supported for This Use? — Trust and Assurance Calculus"
   - "B.3:9 — Consequences"
-line_start: 50933
-line_end: 50948
+line_start: 50986
+line_end: 51001
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -50,6 +50,6 @@ keywords:
 **Trade-offs**
 
 - B.3 supplies no convenient universal number. A project must use the domain model that gives its inputs meaning.
-- Some assurance questions remain unresolved until a dependency model, calibrated mapping, or domain requirement is supplied.
+- Some assurance questions remain unresolved until the assessor can justify the dependence model, establish the calibration of the mapping or establish what the receiving practice counts as adequate.
 - Reusable replay records can add cost; include them when the receiving use needs them.
 

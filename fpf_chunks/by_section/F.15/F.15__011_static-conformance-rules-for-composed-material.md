@@ -6,12 +6,12 @@ section_id: "F.15:9"
 section_title: "Static conformance rules for composed material"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.15/F.15__011_static-conformance-rules-for-composed-material.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.15 — Static and Regression Conformance Harness for Naming and Semantic Unification"
   - "F.15:9 — Static conformance rules for composed material"
-line_start: 150391
-line_end: 150431
+line_start: 150818
+line_end: 150858
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -80,7 +80,7 @@ A cited F.9 Bridge has two exact endpoint cells, one exact relation-semantic pro
 
 For a claimed use of the Bridge identify the direction, correspondence rule and loss tolerance. A C.2.1 suitability claim can be affirmed or denied. Where neither is warranted leave the question open. Use A.10 for ordinary reliance and B.3 for a named assurance claim.
 
-For a use through several Bridges, follow F.9:14.7. State the direction of use at each link, the rule for using them together and the cumulative effect on the receiver’s decision. Two signed shifts of +0.4 satisfy a local tolerance of 0.5 each and exceed a final tolerance of 0.5 together. Established cancellation may meet the final tolerance. The chain can thus support a particular use. A claim that a direct A-to-C Bridge obtains has its own predicate test.
+For a use through several Bridges, follow F.9:14.7. State the direction of use at each link, the rule for using them together and the cumulative effect on the required conclusion, action or grounds. On one additive scale with the same unit and direction, two successive offsets of +0.4 satisfy a local tolerance of 0.5 each and exceed a final tolerance of 0.5 together. Established cancellation may meet the final tolerance. The chain can thus support a particular use. A claim that a direct A-to-C Bridge obtains has its own predicate test.
 
 **SCR-F15-S13 (Cross-local locality).**
 Use F.9 only for different `<ReferenceScheme, LocalSenseClaim>` projections and one named current correspondence use. Same-projection expression reuse stays with designation; different projections do not themselves establish a relation; when no current correspondence use exists, add no Bridge or bounded-use claim.
@@ -89,7 +89,7 @@ Use F.9 only for different `<ReferenceScheme, LocalSenseClaim>` projections and 
 A status-shaped item resolves through F.10 or another applicable status rule to the exact family and value definitions, target, scope, window, source condition, and intended use. Adjective, time, scale, phase, confidence, row presence, or display label creates no status family, value, assurance, gate decision, or evidence use.
 
 **SCR-F15-S15 (System-role-kind relation preservation).**
-Every exact incompatibility, monotonic kind order, residual qualification, bundle, requirement, or selected `SystemRoleKindRelationStructure` remains an independently identified relation occurrence or selected structure. A description or convenient fused name creates neither another system-role kind nor an assignment or performed Work.
+Keep each admission substitution, incompatibility, monotonic kind order, residual qualification or joint-admission bundle as an independently identified relation occurrence. Preserve any selected `SystemRoleKindRelationStructure` as a structure. Keep the entry rule that calls for an assignment distinct from a rule allowing a substitute (A.2.7 §4.2). A description or convenient fused name creates neither another system-role kind nor an assignment or performed Work.
 
 **SCR-F15-S16 (Rule and locator boundary for non-naming claims).**
 Assignment, work, result, evidence, source, publication, currentness, assurance, gate, decision, method, capability, policy, structure, and subject-relation claims cite the rule that defines or tests each exact claim and the PatternID that locates it. When a rule fails, re-evaluate that subject claim under the rule; an F.15 result neither decides nor absorbs the claim.

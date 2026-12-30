@@ -6,12 +6,12 @@ section_id: "A.6.P.WMR:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P.WMR/A.6.P.WMR__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.P.WMR — Relation Recovery for Method and Work Claims"
   - "A.6.P.WMR:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 25522
-line_end: 25533
+line_start: 25654
+line_end: 25665
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -44,5 +44,5 @@ keywords:
 | Result record as result relation | A report, log, or evaluation-result episteme is treated as the changed entity, work, or direct subject relation. | The repaired claim identifies the episteme and its claim content, then keeps any work, change, measurement, or evaluation relation separate. |
 | Local id used as ontology | A project id or assertion id is cited where the `RelationKind`, obtaining predicate, relation-declaration episteme, or `SubjectPatternLocator` is needed. | Name the token and its reference scheme or resolver; keep any occurrence, assertion episteme, and local id separate. When no current predicate source exists, return the established `missing-governor` result. |
 | Missing governor hidden by hypernym | A broad word makes an unresolved relation look complete. | The repaired result records participants, proposed predicate, obtaining question, affected use, and absent definition, applicability, or occurrence rule; a future definition need is optional. |
-| Composition by proximity | Shared work, time, flow, or referent is treated as transformation composition. | The repaired result keeps independently identified transformations and returns the composition blocker. |
+| Composition by proximity | Shared work, time, flow, or referent is treated as transformation composition. | Keep the independently identified transformations and test composition under §4.5. State the result this supports or what prevents the conclusion. |
 

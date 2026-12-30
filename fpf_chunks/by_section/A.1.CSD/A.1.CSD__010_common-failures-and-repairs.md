@@ -6,12 +6,12 @@ section_id: "A.1.CSD:8"
 section_title: "Common Failures and Repairs"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.CSD/A.1.CSD__010_common-failures-and-repairs.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.1.CSD — Discovering Systems That May Bear Consequences"
   - "A.1.CSD:8 — Common Failures and Repairs"
-line_start: 4739
-line_end: 4751
+line_start: 4831
+line_end: 4843
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -44,7 +44,7 @@ keywords:
 | Actor-list substitution | The search repeats owners, users, operators, or interface participants. | Begin from possible changes and trace beyond the current list. |
 | Mention inflation | Every nearby entity is called affected. | Require a possible or observed changed state or characteristic and a receiver connection. |
 | Affectedness as kind or role | A bearer is assigned a new universal category or duty. | Keep affectedness in qualified claim content; use existing kinds and direct relations. |
-| Diagram proof | An arrow or model edge is treated as an obtaining relation. | State its status, participants, conditions, support, and uncertainty. |
+| Diagram proof | An arrow or model edge is treated as an obtaining relation. | Check the key or ask the author what the arrow stands for. Test that relation under its own rule (§4.1, step 5). For a transfer, trace what each side could supply or receive. For an actual transfer, establish what passed between them. State the status, participants, conditions, support and uncertainty (§4.1). |
 | Collection-to-System jump | A population, fleet, community, or aggregate is treated as one acting whole. | Apply A.1/C.13 to the exact candidate whole or retain the collection. |
 | Scale trump card | One constituent or larger whole receives automatic priority. | Preserve each consequence coordinate; route any comparison or priority claim to its owner. |
 | Universal assessment form | Every case must fill a domain-sized template. | Return the thin account that supports the receiving use and name the residual. |

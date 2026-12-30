@@ -6,12 +6,12 @@ section_id: "C.30.AD:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.AD/C.30.AD__003_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.30.AD — Architecture Description Adequacy"
   - "C.30.AD:1 — Problem frame"
-line_start: 82308
-line_end: 82323
+line_start: 82488
+line_end: 82503
 dependencies:
   - "A.1"
   - "A.10"
@@ -80,7 +80,7 @@ Architecture practice needs descriptions that remain useful over time: multi-vie
 
 A description is not the architecture, an architecture relation that holds, or the selected structure. The same holon or relation occurrence can have several descriptions, and a description set can contain several separately identified epistemes. A description counts as `U.View` only while the E.17.0 conformance relation holds between that same episteme and one viewpoint episteme. Different views can hide, lose, coarsen, or emphasize different structures: for example functional, flow, control, module, interface, placement, information-custody, evidence-reuse, assurance, or scale structure.
 
-The first-minute practitioner can ask:
+**For a first reading,** take a sentence or a connection in a drawing that you would rely on. Try saying in the terms of the job what it tells you and about which equipment, method, work or account. Check your reading against the source and the conventions of the drawing. A record that two services can communicate may tell you little about which one must wait for the other. Use the questions below to follow the claim into its use.
 
 - What holon, obtaining `ArchitectureRelation` occurrence, or selected structure is this description about?
 - Which ClaimGraph, EntityOfConcern, and reference scheme identify the description?

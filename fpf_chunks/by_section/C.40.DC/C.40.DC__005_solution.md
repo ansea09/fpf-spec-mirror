@@ -6,12 +6,12 @@ section_id: "C.40.DC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.DC/C.40.DC__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.40.DC — Construct Directions with Support Configurations"
   - "C.40.DC:4 — Solution"
-line_start: 106262
-line_end: 106347
+line_start: 106622
+line_end: 106707
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -55,7 +55,7 @@ Work back from a required action to what the performer must be able to distingui
 * **Can we move the decision?** Find where the necessary information, competence and authority could meet in time. Move the information to the decision, move the decision where permitted, or supply the missing capability there. When moving work to a provider, recover what the recipient must tell them and how the recipient would handle a delay, refusal or wrong answer.
 * **Can we remove the dependence?** Take the situations that look alike to the performer at the time of choice. For each, list the actions that would work. Which actions remain in every list? If none do, could an earlier change make one action work throughout, or let the performer distinguish enough to choose ([C.43 §4.2](https://fpf.tools/C.43:4.2))? Check that the change still serves everyone owed a result. For successive decisions, keep a common way to continue wherever the person making the next decision cannot tell which earlier choice was made. If none works, reconsider the earlier choices and what will be known by then.
 
-**All our ways still work. What else could we devise?** For each way, ask what each step requires. What preparations made any of those conditions seem automatic ([B.5.PI §4.1](https://fpf.tools/B.5.PI:4.1))? Vary who will do the work or what they can obtain. Keep the intended use fixed. Could one change defeat them all? If each way would fail under a different condition, could those conditions arise together? If so, where would the last remaining way break down? If different ways would work but the choice comes too soon, what could the performer learn in time, or what common start would leave those ways open?
+**All our ways still work. What else could we devise?** For each way, ask what each step requires. What preparations made any of those conditions seem automatic ([B.5.PI §4.1](https://fpf.tools/B.5.PI:4.1))? Vary who will do the work or what they can obtain. Keep the intended use fixed. Try to defeat each way. If you can establish that a way works throughout, ask what it costs to maintain or what more it could supply (§4.3 below). To investigate shared failure, try combining one possible failure per way. Can they occur together, perhaps through the loss of a shared prerequisite? If so, locate where each way fails. If that combination is impossible, try others before ruling out joint failure. If different ways would work but the performer cannot tell which to use in time, try a common preparation and follow each possible reply, including silence, through the next choice (§4.3 above).
 
 Keep the obstacle and challenge the premise that makes it decisive ([B.5.QD.CF §4.3](https://fpf.tools/B.5.QD.CF:4.3)). What effect does the next operation need from that condition? Look for another source or another operation that can use what remains ([C.39.INV §4.3](https://fpf.tools/C.39.INV:4.3)). If the available moves all preserve the obstacle, try changing what you work on ([C.39.PAR §4.2](https://fpf.tools/C.39.PAR:4.2)). Test the new way against the old ones both where the condition holds and where it fails. Would the difference change what we should keep or develop? A useful change can also make [another task attainable](https://fpf.tools/C.40.NP:4.2).
 

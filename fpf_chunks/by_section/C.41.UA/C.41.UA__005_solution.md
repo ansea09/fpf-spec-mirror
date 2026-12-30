@@ -6,12 +6,12 @@ section_id: "C.41.UA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.UA/C.41.UA__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.41.UA — Use a Checklist to Answer Questions and Act on the Results"
   - "C.41.UA:4 — Solution"
-line_start: 108924
-line_end: 108976
+line_start: 109284
+line_end: 109336
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -30,7 +30,7 @@ A.15.10 supplies changed-premise recovery. The operation here uses that boundary
 
 **What is due now?** While planning, report what would follow from the proposal under its stated assumptions. Return the forecast to whoever can change the work ([C.41.OF §4.1](https://fpf.tools/C.41.OF:4.1)). If it leads to a change, follow the revised proposal forward again. Establish separately what was agreed, performed and observed.
 
-Identify what is being checked, which description or criterion applies, and the relevant time or condition. If the question is what to do, can you justify the same action under every interpretation the evidence leaves open? If so, recommend it. If the question is what happened, give only the facts the evidence settles. Different events can call for the same action. Resolve any difference that still affects the work, including an order to identify the exact subject. Follow a reference to the subject on this occasion. Could the same words have referred to something else earlier (§5)?
+Identify what is being checked, which description or criterion applies, and the relevant time or condition. If the question is what to do, can you justify the same action under every interpretation the evidence leaves open? If so, recommend it when advice is yours to give. If your role is limited to reporting the check, pass on what the evidence warrants. If the question is what happened, give only the facts the evidence settles. Different events can call for the same action. Resolve any difference that still affects the work, including an order to identify the exact subject. Follow a reference to the subject on this occasion. Could the same words have referred to something else earlier (§5)?
 
 Recover prior answers or competent results that might already settle the question. Administrative claim-checking Methods supply useful distinctions; apply the competent examination for the present domain. Record-maintenance Methods supply record-use distinctions when the answer is retained for later reliance. Decide whether the subject, criterion, observation and conditions supporting those results still apply. When those grounds still apply, the earlier result can answer the subject question now. If the terms also require a fresh check, a particular participant's own observation or an independent assessment, establish that work under the stated conditions.
 

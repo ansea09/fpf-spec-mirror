@@ -6,12 +6,12 @@ section_id: "B.2.P:10"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.P/B.2.P__013_sota-echoing.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.2.P — Clarify Emergence and Meta-Holon Transition (MHT) Claims"
   - "B.2.P:10 — SoTA-Echoing"
-line_start: 49723
-line_end: 49730
+line_start: 49774
+line_end: 49781
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -51,5 +51,5 @@ FPF uses claim-kind recovery (B.2.P:4.1–4.4) to keep whole reidentification wi
 
 A historical comparison shows why the distinction matters for mathematical emergence. [Hoel, Albantakis, and Tononi (2013), Abstract and Fig. 2](https://pubmed.ncbi.nlm.nih.gov/24248356/) compare effective information at micro and macro scales in systems whose micro mechanisms are fixed; a macro model can have greater effective information.
 
-FPF adapts this comparison by keeping that mathematical result separate from an MHT claim, which needs the `B.2` identity account. Mathematical and statistical treatments of scale, coarse-graining, graphs, morphisms, and benchmarks can clarify a claim without replacing the ontology: keep the in-life EntityOfConcern and subject rule identified, using `C.29` for a remaining representation, correspondence, transfer or reliance question (B.2.P:4.2 and B.2.P:5.2).
+FPF adapts this comparison by keeping that mathematical result separate from an MHT claim, which needs the `B.2` identity account. Mathematical and statistical treatments of scale, coarse-graining, graphs, morphisms, and benchmarks can clarify a claim without replacing the ontology: identify what is being modelled and how the calculation relates to it. When a model groups states together, trace what observations of the subject could distinguish them. For a claim about the subject, check the inference under the applicable rule, including the effect of any grouping, using `C.29` for a remaining representation, correspondence, transfer or reliance question (B.2.P:4.2 and B.2.P:5.2).
 

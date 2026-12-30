@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.16.RM.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.16.RM — Repair a Measurement Model or Arrangement"
-line_start: 66784
-line_end: 67082
+line_start: 66944
+line_end: 67242
 dependencies:
   - "B.5.MPC.R"
   - "B.5.RR"
@@ -33,7 +33,7 @@ keywords:
 
 Use this pattern when a measurement disagrees with an expected result or cannot distinguish the cases needed for the work. A detector combines a beam with background light. A voltmeter changes the voltage it measures. A program turns correctly recorded counts and times into an incorrect rate. Each situation offers a different place to repair.
 
-**First useful move.** Put the wanted quantity beside the indication and recover the relation used to connect them. To locate a source of ambiguity, try another value of the sought quantity in the model. What else could vary to keep the indication the same (§4.2)? If no explanation fits, check where the calculation or the model first conflicts with the evidence. If a detector responds to beam plus background, repeating that reading leaves their separate contributions unknown; a reading with the beam removed can make the difference between beam-on and beam-off readings usable.
+**First useful move.** Put the wanted quantity beside the indication and recover the relation used to connect them. To locate a source of ambiguity, try another value of the sought quantity in the model. What else could vary to keep the indication the same (§4.2)? If no explanation fits, check where the calculation or the model first conflicts with the evidence. If several contributions can compensate for one another, consider a second measurement with one of them changed. Derive what else would change and compare what the two readings could establish together (§§4.3, 5.1).
 
 The Method selects and carries through a change to a measurement model, its computation or the actual arrangement. The useful result is a corrected interpretation, an adequate changed measurement, a conditional design result or a remaining limitation with its effect on the work. C.16 supplies the measurement, model, performed work and obtained-result meanings.
 
@@ -43,7 +43,7 @@ The examples assume elementary algebra, bounds and units. The subject law, calib
 
 A disagreement can arise from the measured subject, its description, the instrument, the instrument model or the calculation. Improving the wrong contribution consumes effort while leaving the wanted answer unavailable. Repeated observations can reduce some random effects and preserve a loading error, background contribution or computational mistake.
 
-A change can also alter the quantity being measured. Cooling a specimen to stabilize an instrument may change the specimen property whose value was wanted at the original temperature. Better agreement in the changed situation therefore needs a relation back to the intended use.
+A change can also alter the quantity being measured. Check whether changing a condition to stabilize the instrument would also change the value sought or how it reaches the instrument (§5.1). Better agreement in the changed situation therefore needs a relation back to the intended use.
 
 The problem is to locate a useful repair, carry it through the affected relations and establish what the revised result supports. Explaining the historical cause of a fault and obtaining an adequate measurement can require different amounts of work.
 
@@ -68,7 +68,7 @@ The starting point can be a known fault, an unexplained discrepancy or a proved 
 
 #### C.16.RM:4.1 - Align the comparison and target
 
-State the quantity or distinction sought, its subject, occasion and operating conditions. Convert units where appropriate. If the preparation, scope or interval differs, what relation would justify the comparison? Put the expectation and the indication on a comparable basis (§5.2).
+State the quantity or distinction sought, its subject, occasion and operating conditions. Convert units where appropriate. If the preparation, scope or interval differs, what relation would justify the comparison? For a discrepancy, put the expectation and the indication on a comparable basis. For an unresolved question, see which values would give different answers (§5.2).
 
 Recover how the indication was produced and interpreted. Separate an observed disagreement from an assumed explanation. A correlation with an operating condition can arise through the subject, the instrument or their interaction. Follow all three paths before deciding which to change (§5.1).
 
@@ -76,7 +76,7 @@ Use C.16.MR when the measurement relation itself is missing. Use C.16.IR to find
 
 #### C.16.RM:4.2 - Locate the contribution that could change the answer
 
-Compare two possible accounts of the discrepancy. Keep the indication and established conditions fixed. If you alter the sought value on one account, what else would have to change to leave the reading unchanged? Derive that change from the measurement relation and check whether it is possible. An admissible compensation locates something to hold fixed, observe separately or cancel. Ruling one out narrows the search. If no account fits, trace the conflicting requirements back to their sources before choosing what to change.
+Work back from the indication. Trace the prediction forward if there is one. To investigate ambiguity, start instead from a value compatible with the reading (C.16.IR §4.2) and try a value that would change the requested answer. At each step in the table below, ask what the procedure assumed and what might actually have happened. Compare the explanations you can obtain that way. Keep the indication and established conditions fixed. If you alter the sought value on one account, what else would have to change to leave the reading unchanged? Derive that change from the measurement relation and check whether it is possible. An admissible compensation locates something to hold fixed, observe separately or cancel. Ruling one out narrows the search. If no account fits, trace each incompatible value or relation to the observation, calibration or physical assumption that supplied it. Check which preparation and time each concerns and how they are related before choosing what to change.
 
 | Possible repair location | What to inspect | A useful change |
 | --- | --- | --- |
@@ -94,7 +94,7 @@ Suspect a computational fault? Derive what the calculation should return. Compar
 
 Compare feasible changes on the **same target**. Revise the relation for each change. What would it let us determine and what evidence could it erase? A new parameter can represent a missing effect yet remain unknown. A physical change can remove that effect or reduce it enough to bound it.
 
-**Can one change remove several unknowns?** Write the indication with and without the contribution sought. If the other terms are unchanged and additive, subtraction cancels them together. Suppressing a different term leaves the target mixed with the rest. If a repair also multiplies the target by a factor, use the revised sensitivity. For exact recovery by division the factor must be known and nonzero. A range bounded away from zero may suffice for a bound (§5.1). Check the consequences of drift with [C.16.IR §4.3](https://fpf.tools/C.16.IR:4.3).
+**Can one change remove several unknowns?** Write the indication with and without the contribution sought. If the other terms are unchanged and additive, subtraction cancels them together. If you suppress an unwanted term instead, write what remains. Can you now recover the target with the other contributions known or eliminated? If not, which combinations still fit both readings? If a repair also multiplies the target by a factor, use the revised sensitivity. For exact recovery by division the factor must be known and nonzero. A range bounded away from zero may suffice for a bound (§5.1). Check the consequences of drift with [C.16.IR §4.3](https://fpf.tools/C.16.IR:4.3).
 
 **Would repeating the measurement help?** Update the possible answers using all the readings together. A new reading may exclude an answer even at the same tolerance ([C.16.IR §5.2](https://fpf.tools/C.16.IR:5.2)). For a guarantee, can two alternatives that matter still produce the same sequence? If so, no rule using just those readings can always tell them apart. A stable unwanted contribution survives averaging. If every error could have the same extreme value, the average can retain that full error. A tighter error bound can rule out extreme cases. A probability claim about the benefit of averaging needs a justified model of how the errors vary together. Try varying the setting, the timing or what is present when the reading is taken.
 
@@ -161,7 +161,7 @@ A planned change supports a conditional result. Once performed, use the resultin
 
 #### C.16.RM:4.5 - Test the repaired contribution at the needed scope
 
-Find a condition under which the proposed repair and the suspect procedure predict different answers. Can the available reference or observation resolve that difference? For a computation, derive the expected result independently from the intended relation on the affected input. For an omitted influence, hold the others fixed or account for them. For an arrangement change, establish what actually happened to the subject and instrument. If the disputed quantity itself has changed, recover what links the two occasions before judging the repair. If an independent reference is available, compare its result with the one the repaired procedure gives under the same conditions. What difference would count against the proposed repair once the uncertainties of both results and their dependence are allowed for?
+Start with the effect the repair should have. Compare the suspect and revised procedures on the affected input. If you need a revealing case, trace what changed in the relation and look for inputs in the range of use where that change affects an answer or its uncertainty. Compare the predictions, including the error bounds. Two procedures can give the same displayed value and differ in how closely it determines the quantity you need. Can the available reference or observation resolve that difference? For a computation, derive the expected result independently from the intended relation on the affected input. For an omitted influence, hold the others fixed or account for them. For an arrangement change, establish what actually happened to the subject and instrument. If the disputed quantity itself has changed, recover what links the two occasions before judging the repair. If an independent reference is available, compare its result with the one the repaired procedure gives under the same conditions. What difference would count against the proposed repair once the uncertainties of both results and their dependence are allowed for?
 
 Recalculate under the revised relation with its consequential uncertainty (C.16.IR). A closer match can still leave rival answers. For a range claim cover the intervals as well as any critical boundaries. A monotonicity argument may let endpoints settle an interval. Where the result remains open, revisit the influence, narrow the claim, change the use by agreement or stop.
 
@@ -225,7 +225,7 @@ Suppose a 100 MΩ meter in range reads 9.9 V. With the same model and resistance
 
 Thus 9.9792 ≤ E ≤ 10.0188 V. With a reading error bounded by ±0.1 V, the bounds become 9.8 × 1.008 = 9.8784 V and 10.0 × 1.012 = 10.12 V. The second reading settles the question **at its own time**. For a limit of 10.1 V the error matters.
 
-**Back to the first moment.** Even if the source changed, proof that the voltage fell by at most 0.38 V since then gives the required upper bound of 10.5 V. Without any link, the first reading still allows 11 V. If voltage and resistance both stayed fixed, use [both readings together](https://fpf.tools/C.16.IR:5.1). Must we restrict the fall that tightly? With independent choices of resistance at the two times the bound is sharp if every combination is possible. If the resistance stayed fixed, the first reading constrains it at the same time as it constrains the voltage. [Using both constraints together](https://fpf.tools/Library.Reference:1.4.26) allows a fall of 0.39 V (§4.3).
+**Back to the first moment.** Even if the source changed, proof that the voltage fell by at most 0.38 V since then gives the required upper bound of 10.5 V. Without any link, the first reading still allows 11 V. If voltage and resistance both stayed fixed, use [both readings together](https://fpf.tools/C.16.IR:5.1). Must we restrict the fall that tightly? With independent choices of resistance at the two times the bound is sharp if every combination is possible. If the resistance stayed fixed, the first reading constrains it at the same time as it constrains the voltage. [Using both constraints together](https://fpf.tools/Library.Reference:1.4.26) allows a fall of 0.39 V (§4.3). Write the shared resistance as r in MΩ and the voltages in volts. The first voltage was 5(1 + r) and the later one is at most 10(1 + r/100). A violation at the first reading requires r > 1.1. The fall would then be at least 4.9r − 5, strictly more than 0.39.
 
 **Could we promise a verdict before switching meters?** Even with E and the resistance fixed throughout each trial, consider two sources that would both give the first reading. With 10.5 V and 1.10 MΩ the new meter would ideally read about 10.386 V. With 10.6 V and 1.12 MΩ it would read about 10.483 V. If every error within ±0.1 V is possible, either can show 10.4 V. Only the first source meets the limit.
 
@@ -264,7 +264,7 @@ The method favors a repair sufficient for the receiving use. A fault investigati
 
 ### C.16.RM:7 - Conformance Checklist
 
-- **CC-C16.RM-1 - Comparable question.** The wanted quantity, actual indication, expectation and relevant conditions support the comparison being made.
+- **CC-C16.RM-1 - Comparable question.** The wanted quantity, actual indication, any prediction or distinction under test and relevant conditions support the comparison being made.
 - **CC-C16.RM-2 - Repair location.** The proposed change acts on a contribution capable of altering the unresolved answer.
 - **CC-C16.RM-3 - Choice basis.** Available comparisons, domain relations or proportionate further inquiry support the selected repair.
 - **CC-C16.RM-4 - Target continuity.** Does the change preserve the intended target or support the agreed new use? For a claim about an earlier state, what still relates the evidence to that state?

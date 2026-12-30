@@ -6,12 +6,12 @@ section_id: "A.6.3.RT:7"
 section_title: "Conformance and counterexample replay"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT/A.6.3.RT__008_conformance-and-counterexample-replay.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.3.RT — Representation Transition: Change Representation of the Same EntityOfConcern"
   - "A.6.3.RT:7 — Conformance and counterexample replay"
-line_start: 22710
-line_end: 22746
+line_start: 22832
+line_end: 22868
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -71,7 +71,7 @@ keywords:
 | --- | --- |
 | Ordinary entry | A service note can become a useful comparison table and loss note without first inventing `X`, `Y`, `v`, Work, publication, or assurance records. |
 | Constructive use | Givens and an intermediate geometric construction can become a diagram used in an argument. RT compares the diagram with those inputs; geometry establishes any new conclusion. |
-| Limit of the chosen notation | If the language cannot express what the user needs to distinguish, select another representation language or design the missing construction or interpretation rule. |
+| Limit of the chosen notation | If the language cannot express what the user needs to distinguish, select another representation language or try a mark for a distinction needed to answer or act, and specify how to form and read the resulting expressions (§4.1). |
 | Preserve vs retarget | Exact RT requires equal EntityOfConcern; a changed concern requires A.6.4 even when labels overlap. |
 | Faithful textual restatement or translation | Use A.6.3.CR when the task is to express the same claims in other words or another language. Use A.6.3.RT if the new representation also enables a distinct operation the receiver needs. |
 | Different scheme | Scheme difference alone establishes neither `v`, correspondence, Work, Bridge, nor the six-participant occurrence. |

@@ -6,12 +6,12 @@ section_id: "A.15.8.MS:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8.MS/A.15.8.MS__002_use-this-when.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.15.8.MS — Configure Methodological Support for Work"
   - "A.15.8.MS:0 — Use This When"
-line_start: 37237
-line_end: 37259
+line_start: 37278
+line_end: 37300
 dependencies:
   - "A.15.8"
   - "A.19"
@@ -22,7 +22,7 @@ keywords:
 
 ### A.15.8.MS:0 - Use This When
 
-Design or repair how users obtain and apply Method material. From the result each user owes, identify what they must find, distinguish, compare or tailor. Will they need the current edition, a tool or automation, feedback or a stop rule? Include future tasks. A failure in use can expose a missing dependency. Users may be people, organizations, deployed services, other biological or computational Systems, or combinations. Establish performance, capability, permission and authority separately.
+Design or repair how users obtain and apply Method material. From what each user is trying to do and any result they owe, identify what they must find, distinguish, compare or tailor. Will they need the current edition, a tool or automation, feedback or a stop rule? Include future tasks. A failure in use can expose a missing dependency. Users may be people, organizations, deployed services, other biological or computational Systems, or combinations. Establish performance, capability, permission and authority separately.
 
 For each task, say who needs what for which action or decision, by when and under which conditions. What would count as success or require a stop? What does the evidence establish and what is missing? Keep a task distinct from the Work that performs it. Use rows for comparison or later reliance when helpful. A manual arrangement may suffice. Add a curated Method Base only if maintaining the collection and current editions changes a named task.
 

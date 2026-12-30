@@ -6,12 +6,12 @@ section_id: "E.19:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.19/E.19__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.19 — Pattern Quality Gates: Review and Refresh Profiles"
   - "E.19:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 139094
-line_end: 139124
+line_start: 139514
+line_end: 139544
 dependencies:
   - "A.15.1"
   - "A.6.1"
@@ -31,8 +31,12 @@ dependencies:
   - "U.SubkindOf"
 keywords:
   - "(see H-8)"
+  - "Invariant: or Well‑formedness constraint: as appropriate. When checking conformance"
+  - "follow E.8 H-8 and CC-SG.4 on citing the predicate in a CC item. If the rule calls for a check"
+  - "for rules governing what an agent may"
+  - "including any applicable validator response. Identify who must check it when responsibility matters"
   - "inside the predicate)"
-  - "under E.8 H-8 and CC-SG.4"
+  - "state separately how to handle the result"
   - "where a non-deontic Invariant: predicate is required)"
 ---
 

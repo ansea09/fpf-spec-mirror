@@ -1,17 +1,17 @@
 ---
 chunk_kind: "child"
 pattern_id: "F.19"
-pattern_title: "Ontology-First Plain Technical Rewriting"
+pattern_title: "Rewrite Technical Prose So Readers Can Use It"
 section_id: "F.19:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__002_use-this-when.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
-  - "F.19 — Ontology-First Plain Technical Rewriting"
+  - "F.19 — Rewrite Technical Prose So Readers Can Use It"
   - "F.19:0 — Use this when"
-line_start: 153240
-line_end: 153279
+line_start: 153673
+line_end: 153712
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -43,7 +43,7 @@ The sentence may be grammatical and every isolated statement may be true, yet th
 Common signs are:
 
 - a verb or relational noun whose needed participant is not cheaply recoverable;
-- a grammatical subject that cannot bear the asserted predicate, even when that predicate appears inside a denial;
+- a sentence that credits something with an action it cannot perform or a property it cannot have, even just to deny it;
 - a contrast, warning, or guard against a reading that no plausible intended reader has reason to make;
 - one head or predicate imposed on unlike members;
 - examples presented as a classification, or a catalogue presented instead of a proposition; and
@@ -59,7 +59,7 @@ Apply the same method to FPF pattern prose and to other technical prose whose ac
 
 **What this buys.** The passage puts the supported object, claim, and action where the reader can find them without first working through unnecessary caveats. The rewrite preserves required technical distinctions and removes invented foils, false agency, reference puzzles, and catalogue rhetoric.
 
-**First useful move.** Read the request from the intended reader’s position. What must the reader recognize, understand, decide or do? If you must choose the passage to inspect, follow that question to the words on which the answer depends. Read them with the premises they rely on. Keep wording that already lets the reader make the required inference or choice.
+**First useful move.** Read the request from the intended reader’s position. What must the reader recognize, understand, decide or do? If you must choose the passage to inspect, follow that question to the words on which the answer depends. Read them with the premises they rely on. Choose words for the work the reader is doing (§4.3, step 7). Keep wording that already lets the reader make the required inference or choice.
 
 **Not this pattern when.**
 
@@ -68,7 +68,7 @@ Apply the same method to FPF pattern prose and to other technical prose whose ac
 - If the advice is clear but you still cannot tell what the proposed work contributes, whether the recipient can do it or what warrants asking for it, start with [C.11.DUA §4.1](https://fpf.tools/C.11.DUA:4.1) to find the work it requires and [C.11.DUA §4.2](https://fpf.tools/C.11.DUA:4.2) to weigh what it could accomplish against the burden. Return here for any wording repair it needs.
 - If source prose is only being observed and not admitted into governed technical prose, keep the observation source-side.
 - If evocation, rhythm, ambiguity, or parallelism is the declared work of a poem, quotation, ceremonial passage, or other expressive genre, do not flatten it into technical instruction. Apply `F.19` only to the technical claim or action that must remain recoverable.
-- If a language-specific grammar or idiom remains after the common semantic repair, use the applicable language profile.
+- When the meaning and use are clear and only grammar or idiom remains in question, use the applicable language profile.
 
 **Primary EntityOfConcern in plain terms.** One sentence, row, paragraph, list, or small coherent section being repaired into precise plain technical prose.
 

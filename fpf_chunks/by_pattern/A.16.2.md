@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.16.2.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.16.2 — Reopen, SketchBackoff, Respecify, or Retire a Language-State Publication"
-line_start: 39718
-line_end: 39903
+line_start: 39757
+line_end: 39942
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -61,7 +61,7 @@ Deleting the claim can hide what people relied on. Leaving it in place without q
 ### A.16.2:4 - Solution
 This pattern defines the retreat, reframing, and retirement side of the `A.16` move family.
 
-Identify the claim or question being reconsidered, its subject, the intended next use, the alternatives and the current grounds for closure. State which of those commitments remain supported. Choose a move by what must change: closure, the publication form, the framing or route specification, or current use. Apply A.16:4.3 to any resulting episteme-identity change.
+Identify the claim or question being reconsidered, its subject, the intended next use, the alternatives and the current grounds for closure. Try making the same inference without any of the disputed premises. Check whether the new evidence also undermines an earlier inference. Which alternatives now lack sufficient grounds for exclusion? If you have none yet, compare what could produce the outcome with what could produce the report of it. A missing reply, for instance, could come from a failure in delivery even after successful execution. State which commitments remain supported. Choose a move by what must change: closure, the publication form, the framing or route specification, or current use. Apply A.16:4.3 to any resulting episteme-identity change.
 
 #### A.16.2:4.1 - Move family
 | Move | When to use it | What remains stable | What may change |
@@ -71,7 +71,7 @@ Identify the claim or question being reconsidered, its subject, the intended nex
 | `respecify` | the inquiry or intended use remains appropriate, but the framing, route specification, or facet-profile reading is wrong | the supported inquiry or intended use and relevant witnesses | framing, route specification, facet-profile reading |
 | `retire` | a named use of the cue, publication, episteme or branch has ended, been superseded or lost its grounds | recorded history and any cited witnesses that still matter | current-use or retirement status, successor information, and any separately established relation change |
 
-One revision can both restore alternatives and replace a framing or route specification. State both `reopen` and `respecify`, with the grounds for each change. These names describe what changed; they prescribe no fixed order. Reopening alternatives alone leaves the framing in place, while replacing a framing does not establish its conclusions.
+One revision can both restore alternatives and replace a framing or route specification. State both `reopen` and `respecify`, with the grounds for each change. These names describe what changed; they prescribe no fixed order. Reopening alternatives alone leaves the framing in place, while replacing a framing does not establish its conclusions. To replace a route, find the step the previous approach could not support. Trace what would establish it to an available source or method. Check that the new route could supply that contribution to the same inquiry (§18.3).
 
 `respecify` is narrower than epistemic precision repair. Slot-explicit epistemic precision restoration, bearer repair, or endpoint-local lexical precision remains with governing patterns such as `A.6.P`, `C.16.Q`, and `A.6.A`.
 
@@ -95,7 +95,7 @@ Follow affected uses under §20. Keep the unaffected claims.
 ### A.16.2:5 - Archetypal Grounding
 Backoff is admissible when the current publication form over-commits. Retirement is not erasure; it says that the cue, episteme, publication, or branch is no longer current for the named use while preserving its history.
 
-**System case.** On a rollback cue, a practitioner may reopen a prior decision path instead of pretending the original operationalization still holds, or retire one branch once a better-supported successor line has taken over.
+**System case.** Revising a recommendation about a system leaves open what happened to the system. If a rival explanation remains possible, reopen the inquiry. Trace the correction to those who relied on the recommendation. What could they still change when they received it? Establish the action and its effect separately (§§15.2, 18.1). For a branch superseded in this use, see §13.4.
 
 **Episteme case.** Keep a warranted refutation. Can the inquiry continue with a rival hypothesis? Reframe it if the question itself relied on the rejected premise. If only the cue remains grounded, return to the cue pack (§18.2). For a separate precision repair see §4.1.
 
@@ -179,7 +179,7 @@ For §13.1 keep the witnesses that still support the question. For example, retu
 If an abductive prompt committed too soon to a question, reconsider prompt readiness and current use. Where only the cue remains grounded, use `sketchBackoff` to a `PreArticulationCuePack`. Preserve any supported routes separately and keep any warranted refutation.
 
 #### A.16.2:18.3 - Respecifying a route specification
-For a change of governing pattern within the same inquiry, use A.16.2:13.3.
+For the change of route in §13.3, see §4. In §18.1 the team needs to explain the timeouts. A calculation of how many replicas a given load requires could leave both startup explanations open. Trace a failed request and a successful one through startup and compare where they waited. If the traces end at the client, seek the corresponding server events before attributing the delay to either component.
 
 #### A.16.2:18.4 - Retiring a route branch
 For grounds to retire a superseded branch see §13.4. Retirement dates a change in current-use status. To date the last actual use, trace the work that relied on it. Report only the last known use unless you can exclude later ones.
@@ -197,7 +197,7 @@ A reviewer can test retreat integrity with five questions:
 ### A.16.2:20 - Required Downstream Repairs
 
 #### A.16.2:20.1 - Stale downstream publication/work-target rule
-When you need to find who relied on the earlier claim, trace it through its distribution and use. Within the scope of the inquiry, also work back from the choices and conclusions of possible recipients to the grounds they used, even where there is no citation. Check each dependence and state what the search could have missed (A.10.1 §§4.1–4.6). Check prompts, claims or questions recovered through `A.6.A`, evaluative notes, candidate requirements and Work targets that relied on the old closure, route selection or endpoint use. Identify which publications and Work targets stand, which need revision and which to withdraw.
+When you need to find who relied on the earlier claim, trace it through its distribution and use. Within the scope of the inquiry, also work back from the choices and conclusions of possible recipients to the grounds they used, even where there is no citation. Check each dependence and state what the search could have missed (A.10.1 §§4.1–4.6). Check prompts, claims or questions recovered through `A.6.A`, evaluative notes, proposals about what a system should do or what to accept and Work targets that relied on the old closure, route selection or endpoint use. Identify which publications and Work targets stand, which need revision and which to withdraw.
 
 #### A.16.2:20.2 - Narrow retreat propagation
 If only one framing failed, follow the uses that depended on it. Include choices that the framing kept out. On reopening an alternative, can the next developer actually get it considered? For a proposal subject to successive checks, see what the generator can produce and what later checks would admit ([C.40:4.2.1](https://fpf.tools/C.40:4.2.1)).

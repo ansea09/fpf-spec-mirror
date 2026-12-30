@@ -6,12 +6,12 @@ section_id: "C.2.P:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.P/C.2.P__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2.P — Clarify Episteme, Publication, and Source Wording (Epistemic Precision Restoration)"
   - "C.2.P:4 — Solution"
-line_start: 59096
-line_end: 59344
+line_start: 59194
+line_end: 59442
 dependencies:
   - "A.10"
   - "A.15"
@@ -103,7 +103,7 @@ When the wording exposes a field defined elsewhere, name the `contributingPatter
 Check the distinctions still blocking use. Resolve dependent ones together.
 
 1. **Name the sentence function.** State what the sentence would let a reader claim or do.
-2. **Recover the blocking distinction.** Read the expression using its governing conventions. In a filled table, use the headings, units and applicable key to recover what one row asserts. Would different readings change the answer, its required grounds, the classification or the action? If so, obtain that convention or the deciding fact, or retain both readings. A.6.P can resolve a remaining question about the relation. If the assertion answers the reader’s question, stop. When the question concerns what someone checked, use §4.1.3. Use C.2.P.DR when someone infers a further classification, operation or result from how the expression looks.
+2. **Recover the blocking distinction.** Read the expression using its governing conventions. In a filled table, use the headings, units and applicable key to recover what one row asserts. If a phrase such as “another check” leaves the choice unclear, look in the procedure or ask its maintainer which checks it allows, what each tests and when a repeat is due. Would the readings call for a repeat measurement, a different procedure or just a fresh calculation? Check what the reader could still report, justify, classify or do. Resolve consequential differences from the source or the decisive facts, or retain the readings still open. A.6.P can resolve a remaining question about the relation. If the assertion answers the reader’s question, stop. When the question concerns what someone checked, use §4.1.3. Use C.2.P.DR when someone infers a further classification, operation or result from how the expression looks.
 3. **Select the next result.** Rewrite directly, write the compact row, perform the full check under its material conditions, or return a non-use result. If another pattern now supplies the needed definition, constraint, or test, name that contribution and stop C.2.P for that distinction (§4.6).
 
 Withhold the affected claim when you cannot recover its kind, relation or use. A technically exact rewrite that loses the reader’s way into the work remains incomplete (§4.6).
@@ -144,9 +144,9 @@ Recover the source expression and the selected episteme. Add the publication occ
 
 **What did “checked against the original” establish?** Start with the premise the recipient needs. What could still be wrong if the reported check succeeded? Recover the actual comparison (A.10 §§4.2–4.3). Whose choices determined the inputs and rule? Who implemented the rule and who ran the comparison (A.15 §4)? From the inputs and operations, did the check cover signs, interpreted quantities or claims? To credit a decision, find what the decision maker used (A.10 §4.6). State just the check you can establish.
 
-**How far back must we go?** Apply the receiving rule under each reading still compatible with what was checked. Where answers diverge, work back from the boundary between decisions to a question the source can settle. For a threshold on a difference, hold the known term fixed and solve the inequality for the missing term. Asking which side it falls on can suffice. If every reading warrants the same action, the ambiguity can remain open for that choice. Reporting the original value or explaining a past choice may still require a return to the source.
+**How far back must we go?** Apply the receiving rule under each reading still compatible with what was checked. Compare the readings at the first step that gives different answers or depends on different grounds. For a decision, trace the difference to a condition in the rule and request the missing fact or comparison from the source. For a report, check what the source actually says about the requested fact. For a threshold on a difference, hold the known term fixed and solve the inequality for the missing term. Asking which side it falls on can suffice. If every reading warrants the same action, the ambiguity can remain open for that choice. Reporting the original value or explaining a past choice may still require a return to the source.
 
-For example, suppose a planner schedules a pump inspection when the pressure rise is below 3 bar. A service verified that “4 bar” in an export matches the entry in the pump report. What does the column heading say? Take the pressures as exact for now. If 4 bar was the rise, this rule gives no reason to schedule. If it was the outlet pressure, recover the inlet reading for the same operating point, scale and pressure reference. A 2 bar inlet gives a rise of 2 bar, so the rule calls for inspection. Even if you lose the inlet figure, knowing whether it exceeded 1 bar suffices since `4 − p < 3` exactly when `p > 1` for pressures in bar. To explain a scheduled inspection, establish which result the planner used. For uncertain readings, check which errors affect the rise (C.16.IR §4.3). A new reading under different conditions may answer a new scheduling question.
+For the inspection decision, see §5.3. There the heading determines whether a second reading matters. Even then a bound can suffice.
 
 Follow the unresolved premise to the nearest source that preserved the needed distinction. If the recipient cannot recover it there, seek another observation, derivation or bound applying to the same conditions, or limit the conclusion ([C.2.1 §4.0.4](https://fpf.tools/C.2.1:4.0.4)). When the task was only to check the transcription, the match can finish it.
 
@@ -244,7 +244,7 @@ For `describedEntity`, `DescribedEntityRef`, `primary described entity`, `Entity
 
 Use `EntityOfConcernSlot` only while inspecting the exact reusable C.2.1 constitution `RelationSignature`; it is not an episteme field. If no claim-bearing episteme or same-individual `U.View` is current, use a non-claim-bearing kind named by value or plain `topic` or `subject` instead of inventing an `EntityOfConcernRef`.
 
-**What is the section about?** In the example in §4.1.3 a section on scheduling may quote a report about the pump. Its subject is the schedule. A section about that pump presenting the report’s claims meets both conditions in §4.2.1. An index entry for that pump may carry none of those claims. Use `publicationUnitPrimarySubject` for the separate reading question in E.17.AUD.OOTD. It can designate the same entity under that pattern's conditions.
+**What is the section about?** In the example in §5.3 a section on scheduling may quote a report about the pump. Its subject is the schedule. A section about that pump presenting the report’s claims meets both conditions in §4.2.1. An index entry for that pump may carry none of those claims. Use `publicationUnitPrimarySubject` for the separate reading question in E.17.AUD.OOTD. It can designate the same entity under that pattern's conditions.
 
 Use ordinary `topic`, `subject`, or `local referent` when those words preserve the distinction needed by the receiving use; use the defined technical designation when episteme constitution or another direct subject rule depends on it. Preserve the applicable register requirements of E.10.
 
@@ -268,7 +268,7 @@ Keep any E.10 cue or routing result as input. Apply C.2.P only while a source-ex
 
 Use this mode for the ordinary case. Rewrite the sentence; add a reason or non-use boundary only when it changes interpretation or action. No row or note is required.
 
-When the intended function is navigation, “The note helps the reader find section 4.2” is a sufficient result. Stop.
+For navigation, name the destination the note helps the reader find (§5.0.1). Stop when that settles the request.
 
 ##### C.2.P:4.5.2 - Compact row
 

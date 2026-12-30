@@ -6,12 +6,12 @@ section_id: "F.9:14"
 section_title: "Reasoning primitives"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9/F.9__016_reasoning-primitives.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.9 — Relate Local Meanings across Contexts (Alignment and Bridge)"
   - "F.9:14 — Reasoning primitives"
-line_start: 148089
-line_end: 148180
+line_start: 148517
+line_end: 148608
 dependencies:
   - "A.10"
   - "A.13"
@@ -119,7 +119,7 @@ A `narrowed` disposition supports only its stated narrower use. `abstain`, `evid
 Bridge b obtains
 and C is affirmative for proposed use u
 and current reliance supports C for u
-=> no Work, assertion, publication, relation, or operation application follows.
+=> these premises alone do not establish that anyone carried out the use through Work, an assertion, a publication, a relation or an operation application.
 ```
 
 A claim about an actual receiving object needs the participants or arguments, obtaining or performance facts, and identity supplied by its subject pattern.

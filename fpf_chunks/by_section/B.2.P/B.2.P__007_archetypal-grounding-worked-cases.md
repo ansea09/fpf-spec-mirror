@@ -6,12 +6,12 @@ section_id: "B.2.P:5"
 section_title: "Archetypal Grounding (Worked Cases)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.P/B.2.P__007_archetypal-grounding-worked-cases.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.2.P — Clarify Emergence and Meta-Holon Transition (MHT) Claims"
   - "B.2.P:5 — Archetypal Grounding (Worked Cases)"
-line_start: 49622
-line_end: 49673
+line_start: 49673
+line_end: 49724
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -59,7 +59,7 @@ If whole identity remains in question, use B.2 and, for its new-system candidate
 
 #### B.2.P:5.2 - "The Model Shows Emergent Robustness"
 
-Recover:
+Trace the result called robust back to the conditions covered and the property examined. For example, a simulation may report on-time delivery for every accepted order after a surge in demand. Hold the reported delivery times fixed. Could additional requests have been refused without appearing in the report? A claim about all requests now needs evidence of what happened at intake. Use this comparison to recover the intended claim.
 
 - What is used as the model, which entity does the inquiry concern, and which operation or observation on the model supports the inference?
 - If the model is a claim-bearing episteme, what are its claims and interpretation? If a mathematical expression or lens is used, what calculation and correspondence does the inference need?

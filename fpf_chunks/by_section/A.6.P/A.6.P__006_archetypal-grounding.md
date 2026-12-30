@@ -6,12 +6,12 @@ section_id: "A.6.P:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P/A.6.P__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.P — Relational Precision Restoration - Recovering Direct Relations from Under-Specified Claims"
   - "A.6.P:5 — Archetypal Grounding"
-line_start: 24696
-line_end: 24749
+line_start: 24828
+line_end: 24881
 dependencies:
   - "A.1.SCR"
   - "A.1.STM"
@@ -42,11 +42,11 @@ keywords:
 
 A maintenance note says `replacement bearing is linked to Pump_P`.
 
-Recover physical bearing `Bearing_B`, pump `Pump_P`, and interval `Interval_T` independently. The readable candidate claim is `Bearing_B is part of Pump_P during Interval_T`. Select the intended direct parthood reading under A.14 and its applicable subject rule. Where that predicate and the case facts already settle the receiving question, state the assertion and stop; an installation history or occurrence identifier is not required merely to report current parthood.
+Is the bearing fitted or only reserved as a spare? Identify the bearing `Bearing_B` and the pump `Pump_P`. Match the note and any maintenance order to the assembly by part identifiers and dates. Use an inspection or installation evidence to establish whether the bearing was fitted at the time in question. For a claim of continuous installation, check for removal or replacement. If the evidence covers only the inspection, limit the claim to that occasion. The candidate claim for an established interval is `Bearing_B is part of Pump_P during Interval_T`. Select the intended direct parthood reading under A.14 and its applicable subject rule. Where that predicate and the case facts already settle the receiving question, state the assertion and stop; an installation history or occurrence identifier is not required merely to report current parthood.
 
 **Count episodes when the maintenance question calls for them.** Bearing B was removed from pump P and installed again. Suppose removal closes an installation episode under the plant rule (A.6.REL §5.2). Under that rule, an inspection showing B installed before removal and the record of its reinstallation establish at least two episodes for the same B and P. For an exact count check for other removals and reinstallations over the interval. Where the plant supplies only the two operations and no rule for identifying an episode, report the removal and reinstallation and leave the episode count open. For repeated typed use, identify the actual plant rule and declare its participant meanings under A.6.5.
 
-If the adopted construction rule makes installation Work constitutive, identify that independently admitted Work and its declared identity contribution. Database rows, diagram edges, assertions, and declaration components retain their own identities and do not supply the obtaining or recurrence rule. When a mathematical representation is used, state its C.29 correspondence separately. A separate relator is needed only if the direct ontology identifies and justifies it.
+If the adopted construction rule makes installation Work constitutive, identify that independently admitted Work and its declared identity contribution. Database rows, diagram edges, assertions, and declaration components retain their own identities and do not supply the obtaining or recurrence rule. Use C.29 for any separate question about what the mathematical representation stands for or what it lets you infer, such as which episodes the count covers. A separate relator is needed only if the direct ontology identifies and justifies it.
 
 #### A.6.P:5.2 - Clinical evidence use and negative reliance
 
@@ -68,7 +68,7 @@ Model epistemes `DesignModel_E` and `MaintenanceModel_E` have `EntityOfConcern` 
 
 **Edge meaning.** Under the selected graph convention, `AlignmentEdge_17` expresses the candidate sentence. Its presence does not establish one referent or a Bridge occurrence. Use C.29 only if a separate mathematical representation or transfer question remains.
 
-**Adjacent reading.** Record `ninety-seven percent of endpoint pairs passed the mapping test` with `C.16`. If approval relies on that result, classify the evidence use under `A.2.4` and use `A.10` when its source-to-use basis must remain replayable. The percentage does not establish the needed sentence.
+**Adjacent reading.** Suppose the mapping test reports a pass for 97% of the pairs. Use `C.16` to establish what was tested and how the percentage was obtained. If approval relies on that result, classify the evidence use under `A.2.4` and use `A.10` when its source-to-use basis must remain replayable. The percentage does not establish the needed sentence.
 
 **Result.** Bearing-replacement approval is not yet supported. First recover what each label designates under its reference scheme and the grounding or identity evidence for those referents. If the applicable designation and subject-identity rules establish one independently identified bearing, return that bounded identity claim; it does not by itself authorize replacement. If the labels designate different referents, or a kind and an individual, revise or reject the candidate claim as warranted. Keep missing interpretation or evidence explicit. Return `A.6.RCD missing-governor` only when the remaining predicate or a required applicability or identity rule is absent, naming that gap and the affected use.
 

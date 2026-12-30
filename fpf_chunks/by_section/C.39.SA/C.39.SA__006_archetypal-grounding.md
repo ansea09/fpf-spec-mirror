@@ -6,12 +6,12 @@ section_id: "C.39.SA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SA/C.39.SA__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.SA — Choose Which Parts and Wholes Matter and What the Model Must Distinguish"
   - "C.39.SA:5 — Archetypal Grounding"
-line_start: 100370
-line_end: 100419
+line_start: 100726
+line_end: 100775
 dependencies:
   - "B.1"
   - "B.5.MR"
@@ -38,7 +38,7 @@ A branch manager has to tell a customer how many crates can be issued at one bra
 
 **Did the desk respond in time?** A lamp comes on for one minute when the response begins. It is on for one tenth of a ten-minute watch. A request arrived at the start. Turning on at minute one or at minute six gives the same average. Only the first meets a two-minute response limit. Under [§4](https://fpf.tools/C.39.SA:4) identify when it lit for this request, or obtain a comparison with the limit that settles the answer directly.
 
-Where did the two minutes come from? Suppose a clerk must finish by minute five and needs three uninterrupted minutes after starting the response. With the clerk and equipment available throughout, the latest start is minute two. A record of “within two minutes” can support that requirement. If the remaining work now takes four minutes, the clerk must start by minute one. The old record alone would also fit a start at minute two. Ask for the start time or a comparison that settles the tighter limit.
+Where did the two minutes come from? Suppose a clerk must finish by minute five and needs three uninterrupted minutes after starting the response. With the clerk and equipment available throughout, the latest start is minute two. A record saying that the response began “within two minutes” of the request can establish that the clerk started in time. You would still need evidence of completion to say when the work actually finished. If the remaining work now takes four minutes, the clerk must start by minute one. The old record alone would also fit a start at minute two. Ask for the start time or a comparison that settles the tighter limit.
 
 #### C.39.SA:5.2 - Did we change the whole or refine the model?
 
@@ -56,7 +56,7 @@ In one acceptance decision the team may rely on an earlier report. Establish whi
 
 **Can the shop replace the finishing operation?** A pump shaft must turn under load without binding. The replaceable bushing in its support helps locate the shaft. How much clearance will the finished surfaces allow under load? The shop drills the bore and leaves material for reaming. Choose the reamer and feed for that material and the required finish. How much can this operation remove? If a new finishing operation needs a different allowance, revise the diameter after drilling. Then work forward from the finished bore. Do the existing tests and the verified relation between clearance and shaft position still establish that the pump will turn freely under load? Repeat the assembly test if that inference fails or acceptance requires a new run ([§4.3](https://fpf.tools/C.39.SA:4.3)).
 
-**Try the range test in [§4.3](https://fpf.tools/C.39.SA:4.3).** A machinist applying an interchangeability rule might reason, “Our shop permits replacement inserts from 1.9 to 2.1 mm thick. The bearing seat accepts 1.8–2.2 mm. Every conforming insert therefore satisfies the thickness condition for this seat.” Widening the permitted range to 1.7–2.3 mm removes the guarantee, although a measured insert of 2.0 mm still fits as far as thickness is concerned. This comparison holds the other fit conditions fixed. In that argument, what the shop may supply gives the first set. What the seat accepts gives the second. Checking all permitted thicknesses answers the question about interchangeability. Measuring the single insert can settle the decision to use that insert.
+**Try the range test in [§4.3](https://fpf.tools/C.39.SA:4.3).** A machinist applying an interchangeability rule might reason, “Our shop permits replacement inserts from 1.9 to 2.1 mm thick. The bearing seat accepts 1.8–2.2 mm. Every conforming insert therefore satisfies the thickness condition for this seat.” Widening the permitted range to 1.7–2.3 mm removes the guarantee, although an insert measured at 2.0 mm with an error of at most 0.1 mm still fits as far as thickness is concerned. For both conclusions assume the thickness stays the same in transit. To judge overall fit, establish that the other criteria hold under the conditions of use as well. In that argument, what the shop may supply gives the first set. What the seat accepts gives the second. Checking all permitted thicknesses settles interchangeability on these terms. Measuring one insert can settle whether to use that insert.
 
 **Who chose the question?** A team asks how to select a finishing operation. An author explains why the current one works. An editor recommends the explanation because it is clear and accurate. Which choices were still open when the team ordered the text? Did anyone with authority agree to narrow the question? Which decision actually put the text into use? Compare the order, proposal and decision (§4). One person may have made both choices. Even an accurate explanation of the installed process can leave the team unable to choose a replacement.
 
@@ -66,9 +66,9 @@ In one acceptance decision the team may rely on an earlier report. Establish whi
 
 A single knob sets both to the number on its dial. At 0.75 the second supplies 1.8 kW. No dial position gives both required outputs. Suppose instead that the controller offers one command that sets the first heater to 0.75 and the second to 0.5. That command can suffice if the supply supports both loads together. Independent controls could also deliver that pair. All three designs have the same 4 kW rating. To promise the temperatures all night, check how losses, stored heat, available power and the settings we can reach change through the night ([§4.3.1](https://fpf.tools/C.39.SA:4.3.1)).
 
-**Test method.** The technician must determine whether the installation can heat both zones to their required levels at once. Separate bench tests could succeed with either control arrangement. Have the procedure call for both loads together and check what settings the installed controls can command. Include supply limits and measure each zone’s response under that command.
+**Test method.** The technician must determine whether the installation can hold both zones at their targets under those steady conditions. To test reaching the targets from a colder start, also specify the starting conditions, the time allowed and what happens during warm-up. Separate bench tests could succeed with any of the three control arrangements. Check whether the installed controls can provide the two settings together and whether the supply can sustain both loads. Under the stated assumptions, the single knob with equal settings cannot provide the pair. Where a joint trial is needed and feasible, arrange for both loads together and measure each zone’s response to the available control command or commands.
 
-**Work completed.** The technician’s log lists the right two outputs. Were they simultaneous? If the knob that sets both heaters alike was set first to 0.75 and later to 0.5, both entries could be right even though the heaters never met the two demands together. Conversely, one run with equal settings could also have used independent controls. Inspect the connections and the available adjustments. Recover the zone identities, actual load, commands and intervals. A record of the required outputs together under the specified conditions can establish performance on that run.
+**Work completed.** The technician’s log lists the right two outputs. Were they simultaneous? If the knob that sets both heaters alike was set first to 0.75 and later to 0.5, both entries could be right even though the heaters never met the two demands together. Conversely, one run with equal settings could also have used independent controls. Inspect the connections and the available adjustments. Recover the zone identities, actual load, commands and intervals. Check that the record shows the two outputs at the same time and the loads and temperatures at which they were obtained. This can establish what happened on that run. A calculation assuming steady heat loss still needs evidence that the losses stayed steady if you want to apply it throughout the run.
 
 **How long must the technician wait for two analyses?** Two jobs each use twenty minutes of one analyst’s time. Starting together with separate analysts they can finish in twenty minutes. In immediate succession they take forty. Both arrangements consume forty analyst minutes. The time to both results depends on the feasible starts and on when both results are available to the technician. Return to [§4.3.1](https://fpf.tools/C.39.SA:4.3.1) if the analysts must share an instrument or if delivery takes time.
 

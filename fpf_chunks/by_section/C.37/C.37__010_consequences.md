@@ -6,12 +6,12 @@ section_id: "C.37:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37/C.37__010_consequences.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.37 — Select and Use Representations for One Action"
   - "C.37:9 — Consequences"
-line_start: 94838
-line_end: 94843
+line_start: 95054
+line_end: 95059
 dependencies:
   - "A.10"
   - "A.2.4"
@@ -40,5 +40,5 @@ keywords:
 
 The gain is a small, repeatable bridge from heterogeneous results to one practical action. A practitioner sees why each candidate may be used, what it cannot support, and where the decision must return when sources, conditions, or reliance change. Domain results remain authoritative and can embed the claim group without duplicating it.
 
-The cost is that some attractive candidates remain declined or unresolved because publication, provenance, classification, or visual form cannot supply a missing required result. That cost is preferable to an account that looks integrated while borrowing warrant across incompatible layers.
+The cost is that some attractive candidates remain declined or unresolved because publication, provenance, classification, or visual form cannot supply a missing required result. For instance, evidence that a permit form is current leaves the applicant’s eligibility open.
 

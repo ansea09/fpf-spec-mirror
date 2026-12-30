@@ -6,12 +6,12 @@ section_id: "B.5.QD.CF:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.QD.CF/B.5.QD.CF__008_conformance-checklist.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.QD.CF — Reformulate a Problem by Examining Its Conflicting Assumptions"
   - "B.5.QD.CF:7 — Conformance Checklist"
-line_start: 56303
-line_end: 56312
+line_start: 56391
+line_end: 56400
 dependencies:
   - "B.1.5.EW"
   - "B.5.FM"
@@ -26,10 +26,10 @@ keywords:
 ### B.5.QD.CF:7 - Conformance Checklist
 
 - The needed result and the scope of the incompatibility are recoverable.
-- The inference distinguishes requirements, observations, modeling assumptions and proposed means where their different roles change the answer.
+- The inference distinguishes intended results, binding terms, observations, modeling assumptions and proposed means where their different roles change the answer.
 - A claimed necessity has its direction and basis; a proposed replacement supplies the result previously attributed to that means.
 - A changed participant or condition corresponds to the intended situation, rather than merely changing a name.
 - A proposed repair has grounds for the joint result required of the same arrangement, including relevant conditions outside the diagnosed conflict.
-- A compatible account, conditional construction, obtained result and authorized requirement change retain their different meanings.
+- A compatible account, conditional construction, obtained result and authorised change to a binding rule or agreed terms retain their different meanings.
 - A sufficient answer or impossibility can complete the question it settles. Any separate result owed, or decision to revise it, remains identifiable.
 

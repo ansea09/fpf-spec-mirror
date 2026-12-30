@@ -6,12 +6,12 @@ section_id: "A.6.9:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.9/A.6.9__008_conformance-checklist.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.9 — Cross-Context Sameness Disambiguation - Restoring the claim behind \"same\", \"equivalent\", and \"align\" (RPR-XCTX)"
   - "A.6.9:7 — Conformance Checklist"
-line_start: 29240
-line_end: 29263
+line_start: 29377
+line_end: 29400
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -65,7 +65,7 @@ A repaired sentence or boundary statement conforms iff:
 4. **No context proxy.** Semantic bounded context is the Plain local interpretation basis recovered from the endpoint projection; it is not a project situation, model-use structure, scope, grounding, time, viewpoint, identity, or direct relation participant.
 5. **Direct Bridge truth.** A positive occurrence appears only after the profile applies, its predicate is true, and dependencies are present.
 6. **Profile boundary.** Profile identity contains relation semantics only, with no use, tolerance, polarity, reliance, authorization, or receiving object.
-7. **Separate use claim.** Name `u`, `d`, `r`, `t`. A C.2.1 verdict on suitability states its polarity and effective scheme. Where neither polarity follows, name what is missing.
+7. **Separate use claim.** For each proposed use of an established Bridge, name `u`, `d`, `r`, `t`. A C.2.1 verdict on suitability states its polarity and effective scheme. Where neither polarity follows, name what is missing.
 8. **Evidence honesty.** Mapping artifacts may carry claims and grounds; evaluate their contribution under the applicable evidence rule. Keep observed loss separate from the permitted loss in the bounded-use claim. CL grants nothing.
 9. **Reliance branch.** Recover A.10 provenance and the applicable disposition under §4.2. For a named assurance claim B.3 supplies the result. Check authorization separately.
 10. **Receiving-object boundary.** Any claim that the use happened names the actual object and states the concrete claim using the rule that defines its predicate.

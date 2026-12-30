@@ -6,12 +6,12 @@ section_id: "C.28.CM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.CM/C.28.CM__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.28.CM — Construct and Challenge a Causal Model"
   - "C.28.CM:4 — Solution"
-line_start: 77557
-line_end: 77725
+line_start: 77711
+line_end: 77879
 dependencies:
   - "A.15.9"
   - "B.5.2"
@@ -34,7 +34,7 @@ Construct the account around the question, then challenge the relations on which
 
 #### C.28.CM:4.1 - Fix the contrast and the time that matter
 
-**What are you comparing this outcome with?** A failed prediction, a difference between cases or a change you are considering can suggest a contrast. Would it answer the question, yours or someone else’s? State the alternative and why it matters. Fix the outcome, the cases, the time and any proposed action. Could the difference lie in the way the outcome was recorded? For a change that persists, distinguish what initiated it, what keeps it going and what could end it now. Recover the state at the start of each comparison (§5.1).
+**What are you comparing this outcome with?** A failed prediction, a difference between cases or a change you are considering can suggest a contrast. With only one observation, trace how the result or its record came about (§4.3). Try varying one condition of that process and ask what would then need explaining. Would it answer the question, yours or someone else’s? State the alternative and why it matters. Fix the outcome, the cases, the time and any proposed action. Could the difference lie in the way the outcome was recorded? For a change that persists, distinguish what initiated it, what keeps it going and what could end it now. Recover the state at the start of each comparison (§5.1).
 
 Distinguish an observed comparison from an intervention query. Observing X=x supplies information about the mechanisms already operating. Imposing X=x replaces a mechanism. For a [question about one past outcome](https://fpf.tools/C.28.CM:4.7) under another action, use factual observations to constrain the underlying conditions of that case. In the alternative, recompute the quantities that depend on the changed action. An outcome observed in the factual case is evidence about that case and may take a different value under the alternative. C.28.MR develops the calculation and C.28 determines what supports its use.
 
@@ -83,7 +83,7 @@ In that event we entered along an arrow and would leave against an arrow. To avo
 
 For a total effect, one sufficient back-door test uses a measured adjustment set excluding descendants of X in the original causal DAG. With that set as W run the separation search after removing arrows **out of X**, to test paths entering X. Separation there permits adjustment under the causal premises with suitable data and overlap. Establish separately whether the sample supports those comparisons and how to recover the target population. Check what conditioning on sample membership does to those paths (§5.4). A failed test leaves other identification methods open (C.28).
 
-**Which variables should we obtain?** To use this test for an effect of X on Y, list the variables we can measure and use together. Exclude X, Y and descendants of X. If a required adjustment variable is excluded or unavailable, this test cannot serve under that requirement. Otherwise, start W with the required variables. If some measurements are incompatible, run the search separately for each available combination. Distinguish what the team must buy or collect from what the analysis must condition on. The search assumes that any subset of the optional controls can be used. Revisit the model if measuring a variable changes the process (§4.6.2).
+**Which variables should we obtain?** To use this test for an effect of X on Y, list the variables we can measure and use together. Exclude X, Y and descendants of X. Identify any variables the analysis must include in W, for instance under a specified analysis plan. If one is excluded or unavailable, this test cannot serve with that restriction. Otherwise, start W with those variables. If some measurements are incompatible, run the search separately for each available combination. Distinguish what the team must buy or collect from what the analysis must condition on. The search assumes that any subset of the optional controls can be used. Revisit the model if measuring a variable changes the process (§4.6.2).
 
 For one finite DAG there is a shortcut. In the graph with the arrows out of X removed, take X, Y, the required variables and all their ancestors. Try all eligible variables in this region together. If a separator respecting these requirements exists, one of minimum size exists within the region. Indeed, drop from any separator the nodes outside this region. On a path open after the drop each collider would be in the region, since it leads to or is a retained node. From each internal noncollider we can follow arrows on the path to a collider or endpoint. So the entire path would be inside and would have been open before the drop too.
 

@@ -6,12 +6,12 @@ section_id: "A.14:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.14/A.14__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.14 — Mereology: Components, Portions, Aspects & Phases"
   - "A.14:1 — Problem frame"
-line_start: 33246
-line_end: 33259
+line_start: 33375
+line_end: 33388
 dependencies:
   - "A.1"
   - "A.15"
@@ -54,7 +54,7 @@ keywords:
 
 ### A.14:1 - Problem frame
 
-Before choosing a relation, identify the candidate part and whole, or the entity and collection. Use their normal identity rules. A local system-role kind, Method, Work occurrence, view, or trace does not become a structural part merely because the text calls it one; use its own pattern unless a separate part claim is established.
+Start with the use of the word in the sentence. To count spares, trace how the inventory includes or drops an item. To replace a failed part, locate it in the assembly and inspect its connections. These inquiries may lead to the same item and different wholes or collections. Identify each candidate part and whole, or entity and collection, before choosing a relation. Use their normal identity rules. A local system-role kind, Method, Work occurrence, view, or trace does not become a structural part merely because the text calls it one; use its own pattern unless a separate part claim is established.
 
 Four recurring questions then matter:
 

@@ -6,12 +6,12 @@ section_id: "C.39.WI:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WI/C.39.WI__012_sota-echoing.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
   - "C.39.WI:11 — SoTA-Echoing"
-line_start: 101310
-line_end: 101351
+line_start: 101666
+line_end: 101707
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"
@@ -28,7 +28,7 @@ keywords:
 | Google SRE, [Eliminating Toil](https://sre.google/sre-book/eliminating-toil/), “Toil Defined” | Adopt the local distinction between recurring production work of this kind and overhead when deciding what to count in §5.2. Apply §§4.1–4.2 also to overhead, a costly single choice or work nobody could perform. Their value cannot be inferred from a service team's time target. |
 | SRE Workbook, [Eliminating Toil](https://sre.google/workbook/eliminating-toil/), “Measuring Toil” and “Migrations” | Adopt the cost of switching tasks and the search for repeated work within a single undertaking. Adapt measurement across the transition to the decision at stake (§§4.1, 4.2, 4.6). See §11.1 for the choice between the methods. |
 | ACCA, [Throughput accounting and the theory of constraints, part 1](https://www.accaglobal.com/middle-east/en/student/exam-support-resources/fundamentals-exams-study-resources/f5/technical-articles/throughput-constraints1.html), professional exposition of the established TOC line | Retain the whole-system consequence and the distinction between local efficiency and economic result. Apply the cost and demand assumptions through OPS.14; this exposition is not evidence about a present organization's constraint. |
-| Mark Stemberger, [Focus and Flow in the Age of AI](https://learningcenter.tocico.org/courses/Focus-and-Flow-in-the-Age-of-AI), TOCICO presentation synopsis | Adapt the analysis of reaction time in §4.3. Before investing in the longest delay, test whether another condition will still hold up use. The synopsis supplies a proposal for where to look, without independent effect measurements. Its advice to reserve purpose decisions for humans leaves the grounds for assigning authority and judging capability in each practice to be established. |
+| Mark Stemberger, [Focus and Flow in the Age of AI](https://learningcenter.tocico.org/courses/Focus-and-Flow-in-the-Age-of-AI), TOCICO presentation synopsis | Adapt the analysis of reaction time in §4.3. Before investing in the longest delay, follow the quicker response to its recipient and see what else could still delay action. The synopsis supplies a proposal for where to look, without independent effect measurements. Its advice to reserve purpose decisions for humans leaves the grounds for assigning authority and judging capability in each practice to be established. |
 | Hendrickson, [Project Management for Construction, §§10.2–10.3](https://www.cmu.edu/cee/projects/PMbook/10_Fundamental_Scheduling_Procedures.html) | Use the longest paths to test a proposed reduction and derive the needed cuts in §4.3. The deadline test in §5.1 requires all the paths to fit. A change in shared resource use can require rescheduling. |
 | C.11.DUA, C.11.MV, C.39, C.39.MF, C.40.NP and the relevant professional Methods | Reuse inquiry worth, Method comparison, construction, focus and continuation. The added contribution is their explained use for repeated discovery and selection of worthwhile method improvements, not a claim to have invented continuous improvement. |
 
@@ -55,7 +55,7 @@ Reopen a relied-on empirical or capability premise when the proposed performer, 
 
 #### C.39.WI:11.2 - Connect causal repair with restoration of dependent work
 
-C.28.CM supplies causal alternatives and discriminating consequences; B.5.RR revises reasoning whose grounds changed; A.3.1.MI:4.5 separates delivery, mechanism and context when selecting an adaptation. Use their sufficient results. Section 4.4.1 connects those results for a failure that survives correction: explain production, checking and the earlier repair, change the operative condition and restore the results dependent on the rejected basis.
+C.28.CM supplies causal alternatives and discriminating consequences; B.5.RR revises reasoning whose grounds changed; A.3.1.MI:4.5 separates delivery, mechanism and context when selecting an adaptation. Use their sufficient results. Section 4.4.1 connects those results for a failure that survives correction: explain production, checking and the earlier repair, change what allows the failure to recur and restore the results dependent on the rejected basis.
 
 From the [RCA² guidance, Appendix 6, p.39](https://www.ihi.org/sites/default/files/RCA2_ImprovingRootCauseAnalysesandActionstoPreventHarm.pdf), rules 3–5, adopt the inquiry into conditions preceding an error or procedural violation. Adapt the question about prior duty to distinguish a missing assignment from failure in carrying it out (§4.4.1). From the [NHS Safety Action Development Guide, pp.13–19](https://www.england.nhs.uk/wp-content/uploads/2022/08/B1465-Safety-action-development-v1.1.pdf), adopt the distinction between introducing an action, using it and obtaining its intended effect. Look for unintended effects and the costs of observation. Sections 4.1 and 5.4 develop the return from a lower count of reports to the work still unexamined.
 

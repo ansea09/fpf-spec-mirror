@@ -6,12 +6,12 @@ section_id: "C.39.SQ:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SQ/C.39.SQ__007_bias-annotation.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.SQ — Evaluate and Improve a Synthesis"
   - "C.39.SQ:6 — Bias-Annotation"
-line_start: 99402
-line_end: 99405
+line_start: 99754
+line_end: 99757
 dependencies:
   - "A.19.ECS"
   - "C.16"
@@ -25,5 +25,5 @@ keywords:
 
 ### C.39.SQ:6 - Bias-Annotation
 
-A field with explicit proofs makes omissions easier to exhibit. Tacit craft may require observing the choice of a tool, material or collaborator. Ask what the practitioner would notice before acting and compare consequences under a change in those conditions. Do not infer from an absent formula that there is no common judgement. Familiar vocabulary favours the evaluator's own school. Try the argument from a dissenting practice. A test designed around an earlier failure can reward its rote correction; keep an independent challenge.
+A field with explicit proofs makes omissions easier to exhibit. Tacit craft may require observing the choice of a tool, material or collaborator. Find out what the practitioner could notice before acting. Try varying a cue, the material or the help at hand. Compare what the practitioner could now do and why. To investigate whether they noticed the difference, look for what they attended to and how they chose. Trace the consequences. The same choice can have other grounds. Establish what help they had already received. Do not infer from an absent formula that there is no common judgement. Familiar vocabulary favours the evaluator's own school. Try the argument from a dissenting practice. A test designed around an earlier failure can reward its rote correction; keep an independent challenge.
 

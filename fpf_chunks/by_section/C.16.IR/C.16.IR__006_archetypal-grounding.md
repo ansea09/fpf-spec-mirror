@@ -6,12 +6,12 @@ section_id: "C.16.IR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.IR/C.16.IR__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.16.IR — Determine What a Measurement Indication Can Resolve"
   - "C.16.IR:5 — Archetypal Grounding"
-line_start: 66662
-line_end: 66714
+line_start: 66822
+line_end: 66874
 dependencies:
   - "A.3.3.PI"
   - "B.5.MPC.R"
@@ -64,7 +64,7 @@ A second counter starting at zero over **the same events** reports 4 modulo 17. 
 
 **What remains after measurement?** Weighing a dry residue gives a lower bound on wet mass if the sample lost only water. Two samples with the same dry mass could have held different amounts of water. Weighing all the water removed from this sample would let us add its mass back. Drying another sample would require grounds for relating the two (§4.2).
 
-**Which error affects the decision?** Return to the [pump in C.2.P §4.1.3](https://fpf.tools/C.2.P:4.1.3). The planner calls for inspection when the pressure rise is below 3 bar. This time the outlet and inlet gauges read 4 and 2 bar at the same operating point and against the same pressure reference, with stable additive offsets of up to 1 bar either way. In bar the true rise is `2 − (e_out − e_in)`. A common offset cancels. If all combinations are possible, the rise can be anywhere from 0 to 4. Apply equal pressure to both gauges. Their difference gives `e_out − e_in` even at unknown pressure. By §4.3 we need only know whether it exceeds −1 bar. At exactly −1 bar the rise is 3 bar and this rule does not call for inspection.
+**Which error affects the decision?** Return to the [pump in C.2.P §5.3](https://fpf.tools/C.2.P:5.3). The planner calls for inspection when the pressure rise is below 3 bar. This time the outlet and inlet gauges read 4 and 2 bar at the same operating point and against the same pressure reference, with stable additive offsets of up to 1 bar either way. In bar the true rise is `2 − (e_out − e_in)`. A common offset cancels. If all combinations are possible, the rise can be anywhere from 0 to 4. Apply equal pressure to both gauges. Their difference gives `e_out − e_in` even at unknown pressure. By §4.3 we need only know whether it exceeds −1 bar. At exactly −1 bar the rise is 3 bar and this rule does not call for inspection.
 
 **Can the operator act?** Suppose a counter can reset during motion. For a target position, how closely must we know the original start from the new zero? For an increment, how far might the device have moved before it starts the increment? [The same current reading](https://fpf.tools/B.5.MPC.R:5.4) can leave both questions open. If a previous command can still move the device afterwards, include that movement for both choices. Return to §4.5 to decide which distinction to recover.
 

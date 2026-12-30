@@ -6,12 +6,12 @@ section_id: "E.4.PFAD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.PFAD/E.4.PFAD__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.4.PFAD — Principle-Framework Architecture Decision"
   - "E.4.PFAD:4 — Solution"
-line_start: 116988
-line_end: 117228
+line_start: 117372
+line_end: 117614
 dependencies:
   - "A.15.1"
   - "A.22"
@@ -87,7 +87,7 @@ Use a quality-management, service-management, publication, or content-management
 
 Use this construction when the architecture choice turns on who can benefit from the proposed content, how that benefit becomes available, or which uses must change together. Use the comparison as grounds for the answer in :4.2. The comparison adds no record and requires no study before a small repair. If one adequate route already answers the question without a consequential boundary choice, keep the :4.1 cheap exit.
 
-**Start with a useful occasion, not a catalogue of possible mistakes.** Describe a recurring or credibly anticipated situation, the result worth obtaining, the presently available way of obtaining it, and the consequential difficulty. Distinguish frequency of the occasion, frequency of failure conditional on that occasion, severity of its consequence, and the proposed remedy's effect.
+**Start with a useful occasion, not a catalogue of possible mistakes.** Describe a recurring or credibly anticipated situation, the result worth obtaining, how far the recipient can get with what is available, and what still matters. For a first use, try meeting the request with the means already in reach. Where would the recipient have to invent a step, arrange help or give up part of the result? Distinguish frequency of the occasion, frequency of failure conditional on that occasion, severity of its consequence, and the proposed remedy's effect.
 
 A frequently encountered task can justify assistance even when mistakes are rare. A rare severe failure can justify protection without being called frequent. Source occurrence is evidence that a method was described, not that the intended population needs another description.
 
@@ -121,7 +121,7 @@ A checklist can prompt a judgement without teaching how to make it. A companion 
 
 For one composite Method or connected independently usable Methods, including alternatives, compare the whole receiving use and its necessary connections under E.4.CM:4.4, not only the available constituents.
 
-For an unprepared audience, include learning or external help in the comparison, with its costs and availability. An assumed expert reader hides those requirements. Conversely, do not force experts through elementary instruction that changes no relevant result. A result beyond the present capability and budget can warrant a different allocation, staged development or a use that remains unmet.
+For an unprepared audience, include learning or external help in the comparison, with its costs and availability. Assuming an expert reader can hide the cost or leave the reader unable to start. Conversely, do not force experts through elementary instruction that changes no relevant result. A result beyond the present capability and budget can warrant a different allocation, staged development or a use that remains unmet.
 
 **Compare the whole cost of obtaining and sustaining useful application.** Use a stated horizon and plausible number of users and occasions. Include only terms that can change the decision, but include them where they fall: developing and maintaining the contribution; finding and interpreting it; learning, practice and feedback; obtaining help; adapting and integrating it into work; recurring application, checking and recovery; and responding to consequential changes.
 
@@ -139,8 +139,8 @@ Identify who pays and who benefits: an aggregate saving can leave the intended u
 
 **When is a synthesis a unit of the architecture?** What could we learn once and use or revise in several methods? Start with a decision in each practice. Suppose we kept all the current instructions and lost the reasoning that connects them. What could we no longer work out when conditions change?
 
-* Try giving each practitioner only the answer they receive today. Could that answer be the same in two circumstances where they must revise their methods differently? Recover the premise that distinguishes them. Who could notice in time that it needs checking? How could they establish it? For a choice among several acceptable revisions, ask which one works across **all** the circumstances still possible. Each pair might allow a common choice without one working throughout. If one does suffice, the distinction may be dispensable for that use.
-* Work back from the common argument and each school’s own premises to its methods, in its terms. What new choice can a practitioner now make? Change a local premise. Then change a shared one. Follow each change through the reasoning, including uses in combination. Which conclusions still have [independent grounds](https://fpf.tools/B.5.RR:4.3)?
+* Try giving each practitioner only the answer they receive today. Could that answer be the same in two circumstances where they must revise their methods differently? To look for such a pair, take a step in the practitioner’s method. Vary a condition it relies on while keeping today’s answer valid. Trace the other inputs or procedures available at that step and try to obtain the result with them. Follow any change back to the premise the practitioner would need to check. Who could notice in time that it needs checking? How could they establish it? For a choice among several acceptable revisions, ask which one works across **all** the circumstances still possible. Each pair might allow a common choice without one working throughout. If one does suffice, the distinction may be dispensable for that use.
+* To look for a shared argument, [trace each conclusion back to the rule and premises that warrant it](https://fpf.tools/C.39.SMS:4.3.2). Where can you use the same inference with different inputs? Check why it holds for both sets of inputs. Work from the proposed argument and each school’s own premises to its methods, in its terms. What new choice can a practitioner now make? Change a local premise. Then change a shared one. Follow each change through the reasoning, including uses in combination. Which conclusions still have [independent grounds](https://fpf.tools/B.5.RR:4.3)?
 * Where the argument does this work across schools, give the **result of the synthesis** a place where it can be used and revised as a whole. Show which objects, relations and operations the schools can describe in a common vocabulary, which distinctions to retain and why. From each application show how to find them and which local grounds to supply. From the argument show which uses to reconsider and why. One method may draw on several such results. Two explanations can overlap without either covering the other.
 
 One field may make another's findings usable as evidence while retaining a different explanation. Preserve how to make that inference even if no shared method follows. Conversely, one argument may let two practitioners revise their methods without ever exchanging results. [Choose what needs a pattern](https://fpf.tools/E.4.CM:4.5) and [what changes the field](https://fpf.tools/E.4.DPF:4.0) separately.
@@ -151,7 +151,7 @@ One field may make another's findings usable as evidence while retaining a diffe
 
 If the reader must invent a consequential connection, retain that construction as a proposed contribution and compare its useful effect and cost. The private invention does not establish that the public explanation supplies the connection. A prospective benefit is a hypothesis that can justify a bounded experiment, not a realized return.
 
-Separate a content-recovery probe from an effectiveness or learning trial. In a teaching claim, assisted performance and later independent performance can require different observations. Stop expanding the analysis when the available distinction already selects the next action, or when further inquiry costs more than the decision it could improve.
+Separate a content-recovery probe from an effectiveness or learning trial. In a teaching claim, assisted performance and later independent performance can require different observations. Complete any assessment owed in its own right. Stop optional inquiry when the available grounds settle the choice and its required justification, or when the attainable improvement no longer warrants the cost. State any uncertainty that still matters.
 
 Return the selected contribution and arrangement, the useful result, preparation and support on which it relies, material costs and uncertainty, the chosen sharing boundary, and the observation that could reverse the decision. Use these grounds in the :4.2 answer. No separate form is required.
 
@@ -175,6 +175,8 @@ Also consider using existing sources directly, contributing to one framework, co
 
 For any opened question, record only candidate contributions that can change the outcome. For each, state whether an exact current FPF or admitted-DPF owner carries its action, first result, return, and source or refresh duty; an exact external result supplies it; an action-bearing remainder survives; or ownership remains unresolved. A shared topic or broad framework name can help find candidates. Assign a disposition only after comparing what each contributes to the same situation.
 
+To choose a cross-problem application, start with work that needs contributions from different problem families. What must they achieve together? Trace a result into the next operation, or find a shared condition that limits how the contributions can be combined. Where would changing one contribution affect the use of another? Compare how the proposed arrangement and its strongest alternative handle that dependence. State which other uses depend on the same argument and which remain to be checked.
+
 Then settle any field or organization question that the comparison exposed. Finding a Method in an existing DPF establishes its availability, not that its present placement is the best boundary for the receiving practice.
 
 Reconstruct the candidate field from its characteristic problems, Methods and knowledge, material relations, intended practitioners and source/change responsibilities. C.20 supplies discipline-composition conditions when a discipline claim matters. A job title or conference is evidence about a field, not a substitute for its constructive account.
@@ -187,7 +189,7 @@ A pattern whose internal sections address several separately usable problem/resu
 
 When professional Method coverage can change point 5, the same compact framework answer projects five connected claim groups from points 1, 3, 4, 5, 7, and 8. Keep these claims in that answer and its one ordinary `E.9` DRR. Fill each group to the grain that changes first use, using a representation suited to the case, before DPF authoring:
 
-1. **Practice claims and first use:** identify every bounded practice claim or promised contribution by its subject and scope. Distinguish a claim about existing practice from a proposed practice, and state what is supported, refuted or unresolved. Name the practitioner, recurring or anticipated difficulty, sought result, first use, stop or wrong-turn return, qualification window, and receiving decision. Include only non-use boundaries admitted by `F.19`'s grounded-contribution test.
+1. **Practice claims and first use:** identify every bounded practice claim or promised contribution by its subject and scope. Distinguish a claim about existing practice from a proposed practice, and state what is supported, refuted or unresolved. Name the practitioner, recurring or anticipated difficulty, sought result, first use, stop or wrong-turn return, qualification window and any decision that depends on the result. Include only non-use boundaries admitted by `F.19`'s grounded-contribution test.
 2. **Project and Method positions:** name the direct project subjects, use and environment, materially different solution forms, and Methods under their actual operational, system-change, solution, Method-of-interest, or Method-development relations. Keep incumbent Work, development or trial Work, candidate-practice Work, and intended Work distinct.
 3. **Selected structures and correspondences:** include only the Method, Work, subject, transformation-flow, capability/provider, description, contribution, Method-development, and cultural structures whose correspondence, conflict, or non-isomorphism changes the answer.
 4. **Pressures and evidence:** keep constraints, conflicts, failures, environment or interest changes, and observed, source-supported, estimated, contradicted, and missing links distinct from causal history and temporal unfolding.
@@ -205,7 +207,7 @@ A.15.1 then independently admits the Work from its performance history, Method, 
 
 For a proposed practice, recover intended use, any incumbent Work or Method and available problem evidence, candidate Methods and architecture, and realization conditions. State what the construction, sources, derivation or earlier validation support for that use and which material questions remain open.
 
-Plan a representative trial when a binding requirement demands it, or when needed evidence is missing and the attainable result justifies the trial's full burden. When a trial is warranted, name its acceptance, failure and reopen conditions. Otherwise retain the sufficient existing basis or state the exact unresolved claim.
+Plan a representative trial when an applicable rule or commitment calls for one, or when needed evidence is missing and the attainable result justifies the trial's full burden. When a trial is warranted, say what observations would support the proposed use, what would rule it out and when to reconsider the finding. Otherwise retain the sufficient existing basis or state the exact unresolved claim.
 
 Incumbent-practice and actual trial-Work claims remain independently grounded; candidate-practice Work and Agents are asserted only when their own admission conditions obtain.
 
@@ -238,9 +240,9 @@ For a disputed constituent relation, hold the required result and access to comp
 
 Identify whether the receiving whole needs one Method, a connected family or the discipline with its own subject, knowledge and responsibilities for change. Couplings that make the supplying field coherent establish grounds for that field's identity. Establish its relation to the receiving whole separately through C.20.
 
-Find the subject, integration or substitution condition of the receiving whole that a use-only or specialization account would fail to explain, with the same operative Methods and return paths available.
+Keeping the operative Methods and return paths available, suppose the field drew on the same discipline as an independent source of methods, with the same practitioners doing the work. What would the field still have to investigate, integrate or revise itself? Could use alone or specialization explain those obligations and how the whole continues? If so, that comparison leaves membership unproved.
 
-Then apply the proposed ground to a nearby field whose contribution is also necessary but which the arrangement excludes. If the same ground includes that field, reconsider the whole's boundary or develop the missing distinction. Do not preserve the familiar roster by an unexplained exception.
+Look at what practitioners need from outside the proposed whole. If a nearby field also makes a necessary contribution, apply your proposed ground to that field. If a necessary contribution alone would bring that field inside too, reconsider the whole's boundary or develop the missing distinction. Do not preserve the familiar roster by an unexplained exception.
 
 When several part relations are claimed, make this comparison for each receiving whole. Failure to establish one relation leaves that claim unsupported without erasing the supplying discipline or prohibiting a different, supported composite whole.
 
@@ -267,7 +269,7 @@ When the answer treats a promised problem family as covered by a result supplied
 
 When the receiving use requires an availability or compatibility result, unambiguously identify both the result and its supporting basis. If those facts are absent, or the result does not answer the promised use, record a gap or omission rather than relabelling the result as framework content, a MethodDescription, or source evidence.
 
-When the selected keep, merge, removal, profile, external reliance, or omission materially changes the stable set for a promised problem family, obtain a current `E.4.DPF.DA` `D12DomainProblemFamilyCoverageAdequacy` result for the resulting exact DPF or LPF edition. Reuse a matching current result while that exact resulting edition and basis are unchanged. Do not require proof that a revisit occurred.
+When the selected keep, merge, removal, profile, external reliance, or omission materially changes the stable set for a promised problem family, identify the affected uses while making the architecture decision. For each one, establish what readers must still be able to do in the situations the framework promises to cover. As soon as the resulting edition is available, assess those uses in it and obtain a current `E.4.DPF.DA` `D12DomainProblemFamilyCoverageAdequacy` result for the resulting exact DPF or LPF edition. Reuse a matching current result while that exact resulting edition and basis are unchanged. Do not require proof that a revisit occurred.
 
 
 Keep the ordinary `E.9` grounds, sources, affected loci, rationale, and consequences in the same DRR. Add naming, quality, admission, currentness, or package details only when they change the answer or a named later use requires them. Each added claim remains under the pattern that defines, constrains, or tests it and appears in PFAD for that named use.

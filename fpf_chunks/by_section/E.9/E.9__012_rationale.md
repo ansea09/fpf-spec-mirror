@@ -6,12 +6,12 @@ section_id: "E.9:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.9/E.9__012_rationale.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.9 — Design-Rationale Record (DRR) for FPF Content Decisions"
   - "E.9:10 — Rationale"
-line_start: 122302
-line_end: 122314
+line_start: 122719
+line_end: 122731
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -41,7 +41,7 @@ FPF evolves through explicit, reviewable decisions rather than silent edits. The
 
 Every nontrivial conforming DRR must make Problem frame, Decision, Rationale, and Consequences recoverable. It may also carry the coordination content that prevents shadow documents or new decisions being invented during distribution to Core patterns and selected non-pattern FPF kind-reference pairs.
 
-The minimum includes what authors and reviewers would otherwise have to reconstruct: exact grounds, use-value, the first-minute working situation, scenario, alternatives and current dispositions, naming or ontology obligations, content distribution, whether an existing pattern suffices or a new one is needed, overlap, stability of the answer, the graph of impacts and boundaries, practical payoff, and uncertainties that could change the decision.
+The minimum includes what authors and reviewers would otherwise have to reconstruct: exact grounds, use-value, the first-minute working situation, applicable use and limit, alternatives and current dispositions, naming or ontology obligations, content distribution, whether an existing pattern suffices or a new one is needed, overlap, stability of the answer, the graph of impacts and boundaries, practical payoff, and uncertainties that could change the decision.
 
 Pointer-based DRRs (CC‑DRR.1a) prevent duplicated prose, and distribution
 into Core patterns and selected non-pattern FPF kind-reference pairs (CC‑DRR.4) keeps the specification itself learnable

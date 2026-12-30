@@ -6,12 +6,12 @@ section_id: "B.5.MR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MR/B.5.MR__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.MR — Compare Models by Refinement and Abstraction"
   - "B.5.MR:5 — Archetypal Grounding"
-line_start: 55292
-line_end: 55335
+line_start: 55376
+line_end: 55419
 dependencies:
   - "B.1"
   - "B.5.FM"
@@ -23,7 +23,7 @@ keywords:
 
 ### B.5.MR:5 - Archetypal Grounding
 
-**What can a stricter recorder specification still guarantee?** A temperature recorder specification requires regular readings at a fixed interval of either one or two minutes. Requiring one minute preserves the units, clock and operating conditions. It retains the one-minute design and excludes two minutes. This is strict refinement for the question about permitted intervals. Conversely the earlier specification is an abstraction that still guarantees a reading in every hour of continuous operation. Did the recorder comply last night? Examine its operation.
+**What can a stricter recorder specification still guarantee?** A temperature recorder specification requires regular readings at a fixed interval of either one or two minutes. Requiring one minute preserves the units, clock and operating conditions. It retains the one-minute design and excludes two minutes. This is strict refinement for the question about permitted intervals. Conversely the earlier specification is an abstraction that still guarantees a reading in every hour of continuous operation. A program that accepts exactly one minute or two minutes as fixed settings can test a setting while leaving both choices open. A spoken instruction requiring one minute can rule out the second choice. Did the recorder comply last night? Match the times at which the device took readings to the required intervals on its clock. Could a missing entry be a failure to record or transmit a reading that was taken? Seek evidence at the device if the received report leaves this open.
 
 Two recorders must use the same interval. Specifying their ranges independently retains (1,1) and (2,2) and adds (1,2) and (2,1). This strict abstraction preserves hourly coverage but loses agreement. To guarantee agreement, retain the shared setting and leave its value open. What if two designers separately fix the first interval at one minute and the second at two? Each restriction refines a separate specification, but together they leave no design satisfying the agreement clause. Return to [§4.2](https://fpf.tools/B.5.MR:4.2) for the comparison and [§4.2.2](https://fpf.tools/B.5.MR:4.2.2) for what to retain.
 
@@ -45,7 +45,7 @@ A certified stock total determines how much is owned at close of business. Two d
 
 #### B.5.MR:5.2 - Which timing requirements could we drop together?
 
-Return to the two recorders in §5. Each can take readings at one- or two-minute intervals. The specification requires both to run at one minute and also states that they must run at the same interval. We need to preserve agreement. Dropping any single requirement preserves it. Dropping the agreement clause together with the first recorder’s one-minute requirement lets the first run at two minutes while the second runs at one.
+Return to the two recorders in §5. Each can take readings at one- or two-minute intervals. The specification requires both to run at one minute and also states that they must run at the same interval. We want the recorders to keep taking readings at equal intervals. With any two of the three requirements in force, their intervals still have to agree. Dropping the agreement clause together with the first recorder’s one-minute requirement lets the first run at two minutes while the second runs at one.
 
 Apply [§4.2.2](https://fpf.tools/B.5.MR:4.2.2). The pair (2,1) violates the first recorder’s requirement and the agreement clause. The pair (1,2) violates the second recorder’s requirement and the agreement clause. These are the only ways to disagree. Keep either the agreement clause alone or both one-minute requirements. Both choices are minimal by inclusion. The first also admits (2,2), so it leaves more freedom. Writing the two one-minute requirements as one sentence would not change the comparison.
 
@@ -53,11 +53,11 @@ Can we switch from (1,1) to (2,2) under the agreement clause? If we may alter on
 
 #### B.5.MR:5.3 - Which transfer does the total determine?
 
-“I am using the two buffers’ **combined stock as an abstraction of their separate stocks** to find how much room a receiver needs for both.” Assume nonnegative stocks in the same additive units as the receiver’s usable capacity. Both transfers are lossless and finish before anything leaves. Nothing else enters or uses that capacity. Adding the two amounts identifies all distributions with the same sum. Every split of 6.4 units then requires the same 6.4 units of free capacity. Leaving the split open admits no new answer to this capacity question. For a transfer from the first buffer alone, that total supplies only an upper bound when any split is possible. Adding the quantities in the model leaves the material where it is. See MMP.Reference:4.1 for the transfer conditions. To apply [§4.3](https://fpf.tools/B.5.MR:4.3), identify what turns equal sums into equal requirements for the receiver. A common additive measure, full delivery and absence of intervening outflow are what make the sum answer the first capacity question.
+“I am using the two buffers’ **combined stock as an abstraction of their separate stocks** to find how much room a receiver needs for both.” Assume nonnegative stocks in the same additive units as the receiver’s usable capacity. Both transfers are lossless and finish before anything leaves. Nothing else enters or uses that capacity. Adding the two amounts identifies all distributions with the same sum. Every split of 6.4 units then requires the same 6.4 units of free capacity. Leaving the split open admits no new answer to this capacity question. For a transfer from the first buffer alone, that total supplies only an upper bound when any split is possible. Adding the quantities in the model leaves the material where it is. See MMP.Reference:4.1 for the transfer conditions. To apply [§4.3](https://fpf.tools/B.5.MR:4.3), identify why equal sums call for the same amount of free capacity in the receiver. A common additive measure, full delivery and absence of intervening outflow are what make the sum answer the first capacity question.
 
 #### B.5.MR:5.4 - Which claim does a delivery record settle?
 
-An L0 model that identifies a delivery can contain its planned arrival. To decide whether that delivery met its deadline, use evidence that relates its arrival to the deadline in force. An authenticated indication that it arrived before the cutoff can settle the decision even when its exact arrival time remains unknown. To decide whether a scheduling rule at L2 guarantees all its deadlines, examine why the rule covers every permitted schedule. One admissible schedule that misses a deadline defeats the claim that every permitted schedule meets its deadline. For a target of 95 percent of actual deliveries on time, assess the eligible deliveries in the specified population and period. Count a late arrival when it occurred there. A calculation using the rule can check its consequences while leaving open who designed it. Carry the result to the decision through the grounds for that particular inference in C.39.QR:4.2–4.3. Return to [§4.3](https://fpf.tools/B.5.MR:4.3) when the claim changes.
+An L0 model that identifies a delivery can contain its planned arrival. To decide whether that delivery met its deadline, use evidence that relates its arrival to the deadline in force. An authenticated indication that it arrived before the cutoff can settle the decision even when its exact arrival time remains unknown. To decide whether a scheduling rule at L2 guarantees all its deadlines, examine why the rule covers every permitted schedule. One admissible schedule that misses a deadline defeats the claim that every permitted schedule meets its deadline. For a target of at least 95 percent on time, establish which deliveries count in the specified population and period. With a positive known count, the target is met if the number on time reaches or exceeds 0.95 times that count. If only some statuses are known, try counting the unresolved deliveries first as late, then as on time. When both bounds settle the same verdict you can give it. Otherwise find the deliveries with unknown status. Look for time records or restrictions on how many could have arrived late. Check what remains possible. With no eligible deliveries the fraction is undefined. A calculation using the rule can check its consequences while leaving open who designed it. Carry the result to the decision through the grounds for that particular inference in C.39.QR:4.2–4.3. Return to [§4.3](https://fpf.tools/B.5.MR:4.3) when the claim changes.
 
 #### B.5.MR:5.5 - How much has the choice narrowed?
 

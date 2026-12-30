@@ -6,12 +6,12 @@ section_id: "F.4:13"
 section_title: "Phrasebook"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.4/F.4__015_phrasebook.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.4 — SystemRoleKindDescription — Describing an Exact System-Role Kind"
   - "F.4:13 — Phrasebook"
-line_start: 146288
-line_end: 146308
+line_start: 146720
+line_end: 146740
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -51,10 +51,10 @@ Prefer:
 
 - “description of the local kind currently named `ReviewerSystemRole`; JournalReview-2026 locates the definition”;
 - “candidate-system admission is established under A.1; classification and any assignment are separate”;
-- “capability requirement cited by the description”;
-- “Method requirement cited by the description”;
+- “the description specifies which models the inspector has to be able to check”
+- “the description cites the inspection method specified for this assignment”
 - “review report used as evidence for this claim”;
-- “standard used as a requirement source”; and
+- “the cited clause of the specified edition supplies the criterion for this inspection”; and
 - “relation position declared by this `SlotSpec`.”
 
 Avoid as live Tech vocabulary:

@@ -6,12 +6,12 @@ section_id: "A.3.3.TR:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.TR/A.3.3.TR__013_relations.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.3.TR — Construct a Rule for State Change"
   - "A.3.3.TR:12 — Relations"
-line_start: 14591
-line_end: 14601
+line_start: 14715
+line_end: 14725
 dependencies:
   - "A.22.CGUS"
   - "A.3.3"
@@ -33,6 +33,6 @@ keywords:
 - **B.5.FM** constructs a first model for the working question; **B.5.MPC** connects the physical, mathematical and computational contributions.
 - **B.5.MPC.R** revises the affected contributions when the question or conditions change.
 - **A.22.CGUS** exposes alternatives and case conditions when continuation comparison is needed.
-- **C.29.1** compares mathematical representations for the operations they preserve; **C.29.2** constructs the computation that obtains the needed result.
+- **C.29.1** tests whether another mathematical representation still lets you carry out the operations the answer requires, such as using an earlier observation, calculating the next state, inferring an input or recovering the load on a connection; **C.29.2** constructs the computation that obtains the needed result.
 - **C.11.DUA** selects worthwhile additional information and support for the decision being made.
 

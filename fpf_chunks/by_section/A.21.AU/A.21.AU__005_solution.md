@@ -6,12 +6,12 @@ section_id: "A.21.AU:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.21.AU/A.21.AU__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.21.AU — Put Authority Checks Where They Can Still Govern Action"
   - "A.21.AU:4 — Solution"
-line_start: 45522
-line_end: 45549
+line_start: 45573
+line_end: 45600
 dependencies:
   - "A.2.8.RT"
   - "A.21"
@@ -25,13 +25,13 @@ keywords:
 
 Identify who would do what, for whom, on which object and under which rule. Establish [who can confer, limit or withdraw authority](https://fpf.tools/A.2.8.RT:4). If checking conditions cannot settle an exercise of discretion, obtain the required decision from its holder. Separate permission to decide, to check, to disclose the answer and to act.
 
-What has to be true at request, decision, start, each further use and completion? Include the effect of a change on work already authorised. Find the last point at which the responsible participant can still prevent, alter or safely interrupt the governed action. Work backwards through communication and execution to when the answer must be usable. For a continuing condition, repeat this for the first use a change could affect. If no response after learning of a change can arrive in time, alter how authority takes effect where empowered, protect the transition in advance or restrict the action.
+For the stages that apply, establish what has to be true when someone makes a request, decides, starts, exercises the right again or finishes. Include the effect of a change on work already authorised. Find when the responsible participant can still prevent, alter or safely interrupt the governed action. Check whether acting exactly at the limit suffices. Work backwards through communication and execution to when the answer must be usable. For a continuing condition, repeat this for the first use a change could affect. If no response after learning of a change can arrive in time, alter how authority takes effect where empowered, protect the transition in advance or restrict the action.
 
 #### A.21.AU:4.2 - Construct the evidence available at that point
 
-For each decision maker, try two permitted histories requiring different conduct. Which fact, decision or order of events separates them? Which source can establish it? Can the participant learn it in time within the permitted disclosure? Try sending a narrower decision instead of the underlying facts. Include the action, parties, object version, conditions and period necessary to apply it without enlarging its scope.
+For each decision maker, take a condition of the rule or a decision left to its holder (§4.1). Vary the facts or the decision within the possible histories. When timing matters, try placing the change just before the act and just after it, where both orders are possible. Apply the rule to each history. Trace a difference that affects the available courses to a witness or record capable of establishing it, including the order of events where needed. Check that the decision maker can obtain the distinction in time within the permitted disclosure. Try sending a narrower decision instead of the underlying facts. Include the action, parties, object version, conditions and period necessary to apply it without enlarging its scope.
 
-If the two histories still look alike, ask whether one permitted course meets all duties in both. Include waiting only if waiting itself is allowed and leaves enough time. Check all histories still indistinguishable together. If none share a course, provide an earlier distinction, move the decision or change the arrangement. A local copy of an old answer cannot resolve this. Where several parties choose, try their local rules together under [C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4). One party may have to select the first alternative to cover a case it cannot distinguish while another must select the second. Check that the choices agree wherever agreement is required.
+If two histories still look alike, start with the courses permitted in one. Eliminate each that fails a duty or violates a restriction in either. Include waiting only if waiting itself is allowed and leaves enough time. Now strike out any course barred in even one of the other histories the person cannot tell apart. If none remains, provide an earlier distinction, move the decision or change the arrangement. A local copy of an old answer cannot resolve this. Where several parties choose, try their local rules together under [C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4). One party may have to select the first alternative to cover a case it cannot distinguish while another must select the second. Check that the choices agree wherever agreement is required.
 
 #### A.21.AU:4.3 - Compare where to decide and how to keep the result usable
 

@@ -6,12 +6,12 @@ section_id: "G.13:7"
 section_title: "Bias‑Annotation (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.13/G.13__008_bias-annotation-informative.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.13 — External Interop Hooks for SoTA Discipline Packs (conceptual)"
   - "G.13:7 — Bias‑Annotation (informative)"
-line_start: 160724
-line_end: 160730
+line_start: 161206
+line_end: 161212
 dependencies:
   - "A.18"
   - "A.19"
@@ -49,6 +49,6 @@ keywords:
 
 * **Vendor/tool bias.** The kit names conceptual surfaces only; it avoids vendor‑specific file formats or tooling claims.
 * **Metric‑authority bias.** External indicators are treated as *inputs* that must be typed, pinned, and evidenced; they are not authority by default.
-* **Representation bias.** State which representation or embedding specification was used and pin its edition so the reader can recover the meaning of the alignment.
+* **Representation bias.** Cite the exact representation or embedding specification and edition. Keep the grounds for identifying a match. A similar title can lead to a paper that disputes the claim.
 * **Discipline bias.** Interop supports pluralism by preserving explicit crossings and versioned alignments instead of forcing a single canonical external ontology.
 

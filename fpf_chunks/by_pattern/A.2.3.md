@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.2.3.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.3 — U.PromiseContent — Promised Outcomes and Acceptance Criteria"
-line_start: 6522
-line_end: 7073
+line_start: 6614
+line_end: 7169
 dependencies:
   - "A.2.2"
   - "A.2.8"
@@ -46,7 +46,9 @@ Typical moments:
 
 **Primary EntityOfConcern.** The EntityOfConcern of this pattern is `U.PromiseContent`: a consumer-facing promise-content episteme. For each PromiseContent episteme, the exact C.2.1 EntityOfConcern is the A.2.3:4.1.1 `OutcomeSpec` episteme designated by `promisedOutcomeSpecRef`. Its claim graph states the promised outcome, any eligibility predicate, and acceptance claims; `accessSpec` separately describes the access method when that description is current.
 
-**First useful move.** For an existing promise, recover the terms that apply. When drafting a promise, start from what the consumer needs to do or have assured, by when or for how long. Which activity, state or choice must the consumer be able to rely on? Use that requirement to draft the acceptance condition. Could a provider satisfy the condition while leaving the requirement unmet? Distinguish any proposed change from the terms in force. Write the promise content as a clause: what outcome is promised, under which effective `ReferenceScheme` and `U.ClaimScope`, who or what is eligible, how access is described when relevant, and what would count as satisfying the promise. For a service measure, derive the unit, eligible population and period from the promise before selecting delivery records. To judge fulfilment distinguish testing the acceptance criterion from attributing delivery to particular Work (§8.1). Identify the evaluation Method, supporting evidence and A.10 relations separately. Use `U.Commitment` only for an actual duty bearer after the applicable constitutive rule and its required instituting basis obtain.
+**First useful move.** For an existing promise, recover the terms that apply. When drafting a promise, start from what the consumer needs to do or have assured, by when or for how long. Which activity, state or choice must the consumer be able to rely on? Follow the proposed use to what the provider would have to do, deliver or maintain. State how to tell whether that outcome was achieved. Take a case your criterion would accept, close to a limit if there is one. Vary what the criterion leaves open. Could the provider pass while the consumer still cannot proceed or lacks the assurance sought? Distinguish any proposed change from the terms in force.
+
+Write a clause stating the promised outcome, the effective `ReferenceScheme` and `U.ClaimScope`, who or what is eligible, how access works when relevant and what would count as satisfying the promise. For a service measure, derive the unit, eligible population and period from the promise before selecting delivery records. To judge fulfilment distinguish testing the acceptance criterion from attributing delivery to particular Work (§8.1). Identify the evaluation Method, supporting evidence and A.10 relations separately. Use `U.Commitment` only for an actual duty bearer after the applicable constitutive rule and its required instituting basis obtain.
 
 **What goes wrong if missed.** The word "service" starts naming provider, API, method, ticket, work, department, and promise at once. Teams then judge work against an implicit promise, treat access systems as obligations, or count performed work without knowing which promised outcome it was meant to satisfy.
 
@@ -87,8 +89,8 @@ Without a first-class `U.PromiseContent`, a project description tends to make fi
 | **Consumer promise vs provider ability** | Promise content states the consumer-side outcome; capability states what the provider System can do under declared conditions. |
 | **Specification vs execution** | Promise content remains an episteme; evaluate each predicate on the Work, referent, state at the agreed time or direct relation it actually requires. The evaluation operation's result binding and any verdict episteme remain distinct from those subject facts. |
 | **Universality vs domain richness**         | One kernel meaning must cover IT, utilities, healthcare, public services—without absorbing domain taxonomies. |
-| **Reviewable acceptance vs method choice** | Consumers need named outcome predicates, characteristics, scales, target values, and acceptance criteria. The provider selects a delivery Method within those constraints and any applicable commitments; an individual deontic duty enters only through an independently obtaining `U.Commitment`. |
-| **Stability vs evolution** | A changed promise creates a new promise-content episteme edition, while earlier work occurrences and evidence relations retain their own identities. |
+| **Reviewable acceptance vs method choice** | Identify what the consumer can count on and how to establish delivery under the proposed or agreed terms. State the predicates and criteria for accepting the promised work, result or both. Where acceptance depends on measurement, name the characteristics, scales and target values. The provider selects a delivery Method within those constraints and any applicable commitments; an individual deontic duty enters only through an independently obtaining `U.Commitment`. |
+| **Stability vs evolution** | Changing what is promised changes the promise-content episteme. Establish any succession between editions separately. Earlier work occurrences and evidence relations retain their own identities. |
 
 ### A.2.3:4 - Solution - Define `U.PromiseContent` as the promise-content episteme
 
@@ -104,7 +106,7 @@ Species-level identity follows C.2.1:
 ```text
 PromiseContentIdentity = <
   content,
-  promisedOutcomeSpecRef,
+  resolve(promisedOutcomeSpecRef),
   effectiveReferenceScheme
 >
 ```
@@ -325,7 +327,7 @@ In an agreement or SLA, an A.2.8 `U.Commitment` may have promise content in its 
 
 ### A.2.3:6 - Mapping the common “service” picture to FPF (didactic bridge)
 
-A common service diagram is a representation. Recover the represented systems, epistemes, work occurrences, and relation occurrences as follows:
+A common service diagram is a representation. What does the legend or construction rule make a line mean? For example, did the diagram join a delivery to the edition used to arrange it, or to an edition used only for a later assessment? For use in delivery, follow the applicable instruction to the actual performer, including any subcontractor (§4.3). Use the order, the performance history or other available evidence to establish which terms guided that work. Leave use open where the evidence does not settle it. Recover the represented systems, epistemes, work occurrences, and relation occurrences as follows:
 
 * **Provider participation** -> when this mapping needs the provider's assignment, name its occurrence and declared species under `U.SystemRoleAssignment`. The occurrence supplies its holder System, assigned local kind, and any other participants; the species defines their meanings. For each selected delivery-work occurrence, follow the §4.3 route to identify the actual performer and admit the Work independently. Use F.6 for attribution to a particular assignment. If the check fails, apply §4.3 to see which grounds for identifying the performer and the Work still hold.
 * **Acceptance criterion** -> an evaluation-criterion episteme in `U.PromiseContent.acceptanceSpec`; its target values, verdict scale, and `GammaTimePolicyRef` remain explicit. A `U.WorkPlan` is added only when planned delivery or evaluation work is current.
@@ -378,13 +380,13 @@ Resource and time actuals belong to the performed `U.Work` occurrence under A.15
 When delivery depends on provider ability, use the A.2.2 qualified ability claim about the provider System and the separate capability-fit predicate for the planned delivery work. Do not insert capability into promise-content identity or infer capability or fit from a system-role designation or assignment.
 
 **CC-A2.3-9 (Edition and promise-use interval).**
-A change to `content`, `promisedOutcomeSpecRef`, or `effectiveReferenceScheme` creates a new promise-content episteme edition under the C.2.1 identity rule. Each `PromiseContentUse` occurrence has one promise-content edition and one delivery-work occurrence as participants and `PromiseUseIntervalSlot` as its temporal qualifier; an untyped `version` or `timespan` entry fills none of those positions.
+A change to `content`, the `OutcomeSpec` designated by `promisedOutcomeSpecRef`, or `effectiveReferenceScheme` identifies another promise-content episteme under C.2.1. To claim a successor edition, establish the historical link too. Each `PromiseContentUse` occurrence has one promise-content edition and one delivery-work occurrence as participants and `PromiseUseIntervalSlot` as its temporal qualifier; an untyped `version` or `timespan` entry fills none of those positions.
 
 **CC‑A2.3‑10 (Lexical rule).**
 Apply E.10 **L-SERV** and **A.6.P:4.11a** only when *service* or access-like wording occurs in a relied-on FPF claim, recommendation, decision, gate, assurance, publication, or reuse and hides the concrete subject, participant, predicate, kind, permission, Work occurrence, or next route. The author **MUST** name that hidden choice or stop the relied-on use; quoted, historical, illustrative, and harmless ordinary wording is outside this rule.
 
-**CC‑A2.3‑11 (No mereology).**
-Do **not** place a promise content clause in PBS or SBS, or treat it as a part or component. Structural assemblies live in PBS and SBS; the promise clause is an episteme (A.2.3). For hidden service referents, see CC-A2.3-10.
+**CC‑A2.3‑11 (Promise clauses and the whole they belong to).**
+A promise content clause is an episteme. Do **not** list it in a system’s PBS or SBS as a component of the system, including a system that provides access or delivery. To decide whether the clause is part of a larger episteme, apply that episteme’s rule for incorporating claims (A.1 §§4.3, 4.5). For hidden service referents, see CC-A2.3-10.
 
 **CC-A2.3-12 (Plan, work, and evidence stay distinct).**
 Planned-work windows and calendars are content of `U.WorkPlan` (A.15.2). Performed delivery belongs to `U.Work` (A.15.1). Exact affected referents, pre-work and post-work states, and direct actual-change, production, delivery, or acceptance relations remain separate. Evidence epistemes and evidence-use relations support assertions about those facts; they are not slots or parts of the Work occurrence.
@@ -481,7 +483,9 @@ Expose a relation-occurrence reference only when a downstream relation or claim 
 
 Read the promise before choosing what to count. Does it cover each performed job, each eligible request or recipient, or provision throughout a period? Apply the eligibility rule and the promised time boundary to that unit. For a measure of performed jobs, let `W(SC, T)` be the delivery-work occurrences for which `PromiseContentUse` obtains with `SC` during interval `T`, and `W✓(SC, T)` its subset for which `PromiseContentFulfilmentRelation` obtains. For a measure of requests, identify the eligible requests, match each to any qualifying delivery by its deadline, and retain eligible requests without qualifying Work in the population. One request can generate several jobs. A readiness promise can apply even during an interval without requests.
 
-For example, suppose the complete request register shows ten eligible requests due this week. The job register covers the same period and shows nine jobs, each for a different request. Eight met their deadlines, one was late and the tenth request received no work by its deadline. Eight of ten met the request promise. Eight of the nine performed jobs were timely. Choose the population that answers the consumer’s question. With incomplete records, use the possible totals consistent with the evidence. A bound that settles the agreed threshold can support that decision while the exact rate remains open.
+With incomplete records, trace where eligible requests or deliveries might have gone unrecorded. Check how requests were matched to deliveries. Vary missing cases and uncertain matches together within the available constraints. For each possible account recompute the number due and the number satisfied, or bound the rate. Apply the agreed rule to any possibility of an empty population. A bound that settles the agreed threshold can support that decision while the exact rate remains open.
+
+For example, suppose the complete request register shows ten eligible requests due this week. The job register covers the same period and shows nine jobs, each for a different request. Eight met their deadlines, one was late and the tenth request received no work by its deadline. Eight of ten met the request promise. Eight of the nine performed jobs were timely. Choose the population that answers the consumer’s question.
 
 **When the provider changes its admission check**, find the event that makes a response due. Does it occur before the check, on admission or later? If an attempted submission counts, trace it from the sender’s side through the check. If the promise covers only admitted requests, establish which were admitted and check any separate undertaking to keep access open. To evaluate a change using the records you can obtain, see F.12 §6.1.
 
@@ -495,7 +499,7 @@ Support each measurement-result claim with the records that cover its unit and p
 
 Aggregation across time uses the `Gamma_time` policy referenced by the named C.16 measurement template or acceptance specification; an unqualified KPI label does not select that policy.
 
-When a measure needs a B.1.4 temporal-phase aggregation of one carrier, recover the selected policy—for example, union of covered intervals or their convex hull—together with carrier identity, time window, the coverage and overlap conditions consumed by that policy, and admissible use. An adequate ordinary account can state the result; use a separate `ContextTemporalAggregation@Context` record when the receiving use needs it. If those one-carrier conditions do not hold, this example is inapplicable; state the aggregation required and apply its defining rule. Union and convex hull are policy choices, not defaults; `Gamma_time` does not select either by itself.
+When a measure needs a B.1.4 temporal-phase aggregation of one carrier, recover the selected policy—for example, union of covered intervals or their convex hull—together with carrier identity, time window, the coverage and overlap conditions consumed by that policy, and admissible use. An adequate ordinary account can state the result; use a separate `ContextTemporalAggregation@Context` record when the receiving use needs it. If those one-carrier conditions do not hold, this example is inapplicable; state the aggregation required and apply its defining rule. If two intervals leave a gap, the hull includes that gap and the union does not. Does the promise concern elapsed time between extremes or actual time covered? Check the applicable rule. Union and convex hull are policy choices, not defaults; `Gamma_time` does not select either by itself.
 
 ### A.2.3:9 - Common misclassification repairs
 

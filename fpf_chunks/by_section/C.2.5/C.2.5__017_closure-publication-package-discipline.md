@@ -6,12 +6,12 @@ section_id: "C.2.5:16"
 section_title: "Closure Publication Package Discipline"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.5/C.2.5__017_closure-publication-package-discipline.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2.5 — Language-State Closure Degree — How Fixed Is the Current Candidate Space?"
   - "C.2.5:16 — Closure Publication Package Discipline"
-line_start: 61061
-line_end: 61078
+line_start: 61193
+line_end: 61210
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -36,7 +36,7 @@ keywords:
 ### C.2.5:16 - Closure Publication Package Discipline
 
 #### C.2.5:16.1 - Minimal closure package
-A publishable `CD` claim should name what has narrowed:
+For a published `CD` claim, identify the choice and what remains open. Report any narrowing or fixation, giving the following where they apply:
 
 - the rival routes or frames that remain live;
 - the route, frame, or interpretation that is currently privileged or fixed;

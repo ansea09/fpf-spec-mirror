@@ -6,12 +6,12 @@ section_id: "E.17.AUD.LHR:3"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.AUD.LHR/E.17.AUD.LHR__004_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.17.AUD.LHR — Restore the Local Meaning of an Overloaded Word or Phrase (Local Head Restoration)"
   - "E.17.AUD.LHR:3 — Solution"
-line_start: 134949
-line_end: 135031
+line_start: 135367
+line_end: 135449
 dependencies:
   - "A.10"
   - "A.15"
@@ -102,11 +102,11 @@ Do not use it to rescue a unit whose publication-unit reading still shifts, and 
 #### E.17.AUD.LHR:3.4 - Ordinary repair order
 
 Use this order when one local lexical head is carrying too much:
-1. name the overloaded word;
-2. restore the lexical-head kind;
+1. find where the reader would have to guess what to inspect, accept or do next. Trace the uncertainty back to a word or phrase that could refer to different things. Name it.
+2. use the action or relation in the sentence to find what the word could name. If that too is unclear, follow the use of the passage in the surrounding work. Which item could the reader inspect or change? Keep the possible kinds open until step 3.
 3. [recover the supported readings](https://fpf.tools/F.0.1:4.1). For each, [state what is related to what](https://fpf.tools/A.6.P:4.1) and who or what can take each place. If several readings remain, state what still holds and check a distinguishing fact only when the difference matters to the reader’s work.
 4. restore the active entity or relation, including the relevant whole or part when the same word can name either. For instance, both an entire review Method and one constituent can be called `the method`. Read the sentence in light of the question the reader needs it to answer.
-5. restore the carried action or question under repair, if any;
+5. restore any action or question the phrase carries. Read the claim with the clarified name in place. If the sentence still attributes a different action or relation from the one its grounds support, correct what it says about the named subject too (§5.2).
 6. restore any family, governing pattern, primary entity, active relation, and nearest outside-work boundary the sentence is relying on;
 7. Read through the decision. Settle the interpretation separately from the claim it expresses.
 

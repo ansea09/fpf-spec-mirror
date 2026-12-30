@@ -6,12 +6,12 @@ section_id: "A.3.1.QM:5"
 section_title: "Archetypal Grounding — EC-417 Individual Stops"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.QM/A.3.1.QM__007_archetypal-grounding-ec-417-individual-stops.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.1.QM — Qualify a Method for Its Intended Contribution"
   - "A.3.1.QM:5 — Archetypal Grounding — EC-417 Individual Stops"
-line_start: 11795
-line_end: 11820
+line_start: 11914
+line_end: 11939
 dependencies:
   - "A.3.1"
   - "A.3.1.CC"
@@ -41,7 +41,7 @@ The EC-417 dossier supplies four identified Methods and several candidate accoun
 | `C-Evidence-Reconcile-Supplier`, candidate account | From four supplier cases the investigators predicted that a change in geometry from the supplier would require signed evidence for closure. In the held-out thirteenth case the team waited for a signature. To establish whether the signature was required in that case, check the rule then in force (FPF.Reference §16.9.4). | Retain the account. Method identity remains open. |
 | `C-AI-Trace-Review`, candidate account | The AI provider suggests a link. For each suggestion the team uses, `TraceReviewer-17` must accept or reject it under `ASG-TraceReview-17` and `PERM-TraceAcceptReject-17`. The provider holds neither. In the recorded case the reviewer accepted the link (FPF.Reference §16.9.5). | Retain the human-governed account for proposing and reviewing links. Method identity remains open. |
 
-**Example of widening the task.** Suppose the team also wants to find every requirement for which the project lacks supporting evidence. A requirement with no suggested link could be missing from the reviewer's list, even if every suggestion on it received the right decision. Start with all requirements due for review. Which have a verified link to adequate evidence? For each remaining requirement, examine the relevant sources. Finding adequate evidence there would expose a gap in the links or their verification. To establish a gap in the evidence, the team must rule out adequate support across all eligible sources, including combinations it allows. The recorded acceptance settles one proposal. The team would have to arrange this additional work separately.
+**Example of widening the task.** Suppose the team also wants to identify gaps in evidence for every claim it must substantiate in this review. Start from the rules for the review and what the change could affect. For example, for each applicable safety clause, identify what the team has to show about the changed design. A claim with no suggested link could be missing from the reviewer's list, even if every suggestion on it received the right decision. Which claims have a verified link to adequate evidence? For each remaining claim in scope, examine the relevant sources. Finding adequate evidence there would expose a gap in the links or their verification. To establish a gap in the evidence, the team must rule out adequate support across all eligible sources, including permitted combinations of sources. The recorded acceptance settles one proposal. The team would have to arrange this additional work separately.
 
 The `provider-default AI proposal` describes no identified Method or candidate Method account to qualify. The team can still judge the proposed disclosure. Sending confidential geometry to the provider would breach the supplier agreement, so this route is closed. The proposal also leaves the human decision maker, covering assignment and applicable permission or authority unspecified. Recover those facts before relying on any revised route that needs them.
 

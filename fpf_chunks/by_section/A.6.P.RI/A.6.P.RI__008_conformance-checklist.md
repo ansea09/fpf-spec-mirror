@@ -6,12 +6,12 @@ section_id: "A.6.P.RI:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P.RI/A.6.P.RI__008_conformance-checklist.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.P.RI — Recover Agent-Relative References for Action"
   - "A.6.P.RI:7 — Conformance Checklist"
-line_start: 25027
-line_end: 25040
+line_start: 25159
+line_end: 25172
 dependencies:
   - "A.6.3.RT"
   - "A.6.4"
@@ -27,7 +27,7 @@ For a consequential interpretation or transfer, ask:
 
 - Which expression depends on its speaker, user or situation?
 - Are the source participant and action-changing reference conditions recoverable?
-- What does the receiving use preserve?
+- What is the recipient to report, achieve or repeat, and whose position counts?
 - Where the receiving use depends on the recipient's position, can the recipient establish that position?
 - Does the derived action still satisfy that purpose when the consequential condition changes?
 - Are missing information, authority, capability and support distinguished?

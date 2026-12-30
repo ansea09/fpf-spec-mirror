@@ -6,12 +6,12 @@ section_id: "C.11.DBR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DBR/C.11.DBR__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.11.DBR — Reconsider a Decision When Its Relied-on Basis Changes"
   - "C.11.DBR:5 — Archetypal Grounding"
-line_start: 64855
-line_end: 64893
+line_start: 65015
+line_end: 65053
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -31,7 +31,7 @@ keywords:
 
 A team chose arrangement A for one recurring report. Its recorded comparison expected two hours of preparation instead of six under arrangement B, for the same report content and weekly volume. A also needs one hour of support per report; B needs none. A separate decision requires that the report still be delivered each Friday. The rollout of A was completed. The first later dashboard reports six hours of preparation for A, and somebody proposes reversing the whole change.
 
-Recovering the basis separates the expected saving from the Friday obligation and from the completed rollout. Inspecting the dashboard then reveals that it combines two reports; the earlier comparison concerned one. Six is not yet a comparable observation. The useful answer is the scope mismatch, with the delivery obligation and rollout history preserved. No causal or reversal conclusion follows.
+Recovering the basis separates the expected saving from the Friday obligation and from the completed rollout. Trace the six hours on the dashboard to their time entries. Here two report identifiers refer to separate jobs. The earlier comparison concerned one. Separate the entries by job and check how much preparation they shared before allocating any common time. Six is not yet a comparable observation. The useful answer is the scope mismatch, with the delivery obligation and rollout history preserved. No causal or reversal conclusion follows.
 
 **Change the evidence.** The corrected observation establishes five hours for one report. For this comparison assume the same demands and stable preparation times for subsequent reports of that content and volume. The current decision rule requires at least two hours of total effort saving relative to B, including A's support burden; all other relevant conditions are stipulated unchanged. A now requires six hours in total and supplies no saving, so it fails that condition. This challenges continued reliance on the expected saving, but does not establish why the shortfall occurred.
 
@@ -45,7 +45,7 @@ If C was already an available improvement, comparing it would be a separate live
 
 #### C.11.DBR:5.2 - A model remains valid for one use
 
-A laboratory qualified a linear calibration for readings from 0 to 10, with a maximum conversion error of 0.2. A qualified observation at 15 under the same operating conditions has error 0.6. That observation refutes the proposed bound of 0.2 over the entire interval from 0 to 15. The qualification and earlier converted results in the interval from 0 to 10 still stand.
+A laboratory qualified a linear calibration for readings from 0 to 10, with a maximum conversion error of 0.2. A qualified observation at 15 under the same operating conditions has error 0.6. That observation refutes the proposed bound of 0.2 over the entire interval from 0 to 15. Check whether the discrepancy calls into question a premise used for 0 to 10 as well, such as a shared reference reading. Suppose the grounds for that interval still hold independently. The qualification and earlier converted results there still stand.
 
 Now the task needs readings up to 15 at the same error bound. The old calibration cannot cover that task by itself. Seek a qualified alternative for the full range or justify two calibrations whose combined coverage and behavior at the join meet the task. A proposal to narrow the task needs a decision by its holder. Changing a coefficient or extending the range alone establishes neither the error bound nor model refinement (B.5.MR). If coverage remains missing, state which readings can still be used.
 

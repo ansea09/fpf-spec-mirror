@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.NU.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.40.NU — Search Neighboring Uses and Means"
-line_start: 105832
-line_end: 106030
+line_start: 106192
+line_end: 106390
 dependencies:
   - "C.17"
   - "C.18"
@@ -40,7 +40,7 @@ keywords:
 
 Start with a subject, a question, a horizon, what must be protected and an effort limit. You may know the work someone needs done, or only what you can now do. Even the problem can change during the search. A *lead* suggests where to look and why. Whether someone needs the contribution and whether you can supply it may still be open.
 
-**When to stop or start elsewhere.** Reuse an adequate set. A useful local result can suffice. For a settled decision that requires a finite set of alternatives, use the applicable decision practice. For a search entirely within an established practice use its method. For the merits of a requirement alone, use C.11.DUA with the relevant specialist.
+**When to stop or start elsewhere.** Reuse an adequate set. A useful local result can suffice. For a settled decision that requires a finite set of alternatives, use the applicable decision practice. For a search entirely within an established practice use its method. To assess a disputed criterion or safeguard on its own, use C.11.DUA §4.3 with the relevant specialist.
 
 ### C.40.NU:2 - Problem
 
@@ -73,7 +73,7 @@ Name what may be investigated at the chosen effort and with the available permis
 
 **From a means to a use.** [Identify an effect](https://fpf.tools/C.39.INV:4.2) the means can produce. What changes? What could you see or measure with and without that change? If you have no user in mind, search available instructions or accounts of failed attempts for the object affected, the change or signs of its presence or absence. Or follow the object through work you can observe (§4.1). Who handles it next? Look for a step where someone checks for the change, pays to produce it, waits for it, works around its absence or gives up without it. To test the connection, observe or ask the performer what happens without the effect. What could the performer do if the effect were available at the step where it mattered? Follow the work past that step. A second constraint can still prevent the gain.
 
-**From a use to another means.** Take the first step that would fail without the proposed means. What would restore it? Look upstream for a step that already produces what it needs, even briefly. Could the recipient act earlier, carry that effect forward or change the work so the step becomes unnecessary? [C.39.INV §§4.1–3](https://fpf.tools/C.39.INV:4.1) develops these moves.
+**From a use to another means.** If a means is already proposed, trace what it supplies to the user’s work. Without it, where would the work first fail, cost more or lose a useful option? If you have only the request, take what the recipient needs to establish or do first. What must they have or know by then? Look earlier in that work or in another practice for a step that supplies the needed effect, even briefly. Could the recipient act earlier, carry that effect forward or change the work so the step becomes unnecessary? [C.39.INV §§4.1–3](https://fpf.tools/C.39.INV:4.1) develops these moves.
 
 **Where should the search turn next?** Take a condition under which the proposed means loses its use. Look for that effect in accounts of work done under this condition or observe a permitted attempt. Who, if anyone, still obtains it? What do they rely on instead? Could you obtain it here? Conversely, look for a use where a limitation of the original means would cease to matter. If that use needs a different effect, look for a way to produce it under the new conditions. A means that failed in the original job may be the first to try in the new one. Use the questions below to locate a change worth pursuing (§§5.1, 5.4).
 
@@ -86,7 +86,7 @@ Name what may be investigated at the chosen effort and with the available permis
 | Combine or change support | Could access, feedback, review, interfaces, resources, or a different division of contributions make an existing capability usable? | The support change and the dependency it would remove or introduce. |
 | Challenge an assumed constraint | Is this restriction a fact, an authoritative limit, a chosen premise, or an untested assumption? | A conditional alternative and the premise that must be resolved. |
 
-Protect binding limits, including safety, confidentiality, legal obligations and authority. When a requirement itself is in question, use C.11.DUA §4.3 with the responsible specialists. Identify whom or what it protects, the activity or quantity it governs and the outcome it should prevent. Compare the additional protection, evidence for the threshold, full burden and displaced protection across the relevant alternatives. Return that judgement separately from who could change the requirement and when. Even if an amendment would help, retain the current limit for work due before a change can take effect. Keep a conditional lead for later if the prospect of change warrants it.
+Protect binding limits, including safety, confidentiality, legal obligations and authority. To judge whether a protective limit or a prescribed precaution is warranted, use C.11.DUA §4.3 with the responsible specialists. Identify whom or what it protects, the activity or quantity it governs and the outcome it should prevent. Compare the additional protection, evidence for the threshold, full burden and displaced protection across the relevant alternatives. Establish separately who may revise that limit or precaution and when. Even if an amendment would help, retain the current limit for work due before a change can take effect. Keep a conditional lead for later if the prospect of change warrants it.
 
 **What has our favourite proposal kept us from considering?** Ask those who would use or support the result what they most want to achieve, what burden they could avoid and what must remain protected. Take each aim in turn. If it guided the search, what would you change, who else might benefit and which other means might work? If early proposals could steer a group, let people try this independently before they hear one another’s suggestions. Use a difference between the proposals to look for a possibility neither participant raised. Then take each lead back to all the aims and protections together (§5.1). [C.40.OCN §4.2](https://fpf.tools/C.40.OCN:4.2) follows that search into later work.
 
@@ -130,7 +130,7 @@ This constructed case stipulates an engineering-services unit's ninety-day inqui
 
 A first search finds three products with similar advertised functions. To look for a different use, trace an item in a long record to whoever might need it next. An acceptance engineer may need to find the test for a claim. The next shift may need to find an unresolved exception. Now vary the support. Could an index help the engineer? Could the outgoing shift change how it hands over unresolved work?
 
-The announcement establishes neither need. Ask the engineer which claims are hard to check and who may access the records. Ask shift staff which exceptions they miss and what support and attention they can count on.
+The announcement establishes neither need. Ask the engineer which claims are hard to check and who may access the records. After their first attempt, ask the incoming staff which exceptions they noticed before showing them a list. Compare their account and what their first actions reveal with exceptions still open at shift change. Look for those in a permitted source independent of the handoff, or ask who could supply one. Leave unobserved recognition open. Ask the staff what help and time they can count on. Their recollection alone can miss the very exceptions at issue.
 
 Before discussing products, the engineer and the shift lead each try the aims separately (§4.2). To recover evidence quickly the engineer proposes an index of claims. To keep review independent, the shift lead suggests letting reviewers follow the original records even if the index fails. Can the unit give reviewers that access without exposing other clients’ records? A restricted set of original reports might be enough if it includes every relevant test. Check its coverage before relying on the combination.
 

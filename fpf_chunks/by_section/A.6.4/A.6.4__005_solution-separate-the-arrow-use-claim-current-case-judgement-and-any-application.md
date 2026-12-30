@@ -6,12 +6,12 @@ section_id: "A.6.4:4"
 section_title: "Solution — separate the arrow, use claim, current-case judgement, and any application"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.4/A.6.4__005_solution-separate-the-arrow-use-claim-current-case-judgement-and-any-application.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.4 — EntityOfConcern Retargeting: Judge a Bounded Use Across Different Entities"
   - "A.6.4:4 — Solution — separate the arrow, use claim, current-case judgement, and any application"
-line_start: 24105
-line_end: 24225
+line_start: 24237
+line_end: 24357
 dependencies:
   - "A.10"
   - "A.15"
@@ -51,7 +51,7 @@ Keep four things distinct:
 3. **Current-case judgement.** Do the current facts support the proposition as stated? Report `satisfies`, `fails` or `cannot decide`. A reference in q can locate the facts. The judgement neither changes q’s polarity nor reidentifies q or r.
 4. **Application.** If a system actually uses a declared operation, identify the A.6.1 application, argument and result bindings, performing system and any Work separately (ER-6). The arrow alone names no occurrence.
 
-**Which decision will the transfer change?** Start with what would make the receiving use go wrong. Work back to the difference you would need to notice.
+**What can the recipient use the result for?** Take a step in which the recipient would rely on it. Establish what they need to know or be able to do at that step. Trace the required facts or choices to each account. In this pattern an *invariant* says exactly what should agree when you move between them. For a routing check, for instance, match each input the technician must test to the output it should reach. The two accounts might agree on those pairs yet tell you different things about other inputs. To propose an invariant, work back from a way the recipient could go wrong. Try altering what they need in one account while keeping everything the other tells them fixed. Check the direction the job requires.
 
 | If you propose to… | Try to find… |
 | --- | --- |
@@ -112,7 +112,7 @@ For a current decision, judge q from the case facts. A fact, proof, test or rela
 
 Two retargeting arrows with an exact matching middle episteme compose in the parent Ep category; A.6.2 category closure supplies the composite and requires it to satisfy the parent laws. The composite remains in the A.6.4 retargeting subtype only when its final endpoint EntitiesOfConcern differ and its other subtype laws hold. A round trip whose final endpoints concern the same exact entity is a preserve-mode EFEM arrow in the parent class, not an A.6.4 retargeting arrow.
 
-A claim that an admitted composite is suitable for a final use is another q: it states the final source and receiving entities, preserved invariant, accumulated loss, receiving use, conditions, and polarity. A separate judgement applies that proposition to the final current case.
+A claim that an admitted composite is suitable for a final use is another q: it states the final source and receiving entities, preserved invariant, accumulated loss, receiving use, conditions, and polarity. Work back from the final account. Recover each intermediate reading that could yield it and the original situations behind those readings. Test the final use across the combined possibilities, even if each step served its local purpose. Judge the current case separately.
 
 No universal SquareLaw follows. A consumer that claims two evaluation routes equivalent, or relies on a correspondence between epistemes, identifies the routes or correspondence, comparison rule, tolerated difference, and witness under the direct governor of that claim.
 
@@ -128,7 +128,7 @@ A named mapping or relation without a governing definition supplies no additiona
 
 **ER-6 - Separate application, Work, and resulting episteme.**
 
-For claims about actual work, trace what each participant received and did. Who chose the correspondence, applied it or used the comparison? Recover the request and inputs available at each choice. Follow the result to its use (A.15). For an operation actually applied, check its bindings (§4.1). For dated Work, establish the performer under A.13 and the occurrence under A.15.1. Use F.6 for precise assignment-bound attribution and C.2.1 for any resulting episteme.
+For claims about actual work, trace what each participant received and did. Who chose the correspondence, applied it or used the comparison? To explain a choice, check what the participant was trying to do, any request they had received and the inputs they could use by then. For a claim of use, follow the result to the step where someone relied on it (A.15). For an operation actually applied, check its bindings (§4.1). For dated Work, establish the performer under A.13 and the occurrence under A.15.1. Use F.6 for precise assignment-bound attribution and C.2.1 for any resulting episteme.
 
 **Can I rely on a method’s guarantee for this work?** Recover the conditions of the guarantee. What can the performer choose? One sufficient argument goes from the proposed work to the method. Show that every performance in scope corresponds to one the guarantee covers.
 
@@ -148,7 +148,7 @@ Identify both epistemes under C.2.1. For an A.6.2 arrow preserving the EntityOfC
 - **Same entity.** Use A.6.3.CR for faithful restatement, including translation. For a change of representation language or reasoning medium, identify the operation it enables (A.6.3.RT). Use C.29 for mathematical correspondence and bring its limits back to the operation.
 - **Different explanation.** Use E.17.EFP for explanation mode, stance or explanation-facing publication.
 - **Two local senses.** Only a separate claim relating F.17 local senses across semantic contexts calls for F.9. Establish its predicate before citing a Bridge. F.9.1 provides an optional stance note on an existing use claim.
-- **An unspecified mapping.** Before relying on a correspondence or equivalence of routes, establish the rule that would justify it.
+- **An unspecified mapping.** For a proposed correspondence, identify what each side supplies to a required inference. If you are comparing two routes, follow the inference through both. Where did each get its inputs? What would have to agree for the conclusion to carry over? Check that correspondence across the required range (§4.1, ER-3).
 - **A narrower use.** For the same entity with controlled loss, a narrower declared use and a return to source, use A.6.3.CSC.
 - **Place in a transformation flow.** Use E.18, A.20 or A.21 to examine a `StructuralReinterpretation`, `PathSliceId`, `CrossingRef` or `DecisionLogRef` for the graph, path, constraint or gate claim concerned.
 - **Latent representation or decoded output.** Use C.2.6 for source and use claims and C.2.7 for representation factors. Establish the source or model-state relations, decoding or probe relations and evidence of recoverability the use needs. Keep supported claims. Identify where to recover a missing premise before relying on it.

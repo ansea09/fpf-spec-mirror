@@ -6,12 +6,12 @@ section_id: "E.11.PFP:section-006"
 section_title: "Practical-Use Cards"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.PFP/E.11.PFP__007_practical-use-cards.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.11.PFP — Framework Publication Form Profile for Markdown"
   - "E.11.PFP:section-006 — Practical-Use Cards"
-line_start: 129159
-line_end: 129298
+line_start: 129580
+line_end: 129719
 dependencies:
   - "A.3.2"
   - "C.29"
@@ -117,7 +117,7 @@ E.8:4.2.1.3 governs the choice and continuation of examples: a connected account
 
 At a narrower scope, state what changes in the situation, contribution, combination, evidence, result, or boundary. When an answer is missing, say which question remains open, which promised use it limits, and what remains usable.
 
-A profile can shorten the account of a Method, describe one of its constituents, or leave open some of the choices about how to carry it out. For the third move, which new answer does the less constrained model allow for the practitioner's question? Allowing a second report format, for instance, changes the answer about formats. It may leave intact both the required check and the answer about when it has passed. Keep the relationships and distinctions the promised use requires.
+A profile can shorten the account of a Method, describe one of its constituents, or leave open some of the choices about how to carry it out. For the third move, take a restriction you dropped and try to violate it while satisfying the remaining conditions. Derive the answer to the same question. Check whether another way of following the fuller account could give the same answer. To show that the set of answers grew, find an answer the fuller account rules out however you obtain it (B.5.MR). Allowing a second report format, for instance, changes the answer about formats. It may leave intact both the required check and the answer about when it has passed. Keep the relationships and distinctions the promised use requires.
 
 Develop a missing instruction in the underlying account through E.8:4.2.1.1 before choosing how to present it. Then follow the promised use through the resulting publication, including any return to a supplying explanation. The reader must still obtain the input meanings, necessary operation, intermediate result and conditions needed to justify the answer or carry out the next step.
 
@@ -129,9 +129,9 @@ Restore missing content at its source or repair its presentation and return, the
 | --- | --- |
 | Problem frame | Who is doing what kind of work, under which conditions, and when would this language help? |
 | Problem | Which inquiry, intended transformation, opportunity, or recurring difficulty needs an answer? What remains unresolved with the available approach? |
-| Forces | Which competing requirements, resource limits, evidence conditions, or values shape the choice of Methods? |
+| Forces | Which competing aims or commitments, resource limits, evidence conditions or values shape the choice of Methods? |
 | Solution | Which Methods and pattern contributions answer the problem? How do their results connect, which choices change the route, and where can the reader enter directly? |
-| Archetypal Grounding | Which step in the explanation does the reader need help recognising or carrying out? Show how a practitioner applies it, including how to recognise a consequential branch or limit. Can the reader still find the reasoning in the method without the illustration? |
+| Archetypal Grounding | Which steps still work when the subject, means or conditions change within the promised range? Trace the grounds for each affected choice. Where readers need help, show how to recognise and carry out the step, including a consequential branch or limit. Use an inherited account where it suffices. Can readers still find the reasoning without the illustration? |
 | Bias-Annotation | Which assumptions, perspectives, exclusions, or access conditions affect whose work the language serves and where its claims travel? |
 | Conformance Checklist | Which substantive questions establish correct use at this scope? Which answers can be inherited, and which changed conditions need their own judgement? |
 | Common Anti-Patterns and How to Avoid Them | Which documented failures, text-invited misreadings, or consequential neighbouring cases need a practical correction? Apply the grounded-guard rule in E.8 and F.19. |
@@ -162,7 +162,7 @@ When two entries compare models of the same subject for the same inquiry, use B.
 
 A pattern can participate in several profiles, and a profile can draw on several contributions. Describe this structure through the relations that hold.
 
-For a mathematical view, select the elements and relation being modeled and use the applicable mathematics. Use `C.29` only when a separate question about choosing, transferring, or relying on that mathematical representation remains.
+For a mathematical view, start with the question about the language. For instance, which instructions can a reader reuse unchanged when switching profiles? For each profile identify who acts, under what circumstances and which actions the profile recommends, prescribes or permits. To compare two prescriptions, try following one in a situation covered by the other. Could an action or omission conform to one and violate the other? Check both directions. Count prescriptions as the same for this comparison only when their scope, force and permitted choices agree. Inclusion orders the resulting sets but cannot distinguish profiles with identical sets. To find reusable instructions, start with what both profiles prescribe. Check what each instruction assumes about the work, who will use it and what result it gives under the new conditions. The same instruction can also satisfy different prescriptions. State which objects and relation you model and use the applicable mathematics. Use `C.29` only when a separate question about choosing, transferring, or relying on that mathematical representation remains.
 
 A partial order is reflexive, antisymmetric and transitive. In a lattice each pair also has a least upper bound and a greatest lower bound. Multiple parentage or overlapping membership alone establishes neither. Keep that mathematical representation distinct from the Methods and their subject-side relations.
 

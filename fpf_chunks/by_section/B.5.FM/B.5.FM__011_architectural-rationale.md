@@ -6,12 +6,12 @@ section_id: "B.5.FM:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.FM/B.5.FM__011_architectural-rationale.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.FM — Construct a Model for the Question"
   - "B.5.FM:10 — Architectural Rationale"
-line_start: 55141
-line_end: 55148
+line_start: 55215
+line_end: 55222
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.3.A.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.3.A — Typed Guard Macros for Kinds + USM (Annex)"
-line_start: 63369
-line_end: 63887
+line_start: 63525
+line_end: 64045
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -32,7 +32,7 @@ keywords:
 
 ## C.3.A - Typed Guard Macros for Kinds + USM (Annex)
 
-> **Use this when** a typed claim, candidate or piece of work needs an admission decision. Check the declaration without inventing a candidate. For an actual candidate establish whether you can judge it and on what grounds. If an earlier refusal is being reconsidered, which check did the refusal prevent (§7)?
+> **Use this when** a typed claim, candidate or piece of work needs an admission decision. Check the declaration without inventing a candidate. For an actual candidate establish whether you can judge it and on what grounds. If an earlier refusal is being reconsidered, which checks ran and which, if any, did the refusal prevent (§7)?
 
 **Normativity:** Normative for macro obligations, evaluation order, three-valued/fail-closed discipline, and the conformance checklist; informative for decision trees, examples, and implementation-like skeletons.
 
@@ -175,7 +175,7 @@ If lines quantify over different kinds, normalize through separately justified k
 6. apply only justified scope- and kind-bridge consequences to R and complete required freshness and policy checks; and
 7. make the separate allow/refuse decision.
 
-Use an earlier judgment for the target only when its conditions apply or its result entails the answer under the receiving criterion. Carry out any separately required assessment. For declaration-level use, omit step 5 and complete the use without forming a candidate judgment.
+To check whether a candidate kept a property across a transfer, establish which matches are possible without assuming the property was retained. Could swapping two candidates preserve the matching records yet change the answer? If so, trace the candidate independently of the disputed property (§9, E2). Use an earlier judgment for the target only when its conditions apply or its result entails the answer under the receiving criterion. Carry out any separately required assessment. For declaration-level use, omit step 5 and complete the use without forming a candidate judgment.
 
 ### C.3.A:5 - Evaluation semantics and order (normative)
 
@@ -235,10 +235,10 @@ Use §4.5 for independent lines supporting the same claim. Keep the exact suppor
 *What was refused? What did we actually test? Would the same reason still suffice? Which candidates never got this far? Who can now make the missing check?*
 
 1. Recover what stopped the use. Distinguish a skipped check from one performed without settling the matter. A check never performed supplies neither `false` nor a judgement of `unknown`.
-2. Follow E-01 under the new terms. Reuse an earlier result only with its applicable grounds. One surviving disqualifier suffices to refuse. Removing one clears only that objection. For changed combinations of requirements see [C.3.4 §5](https://fpf.tools/C.3.4:5). For a new decision on an old occurrence, seek evidence about that occurrence. A fresh trial can answer a different question.
-3. If responsible for **every** eligible case, look before the old selection too (C.3 §5). Could a case now needed have been refused at entry, filtered out before the guard or impossible for the old producer to offer? Trace the missing case back to the first such operation. Change admission, selection or production there. If the producer cannot supply the missing result, work back from what the recipient must be able to accept and by when (§4.3). Who else could supply it, or what input or operation would let this producer do so? Check that they have the means and authority in time. Recheck both the newly admitted cases and the promise to cover the whole receiving domain (§4.3).
+2. Follow E-01 under the new terms. Reuse an earlier result only with its applicable grounds. One surviving disqualifier suffices to refuse. Removing one clears only that objection. For a change in which additional properties a candidate must have, see [C.3.4 §5](https://fpf.tools/C.3.4:5). For a new decision on an old occurrence, seek evidence about that occurrence. A fresh trial can answer a different question.
+3. If responsible for **every** eligible case, look before the old selection too (C.3 §5). Could a case now needed have been refused at entry, filtered out before the guard or impossible for the old producer to offer? Take an actual omission if known. Otherwise compare the receiving criterion with what the producer can supply and earlier filters pass. Try a newly eligible case if possible. Also try varying a feature that both the old and new criteria leave open but the producer or a filter restricts. Follow the case to the first step that could keep it out. Check whether the cause still applies. Find who can change the admission rule, selection or production step in time. Make the change within your remit or bring the missing case and its consequences to the person who can decide. If the producer cannot supply the missing result, work back from what the recipient must be able to accept and by when (§4.3). Who else could supply it, or what input or operation would let this producer do so? Check that they have the means and authority in time. Recheck both the newly admitted cases and the promise to cover the whole receiving domain (§4.3).
 
-For example, a shop examined brake readings only for vehicles fitted with ABS. Removing that condition can leave a newly eligible vehicle without a reading. If the shop recorded readings for all vehicles but forwarded only accepted ones, ask for the omitted results. If it never ran the test, arrange the required examination where still possible. If its rig accepts only vehicles with ABS, changing the report or the guard cannot supply the test.
+A missing report may call for recovering an existing result, arranging a check that was never made or finding a producer that can handle the candidate. Establish where the loss occurred before asking for a repeat (§9, E1).
 
 ### C.3.A:8 - Guard anti-patterns and remedies (informative)
 
@@ -258,15 +258,17 @@ For example, a shop examined brake readings only for vehicles fitted with ABS. R
 
 Applying the policy to VIN-17 evaluates `J(VIN-17, PassengerCar, v3, S-plant)`; on `true`, C.3.1 monotonicity supplies the Vehicle-side consequence needed by the universal claim. If axle data are missing and the remaining facts do not settle this VIN’s classification, the judgement is `unknown` and the guard separately refuses the use.
 
+**Where did the reading go (§7, D5)?** Suppose the shop previously supplied brake readings only for vehicles with ABS. After that restriction is lifted, a newly eligible vehicle may have no reported reading. If the shop recorded readings for all vehicles but forwarded only accepted ones, ask for the omitted results. If it never ran the test, arrange the required examination where still possible. If its rig accepts only vehicles with ABS, changing the report or the guard cannot supply the test.
+
 **E2 — Cross-plant reuse.** An obtaining KindBridge relates source `Vehicle` to target `TransportUnit`; its assertion records a collapse of the EV/ICE distinction for passenger cars (C.3.3 §9.1). The target signature is independently authored.
 
-Plant B evaluates the candidate under its target edition. Suppose the source rule requires every mapped vehicle to carry the same identifier. It can apply where the mapping covers the target units and preserves that identifier requirement. A source rule specific to battery-electric vehicles needs to distinguish those vehicles. If Plant B's classification combines them with vehicles powered only by combustion, establish the propulsion type from another admissible source or restrict the rule to a supported subset. The `CL^k` rating alone supplies neither this distinction nor a numerical R decrement.
+Plant B evaluates the candidate under its target edition. Suppose a source rule says that each vehicle must retain its own identifier on transfer. Establish whether that rule governs this transfer. To check it using the mapping, establish which source vehicle corresponds to each target unit in question and how the identifiers are read at both plants. To detect a swap, trace each vehicle across the transfer using a feature or record independent of the label you are checking. Compare the identifier actually carried by each unit with the one it had to retain. A source rule specific to battery-electric vehicles needs to distinguish those vehicles. If Plant B's classification combines them with vehicles powered only by combustion, establish the propulsion type from another admissible source or limit the finding to the units for which you can establish whether the rule applies. Leave the other cases open. The `CL^k` rating alone supplies neither this distinction nor a numerical R decrement.
 
 **E3 — API adapter.** The producer may emit a `Request` that fails the consumer’s `AuthenticatedRequest` criterion. Describing an adapter cannot fix this. Establish the narrower output contract at the actual handover. A filter could pass on just the authenticated requests. If every request must get a reply, who handles the others? One design adds a refusal reply outside the authenticated service. Check that this meets the promised use.
 
 For `req-884` suppose key validation is unavailable and the other facts leave authentication open. For this admissible request the receiving judgment is `unknown` and the filter withholds it. Failure of a different necessary condition already gives `false`. Restored key support alone cannot remove that failure.
 
-**E4 — Clinic use.** Pin `ClinicAdultPatientUse-2026`, the base signature, candidate and slice. For an admissible patient with established base membership, a lower age bound of 22 settles the extra requirement. A range permitting both 20 and 22 leaves it open (C.3.4 §10.3). A name and row can identify the declarations without establishing age.
+**E4 — Clinic use.** Pin `ClinicAdultPatientUse-2026`, the base signature, candidate and slice. For an admissible patient with established base membership, a lower age bound of 22 establishes that the patient meets the clinic’s additional age threshold of 21. A range permitting both 20 and 22 leaves it open (C.3.4 §10.3). A name and row can identify the declarations without establishing age.
 
 ### C.3.A:10 - Rationale
 
@@ -328,11 +330,11 @@ Use §4.2 from the authority claim to the named local candidate, substituting §
 
 **Age criteria across jurisdictions.** In this example the authority’s `AdultPerson@RegY` threshold is 18 and the hospital’s `AdultPatient` threshold is 21. Apply the age comparison of C.3.3 §9.3 with these local kinds and the dated formulary. For admissible P-44, suppose the bridge preserves age on that date. A source pass on the same date alone leaves the target age condition `unknown`. Refuse a use requiring positive classification. A supported lower bound of 21 would settle that condition.
 
-**GDPR and CCPA.** Two source kinds relate to independently identified product-context kinds through separate bridges/assertions. Each policy has its own jurisdiction/time Scope. For the data item, establish classification under the applicable target criterion. A table of corresponding names leaves differences in membership conditions open.
+**Data policies in two jurisdictions.** Check which policies apply to this use of the data item at this date. Compare each applicable category with the local definition. If two distinct correspondences are needed, justify each separately. The very same item may need two classification judgements even when the table uses one name.
 
 **Product classification and shipping.** Evaluate the product against its category in the target signature edition. The shipping policy uses that judgement together with the particular shipment, destination, intended use and date. Establish the kind correspondence or scope translation where each is needed. If the shipment exceeds the policy’s residual-risk threshold for automatic release, the policy may call for manual review even when the product classification is settled.
 
-**IFRS and US GAAP Lease.** Each authority kind and local corporate kind remains independently identified. The bridge assertion records the short-term-exception loss. Test planning targets boundary candidates under pinned target declarations rather than treating one shared label as truth.
+**Lease exceptions.** Suppose a local register records leases but omits the term needed to check a short-term exception. Could two leases with the same entry on the fields used for classification fall on opposite sides of that exception? Check the applicable definitions. If the term changes membership in the target category, record the lost distinction in the correspondence and check the candidate under the applicable target definition once you have the missing evidence. If it changes only the obligation, preserve the lease classification and obtain the term before applying that rule.
 
 
 
@@ -459,7 +461,7 @@ Both checks can use direct inputs or accessible exact references.
 
 Plant A proves a braking claim under its pinned `PassengerCar` declaration and Scope. Its dry and wet tests identify the VINs, judgments, instrument version and measurements covered by its qualification.
 
-For Plant B check the meanings of the measured quantities separately. Apply EA-5, including any required bridges and R consequences, then the [evidence guards](https://fpf.tools/C.3.A:B.7) for each target candidate. If B also receives a newly qualifying subkind, which of A's proofs or trials covers it (EA-2)?
+For Plant B trace each measured quantity from the test procedure through the instrument and calculation to the reported value. Check units, reference points and operating conditions against what B’s claim requires. Apply EA-5, including any required bridges and R consequences, then the [evidence guards](https://fpf.tools/C.3.A:B.7) for each target candidate. If B also receives a newly qualifying subkind, which of A's proofs or trials covers it (EA-2)?
 
 #### C.3.A:Annex C - ESG and Method–Work guards
 
@@ -496,16 +498,16 @@ During planning, use §4.3 to project what the proposed execution would require 
 
 A conforming Method–Work check SHALL:
 
-1. recover the required inputs and outputs, their quantities, timing and dependencies. Pin the expected kinds and signature editions;
+1. recover from the method and job what each input must supply and which outputs must be obtained from which inputs, in what quantities and at what times. Include their dependencies and any terms governing acceptance. Pin the expected kinds and signature editions;
 2. for cross-context candidates, compare kind identity and recover target declarations and any required bridges;
 3. require the capability's governed Work scope to cover exact JobSlice with explicit time;
 4. for every actual input candidate and, after execution, every actual output candidate relied on, check admissibility and evaluate the four-input judgment under its pinned expected declaration only when admissible, preserving all three values;
 5. use exact local use declarations and, where applicable, judgements under them (§4.4) when procedural tailoring is used;
 6. apply any justified bridge consequence to R, then check capability measures, qualification/currentness, and fit as separately governed predicates before deciding entry or acceptance;
 7. for prospective entry, return only the entry disposition for the proposed execution and keep W absent. Account separately for the forecast and any work already done.
-8. after execution, establish which outputs W actually delivered for these inputs. Before acceptance match them to all obligations in step 1, including any required input-to-result relation. A check confined to submitted outputs can pass even when a required result is absent (§4.3);
+8. after execution, establish which outputs W actually delivered for these inputs. Before acceptance match them to what was due under step 1, including any required input-to-result relation. For a calculated result, identify the inputs used and recover what the order allows for the required inputs. Where a rule fixes the result, compare with that result or use a valid verification. Where a range or several combinations are allowed, check the delivered values against all the applicable limits together. If the procedure itself is prescribed, establish which rule and version were actually applied and check that they meet that obligation too (§C.4). A check confined to submitted outputs can pass even when a required result is absent (§4.3);
 9. keep W, inputs, outputs, JobSlice, capability, plan, logs, and assertions distinct; and
-10. refuse the affected use when a requirement fails or remains unestablished. Preserve the actual finding (E-04).
+10. refuse the affected use when a prerequisite for that entry or acceptance fails or remains unestablished. Preserve the actual finding (E-04).
 
 
 
@@ -529,7 +531,7 @@ For VIN-17, apply §9 E1 in this slice. If missing brake-configuration data leav
 
 **Risk-score Work entry and occurrence.** For `ComputeRiskScore` in JobSlice `api-v2.3/eu-west/t-204`, suppose the missing grounds in §9 E3 are now available and establish that `req-884` meets the pinned `AuthenticatedRequest` criterion. With the other entry conditions met, allow execution. This still leaves performance open.
 
-After execution, actual `W = RiskScoreRun-2026-07-22T10:03Z-884 : U.Work` is independently grounded as the dated world-side occurrence. `RiskScoreRunLog-884` is a separate episteme designating W. The output score value is a separate candidate evaluated under its declared output kind and signature edition. To accept this run establish that the required score was produced for `req-884` under the prescribed scoring rule and within any required window. A valid score from another request could pass the type check.
+After execution, actual `W = RiskScoreRun-2026-07-22T10:03Z-884 : U.Work` is independently grounded as the dated world-side occurrence. `RiskScoreRunLog-884` is a separate episteme designating W. The output score value is a separate candidate evaluated under its declared output kind and signature edition. Trace `req-884` from receipt through the inputs used by this run to the score it returned. Check what linked the records, which rule version the service applied and when it produced the score. For the value itself, compare it with what the prescribed rule gives on those inputs or use an applicable verification of the computation. Accept only if the required score was produced for this request under the prescribed rule and within any required window. A valid score from another request could pass the type check.
 
 **Cross-context plant use.** The source claim and source kind cross via separate Scope and KindBridge channels. Plant-B recovers its own target declaration and evaluates TransportUnit candidate TU-9. Bridge assertions affect R; they do not classify TU-9 or create the later Work occurrence.
 

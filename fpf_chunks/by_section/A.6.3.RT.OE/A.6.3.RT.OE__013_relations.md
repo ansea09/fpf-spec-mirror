@@ -6,12 +6,12 @@ section_id: "A.6.3.RT.OE:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT.OE/A.6.3.RT.OE__013_relations.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.3.RT.OE — Construct an Operative Expression"
   - "A.6.3.RT.OE:12 — Relations"
-line_start: 23339
-line_end: 23351
+line_start: 23461
+line_end: 23473
 dependencies:
   - "A.6.3.RT"
   - "B.5.RA"

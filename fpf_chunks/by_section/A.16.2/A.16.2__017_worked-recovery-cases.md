@@ -6,12 +6,12 @@ section_id: "A.16.2:18"
 section_title: "Worked Recovery Cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16.2/A.16.2__017_worked-recovery-cases.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.16.2 — Reopen, SketchBackoff, Respecify, or Retire a Language-State Publication"
   - "A.16.2:18 — Worked Recovery Cases"
-line_start: 39856
-line_end: 39869
+line_start: 39895
+line_end: 39908
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -42,7 +42,7 @@ For §13.1 keep the witnesses that still support the question. For example, retu
 If an abductive prompt committed too soon to a question, reconsider prompt readiness and current use. Where only the cue remains grounded, use `sketchBackoff` to a `PreArticulationCuePack`. Preserve any supported routes separately and keep any warranted refutation.
 
 #### A.16.2:18.3 - Respecifying a route specification
-For a change of governing pattern within the same inquiry, use A.16.2:13.3.
+For the change of route in §13.3, see §4. In §18.1 the team needs to explain the timeouts. A calculation of how many replicas a given load requires could leave both startup explanations open. Trace a failed request and a successful one through startup and compare where they waited. If the traces end at the client, seek the corresponding server events before attributing the delay to either component.
 
 #### A.16.2:18.4 - Retiring a route branch
 For grounds to retire a superseded branch see §13.4. Retirement dates a change in current-use status. To date the last actual use, trace the work that relied on it. Report only the last known use unless you can exclude later ones.

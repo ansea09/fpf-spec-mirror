@@ -6,12 +6,12 @@ section_id: "A.19:5"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19/A.19__007_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.19 — CharacteristicSpace: Coordinates, State Predicates and Dynamics Hook (A.CHR‑SPACE)"
   - "A.19:5 — Solution"
-line_start: 40305
-line_end: 40530
+line_start: 40339
+line_end: 40577
 dependencies:
   - "A.10"
   - "A.15"
@@ -103,7 +103,7 @@ To ensure consistency and comparability, a CharacteristicSpace must obey the fol
 
 ##### A.19:5.1.3 - Minimal structure hooks (optional overlays)
 
-A CharacteristicSpace has no default order, topology, or distance. Declare only the structure that a use needs:
+A CharacteristicSpace has no default order, topology, or distance. Pick the operation the user needs. Suppose a finite nonempty list of readings describes each setting. Compare corresponding readings on scales where numerical differences and their ratios to tolerances have meaning. Here equality at the tolerance counts as a pass. For each reading divide the absolute difference by its fixed positive tolerance. Take the largest of these ratios as the distance between the two full tuples of numerical readings. A value at most one means that every limit is met, since even the largest fraction of a tolerance used is at most one. If you only need to rank two readings of one quantity, the Scale's order may suffice. Declare only the structure that a use needs:
 
 - **Order overlay.** `OrderOverlay = (D, preceq, laws, applicability)`, where `D` is a stated subset of `CS`, `preceq` is a typed binary relation on `D`, and `laws` say whether it is a preorder, partial order, or another named order. The declaration explains how the relation respects each participating Scale.
 - **Topology overlay.** `TopologyOverlay = (D, tau, construction, applicability)`, where `tau` is a topology on `D`. The construction may cite a product topology or give another basis; the name alone supplies no continuity claim.
@@ -188,7 +188,7 @@ An embedding `iota : CS_1 -> CS_2` is point-injective and preserves every struct
 
 A mapping that loses distinctions on its declared domain is not an embedding. State the preserved and lost distinctions, and let each consumer decide whether that loss is admissible for its comparison, prediction, gate, or assurance use. Dropping a Coordinate is a projection; on a restricted domain it may still be point-injective if the retained Coordinates determine the dropped value. An embedding claim additionally requires the declared slot correspondence and preservation of every named structure. When the use relates two F.17 local senses and the F.9 predicate obtains, cite that Bridge and a separate bounded-use claim. A ReferencePlane change instead cites its applicable plane relation. The coordinate mapping, semantic relation, plane relation, and C.16 calibration or measurement backing remain separate.
 
-**Which comparisons survive?** Take the permitted pairs of source states. Hold both mapped states fixed. Could two compatible source pairs give different comparisons? Include changes from a strict order to a tie or to incomparability. Any disagreement prevents recovering the full relation from those two images. Otherwise use the common answer on each attainable pair. To use the target space’s own order for this, show that it gives that answer too. A weaker question may survive. A report can preserve whether each state meets a requirement while losing which of the two provides more margin ([A.19.UNM §4.4](https://fpf.tools/A.19.UNM:4.4)).
+**Which comparisons survive?** Take the permitted pairs of source states. Hold both mapped states fixed. Could two compatible source pairs give different comparisons? Include changes from a strict order to a tie or to incomparability. Any disagreement prevents recovering the full relation from those two images. Otherwise use the common answer on each attainable pair. To use the target space’s own order for this, show that it gives that answer too. You may still be able to answer a narrower question. A report can tell us whether each state lies within a stated limit yet leave us unable to tell which state provides more margin ([A.19.UNM §4.4](https://fpf.tools/A.19.UNM:4.4)).
 
 ###### A.19:5.2.1.3 - Product – **Combination** `CS₁ ⊗ CS₂ = CS⊗`.
 
@@ -220,7 +220,7 @@ When two state vectors do not meet the conditions for coordinatewise comparison 
 
 Concretely: if we have state _x_ in CS₁ and state _y_ in CS₂, a normalization‑based comparison is permitted only if the model can cite a set of `NormalizationMethodInstanceId`(s) under a chosen **UNM** (per **A.19.UNM**) that lands the relevant coordinates of _x_ into CS₂ (or lands both into a declared common target space). The base results are **NCVs** with their preserved/lost distinctions. Use an `≡_UNM` class only when the receiving query is recoverable from that class; an inherited operation needs its separate compatibility and availability argument under A.19.UNM.
 
-**Comparability rule (normalize-then-compare).** We say _x_ $≼_{\mathrm{normalization}}$ _y_ only if, after applying the cited normalization instances to produce a representation of _x_ in CS₂ (or a common target), the mapped state can be compared **coordinatewise** under `≼_coord`. In other words, we never compare raw _x_ and _y_; we compare *after mapping into a common, well-typed space*.
+**Comparability rule (normalize-then-compare).** We say _x_ $≼_{\mathrm{normalization}}$ _y_ only if, after applying the cited normalization instances to produce a representation of _x_ in CS₂ (or a common target), the image of _x_ stands in `≼_coord` to _y_ (or to the image of _y_). To infer how the originals compare, check §5.2.1.2 as well. In other words, we never compare raw _x_ and _y_; we compare *after mapping into a common, well-typed space*.
 
 If a normalization use also spans different reference schemes or planes, keep the decisions separate. The A.19.UNM instance supplies the coordinate mapping. Cite an F.9 Bridge only when the use relates two F.17 local senses and its predicate obtains; state the bounded-use claim and reliance separately, with `CL` only as optional evidence shorthand. A ReferencePlane crossing cites its applicable plane relation. CPM supplies the comparison scope and evaluation window, and B.3 enters only for an assurance use. None of these relations or consequences follows from the scheme or plane difference alone.
 
@@ -234,7 +234,7 @@ A.19 defines the space and `CharacteristicSpacePredicate`; it does not define a 
 
 A consumer use recovers the subject or input, any direct characteristic assignment or projection from that subject, the A.19 space, and any predicate required by that use. It supplies the set-valued `U.ClaimScope`, relevant A.2.6 `U.ContextSlice` membership, effective reference scheme and reference plane, and application or evaluation window required for interpretation, applicability or reliance, or by the receiving pattern. When the use needs an obtaining F.9 Bridge, identify it with its separate bounded-use claim and reliance; identify any applicable plane relation separately. When an evaluation is claimed, identify the evaluation-operation application and its typed result under the applicable evaluation or assertion rule. A.10 provenance, G.11 currentness, measurement backing, assurance, and receiving-work disposition remain separate.
 
-For a `Ready` claim requiring temperature below a cut and pressure above a cut, A.19 supplies the two declared coordinates, scales, normalization or coordinate-mapping basis, operators, cuts, polarity, and conjunction. The state assertion binds the pump, inputs and result, with the scope, slice, evaluation interval and evidence use required to interpret or support that assertion. Any semantic Bridge or plane relation needed by that use remains separate. Changing the evaluation interval does not change the predicate; changing either cut does.
+For the `ready` claim in §5.5, A.19 supplies the two declared coordinates, scales, normalization or coordinate-mapping basis, operators, cuts, polarity and conjunction. The temperature must lie within the closed band and the pressure must reach at least the stated minimum. The state assertion binds the pump, inputs and result, with the scope, slice, evaluation interval and evidence use required to interpret or support that assertion. Any semantic Bridge or plane relation needed by that use remains separate. Moving the evaluation interval leaves the predicate unchanged. Altering either temperature limit or the pressure minimum changes the rule.
 
 Transporting a predicate into another space or transporting an assertion across spaces requires the exact Coordinate correspondence. Use an embedding only for point-injective structure-preserving transport; use a declared lossy mapping or projection when normalization discards distinctions. If the use relates two F.17 local senses and the F.9 predicate obtains, cite that Bridge and its separate bounded-use claim. If the ReferencePlane changes, cite the applicable plane relation. A scheme or plane difference alone establishes neither relation. If the required correspondence is absent, return the unsupported comparison or evaluation with its missing basis. Approximate use needs its own stated relation, tolerances and warrant.
 
@@ -268,9 +268,22 @@ A view, comparison result, selection, portfolio, distance-based neighborhood, or
 
 #### A.19:5.5 - Further worked uses
 
+**Applying a declared space.** For example, a pump team has already chosen two slots for `PumpOperatingSpace`.
+
+| Slot | Characteristic and subject | Scale |
+| --- | --- | --- |
+| `coolantTemperature` | coolant temperature at the designated outlet of one Pump | degrees Celsius, `0..120` |
+| `dischargePressure` | discharge pressure of one Pump | kilopascals, `0..1000` |
+
+For Pump #37, the available tuple of Coordinates is `(72 °C, 315 kPa)`. The reusable condition is:
+
+> `ready(x) := 60 °C <= x.coolantTemperature <= 80 °C and x.dischargePressure >= 300 kPa`.
+
+Both limits on temperature hold and 315 exceeds 300, so the predicate is true in the declared space. The verdict alone leaves the exact readings open. Before using a display marked `ready` to infer the inequalities, trace the label to the tests it actually runs and the signals they read. Use the instrument assignments for that run to check the pump, the measuring points and the period each signal covers. A sensor on the casing can read 72 °C even when the coolant at the outlet is outside the band. Separate readings taken on either side of a restart may never have held together. Suppose the operating decision also requires a minimum flow and two allowed configurations at those temperatures and pressures give flows on opposite sides of that minimum. The tuple cannot settle whether the flow is sufficient. If every other prerequisite is met and the operating rule says to run the pump exactly when `ready` is true and the flow meets the minimum, the two configurations call for different actions. The team can retain a flow coordinate or supply a relation that settles the flow condition for this use. The original temperature and pressure test stays usable for the question it answers. With partial readings, try the same test on the states that could have produced them. A confirmed pressure of 295 kPa rules out `ready` even if the temperature is unknown. At 315 kPa a temperature of 72 °C would qualify and 81 °C would not. If both are possible, the pressure alone cannot settle the claim. If no state could give the readings together, check the readings and the model before reporting a verdict.
+
 **More coordinates.** A pump condition may add vibration or calibration Coordinates to the two-slot example. Add each slot only with its Characteristic, subject/input signature, Scale, and value domain; then extend the predicate explicitly.
 
-**Episteme evaluation.** A method-description review uses clarity, evidence recoverability, source currentness, and relation precision coordinates. A.19 supplies the declared characteristic space; the evaluation pattern contains the defining content for the stop condition, rating interpretation, and improvement decision.
+**Episteme evaluation.** A method-description review uses clarity, evidence recoverability, source currentness, and relation precision coordinates. A.19 supplies the declared characteristic space; the evaluation pattern contains the defining content for the stop condition, rating interpretation, and improvement decision. If a reviewer needs to check a particular claim, hold the ratings fixed and try changing which claim the cited evidence supports. If that changes what the reviewer can establish, retain the claim-to-evidence link or limit the rating to the question it answers.
 
 **Cross-scheme comparison.** A built-asset team compares readiness values expressed under different measurement conventions. It first names an admissible normalization into one declared target space. If the use also relates two F.17 local senses, it tests the F.9 predicate and cites the Bridge only when it obtains, with a separate bounded-use claim and reliance. If the ReferencePlane changes, it cites the applicable plane relation. A separate A.19.CPM application then binds the compared states, comparator, scope, window, and result.
 

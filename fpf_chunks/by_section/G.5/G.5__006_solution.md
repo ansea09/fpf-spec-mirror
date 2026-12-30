@@ -6,12 +6,12 @@ section_id: "G.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.5/G.5__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.5 — Method-Family Registry, Dispatch and Selected-Set Result Declaration"
   - "G.5:4 — Solution"
-line_start: 156737
-line_end: 157175
+line_start: 157237
+line_end: 157643
 dependencies:
   - "A.19.SelectorMechanism"
   - "C.11"
@@ -110,7 +110,7 @@ For crossing-aware selection, `CorePinsRequired` below lists the crossing pins i
 G.5 defines the **object-set components** below. Their purpose is to make dispatch **possible and auditable** without embedding any method-family semantics in the selector kernel.
 
 **S1 — `MethodFamily Registry` (design-time; project-local or within a selected CG-Frame).**
-When forming a reusable grouping, start with the decisions for which a later dispatcher will use its members. Decide what each candidate must be able to do in that work. In the pump example, either review may use the same input and meet the same deadline. If the next task calls for a result before a pump restarts, a method requiring observations after restart cannot deliver that result in time. Keep the useful grouping and distinguish eligibility for the new task, or form a different grouping when the required work itself defines membership. An observation about one member can support the others only across the variations covered by its grounds. For a declaration of members already agreed, the agreement can provide the entire inclusion basis.
+When forming a reusable grouping, start with the work the group will serve. Trace the result to the point where the recipient needs it. Identify what must be available by then, in what form and on what grounds. From the inputs available in time, work out whether each candidate can deliver that result with those grounds, in that form and by then. If the deadline changes, work back from it through the remaining operations and handovers. Can the candidate obtain each input while it can still use it and finish in time? For the original time allowance in the pump task see §0.5. Keep the useful grouping and distinguish eligibility for the new task, or form a different grouping when the required work itself defines membership. An observation about one member can support the others only across the variations covered by its grounds. For a declaration of members already agreed, the agreement can provide the entire inclusion basis.
 
 A reusable row represents one declared grouping. Choose its registry-identity contract: project-local reuse, or intentional registration under a stable public registry identity. This distinction concerns the identity contract, not who can see the row. Both branches fix these replayable values:
 
@@ -198,7 +198,7 @@ If exact A.3.1 Methods, exact B.1.5 `methodPartOf` occurrences, all other requir
 
 A C.2.1 episteme may describe either governed object. A.3.2 applies only when the episteme's `EntityOfConcern` is one already admitted Method and its claims substantively describe that Method; an episteme whose concern is the selected Structure is not thereby a `U.MethodDescription`. Concrete strategy semantics stay in the referenced method families; G.5 only carries the composition template, selector relation, registry row, exact consumed Method or Structure reference, or selected-set result. None of those G.5 artifacts supplies the B.1.5 or A.22 construction facts.
 
-Use C.29 when a selector representation or its transfer leaves an unresolved correspondence, preserved-or-lost distinction, or inference needed for the current question. An adequate local calculation or representation may be used directly.
+If selection uses a model, try changing how the work is done while holding the model’s inputs fixed. Could that change which methods qualify, their order, the grounds for choosing or what the recipient could still do? When transferring the result, check the same dependence in the receiving work. [C.29 §4.1](https://fpf.tools/C.29:4.1) helps establish how the representation relates to the work and which inferences carry over. An adequate local calculation or representation may be used directly.
 
 
 **S5 — `Result, public identity, and telemetry` record boundary (run-time).**
@@ -241,7 +241,7 @@ Method- and generator-specific pressures such as `QD` archives, open-ended decla
 
 #### G.5:4.4a - Worked selector slice
 
-To reconstruct a selection, recover the actual alternatives, their eligibility, the selection rule and any preferences used. Which comparison results did the choice depend on? What outcome did the selector return? To attribute the choice, establish which system made it. If the claim concerns work under an assignment, establish that link separately. [Follow the catalyst search in §5](https://fpf.tools/G.5:5) to distinguish the selection from its attribution.
+To reconstruct a selection, start from the record of that run. If it is missing, look for the request, the versions in service at the time and the reply received. Recover the actual alternatives, their eligibility, the selection rule and any preferences used. Identify the comparisons the selector actually used. Trace each back to the candidates and the inputs that produced it (A.19.SelectorMechanism §4.1). Recover the outcome actually returned. To repeat the calculation use the same inputs, including the policy state and realised random choices (CC-G5.2). If several such choices fit the record, check which candidates would survive in each. An unchanged set may still leave the reason for retaining a member unknown. To attribute the choice, establish which system made it. If the claim concerns work under an assignment, establish that link separately. [Follow the catalyst search in §5](https://fpf.tools/G.5:5) to distinguish the selection from its attribution.
 
 - When one upstream `C.19` pass has already narrowed the live pool to one internal retained subset over registered families, `G.5-6 DeclareSetResult` may declare that result as one `Shortlist` with explicit basis pins when the recipient needs that declaration and no ordering is asserted. Add a `ShortlistId` when stable public identity is needed. Until that declaration occurs, the internal retained subset is not yet one G.5 shortlist result.
 - When one upstream `C.11` pass has already fixed one local choice over one declared source set, `C.19` has fixed one retained pool treatment, an accepted decision has fixed all-member inclusion, or `C.24` has produced one enactment-facing narrowed handoff, use `G.5-6 DeclareSetResult` when selector-facing set-result content is now the question. Until that declaration occurs, the `ChoiceResult`, `PoolPolicyResult`, accepted inclusion basis, `CallPlan`, or `CheckpointReturn` is not itself that G.5 result. A `JointUseSet` over non-Method members uses `DeclareSetResult` and does not pass through `RegisterFamily` or `G.5-3 Select`; ordinary generator selection retains the S1′/S3 branch.
@@ -261,7 +261,7 @@ The admissible selector outcome families here are:
 
 `G.5-3 Select` uses grounded candidates and the applicable eligibility/comparison basis. An admitted Select may return an empty candidate set under its declared criteria; a corresponding empty `Shortlist` retains that actual return, criteria and scope. An abstention instead records the failed or unknown condition and has no Select result binding. `G.5-6 DeclareSetResult` emits `SetResultOutcome` from exact already identified members and a current inclusion basis; it does not perform that upstream choice.
 
-When the recipient asks which members were agreed for joint use, the agreement can settle their membership. To recommend a feasible combination, establish that the members meet their uses together under the shared constraints. If several recipients may choose independently from menus, check the joint choices their rights permit. A promise to honor them all needs one jointly feasible way for the participants to act. For a promised proportion or risk limit, check that condition over the agreed cases and retain any individual guarantees. Each participant must act alike in situations they cannot yet distinguish when they commit, within their own authority (C.11:4.2 and C.43:4.1.1). For a claim that the recipients actually used the members, establish the relevant Work.
+When the recipient asks which members were agreed for joint use, the agreement can settle their membership. To recommend a feasible combination, establish that the members meet their uses together under the shared constraints. If several recipients may choose independently from menus, combine each permitted choice for one recipient with every permitted choice for the others. Exclude a combination only on grounds such as an agreed restriction on concurrent orders. Compare simultaneous demand with available capacity, allowing for shared preparation as well as competing uses. A bound for all permitted combinations can avoid listing them. A promise to honor them all needs one jointly feasible way for the participants to act. For a promised proportion or risk limit, check that condition over the agreed cases and retain any individual guarantees. Each participant must act alike in situations they cannot yet distinguish when they commit, within their own authority (C.11:4.2 and C.43:4.1.1). For a claim that the recipients actually used the members, establish the relevant Work.
 
 A `JointUseSet` uses this bounded representation:
 
@@ -279,39 +279,7 @@ For framework use, `memberRef` may name an exact already identified edition unde
 
 Every outcome identifies its kind and basis, any applicable public label, its ordering and its `nextUse`. Record `none` when there is no next use. Preserve a relevant partial order with the comparisons that support it. A display sequence supplies no further ordering.
 
-A retained-alternative result, abbreviated here by omitting the exact task and selection conditions:
-
-```text
-SelectorOutcome(
-  selectorOutcomeKind = SetResultOutcome,
-  setResultFamily = Shortlist,
-  members = [family_A, family_C],
-  shortlistId = shortlist_17,
-  ordering = unordered,
-  basisPins = [pathSlice_41, scr_22],
-  nextUse = downstream_comparison
-)
-```
-
-A compact joint-use result may look like:
-
-```text
-SelectorOutcome(
-  selectorOutcomeKind = SetResultOutcome,
-  setResultFamily = JointUseSet,
-  namedUse = cohort_review,
-  memberEntries = [
-    { memberRef = FPF@C },
-    { memberRef = Domain@D },
-    { memberRef = Local@L }
-  ],
-  ordering = unordered,
-  inclusionConditions = [all_three_editions_required_for_cohort_review],
-  basisPins = [choice_result_12, edition_basis_7],
-  nextUse = cohort_review
-)
-```
-Use §4.4c to check the applicable fields. The cohort cannot drop a member in the way a recipient can narrow a shortlist.
+For a complete `Shortlist` see §0.5. For a `JointUseSet` see the cohort in §5. Check the applicable fields in §4.4c. The cohort cannot drop a member in the way a recipient can narrow a shortlist.
 
 #### G.5:4.4bb - Public labels over archive, front, and style source sets
 
@@ -356,7 +324,7 @@ Use the outcome definitions in §4.4b and fill only the applicable fields:
 | `PortfolioMode`, S3 audit refs | For selection, state the effective mode and preserve the inputs and grounds for replay (CC-G5.2, CC-G5.23). |
 | `publicId` | Only for stable public identity. `ShortlistId` is specific to a shortlist. |
 
-See §0.5 for a complete shortlist, and §4.4b for joint inclusion and an abbreviated shortlist. Actual selection also requires S3.
+Compare the complete shortlist in §0.5 and the joint-use declaration in §5. Actual selection also requires S3.
 
 #### G.5:4.4ca - Derived tradition-view result stays derived over one declared palette
 
@@ -470,7 +438,7 @@ Use controlled tokens, cited ids or already declared head labels for these field
 
 #### G.5:4.6a - Causal method dispatch declarations
 
-When method dispatch compares causal uses, each compared Method declares its causal question/rung and whether it is being used as an observational predictor, intervention optimizer, counterfactual strategy, causal fairness estimator, causal-RL policy, or simulation-only Method.
+Start from the question the comparison must answer. Predicting what will happen under ordinary practice, estimating what would happen if a procedure changed and investigating what would have happened to this particular case in light of its history can require different evidence (C.28 §4.1). When method dispatch compares causal uses, the entry for each Method declares its causal question/rung and whether it is being used as an observational predictor, intervention optimizer, counterfactual strategy, causal fairness estimator, causal-RL policy, or simulation-only Method.
 
 ```text
 MethodFamily.causalUseDispatchSpec?:

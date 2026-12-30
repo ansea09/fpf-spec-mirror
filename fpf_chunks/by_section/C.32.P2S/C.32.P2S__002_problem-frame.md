@@ -6,12 +6,12 @@ section_id: "C.32.P2S:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.P2S/C.32.P2S__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.P2S — Problem-to-Structure Architecturing Unfolding"
   - "C.32.P2S:1 — Problem frame"
-line_start: 88374
-line_end: 88525
+line_start: 88562
+line_end: 88713
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -33,7 +33,7 @@ keywords:
 
 ### C.32.P2S:1 - Problem frame
 
-Use this pattern when an architect or architecture-responsible practitioner has a stated receiving-use basis and must carry its architecture pressure through selected structures, candidate synthesis, project architecture decision, realization Work, actual-structure feedback, and the next action selected for the current question.
+Use this pattern when you know what someone needs from a product or another whole and have to work out what that takes from its design. Follow the need through proposals, a project decision and the work of putting it into effect. Use what you learn from the way the parts actually work together to decide what to do next. Start and stop at the contributions your assignment calls for (§4).
 
 In a systemic product undertaking, recover the product SoI, the extended enterprise organized for it and the intended use or withdrawal from use that justifies the architecture. In work on its creator, keep the organization as the architectural subject and connect its needed capability to that product use. An independently warranted non-system result retains its own receiving question. When a needed use, boundary or functioning hypothesis remains unclear, recover that basis before relying on the dependent architecture choice.
 
@@ -46,7 +46,7 @@ Common starting situations include:
 - Every proposal keeps the same interface. Could anyone propose another? Or have the designers found a change that the present arrangements for production, testing, delivery or use would rule out?
 - Operation shows that expected structures and actual structures diverge.
 
-The first useful result explains how the architecture pressure bears on the structures needed for the outside use and what the receiving work needs next. An ordinary account can be sufficient. Use `ProblemToStructureArchitecturingFlowCard@Project` when a reusable record helps keep those connections recoverable. The card is a working `U.Episteme` about one project-local P2S architecturing transformation flow; the flow, Method, descriptions, decisions and Work remain independently identified objects.
+Start with what has to happen in use or what the recipient wants to establish. Trace what that takes. For withdrawal, find who could still rely on the product and what must remain possible when it goes. A part that cannot be reached for replacement, for example, can make the service deadline impossible. Explain which connections the difficulty concerns, which may still have to be discovered or designed and what the user or designer needs next. An ordinary account can be sufficient. Use `ProblemToStructureArchitecturingFlowCard@Project` when a reusable record helps keep those connections recoverable. The card is a working `U.Episteme` about one project-local P2S architecturing transformation flow; the flow, Method, descriptions, decisions and Work remain independently identified objects.
 
 For the first pass, make the following content recoverable, using the card only when needed:
 

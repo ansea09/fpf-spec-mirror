@@ -6,12 +6,12 @@ section_id: "A.6.RO:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RO/A.6.RO__007_bias-annotation.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.RO — Choose Which Reporting Options to Offer Together"
   - "A.6.RO:6 — Bias-Annotation"
-line_start: 19096
-line_end: 19099
+line_start: 19218
+line_end: 19221
 dependencies:
   - "A.4"
   - "A.6"

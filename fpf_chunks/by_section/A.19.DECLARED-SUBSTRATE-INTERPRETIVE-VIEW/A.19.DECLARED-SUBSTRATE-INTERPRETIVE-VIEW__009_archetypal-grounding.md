@@ -6,12 +6,12 @@ section_id: "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW/A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW__009_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW — Interpretive Views of Declared Source Sets and Search/Outcome Spaces"
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:5 — Archetypal Grounding"
-line_start: 41836
-line_end: 41872
+line_start: 41881
+line_end: 41917
 dependencies:
   - "A.0"
   - "A.19"
@@ -42,11 +42,11 @@ keywords:
 
 #### A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:5.1 - System
 
-One QD archive has a declared substrate. A reader asks which members of this archive are neighbors of candidate p under its declared metric.
+The QD archive identifies the tested configurations of a system (§5.1 of A.19.SOURCE-SET-SPACE-SUBSTRATE). A reader asks which members of this archive are neighbors of candidate p under its declared metric.
 
-In this constructed case, `Archive-12` uses `BehaviorCharacteristicSpace@ed=12` and `ArchiveNeighborhoodMetric@ed=4`. The archive lists q and r as its only members besides p. The declared neighborhood criterion is distance at most 0.3. Distances from p to q and r are 0.2 and 0.8 respectively. An ordinary `DeclaredSubstrateInterpretiveView` groups q with p and leaves r outside that neighborhood, showing the criterion alongside the grouping. The source Coordinates and metric remain recoverable.
+In this constructed case, `Archive-12` uses `BehaviorCharacteristicSpace@ed=12` and `ArchiveNeighborhoodMetric@ed=4`. The archive lists q and r as its only members besides p. The declared neighborhood criterion is distance at most 0.3. Distances from p to q and r are 0.2 and 0.8 respectively. An ordinary `DeclaredSubstrateInterpretiveView` groups q with p and leaves r outside that neighborhood, showing the criterion alongside the grouping. The source Coordinates and metric remain recoverable. Now try distances of 0.29 and 0.31 instead. Only the first qualifies. Both round to 0.3 to one decimal place. Give the reader the unrounded distance or the result of applying the threshold before rounding (§4).
 
-This grouping answers the neighborhood question. No fuller atlas is needed. Now ask which candidate the developer could produce from p in one edit. The same distances fit a generator offering only q and one offering only r. Show the permitted edits alongside the distances (§4.9). A permitted edit producing the target establishes one-step reachability. To exclude it in one step, bound or characterise all direct successors. To exclude a target even after several steps, find a condition that holds at p, survives every permitted edit and fails at the target. Absence from a sample of edits leaves the question open.
+This grouping answers the neighborhood question. No fuller atlas is needed. Now ask which candidate the developer could produce from p in one edit. The same distances fit a generator offering only q and one offering only r. Show the permitted edits alongside the distances (§4.9). A permitted edit producing the target establishes one-step reachability. To exclude it in one step, bound or characterise all direct successors. To exclude a target even after several steps, compare p with the target. Look for a difference none of the permitted edits can remove. For instance, if edits only swap two tests, each test keeps its number of occurrences. A target with one extra test is then unreachable. More generally, prove that some condition holds at p, survives every permitted edit and fails at the target. Absence from a sample of edits leaves the question open.
 
 #### A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:5.2 - Episteme
 

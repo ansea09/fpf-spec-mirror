@@ -6,12 +6,12 @@ section_id: "G.8:4"
 section_title: "Solution — Publish the rules and their evidence for selector use"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.8/G.8__005_solution-publish-the-rules-and-their-evidence-for-selector-use.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.8 — Package Method-Family Admissibility Rules and Evidence (SoS-LOG)"
   - "G.8:4 — Solution — Publish the rules and their evidence for selector use"
-line_start: 158181
-line_end: 158408
+line_start: 158665
+line_end: 158892
 dependencies:
   - "A.10"
   - "A.21"
@@ -126,7 +126,7 @@ Include `DefaultId.GammaFoldForR_eff` in `DefaultsConsumed` **only if** the bund
 **Naming discipline (E.10 + “Spaces ≠ Maps”).**
 
 * Technical heads are normative; Plain twins are didactic only and MUST NOT cross kinds.
-* Do **not** alias `CharacteristicSpace` and `DescriptorMap`.
+* To distinguish `CharacteristicSpace` from `DescriptorMap`, first identify the characteristics people use to describe candidates and the scales on which they report them. Then trace how a candidate gets its particular description. The same space of possible values can serve several mapping rules. Name the space and the map separately. Before comparing coverage, check that the records cover the same kind of population and identify which entries would qualify under the receiving assignment rule (§6).
 
   * `DescriptorMapRef` is a **map‑reference** (typically used with QD archives).
   * `CharacteristicSpaceRef` is a **space‑reference** (grid/cell semantics, if used).
@@ -206,7 +206,7 @@ SoS-LOGBundle@Context :=
 
 **Binding obligations B1–B5**
 
-* **B1 — Evidence wiring.** At packaging time identify the evidence required by the rule and cite direct sources or published evidence accounts for findings already used. At run time retain the source and scope of the premise for the branch reached. Cite `PathId/PathSliceId` when that evidence is addressable under G.6. A direct A.10 source remains usable without constructing a graph.
+* **B1 — Evidence wiring.** At packaging time follow each branch of the rule. Work back from its admission decision to the findings it requires, including evidence needed to stop early or limit use (C.23 §§4.2–4.3). Identify the evidence the rule calls for. Cite direct sources or published evidence accounts for findings already used. At run time retain the source and scope of the premise for the branch reached. Cite `PathId/PathSliceId` when that evidence is addressable under G.6. A direct A.10 source remains usable without constructing a graph.
 * **B2 — CL/plane routing pins.** When reuse depends on a sense, kind or plane correspondence, the bundle/ledger MUST cite its obtaining relation and receiving-use grounds under G.Core:4.2.3. An F.9 use keeps its separate bounded-use claim and reliance basis through `G.8:Ext.BridgeReuseWiring`; kind and plane uses retain their direct governing conditions. The bundle/ledger MUST pin the Bridge/CL/Φ/Ψ/Φ_plane references required by that use (reference-only; policy ids resolvable per `F.8:8.1`). Include the pins required by the actual calibration, receiving rule, loss calculation or named assurance account. Any numerical assurance penalty MUST satisfy `CC‑GCORE‑PEN‑1`, including its model applicability and declared-result conditions.
 * **B3 — Retention policy and QD fields.** Record `PortfolioMode` and dominance inputs under CC‑G8‑5 and their G.5 definitions. When the bundle or ledger binds a QD or QD-using generator branch, pin the descriptor, distance, insertion and emitter definitions required for that use under CC‑G8‑6. `PortfolioMode=Archive` alone preserves evidence and requires no QD definitions. Any illumination telemetry remains report-only unless a `G.4` governing-pattern policy authorises its dominance contribution and that policy id is recorded in the run-time trace.
 * **B4 — Generators.** Bind `GeneratorFamilyRowRef` whenever used. For open-ended use add `TransferRulesRef.edition`, the applicable validity region and any coupler policy. With transfer validity unknown, apply C.23 R0, any applicable R0.QD and R7. Allow `degrade(scope-narrow)` only when the governing rule chooses one declared branch meeting its prerequisites and all restrictions together. Recheck the gates and eligibility for the changed use under R2. Abstain under R3 if none qualifies or the choice remains unresolved. Record the unknown and the grounds for the branch.
@@ -233,11 +233,11 @@ Use `EvidencePathRefs` to cite the relevant `PathId[]` or `PathSliceId[]` when t
 
 #### G.8:4.5 - Publish the evidence used by the rule
 
-Start with the work for which the family might be used. What finding about that work will someone else need to look up or reuse? A `MethodFamily.AdmissionEvidenceDescription@Context` identifies the exact `MethodFamilyRowRef`, any `GeneratorFamilyRowRef` used, evidence profile, claim scope and selected slices, qualification window, reference plane, intended use, finding and its resolvable sources. Cite its edition using `AdmissionEvidenceRef`. Several findings can apply together. The rule and ledger may also cite a sufficient study, observation or calculation directly. The applicable G.4 AcceptanceClause sets the threshold and says how to handle uncertainty.
+Start with the work for which the family might be used. Follow a proposed use of the rule. At each step ask what finding a recipient would need to look up, verify or reuse. For example, where would they otherwise have to repeat a calculation, inspection or search? Identify the finding and its evidence. If the rule has yet to be tried, specify the evidence it calls for and cite only findings already available. Include any finding they are required to report even when it leaves the admission decision unchanged. A `MethodFamily.AdmissionEvidenceDescription@Context` identifies the exact `MethodFamilyRowRef`, any `GeneratorFamilyRowRef` used, evidence profile, claim scope and selected slices, qualification window, reference plane, intended use, finding and its resolvable sources. Cite its edition using `AdmissionEvidenceRef`. Several findings can apply together. The rule and ledger may also cite a sufficient study, observation or calculation directly. The applicable G.4 AcceptanceClause sets the threshold and says how to handle uncertainty.
 
-**When does the evidence cover the combination?** [Trace each handover](https://fpf.tools/B.1.5.CM:4.1) in the range of uses claimed. Do the operations concern the required subjects, and can the next operation use what the previous one actually supplies under the same conditions? Include the effect of joint demands on shared means. Separate findings can support the whole when the grounds for these connections complete the inference. If the rule requires independent replication of the complete method, locate evidence of that performance. Replicating each part with independently prepared inputs can leave the actual handovers untested.
+**When does the evidence cover the combination?** [Trace each handover](https://fpf.tools/B.1.5.CM:4.1) in the range of uses claimed. Where several findings must hold for the same member, check what puts that member within the scope of every finding. A result covering all members applies to any established member. Separate reports of success somewhere in the group may concern different members. Retain any evidence of identity the rule itself requires (§6). Do the operations concern the required subjects, and can the next operation use what the previous one actually supplies under the same conditions? Include the effect of joint demands on shared means. Separate findings can support the whole when the grounds for these connections complete the inference. If the rule requires independent replication of the complete method, locate evidence of that performance. Replicating each part with independently prepared inputs can leave the actual handovers untested.
 
-Suppose a catalogue service recommends a method that transcribes a record and reconciles it with an index. Each operation has been replicated with prepared inputs. The combined method also depends on whether the entries actually produced by transcription meet the reconciliation conditions. A rule covering that handover may settle compatibility. A purchaser requiring independent replication of the complete method needs evidence of that replication, which an existing applicable study can supply. For the transcription task alone, the narrower finding can suffice.
+An existing study covering the whole method can establish the replication if its conditions meet the rule. Evidence for just one operation may suffice for that narrower inquiry.
 
 A purchaser may require a certificate at or above a named class. Resolve the G.4 clause, its classification input and the relevant scheme edition. Check that this assignment covers the subject and period in question. Apply the scheme’s ordering in the required direction. If the classes are incomparable, an “at least” requirement fails. If their ordering is unknown, follow the clause’s rule for uncertainty. If the purchaser needs a particular performance, establish whether the certificate or other evidence supports it. A new input, an expired certificate or a changed test can require reconsidering a decision that relied on it.
 

@@ -6,12 +6,12 @@ section_id: "C.32:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32/C.32__003_problem.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32 — Architecture Candidate Synthesis"
   - "C.32:2 — Problem"
-line_start: 87304
-line_end: 87323
+line_start: 87492
+line_end: 87511
 dependencies:
   - "A.10"
   - "A.15"
@@ -65,11 +65,11 @@ keywords:
 
 Architecture synthesis is the constructive middle of architecture work. A practitioner may already know the described holon, architecture question and intended use, some obtaining architecture relations and selected structures, and some concerns, but still need to configure those structures together into alternatives for later comparison or decision.
 
-The typical synthesis problem is multi-structure. State each required function or functioning claim through the predicate and bearer recovered with `A.6.F`. Candidate module, placement, control, transformation-flow, information, evidence, Method, Work, local-kind, classification, or assignment structures may constrain or help explain a candidate, but a kind or assignment establishes no functioning, participation, capability, function bearing, or Work.
+The typical synthesis problem is multi-structure. State the effect needed and, where known, who or what is to produce it. Use `A.6.F` to distinguish what a design assigns a part to do, what the system can do and what it actually did. Where the claim involves a relation, use the applicable subject pattern to recover its predicate and bearer. If you know the effect but have yet to find what could produce it, use §4, step 4. Candidate module, placement, control, transformation-flow, information, evidence, Method, Work, local-kind, classification, or assignment structures may constrain or help explain a candidate, but a kind or assignment establishes no functioning, participation, capability, function bearing, or Work.
 
 A control relation can improve supervision while increasing timing or responsibility burden; an information structure can improve maintenance access when exposed through a digital-twin view while still hiding source-return loss; a team structure can improve flow while failing to match module or deployment structure.
 
-Every positive responsibility claim still needs its direct domain predicate, actual participants, applicability, and occurrence identity, or the A.6.RCD missing governor.
+To establish responsibility, find the rule or agreement that assigns it in this field. Identify who is responsible for what, any other parties the rule names, when it applies and which instance you mean. Test that direct relation on the actual participants. Distinguish a missing rule for stating or testing the claim (`missing-governor` under A.6.RCD) from missing facts and from a claim that fails the test.
 
 A functional description contributes only part of the synthesis. Recover the function or functioning claim and possible bearer, using `A.6.F` when that meaning remains unresolved. Module, Method, resource, placement, control, Work, evidence and assignment conditions can constrain its feasibility.
 

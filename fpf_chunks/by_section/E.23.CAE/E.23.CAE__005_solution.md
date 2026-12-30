@@ -6,12 +6,12 @@ section_id: "E.23.CAE:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23.CAE/E.23.CAE__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.23.CAE — Capability Access and Expression Differential Probe"
   - "E.23.CAE:4 — Solution"
-line_start: 141790
-line_end: 141900
+line_start: 142218
+line_end: 142328
 dependencies:
   - "A.15.7"
   - "A.15.8"
@@ -37,7 +37,7 @@ Name only the values that can change the probe or its later use:
 5. the present failure or unstable expression;
 6. the relevant performer and support configuration;
 7. any development, rehearsal, procedure change, parameter update, model update, calibration, or other change that must be held fixed where safe;
-8. protected conditions and probe limits; and
+8. what the probe must preserve for the holder and others who depend on the work, and how far the available means, applicable rules and permissions let the investigator vary the work or its setting; and
 9. the receiving question that a differential observation could change.
 
 If the holder or Work family is unclear, return to `A.2.2`. If the current demand is outside the claimed envelope, return `outsideClaimedEnvelope` and stop the loss diagnosis. If a known configuration failure fully explains the case, use `A.15.8` and stop here.
@@ -69,7 +69,7 @@ Use the optional form with the observations and the alternatives still open. In 
    Select the scale of the observation from the demand that failed. If it concerns one performer's action, a record of that action may suffice. If it concerns a joint result, ask whether all the observed actions could succeed separately while their timing, handover or use defeats the result. Compare the arrangements that differ in the relevant relation. Keep the conditions in which each observation was made.
 3. **Hold development and updating fixed.** During the contrast, avoid new teaching, rehearsal, procedure rewrite, fine-tuning, parameter update, recalibration, or other development where safe and feasible. If the probe necessarily changes the holder, mark the affected distinction unresolved or narrow the claim.
 4. **Return to a qualified reference condition.** Use matching observations for the diagnosis. For a fresh attempt or independent observation specified in the commission, establish who carried it out and under what conditions. When the diagnostic comparison is still open, recreate a previously successful or separately qualified condition without further development. A return such as `A → B → A` can show whether the response reappears on return to the reference setting. If the receiving question concerns independent choice in B, the preceding A attempt may itself suggest the choice. Obtain an observation of B before that reminder, or use an earlier qualified observation under the intended conditions. Reappearance supports availability under the conditions actually tested.
-5. **Construct a contrast from the different consequences.** What would you change next under each explanation? Take a contribution one explanation requires and another can do without. Trace where its presence would first change the observable response. Try to vary its availability while preserving the other conditions. For rival explanations that both require it, look for the conditions under which each predicts it will be used. Work out what the observer could obtain under each explanation, including what the intervention itself would reveal. Which results of the probe would leave the same decision open? If the observations would all look alike or the first useful difference would come too late, seek an earlier trace or [change the probe](https://fpf.tools/C.39.INV:4.3.1). A change of label need not change the effective context.
+5. **Construct a contrast from the different consequences.** What would you expect to observe under each explanation? What, if anything, would you change next? Take a contribution one explanation requires and another can do without. Trace where its presence would first change the observable response. Try to vary its availability while preserving the other conditions. For rival explanations that both require it, look for the conditions under which each predicts it will be used. Work out what the observer could obtain under each explanation, including what the intervention itself would reveal. Which results of the probe would leave the same decision open? If the observations would all look alike or the first useful difference would come too late, seek an earlier trace or [change the probe](https://fpf.tools/C.39.INV:4.3.1). A change of label need not change the effective context.
 
    **What needs restoring?** Start from the work that has to become possible again. Trace each way of doing it to the contributions it requires together. Keep alternative ways separate. Where additional supports leave earlier ways available, find [which combinations would suffice](https://fpf.tools/B.5.RR:4.3.1) under the established rules. A support can be omitted if a sufficient combination without it remains available in time. Two omissions can each spare a different combination and jointly destroy them all. To call a support indispensable, rule out every admissible way without it.
 
@@ -104,7 +104,7 @@ One case may support several dispositions, ordered where the observations suppor
 
 #### E.23.CAE:4.4 - Keep recognition and assurance separate
 
-**Recognition.** A quick return probe is warranted when the practitioner hears “it worked before,” “the model forgot,” “the team knows the routine,” “the dancer can do it only in class,” or another apparent-loss phrase and at least two live explanations would lead to different next Work.
+**Recognition.** Consider a quick return probe when the practitioner hears “it worked before,” “the model forgot,” “the team knows the routine,” “the dancer can do it only in class,” or another apparent-loss phrase and distinguishing at least two live explanations matters to the requested finding or the next Work. Check first what the return could reveal or suggest to the holder (§4.2, steps 3–5).
 
 **Assurance.** Stronger reliance needs proportionate evidence:
 

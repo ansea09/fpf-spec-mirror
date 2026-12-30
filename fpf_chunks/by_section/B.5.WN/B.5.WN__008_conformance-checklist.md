@@ -6,12 +6,12 @@ section_id: "B.5.WN:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.WN/B.5.WN__008_conformance-checklist.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.WN — Develop Lines of Thought with Notes"
   - "B.5.WN:7 — Conformance Checklist"
-line_start: 52993
-line_end: 53003
+line_start: 53051
+line_end: 53061
 dependencies:
   - "A.15.10"
   - "A.15.11"
@@ -32,6 +32,6 @@ keywords:
 - **CC-WN-4 — Appropriate unit.** Separation supports independent use without losing a required inference.
 - **CC-WN-5 — Available return.** A relevant future occasion can find and interpret the retained contribution under its access conditions.
 - **CC-WN-6 — Changed condition.** Contrary evidence or a changed question revises affected reasoning while preserving valid observations and results.
-- **CC-WN-7 — Use-relative closure.** Deferral, a completed argument and a blocked reliance retain their distinct requirements.
+- **CC-WN-7 — Use-relative closure.** For a deferred question the next reader can find where to resume. For an argument they can recover what follows and why. Where reliance is blocked, they can identify what prevents it.
 - **CC-WN-8 — Proportionate support.** Capture, connection and maintenance contribute enough to the intended use to warrant their burden.
 

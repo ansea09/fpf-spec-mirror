@@ -6,12 +6,12 @@ section_id: "B.1.5.CM:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.CM/B.1.5.CM__002_use-this-when.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.1.5.CM — Construct and Qualify a Composite Method"
   - "B.1.5.CM:0 — Use This When"
-line_start: 48664
-line_end: 48685
+line_start: 48713
+line_end: 48734
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -36,7 +36,7 @@ Use a proposal from C.32.MWA.PP or equivalent content directly. A coherent descr
 | Name used here | Meaning |
 | --- | --- |
 | proposed Method whole | A claim that several contributions form one reusable Method for a stated use. It may be no more than a candidate account. |
-| whole semantics | Intended result or preserved condition, reusable procedure or invariant, applicability, participants, permitted variation, bounds, and reidentification rule. |
+| whole semantics | What the combination is to achieve or sustain and when, how the operations work together and what they have to maintain at each step, applicability, participants, permitted variation, bounds, and reidentification rule. |
 | participant status | Whether each named participant is an identified Method, candidate account, other kind, or unresolved subject. |
 | obtaining composition result | A result about an identified whole and identified participant Methods whose required `B.1.5` relations are independently shown to obtain for the bounded claim. |
 | prospective candidate account | An episteme proposing a possible reusable whole while identity or relation conditions remain unresolved. |

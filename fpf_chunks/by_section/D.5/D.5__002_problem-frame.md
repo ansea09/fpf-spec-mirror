@@ -6,12 +6,12 @@ section_id: "D.5:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.5/D.5__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "D.5 — Bias Audit and Ethical Assurance"
   - "D.5:1 — Problem Frame"
-line_start: 114215
-line_end: 114220
+line_start: 114593
+line_end: 114598
 dependencies:
   - "A.10"
   - "B.3"
@@ -32,5 +32,5 @@ keywords:
 
 Bias and fairness failures often survive ordinary verification. A metric may be accurate while hiding subgroup harm. A model may be predictive while reproducing past exclusion. A policy may look neutral while moving cost to people or groups who were not represented in the evidence. A publication may look technically clear while licensing a harmful use.
 
-Ask which bias, fairness or impact claim is being made, what that use requires of it, and whether the available evidence supports it. Use C.28 for a causal-fairness claim and B.3 for an assurance claim.
+Start with the claim about bias, fairness or impact, a complaint or a proposal. For a proposal alone, identify who would be affected and how (D.2). For a service, work through a possible request from the first attempt to use it. Look for a difference in what people have to supply, the service they can get or the loss they might bear. Include a person who cannot even apply. Use an applicable promise or a stated value premise (D.1) to explain which difference matters. Then check what the intended use requires the evidence to show. Use C.28 for a causal-fairness claim and B.3 for an assurance claim.
 

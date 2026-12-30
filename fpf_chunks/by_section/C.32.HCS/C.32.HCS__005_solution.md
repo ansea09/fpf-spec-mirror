@@ -6,12 +6,12 @@ section_id: "C.32.HCS:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.HCS/C.32.HCS__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.HCS — Architecture-Bearing Family Characteristic Starter Packs"
   - "C.32.HCS:4 — Solution"
-line_start: 88974
-line_end: 89029
+line_start: 89162
+line_end: 89217
 dependencies:
   - "A.19"
   - "C.11"
@@ -38,17 +38,17 @@ keywords:
 
 ### C.32.HCS:4 - Solution
 
-Identify the entity whose organization might affect the result. Use the starter pack for that kind of entity to find candidate characteristics. For each one, ask how a change in that characteristic could alter what the recipient obtains. Carry the questions with a plausible connection into `C.32.ACS` to specify the project criteria.
+Identify the entity whose organization might affect the result. If there is a starter pack for that kind of entity, use it to find candidate characteristics. To develop one, start from the work as in §4.1. For each one, ask how a change in that characteristic could alter what the recipient obtains. Carry the questions with a plausible connection into `C.32.ACS` to specify the project criteria.
 
 #### C.32.HCS:4.1 - Starter pack construction
 
 Build or use a starter pack in this order:
 
 1. Name the admitted holon family or recovered architecture-bearing family. If the source label is method, role, practice, culture, tradition, style, or evidence practice, recover the bearer before choosing heads. A Method admitted by A.3.1 is itself a non-agentive holon; its description, a Work occurrence under A.15.1, and the performing System remain separate. When the label is only a description-side family, name the source-bearing episteme or publication context. Record only the recovery patterns used.
-2. For a single project, follow a task the recipient needs to perform. Who or what supplies each required contribution (C.30 §4.5)? Try varying a connection or a shared limit. What property of the arrangement could explain a resulting difference in the work? Propose it as a characteristic. To recommend a question across a family, establish the conditions under which it helps, using a common requirement or evidence covering the intended projects. A locally useful characteristic can remain a candidate for wider use.
+2. For a single project, follow a task the recipient needs to perform. Who or what supplies each required contribution (C.30 §4.5)? Try varying a connection or a shared limit. What property of the arrangement could explain a resulting difference in the work? Propose it as a characteristic. To recommend a question across a family, show how the same dependence could affect the work across the intended projects, identify an applicable rule that calls for the assessment throughout, or give evidence of its usefulness across that range. A locally useful characteristic can remain a candidate for wider use.
 3. For each head, name the likely bearer or selected structure.
 4. Record likely C.25 Q-Bundle boundaries when a head is usually composite.
-5. State the first project question. Which design choice could the answer change? Use that to decide whether to carry the head to `C.32.ACS`.
+5. Turn the possible effect in step 2 into a question for this project. Ask what the arrangement has to permit or how much of a burden it would impose, and under which conditions. If the evidence allows different answers, try two. Take the characteristic to `C.32.ACS` if the difference could affect a design, a required assessment or its grounds. Include characteristics the project must document even if the answer is already known.
 6. Hand the resulting starter heads to `C.32.ACS`; do not optimize or measure inside HCS.
 
 Choose with four distinct considerations: the common characterization method, the bearer kind, the domain or practice, and the concrete use and interests. These considerations intersect. A software-development Method and an instructional Method share a bearer kind but serve different work; a biological system and Work performed in the same project share a domain but have different bearers. Neither domain membership nor a shared quality name supplies the missing structure, value meaning or observation.
@@ -71,9 +71,9 @@ A commissioning team may need a single archived reading before releasing an inst
 
 #### C.32.HCS:4.3 - Rebinding rule
 
-When a starter head is reused at another bearer kind, composition scale, domain, or concrete use, rebind it. Identify the target bearer, relevant relations and receiving result. State what is known about the conditions, quality meaning and attainable observation; carry unanswered binding questions to ACS. State which part of the source construction survives and which part needs replacement. The reusable item is a candidate head, not an already valid project row.
+When a starter head is reused at another bearer kind, composition scale, domain, or concrete use, rebind it. Identify the target bearer, relevant relations and receiving result. State what is known about the conditions, quality meaning and attainable observation; carry unanswered binding questions to ACS. If the source gives a way to judge the property, try it on the new subject. With just a name, use §4.1 to find a question about the new work. Trace what you would have to observe and what you could infer. Reuse the steps their grounds still support and propose replacements where those grounds fail. The reusable item is a candidate head, not an already valid project row.
 
-Example: `availability` for an engineered service may use time-window and service-scope measures. A method-side case may ask whether a particular System can access a Method description and evidence relation in the working situation. A kind case may ask whether A.2.7 admits substitution; an assignment case may ask whether holder replacement or assignment continuity obtains; a responsibility case needs its own relation. These are different bearers, predicates, and scales.
+For a claim about the Method, check what the Method requires and what its alternatives allow (§5). For access to its description, identify which participant needs which account, under what conditions and by when. The participant could obtain the description yet lack the means to perform the Method. For service availability, establish the service scope and time window. Test substitution of kinds under A.2.7. A change of holder calls for a separate check of whether the assignment and responsibility continue.
 
 Refresh the starter pack when a change in the family, source, bearer or use changes which heads help a project establish its criteria. One project can expose a missing head or refute a claim that every eligible project needs a particular one. Several projects in one domain can justify narrowing the guidance for that domain. To move a question from the usual starting set to guidance for specialist projects, establish where asking it first helps and where it can wait. Keep the question available wherever it still matters. A claim that no eligible project needs the characteristic requires grounds covering the whole family. Retain project-specific criteria in C.32.ACS, measurements in C.16 and evaluation programs in C.32.ACE.
 

@@ -6,12 +6,12 @@ section_id: "C.30.ASV:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.ASV/C.30.ASV__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.30.ASV — Architecture Structural View Adequacy (ASV)"
   - "C.30.ASV:5 — Archetypal Grounding"
-line_start: 84104
-line_end: 84328
+line_start: 84290
+line_end: 84514
 dependencies:
   - "A.1"
   - "A.10"
@@ -69,17 +69,17 @@ keywords:
 | --- | --- |
 | Tell | A practitioner looks at an architecture "view" and asks whether it is functional, flow, control, module-interface, information or data, placement, scale, work, evidence, or declared logical structure. C.30.ASV turns that question into structure-kind triage or a full description-plus-conformance record. |
 | Show: `U.System` | A plant, vehicle, software system, product platform, AI-agent system, or neural-network model can require several structural descriptions over the same subject-side architecture. A maintenance engineer treats the pump as a replaceable module when asking which connections to undo. To determine whether water still reaches the user after isolation, she checks supply throughout isolation, including the switch to an alternative source or reserve. |
-| Show: `U.Episteme` | To decide whether a dependency diagram serves as a structural view, recover the description it expresses. Is one selected structure its EntityOfConcern under the applicable scheme (C.2.1)? Identify the structure kind (§4.1). Check which dependencies the viewpoint requires and apply E.17.0. If the drawing expresses a separate overview, establish its correspondence to the view. Recover any omitted dependency needed for the decision before relying on it (§4.7). |
+| Show: `U.Episteme` | To decide whether a dependency diagram serves as a structural view, recover the description it expresses. Is one selected structure its EntityOfConcern under the applicable scheme (C.2.1)? Identify the structure kind (§§4.2, 4.5). Check which dependencies the viewpoint requires and apply E.17.0. If the drawing expresses a separate overview, establish its correspondence to the view. Recover any omitted dependency needed for the decision before relying on it (§4.7). |
 
 The [Method case](https://fpf.tools/C.30.ASV:5.1) shows why composition, result acceptance, method development and performer placement answer different change questions. The practitioner chooses the needed structures before drawing their representations.
 
 #### C.30.ASV:5.1 - Which uses survive a change of editor?
 
-Suppose a studio proposes a recording-preparation Method for correcting relative timing while preserving the recorded movements. Its construction requires corresponding time marks and observed offsets, a calculation, grounds for applying it between marks, a qualified edit and a check against each receiving use.
+Suppose a studio proposes a recording-preparation Method for correcting the offset between movement and sound. The studio requires the editor to keep all movement samples, in order and at their original spacing. At each corresponding mark subtract the movement time from the sound time (C.39 §5.2). To reduce this offset by a constant, shift the sound earlier by that amount, keeping the movement times fixed. Check the editor’s sign convention (C.39 §5.3) and allow room at both ends so the edit cuts off no samples. A common change of time origin for both tracks leaves their offsets unchanged. The Method requires corresponding time marks and observed offsets, a calculation, grounds for applying it between marks, a qualified edit and a check against each receiving use.
 
-**Which choices can share the calculation?** The offsets at three marks are 40, 42 and 45 ms. Subtracting 42.5 ms leaves −2.5, −0.5 and 2.5 ms. No constant shift can bring the extremes closer together. Thus one residual must reach at least 2.5 ms in magnitude (C.39.RO:5.1).
+**Which choices can share the calculation?** The offsets at three marks are 40, 42 and 45 ms. Subtracting 42.5 ms leaves −2.5, −0.5 and 2.5 ms. The extremes are 5 ms apart. Subtracting the same number from both leaves that distance at 5 ms. If each were less than 2.5 ms from zero they would be less than 5 ms apart. Thus one residual must reach at least 2.5 ms in magnitude (C.39.RO:5.1).
 
-**What carries over to the recording?** Suppose the engineer establishes that the offset stays within 40–45 ms throughout the interval and the editor can apply the shift exactly without adding distortion. Only with those further grounds does this argument give the 2.5 ms bound throughout. Losing either leaves the calculation at the marks intact.
+**What carries over to the recording?** Suppose the engineer establishes that the offset stays within 40–45 ms throughout the interval and the editor can make this shift exactly without adding distortion or cutting off samples. Only with those further grounds does this argument give the 2.5 ms bound throughout. Losing either leaves the calculation at the marks intact.
 
 Now [select the structures the studio needs](https://fpf.tools/C.30.ASV:4.5a).
 
@@ -100,13 +100,13 @@ Later, `Rack7CoolingTransformation-42` may be identified under A.3.4 when the ch
 
 First establish the intended effect and its time interval. Suppose the same rack was at 38 °C at the start of the run and at 27 °C before the run ended. Those readings put the change below 30 °C within the run. A final reading taken only after shutdown would leave the time of the change open. A claim that the rack stayed below 30 °C throughout the run would be refuted by a verified 38 °C reading within that run. A reading before the run cannot settle that question. Showing that the named path carried heat from the rack establishes its participation. To credit that path with achieving the threshold, account for other heat gains and losses and test the stated causal claim under C.28.
 
-Return to [§4.6](https://fpf.tools/C.30.ASV:4.6) if the user changes the requirement from reaching the threshold to staying below it.
+Return to [§4.6](https://fpf.tools/C.30.ASV:4.6) if the question changes from whether the rack reached a temperature below 30 °C during the run to whether it stayed below 30 °C throughout. Check which claim the use calls for before revising the proposed cooling target.
 
 #### C.30.ASV:5.3 - Follow a change across views
 
 [Which connections are needed together](https://fpf.tools/C.30.ASV:4.8)? A first answer can be brief. “The diagram describes runtime interactions and control but omits the failover relation. Recover that relation before relying on the diagram to decide whether failover works.”
 
-**What does the author mean by “covers”?** A reviewer reads “This evidence covers the replacement.” Which result, obtained on which assembly, is supposed to hold for the replacement? Find the condition of the original test that the replacement might change. For the other claims in the [correspondence table](https://fpf.tools/C.30.ASV:4.7), try reading an actual sentence from the view. “This function is implemented by that module.” “This flow crosses that runtime boundary.” “This requirement constrains that structure.” “This scale window changes the structure kind.” Which relation would you have to establish for each?
+**What does the author mean by “covers”?** A reviewer reads “This evidence covers the replacement.” Which result, obtained on which assembly, is supposed to hold for the replacement? Compare the inputs, interactions and operating range of the original assembly with those of the replacement. For each difference, look for where the argument depends on the old arrangement. For the other claims in the [correspondence table](https://fpf.tools/C.30.ASV:4.7), try reading an actual sentence from the view. “This function is implemented by that module.” “This flow crosses that runtime boundary.” “This limit rules out that arrangement of parts.” “This scale window changes the structure kind.” Trace the first effect to the operation assigned to the module, the second exchange to events on both sides, the constraint to a choice it excludes and the change of range to a dependency that now matters.
 
 **Open the box or follow the exchange?** A system context diagram shows a client using a service. A closer view shows a primary and a standby worker inside the service. The client connects to the service. Which worker received this request? Trace it from the service boundary through any gateway or load balancer to that worker. The outer view can be correct whichever worker received it. Both workers can access the same store. This still permits two orders. The standby can answer before the primary saves the last update, or it can wait for confirmation of that save. Follow the request, write, confirmation and answer in a dynamic view. To learn which order actually occurred on a particular request, consult its trace. These are different returns to [§4.8](https://fpf.tools/C.30.ASV:4.8).
 
@@ -149,8 +149,8 @@ first architecture move:
   relate physical separation, sensor data semantics, control rate,
   placement boundary, and evidence reuse
 correspondenceOrLossLine:
-  record which separation, data, control-rate, placement, or evidence-reuse
-  relation is preserved by the slice and which structure is hidden or lossy
+  show how the view represents the required separation, data, control rate,
+  placement and use of prior evidence, and which connections it omits or merges
 stop condition:
   the account explains continuity or loss of the required separation under the permitted changes, or identifies the unresolved path that changes the answer
 ```
@@ -171,10 +171,10 @@ first architecture move:
   separate interconnect topology, packaging path, thermal path, or energy path,
   interface specification, and evidence boundary and conformance boundary
 correspondenceOrLossLine:
-  record the preserved relation among interconnect, physical package,
-  interface, and placement, plus any benchmark or packaging-view loss
+  match each signal path to its location in the package and the interface
+  it serves. Identify what the benchmark or packaging view leaves open
 stop condition:
-  show whether a permitted replacement preserves the required interface and timing in the assembled package,
+  show whether a permitted replacement meets the required interface and timing conditions in the assembled package,
   or identify a missing path or condition that could change that conclusion
 ```
 
@@ -195,7 +195,7 @@ first architecture move:
   relate the responsibility and enactor-allocation relations, work repeatability,
   information custody, and evidence reuse
 correspondenceOrLossLine:
-  preserve the direct responsibility relation and its participants;
+  state who is responsible for what, under which rule and for what period. Include any party to whom that responsibility is owed
   record separately any local system-role kind and any System-classification judgment,
   assignment, enactor relation, complete Work basis, concern or affected-party relation,
   information, and evidence structures,
@@ -264,9 +264,9 @@ AI-agent architecture first recovery:
 admissibleArchitectureMove:
   split runtime interaction, information, security boundary, module-interface, and evidence-assurance claims before relying on the diagram
 correspondenceOrLossLine:
-  record the preserved relation among runtime topology, information custody,
-  security boundary, module-interface, and evidence-assurance structures,
-  plus any diagram or evaluation-harness loss
+  follow a relevant exchange, such as a memory read or an actual or proposed tool call. Match it to the data used,
+  who controls those data, the security boundary, the interface and the supporting evidence,
+  and identify what the diagram or evaluation harness fails to show
 claimPatternRefs:
   C.30.TFS-REL when an E.18 flow relation is being used,
   A.6.M module-relation repair for tool, API, or interface relation claims,
@@ -276,7 +276,7 @@ stop condition:
   ASV contains only the structural-view record; evidence sufficiency, assurance, gate, autonomy, and tool-call authority claims use their applicable patterns
 ```
 
-A catalogue team might entrust a service with publishing entries once specified checks pass. A different agreement can reserve the publication decision to the collections editor, or require decisions by two collections acting jointly. Recover the governing terms and the acts they require before crediting a participant with admission. A permitted publication can still be awaiting execution.
+For a tool call that publishes a result, distinguish permission to call the tool from authority to approve publication. The agreement may delegate the decision to the service, reserve it to another participant or require joint approval. Recover the governing terms and the acts they require. Check execution separately.
 
 Structural AI-agent security is architecture structure when these structure kinds change the next architecture move. When the claim is instead about latent representation, decoding, or effect adequacy, keep the phrase as a reduced-use source cue and use the applicable representation, decoding, or effect-adequacy pattern.
 
@@ -284,7 +284,7 @@ Structural AI-agent security is architecture structure when these structure kind
 
 Keep the code and the question fixed. The first map shows that two processes write to the same store. A later map omits one of the writes. The source still contains both. Check whether the later answer was meant to include both and whether the record of the first inspection was still available. A reader given the same observations may recover the missing write. A reader given a different set of files may simply have been shown both writers together. Only the first comparison holds the observations fixed. Neither result on its own establishes what the original author remembered ([§4.8](https://fpf.tools/C.30.ASV:4.8)).
 
-**Neural-network block replacement.** For a neural-network modification, such as substituting an attention block or changing MoE path selection, recover which selected structure or relation changes and use `C.30` for its architecture relevance. Identify flow, module-interface, preserved or lost structure, characteristic and source-use claims when they matter to that change. Establish any separate decision or evidence conclusion under its own rule; a modification need not assert every one of these claims.
+**Neural-network block replacement.** For a neural-network modification, such as substituting an attention block or changing MoE path selection, recover which selected structure or relation changes and use `C.30` for its architecture relevance. Follow what reaches each block, which paths can carry its output and which interface commitments still hold. Match those connections to what the description shows or omits. Identify the affected characteristic and how the source supports the claim where they matter to the change. Establish any separate decision or evidence conclusion under its own rule; a modification need not assert every one of these claims.
 
 In each case, return to [the selection of structures](https://fpf.tools/C.30.ASV:4.5) if the proposed change or the required conclusion changes.
 

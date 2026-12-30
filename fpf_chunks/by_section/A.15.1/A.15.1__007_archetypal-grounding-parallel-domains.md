@@ -6,12 +6,12 @@ section_id: "A.15.1:6"
 section_title: "Archetypal grounding (parallel domains)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.1/A.15.1__007_archetypal-grounding-parallel-domains.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.15.1 — U.Work: Dated Performed Work Occurrence"
   - "A.15.1:6 — Archetypal grounding (parallel domains)"
-line_start: 34350
-line_end: 34456
+line_start: 34477
+line_end: 34579
 dependencies:
   - "A.1"
   - "A.10"
@@ -61,7 +61,7 @@ The following constructed cases use stipulated project facts and the full §4.1 
 #### A.15.1:6.0 - Work admission in two change cases
 
 - **Transformation with unresolved Work admission:** `LunarTideRise-2026-07-27` may be identified under A.3.4 as a Transformation of the exact water body over the stated interval. The supplied account leaves Work admission unresolved: it has not established an actual performer `U.System` with an A.13 agency basis for the tidal action, a Method that the performer followed, or containment of the complete occurrence under a declared local Work-to-System rule. If Work recognition matters to the receiving use, return to the missing premises under the full §4.1 admission test. Keep any independently supported Transformation claim.
-- **Self-directed Work:** in this rehabilitation model, Person-7's right-arm motor-control system stretches the left arm for five minutes. The current model admits `MotorControlRightArmSystem-7 : U.System` and `Person-7 : U.System`; A.14 `ComponentOf(MotorControlRightArmSystem-7, Person-7)` and `ComponentOf(LeftArm-7, Person-7)` obtain, so the mover and the affected limb are distinct parts of one person. `SelfCarePerformerSystemRole` is a declared local agential kind for the stated stretch action; the case stipulates its target-relative membership criterion, classification of `MotorControlRightArmSystem-7` under it, an obtaining `SelfCarePerformerAssignment-7` for the scope and window, and adequate evidence that the System satisfies that local criterion; this case makes no Grade or autonomy-profile claim. `MotorControlRightArmSystem-7` then performs `LeftArmStretchWork-7` from `2026-07-27T07:30:00+03:00` to `2026-07-27T07:35:00+03:00` under that assignment; F.6 `performedUnderAssignment` obtains and the Work enacts `AssistedLeftArmStretchMethod-E1`. Clinic relation specification `ClinicRehabRelations@Clinic-E1` declares `RehabWorkOccursWithinPersonBoundary@Clinic-E1(work, system)` for the stated person delimitation and five-minute window, and the case facts make it obtain for that Work and `Person-7`. The same specification declares `RehabWorkStretchesLimb@Clinic-E1(work, limb, interval)`, which obtains for that Work, `LeftArm-7`, and the five-minute interval. Separately, A.6.1 application `AssistedStretchApplication-7` binds its declared `AffectedLimbArgument` to `LeftArm-7`. The first Work-to-limb fact and the operation binding remain different; neither is a primitive self-relation, and this case-specific decomposition is not a required anatomy for every self-directed action.
+- **Self-directed Work.** In this model a person contains two distinct components under A.14, the System regulating a stretch and the limb being stretched. Suppose the System meets the local criterion for regulating the stretch towards its target under the given conditions and holds the covering assignment (§4.0). For five minutes it actually follows the assisted-stretch Method within the person’s boundary. With the stipulated construction and containment facts (§§4.1, 6), this establishes Work. A separate F.6 attribution relates it to that assignment. The case facts meet the local predicate for stretching the limb. In the A.6.1 application, the affected-limb argument is bound to that same limb. The binding alone would not establish that it was stretched. Neither claim requires a primitive self-relation. Recover the actual parts and relations afresh for another action.
 
 These branches test admitted facts, not human resemblance. A non-human or molecular-scale System can perform Work when its A.1 admission, A.13 local kind and criterion, classification, obtaining assignment for the scope, working situation, and window, evidence adequate for those core claims, exact performance history, actual enacted Method, extent, and containment facts under at least one declared local Work-to-System rule combine with the occurrence's A.1:4.2 construction to satisfy the full §4.1 test; unfamiliar agency is not a reason to reject it. If a receiving use also claims the exact assignment under which that Work was performed, check F.6 separately after admission. Add an A.13 characteristic profile only for a Grade, autonomy or profile claim, a criterion-dependent characteristic, or a named assurance use.
 
@@ -95,11 +95,7 @@ ETL_Runtime performs the nightly ETL from 01:00 to 01:47 on 11 August 2025. The 
 
 #### A.15.1:6.3 - Thermodynamic cycle without a whole-rig performer shortcut
 
-`Carnot_Cycle_Run_2025-08-09T1300_1306` is a candidate Work designator, and `Carnot_Cycle_Operation@ThermoLab` is the proposed enacted Method. A state-plane trace can support thermodynamic state and Transformation claims, while a declared `ThermoWorkOccursWithinRigBoundary@ThermoLab` relation can locate an independently admitted Work occurrence inside `LabRig_7`.
-
-The current case admits `LabRig_7` as a System and supports its containment and thermodynamic participation, but it does not independently declare a local agential kind for the rig whole, classify the rig under it, establish an obtaining assignment, or supply evidence that the rig whole satisfies such a criterion for the proposed cycle action. Do not invent whole-rig initiation, redirection, or stop facts. Recover the actual performer System, its A.13 core, and the independently grounded occurrence, Method, extent, and containment facts before admitting the candidate as performed Work. Only after admission may a precise assignment-bound claim add F.6.
-
-Until then, retain the supported System functioning, thermodynamic change, Method proposal, state-plane representation, and evidence claims. Lower only the unsupported Agent, performer, `U.Work`, and F.6 claims. A containing System, controlled apparatus, MethodDescription, or trace does not perform by being the locus or evidence of the cycle.
+A trace of a thermodynamic cycle may establish a change in the apparatus. Even if the entire operation took place inside the rig, who regulated it towards the stated objective? Trace the control actions to their source and apply §4.0 there. The evidence about the cycle alone leaves the performer open. Keep the established change and the proposed Method. Check containment under the declared rule with the other §4.1 premises before asserting Work, and add F.6 only for a separate claim of assignment-bound performance.
 
 #### A.15.1:6.4 - Claim handling (episodes versus monitoring slices)
 

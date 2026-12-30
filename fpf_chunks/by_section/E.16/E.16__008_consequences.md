@@ -6,12 +6,12 @@ section_id: "E.16:7"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.16/E.16__008_consequences.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.16 — RoC‑Autonomy Budget & Enforcement"
   - "E.16:7 — Consequences"
-line_start: 131183
-line_end: 131215
+line_start: 131604
+line_end: 131636
 dependencies:
   - "A.10"
   - "A.13"
@@ -53,7 +53,7 @@ keywords:
 
 * **Testability.** Budget use is checkable against declared tokens and envelopes. Work-anchored ledger entries support audit. Check that **PauseAutonomy** actually stops the steps it governs.
 * **Comparability.** UTS publishes the autonomy metadata used for fair selection and parity.
-* **Safety.** Required guards remain binding; depletion stops ordinary continuation, with only independently permitted, action-specific exceptions.
+* **Safety.** Required guards remain binding; on depletion the policy requires a stop to ordinary continuation, with only independently permitted, action-specific exceptions. Verify enforcement under S4–S5.
 
 #### E.16:7.1 - SoTA-Echoing — bind a budget decision to the proposed action
 

@@ -6,12 +6,12 @@ section_id: "A.6.CO.AL:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO.AL/A.6.CO.AL__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.CO.AL — Align What Participants Can Conclude About an Undertaking"
   - "A.6.CO.AL:4 — Solution"
-line_start: 18498
-line_end: 18540
+line_start: 18620
+line_end: 18662
 dependencies:
   - "A.2.8"
   - "A.6.CO"
@@ -27,7 +27,7 @@ keywords:
 
 ### A.6.CO.AL:4 - Solution
 
-**What changed, for whom and on what grounds?** Start from a decision or claim that would no longer be justified. Find the event that changes it, the participants who could tell and the ones who need to know. If the work can safely continue without a common conclusion, check whether anyone is still owed an answer.
+**What changed, for whom and on what grounds?** From a decision or claim, trace its grounds to an event or its absence (§4.1). If you start with an event, apply the terms with and without it where possible. What can each party establish, start, stop or demand? Who could tell, and who needs to know? If the work can safely continue without a common conclusion, check whether anyone is still owed an answer.
 
 #### A.6.CO.AL:4.1 - Which conclusion has to reach whom?
 
@@ -56,7 +56,7 @@ Take each needed conclusion or action back to the last occasion when it would he
 
 #### A.6.CO.AL:4.3 - Construct the exchange
 
-Work back from a group still needing different responses. Find the earliest observable differences on which the responses could depend. Who has those observations independently of knowing the answer? Could the recipient inspect the effect directly? Could another party supply a finding, an attestation or just a timely warning? Trace the grounds for each proposed report back to its source. Avoid requiring the conclusion from the very party waiting for the report.
+Work back from a group still needing different responses. Take a possible response. Compare a history in which it would fail with one in which it could work. Set it aside if it can never work. Trace the events that make the difference to the first point where someone might observe them. Repeat for the other responses. Who has those observations independently of knowing the answer? Could the recipient inspect the effect directly? Could another party supply a finding, an attestation or just a timely warning? Trace the grounds for each proposed report back to its source. Avoid requiring the conclusion from the very party waiting for the report.
 
 Choose [what the sources need to convey together](https://fpf.tools/A.6.RO:4.3). Agree on what lets the recipient match the information to this undertaking rather than a similar one. Check authority, credibility and [what else the exchange would disclose](https://fpf.tools/CONF.1:4). Include the work of obtaining, sending, recognising and correcting the report. For each possible course, can the needed grounds reach the decision in time? Combine a late event with an early deadline only if they can occur together. Allow for uncertain clocks, late corrections and lost messages. [What can silence exclude](https://fpf.tools/C.26.3.OR:4.6)? If evidence cannot arrive in time, preserve the choice earlier, change how the event can be observed or seek different terms.
 

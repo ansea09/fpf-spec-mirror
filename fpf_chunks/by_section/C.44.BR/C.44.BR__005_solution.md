@@ -6,12 +6,12 @@ section_id: "C.44.BR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44.BR/C.44.BR__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.44.BR — Decide What Can Wait Until You Return"
   - "C.44.BR:4 — Solution"
-line_start: 111587
-line_end: 111679
+line_start: 111957
+line_end: 112049
 dependencies:
   - "A.15.10"
   - "A.15.7"
@@ -39,7 +39,7 @@ For each outstanding job work back from the effect still needed. When will you n
 
 #### C.44.BR:4.2 - Can these jobs wait together?
 
-Try the most useful proposal first. Leave out **all** the actions you propose to defer until the points when each could be taken up again. Keep the other actions available. Can you still finish the work, including what takes you away? Follow an actual way through, from the present choice to the last affected commitment. Include what happens to a message or an instruction already on its way.
+Try the proposal that would protect the opportunity you most need. If you have no proposal yet, first test whether every action the break would prevent could wait until your return. If they cannot all wait and the break is otherwise feasible, use §4.3 to find which options to restore. Leave out **all** the actions you propose to defer until the points when each could be taken up again. Keep the other actions available. Can you still finish the work, including what takes you away? Follow an actual way through, from the present choice to the last affected commitment. Include what happens to a message or an instruction already on its way.
 
 Where you can rely on a familiar arrangement, check just what could defeat it this time. Otherwise look for the first loss that you could not put right afterwards. Work back to when you could still save the evidence, book help, intervene or change the break. [Would action at the limit still work](https://fpf.tools/C.45:4.2)? Try another way of protecting the result. Two individually timely interventions may require the same opportunity. Try them together.
 

@@ -6,12 +6,12 @@ section_id: "A.6.P.RI:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P.RI/A.6.P.RI__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.P.RI — Recover Agent-Relative References for Action"
   - "A.6.P.RI:5 — Archetypal Grounding"
-line_start: 24985
-line_end: 25020
+line_start: 25117
+line_end: 25152
 dependencies:
   - "A.6.3.RT"
   - "A.6.4"
@@ -23,21 +23,21 @@ keywords:
 
 ### A.6.P.RI:5 - Archetypal Grounding
 
-The following constructed cases show different things a transfer can preserve.
+The following constructed cases show how the task affects what to quote, what to translate and what to work out afresh.
 
-#### A.6.P.RI:5.1 - Preserve a displacement across orientations
+#### A.6.P.RI:5.1 - Move the crate the same distance in the same direction
 
-A faces north and asks B to displace a crate one metre in the direction A calls left. B faces south. The assignment is to preserve the external displacement, and both headings are known.
+A faces north and asks B to displace a crate one metre in the direction A calls left. B faces south. B must move it that far in the direction A indicated. Both headings are known.
 
 The source direction is west. For B, facing south, west is right. The receiving instruction is therefore to move the crate one metre to B's right. If B turns east before acting, west becomes backward. Copying “left” would now send the crate north.
 
-Change the assignment to “move the crate one metre toward your own left”. With B facing east, the correct displacement is now north. The known headings did not settle the instruction; the preservation condition did.
+Change the assignment to “move the crate one metre toward your own left”. With B facing east, the correct displacement is now north. Both headings were known in the two tasks. What changed was whose left B had to use.
 
 If B's heading is unavailable, “one metre west” can still be a complete instruction for a performer who can act in that frame. Otherwise the body-relative instruction remains unresolved. The method asks for the information needed by the chosen means, not for every possible position description.
 
 A mobile robot receiving the same external displacement needs a usable relation between the shared frame and its action representation. Obtaining that relation and the capability to perform the movement is a separate technical task.
 
-#### A.6.P.RI:5.2 - Preserve the speaker when relaying a request
+#### A.6.P.RI:5.2 - Identify the right folder when relaying a request
 
 Dana writes to an assistant, “Put the comparison in my project folder.” Relaying those words to another worker could send the file to that worker’s folder.
 

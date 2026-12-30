@@ -6,12 +6,12 @@ section_id: "C.46:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.46/C.46__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.46 — Choose and Revise Help by What It Makes Possible"
   - "C.46:5 — Archetypal Grounding"
-line_start: 112220
-line_end: 112237
+line_start: 112596
+line_end: 112613
 dependencies:
   - "C.28"
   - "C.32.MWA.PP"
@@ -30,7 +30,7 @@ The planner’s note reads “No assistance required. Ordered from our own suppl
 
 Suppose the adviser called at ten. The planner usually checks the supplier’s catalogue at eleven. A question then would still leave time to get an answer and order. Without the call, would the planner have noticed two entries for that model at eleven and asked for help, or gone straight to the familiar part? Silence before ten fits both. Finding the right entry after the call shows that the planner could use the explanation. The planner could already place orders. The adviser could also interrupt dispatch and ask the supplier to inspect a doubtful fitting. If a substitute can give the same advice but lacks that authority, find who can still get the inspection in time (§4.1).
 
-The manager would like to take calls only about missing codes. **Could the service drop the first call and answer only on request (§4.2)?** Try putting the condition on the request form. How would someone who expects the model number to suffice know a code was missing? Instead, show the warning and the way to find the code where the planner first looks up the model, before asking anyone to book a consultation. For units with an illegible code, give the shop a way to obtain a qualified identification before ordering. Verify that the warning actually reaches planners there and that the specialist can answer simultaneous calls before the cut-off. Retain the earlier way until the needed coverage is secured.
+The manager would like to take calls only about missing codes. **Could the service drop the first call and answer only on request (§4.2)?** Suppose only the request form tells planners to call if they cannot find the fitting code. How would someone who expects the model number to suffice know a code was missing? Instead, show the warning and the way to find the code where the planner first looks up the model, before asking anyone to book a consultation. For units with an illegible code, give the shop a way to obtain a qualified identification before ordering. Verify that the warning actually reaches planners there and that the specialist can answer simultaneous calls before the cut-off. Retain the earlier way until the needed coverage is secured.
 
 Now the service log might show only the most difficult identifications. Start from the repair jobs that needed a replacement, including those for which nobody placed an order. Check timely correct supply there, even for orders made without a call. To establish the effect of the change the shop still needs a credible comparison with the previous arrangement.
 

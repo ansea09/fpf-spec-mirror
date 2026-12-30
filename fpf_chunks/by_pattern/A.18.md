@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.18.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.18 — CSLC in Kernel (Characteristic ⟷ Scale ⟷ Level ⟷ Coordinate) (A.CSLC‑KERNEL)"
-line_start: 40048
-line_end: 40222
+line_start: 40087
+line_end: 40261
 dependencies:
   - "A.17"
   - "A.19"
@@ -38,7 +38,7 @@ keywords:
 
 > **Status:** Stable
 
-**Use this when.** A reported value or proposed calculation leaves its measured aspect, Scale or permissible interpretation unclear. Recover those meanings from an existing adequate measurement template, or define the missing parts below. CSLC makes the value interpretable; the receiving use still selects its measurement and inference rules.
+**Use this when.** A reported value or proposed calculation leaves its measured aspect, Scale or permissible interpretation unclear. Recover those meanings from an existing adequate measurement template, or trace a reported value back to its source and subject (A.17 §4). For a proposed calculation, read the rule in both directions. What should the answer tell the recipient? What observations or judgements would supply its inputs (§4.2)? Keep unresolved meanings open. For a new measurement, define the missing parts below. CSLC makes the value interpretable; the receiving use still selects its measurement and inference rules.
 
 **Aliases (for narrative use only):** _“Axis”_ (≈ Characteristic), _“Point”_ (≈ Coordinate). _(These colloquial aliases may be used in Plain language **explanations**, but never in formal identifiers or normative text.)_
 
@@ -100,7 +100,7 @@ Keep distinct reported Characteristics in separate templates. A quantity calcula
 
 When a comparison uses a declared space, make the subject kind and CharacteristicSpace recoverable. Use `SpaceRef` when its identity matters. Different questions about the same subjects may use different spaces; a shared display or atlas label does not determine which one applies.
 
-Keep outcome-side, representation-side and search-side spaces distinct when their difference affects the comparison. Use `OutcomeMapRef` only when the receiving use needs a declared map from a set result into an outcome or effect space. Identify that source result and target space together; the map supplements the view's interpretation rather than selecting a universal space for it.
+Trace what you can vary during the search, how each proposal is described and what implementing it can produce. Two settings in a search can generate the same instructions. The same instructions can in turn give different results on different machines. Keep the spaces of search settings, representations and outcomes distinct where the difference matters. Use the space the question calls for. Use `OutcomeMapRef` only when the receiving use needs a declared map from a set result into an outcome or effect space. Identify that source result and target space together; the map supplements the view's interpretation rather than selecting a universal space for it.
 
 #### A.18:4.2 - Scale order, preference and calculation
 
@@ -122,11 +122,11 @@ A measurement unit is an adopted reference for expressing quantities of the appl
 
 For a proposed replacement, establish the required correspondence of Characteristics and Scales, then apply the conversion or evaluation rule used by the receiver. Being a Coordinate on some Scale is insufficient for filling a position on another Scale. Where no classification decision is needed, this declaration and correspondence suffice; recurring typed receivers can use the content and space ranges in C.16:5.5.1 and A.19:5.1.1.1. Membership in those ranges does not establish comparability or authorize arithmetic.
 
-**Which boundaries must stay?** For an ordered report, try merging adjacent bands. Could the merged values require different answers with the same other evidence? If so, retain that distinction. For several uses, [derive the fewest consecutive bands](https://fpf.tools/C.29.1:4.4) from what each recipient must establish or decide. Check which band the actual measurement can establish. A reading that straddles a boundary can leave the action settled even when the Level is uncertain.
+**Which boundaries must stay?** For an ordered report, try merging adjacent bands. For each possible combination of other evidence, check for an answer the recipient can use throughout the part of the merged band still possible on that evidence. For an exact report, the answer must be the same throughout that part. If none works, reject that merger. You may still be able to move the boundary. For several uses, [derive the fewest consecutive bands](https://fpf.tools/C.29.1:4.4) from what each recipient must establish or decide. Check which band the actual measurement can establish. A reading that straddles a boundary can leave the action settled even when the Level is uncertain.
 
 ### A.18:5 - Archetypal Grounding (System & Episteme Examples)
 
-**In a physical scenario (`U.System`):** Consider an athlete’s long jump. We define a Characteristic **Jump Distance** with a Scale “meters (m)” ranging from 0 upward (ratio scale with meters as the unit). When the athlete jumps and lands at 7.45 m, we record a **Coordinate** of _7.45 m_ for the Jump Distance Characteristic. This ratio Scale permits interpreting a 1.5 m distance difference between comparable jumps.
+**Distance of a jump.** Take the particular jump as the subject of the distance reading. We define a Characteristic **Jump Distance** with a Scale “meters (m)” ranging from 0 upward (ratio scale with meters as the unit). When the athlete jumps and lands at 7.45 m, we record a **Coordinate** of _7.45 m_ for the Jump Distance Characteristic. This ratio Scale permits interpreting a 1.5 m distance difference between comparable jumps.
 
 For another physical measurement, consider **Battery Health** of a device, which might be categorized qualitatively. We could define an ordinal Scale with Levels like _Good, Fair, Poor_ for the Battery Health Characteristic. If a device is rated “Poor”, that is a Coordinate on the Battery Health scale (with _Poor_ as the Level name). No arithmetic is done on these labels, but we can order devices by health (Good > Fair > Poor).
 

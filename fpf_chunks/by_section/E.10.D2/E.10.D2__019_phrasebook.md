@@ -6,12 +6,12 @@ section_id: "E.10.D2:18"
 section_title: "Phrasebook"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.D2/E.10.D2__019_phrasebook.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.10.D2 — EntityOfConcern, Description Episteme, and Specification-Use Discipline"
   - "E.10.D2:18 — Phrasebook"
-line_start: 126849
-line_end: 126862
+line_start: 127270
+line_end: 127283
 dependencies:
   - "A.7"
   - "C.2.1"
@@ -38,8 +38,8 @@ keywords:
 
 | Avoid | Use |
 |---|---|
-| “The role contains the state graph.” | “The system-role-kind description carries claims about one exact local kind and may cite a separately governed `SystemRoleAssignmentStateRelation`; the graph is a representation only when that use is current.” |
-| “The diagram is the architecture.” | Identify what the diagram represents and how. If it conveys architecture claims, recover the description. Check view membership, form or mathematical inference where needed. |
+| “The role contains the state graph.” | If the passage is about the local kind, write what its description says. For example, “The description of this local system-role kind cites a `SystemRoleAssignmentStateRelation`. The graph shows when a particular assignment was in force and met the stated readiness condition (A.2.5).” Check that the source supports both claims. |
+| “The diagram is the architecture.” | Identify what the diagram represents and how. If it conveys architecture claims, recover the description. For a claim about the installation, match the symbols to the equipment and verify the connections the claim needs (§8.4). Check view membership, form or mathematical inference where needed. |
 | “MethodSpec draft.” | Keep the proposed specification if its use satisfies §4.1.3. Otherwise identify the method description and what remains to make it checkable. |
 | “The PDF is the method.” | Find what the PDF conveys. It may carry a method description, plan or work record. Identify the method from the relevant claims. |
 | “Same label, same thing.” | “Identify each entity under its own identity rule. For epistemes compare ClaimGraph, EntityOfConcern and effective scheme. Use F.9 only when a receiving claim also needs a semantic relation between exact local senses with different interpretation bases; keep the bounded-use claim and reliance separate.” |

@@ -6,12 +6,12 @@ section_id: "C.32.ACE:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ACE/C.32.ACE__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.ACE — Architecture Characteristic Eval Programs"
   - "C.32.ACE:1 — Problem frame"
-line_start: 89407
-line_end: 89488
+line_start: 89595
+line_end: 89676
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -53,7 +53,7 @@ keywords:
 
 Use this pattern to test an architectural characteristic, compare designs or detect deterioration. A system still gives the right answers. Why has its response time changed? Does the design still have room for the next change?
 
-**First move.** Which characteristic of the design do you need to check, and why? What difference would matter? Can an existing result settle it? To detect deterioration, turn the criterion into a [fitness function](https://fpf.tools/C.32.ACE:4). Could it detect a loss while the system still performs the required operation?
+**First move.** Take a use the design must support and the question the assessment should answer. Trace what it takes to provide that use. Compare what could fail, vary in cost or take longer, including differences between two working designs or between past and present performance. Check the project criterion and any result that might settle the question. To detect deterioration, turn the criterion into a [fitness function](https://fpf.tools/C.32.ACE:4) and see whether it would expose this loss.
 
 Typical entry phrases:
 
@@ -114,7 +114,7 @@ Here `@Project` is a compatibility and retrieval cue only. It supplies no projec
 
 An available measurement can displace the criterion it was meant to assess. The team may lose a useful alternative or keep improving an indicator while performance in use declines.
 
-A comparison can tell you where a candidate loses and what to try next. To diagnose an error, identify the applicable expectation, what violated it and why. Establish any resulting unplanned rework separately.
+A comparison can tell you where a candidate loses and what to try next. For a suspected error, compare what was promised or predicted with what happened under the stated conditions. If they differ, use §4, step 9 to investigate why. A worse score alone can leave both the design and the prediction sound. Establish any resulting unplanned rework separately.
 
 The result identifies the candidates, bearers or structures, the conditions of evaluation, the intended result form and its receiving use. A comparative inference retains its parity conditions. An actual result is established separately under the rule for its result kind.
 

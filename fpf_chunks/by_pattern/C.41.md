@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.41.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.41 — Select Checklist Questions for a Work Result"
-line_start: 108308
-line_end: 108541
+line_start: 108668
+line_end: 108901
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -49,7 +49,7 @@ Start where help is missing. For a new form choose the questions first. For exis
 
 **What does a positive answer establish?** Distinguish the subject, its description and the [use of that description as a specification](https://fpf.tools/E.10.D2:4). A template describes questions. A completed record reports answers from one use. For each answer ask what a human or technical agent actually checked. Which condition of delivery follows? Which condition of use still needs grounds?
 
-A criterion gives an answer its meaning. To establish that all required contributions arrived, match each requirement to what can fulfil it. Where separate items are due, each needs its own match. A correct total can conceal a missing item and an extra copy of another. To check the content of what arrived, identify the governing description and compare the relevant properties. Use an observation, a competent result or a reasoned judgement.
+A criterion gives an answer its meaning. For a delivery check, read the governing description to find what is due. To check use, work back from what the recipient must be able to do to the contributions that would make it possible. Match the contributions for each check to what actually arrived. If any one of several combinations would serve, finding one complete combination suffices for that check. For a promised choice, check every option the recipient must still have. Where separate items are due, each needs its own match. A correct total can conceal a missing item and an extra copy of another. To check the content of what arrived, identify the governing description and compare the relevant properties. Use an observation, a competent result or a reasoned judgement.
 
 Which description governs delivery? What use is intended? A mismatch can call for changing the item, the description or the use. Check who may amend the agreement and which legal provisions apply.
 
@@ -77,13 +77,13 @@ Recognise the need from §0.1. For assurance, what warrants the coverage (§4.2)
 
 **Who judged what?** With an approved list and supplied reading, a performer may judge compliance. To credit selection of sources or questions, recover the design or revision, including what the brief, form or helper supplied. To judge those choices recover the reasons.
 
-**Was it worth asking?** Trace the answer to a decision and then to the work actually done. A detected omission may have been caught later by another means. Compare with the best simpler arrangement, including direct skilled attention. Where the effect is uncertain, [observe comparable work](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a31wt---design-and-interpret-a-method-work-trial). Include cases the list failed to flag, effort moved elsewhere, training, support and other changes that could explain the difference. Separate use of the aid, detection, correction and the outcome. A record of ticks alone establishes none of the later results.
+**Was it worth asking?** Compare what the answer established with the finding or explanation required. If it was to guide action, trace it to the decision and then to the work actually done. A detected omission may have been caught later by another means. Compare with the best simpler arrangement, including direct skilled attention. Where the effect is uncertain, [observe comparable work](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a31wt---design-and-interpret-a-method-work-trial). Include cases the list failed to flag, effort moved elsewhere, training, support and other changes that could explain the difference. Separate use of the aid, detection, correction and the outcome. A record of ticks alone establishes none of the later results.
 
 For evidence on human and AI performance see [§11](https://fpf.tools/C.41:11) and the supplying Methods. Look outside the record for tacit knowledge, rare events and concerns unsafe to voice. Revise or retire an aid that displaces work, invites prefilling or uninterpretable answers, or encourages reliance beyond its scope.
 
 #### C.41:0.6 - What the checklist account preserves and where to return
 
-To adapt a table recover what it compressed about the work, subject states and answer meanings. Seek grounds beyond its coverage in the field. For stronger claims on types and structure use the indicated FPF patterns, for capability, operations or administration the relevant Core Methods or DPF. Examine working conditions to explain effects.
+To adapt a table trace an entry back to the observations and instructions behind it. Compare what can be established about the work with what the entry lets the recipient infer. If only a blank form is available, try filling it from a possible performance of the work and the evidence it would leave. Try keeping the entry fixed while changing the time, performer or edition (§4.1, C.41.TF §4.3). Seek grounds beyond its coverage in the field. For stronger claims on types and structure use the indicated FPF patterns, for capability, operations or administration the relevant Core Methods or DPF. Examine working conditions to explain effects.
 
 The source line combines the supplied Methodology manuscript's checklist practice (R7, chapter 5 and its Method, qualification and change context) and Systems Management manuscript's coordination practice (R10, operational and administration passages), Gawande's historical account of professional checklist use, later human outcome and documentation studies, and current primary work on AI criteria and checking arrangements. Their useful contributions converge on situated questions with accessible grounds. Their differences survive: a human conversation, an executable test and a model judgement supply different observations and burdens. The shared language connects these contributions without treating one as a universal substitute for the others.
 
@@ -117,7 +117,7 @@ What must someone establish, explain or decide about the result? Recover intende
 
 #### C.41:4.1 - Recover the work and the consequential difference
 
-Begin with the proposal itself. [Return its expected effects to the person choosing the plan](https://fpf.tools/C.41.OF:4.1). What could they prevent now that a later inspection could only reveal?
+For a finding about work already done, start with what the recipient wants to know. Trace the event to anyone who could have observed it or to a record it could have left. Check which other outcomes would fit that evidence. When planning work, start with the action proposed or, if none has been proposed, with the intended result in use or what someone has undertaken to supply. Trace a possible omission back to an action that could prevent it. [Show the person choosing the plan what to expect from that action](https://fpf.tools/C.41.OF:4.1). What could they prevent now that a later inspection could only reveal?
 
 Work back from what the recipient must do. Which condition could change the finding, the decision or its grounds? When could an omission still be corrected in time for the recipient to use the result? Find where that condition was established or could have been lost. Compare reports of failures with the work from which they were drawn. Who could recognise a failure there? Which ones would reach the record? Ask earlier if a timely answer could save work.
 
@@ -131,7 +131,7 @@ Why does this characteristic matter? When the procedure affects the conclusion, 
 
 #### C.41:4.2 - Propose questions and test their contribution
 
-**How can we obtain the questions?** Use the least costly source that can supply the missing distinction. For a specified obligation, extract its terms. For a recurrent failure, ask a practitioner where even work meeting those terms can fail. If coverage is uncertain, [construct a revealing contrast](https://fpf.tools/C.40:4.6) or ask a generator for one. What could we omit while keeping every current answer favourable? If the procedure repairs that omission, when might the repair be unavailable? Follow the effect into use. Judge proposed questions against that use, including which answers to expect on each side of the contrast. [Challenge doubtful criteria](https://fpf.tools/C.41.QC:4.2). Count the effort of judging and combining suggestions. Stop generating them when another round is unlikely to change the work enough to warrant that effort.
+**How can we obtain the questions?** Use the least costly source that can supply the missing distinction. For a specified obligation, extract its terms. For a recurrent failure, ask a practitioner where even work meeting those terms can fail. If coverage is uncertain, [construct a revealing contrast](https://fpf.tools/C.40:4.6) or ask a generator for one. Try omitting a contribution the recipient relies on. Could every current answer still count as satisfactory, or could the remaining evidence still support the same report? If the procedure repairs that omission, when might the repair be unavailable? Follow the effect into use. Trace the difference to something the user could inspect, obtain or work out in time. Ask about that condition in the terms of the job. If a user would have to invent the inspection or reasoning, supply it or point to a usable method (C.41.TF §4.1). Judge each proposal by the answers the evidence warrants in both cases and what those answers let the user do. [Challenge doubtful criteria](https://fpf.tools/C.41.QC:4.2). Count the effort of judging and combining suggestions. Stop generating them when another round is unlikely to change the work enough to warrant that effort.
 
 To compare two lists, look for a difference in what they ask or count as a pass. Could the work pass one list and fail the other? Which judgement is warranted? Even where they admit the same work, compare what they prompt and the effort to use them. Split a question when one reply would conceal which findings to report, which grounds support them or who needs to do what. Combine questions when one reply preserves what each user needs and saves enough work. Keep any separate checks still required. If only the observation is shared, keep the separate questions and use the observation for both.
 

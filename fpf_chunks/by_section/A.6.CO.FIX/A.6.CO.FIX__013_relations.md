@@ -6,12 +6,12 @@ section_id: "A.6.CO.FIX:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO.FIX/A.6.CO.FIX__013_relations.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.CO.FIX — Make Local Corrections Work Together"
   - "A.6.CO.FIX:12 — Relations"
-line_start: 18786
-line_end: 18789
+line_start: 18908
+line_end: 18911
 dependencies:
   - "A.3.3.TR"
   - "A.6.CO"

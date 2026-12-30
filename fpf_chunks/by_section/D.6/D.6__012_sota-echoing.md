@@ -6,12 +6,12 @@ section_id: "D.6:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.6/D.6__012_sota-echoing.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "D.6 — Multiscale Ethics — Choosing Ends, Means and Your Part in the Work"
   - "D.6:11 — SoTA-Echoing"
-line_start: 114674
-line_end: 114691
+line_start: 115058
+line_end: 115075
 dependencies:
   - "A.1.CSD"
   - "C.11.CRC"
@@ -38,7 +38,7 @@ keywords:
 
 **Where to start.** Adapt Anatoly Levenchuk's *Intellect Stack 2025*, [chapter 14, “Ethics”](https://ailev.ru/guides/R0/%D1%8D%D1%82%D0%B8%D0%BA%D0%B0) (in Russian), including its closing exercise. In §4.3 compare your reasons for work you accepted and work you declined. A rating can expose an inconsistency to investigate, not justify the judgement. Here we connect that exercise with the chapter’s account of conflicts between parts and wholes. Read the older language of system levels through actual relations of composition. Sections 4.2–4.4 ask which losses can be reversed or avoided and at whose cost. Treat protecting the conditions for one another's continued activity as a substantive ethical proposal. Its application can change when participants can leave, reorganise or find another provider.
 
-**Whose improvement?** Adopt the contrast between actual and justified purposes, measures of success, control, expertise and representation in Ulrich and Reynolds, [*Critical Systems Heuristics*](https://www.wulrich.com/downloads/ulrich_reynolds_2010.pdf#page=3) (2010), Table 6.1. Adapt the revision of options and reasons in van de Poel and Royakkers, [*The Ethical Cycle*](https://repository.tudelft.nl/file/File_f71d7377-736c-4fe2-8f0c-5fc40d0c16ac) (2007), “Options for Actions” and “Reflection”. Adopt the [Value Sensitive Design](https://vsdesign.org/vsd/) distinction between direct and indirect stakeholders. In §§4.1 and 4.3 change a disputed measure or representative and reconsider the judgement. Affected people may lose the chance to contribute or object after the change.
+**Whose improvement?** Adopt the contrast between actual and justified purposes, measures of success, control, expertise and representation in Ulrich and Reynolds, [*Critical Systems Heuristics*](https://www.wulrich.com/downloads/ulrich_reynolds_2010.pdf#page=3) (2010), Table 6.1. In the [revised account](https://oro.open.ac.uk/70336/1/Systems_approaches_ch6.pdf) (2020), §6.6.1 explains why a change in one answer leads back to others. Section 4.1 here adapts their systematic iteration and systemic triangulation. Reconsider together whose concerns enter the account, which facts bear on those concerns and what counts as an improvement. Section 5.1 shows how a new beneficiary can make the availability of a teacher a question for the repair service. Adapt the revision of options and reasons in van de Poel and Royakkers, [*The Ethical Cycle*](https://repository.tudelft.nl/file/File_f71d7377-736c-4fe2-8f0c-5fc40d0c16ac) (2007), “Options for Actions” and “Reflection”. Adopt the [Value Sensitive Design](https://vsdesign.org/vsd/) distinction between direct and indirect stakeholders. In §§4.1 and 4.3 change a disputed measure or representative and reconsider the judgement. Affected people may lose the chance to contribute or object after the change.
 
 **When is the extra reasoning worth doing?** Critical Systems Heuristics, the Ethical Cycle and Value Sensitive Design together already let a practitioner question the purpose, the parties considered and the means. Use those answers where the comparison already accounts for what each party can still do next. Where a proposal looks better for everyone represented but changes who could take part again, use the same account of roles, affected parties and options to trace one further connection. What will today's gain leave each participant able to supply or refuse next time? A proposal can depend for its success on a contribution that its success will put out of reach.
 

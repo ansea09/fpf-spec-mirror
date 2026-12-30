@@ -6,12 +6,12 @@ section_id: "C.16.IR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.IR/C.16.IR__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.16.IR — Determine What a Measurement Indication Can Resolve"
   - "C.16.IR:4 — Solution"
-line_start: 66560
-line_end: 66661
+line_start: 66720
+line_end: 66821
 dependencies:
   - "A.3.3.PI"
   - "B.5.MPC.R"
@@ -99,7 +99,7 @@ What would the success rate be at a different mix? Each observation succeeds or 
 
 **With just a total**, fill the lowest weights first for a lower bound, highest first for an upper bound. While a success at a higher weight can move to a vacant lower weight, moving it lowers the sum. Once none can move, the lowest places are filled up to ties. Reverse the argument for the upper bound. With unrestricted outcomes both extremes are attainable, so opposite verdicts leave a threshold open. One lower bound above the other's upper bound establishes a higher rate. This is necessary too if those extremes can coexist. Restrictions may exclude an extreme (§4.2).
 
-**Which counters should we keep?** Choose the grouping before observing the outcomes. Suppose all binary assignments are possible, each observation goes into exactly one counter, and only the counts will be available. A counter gives the number of successes in its group. Imagine a borderline pass. Could exchanging one success and one failure tip the verdict? That is how [voting theory distinguishes the influence of two voters](https://arxiv.org/pdf/1411.0944#page=3). Apply the exchange to the comparisons you promise. Pool two observations exactly when no assignment of the remaining outcomes lets a swap change any required answer.
+**Which counters should we keep?** If the questions are known in time and you can compute and retain the answers before discarding the outcomes, consider doing so (§5.5). For a plan that can keep only counts, choose the grouping before observing the outcomes. Suppose all binary assignments are possible, each observation goes into exactly one counter, and only the counts will be available. A counter gives the number of successes in its group. Imagine a borderline pass. Could exchanging one success and one failure tip the verdict? That is how [voting theory distinguishes the influence of two voters](https://arxiv.org/pdf/1411.0944#page=3). Apply the exchange to the comparisons you promise. Pool two observations exactly when no assignment of the remaining outcomes lets a swap change any required answer.
 
 * If swaps AB and BC are harmless, so is AB, BC, AB, which swaps A and C. Swaps within each resulting group connect all allocations with its count. To recover the answers, place its successes anywhere inside it. A harmful swap within a counter would be invisible. So these are the coarsest groups.
 * For exact rates compare the [weights](https://fpf.tools/MATH.11:4.3) at every required mix. If all mixes matter, count each kind separately.

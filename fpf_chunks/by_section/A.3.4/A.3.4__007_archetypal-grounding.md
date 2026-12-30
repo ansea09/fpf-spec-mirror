@@ -6,12 +6,12 @@ section_id: "A.3.4:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.4/A.3.4__007_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.4 — U.Transformation: Actual Bounded Change Under Conditions"
   - "A.3.4:5 — Archetypal Grounding"
-line_start: 15145
-line_end: 15194
+line_start: 15269
+line_end: 15316
 dependencies:
   - "A.1"
   - "A.10"
@@ -58,9 +58,7 @@ keywords:
 
 Did revising the operating method stabilise the loop’s temperature profile? Section 4.2 establishes `CoolingLoopTransformation-7`. To attribute the effect to the revision, recover the Work enacting the revised method, connect it to the change (§4.2.4) and justify the comparison with use of the previous method (A.3.4.P §4.4.1, C.28). The observed change alone leaves that question open. A safety decision needs its own grounds.
 
-#### A.3.4:5.2 - Biological editing
-
-A CRISPR project says that an editing protocol changed a DNA target while keeping off-target risk under a bound. **Result:** identify the biological transformation from the continuing DNA referent, edit interval, boundary conditions, and sequence facts. Keep the protocol description, biochemical mechanism, lab `U.Work`, sequence measurement, risk evaluation, acceptance verdict, and publication separate. This sketch names neither a lab-work/transformation pair nor a matching predicate, so it asserts no connection between them; apply `4.2.4` only if that later claim is needed. For phrases such as *edited sequence*, *lab output*, or *accepted result*, name the participant and relation needed by the receiving claim.
+#### A.3.4:5.2 - Spontaneous change
 
 **Spontaneous non-agentive case — result:** `SeedlingFirstLeafUnfolding-B17 : U.Transformation` is an actual first-leaf unfolding without an actor, method, or work claim. The continuing subject is the already existing `Seedling-B17`. Its boundary runs from unfolding onset `t0` to the first stable full-expansion state `t1`; leaf-configuration and exposed-surface facts before, during, and after distinguish the episode under the stated growth conditions. The same-seedling rule permits ordinary cellular turnover and growth but excludes division, grafting, death, or replacement.
 
@@ -76,7 +74,7 @@ If editing `U.Work` first constituted `EmergencyStopSpec-E2`, name that work and
 
 #### A.3.4:5.4 - Formal construction
 
-A proof constructs a formal object and shows that a morphism preserves an invariant. **Result:** the proof supplies a formal object and an invariant-preservation claim. To establish one formal transformation within the declared substrate, identify a continuing formal subject under its identity rule and the actual differing facts across the ordered boundary. The proof term and morphism expression are representations; publishing the proof is another relation. If a later claim says that dated work realized the transformation, apply the routes and stops in `4.2.4` to the named pair.
+A proof constructs a formal object and shows that a morphism preserves an invariant. For instance, in a model of a queue, exchanging two adjacent entries leaves the length unchanged. The two entries trade positions. All other positions keep their entries. Suppose the rule permits that swap and identifies the queue by its station throughout. Applying it once to the first two jobs, A then B, gives B then A in that same formal queue. A service relying on first-in, first-out order needs to know which job the queue would send next. **Result:** the proof supplies a formal object and an invariant-preservation claim. To establish one formal transformation within the declared substrate, identify a continuing formal subject under its identity rule and the actual differing facts across the ordered boundary. The proof term and morphism expression are representations; publishing the proof is another relation. If a later claim says that dated work realized the transformation, apply the routes and stops in `4.2.4` to the named pair.
 
 #### A.3.4:5.5 - Architecture change
 
@@ -94,11 +92,11 @@ Examples:
 
 #### A.3.4:5.7 - Assembly changes before PumpSkid identity
 
-Before asking whether PumpSkid 7 exists as one entity, identify the already existing base frame `BF-7`, pump unit `PU-7`, motor `MU-7`, junction enclosure `JE-7`, pipe spool `PS-7`, cable set `CS-7`, and their still-open mechanical, electrical, and fluid interfaces. `AssemblyConfiguration-7` is the A.22 selected structure made from those referents and their actual attachment, terminal, and flange-connection organization during assembly. It is not another name for a future PumpSkid 7 entity.
+Before asking whether PumpSkid 7 exists as one entity, identify the already existing base frame `BF-7`, pump unit `PU-7`, motor `MU-7`, junction enclosure `JE-7`, pipe spool `PS-7`, cable set `CS-7`, and their still-open mechanical, electrical, and fluid interfaces. For this example, track the same set of identified parts from the start of assembly until the last specified connection is made, with no replacement. Use `AssemblyConfiguration-7` for the A.22 structure selected at that last stage to check the required connections on those parts. Where an earlier arrangement matters, use the relations that held then to identify it separately (A.22 §4.1). The final structure and the assembled unit have different identity conditions.
 
-The mounting transformation changes the frame-to-pump and frame-to-motor attachment facts. The wiring transformation changes cable-to-terminal connections. The fluid-connection transformation changes spool-to-flange and seal facts. Identify each independently through its subject, extent, boundary conditions, before/during/after facts, and continuity rule. The change of `AssemblyConfiguration-7` can also be identified if those attachment, terminal, flange, and seal relations have declared participants and obtaining rules and the selected structure has its own boundary and continuity rule. Call that occurrence the configuration transformation. The other three changes do not become its components merely because they occur in the same assembly episode.
+The mounting transformation changes the frame-to-pump and frame-to-motor attachment facts. The wiring transformation changes cable-to-terminal connections. The fluid-connection transformation changes spool-to-flange and seal facts. Identify each independently through its subject, extent, boundary conditions, before/during/after facts, and continuity rule. For the configuration transformation, take the continuing collection of parts as the subject. Establish how its connections changed during that interval, using the declared participants and rules for each attachment, terminal, flange and seal relation. Check continuity of the assembly episode. Adding a selected connection can identify a different A.22 structure even while all the same parts remain present. The other three changes do not become its components merely because they occur in the same assembly episode.
 
-No current FPF relation in this case says that the mounting, wiring, fluid-connection, and configuration changes compose one transformation. Keep all four changes and stop before a part or whole-transformation claim. The result from `4.2.1` is `missing transformation-composition governor`; a proposed local compound claim also lacks an admitted derivation substrate.
+No current FPF relation in this case says that the mounting, wiring, fluid-connection, and configuration changes compose one transformation. When those occurrence facts hold, keep all four changes and stop before a part or whole-transformation claim. The result from `4.2.1` is `missing transformation-composition governor`; a proposed local compound claim also lacks an admitted derivation substrate.
 
 To decide whether PumpSkid 7 now exists as an assembled unit, use the product’s own identity rule. If, with the parts identified, it suffices for the specified mounts, terminal connections and sealed flanges to be in place together, inspect those connections together on that assembly. Their condition can settle the unit’s identity even while the composition of the four changes is open. A dated completion, commissioning or acceptance claim uses the conditions for that further result.
 

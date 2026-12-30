@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.16.MR.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.16.MR — Construct a Measurement Relation"
-line_start: 66290
-line_end: 66522
+line_start: 66450
+line_end: 66682
 dependencies:
   - "A.3.3"
   - "B.5.FM"
@@ -18,6 +18,8 @@ dependencies:
   - "B.5.RC"
   - "C.11.DUA"
   - "C.16"
+  - "C.26"
+  - "C.26.1"
   - "C.29.2"
 keywords:
 ---
@@ -32,7 +34,7 @@ keywords:
 
 Use this pattern when you have an indication or a proposed measurement procedure, but the relation between that indication and the property you want to determine is missing or unsuitable. A connected voltmeter can change the voltage. A test response can depend on both capability and the assistance offered. A counter can report the remainder after a wrap rather than the total number of events.
 
-**First useful move.** Follow one indication back through the procedure that produces it. Name the sought property, the conditions under which it is sought, and one interaction or transformation that can make the indication differ from it. Express the relation supplied by that interaction. For an ideal source with open-circuit voltage E and series resistance Rs, a voltmeter of resistance Rm reads V=E\*Rm/(Rs+Rm). This shows why the indication alone need not determine E.
+**First useful move.** Follow an indication back through the procedure that produced it. For a proposed procedure, start with a possible value of the property. Follow what the equipment or assessor would do, deriving the response at each step as far as the available laws or observations allow (§4.2). Name the sought property and conditions. Which interaction or transformation relates the property to the indication? Express that relation, even if it gives equality under these conditions. Try keeping the indication fixed and changing an unknown feature of the arrangement. Could the value you want then be different (§5.1)?
 
 The Method constructs a measurement relation: how sought values, the measuring arrangement and relevant influences produce an indication, or how those contributions jointly constrain the sought value. The relation may use laws, an applicable calibration, an empirical response model or their combination. It can be used to plan a measurement or interpret an obtained indication.
 
@@ -112,7 +114,7 @@ When both conditions hold, apply the same threshold to the later count. When eve
 
 **Could we inspect just some items early?** If a single gain or loss across the threshold is possible, which item could change? Work out whether two earlier states that differ on that item alone could leave the same later evidence. If so, what [must we still check before the change](https://fpf.tools/C.16.RM:4.3)? What if the user chooses the threshold after the change? For an exact guarantee at all integer thresholds consider two different original counts. Use the larger count as the threshold. The verdicts differ. So the evidence must determine the original count. Conversely the count answers all those questions. What can we [leave for the later observer to resolve](https://fpf.tools/C.28.IE:4.5)?
 
-A repeating display poses a different problem. If one unit is added per event and the display repeats every `m` increments through distinct positions with no other changes, number the positions from `0` to `m − 1` in the order of advance. Subtract the initial position number from the final one. Add multiples of `m` to that difference and keep the sums in the admissible range of event counts. Every full period leaves the same display. With no other constraints, all remaining counts fit. To distinguish them, obtain a tighter bound or count the transitions from position `m − 1` to `0` (§5.3).
+A repeating display poses a different problem. If one unit is added per event and the display repeats every `m` increments through distinct positions with no other changes, number the positions from `0` to `m − 1` in the order of advance. Subtract the initial position number from the final one. Add multiples of `m` to that difference and keep the sums in the admissible range of event counts. Every full period leaves the same display. With no other constraints, all remaining counts fit. To distinguish them, obtain a tighter bound or count the transitions from position `m − 1` to `0`. At a wrap the displayed change is `1 − m` instead of `1`, so the signed difference falls short of the event count by `m` for each wrap. Add `m` per transition to the signed difference (final position minus initial position), even if the shortest possible run already crosses zero. To infer a different quantity from the count, derive the relation for the interval actually observed, including what lies between its boundaries and the counted events (§5.3).
 
 Carry uncertainty that can change the conclusion. C.16:5.4 gives its interpretation requirements; the mathematical propagation Method depends on the relation. Algebraic solvability alone does not determine whether a near-threshold decision is resolved.
 
@@ -187,7 +189,7 @@ Here d is the least nonnegative remainder of r1−r0 modulo 16. The nonnegative 
 
 With fewer than 16 events, N = 5. With w observed transitions from 15 to 0, N = 16w + r1 − r0, since each wrap takes 16 off the running count. Without such information the displayed difference and even d may mislead. For later measurements choose a wider counter or shorter intervals against a bound on events, or record the wraps.
 
-To infer elapsed time, another relation is needed: the counter must count timing ticks with an applicable tick-duration account. A counter of arbitrary work events alone measures no duration. This identifies a missing relation.
+To infer elapsed time, establish what the events tell you about time. For regular ticks, count those after the start up to and including the end. Multiply by the period. Add the time since the last tick at the end and subtract the time since the last tick at the start. If the two offsets are unknown, allow for a difference of up to one period. For jobs of known duration, count only time inside the interval, count overlapping time once and include any gaps when finding total elapsed time. A count of arbitrary work events alone gives no duration. This identifies a missing relation.
 
 ### C.16.MR:6 - Bias-Annotation
 

@@ -6,12 +6,12 @@ section_id: "C.2.3:14"
 section_title: "Assessing formality in practice"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.3/C.2.3__015_assessing-formality-in-practice.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2.3 — Formality of an Episteme"
   - "C.2.3:14 — Assessing formality in practice"
-line_start: 60314
-line_end: 60339
+line_start: 60436
+line_end: 60461
 dependencies:
   - "A.16"
   - "A.18"
@@ -47,7 +47,7 @@ keywords:
 
 #### C.2.3:14.2 - Short assessment
 
-A short assessment names the subject, required properties, observed basis and consequential gap. For example: “The interface condition gives typed inputs and outputs and an explicit postcondition. The procedure has executable semantics. The preservation of this postcondition across the retry branch is not expressed.” Check the retry. If it can violate the postcondition, revise the procedure or reconsider the requirement with its owner before trying to prove preservation.
+A short assessment names the subject, required properties, observed basis and consequential gap. For example: “The interface condition gives typed inputs and outputs and an explicit postcondition. The procedure has executable semantics. The preservation of this postcondition across the retry branch is not expressed.” Check the retry. If a retry can violate the postcondition, try revising the procedure. If the postcondition itself is in doubt, check it against the intended use and any applicable rule. Obtain agreement for changes to promised results. Prove the postcondition only for the procedure and assumptions the argument covers.
 
 For repeated comparisons, use the same property meanings and conditions for every candidate. A compact profile can record them. Add a local rank only when its declared mapping preserves the distinctions used by the comparison.
 

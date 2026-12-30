@@ -6,12 +6,12 @@ section_id: "A.6.P.RI:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P.RI/A.6.P.RI__003_problem.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.P.RI — Recover Agent-Relative References for Action"
   - "A.6.P.RI:2 — Problem"
-line_start: 24908
-line_end: 24915
+line_start: 25040
+line_end: 25047
 dependencies:
   - "A.6.3.RT"
   - "A.6.4"
@@ -25,7 +25,7 @@ keywords:
 
 Two people can understand “left” and still move an object in opposite directions. Two systems can share the same description of a workplace while lacking the link that identifies which described participant each system is. A teacher can repeat a learner's first-person report while unintentionally presenting it as an observation the teacher made.
 
-Making an account explicit helps, but does not settle how to use it after transfer. The recipient may be asked to preserve the same external destination, repeat a rule relative to their own body, or merely understand what the original speaker meant. These purposes can require different results even when everyone agrees on the participants and their orientations.
+Making an account explicit helps, but does not settle how to use it after transfer. The recipient may be asked to reach the place the speaker meant, repeat a rule relative to their own body, or merely understand what the original speaker meant. These purposes can require different results even when everyone agrees on the participants and their orientations.
 
-The difficulty is to preserve the relevant meaning without assuming that a copied expression retains its reference or that understanding an instruction supplies the means to perform it.
+Copied words can refer to a different person, place or occasion for a new recipient. Even a recipient who understands exactly where to go may have no way to get there.
 

@@ -6,12 +6,12 @@ section_id: "C.2.4:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.4/C.2.4__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2.4 — Articulation Explicitness — How Explicit Is an Episteme's Meaning for Its Use?"
   - "C.2.4:4 — Solution"
-line_start: 60708
-line_end: 60762
+line_start: 60840
+line_end: 60894
 dependencies:
   - "A.13"
   - "A.15"
@@ -56,17 +56,17 @@ A.18 distinguishes the Characteristic from its Scale and values. A chart slot bi
 
 #### C.2.4:4.5 - Choose a sufficient articulation claim
 
-Start with what the recipient must decide. Recover the subject, semantic branch, participants, conditions and bounds. **Which direction does the wording support?** If a plan allows an action only after an event, it excludes an earlier start. Once the event has occurred, could an instruction to wait still fit the text? If so, recover what else determines the decision and who can take it. Turning a prerequisite into a command changes the plan. Check separately whether the condition was met for the very subject and occasion at issue (§13.2).
+What does the recipient need to find out, explain, decide or do? Recover the subject, semantic branch, participants, conditions and bounds. **Which direction does the wording support?** If a plan allows an action only after an event, it excludes an earlier start. Once the event has occurred, could an instruction to wait still fit the text? If so, recover what else determines the decision and who can take it. Turning a prerequisite into a command changes the plan. Check separately whether the condition was met for the very subject and occasion at issue (§13.2).
 
-Use an adequate direct condition as it stands. For a comparison, chart or threshold on AE, match the content to §4.2 and explain the reading. Reuse it while the edition, scope, branch and conditions still apply. Keep supported possibilities or a consequential unknown where needed. The receiving rule determines what depends on this reading.
+Use an adequate direct condition as it stands. For a comparison, chart or threshold on AE, match the content to §4.2 and explain the reading. Reuse it while the edition, scope, branch and conditions still apply. When judging the whole from an excerpt, ask what omitted material could settle or qualify the reading. Trace a supplied interpretation back to the expression to distinguish what a reader could recover from what a helper added (§13.4). Keep supported possibilities or a consequential unknown where needed. The receiving rule determines what depends on this reading.
 
 #### C.2.4:4.6 - Develop and revise the content in writing
 
-Writing can help obtain the meaning that will later be assessed. Put the cue or earlier wording beside a proposed statement, question or plan. Try to make the missing participant, distinction or condition explicit, then compare the expressions with the observations and reasons that motivated them. Retain what supports the next use and expose a gap that still prevents it. Use the relevant subject pattern when developing the missing content requires its method.
+Writing can help obtain the meaning that will later be assessed. If all you have is a feeling that something is off, return to what you were doing when you noticed it. Try a few words for what caught your attention. Read them back against the experience. What did each miss? Use that to try a first sentence. For an existing note, try stating what the recipient might understand or do on reading it. Put the cue or earlier wording beside the proposed statement, question or plan. Try to make the missing participant, distinction or condition explicit, then compare the expressions with the observations and reasons that motivated them. Retain what supports the next use and expose a gap that still prevents it. Use the relevant subject pattern when developing the missing content requires its method.
 
 Assess closure separately under C.2.5 when the use depends on which alternatives remain live or which route is fixed. Making a claim explicit can raise `AE` while leaving its warrant weak; restoring a lost alternative can improve the articulation while reducing closure. Preserve the observations, qualifications and rivals needed to reconsider the conclusion. A.16.0:14 shows this comparison across three written accounts; give a separate history when asked for it or when the next use depends on it.
 
-When the content, scope, branch or receiving use changes, reconsider the affected assessment and any decision that relied on it. A changed receiving requirement can make the earlier reading inapplicable even when the assessed episteme is unchanged. C.2.1 governs any claim-content or episteme-identity change; A.16 and A.16.2 govern a selected publication move or retreat.
+When the content, scope, branch or receiving use changes, reconsider the affected assessment and any decision that relied on it. Try the next operation with what the unchanged account makes explicit. The recipient may now need to identify who can act where it was enough to know when an action becomes possible. C.2.1 governs any claim-content or episteme-identity change; A.16 and A.16.2 govern a selected publication move or retreat.
 
 #### C.2.4:4.1 - Characteristic specification
 - **Assessed subject:** the identified episteme edition, with assessment scope and receiving use stated.

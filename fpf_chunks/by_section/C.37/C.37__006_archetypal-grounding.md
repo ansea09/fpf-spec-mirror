@@ -6,12 +6,12 @@ section_id: "C.37:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37/C.37__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.37 — Select and Use Representations for One Action"
   - "C.37:5 — Archetypal Grounding"
-line_start: 94765
-line_end: 94795
+line_start: 94981
+line_end: 95011
 dependencies:
   - "A.10"
   - "A.2.4"
@@ -57,7 +57,7 @@ Raise the ceiling to five hours with the estimates unchanged. MC7 now meets the 
 
 A release team receives a polished architecture diagram and wants to authorize deployment. E.24.PUB establishes that the diagram edition is available through a current carrier. C.2.P.DR repairs one route-shaped arrow that had been read as operational authority. Neither result establishes view conformance, a representation correspondence, runtime structure, evidence reliance, or deployment permission.
 
-Until the needed direct subject result, reliance basis, and permission or gate result are available, the row is `unresolved`. Use A.10 when the source-to-use account remains implicit or must be replayable. Visual polish and provenance cannot upgrade it.
+Read the deployment rule and trace each requirement to what would establish it. For a requirement about installed versions, compare the diagram with an inventory of this installation taken at the relevant time. Where facts about the installation, grounds for relying on them or required permission remain open and could affect the decision, the row is `unresolved`. Use A.10 when the source-to-use account remains implicit or must be replayable. Visual polish and provenance cannot upgrade it.
 
 If the direct release gate or permission pattern instead returns a negative result because its required basis is absent, the row is `decline`; classification, publication, provenance, and repair facts cannot override that direct result.
 

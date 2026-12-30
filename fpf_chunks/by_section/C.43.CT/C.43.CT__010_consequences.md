@@ -6,12 +6,12 @@ section_id: "C.43.CT:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43.CT/C.43.CT__010_consequences.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.43.CT — Keep Control through a Change of Controller"
   - "C.43.CT:9 — Consequences"
-line_start: 111103
-line_end: 111106
+line_start: 111473
+line_end: 111476
 dependencies:
   - "B.1.5.RS"
   - "C.32.LCA"

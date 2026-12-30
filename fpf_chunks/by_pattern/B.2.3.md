@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.2.3.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.2.3 — Meta-Holon Transition With Episteme Result"
-line_start: 49960
-line_end: 50207
+line_start: 50011
+line_end: 50260
 dependencies:
   - "A.1"
   - "A.10"
@@ -94,7 +94,9 @@ Use B.2.3 as the `U.Episteme` specialization of B.2. Reuse its existing whole, c
 
 Start with B.2's candidate designated as a `U.Entity`, proposed for the already admitted `U.Episteme` kind. If the candidate is given, assess it directly. To construct an account, begin with what its recipient needs to conclude. What would have to hold together, for whom, under which arrangement and when? Work back to what each source establishes. Match the designations for the subject, conditions and occasions. Conclusions about successive stages need a connection between those stages. A total can settle a threshold for the whole while leaving open which individuals qualified. Separate findings for groups need an account of their overlap before you can infer what holds for the same individuals.
 
-**What is missing between the premises and the conclusion?** For a claimed deduction, keep the interpreted premises true and try to make the required conclusion false. One case allowed by those premises and meanings that does so refutes entailment. Locate the step where the argument would have to exclude it. Which fact or relation would justify that step? Obtain its grounds, state it as a condition or weaken the conclusion. Check the resulting argument from consistent premises. An unsuccessful search for a counterexample still leaves the derivation to supply.
+If one account lacks a premise, see what another establishes about the same subject under matching conditions, or justify the correspondence. Where accounts compete, vary a disputed condition while preserving their common findings. Use what both warrant and qualify the remaining conclusions by the assumptions on which they depend (§5.2).
+
+**What is missing between the premises and the conclusion?** For a claimed deduction, keep the interpreted premises true and try to make the required conclusion false. Trace the conclusion to what it requires of a particular case. Try denying one such condition while keeping the others and the premises true. If this fails, try a different combination. A single case allowed by the premises and meanings that falsifies the conclusion refutes entailment. Locate the step where the argument would have to exclude it. Which fact or relation would justify that step? Obtain its grounds, state it as a condition or weaken the conclusion. Check the resulting argument from consistent premises. An unsuccessful search for a counterexample still leaves the derivation to supply.
 
 If the current account suffices, give the inference. If the commission requires a unified account, preserve the claims and the inferences that connect them under one effective interpretation. A consulted source can supply a premise without becoming a constituent. To decide whether the result is a different episteme, compare the three participants below. Failure to derive a conclusion tells you where to work, but only a change to the interpreted claim content, subject or effective reference scheme changes identity under this criterion.
 
@@ -195,7 +197,7 @@ Under the assumption Ack(r), Q gives both storage conditions and L gives Recover
 
 E1 therefore satisfies the displayed A.1 grounds and C.2.1 constitution and meets the receiving need. If later work needs a reidentification record, `resultHolonRef` names E1 and `resultHolonKindRef` names `U.Episteme`. The record and any classification assertion concern E1; Q concerns S.
 
-The logical construction establishes the conditional derivation, not the truth of P, T, or L for a real deployment. A use that must rely on those service claims needs their grounds and any assurance required under B.3. When the question is whether the stated derivation is available, the displayed construction settles it. In another doctrine whose interpreted premises already entail Q, a request to derive Q can be met from those premises. For assurance about one actual request, an applicable record establishing the acknowledged payload at both stores may already suffice. Neither conclusion establishes that a particular operator consulted the doctrine. That historical question turns on evidence of its use.
+The logical construction establishes the conditional derivation, not the truth of P, T, or L for a real deployment. A use that must rely on those service claims needs their grounds and any assurance required under B.3. When the question is whether the stated derivation is available, the displayed construction settles it. In another doctrine whose interpreted premises already entail Q, a request to derive Q can be met from those premises. For assurance about one actual request, an applicable record establishing that both stores held the acknowledged payload when that acknowledgement was issued may already suffice. A later read alone could reflect copying after the acknowledgement. Neither conclusion establishes that a particular operator consulted the doctrine. That historical question turns on evidence of its use.
 
 **Change the interpretation condition.** Suppose the supplied candidate uses G1 with the complete R0, whose declared vocabulary has no interpretation of `ReplicaStored`. The proposed `<G1, S, R0>` fails constitution: its scheme cannot interpret the whole graph. Supply a scheme that does interpret it and identify the resulting episteme.
 
@@ -207,11 +209,11 @@ Systems use and cite the doctrine, use it in training, and let its claims guide 
 
 #### B.2.3:5.2 - Model Family Becomes Theory
 
-A family of models can remain a toolbox. To propose one theory, identify the claims they support together, what they concern and how to interpret them across the models. Apply :4.1. Assess empirical grounding and explanatory or predictive uses separately.
+A family of models can remain a toolbox. The comparison in §4.1 can reveal what a common account has to retain. Give the interpretation that connects the claims. Assess empirical grounding and explanatory or predictive uses separately.
 
 For example, compare two models of how a developer selects controller designs. In each, a generator chooses what to submit to a checker. All three designs initially pass both steps. The developer can change both rules. The checker distinguishes each design and can refuse any subset without changing submissions. Whatever the generator distinguishes, **every subset can therefore reach the recipient**.
 
-Now freeze the checker at its initial rule. Can the developer withhold the two designs that need a speed sensor while keeping the third? In one model the generator can filter by sensor requirement, so yes. In the other, every permitted generator rule must give the same response to identical inputs. Even including indirect clues and state, its inputs are identical for all three designs. Changing the rule can only pass all three or withhold all three. Both models supported exactly the same list of possible selections before the change.
+Now freeze the checker at its initial rule. Can the developer withhold the two designs that need a speed sensor while keeping the third? In one model the generator can tell which designs need the sensor and filter them out, so yes. In the other, every permitted generator rule must give the same response to identical inputs. Even including indirect clues and state, its inputs are identical for all three designs. Changing the rule can only pass all three or withhold all three. Both models supported exactly the same list of possible selections before the change.
 
 To answer after the change, retain what each step can distinguish, what it would do on arrival and whose rules can change (C.40:4.2.3). To explain an actual refusal, recover what reached each step and which rule applied then (C.40:4.2.1). The original conclusion still holds under its stated permissions.
 

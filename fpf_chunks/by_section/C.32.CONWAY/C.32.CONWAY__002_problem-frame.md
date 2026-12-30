@@ -6,12 +6,12 @@ section_id: "C.32.CONWAY:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.CONWAY/C.32.CONWAY__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.CONWAY — Architecture-Influence and Transformed-Architecture Correspondence"
   - "C.32.CONWAY:1 — Problem frame"
-line_start: 89654
-line_end: 89792
+line_start: 89842
+line_end: 89980
 dependencies:
   - "A.10"
   - "A.12"
@@ -70,7 +70,7 @@ Typical starting points include the following.
 A design group can make all the decisions assigned to it while a decisive question about the whole remains outside every assignment. Conversely, decisions that appear independent on paper can keep bringing people back to the same joint problem. Establish the dependency and how the designers handle it. A correspondence between structures alone tells you little about how well the system will work.
 
 
-When the question concerns a missing design, ask which decisions exploring it would have required. Which earlier choice, if any, would the designers have had to reopen? [Who could bring the affected designers together while that decision was still open?](https://fpf.tools/C.32.CONWAY:4.1.1) There may never have been a proposal. For an actual change, identify what changed, then establish the acting system, role assignment and dated Work where applicable. Separately identify any architecture or other source of influence and the relation by which it influenced the choice.
+If someone has suggested an alternative, start there. To look for one that may have been overlooked, pick a result the system must deliver. Try moving part of the work across a boundary or changing what passes through it. If no division has been proposed yet, try one under §4.1.1. Trace the decisions people would have had to make to explore your design. Which earlier choice, if any, would the designers have had to reopen? [Who could bring the affected designers together while that decision was still open?](https://fpf.tools/C.32.CONWAY:4.1.1) There may never have been a proposal. For an actual change, identify what changed, then establish the acting system, role assignment and dated Work where applicable. Separately identify any architecture or other source of influence and the relation by which it influenced the choice.
 
 [Who can propose a different interface?](https://fpf.tools/C.32.CONWAY:5.1) Follow the decision through two design groups. [Try the same reasoning on a theory](https://fpf.tools/C.32.CONWAY:5.2). For a constraint on what the plant can qualify, [follow the change through testing and acceptance](https://fpf.tools/C.32.CONWAY:5.3).
 
@@ -107,7 +107,7 @@ A first useful result explains how the designers came to consider one option or 
 
 To describe a change in that frame, recover the synthesis question, intended use, independently identified changed referent and typed influence source. State the source-side and transformed-side structures available for the question, and keep a missing structure explicit rather than inventing it. For an architecture side, distinguish an obtaining C.30 ArchitectureRelation from modal ArchitectureClaim content. For proposed changes add current criteria or provisional characteristic heads, applicable candidate forms and the next needed result. Include evidence and a window when the claim uses them. [Record an exact pair](https://fpf.tools/C.32.CONWAY:4.2) only when the direct relation between the two actual architectures is established. Where the constraint remains unresolved, say what is missing. See [the first account of the plant and the field modules](https://fpf.tools/C.32.CONWAY:5.3).
 
-Extend the frame below only for the claims at issue. Add acting systems, exact role assignments and dated work for the claims that use them. For comparison, include the gains, losses and what each option preserves. Include an exact pair, a mathematical treatment under C.29, network links, publication or further reasons to return to the source when the use calls for them. Reconsider the affected claims if the referent, architecture pair or pressure changes.
+Extend the frame below only for the claims at issue. Add acting systems, exact role assignments and dated work for the claims that use them. For comparison, include gains and losses. In `preservedStructure` name the connections people could still use and explain how. In `lostOrHiddenStructure` distinguish a connection the design removes from one the account leaves out. Include an exact pair, a mathematical treatment under C.29, network links, publication or further reasons to return to the source when the use calls for them. Reconsider the affected claims if the referent, architecture pair or pressure changes.
 
 ```text
 ArchitectureInfluenceTransformedArchitectureCorrespondenceFrame@Project:

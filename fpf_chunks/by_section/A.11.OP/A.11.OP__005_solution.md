@@ -6,12 +6,12 @@ section_id: "A.11.OP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.11.OP/A.11.OP__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.11.OP — Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory"
   - "A.11.OP:4 — Solution"
-line_start: 32349
-line_end: 32422
+line_start: 32478
+line_end: 32551
 dependencies:
   - "A.10"
   - "A.11"
@@ -49,7 +49,7 @@ A contribution can justify keeping a step available. Before insisting on it, est
 #### A.11.OP:4.1 - Name the use and nearest substantive horizon
 
 1. State which step someone proposes to make mandatory, in which work and on which occasions. Check what the participants have already agreed to deliver or perform (§4.4).
-2. Trace the proposed step to the nearest decision, resulting change, use of evidence or recovery that depends on it. Identify who relies on that contribution and by when.
+2. Follow what the step supplies, changes or prevents. Trace each contribution to the nearest decision, required result, use of evidence or recovery that depends on it. A duplicate message to a dispatcher can be the only warning a later shift receives. Identify who relies on that contribution and by when.
 3. Ask what the participants could still do if they left the step out. Include available results and any alternatives that will remain available. If several steps could go, ask what would happen without them together. A record of completion matters here only if a further use relies on what it certifies.
 
 The nearest substantive horizon is not necessarily the next event. It may include a later decision when the dependency from the present result to that decision is stated. End it before any further use whose receiver and dependency have not been named.
@@ -64,7 +64,7 @@ The nearest substantive horizon is not necessarily the next event. It may includ
 
 **Test the step and then the rule.** Compare the work with and without the step on the occasion in question. Check how far any earlier result still serves each affected use (C.19.2). For example, a stored calculation can settle a design choice while an agreement to repeat the calculation independently still calls for work. Establish what the agreement covers (§4.4).
 
-For a recurring method, identify the occasions on which omission would cost someone a result, a choice or the means to verify or recover. Ask what the performer can observe **before** deciding to skip the step. Take a case where it is safe to omit the step. Could the performer see the same signs in a case where omission would cause that loss? If so, find a better way to distinguish the cases or keep the protection for both. If the performer can distinguish them in time, specify when to perform the step and how to handle an uncertain case.
+For a recurring method, identify the occasions on which omission would cost someone a result, a choice or the means to verify or recover. Ask what the performer can observe **before** deciding to skip the step. Take a case where it is safe to omit the step. Could the performer see the same signs in a case where omission would cause that loss? If so, work back from the loss to an earlier sign. Check that the performer can learn of it and act in time even without the step. Skipping an inspection can remove the only warning of the defect. If cases remain indistinguishable, look for protection the performer can provide across all of them. If the performer can distinguish them in time, specify when to perform the step and how to handle an uncertain case.
 
 Before prescribing one operation, consider leaving the means to the performer. If another available way provides the same result and protection in time, what would be lost by allowing it? Before making several steps optional, check the omissions that would then be allowed together. Two steps may each replace the other. If the result requires one of them, require a sufficient alternative and check who can provide it. Keep a common means where repetition or comparison itself requires one. C.42 §4.1 develops the change across all affected uses.
 

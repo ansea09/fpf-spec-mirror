@@ -6,12 +6,12 @@ section_id: "E.17.0:5"
 section_title: "Worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.0/E.17.0__006_worked-cases.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.17.0 — Viewpoint and View Recognition for Multi-View Describing"
   - "E.17.0:5 — Worked cases"
-line_start: 131717
-line_end: 131750
+line_start: 132138
+line_end: 132171
 dependencies:
   - "A.22"
   - "A.6.3"
@@ -36,7 +36,7 @@ keywords:
 
 A maintenance team must find which valve isolates pump P17 on skid S2. A list of valve names leaves the connections open. For skid systems the team adopts viewpoint P, which admits equipment descriptions and requires a keyed table linking every service isolator to the equipment it isolates.
 
-The directly authored equipment description M (episteme E) concerns S2, a skid system. Its table uses the required keys and gives the equipment links for every service isolator in scope. Under these rules `EpistemeViewpointConformanceRelation(E,P)` obtains. M itself is a maintenance `U.View`, without a source episteme or A.6.3 viewing. Look up P17 in the equipment links. Report V4 alone if that complete table lists P17 under V4 and no other service isolator. To rely on the connection on the delivered skid, check evidence for the installed configuration.
+The directly authored equipment description M (episteme E) concerns S2, a skid system. Its table uses the required keys and gives the equipment links for every service isolator in scope. Under these rules `EpistemeViewpointConformanceRelation(E,P)` obtains. M itself is a maintenance `U.View`, without a source episteme or A.6.3 viewing. Look up P17 in the equipment links. Report V4 alone if that complete table lists P17 under V4 and no other service isolator. For the delivered skid, match the identifiers to the installed equipment and check the connections against current installation evidence, including any other feed that could affect isolation.
 
 #### E.17.0:5.2 - Query output that is not yet a view
 

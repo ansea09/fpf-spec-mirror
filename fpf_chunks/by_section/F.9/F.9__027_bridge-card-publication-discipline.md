@@ -6,12 +6,12 @@ section_id: "F.9:25"
 section_title: "Bridge Card publication discipline"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9/F.9__027_bridge-card-publication-discipline.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.9 — Relate Local Meanings across Contexts (Alignment and Bridge)"
   - "F.9:25 — Bridge Card publication discipline"
-line_start: 148324
-line_end: 148341
+line_start: 148752
+line_end: 148769
 dependencies:
   - "A.10"
   - "A.13"
@@ -63,7 +63,7 @@ A reusable description/Card states its mode and exact C.2.1 identity. An actual 
 
 On a Card, distinguish an intended use `<u,d,r,t>` from a judgement about it. For a judgement, give its polarity, evidence, observed loss where known, currentness and nearest non-use. For reliance give the A.10 disposition or, for an actual named assurance claim, its B.3 `AssuranceResult`.
 
-If availability matters, E.24.PUB publishes the selected episteme edition for one declared audience and bounded use through its independently governed publication occurrence, form, and carrier.
+If availability matters, use E.24.PUB to establish how the declared audience can obtain the selected edition for the bounded use. Check the particular expression on its carrier and any required form.
 
 #### F.9:25.2 - One occurrence, several claims and descriptions
 

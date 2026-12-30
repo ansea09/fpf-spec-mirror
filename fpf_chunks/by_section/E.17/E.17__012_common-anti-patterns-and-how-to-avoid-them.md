@@ -6,12 +6,12 @@ section_id: "E.17:10"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17/E.17__012_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.17 — Multi‑View Publication Kit"
   - "E.17:10 — Common Anti-Patterns and How to Avoid Them"
-line_start: 133207
-line_end: 133219
+line_start: 133630
+line_end: 133642
 dependencies:
   - "A.10"
   - "A.15.4"
@@ -48,7 +48,7 @@ keywords:
 ### E.17:10 - Common Anti-Patterns and How to Avoid Them
 
 1. **“Presentation logic” as semantics.**
-    *Fix:* Keep every claim in the source ClaimGraph. When a reader needs to know how a claim arose, name the authoring, measurement, observation, model, source-use, representation, or refinement relation. Use the specification-use gate, CG-Spec, or KD-CAL when it owns the requirement. Keep views declarative. Publication adds **zero** claims.
+    *Fix:* Keep every claim in the source ClaimGraph. When a reader needs to know how a claim arose, name the authoring, measurement, observation, model, source-use, representation, or refinement relation. For a question about using the source as a specification, apply the specification-use gate. For the comparisons or aggregations the frame permits, use CG-Spec. For the support obtained by combining or substituting accounts, use KD-CAL. Keep views declarative. Publication adds **zero** claims.
 2. **Publishing only endpoint faces.**
     *Fix:* The optional formal profile constructs faces for `g o f`, not only endpoint faces for `FaceObj_s(X)`, `FaceObj_s(Y)`, and `FaceObj_s(Z)`. A system performs the construction work.
 3. **Unpinned numbers.**

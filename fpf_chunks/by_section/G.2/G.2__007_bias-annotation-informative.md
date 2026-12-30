@@ -6,12 +6,12 @@ section_id: "G.2:6"
 section_title: "Bias-Annotation (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.2/G.2__007_bias-annotation-informative.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.2 — Harvest and Synthesize SoTA for a CG-Frame"
   - "G.2:6 — Bias-Annotation (informative)"
-line_start: 155509
-line_end: 155523
+line_start: 156007
+line_end: 156021
 dependencies:
   - "A.10"
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW"
@@ -54,7 +54,7 @@ keywords:
 
 
 * **Selection bias.** Any harvesting protocol can over‑represent certain venues, languages, or evidence styles.
-  *Mitigation:* pluralism floor + explicit `CorpusLedger` + explicit protocol pins.
+  *Mitigation:* look for work that the selection rules exclude (§4.3, steps 1–2 and §5.2). Trace omissions through the `CorpusLedger` and the exact protocol edition recorded in the pack. Check the pluralism floor. Even many lineages can omit the same achievement.
 
 * **Consolidation bias.** Pressure to “merge” lineages can erase incompatible commitments.
   *Mitigation:* keep Claim Sheets disjoint by default; require explicit alignment proof for fusion; preserve loss notes.

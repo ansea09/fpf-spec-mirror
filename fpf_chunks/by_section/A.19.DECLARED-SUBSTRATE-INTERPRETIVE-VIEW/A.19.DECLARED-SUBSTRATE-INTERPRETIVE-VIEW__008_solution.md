@@ -6,12 +6,12 @@ section_id: "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW/A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW__008_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW — Interpretive Views of Declared Source Sets and Search/Outcome Spaces"
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:4 — Solution"
-line_start: 41677
-line_end: 41835
+line_start: 41722
+line_end: 41880
 dependencies:
   - "A.0"
   - "A.19"
@@ -106,13 +106,13 @@ If neither profile can be chosen honestly, the line is not ready as interpretive
 When declaring one interpretive view, proceed in this order:
 
 0. **Entry test.** Confirm that one already-declared substrate exists and that the current inspection question can cite it either directly or through one declared source-set entry point or set-result entry point that keeps it recoverable, rather than drifting into substrate repair, publication, or policy.
-1. **Name the active interpretive head.** Use ordinary `DeclaredSubstrateInterpretiveView` unless the current reading genuinely needs the fuller atlas form.
+1. **Name the active interpretive head.** Try answering directly from the relevant entries and conditions (§0.b). Use ordinary `DeclaredSubstrateInterpretiveView` if this suffices. Choose atlas form if the reader must connect several views, spaces, maps or qualifications. Trace each entry to the candidates or observations behind it. Show how the entries used together correspond (§4.7). When several matches fit, check which conclusions hold for them all (A.19.SOURCE-SET-SPACE-SUBSTRATE §4.5).
 2. **Cite the base line.** Name the already-declared substrate the view is reading, or cite the source-set entry point or set-result entry point together with the recoverable substrate it depends on.
 3. **Connect inspection to use.** State what the reader must be able to infer or decide and which distinctions in the declared substrate make that possible. If two permitted readings would require different answers yet look identical in the view, recover the missing distinction or state the narrower conclusion it supports.
 4. **Keep the base source/result recoverable.** Name the active source set, and if the view is over one declared front, archive, shortlist, palette, or other set result drawn from that source, keep that active set result recoverable too.
 5. **Recover derived-view and palette structure when it matters.** If the view depends on one derived tradition or palette reading, state `DerivedViewKind` and `BasePaletteRef`.
 6. **Add the actual qualifiers.** Add `TypedSetViews`, cited spaces, declared map refs, metrics, transition qualifiers, or distortion notes only when the current reading truly depends on them.
-7. **Check what the view preserves.** If the proposed view changes the underlying source-to-outcome relation or its distortion, uncertainty or error conditions, identify the different substrate the claim uses. Follow the source-set pattern’s §4.8 for an alternative mapping or for a change to a shared declaration.
+7. **Can the reader recover the answer?** Try the inference using only what the view and its accessible sources supply. Where the display merges inputs, compare the conclusions warranted before that step. If they differ, expose the needed distinction or supply the justified conclusion obtained before the loss. Retain its grounds when the reader needs to check it (§5.1). Check the underlying relation separately. If the proposed view changes the underlying source-to-outcome relation or its distortion, uncertainty or error conditions, identify the different substrate the claim uses. Follow the source-set pattern’s §4.8 for an alternative mapping or for a change to a shared declaration.
 8. **Run the boundary check.** If the prose starts changing the EntityOfConcern, minting new generic view law, publishing selected sets, shipping outputs, or deciding policy, apply the pattern that governs that question.
 
 **Incomplete declaration.** Missing base recovery or an unresolved change to the underlying relation prevents the dependent interpretive-view claim. Preserve independently established content and resolve the missing basis. Split out any separate publication or policy decision and apply its governing pattern.

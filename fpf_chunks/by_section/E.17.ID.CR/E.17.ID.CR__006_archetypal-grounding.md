@@ -6,12 +6,12 @@ section_id: "E.17.ID.CR:5"
 section_title: "Archetypal grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.ID.CR/E.17.ID.CR__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.17.ID.CR — Compare Sources Within a Shared Review Frame (ComparativeReviewUnit)"
   - "E.17.ID.CR:5 — Archetypal grounding"
-line_start: 134268
-line_end: 134477
+line_start: 134686
+line_end: 134895
 dependencies:
   - "A.15"
   - "A.15.2"
@@ -41,7 +41,7 @@ keywords:
 
 ### E.17.ID.CR:5 - Archetypal grounding
 
-**Worked-slice note.** The system case, episteme case and worked boundary examples cover different situations. Choose the example that fits the case; their order does not prescribe a progression.
+**Worked-slice note.** Locate the inference you need to check. Compare what the records establish about an episode (§§5.2–5.3) with what a comparison can establish about the accounts themselves (§§5.4.3 and 5.4.6.c). Use the boundary examples for the claim that goes beyond that contrast.
 They show different bounded outcomes for the same governing pattern: some comparisons stay small and stop, some also need a neighboring pattern, and others reopen or need another governing pattern when new observations from outside the review, environmental changes or downstream constraints change what the comparison can support.
 
 Make the ordinary minimum recoverable for the current comparison unit; if the boundary trigger fires, stop here or apply the governing pattern for the crossed claim.
@@ -93,7 +93,7 @@ Why it stays under `F.9.1`:
 Why the case uses both patterns:
 - `A.6.3.RT` still governs the base representation shift;
 - bounded comparison is secondary and adds only the bounded contrast;
-- most restrictive forbidden-use constraint wins, so no new ontology or gate claim is licensed.
+- retain each restriction for the claims that depend on the corresponding representation or comparison. A conclusion using both must satisfy both sets of conditions. Neither supplies a new ontology or gate decision.
 
 ##### E.17.ID.CR:5.4.3 - Mixed primary-pattern composition with `E.17.EFP`
 
@@ -135,7 +135,7 @@ Note A states: `Rollback uses the existing adapter, which must first be modified
 
 **Source slice.** A researcher is preparing a replication of a study of musicians’ timing. Two syntheses discuss the same takes by the same players. The first reports a pooled spread in entry times and says its analysis did not separate differences between players from differences between takes by one player. The second gives the starting cue, tempo and rule for locating the first note on the common recording.
 
-**Comparative review unit.** The researcher can use the first figure for the spread across all entries and the second synthesis to locate entries in the new takes. To estimate how much the players differ from one another, keep the repeated takes grouped by player under comparable cue and tempo conditions so that variation within one player can be estimated separately.
+**Comparative review unit.** The first figure describes spread across all entries. The second synthesis supplies the timing convention, which the researcher can use where the new takes support the same cue and onset rule. Neither account as given separates differences between players from variation within one player. For that estimate, group repeated takes by player under comparable cue and tempo conditions. Compare entries within each player separately from differences between players. Use an existing analysis that preserves this distinction when it suffices.
 
 
 
@@ -173,7 +173,7 @@ This note helps the reader find the grounds for review. Return to the sources fo
 
 **Source slice.** A functional description of a pumping skid specifies filtered flow to the outlet while either cartridge is being cleaned. The construction description lists two installed filter housings and their isolation valves. It gives no pipe connections.
 
-**Comparative review unit.** Take the cleaning duty from the functional description and the housings and valves from the construction description. Establish which cartridges are installed. For each cartridge find a permitted arrangement that maintains filtered flow to the outlet throughout cleaning. Recover the missing connections and check flow and bypasses under operating conditions.
+**Comparative review unit.** The functional account calls for filtered flow while either cartridge is being cleaned. The construction account lists housings and valves. The list fits both parallel paths that can be isolated separately and a single path through both cartridges in series. Isolating one can leave another filtered path open in the first arrangement and cut the only path in the second. The two accounts leave the delivery claim open. To pursue it, identify the installed cartridges and trace the connections that can carry filtered flow with each one isolated. Try a permitted valve sequence, allowing for parallel paths. Check for bypasses and compare the filtered flow available under the stated loads with what is due, including during switches (E.17.2 §§4.3, 4.6). Use the drawing or installed connections and the relevant calculations or observations. Report any missing minimum or timing condition that could change the answer. Choosing a switching rule that works with the indications available in time is a further task (C.43 §4.3).
 
 Why it stays here:
 - both source publications keep source references and remain inspectable;
@@ -242,7 +242,7 @@ Why it is invalid here:
 - bridge-mediated comparison is being implied without identifying an obtaining Bridge and its bounded-use claim;
 - the invitation to use either wording implies substitution and authority that the comparison does not establish.
 
-**Minimal repair.** `Bridge B-12 relates the pinned local senses in SN-12 and RN-12. UC-12 concerns B-12 as its EntityOfConcern and affirms that B-12 suits comparison from SN-12 to RN-12 for operator timing here. Compare elapsed time from alarm to first response. Loss of completion time is acceptable for that question. A current A.10 reliance finding supports reliance on UC-12 for this use. Keep SN-12 for completion. This correspondence leaves substitution unproved. Check authorization and any actual review Work separately. Card BC-12 is optional.`
+**Minimal repair.** Check where the two sources start and stop the clock. For example, does *first response* mean acknowledging the alarm in both, or beginning the intervention in one? For this example suppose the definitions and records support the same endpoints, and the reviewer has verified the following correspondence, use claim and reliance finding under F.9 and A.10. `Bridge B-12 relates the pinned local senses in SN-12 and RN-12. UC-12 concerns B-12 as its EntityOfConcern and affirms that B-12 suits comparison from SN-12 to RN-12 for operator timing here. Compare elapsed time from alarm to first response. Loss of completion time is acceptable for that question. A current A.10 reliance finding supports reliance on UC-12 for this use. Keep SN-12 for completion. This correspondence leaves substitution unproved. Check authorization and any actual review Work separately. Card BC-12 is optional.`
 
 What the repair does:
 - restores the source references and verifies `bridgeOccurrenceRef`, the bounded-use claim's `EntityOfConcern`, its use/direction/rule/loss/polarity tuple, and current A.10 reliance for that positive use, while keeping any `bridgeCardRef` optional;

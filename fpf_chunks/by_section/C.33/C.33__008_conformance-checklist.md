@@ -6,12 +6,12 @@ section_id: "C.33:7"
 section_title: "Conformance checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.33/C.33__008_conformance-checklist.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.33 — Assess Structural Information for Architecture Use"
   - "C.33:7 — Conformance checklist"
-line_start: 93450
-line_end: 93460
+line_start: 93653
+line_end: 93663
 dependencies:
   - "A.22"
   - "A.6.3.NAR"
@@ -55,7 +55,7 @@ keywords:
 | Check | Pass condition |
 | --- | --- |
 | `CC-C33-1` | The account identifies the described holon, architecture concern and intended use, selected structures, carrier or observation, grounds of the adequacy or insufficiency conclusion, and any material ClaimScope or qualification window. |
-| `CC-C33-2` | Captured selected structure is stated as relations, constraints, invariants, allocations, compositions, variation classes, operations, dynamics refs, or preserved organization. |
+| `CC-C33-2` | The account says which relationships, constraints, assignments, parts, variations, operations or changes the reader can recover (§4, step 4). A claim of invariance names the property, the changes covered and when the property must hold. |
 | `CC-C33-3` | The account identifies what an omission leaves open for the intended use. A conclusion drawn from the absence of an entry identifies why a matching entry would have been recorded and visible. |
 | `CC-C33-4` | Observer, access or budget conditions are stated when they limit recovery or the use of an agent-produced, learned, probed or source-derived carrier; a formal epiplexity-style estimate retains its model conditions. |
 | `CC-C33-5` | Each current mathematical-lens, measurement, eval, decision, evidence, assurance, gate, release, method, work, or publication claim uses the pattern that defines or tests it. |

@@ -6,12 +6,12 @@ section_id: "C.40:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40/C.40__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.40 — Develop Branching Search from Reusable Material"
   - "C.40:5 — Archetypal Grounding"
-line_start: 103641
-line_end: 104239
+line_start: 104001
+line_end: 104599
 dependencies:
   - "C.11"
   - "C.18"
@@ -56,7 +56,7 @@ A constructed investigation uses six separately permitted synthetic records and 
 | N2 | Acceptable | S2 | 10:05 |
 | N3 | Acceptable | Unknown | 11:15 |
 
-A matched-pair view returns E1–N1 and E2–N2. A performed output variation also retains E3 and N3 with their times and missing-reference flags. Its additional review burden is five minutes in the supplied estimate. Can the setup records at 09:40 and 11:15 recover the missing conditions? Compare the value of recovering them with that extra effort. Flagging the gaps leaves the causes of the errors open.
+A matched-pair view returns E1–N1 and E2–N2. A second view includes E3 and N3, shows the two times and flags the missing information about setup. The estimate allows five extra minutes to review it. For E3 and N3 look for the setup in the source records or an equipment log. The table gives no machine identifier. If several machines could have run the job, use the case identifier or a dispatch record to locate the machine, or check all plausible matches. Allow for clock error and entry delays. Recover a setup only if the evidence settles which one was in use. Compare the benefit of identifying the setups with the extra work required. Flagging the gaps leaves the causes of the errors open.
 
 A time-ordered view puts one unmatched case between the known setups and one after the last known setup. That suggests investigating why the setup was missing. We can examine this view before knowing whether it would help operators. That use still needs checking with them.
 
@@ -76,7 +76,7 @@ The result supports the narrower S2 comparison if useful. An S1 explanation need
 
 #### C.40:5.4 - An adaptive challenge changes an inspection procedure
 
-A workshop can afford one destructive test per coupon. In this exercise each faulty coupon has a defect of exactly one class. In this model test A detects only surface defects, test B only bond defects, each perfectly in its class. Neither rejects sound material. Require at least 45% detection in **each** class. Changing tests whenever a challenger supplies a missed defect just exchanges the failures. Always using A and always using B each detect half the defects in an equally divided batch while missing an entire class.
+A workshop can afford one destructive test per coupon. In this exercise each faulty coupon has a defect of exactly one class. In this model test A detects only surface defects, test B only bond defects, each perfectly in its class. Neither rejects sound material. Require at least a 45% chance of detection for each faulty coupon, in **each** class. If the requirement were instead to detect at least 45% in each class in every actual batch, a private draw alone could fail it. Even a class with just one faulty coupon would require detecting it. Changing tests whenever a challenger supplies a missed defect just exchanges the failures. Always using A and always using B each detect half the defects in an equally divided batch while missing an entire class.
 
 **Did the change improve inspection?** The challenger knows the inspection rule. It supplies a bond defect when the workshop always uses A. After the workshop switches to B to catch that defect, the challenger supplies a surface defect. Both defects escape. Reuse the same specifications on fresh coupons. B detects the first defect and A the second. On the earlier challenge the change from A to B gains a detection. On the later one it loses a detection. The two original failures concealed both changes (§4.5). Could the workshop avoid exchanging one failure for another?
 
@@ -143,7 +143,7 @@ One late job does not determine the best order. For rule Q, construct both S and
 
 **Could we simplify H by always returning E?** On A and B we would get the very same orders. On C we would increase total tardiness from 6 to 10. On D it would fall from 4 to 2. To trade that change for the saving on checking the condition, ask which jobs must be served and what losses are acceptable on them. By contrast, testing whether any job has `p − d > 0` instead of `p > d` gives the same decision with exact arithmetic (§4.7).
 
-**Who supplied the idea for Q?** The original brief asked for a rule. A later one suggested comparing the two completed orders. A programmer given the later brief can show how to build Q without having thought of that comparison. Give other programmers the original brief and keep their proposals before suggesting the comparison. To test what an editor adds, give the editor a copy of H with the original brief. Can the editor find Q? Would the editor have done so from the brief alone? Use separate attempts without access to the earlier solution. One successful revision shows a route from H. By itself it does not show that H helped (§4.7). **Who chose to go further?** Once the requested rule was accepted, was the programmer free to stop? Had anyone already suggested looking for improvements? Look for an inquiry the programmer began before that suggestion. Even if someone encouraged the search, did the programmer see a use for the spare calculation before anyone drew attention to it?
+**Who supplied the idea for Q?** The original brief asked for a rule. A later one suggested comparing the two completed orders. A programmer given the later brief can show how to build Q without having thought of that comparison. Give other programmers the original brief and keep their proposals before suggesting the comparison. To test what an editor adds, give the editor a copy of H with the original brief. Can the editor find Q? Would the editor have done so from the brief alone? Use separate attempts without access to the earlier solution. One successful revision shows a route from H. By itself it does not show that H helped (§4.7). **Who chose to go further?** Read the assignment and its revisions. If acceptance ended the obligation, establish when the rule was accepted and when the programmer knew it. Compare the first attempt to improve the rule with the time any suggestion reached the programmer. An early draft that uses the spare calculation can show the programmer had found a use for it even after encouragement to search, provided nobody had yet suggested that use.
 
 Suppose search is accelerated by judging only jobs completed by time 3. On A, S has completed two jobs and E none, but the final tardiness comparison favors E. That cheap progress signal cannot replace the receiving criterion. It may select trials only with a justified relation to final outcomes and a return when ordering reverses. In this small model the full calculation is cheaper than developing such a predictor. In an expensive simulator, the same distinction can justify a calibrated predictor and occasional complete trials instead.
 
@@ -208,7 +208,7 @@ The model choice matters to that search. The reported global random forest has l
 
 Expert material changes what search can readily find. No-change and forest-oriented behaviors are first fitted into compatible policy networks and used as seeds. Their ablation shows a benefit in the reported runs, particularly in the low-change region. Ancestry helps trace the returned policy's construction, but that policy's ecological or practical worth still depends on its consequences. Some simple heuristics remain competitive at very low change; the evolved approach's aggregate advantage does not mean it dominates every location.
 
-Suppose the receiving use now must protect food production. Adding crop-area change as another objective exposes a trade-off, as in the paper; it does not impose a minimum food yield. The practitioner needs the production requirement, a model of the relevant yield and effects, and an admissible-action condition or an explicitly accepted trade-off. Reuse the already useful carbon approximation within its boundary, but compare whole feasible policies under the changed requirement. If no supported yield account is available, return that missing contribution instead of relabeling the old front as food-safe. This differs materially from the finite processing example: the reference model, spatial aggregation, extrapolation and unavailable field consequences determine what can be claimed. Return to §4.8 to choose a model for the revised use.
+Suppose the receiving use now must protect food production. Adding crop-area change as another objective exposes a trade-off, as in the paper. A minimum food yield would need separate grounds. Establish whose food supply is at stake, over what period and which losses matter. Model how each land use would affect yield and supply. Check which changes of land use are admissible and which limits on production or supply bind. Among the policies that meet those conditions, establish what trade-offs those responsible would accept. Reuse the already useful carbon approximation within its boundary, but compare whole feasible policies for their effects on both carbon and food supply. If no supported yield account is available, return that missing contribution instead of relabeling the old front as food-safe. This differs materially from the finite processing example: the reference model, spatial aggregation, extrapolation and unavailable field consequences determine what can be claimed. Return to §4.8 to choose a model for the revised use.
 
 #### C.40:5.10 - A cyclic forecast chooses a trial, then an observation changes the result
 
@@ -422,7 +422,7 @@ Changing only the checker admits neither heavy proposal. To preserve the recorde
 
 Allow joining. The generator can now propose two one-metre panels, but the checker still rejects them. Change only the checker and no such proposal arrives. With both changes, put a qualifying assembly and one that failed the test through the revised check. It must admit only the first. If the order calls for a continuous sheet, even a successful load test cannot justify that substitution.
 
-Ask a successor to reconsider the design for another load before suggesting a test. A drawing may tell them how to repeat the construction. Which earlier test limits would they need to know to decide whether the result carries over? Could they redesign and test the joint if it does not? Return to §4.2.10 to compare what the explanation and the means to act each made possible.
+Ask a successor to reconsider the design for another load before suggesting a test. A drawing may tell them how to repeat the construction. After their attempt, compare the new loading direction, magnitude and duration with the range the earlier test warrants. If the earlier grounds fall short, can the successor justify the design another way, or change the joint and test it? Check their ability to do the work, access to the design, material and equipment, and authority to redesign and run trials. Keep any test required even inside the range. Return to §4.2.10 to compare what the explanation and the means to act each made possible.
 
 #### C.40:5.23 - An order of arrival hides a fault
 
@@ -512,7 +512,7 @@ Return to §4.8.2 with the missing result and the time by which the chooser coul
 
 By §4.8.3, trace which parent will still be available at the first choice that changes.
 
-A search develops a method of testing a program with an integer input. The requirements table says to accept an input exactly when it reaches or exceeds an integer limit. The limit and its two neighbors are valid test inputs. At each round only the winner can be modified. Times in minutes on two workloads are known for each pair of methods offered.
+A search develops a method of testing a program with an integer input. The table used to judge the program says to accept an input exactly when it reaches or exceeds an integer limit. The limit and its two neighbors are valid test inputs. At each round only the winner can be modified. Times in minutes on two workloads are known for each pair of methods offered.
 
 * First choose T, which builds tests from a table, or R, which plays a fixed list and ends development. T takes `(1, 4)` and R takes `(2, 2)`. T wins ties. Continuing with T requires `1 + 3p ≤ 2`, or `p ≤ 1/3`.
 * From T the generator offers A, which fixes the test inputs, and B, which keeps an adjustable boundary. A takes `(2, 2)` and B takes `(4, 1)`. B wins ties. Continuing with B requires `4 − 3p ≤ 2`, or `p ≥ 2/3`. The only further edit uses B to construct tests at a newly supplied limit and one unit to either side. The search then ends.
@@ -539,7 +539,7 @@ Now suppose the designer reads only the highlighted entry. With A highlighted fi
 
 By §4.11.1, to reuse B’s file at a new limit with A’s report, change the supply first, then writer and runner together. A mixed pair omits or doubles the addition. These are the only restrictions. Three parts change, at most two together, or one incompatible draft off line. From B just change report format. If each format also requires its own reader, either start needs a pair. Whether a running service can switch uninterrupted is a further question.
 
-**What would the tests alone tell us?** Now withhold the rules. All restrictions are still pairwise, but others could be hidden. Allow either report. Suppose three refused mixtures reveal that writer and runner need each other and B’s runner needs B’s supply. Together they passed with A’s report. Could the supply require the runner in turn? Change only the supply in A. A pass permits the two stages. On refusal it must need writer or runner since A’s report worked. Then from A all three must change together, or we need two consecutive incompatible drafts. So the same final method might have to be built differently. Who can still obtain the requirement after handover? Taking the program’s answers as the standard hides errors (§4.2.1).
+**What would the tests alone tell us?** Now withhold the rules. All restrictions are still pairwise, but others could be hidden. Allow either report. Suppose three refused mixtures reveal that writer and runner need each other and B’s runner needs B’s supply. Together they passed with A’s report. Could the supply require the runner in turn? Change only the supply in A. A pass permits the two stages. On refusal it must need writer or runner since A’s report worked. Then from A all three must change together, or we need two consecutive incompatible drafts. So the same final method might have to be built differently. After handover, who can still recover the acceptance rule and the current limit from a source independent of the program under test? Taking the program’s answers as the standard hides errors (§4.2.1).
 
 **What if a restriction is lifted?** Back at the checker, try three changes with just the chain `1 → 2 → 3`. A direct requirement `1 → 3` would make no difference to any verdict. The checker could always blame a broken link in the chain. Now withdraw `2 → 3`. With or without the direct requirement we can take 2 alone. Can we take 1 and 2 without 3? Submit both. A pass rules out the direct requirement. A refusal now establishes it if those were the only possible restrictions. On a pass, try generating just 1 and 2. A generator that still insists on 3 excludes a choice the checker now permits (§4.11.1).
 

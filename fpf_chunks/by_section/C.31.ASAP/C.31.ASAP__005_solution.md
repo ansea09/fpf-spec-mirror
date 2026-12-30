@@ -6,12 +6,12 @@ section_id: "C.31.ASAP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31.ASAP/C.31.ASAP__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.31.ASAP — Which Architecture Is Preferable Under Scale? (Scale Amenability)"
   - "C.31.ASAP:4 — Solution"
-line_start: 86842
-line_end: 87018
+line_start: 87034
+line_end: 87210
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -51,7 +51,7 @@ keywords:
 
 ### C.31.ASAP:4 - Solution
 
-Identify the architecture alternatives, scale variable and range, then determine how the comparison changes over that range. Leave the preference open where the grounds do not settle it.
+Compare the same intended service under the proposed arrangements. To find a scale variable, vary a demand the design must accommodate. Try an extra delivery, another kind of interface or a wider choice of settings. Trace what repeats, what can be shared and what has to change. Describe the variation in terms you can compare (§4.4). Count units when their number matters. An extra user at a site and a first user at a new site can call for different work. Use the intended rollout and the limits of the evidence to distinguish the range you need from the range you can support. Determine how the comparison changes across it. Leave the preference open where the grounds do not settle it.
 
 #### C.31.ASAP:4.1 - Applicability fields
 
@@ -93,7 +93,7 @@ ScaleClaimTriage:
   stopCondition:
 ```
 
-A supported preference can finish a comparison. If the evidence still permits different rankings, identify the condition that changes the ordering. An inquiry to resolve it can itself be the deliverable when that inquiry was commissioned.
+A supported preference can finish a comparison. If the evidence still permits different rankings, vary the assumptions the evidence leaves open. For instance, keep the plan fixed and vary what the customer might order or what the supplier might charge, then vary the plan if that is still open. Find two possible cases with different rankings, including a possible tie. Trace what makes the difference, allowing for several changes together. An inquiry into what distinguishes the cases can itself be the deliverable when that inquiry was commissioned.
 
 Include `nonAdmissibleUse?` only for an independently grounded alternative that is plausible here and whose rejection changes understanding or action; `groundedScaleShortcut?` is an alias for that optional value.
 
@@ -105,11 +105,11 @@ Retaining or publishing the bounded answer preserves its limits. A stronger comp
 
 #### C.31.ASAP:4.3 - Architecture scale-preference rule
 
-When the commission values stable reusable structure, compare how well the alternatives preserve it over the declared scale window, subject to safety, law-domain and assurance requirements. If the question concerns another characteristic, carry the alternatives through the permitted operating conditions and compare them on that characteristic. Select the functional, flow, control, interface, work-template or evidence structure and any learning-transfer characteristic relevant to that comparison.
+When reuse matters, identify what the team wants to use again, for which deliveries and with what changes allowed (C.31.RSA §4.0). At each scale in question check what each alternative would let them use again and what they would have to redo. Apply the safety, law-domain and assurance requirements throughout. If the question concerns another characteristic, carry the alternatives through the permitted operating conditions and compare them on that characteristic. Select the functional, flow, control, interface, work-template or evidence structure and any learning-transfer characteristic relevant to that comparison.
 
 Define the advantage that would change the recommendation and for whom. A supplier’s engineering effort, the purchaser’s price and the installer’s work can change independently. For a combined cost, include the work the arrangement transfers to others within the stated scope and count shared work once. Compare both alternatives for the same deliveries under the conditions that affect that advantage. Separate a one-time investment from work repeated at each installation or each new interface type. When deciding whether to commission a shared design, count the preparation it requires. When deciding whether to keep using one already built, compare future costs and commitments that the choice can still change. The original expense remains part of the investment history. More deployments at an established site may require none of the qualification work that a first deployment in a new jurisdiction requires. Check where the two alternatives tie or change order. When different admissible mixes of sites give different recommendations, state which mix supports each and what is known about the proposed rollout.
 
-Observations can support a comparison for the conditions examined. A binding rate, an engineering bound or a supported construction can also establish an answer for the entire stated range under its assumptions. Record the observations or the applicable derivation and its assumptions. A quotation or bound that orders the alternatives throughout a window can be cited in `comparisonBasisRef` even when neither slope is known. An advantage in price throughout a window establishes which quote is cheaper. To claim its price grows more slowly, compare the changes in price. When an untested premise could reverse the preference, state what depends on it. A reason for skipping a probe supplies no evidence about its outcome. An applicable derivation can already settle the question. Conflicting characteristics need the preference or decision rule for the work in question.
+Observations can support a comparison for the conditions examined. A binding rate, an engineering bound or a supported construction can also establish an answer for the entire stated range under its assumptions. Record the observations or the applicable derivation and its assumptions. A quotation or bound that orders the alternatives throughout a window can be cited in `comparisonBasisRef` even when neither slope is known. An advantage in price throughout a window establishes which quote is cheaper. To claim its price grows more slowly, compare the changes in price. Compare average increments over the same expansion. For a claim about every increment, establish the ordering at each step or bound the increments throughout (§5.1). When an untested premise could reverse the preference, state what depends on it. A reason for skipping a probe supplies no evidence about its outcome. An applicable derivation can already settle the question. Conflicting characteristics need the preference or decision rule for the work in question.
 
 C.31.ASAP defines the scale-preference claim and its boundary. Use `G.9` for a parity claim and `A.21` for a gate claim; the candidate, comparison, set-declaration, and choice uses are distinguished below.
 
@@ -147,7 +147,7 @@ Typical architecture scale variables include:
 | `N_regulatoryInstances` | approval, safety, or certification repeats |
 | `freedomOfAction` | allowed design, search, or control variation |
 
-Name the scale variable, its window and the characteristic whose behavior matters to the comparison. Add a source-return condition when a missing distinction could change the comparison, its grounds or the action. Increasing the number of sites changes a quantity in the model. Abstracting the model can leave the jurisdiction of a site open. The same disciplinary model can compare five and forty sites. Use B.5.MR:4.2 when asking which conclusions still follow after leaving a distinction open.
+Name the scale variable, its window and the characteristic whose behavior matters to the comparison. Add a source-return condition when a missing distinction could change the comparison, its grounds or the action. Changing a quantity within a model can preserve both the whole under study and the distinctions the model makes. To move from a part to its whole, recover the interactions, shared contributions and work borne only by the whole. To compare models of the same subject, check which differences each leaves open (§5.1). Use B.5.MR:4.2 when asking which conclusions still follow after leaving a distinction open.
 
 #### C.31.ASAP:4.5 - Scale audit outputs
 
@@ -182,7 +182,7 @@ An audit local to one project names both the composite `U.Work` in `projectWorkO
 
 | Output | Meaning |
 | --- | --- |
-| `ArchitectureSlopeVector` | Slopes for the selected characteristics, such as reusable structure, interface variation, flow or control stability, work repeatability, residue, exception growth or learning transfer. Keep missing estimates, uncertainty and incomparable dimensions visible. |
+| `ArchitectureSlopeVector` | Slopes for the selected characteristics, such as reusable structure, interface variation, flow or control stability, work repeatability, residue, exception growth or learning transfer. For an average rate, divide the change in the characteristic by the corresponding nonzero increase in the scale variable when both differences and the ratio have meaning. State the range and units. Keep missing estimates, uncertainty and incomparable dimensions visible. |
 | `IsoScaleParityNote` | Comparison under equalized scale budgets where possible; if parity is not possible, the loss is named. |
 | `ASAPWaiverReason` | Grounds for departing from a preference that still applies. |
 | `ArchitectureHeuristicDebt` | Report-only note for knowingly accepting a locally hand-engineered solution with less scale-amenable slope profile under the declared scale window. Exclude justified bounded exceptions. |
@@ -224,5 +224,5 @@ Name at least one possible repair or stop before using the scale preference to g
 
 A scale preference may use an RG, coarse-graining, epiplexity, graph, multilevel-learning or frustration model. Establish the assumptions and correspondence needed by that inference; an adequate domain treatment can suffice. Use `C.29` when choosing or transferring the representation, or relying on its result, leaves an unresolved question. Keep the architecture scale-preference claim in C.31.ASAP and use C.18.1 for a scale-law claim.
 
-The account retains its scale variable, window and the basis for the comparison, including any variation in exceptions that can change the answer. State where to recover an omitted fact when the answer depends on it. When a C.29 account is needed, it can use `MLU.Description@RGArchitecture`, `MLU.Description@MultilevelLearningFrustration` or another local account to explain the representation, correspondence, preserved and lost distinctions, payoff and limits. A separately named output is needed only when the receiving use requires it.
+The account retains its scale variable, window and the basis for the comparison, including any variation in exceptions that can change the answer. State where to recover an omitted fact when the answer depends on it. When a C.29 account is needed, it can use `MLU.Description@RGArchitecture`, `MLU.Description@MultilevelLearningFrustration` or another local account to explain what represents each alternative and which comparisons a reader can make or still has to resolve. Vary what the representation leaves open. Hold the aggregate fixed and vary the composition it admits (§5.1). If the answer or its grounds change, recover the missing distinction or limit the claim. State the gain and limits. A separately named output is needed only when the receiving use requires it.
 

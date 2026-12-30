@@ -6,12 +6,12 @@ section_id: "E.10:11"
 section_title: "E.10 conformance prompts (normative, concept-only questions)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10/E.10__013_e-10-conformance-prompts-normative-concept-only-questions.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
   - "E.10:11 — E.10 conformance prompts (normative, concept-only questions)"
-line_start: 124383
-line_end: 124405
+line_start: 124810
+line_end: 124832
 dependencies:
   - "A.10"
   - "A.15"
@@ -66,10 +66,10 @@ keywords:
 2. **EntityOfConcern and Description-episteme boundary and specification-use prompt.** Does each sentence use the correct boundary (the EntityOfConcern named directly; Description-episteme use for descriptions; specification use only where a direct gate pattern grants it; run: actuals)?
 3. **Token prompt.** For new or renamed tokens, is **`LEX.TokenClass`** declared and consistent with where the token appears?
 4. **Head-kind prompt.** Does the head noun name what the phrase is about—for example, a Method, Work, Characteristic, Capability, constraint claim, commitment, publication form, service-access relation, service-offer record, interpretation, local kind, `U.Transformation`, `TransformationFlowStructure`, authority use, source or practice boundary, or another exact object? If bare *role* is claim-bearing, use `E.10.ROLE`; a concrete `...SystemRole` compound is admissible only for an exact local system-role kind. A narrowing qualifier alone does not answer this question.
-5. **Qualifier-claim prompt.** If an adjective, participle, genitive, or comparative modifier carries a claim being made, comparison criterion, relation, or admissible-use boundary, has that use been restored explicitly rather than left inside the modifier alone?
-6. **Relation and representation prompt.** Does the sentence state its ordinary relation and participants? If the distinction among an obtaining fact, reusable declaration, claim or report, and representation remains unresolved, use `E.10.ARCH`; if it is already clear, use the exact subject pattern without inventorying the other branches.
+5. **Qualifier-claim prompt.** If an adjective, participle, genitive, or comparative modifier carries a claim being made, comparison criterion, relation, or admissible-use boundary, where does the passage state the claim and its grounds? Try omitting the modifier. If that would change the work, restore what distinguishes the cases. Where the text already omits it, try the expansive and the convenient readings in §7.4 (MG-DA‑T2).
+6. **Relation and representation prompt.** Does the sentence state its ordinary relation and participants? When readers must apply a model to their work, can they find the participants there and establish the relation the inference needs (§0.2c.9)? If the distinction among an obtaining fact, reusable declaration, claim or report, and representation remains unresolved, use `E.10.ARCH`; if it is already clear, use the exact subject pattern without inventorying the other branches.
 7. **Support interpretation prompt.** Write the concrete relation first. Keep ordinary or quoted `support`; otherwise use the direct subject pattern, `A.6.P` only for an unclear predicate or participant, `A.6.RCD` only after both are clear but no current pattern supplies the rule, and `A.6.6` for basedness. Section `E.10:0.2c.18` carries the examples; do not recreate its alternatives in the repaired sentence.
-8. **Comparison-basis prompt.** Does the basis satisfy the comparison or condition rule used? Preserve the distinct relations or values when that rule combines them; require homogeneity where the rule needs it, after restoring the heads and qualifier claims.
+8. **Comparison-basis prompt.** Identify what the rule compares or tests. Establish which observations or values the rule needs and whether the ones you have qualify. Keep the distinct relations or values it combines. Once you know what the terms and their qualifiers describe, check for homogeneity only where the rule calls for it.
 9. **Morphology prompt.** Do suffix, compound, prefix, and casing pass **LEX.Morph** gates (for example, concrete `…SystemRole` kind designations, `MethodDescription`, and `Work`), with no default bare-`Role` Tech reading?
 10. **Promise, ability, access, and performance split.** Are service promise or acceptance content, service-access relation, **Capability** (ability), and **Work** (performance) distinct and defined by their patterns?
 11. **Plan and execution split.** Are planning cues and `U.WorkPlan` kept separate from performed `U.Work`? For each actual performer, does A.13 supply the local kind and criterion, classification, same obtaining assignment, any scope, working situation and window required by the use, and adequate core evidence, with a profile only when conditionally consumed? Does A.15.1 then independently admit the Work from its performance history, Method, time, and containing System? When precise assignment-bound attribution is claimed, does F.6 separately relate that already admitted Work through the same assignment? Do affected-referent, binding, resource-use, assertion, and description claims remain separate?

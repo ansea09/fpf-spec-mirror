@@ -6,12 +6,12 @@ section_id: "B.5.QD:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.QD/B.5.QD__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.QD — Develop a Question from a Result or Construction"
   - "B.5.QD:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 56067
-line_end: 56077
+line_start: 56155
+line_end: 56165
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"
@@ -27,7 +27,7 @@ keywords:
 
 | Failure | Repair |
 |---|---|
-| Appending exceptions until a refuted claim survives, while losing the original use. | Follow the counterexample's failed relation; formulate the condition or obstruction that helps answer the question. |
+| Appending exceptions until a refuted claim survives, while losing the original use. | Locate the step the counterexample defeats. Try the original use on a case the extra premise would exclude. If the case still matters, find another argument or state what prevents the result there. |
 | Treating a failed lemma as a refutation of the main conjecture. | Recover which argument used the lemma and what remains undecided; investigate an alternative step where useful. |
 | Generating many syntactic variants and counting them as progress. | Work a variation that changes an available construction, an answer or a useful distinction. |
 | Asking for a unique prediction from information shared by physically different continuations. | Exhibit the differing cases; obtain sufficient state information or return a useful bound. |

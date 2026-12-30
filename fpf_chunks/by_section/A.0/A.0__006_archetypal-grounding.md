@@ -6,12 +6,12 @@ section_id: "A.0:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.0/A.0__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.0 — Generative Search Onboarding Glossary (NQD & E/E‑LOG)"
   - "A.0:5 — Archetypal Grounding"
-line_start: 2884
-line_end: 2902
+line_start: 2978
+line_end: 2996
 dependencies:
   - "A.19"
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW"
@@ -65,7 +65,7 @@ keywords:
 
 **Show‑B - Policy search with QD archive (MAP‑Elites‑class).**
 *Frame.* A robotics team uses its gait archive to distinguish the range of movements already represented from the performance of any one gait. It explores gaits that trade stability against energy use.
-*Glossary in action.* `CharacteristicSpace = {step‑frequency, lateral‑stability}`, `ArchiveConfig = CVT grid`, `N` from descriptor distance, `U` = reward for meeting the gait task in these conditions, `Diversity_P` = coverage of the retained gait set under the declared grid policy; **PortfolioMode=Archive** retains exploration evidence. Families include **MAP‑Elites (2015)**, **CMA‑ME/MAE (2020–)**, **Differentiable QD/MEGA (2022–)**, **QDax (2024)**; publish editions and policy‑ids; treat illumination as **report‑only telemetry**.
+*Glossary in action.* `CharacteristicSpace = {step‑frequency, lateral‑stability}`, `ArchiveConfig = CVT grid`, `N` from descriptor distance, `U` = reward for meeting the gait task in these conditions, `Diversity_P` = coverage of the retained gait set under the declared grid policy. To interpret an occupied cell, recover how measured steps and stability were assigned to it. Two gaits in that cell may use different amounts of energy. To compare energy use for the same journey, check how much energy each used over that distance under comparable loads and conditions. If you measured power, add the energy used over successive intervals, multiplying the average power in each by its duration. **PortfolioMode=Archive** retains exploration evidence. Families include **MAP‑Elites (2015)**, **CMA‑ME/MAE (2020–)**, **Differentiable QD/MEGA (2022–)**, **QDax (2024)**; publish editions and policy‑ids; treat illumination as **report‑only telemetry**.
 
 *(Optional)* **Show‑C - OEE parity (POET/Enhanced‑POET).**
 A team is choosing controller–terrain pairs to seed its next search. A controller that fails on a new terrain can still provide the starting point for a successful adaptation there. Return the retained pairs with the transfer rule used. For archive coverage count the terrain cells represented by retained pairs. For exploration coverage include terrain cells tested even if no pair was retained. To compare transfer performance, use the same target terrains, adaptation budget and success condition.

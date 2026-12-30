@@ -6,12 +6,12 @@ section_id: "C.40.OD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OD/C.40.OD__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.40.OD — Construct and Continue Open-Ended Development"
   - "C.40.OD:4 — Solution"
-line_start: 107270
-line_end: 107447
+line_start: 107630
+line_end: 107807
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.CD"
@@ -36,7 +36,7 @@ Work back from the next independent choice as far as the purpose requires. Then 
 
 Begin with the present work, the purposes it serves and the commitments it must still meet. Who has reason to want a change? What can that person already do, explain or obtain, under what conditions and at what cost? Use C.40.OI and C.40.OC to resolve uncertainties that affect the direction.
 
-Compare three claims. **The outcome improved.** Would the difference survive a return to the earlier mix of tasks and support? **The method or understanding grew.** Which operation can now be reproduced, which conclusion now follows, or which previous dependency can now be removed? **The growth opens a further problem.** Take a question previously set aside. What prevented a serious attempt? Follow the new result through that obstruction. Can someone now begin, judge the outcome and choose what to try next? If each attempt was already possible, could the participant [choose between them as late as they can now](https://fpf.tools/C.40.NP:4.2)?
+Compare three claims. **The outcome improved.** Would the difference survive a return to the earlier mix of tasks and support? **The method or understanding grew.** Which operation can now be reproduced, which conclusion can the recipient now establish or which previous dependency can now be removed? For an inference, what premise or argument became available? **The growth opens a further problem.** Take a question previously set aside. What prevented a serious attempt? Follow the new result through that obstruction. Can someone now begin, judge the outcome and choose what to try next? If each attempt was already possible, could the participant [choose between them as late as they can now](https://fpf.tools/C.40.NP:4.2)?
 
 An unexpected success, a workaround or a newly costly dependence can expose the question for the first time. Try withdrawing what changed. Where does the new inquiry lose its grounds or its means? Keep the supported claim even if a stronger one fails. Protect time for rest, consolidation and continuing work where they sustain the next attempt.
 
@@ -67,7 +67,7 @@ A direction is specific enough to develop once its receiving conditions distingu
 
 Try starting with what each participant can notice and is free to disclose. Suppose an introduction requires evidence of a shared need. If each participant’s evidence still fits a case where nobody else has that need, none can establish the match alone. Could they [invite a comparison](https://fpf.tools/CB.2:4.2) before knowing the answer? Could an intermediary [bring just the necessary observations together](https://fpf.tools/C.32.LCA:4.4) in time? Which parts of the requests would the intermediary need in order to compare them ([§5.2](https://fpf.tools/C.40.OD:5.2))? If all the evidence they may use in time still fits a case with no match, forwarding it alone cannot establish one. What else could they ask?
 
-Follow the reply back. What can the participants now propose, revise or decline? What [mandate](https://fpf.tools/CB.16:4.4) could they give a representative, change or withdraw? Who can secure a hearing, who can arrange the trial and who can [change the decision](https://fpf.tools/C.32.MWA.PP:4.5.1)? Allow for a refusal wherever participation is voluntary. What could the others still secure?
+Trace the reply to the participants it reaches. Compare what each could disclose, propose, revise or decline before receiving it and afterwards. Try negotiating from the proposals now open. Check each against the commitments and powers of all the people who would have to agree. If someone would speak for others, check what [mandate](https://fpf.tools/CB.16:4.4) those represented can give, change or withdraw. Find out who can secure a hearing, arrange the trial or [change the decision](https://fpf.tools/C.32.MWA.PP:4.5.1). Allow for a refusal wherever participation is voluntary. What could the others still secure?
 
 **Could someone join before there is a project?** If introductions require a current assignment, someone seeking a first assignment cannot start that way. Who could invite a question, and who could respond? The opportunity to [speak and be heard](https://fpf.tools/CB.2:4.1) may itself be what the person wants. For people already working together, what would let them [reach one another again](https://fpf.tools/CB.2:4.6) after their assignment ends, even if the decision can no longer be changed? Who could still decline?
 
@@ -91,7 +91,7 @@ Count each contributor's time once across current service, research, development
 
 #### C.40.OD:4.5 - Use and vary the connected description
 
-Read each arrow as a proposed use. At its head ask what the recipient can now do. Follow it back to what must be supplied. One box can involve several flows and one flow can serve several purposes.
+Read each arrow as a proposed use. Pick the operation the recipient would perform. Trace the input it needs back to the work that would produce it. To check an actual connection, follow one result through delivery to the recipient’s work. Check what they had in time and what they used. A label on an arrow can stand for a finding, a means of acting or permission to act. One box can involve several flows and one flow can serve several purposes.
 
 ```mermaid
 flowchart LR
@@ -186,7 +186,7 @@ A design can make reconstruction possible. To establish uptake, follow actual wo
 
 A better explanation, a new method and access to a service open different possibilities. Who could now begin which worthwhile inquiry? Identify an attainable first attempt, what its outcomes would change and what would settle the question. To establish [who took the initiative](https://fpf.tools/C.40.NP:4.3), recover who noticed the occasion, chose the problem and began the work. What help was available? If someone invited them, which choices did the invitation itself supply? For joint authorship, recover what each contributed to the question. Did a reply make the first contributor reconsider what to try? A signature alone can leave the origin of the question open. To credit [the organisation itself](https://fpf.tools/A.13:4.1), establish which alternatives it had, how it chose under its own rules and what it began.
 
-**Which choice did the previous solution settle for us?** Take an instruction that fixes the order or starting point. Recover the relation it preserves. Hold that relation fixed and vary what is given, who can obtain it and when. Can the recipient reconstruct the rest in a different order? Work out what really is fixed before dropping the instruction.
+**Which choice did the previous solution settle for us?** Take an instruction that fixes the order or starting point. Look for what the earlier step supplies or protects. Trace any output to its first use. Try reversing the steps in the proposed plan. Could doing the later work first give away an answer, use up a resource or break a rule? Identify what would then arrive too late, change before it was read or lose its grounds. This gives a candidate reason for the order. Check it against the work itself. Hold that relation fixed and vary what is given, who can obtain it and when. Can the recipient reconstruct the rest in a different order? Work out what really is fixed before dropping the instruction.
 
 Which inputs could replace one we assumed had to come first? Work back from its first use. Keep only ways to recover its effect before that use. For quantities linked by exact differences, [C.37.MM §4.4](https://fpf.tools/C.37.MM:4.4) derives which values or differences can be recovered and which can vary together. A value recoverable after the event can still be unavailable when someone must act.
 
@@ -196,7 +196,7 @@ Which inputs could replace one we assumed had to come first? Work back from its 
 
 An alternative discarded for failing the old criterion can supply the missing variation. Recover [what earlier selection excluded](https://fpf.tools/C.40:4.2.10). Which rival predictions must [survive selection](https://fpf.tools/B.5.2.1:4) for the proposed trial? Could the successor obtain them again? Work back from the comparison to the material, operations and observations the successor needs together. To recover a discarded means of producing a variation, try [other starting points](https://fpf.tools/C.40:4.12.1) and check the resulting work. Reconsider what to keep, what to try and what to teach (C.40 §§4.2, 4.7, 4.11, [B.5.2.1 §10.1](https://fpf.tools/B.5.2.1:10.1)).
 
-**Who gained the ability to improve?** Which judgements did a supplied representation make for the reader? Which could they recover from what remains available (C.2.8 §§4.3–4.5)? If they can inspect only certain fields together, check which answers these determine (C.2.8 §4.6). Compare on shared questions, then on a changed task from an unfamiliar source. Which new question can the successor [devise and try](https://fpf.tools/Library.Reference:9.1.1.1)? A change of task mix can favour old skills. Compare what arrives next, the help available, the means to vary what was retained and the cost of learning, recognising the occasion and acting (E.23.CDI §4.2.2, E.10.INT §5.2). Measure shortening separately.
+**Who gained the ability to improve?** Compare the flag, grouping or omission with what can be established from the underlying work. What choice has the display already made for the reader? Where a judgement is claimed, trace who made it and check its grounds. To test whether the reader could make it, start with the sources they could still consult, before supplying the prepared view or naming the distinction (C.2.8 §§4.3–4.5). If they can inspect only certain fields together, check which answers these determine (C.2.8 §4.6). Compare on shared questions, then on a changed task from an unfamiliar source. Which new question can the successor [devise and try](https://fpf.tools/Library.Reference:9.1.1.1)? A change of task mix can favour old skills. Compare what arrives next, the help available, the means to vary what was retained and the cost of learning, recognising the occasion and acting (E.23.CDI §4.2.2, E.10.INT §5.2). Measure shortening separately.
 
 Trace [who contributed what to the next generation](https://fpf.tools/C.40.EV:4.3). Improvement becomes recursive when an improved way of improving contributes to a later improvement (C.40.NP §4.4). Compare attainable changes with comparable means including evaluation. Look for a new class of problems or a change in how improvements arise. One continuation establishes no indefinite trend. A recipient can continue after a provider leaves. Stop an exhausted or harmful branch and preserve useful knowledge.
 

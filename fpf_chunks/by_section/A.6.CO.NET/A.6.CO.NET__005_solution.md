@@ -6,12 +6,12 @@ section_id: "A.6.CO.NET:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO.NET/A.6.CO.NET__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.CO.NET — Design an Offer Through a Group or Intermediary"
   - "A.6.CO.NET:4 — Solution"
-line_start: 18379
-line_end: 18430
+line_start: 18501
+line_end: 18552
 dependencies:
   - "A.6.C"
   - "A.6.CO"
@@ -34,7 +34,7 @@ keywords:
 
 Start outside. What does the recipient need to be able to request, choose, check, refuse, change or cancel? Would it suffice that somebody deliver, or does the identity of the provider matter? Who stands behind the result if the performer changes? Distinguish the party that can [undertake something for the group](https://fpf.tools/A.2.8.RT:4.2) from the party able to assign the work.
 
-Start inside as well. For each contribution, who offers it directly to outsiders? Who supplies it only to another member? Try replacing the group by a directory of all the offers already made to this recipient. What could the recipient obtain directly from them? What would the group still have to do to select, combine or stand behind the contributions? Which result depends on that joint work? Which internal commitments, limits on sharing or incompatible uses prevent a service from being offered outside? To discover a new offer, follow a member's output to someone who can turn it into a result an outsider could use. Check what each would have to [offer and accept](https://fpf.tools/A.6.CO:4.2).
+Start inside as well. For each contribution, who offers it directly to outsiders? Who supplies it only to another member? Try replacing the group by a directory of all the offers already made to this recipient. What could the recipient obtain directly from them? What would the group still have to do to select, combine or stand behind the contributions? Which result depends on that joint work? Which internal commitments, limits on sharing or incompatible uses prevent a service from being offered outside? To discover a new offer, [look for a use of a member’s output](https://fpf.tools/A.6.CO:4.1). Try the output directly and look for a step another member could add to make it useful outside. Check what each would have to [offer and accept](https://fpf.tools/A.6.CO:4.2).
 
 **Where is the choice lost?** Compare what the recipient could select by approaching particular members with what it can select through the group. Can it reach the member, obtain an undertaking and recognise the reply? Conversely, what can the group guarantee by choosing a member after learning something the recipient cannot know in advance?
 
@@ -52,7 +52,7 @@ Combine these arrangements if needed. At each transfer establish who can start [
 
 What could happen on one request, allowing for refusals, delays and old copies? Start with the cases the sender cannot distinguish before sending. For each case find all the members who would receive and act on an invitation in time. Separately include those who might still act too late. Check repeated invitations and people reached along two routes.
 
-**Can the sender invite a fixed set?** Suppose each invitation arrives in time. In each case identify the members who would act once if invited. Nobody else acts and the list of invitees does not change these responses. Include the possibility of no willing member if that is allowed. To secure at least one action, choose a permitted list meeting every possible set of willing members. To secure exactly one, each intersection must contain exactly one member. This works because the intersection is exactly who will act.
+**Can the sender invite a fixed set?** Suppose each invitation arrives in time. In each case identify the members who would act once if invited. Nobody else acts and the list of invitees does not change these responses. Include the possibility of no willing member if that is allowed. To secure at least one action, choose a permitted list meeting every possible set of willing members. For a finite group, take an uncovered case, try adding a willing member from it and repeat. If the invitations cannot be completed to a permitted list, go back and try the other choices. When all cases are covered, any permitted completion works. To secure exactly one, each intersection must contain exactly one member. This works because the intersection is exactly who will act.
 
 For exactly one in a finite group, start with the case having the fewest willing members. If none is willing, no list works. Otherwise try inviting one of them. Wherever that fills the only place, exclude the others in that case. Continue with the cases still uncovered, going back on a contradiction. After covering the last case, can we complete the list to a permitted one without adding any action? If not, try the next alternative. This is the [same count as for a correction needed once](https://fpf.tools/C.39:4.3.4.12).
 
@@ -62,7 +62,7 @@ If later responses are possible, a deadline matters or invitations influence one
 
 If exactly two members would act if invited, [design lists that separate pairs](https://fpf.tools/C.39.RO:4.6). Each member has a row, each list a column. Mark members to invite with 1 and the others with 0. The dispatcher must be able to name a column where the two willing members’ rows differ. If several pairs still look alike to the dispatcher, the same column must work for them all.
 
-When the dispatcher knows the pair and every pair among n members is possible, ⌈log₂ n⌉ distinct messages suffice and are necessary with unrestricted lists. With one name allowed per list the minimum is n−1. To let the requester [choose either member by name](https://fpf.tools/C.32.LCA:4.4), identify the pair: n(n−1)/2 different messages. These are numbers of alternatives, not bits per message.
+When the dispatcher knows the pair and every pair among n members is possible, ⌈log₂ n⌉ distinct messages suffice and are necessary with unrestricted lists. Give the members distinct binary rows of that length and use a column on which the known pair differs. With fewer columns two rows would have to coincide ([C.39.RO §4.6](https://fpf.tools/C.39.RO:4.6)). With one name allowed per list the minimum is n−1. Offer the names of all but one member. Every pair includes at least one of them, whereas omitting two would leave their pair without a name. To let the requester [choose either member by name](https://fpf.tools/C.32.LCA:4.4), identify the pair: n(n−1)/2 different messages. These are numbers of alternatives, not bits per message.
 
 #### A.6.CO.NET:4.4 - What can the group promise?
 

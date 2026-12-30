@@ -6,12 +6,12 @@ section_id: "E.10.D2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.D2/E.10.D2__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.10.D2 — EntityOfConcern, Description Episteme, and Specification-Use Discipline"
   - "E.10.D2:4 — Solution"
-line_start: 126507
-line_end: 126553
+line_start: 126928
+line_end: 126974
 dependencies:
   - "A.7"
   - "C.2.1"
@@ -42,7 +42,7 @@ For the current passage or artifact:
 2. **Recover the episteme constitution.** Identify the exact claim content G, exact EntityOfConcern, and effective `ReferenceScheme`; test whether `EpistemeConstitutionRelation` obtains under C.2.1.
 3. **Classify the expression or use.** Decide whether the current object is the claim-bearing description episteme, a specification use of it, an assertion about another object, a publication form, a carrier, or a representation. Do not infer the answer from a suffix or medium.
 4. **Open only a needed neighbor.** Add empirical grounding, viewpoint, view, claim scope, model-use structure, evidence, edition, specification evaluation, publication, form, carrier, currentness, or representation only when the named receiving use depends on its direct relation.
-5. **Stop at the smallest sufficient result.** Name the receiving use, the recovered episteme and its EntityOfConcern. Add the relations on which the answer depends. For example, deciding from an approval and a use record whether an operator used the approved instructions requires both to identify the same edition.
+5. **Stop at the smallest sufficient result.** Name the receiving use, the recovered episteme and its EntityOfConcern. Add the relations on which the answer depends. Where several grounds are needed, identify what each establishes and compare the subjects, editions and occasions they cover. A mismatch can settle a negative answer. If the scope of a rule is in question, establish what it covers before requiring identity.
 
 A short statement usually suffices.
 
@@ -68,7 +68,7 @@ For one named describing use, state the exact viewpoint P it selects when that s
 
 ##### E.10.D2:4.1.3 - Specification-use admission
 
-Use a `...Spec` name for a use that meets the conditions in C.2.1:6. Identify the episteme, the checkable claims, the means of checking them and any viewpoint on which reliance depends. A proposed specification can guide a trial. To rely on it as binding for a party, identify the agreement, rule or authorized act that makes those criteria apply to that party and use. If the checking conditions are absent, use description for the account and present proposed criteria as proposals.
+Use a `...Spec` name for a use that meets the conditions in C.2.1:6. Identify the episteme, the checkable claims, the means of checking them and any viewpoint on which reliance depends. For each criterion in use, trace the distinction it makes to what the proposed check can establish. Which observations or deductions would warrant each finding? Where the check leaves that distinction open, limit the use or obtain another check. A proposed specification can guide a trial. To rely on it as binding for a party, identify the agreement, rule or authorized act that makes those criteria apply to that party and use. If the checking conditions are absent, use description for the account and present proposed criteria as proposals.
 
 
 ##### E.10.D2:4.1.4 - Model-use structure

@@ -6,12 +6,12 @@ section_id: "A.11.OP:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.11.OP/A.11.OP__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.11.OP — Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory"
   - "A.11.OP:1 — Problem frame"
-line_start: 32291
-line_end: 32328
+line_start: 32426
+line_end: 32457
 dependencies:
   - "A.10"
   - "A.11"
@@ -51,13 +51,7 @@ For a proposed inquiry whose worth is still open, use `C.11.DUA` to compare what
 
 For ordinary use, a short explanation of the decision and what depends on it suffices. Keep a record when another participant needs one.
 
-**Examples of contributions to check before adopting a rule.**
-
-- A team has added a second status update before a repair decision. Every possible status leaves the same repair action, and no later user relies on the duplicate update.
-- A laboratory considers a bounded probe that leaves today's setup unchanged but can determine which of two methods will be used next week.
-- A release route contains both a deterministic build step that creates the selected publication and an assurance check whose evidence is consumed by the release decision.
-
-For each proposal, identify which work depends on the step and how. That tells you where to look for the consequence of leaving it out, even if today’s decision stays the same.
+Even if the immediate decision stays the same or none is due, could omitting the step cost someone a result, the grounds to rely on it, a means of recovery or a later choice? Trace the contribution to the work that needs it and the last time it can help (§4.1).
 
 **What goes wrong if missed.** Steps accumulate because each sounds prudent. They take time from the work they were meant to support. The opposite error removes exploration, deterministic realization, safety evidence, recovery support or a discriminating cue because the next administrative action stays the same.
 

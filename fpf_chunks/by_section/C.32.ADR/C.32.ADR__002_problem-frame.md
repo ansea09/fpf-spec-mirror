@@ -6,12 +6,12 @@ section_id: "C.32.ADR:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ADR/C.32.ADR__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.ADR — Architecture Decision Record Projection"
   - "C.32.ADR:1 — Problem frame"
-line_start: 92763
-line_end: 92825
+line_start: 92960
+line_end: 93022
 dependencies:
   - "A.10"
   - "A.15"
@@ -58,9 +58,9 @@ Typical entry phrases:
 "A future team must know when this decision is superseded or violated."
 ```
 
-**First use.** A platform architect has a C.32.PAD decision selecting event delivery with an exception for payments. What must developers still check before accepting an order? State in the ADR that payment authorization must be confirmed by then. Show the reason for the exception and where to check its scope after a revision ([C.32.PAD §5](https://fpf.tools/C.32.PAD:5)). Link to the alternatives, consequences, work split, instructions and checks the developers need. Identify the governing decision and any successor.
+**First use.** Take one question the intended reader must settle. Trace the relevant terms and any exceptions to the proposal or effective decision. Show when they apply, why and where to check its scope after a revision (for the seller’s commitment and the developers’ choices, see [C.32.PAD §5](https://fpf.tools/C.32.PAD:5)). Link to the alternatives, consequences, work split, instructions and checks those readers need. For a decision in force, identify the governing act and any successor.
 
-The primary `EntityOfConcern` is `ArchitectureDecisionRecordProjection@Project`: a publication projection of `ArchitectureDecisionDescription@Project` into an ADR-like record or package. Select this pattern only when the work is to publish or package that decision description for a declared reader use; generic ADR advice that cannot be mapped to decision-section functions stays outside C.32.ADR.
+The primary `EntityOfConcern` is `ArchitectureDecisionRecordProjection@Project`: the way you select and present material from `ArchitectureDecisionDescription@Project` in a record or package for particular readers. Here “projection” concerns what they can use from that account. Select this pattern only when the work is to publish or package that decision description for a declared reader use; generic ADR advice that cannot be mapped to decision-section functions stays outside C.32.ADR.
 
 `ArchitectureDecisionRecordProjection@Project` is not a new `U.*` kind and not a new root publication ontology. It publishes a project decision description for the declared reader use. Use `E.24.PUB` for actual publication and `E.17` when a source-backed face and source return are needed; use `C.32.PAD` for the decision relation.
 

@@ -6,12 +6,12 @@ section_id: "D.3:5"
 section_title: "Archetypal Grounding (Worked Slices)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.3/D.3__008_archetypal-grounding-worked-slices.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "D.3 — Describe the Claims and Grounds of an Ethical Conflict"
   - "D.3:5 — Archetypal Grounding (Worked Slices)"
-line_start: 113784
-line_end: 113814
+line_start: 114162
+line_end: 114192
 dependencies:
   - "A.1"
   - "A.10"
@@ -52,8 +52,8 @@ Side A: locating more of those who requested help could enable the client to ser
 Side B: the same capability risks disclosing the whereabouts of people who need protection
         value premise (project ethics edition 2): people at risk have a claim against revealing their location to those who could harm them.
         consequence and horizon: risk to rights and safety over the service life.
-Tension: the capability that helps the client reach more requesters could also reveal protected locations. Who would learn the protected locations? Could the client retain the required coverage without that disclosure?
-Next use: D.4 refusal or conditions; C.28 first if the harm claim needs causal support.
+Tension: the capability that helps the client reach more requesters could also reveal protected locations. Trace who would receive each location or could infer it from the request or records. Try limiting disclosure to the responder on the call. Compare the people still reachable with those the client undertook to reach. Check who could still learn a location. If that disclosure itself poses the risk, could the responder reach the requester another way?
+Use D.4 to compare declining the work with limiting whom the service locates or who learns each location. Use C.28 first if the harm claim needs causal support.
 ```
 
 This description lets the parties begin mediation under D.4. If another reader must cite or revise the note, identify the `EthicalConflictDescription` and the decision it concerns, whether to undertake the proposed work in this setting. Cite the proposal for the terms it supplies. The proposal itself becomes the EntityOfConcern when the question is what work it offers or what its terms would require if accepted. For a claim about an existing obligation, establish which terms took effect.
@@ -68,5 +68,5 @@ If the consulting agreement explicitly excludes deployment decisions, it grants 
 
 
 
-**Episteme record.** A published architecture description normalizes an interface assumption that excludes an alternative implementation. The EntityOfConcern of the D.3 description is the exact supplier-selection situation, not the architecture-description file. Suppose the buyer must conserve a limited integration budget and give qualified suppliers a fair opportunity in this tender. A single interface could save integration work but exclude suppliers whose alternatives meet the stated need. Is the restriction necessary for that saving? Identify any value-frame edition used. Cite the architecture-description episteme and its publication or use only because that use carries the assumption into the decision. Use C.30.AD for description adequacy and E.24.PUB for the publication relation; D.3 records the ethical tension that remains.
+**Episteme record.** A published architecture description normalizes an interface assumption that excludes an alternative implementation. The EntityOfConcern of the D.3 description is the exact supplier-selection situation, not the architecture-description file. Suppose the buyer must conserve a limited integration budget and give qualified suppliers a fair opportunity in this tender. A single interface could save integration work but exclude suppliers whose alternatives meet the stated need. To examine the claimed saving, separate the operations that must work together from the details of the single implementation. Compare integration work with and without the restriction, holding the intended operations and the other tender terms fixed. Include adaptation and tests for the buyer and suppliers. Check which suppliers could qualify and whose costs count against the budget. Check separately whether any feasible alternative would save as much as the restricted design. Even a costlier alternative within budget can refute the need for the restriction to meet the budget. Identify any value-frame edition used. Cite the architecture-description episteme and its publication or use only because that use carries the assumption into the decision. Use C.30.AD for description adequacy and E.24.PUB for the publication relation; D.3 records the ethical tension that remains.
 

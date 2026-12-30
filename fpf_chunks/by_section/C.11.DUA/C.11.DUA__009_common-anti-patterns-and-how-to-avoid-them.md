@@ -6,12 +6,12 @@ section_id: "C.11.DUA:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DUA/C.11.DUA__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.11.DUA — Make Advice and Evidence Demands Worth Their Burden"
   - "C.11.DUA:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 65283
-line_end: 65295
+line_start: 65443
+line_end: 65455
 dependencies:
   - "A.10"
   - "B.5.2"
@@ -38,7 +38,7 @@ keywords:
 | Misuse | Consequence and repair |
 | --- | --- |
 | Advice restates a desired result | A criterion can help judge a proposal. If the recipient needs to devise one, take a property it must have. Which means at hand could supply it? Show how to begin. Identify any remaining gap ([§4.1](https://fpf.tools/C.11.DUA:4.1)). |
-| Limitation becomes a study order | State what is supported and compare attainable continuations. Keep binding requirements (§5.3). |
+| Limitation becomes a study order | State what is supported and compare attainable continuations. Check what the applicable rules or undertakings still oblige the recipient to do or establish (§5.3). |
 | Uncertainty alone justifies investigation | Before committing resources, trace the claim or proposed action back to the condition in doubt. If it varied, what would follow? What could the inquiry reveal in time? When the question itself is still open, examine a source, attempt or proposed use ([§4.2](https://fpf.tools/C.11.DUA:4.2)). |
 | Cheapness substitutes for support | A convenient action is presented as validating its premise. Keep the claim boundary and examine whether a check could change the warranted use. |
 | Optional inquiry returns as a mandatory waiver | The reader finishes the choice and must then account for unused fields. Check whether the record is due (§4.4). Where it is optional, omit unused fields as in T0 (§5.2). |

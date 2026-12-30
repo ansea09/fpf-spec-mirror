@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.RSIG.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.RSIG — Recognition Signatures: Find the Defining Episteme for a Description"
-line_start: 16439
-line_end: 16792
+line_start: 16559
+line_end: 16912
 dependencies:
   - "A.6"
   - "A.6.P"
@@ -28,7 +28,7 @@ keywords:
 ### A.6.RSIG:1 - Problem frame
 
 **Use this when** an encountered description leaves it unclear which defining account to inspect. A boundary clause, method note, interface excerpt or pattern opening can identify a useful next reading if its purpose, applicability and defining source are recoverable.
-**First useful move.** State what the encountered description is for and identify its defining `U.Episteme`, using `definitionEpistemeRef` when a reference is needed. If a fragment could point to several accounts, use §4.2.2 to find what would tell them apart. Include an exclusion or rejected neighboring reading only when it changes recognition or use under §4.1.
+**First useful move.** What would you try to do on the strength of this description? Look in the surrounding material for the operation, its subject and any reference to the account that defines it. Distinguish what the description was meant for from what you hope to do with it. Identify the defining `U.Episteme` where you can, using `definitionEpistemeRef` when a reference is needed. If the reference is missing or disputed, or several accounts fit, use §4.2.2. Include an exclusion or rejected neighboring reading only when it changes recognition or use under §4.1.
 
 This gives the reader a description to inspect before broader comparison or a decision to apply its contents. A summary or excerpt can guide that choice, while its source reference allows the reader to check the defining account.
 
@@ -141,7 +141,7 @@ Try the short cue in the intended setting. Which passage would the reader inspec
 
 ##### A.6.RSIG:4.2.2 - Which account does a fragment point to?
 
-A phrase can fit several descriptions, even in notes you wrote yourself. Ask what you would have to identify first under each reading. What would you do with it, and what could you conclude? Find the first difference that matters to the work. Look for it in the surrounding text, an earlier draft or a record of the use. Include the edition if a change of meaning matters. [What is the comparison meant to settle?](https://fpf.tools/A.6.RSIG:5.3)
+A phrase can fit several descriptions, even in notes you wrote yourself. If you have none in mind, look for what the next sentence uses from the fragment. With an isolated note, start with a term it gives or the operation you cannot yet carry out. Search for that term, action or subject in the available instructions, or ask whoever supplied the note. A match suggests an account to inspect. Ask what you would have to identify first under each reading. What would you do with it, and what could you conclude? Find the first difference that matters to the work. Look for it in the surrounding text, an earlier draft or a record of the use. Include the edition if a change of meaning matters. [What is the comparison meant to settle?](https://fpf.tools/A.6.RSIG:5.3)
 
 **To recover the source**, follow a reference known to have identified the source at the time or an established connection between the fragment and the defining account. Check the passage that supplies the operation and its conditions. For an earlier note, check when the reference entered the text. A later editor may have added it to recommend a method. If the connection is missing or several sources still fit, leave the origin open. A contradiction can disqualify a proposed source even when no alternative has been identified.
 
@@ -254,7 +254,7 @@ Recognition repair:
 
 Suppose an automated deployment tool has to check what counts as acceptance of the request. In one API edition the service issues a job identifier only after accepting the request. In another it issues one on receipt, even for a request it later rejects. Both manuals use the same path. On the manual page the edition selector directs the tool's maintainer to the right clause. A search result quotes just the path and the response. Does the tool still have the edition from the request or the service configuration? If so, look up that edition. Otherwise recover how the service selects the edition, including any default. If both editions remain possible, that identifier alone cannot establish acceptance. [Restore the missing cue where it is needed](https://fpf.tools/A.6.RSIG:4.1).
 
-To design the acceptance test, specify the conditions of invocation and the observable response that will count as acceptance. If the work depends on a running deployment, [include a test of that use](https://fpf.tools/SYSE.2:4.0). Finding the clause tells us which behavior to expect. We still have to run the test and examine the result.
+Use the applicable API clause to find what counts as accepting a request. Compare the responses possible after acceptance with those possible without it, including a rejection after receipt. Before inferring acceptance, establish that this response concerns this request and rules out every possible history in which it was not accepted. If the work depends on a running deployment, [include a test of that use](https://fpf.tools/SYSE.2:4.0). For a past request, check what happened on that occasion. For a new trial, use the clause to find when and how to invoke the operation. Check permission, run the authorised test and examine its result.
 
 #### A.6.RSIG:5.3 - Episteme-side worked recognition repair: method-description applicability
 
@@ -353,7 +353,7 @@ The same construction works for a boundary clause, an interface description or a
 
 ### A.6.RSIG:11 - SoTA-Echoing
 
-How little can we say and still direct a reader to the right account? Keep the shortest cue shown to lead the intended reader to the right account in that setting. Recheck when the task, context, reader's preparation or available editions change.
+How little can we say and still direct a reader to the right account? Try removing a detail. Could the remaining words and surroundings send the reader elsewhere, leave them with no reason to look or conceal a condition they need before relying on what they find? Check proposed omissions together. Among the versions tried, keep the shortest shown to lead the intended reader to the right account in that setting (§4.2.1). Recheck when the task, context, reader's preparation or available editions change.
 
 | Recognition question | Source contribution | Connection to this pattern | Use and limits |
 | --- | --- | --- | --- |

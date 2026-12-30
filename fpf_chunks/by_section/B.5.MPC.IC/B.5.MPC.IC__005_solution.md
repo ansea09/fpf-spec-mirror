@@ -6,12 +6,12 @@ section_id: "B.5.MPC.IC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC.IC/B.5.MPC.IC__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.MPC.IC — Choose Indications and Commands for a Required Physical Effect"
   - "B.5.MPC.IC:4 — Solution"
-line_start: 53861
-line_end: 53962
+line_start: 53919
+line_end: 54022
 dependencies:
   - "B.5.MPC"
   - "B.5.MPC.R"
@@ -30,9 +30,9 @@ keywords:
 
 Identify the original reference, what counts as completion and the range of acceptable results. Which limits also hold on the way? Does the result have to last? Follow any earlier instructions that could still take effect. Two actions can commute in their final effect and pass through different intermediate states ([C.43.CT §4.4](https://fpf.tools/C.43.CT:4.4)). Section 5.2 tests a limit along the way.
 
-Choose a possible arrangement for observing and acting. Establish what the instrument responds to, when it responds and which indications it can give, including errors and a missed reading. Use the [measurement relation](https://fpf.tools/C.16.MR:4). Include the effects of the observation itself. Who gets to see the reading, what else do they know and what can they still change by then?
+Try an existing arrangement if you have one. Otherwise start with one permitted situation. Work back from the required effect to a setting the device accepts. Vary the conditions within the job’s limits. If the command works throughout, check what further choices or observations you owe. Where it can fail, try another command or trace the difference to a quantity an instrument could detect in time to act. Establish what the instrument responds to, when it responds and which indications it can give, including errors and a missed reading. Use the [measurement relation](https://fpf.tools/C.16.MR:4). Include the effects of the observation itself. Who gets to see the reading, what else do they know and what can they still change by then?
 
-For each situation work back from the required effect through the physical operation to the settings that the device accepts. Include units, range, rounding, timing, reference changes and any restrictions on use. With an uncertain response keep a setting for a guarantee only if **every** response it can produce meets the requirement. If the setting changes the possible responses, use its own continuations. For a limit on risk rather than a guarantee, [compare the chances and consequences](https://fpf.tools/C.43:4.4) under each proposed rule.
+For each situation work back from the required effect through the physical operation to the settings that the device accepts. Include units, range, rounding, timing, reference changes and any restrictions on use. With an uncertain response keep a setting for a guarantee only if **every** response it can produce achieves the intended effect within the stated limits. If the setting changes the possible responses, use its own continuations. For a limit on risk rather than a guarantee, [compare the chances and consequences](https://fpf.tools/C.43:4.4) under each proposed rule.
 
 #### B.5.MPC.IC:4.2 - Decide when the form of command may change
 
@@ -58,7 +58,7 @@ For each instruction list the readings it serves. Select enough lists to cover e
 
 For a small problem take a reading still uncovered. Try each instruction serving it, dropping all readings that instruction serves. Continue until all are covered or a reading has no instruction. Compare the completed choices. Any cover must have taken at least one of the alternatives at each such step. A set of readings no two of which can share an instruction gives a lower bound. Matching it suffices. Pairwise compatibility alone need not give one instruction common to the whole group.
 
-**How much margin would another signal buy?** Suppose we need to stay within a closed tolerance and prefer more room for error. With a finite nonempty set of readings and instructions, find for each feasible pair the margin we can guarantee. Use the least distance, on a common scale, to a tolerance boundary over all compatible effects, including every choice we owe the operator. Use the greatest lower bound if there is no least distance. Keep the other requirements in force.
+**How much margin would another signal buy?** Suppose we need to stay within a closed tolerance and prefer more room for error. With a finite nonempty set of readings and instructions, find for each feasible pair the margin we can guarantee. Use the least distance, on a common scale, to a tolerance boundary over all compatible effects, including every choice we owe the operator. Use the greatest lower bound if there is no least distance. Compare margins only among instructions that still meet the other terms of the job, including any limits during execution, deadlines or prior commitments about who chooses the form of command.
 
 For a proposed margin keep a reading on an instruction’s list only if the pair guarantees at least that margin. Can we still cover the readings with the available signals? If even zero fails, we cannot promise the tolerance. Otherwise try the distinct margins in decreasing order. The first one we can cover is best: the guarantee of any assignment is the smallest margin among its assigned pairs. Adding a signal helps precisely if it permits a cover at a higher margin. Even with a distinct signal for every reading we cannot exceed the best margin at the most restrictive reading. To preserve the best result **at each reading**, retain only instructions attaining that reading’s own maximum and cover again. Respect any prior commitment to a form throughout (§5.1).
 
@@ -70,7 +70,9 @@ If some signals cannot be given or might arrive alike, follow the proposed assig
 
 #### B.5.MPC.IC:4.4 - Should we set a position or add a movement?
 
-Suppose a device executes one command exactly once and without error: it reaches the absolute position `q` or adds the increment `c`. Use integer counts on one axis without wraparound. Both operations finish in time. The requirement concerns the net movement from a specified start to a specified deadline. With a known distance `h > 0` per count and inclusive limits `L` and `H`, round `L/h` up to `m` and `H/h` down to `n`, leaving integers unchanged. If `m > n`, no whole count will do.
+For each form, establish what remains of earlier changes. A target replaces their effect on the quantity it sets only if the operator can reach it. An increment adds to the value then present. Trace later changes and any limits along the way for both.
+
+Suppose a device executes one command exactly once and without error: it reaches the absolute position `q` or adds the increment `c`. Use integer counts on one axis without wraparound. Both operations finish in time. Apply the limits below to the net movement from the specified start to the specified deadline. With a known distance `h > 0` per count and inclusive limits `L` and `H`, round `L/h` up to `m` and `H/h` down to `n`, leaving integers unchanged. If `m > n`, no whole count will do.
 
 For each possible history express the original start as `x` counts from the zero used for execution. Let `u` be the signed movement already made when the new command acts and `v` the further movement after it finishes up to the deadline. Assume no other movement during execution. Neither the possible histories nor their timing depends on the choice of command here.
 

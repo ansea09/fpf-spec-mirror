@@ -6,12 +6,12 @@ section_id: "C.26.3:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.3/C.26.3__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.26.3 — Viability-Envelope Boundary Regulation"
   - "C.26.3:5 — Archetypal Grounding"
-line_start: 75329
-line_end: 75385
+line_start: 75483
+line_end: 75539
 dependencies:
   - "A.10"
   - "A.15"
@@ -43,9 +43,9 @@ keywords:
 
 ### C.26.3:5 - Archetypal Grounding
 
-In this constructed case, a platform team must preserve checkout service during a traffic spike. The receiving service requirement specifies both timely responses and sufficiently current payment-failure status. The team traces a proposed increase in cache duration: serving more requests from cache may reduce delay, while retaining old status longer can mislead customers and increase support contacts.
+In this constructed case, a platform team must preserve checkout service during a traffic spike. Customers need to know in time if a payment has failed. The team traces a proposed increase in cache duration: serving more requests from cache may reduce delay, while retaining old status longer can mislead customers and increase support contacts.
 
-`CheckoutSystem-1` is independently recognized under A.1 as the deployed System. `CheckoutPromiseContent-1` states the checkout outcome and reliability on which customers may rely. The receiving requirement sets the latency limit at 250 ms for the highest five-minute p95 in the incident hour and the stale-status limit at 1% of statuses in that hour. Four specialists can each handle up to five comparable contacts during the hour, so total handling cannot exceed 20. For the example, suppose they can each handle five concurrently with the reserved equipment, access and time. This makes 20 jointly attainable and establishes the support bound used below. A shared resource could lower the attainable capacity while leaving the upper bound valid.
+`CheckoutSystem-1` is independently recognized under A.1 as the deployed System. `CheckoutPromiseContent-1` states the checkout outcome and reliability on which customers may rely. Suppose the team assesses the service against two stipulated limits. The highest five-minute p95 for latency in the incident hour must be at most 250 ms and at most 1% of statuses in that hour may be stale. Four specialists can each handle up to five comparable contacts during the hour, so total handling cannot exceed 20. Suppose all four can each handle five in that same hour with the equipment, access and time reserved for them. This makes 20 jointly attainable and establishes the support bound used below. A shared resource could lower the attainable capacity while leaving the upper bound valid.
 
 Compare two matched one-hour windows under the stipulated spike condition, before and after the cache-setting change:
 
@@ -55,11 +55,11 @@ Compare two matched one-hour windows under the stipulated spike condition, befor
 | CheckoutSystem-1 stale payment-failure statuses over the incident hour | <=1% | 0.2% | 3% |
 | Incident support demand: customer contacts requiring handling during that hour | <=20 | 10 | 45 |
 
-In this constructed case the highest five-minute p95 falls from 350 to 180 ms. In the second hour the status and support bounds are both exceeded. That hour therefore fails the joint requirement. The hourly stale count together with the eligible volume settles a limit on the hour as a whole. A single five-minute p95 above 250 ms establishes a breach of the latency limit. To confirm compliance with that limit, cover every required interval by readings or justified bounds. A fast final interval cannot undo a breach in an earlier one (§4.5).
+In this constructed case the highest five-minute p95 falls from 350 to 180 ms. In the second hour the status and support bounds are both exceeded. The service and its support therefore fall outside the joint bounds for that hour. The hourly stale count together with the eligible volume settles a limit on the hour as a whole. A single five-minute p95 above 250 ms establishes a breach of the latency limit. To confirm compliance with that limit, cover every required interval by readings or justified bounds. A fast final interval cannot undo a breach in an earlier one (§4.5).
 
 The decision combines properties of CheckoutSystem-1 with demand on the incident-support team. The support figure counts contacts requiring handling; a count of completed handling would concern actual support Work. Operator attention, if added, would concern the people handling those contacts. Fulfillment of CheckoutPromiseContent-1 still needs its own evaluation.
 
-Suppose the acceptable stale-status bound is missing. Demand of 45 already exceeds even the upper bound of 20 contacts the specialists could handle. That is enough to rule out serving all demand that hour, even if their exact attainable capacity is unknown. Keep the observed stale-status rate of 3% and recover its governing requirement when deciding whether that rate also fails or which remedy to pursue.
+Suppose the acceptable stale-status bound is missing. Demand of 45 already exceeds even the upper bound of 20 contacts the specialists could handle. That is enough to rule out serving all demand that hour, even if their exact attainable capacity is unknown. Keep the observed stale-status rate of 3% and recover the applicable limit and its grounds (§4.5) when deciding whether that rate also fails or which remedy to pursue.
 
 Before using the dashboard as a passive observation, check whether the query or publication could have affected demand or the reported service (C.26.1 §4.4). An unresolved effect limits the conclusions that depend on it.
 
@@ -67,7 +67,7 @@ For this hour the team can report that service fell outside the required bounds.
 
 Recover the proposal's object, adaptation cost, applicable authority and realization latency before choosing it; a planned enactment belongs in a WorkPlan. Missing intervention evidence leaves the diagnosis useful.
 
-If support capacity is independently revised to 50 comparable contacts per hour under the same conditions, the same demand of 45 contacts satisfies that revised constraint, but the 3% stale-status result still exceeds the retained 1% requirement.
+If support can instead handle 50 comparable contacts per hour under the same conditions, the same demand of 45 fits that capacity. The 3% stale-status rate still exceeds the stipulated 1% limit.
 
 Suppose the team is also asked to operate checkout through the next spike. An alert calculated at the end of the incident hour comes too late to prevent stale replies in that hour. Work back from those replies to the reads that can return an old payment status. The team can consider bypassing the cache for those reads while keeping it for other requests. To use this rule, establish that these reads can be recognized before the response and that the source reached by the bypass is current often enough to meet the 1% stale-status limit for the service. Check that latency and support demand also meet their bounds over the load conditions the service promises to cover. Once those conditions are established, the authorized operator can enable the rule in time, check the three bounds in use and respond when conditions change. A claim about the service actually delivered during the spike relies on observations or bounds covering that period.
 
@@ -78,17 +78,17 @@ Return to §4.9. Follow the change from the improved measure into the other work
 | Case | Supported C.26.3 reading | Near miss / reroute |
 | --- | --- | --- |
 | Checkout cache under spike | After the setting change, latency meets its limit while stale status and support demand exceed theirs. | If only cache latency is at issue, use ordinary performance and quality-bundle patterns. |
-| Smart-building energy control | Energy, comfort, privacy, occupancy, and abrupt weather changes form one envelope with sensors and candidate interventions recovered under their subject patterns. | If the question concerns only measuring temperature, use ordinary control/measurement language and state any actual setting change separately. One setting can affect several bounds. |
+| Smart-building energy control | Under the specified weather and occupancy, check the energy and comfort limits together with the rules governing what the operator may learn and disclose (§4.5). | If the question concerns only measuring temperature, use ordinary control/measurement language and state any actual setting change separately. One setting can affect several bounds. |
 | Incident staffing | A proposed staffing intervention may preserve recovery time while increasing coordination overhead and error risk; recover whether the proposal concerns a Method or description, staffing or assignment-setting proposal, or WorkPlan. Separately identify any dated staffing Work, changed assignment relation, other actual change, or resulting state claimed to exist. | If staffing is merely a work-allocation issue, use `A.15` and planning patterns. |
 | Compliance exposure | A fast remediation path lowers outage time but increases evidence gaps and audit risk. | If audit evidence is primary, use `A.10` for evidence reliance and `B.3` only for a named assurance claim; keep C.26.3 only for envelope trade-off. |
 | Service boundary split | Splitting a service may reduce deployment coupling while changing endpoint senses and increasing operational support-transfer cost. | If only cross-local semantic correspondence is at issue, resolve the senses and test the resulting F.9 candidate; if the split changes the viability envelope, use C.26.3. |
 | Body-temperature analogy | Function may be preserved by clothing, room air, activity, or exposure, not only internal heat production. | Use only as explanatory analogy; do not make biology the proof for software. |
 
-In the building example, two high loads can look alike at the community desk. One building is full and the other is losing conditioned air. If a proposed reduction would breach the comfort requirement in the full building, the load reading alone cannot justify it. Can the local operator check occupancy in time and report whether the proposed reduction is feasible? Check what even that reply would reveal under the agreed privacy terms. A permitted answer may let the community choose another building without receiving the occupancy figures. If no allowed reply would arrive in time, test a common response on the possibilities still open (§4.5.1).
+In the building example, two high loads can look alike at the community desk. One building is full and the other is losing conditioned air. If a proposed reduction would violate the comfort limits set for the occupants of the full building, the load reading alone cannot justify it. Can the local operator check occupancy in time and report whether the proposed reduction is feasible? Check what even that reply would reveal under the agreed privacy terms. A permitted answer may let the community choose another building without receiving the occupancy figures. If no allowed reply would arrive in time, test a common response on the possibilities still open (§4.5.1).
 
 #### C.26.3:5.2 - When must the team prepare, switch and return?
 
-Consider a later spike with the same checkout requirements. There will be exactly 10,000 eligible statuses in the incident hour. The limit permits 100 stale replies. At the warning 90 have already gone out. The last minute accounts for two of those 90. A quiet minute now would still leave only ten. Conversely, that recent rate could rise. The team needs grounds for a bound on further loss (§4.5.1).
+Consider a later spike with the same checkout and support limits. There will be exactly 10,000 eligible statuses in the incident hour. The limit permits 100 stale replies. At the warning 90 have already gone out. The last minute accounts for two of those 90. A quiet minute now would still leave only ten. Conversely, that recent rate could rise. The team needs grounds for a bound on further loss (§4.5.1).
 
 Suppose decisions are made on minute boundaries. Ten minutes remain in the hour. On the service conditions under consideration at most two stale replies can go out in each further minute before bypass takes effect, and that rate could persist for the next six minutes. The bypass prevents further stale replies while in use. Preparation takes two minutes and switching takes three more. If the team starts now it can cover all five minutes. Waiting one minute before preparing would allow a total of 102. That possibility defeats the guarantee.
 

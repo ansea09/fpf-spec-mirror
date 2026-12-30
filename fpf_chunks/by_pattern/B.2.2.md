@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.2.2.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.2.2 — Test the Proposed New Whole as a System"
-line_start: 49740
-line_end: 49959
+line_start: 49791
+line_end: 50010
 dependencies:
   - "A.1"
   - "A.10"
@@ -108,7 +108,7 @@ After the recognition tests below establish the result, use B.2's one `resultHol
 Before calling the candidate a system result:
 
 1. execute the A.1 criterion over the candidate's constituents, obtaining constructive relations, governed assembly, reidentification rule, and composition-grounded whole characteristic;
-2. show that its boundary, interfaces, relevant characteristics, and identity-preservation conditions satisfy at least one applicable governed larger-assembly construction method or rule under which it can remain a constituent;
+2. show that its boundary, required connections (including any required interfaces), relevant characteristics, and identity-preservation conditions satisfy at least one applicable governed larger-assembly construction method or rule under which it can remain a constituent;
 3. apply the `U.System` criterion to that individual: establish that it is physically embodied and that its organization makes it eligible to act causally in work or transformation while preserving its identity;
 4. recover only the additional system facts used by the case—including any delimitation, objective, commitments, coordination, capability, system-role kind or assignment, method, work, transformation, functioning, architecture, evidence, assurance, or temporal claim—and state each through the pattern that defines its object or relation; and
 5. keep the classification judgment, evidence or assurance, currentness, and receiving reliance separate from those world-side facts.
@@ -160,13 +160,13 @@ A lathe making a workpiece, a controller steering a plant, or a teacher changing
 
 #### B.2.2:4.5 - Assurance Re-Basing
 
-When a receiving use or binding requirement calls for assurance (B.2:4.3, B.3), first test whether existing evidence settles this claim about this System. If you rely on component claims, establish the relations needed to use them together. Which premises still hold for the same subjects? Which need an explicit correspondence or source-use relation? Reuse a matching applicability judgment. Reassess it if the claim, basis or conditions change.
+When the intended use, an applicable rule or an agreement calls for assurance (B.2:4.3, B.3), first test whether existing evidence settles this claim about this System. If you rely on component claims, establish the relations needed to use them together. Trace a component finding to what it covers. For a test, check the item, conditions and work actually tested. For a proof or certificate, recover its subject, premises and limits. Compare these grounds with how the parts interact in the proposed or actual assembly and what the assembly must achieve. For any difference, justify the transfer or identify what remains to be checked. Establish any correspondence or source-use relation the inference needs. Reuse a matching applicability judgment. Reassess it if the claim, basis or conditions change.
 
-**What remains to establish about the assembly?** Keep all the supported claims about the components true. Vary how the components work together within the established constraints. Can the whole now miss the result? A claim that every member meets a condition follows from complete membership and support for that condition for each member. A claim that together they cover a requirement calls for more. For each required contribution, establish where it will come from and whether those contributions can be supplied together. Overlap can leave a gap even when the sum of individual capacities is ample ([B.1.2 §4.4](https://fpf.tools/B.1.2:4.4)). A failure allowed by the evidence reveals a missing ground. Establish whether it is possible in the actual assembly before requiring a redesign.
+**What remains to establish about the assembly?** Keep all the supported claims about the components true. Vary how the components work together within the established constraints. Can the whole now miss the result? A claim that every member meets a condition follows from complete membership and support for that condition for each member. To tell whether the assembly can deliver the result, check what the parts can do together. For each required contribution, establish where it will come from and whether those contributions can be supplied together. Overlap can leave a gap even when the sum of individual capacities is ample ([B.1.2 §4.4](https://fpf.tools/B.1.2:4.4)). A failure allowed by the evidence reveals a missing ground. Establish whether it is possible in the actual assembly before requiring a redesign.
 
-**When a service changes, who can still do what?** Recover the input and conditions of its test. Can the assembly still produce and submit the input, and can it use the result in time? Where the input never reaches the service, find out what the service would do from its rule, a trace or a separate submission under matching conditions ([C.40 §4.2.1](https://fpf.tools/C.40:4.2.1)). This can settle the response to that input while leaving production of the input open.
+**When a service changes, who can still do what?** Recover the input and conditions of its test. Can the assembly still produce and submit the input, and can it use the result in time? For an input that has not arrived, check whether the producer can represent it, whether the available operations can generate it and whether it can be submitted. If selection acts only on finished inputs, changing it can help only with inputs that can reach that choice. When earlier selections determine which candidates undergo further work, trace a required input back through its predecessors. Could retaining a different predecessor enable the existing process to produce that input? Where the input never reaches the service, find out what the service would do from its rule, a trace or a separate submission under matching conditions ([C.40 §4.2.1](https://fpf.tools/C.40:4.2.1)). This can settle the response to that input while leaving production of the input open.
 
-For each proposed remedy follow what it can change. A refusal that survives the remedy and still blocks every route rules it out. If the service can influence what is submitted, include that return before treating production and acceptance as independent. Check who may change each condition, including any change that would require a new agreement with the provider. [What can the team itself change under the same supplier rules?](https://fpf.tools/B.2.4:4.3)
+For each proposed remedy follow what it can change. A refusal that survives the remedy and still blocks every route rules it out. If the service can influence what is submitted, include that return before treating production and acceptance as independent. Check whether the input was produced and reached the service. For a refusal by the service, trace it to what was submitted and the rule the service applied. Find out what each party could change and has authority to change. Where the cause lies beyond their control, try another way to obtain the result. Identify any change that would require a new agreement with the provider. [What can the team itself change under the same supplier rules?](https://fpf.tools/B.2.4:4.3)
 
 ### B.2.2:5 - Archetypal Grounding (Worked Cases)
 
@@ -207,7 +207,7 @@ A fixture being manufactured as a workpiece is not part of the machine merely be
 | Named aggregate as system | A fleet, platform, or cell name is treated as system recognition. | Apply B.2 to one candidate; require the A.1 criterion and the `U.System` criterion. |
 | Component evidence transfer | Component certificates are read as assurance for the proposed new whole after its recognition under `U.System`. | Assess applicability to the result-system claim through the evidence or assurance relations; reuse a matching assessment, rather than transferring support by label. |
 | Coordination as whole | A controller, protocol, or coordination relation is treated as automatic system MHT. | Recover the obtaining relation, then require B.2 whole reidentification plus A.1 and `U.System` recognition; keep any support separate. |
-| Representation as represented system | A dashboard, simulation, model, twin, or bill is identified with the system it represents. | Recover the represented system, the representing entity and the grounds for that use. C.2.1:4.0.3 distinguishes model use from episteme identity; apply the description or publication patterns to those separate claims. Any claim that the representing entity is itself a System needs its own A.1 test. |
+| Representation as represented system | A dashboard, simulation, model, twin, or bill is identified with the system it represents. | Identify what serves as the model. Trace the feature or entry you rely on to its basis, such as a measurement, design or simulation input. For a physical model, establish which changes you can reproduce on it and what the measurements there would tell you about the other system. Check which system and period it concerns and what warrants using it for this claim. C.2.1:4.0.3 distinguishes model use from episteme identity; apply the description or publication patterns to those separate claims. Any claim that the representing entity is itself a System needs its own A.1 test. |
 | Transformation as containment | An external system changes a holon and is treated as its part or containing whole without a separately obtaining part-whole relation. | Use A.12 for the acting side, A.3.4 for the transformation, and A.15.1 for any claimed Work. Use B.2.5 when supervisor-subholon feedback is the question and a part-whole pattern when parthood is claimed. |
 
 ### B.2.2:6 - Conformance Checklist
@@ -228,7 +228,7 @@ A fixture being manufactured as a workpiece is not part of the machine merely be
 | Anti-pattern | Symptom | Repair |
 | --- | --- | --- |
 | Named aggregate as system | "The platform" or "the fleet" is treated as a system because it has a name. | Identify one candidate and apply the A.1 and `U.System` criteria; if either fails or cannot be determined, withhold system-result recognition and return that failure or `unknown` to B.2 without inferring that the old whole is sufficient. |
-| Component certificate transfer | Certificates for all the parts are taken to establish that their combined performance meets the requirement. | Re-base assurance through B.2.2:4.5 and evidence-use patterns. |
+| Component certificate transfer | Certificates for all the parts are taken to establish that the assembled System will deliver the intended result. | Re-base assurance through B.2.2:4.5 and evidence-use patterns. |
 | Controller as containing whole | A controller or external system is treated as the new whole because it changes the parts. | Use A.12 and A.3.4 for the acting-side and transformation claims. Use B.2.5 for a supervisor-subholon feedback question and a part-whole pattern for the claimed parthood. |
 | Dashboard as represented system | A monitoring model is identified with the system it monitors. | Use episteme, publication, source-use, C.30.AD, or digital-twin description patterns for the monitoring account; recover the monitored system independently. |
 | Capability jump as system MHT | A metric improves and the result is called a new system. | Perform B.2's ordinary existing-whole comparison; return to capability, characteristic, Method, Work, or architecture patterns if the existing whole remains sufficient. |

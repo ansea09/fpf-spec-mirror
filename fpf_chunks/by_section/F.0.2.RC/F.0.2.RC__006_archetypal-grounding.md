@@ -6,12 +6,12 @@ section_id: "F.0.2.RC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2.RC/F.0.2.RC__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.0.2.RC — Test Constructive Coverage and Refresh Dependent Explanations"
   - "F.0.2.RC:5 — Archetypal Grounding"
-line_start: 144926
-line_end: 144955
+line_start: 145358
+line_end: 145387
 dependencies:
   - "A.10.1"
   - "A.3.1.CC"
@@ -32,7 +32,7 @@ A candidate language has a “Reuse review” entry and cites H and L, but its b
 
 The map locates the topic, and the reader can recover the review action. The entry gives no test for matching the reviewed claims, question, grounds and qualification window, or for stopping a source-dependent recheck when its argument is unavailable. Return those missing conditions to the body that promises the decision.
 
-Restore the operation. “For each finding, match the claims, question, grounds and qualification window. Recheck judgements still needed where their basis changed. Honour any required checks.” A change of type size may preserve the claims yet defeat a judgement about warning visibility. Recheck that judgement in the new display. Reuse the others where the grounds still apply. If a required argument is unavailable when the decision is due, limit the conclusion. This is a constructed comparison. Actual review performance remains to be established.
+Restore the operation. “For each finding, match the claims, question, grounds and qualification window. Recheck judgements still needed where their basis changed. Honour any required checks. If a required argument is unavailable when the decision is due, limit your conclusion to what the remaining grounds support.” A change of type size may preserve the claims yet defeat a judgement about warning visibility. Recheck that judgement in the new display. Reuse the others where the grounds still apply. This is a constructed comparison. Actual review performance remains to be established.
 
 #### F.0.2.RC:5.2 - Change one source without rewriting the repertoire
 

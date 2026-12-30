@@ -6,12 +6,12 @@ section_id: "E.17.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.1/E.17.1__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.17.1 — Viewpoint Bundle Library - Reusable Viewpoint Reference Bundles"
   - "E.17.1:5 — Archetypal Grounding"
-line_start: 131982
-line_end: 131996
+line_start: 132403
+line_end: 132413
 dependencies:
   - "A.16.0"
   - "A.22"
@@ -38,13 +38,9 @@ keywords:
 ### E.17.1:5 - Archetypal Grounding
 
 
-In FPF, an author can instruct a project to use an already defined viewpoint family without confusing that family with the views or publication faces the project uses later.
+**Importing an existing family (§4.4).** For the difference between template positions and importable references, see §§15.1–15.3.
 
-**System description: hypothetical template instance.** E.17.2 can guide one project to bind local references `r_functional`, `r_procedural`, `r_allocation`, and `r_module` to project P editions inside one constituted catalogue L. Until those bindings and their resolution under `R_L` exist, these names are variables and no reusable TEVB family value is present.
-
-**Governance account: hypothetical family shape.** A project could bind local references for risk, control, compliance, and operations viewpoints in one catalogue declaration. The labels alone are not references or P editions. This example becomes reusable only after that project supplies complete `<G_L, K_L, R_L>`, bindings, and one ordinary family designator.
-
-**Example of importing an existing family in a different field.** Now consider equipment maintenance. Two writers need the same rules for describing a skid. Can the second writer recover the viewpoints the first one used? The first writer cites the admitted catalogue edition S2, the family `S2-Maintenance` and the member reference used for each account. The second writer retrieves that declaration in S2. Under its resolution rule, the reference for the parts account identifies the viewpoint edition for identifying equipment. The reference for the connections account identifies the edition for tracing service connections. Both apply to this kind of equipment. The second writer can import both references and use each for the corresponding account.
+Two writers need the same rules for describing a skid. Can the second writer recover the viewpoints the first one used? The first writer cites the admitted catalogue edition S2, the family `S2-Maintenance` and the member reference used for each account. The second writer retrieves that declaration in S2. Under its resolution rule, the reference for the parts account identifies the viewpoint edition for identifying equipment. The reference for the connections account identifies the edition for tracing service connections. Both apply to this kind of equipment. The second writer can import both references and use each for the corresponding account.
 
 A neighbouring plant uses the same headings, but its connections viewpoint covers electrical feeds only. Copying the headings would leave the rest of the service connections unspecified.
 

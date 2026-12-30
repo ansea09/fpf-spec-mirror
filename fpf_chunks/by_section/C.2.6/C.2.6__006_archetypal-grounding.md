@@ -6,12 +6,12 @@ section_id: "C.2.6:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.6/C.2.6__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2.6 — Sources, Evidence and Conditions for Using an Episteme"
   - "C.2.6:5 — Archetypal Grounding"
-line_start: 61199
-line_end: 61205
+line_start: 61331
+line_end: 61339
 dependencies:
   - "A.10"
   - "A.16"
@@ -45,7 +45,9 @@ keywords:
 ### C.2.6:5 - Archetypal Grounding
 A felt cue, a controller-side probe score and a textual design note can all help begin an inquiry. Recover the observation, computation or reported assertions that the intended inquiry needs.
 
-A console alert is used in an acknowledgement-and-check procedure. Its use account identifies the operator's acknowledgement and how the next diagnostic check is selected. A text display can carry the alert while these action conditions remain essential. In §13.3, the operator acknowledges the alert about pump P. A trusted observation or record that identifies the responding operator can establish who acknowledged the alert. An anonymous acknowledgement establishes that someone responded and leaves their identity open. Even after that acknowledgement, a trace from Q warrants a claim about P only if the two pressures are appropriately related under the actual conditions.
+A console alert is used in an acknowledgement-and-check procedure. Its use account identifies the operator's acknowledgement and how the next diagnostic check is selected. A replacement display may show the same alert. If the operator loses the only acknowledgement channel in the change, the procedure can no longer continue as specified. In §13.3, the operator acknowledges the alert about pump P. A trusted observation or record that identifies the responding operator can establish who acknowledged the alert. An anonymous acknowledgement establishes that someone responded and leaves their identity open. Even after that acknowledgement, a trace from Q warrants a claim about P only if the two pressures are appropriately related under the actual conditions.
 
 A prose account reports a score. An analyst reproduces it by applying a probe to a model state. Could another probe have returned that number? To attribute the score, find which probe the original run used on which state. Its interpretation needs separate grounds.
+
+**Which error can a repeat expose (§4.1.1)?** Two analysts may calculate the same mean from readings with a constant offset. Averaging retains that offset because every term carries it. A comparison with a suitable independent reference can expose it.
 

@@ -6,12 +6,12 @@ section_id: "F.15:10"
 section_title: "Twin-register checks"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.15/F.15__012_twin-register-checks.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.15 — Static and Regression Conformance Harness for Naming and Semantic Unification"
   - "F.15:10 — Twin-register checks"
-line_start: 150432
-line_end: 150450
+line_start: 150859
+line_end: 150877
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -64,7 +64,7 @@ Use these checks when the F.18 naming result records both a Tech and a Plain des
 Both expressions resolve through the same current NameCard to the same governed value, effective scheme, local-sense claim, and admitted naming use. The NameCard, expressions, value, and any F.17 cell remain distinct.
 
 **SCR-F15-T2 (Same governed kind).**
-The Plain expression does not suggest a different kind, relation truth, system-role kind or assignment, status, work, evidence, or permission from the Tech expression's exact governed object.
+Try the Plain expression with the wording readers will encounter, including any instruction, heading or display and the gloss available there. Check what the reader could now take it to name or establish. It must not suggest a different kind, relation truth, system-role kind or assignment, status, work, evidence or permission from the Tech expression’s exact governed object (F.18 §4.3.1).
 
 **SCR-F15-T3 (Ambiguous head guarded).**
 At first use in a document or screen, check the Plain twin, its Tech designation and local gloss together (E.10 §6.2.2). Require the explicit head wherever that rule calls for it. The gloss explains the selected name.

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.44.BR.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.44.BR — Decide What Can Wait Until You Return"
-line_start: 111563
-line_end: 111754
+line_start: 111933
+line_end: 112124
 dependencies:
   - "A.15.10"
   - "A.15.7"
@@ -23,7 +23,7 @@ keywords:
 ## C.44.BR - Decide What Can Wait Until You Return
 
 > **Type:** Method pattern
-> **Status:** Draft
+> **Status:** Stable
 > **Normativity:** Guidance within the stated applicability
 
 ### C.44.BR:1 - Problem frame
@@ -62,7 +62,7 @@ For each outstanding job work back from the effect still needed. When will you n
 
 #### C.44.BR:4.2 - Can these jobs wait together?
 
-Try the most useful proposal first. Leave out **all** the actions you propose to defer until the points when each could be taken up again. Keep the other actions available. Can you still finish the work, including what takes you away? Follow an actual way through, from the present choice to the last affected commitment. Include what happens to a message or an instruction already on its way.
+Try the proposal that would protect the opportunity you most need. If you have no proposal yet, first test whether every action the break would prevent could wait until your return. If they cannot all wait and the break is otherwise feasible, use §4.3 to find which options to restore. Leave out **all** the actions you propose to defer until the points when each could be taken up again. Keep the other actions available. Can you still finish the work, including what takes you away? Follow an actual way through, from the present choice to the last affected commitment. Include what happens to a message or an instruction already on its way.
 
 Where you can rely on a familiar arrangement, check just what could defeat it this time. Otherwise look for the first loss that you could not put right afterwards. Work back to when you could still save the evidence, book help, intervene or change the break. [Would action at the limit still work](https://fpf.tools/C.45:4.2)? Try another way of protecting the result. Two individually timely interventions may require the same opportunity. Try them together.
 
@@ -143,7 +143,7 @@ On return establish what the others took up, what has already happened, what is 
 
 **Can a producer go on air?** During a live interview the producer cannot respond to the studio desk. A contributor may call to correct a name. The correction matters for a caption due after the interview. There is time to replay a recorded call and amend the caption before publication. Arm the recorder before going on air if it is the only way to retain the correction. The decision can wait. The means of hearing the correction cannot.
 
-Now the caption could also appear during the interview. If a correction arrives, the desk must stop that display. A recording will establish the error later. It cannot prevent it. A colleague can listen and stop the display in time. Confirm that they will do so or keep the caption off air if that is allowed. With the display required and no automatic stop, the producer can still turn away once the colleague has taken over. We cannot promise to defer **all** action on corrections. On a day without a call nobody need stop the display ([§4.3](https://fpf.tools/C.44.BR:4.3)).
+Now the caption could also appear during the interview. If a correction arrives, the desk must stop that display. Work back from the required stop through the time to listen and intervene. To prevent even a first appearance, the desk would need the correction that much earlier or permission to delay the caption. After the interview you can play the recording to check what the caller said. To stop a caption in time someone must notice the error during the interview. A colleague can listen and stop the display in time. Confirm that they will do so or keep the caption off air if that is allowed. With the display required and no automatic stop, the producer can still turn away once the colleague has taken over. We cannot promise to defer **all** action on corrections. On a day without a call nobody need stop the display ([§4.3](https://fpf.tools/C.44.BR:4.3)).
 
 Before amending the caption, find out which correction reached the desk and which version is already in use. A note that the colleague agreed to listen leaves both questions open ([§4.6](https://fpf.tools/C.44.BR:4.6)).
 

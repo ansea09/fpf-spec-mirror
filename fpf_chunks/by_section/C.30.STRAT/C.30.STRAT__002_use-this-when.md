@@ -6,12 +6,12 @@ section_id: "C.30.STRAT:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.STRAT/C.30.STRAT__002_use-this-when.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.30.STRAT — Clarify Stratification and Architecture Source Labels"
   - "C.30.STRAT:0 — Use this when"
-line_start: 83240
-line_end: 83255
+line_start: 83424
+line_end: 83439
 dependencies:
   - "A.10"
   - "A.15"
@@ -72,7 +72,7 @@ Typical labels are `layer`, `level`, `tier`, `stack`, `ladder`, `rung`, structur
 
 **What this buys.** The reader can keep the source word while making its meaning and safe use explicit. Once the object, relation, or claim is clear, use the pattern that defines, constrains, or tests it.
 
-**First useful move.** Read the sentence in context and ask: “What does this label name here, what may I infer from it, and what must I do next?” If it is ordinary wording, keep it and stop. If the answer is already clear, use the applicable pattern directly. Otherwise write one line: `label -> recovered meaning and useful conclusion; any needed next action or return condition`.
+**First useful move.** Find what the reader needs to establish or do. Trace one use of the labelled thing in the source (§4.1). Where that use settles the meaning, explain what follows and any action still needed. Keep ordinary wording that already does this. If several readings still fit, say what follows under all of them and how to distinguish them (§4.1, step 7).
 
 **Not this pattern when.** Do not detour through C.30.STRAT when the object, relation, or claim is already clear. Do not use it merely because a familiar word appears. Ordinary source prose with no FPF claim remains ordinary prose or a quotation.
 

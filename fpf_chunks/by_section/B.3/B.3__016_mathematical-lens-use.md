@@ -6,12 +6,12 @@ section_id: "B.3:11b"
 section_title: "Mathematical-lens use"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.3/B.3__016_mathematical-lens-use.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.3 — Is This Claim Supported for This Use? — Trust and Assurance Calculus"
   - "B.3:11b — Mathematical-lens use"
-line_start: 50973
-line_end: 50976
+line_start: 51026
+line_end: 51029
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -39,5 +39,5 @@ keywords:
 
 ### B.3:11b - Mathematical-lens use
 
-When a C.29 mathematical-lens result is an input to an assurance claim, cite the lens-result claim, its interpretation and limits, the evidence-use and provenance relations relied on, and the named assurance use. Mathematical elegance or a structure-preserving mapping does not raise assurance by itself. Measurement construction and comparability remain with C.16.
+When a C.29 mathematical-lens result is an input to an assurance claim, cite the lens-result claim, its interpretation and limits, the evidence-use and provenance relations relied on, and the named assurance use. For a claim about the work, trace the relation used in the calculation or proof back to the corresponding dependency in that work. Check the assumptions there (§4.8). Mathematical elegance or a mapping that preserves relations within the models does not raise assurance by itself. Measurement construction and comparability remain with C.16.
 

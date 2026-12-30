@@ -6,12 +6,12 @@ section_id: "C.32.PAD:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.PAD/C.32.PAD__003_problem.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.PAD — Project Architecture Decision After Candidate Synthesis"
   - "C.32.PAD:2 — Problem"
-line_start: 92499
-line_end: 92511
+line_start: 92692
+line_end: 92704
 dependencies:
   - "A.1.STM"
   - "A.10"
@@ -67,7 +67,7 @@ keywords:
 
 Architecture synthesis produces candidates; the Systems performing project Work need a decision, while any local system-role kind, assignment species, authority, or responsibility claim remains a separate fact established through its own pattern. The decision is not the candidate palette, the declared selected-set result, its publication, the architecture description, or the ADR file. It is the architecture decision relation that identifies the composite project Work, says which architecture option is now pursued for it, and records what follows from that selection.
 
-The problem is difficult because architecture decisions sit between structures and Methods. C.30 keeps an obtaining `ArchitectureRelation` with its holon and selected `U.Structure` separate from an `ArchitectureClaim` carrying candidate, required, desired, or expected content. A project architecture decision can tell intended developer Systems which Method description, architectural style, pattern use, or work boundary to follow so that later work aims to produce or preserve the intended structures. A client–server requirement can fix a structure while leaving teams free to choose how to build it. Requiring a joint review before changing the shared interface fixes part of the Method too. The decision relation must keep actual or modal structure content, intended Systems, local kinds, separate System-classification judgments, planned and current assignments, plans and commitments, permissions and authority, and actual Work as separate branches. Route unresolved role wording through `E.10.ROLE`. When C.32.CONWAY supplies an influence-source architecture or selected structure, that source remains non-agentive and does not become the performer.
+The problem is difficult because architecture decisions sit between structures and Methods. C.30 keeps an obtaining `ArchitectureRelation` with its holon and selected `U.Structure` separate from an `ArchitectureClaim` carrying candidate, required, desired, or expected content. To find what the decision fixes for the developers, try a different way to arrange the parts. Check what would have to connect differently or would now depend on something the project requires to stay separate. The project may also tell the developers to follow a particular method description, architectural style or pattern, or limit the work they can undertake. A client–server requirement can fix a structure while leaving teams free to choose how to build it. Requiring a joint review before changing the shared interface fixes part of the Method too. The decision relation must keep actual or modal structure content, intended Systems, local kinds, separate System-classification judgments, planned and current assignments, plans and commitments, permissions and authority, and actual Work as separate branches. Route unresolved role wording through `E.10.ROLE`. When C.32.CONWAY supplies an influence-source architecture or selected structure, that source remains non-agentive and does not become the performer.
 
 The architecture decision can fix selected structures while leaving other design choices open, either for the same holon or for its constituents. In this pattern, “refinement left open” names those unresolved design choices. State the fixed structures, the open choices, the source detail that must remain recoverable and the result that can reopen the decision. A constituent is located by the composition relation; any additional claim of model refinement requires B.5.MR's comparison. If these boundaries are missing, the decision becomes either empty advice or uncontrolled micro-management.
 

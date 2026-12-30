@@ -6,12 +6,12 @@ section_id: "A.12:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.12/A.12__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.12 — Acting-Side Externalization and Reflexive Split: Identify Who Acts on What"
   - "A.12:4 — Solution"
-line_start: 32618
-line_end: 32737
+line_start: 32747
+line_end: 32866
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -99,7 +99,7 @@ A physical account may need the interacting participants, an applicable response
 
 #### A.12:4.2 - Reflexive Split
 
-**Which parts would explain the change?** Start at the scale where the effect matters. What property of the whole changed? Trace how its value depends on the states and interactions of the parts. Locate a change that could have produced the effect and establish which change occurred. From the other end, trace the instruction or initiative to the system that acted, if any. Where did it act, when and under what conditions? Connect the action to the change through the response of the affected subject (§4.1). A command can reach the intended performer without the action reaching its target. If several internal accounts still fit, retain what can be said about the whole.
+**Which parts would explain the change?** Start at the scale where the effect matters. What property of the whole changed? Trace how its value depends on the states and interactions of the parts. Use that dependence to work out which changes, alone or together, could have produced the effect. Look for a difference you could check at the parts. Use evidence from that occasion to establish which changes actually occurred, as far as it allows. For instance, the same corrected reading can result from a new sensor setting or a correction applied to the data later. Compare the sensor setting and the values before and after processing for the occasion in question. From the other end, trace the instruction or initiative to the system that acted, if any. Where did it act, when and under what conditions? Connect the action to the change through the response of the affected subject (§4.1). A command can reach the intended performer without the action reaching its target. If several internal accounts still fit, retain what can be said about the whole.
 
 Use Reflexive Split when the acting and changed participants are two distinct entity parts or subsystems of one containing holon, with an independently obtaining part relation for each. Establish those premises before using this frame; the word "self-" alone does not establish them. If the source supports another reading, keep that acting-side or relation account and leave any unsupported internal-parts claim open.
 

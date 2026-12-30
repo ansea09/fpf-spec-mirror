@@ -6,12 +6,12 @@ section_id: "B.5.QD:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.QD/B.5.QD__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.QD — Develop a Question from a Result or Construction"
   - "B.5.QD:5 — Archetypal Grounding"
-line_start: 55992
-line_end: 56048
+line_start: 56064
+line_end: 56136
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"
@@ -26,6 +26,22 @@ keywords:
 ### B.5.QD:5 - Archetypal Grounding
 
 **Can a quick check and a complete decision trade places?** Apply [§4.2](https://fpf.tools/B.5.QD:4.2) to a portable instrument built by adding modules of nonnegative mass. Some selections already exceed the mass limit. Rejecting those leaves every completable selection. Of two selections of equal mass, one is complete and within all limits. The other still needs a module heavier than the remaining allowance. A mass check cannot decide both. Suppose checking every possible completion in a finite kit fits the design review but only weighing fits the earlier screening deadline. The complete procedure can screen at the review. The early screen and the exact decision require opposite rankings. Does screening first save more work on discarded designs than it costs to weigh them all?
+
+**What can we learn before the deadline for testing?** For example, suppose you can settle only whether P can do X. Starting at either no in the table leads you to ask about Q on Z or R on Y. Both checks would take too long.
+
+| Method | Task X | Task Y | Task Z |
+| --- | --- | --- | --- |
+| P | ? | No | Yes |
+| Q | No | Yes | ? |
+| R | Yes | ? | Yes |
+
+Matching predicts **yes**. Follow the links from P through Z to R and on to X. Ranking predicts **no**. Task Y puts P below Q, and even Q falls short of X.
+
+Now suppose the service merely withheld Q for X and you have no other grounds for that no. Change it to a question mark. Rank P below Q below R. Set the minimum for Z at P’s rating and for Y at Q’s. You could set the minimum for X at R’s rating or lower it to P’s. Both choices fit the remaining evidence, yet they disagree about P on X. A no for P on X still rules out matching. A yes now leaves both rules possible.
+
+To see what two tests together could establish, allow time to check both P and Q on X. Matching still requires P to qualify and Q to fail, since Q shares Y’s label and P cannot do Y. Ranking allows either answer for each method separately. But Q ranks above P. If P qualifies, ranking requires Q to qualify too. Start with P. After a no you can stop. After a yes, check Q. Either answer rules out one rule.
+
+Use §4.2.1 again if the evidence for a refusal or the time available changes.
 
 #### B.5.QD:5.1 - From a false graph claim to a construction or obstruction
 
@@ -69,7 +85,7 @@ Add 1 to the first entry. To preserve the first sum, subtract 1 from the next en
 
 **How can we find the hidden choice in a long list?** The common argument in §4.2 applies to arbitrary groups. Consecutive intervals also give a way to construct either the operation or the obstruction. Link the boundaries of each listed interval, separately for measurements and edits.
 
-* **Path from l to r.** Each step contributes the prefix at arrival minus the prefix at departure. Intermediate prefixes cancel. Add intervals traversed to the right and subtract those traversed to the left. On measurement links combine the sums. On edit links apply the signed changes.
+* **Path from l to r.** Each step contributes the prefix at arrival minus the prefix at departure. Intermediate prefixes cancel. Add intervals traversed to the right and subtract those traversed to the left. On measurement links combine the sums. On edit links apply the signed changes. To see their combined effect at one entry, give each boundary a mark of 1 if it lies to the right of that entry and 0 otherwise. Each step adds the arrival mark minus the departure mark to the entry. The net change is 1 inside `[l,r)` and 0 outside.
 * **No path.** Mark r and every boundary reachable from r with ones and all others with zeros. At each entry take the right mark minus the left. The differences sum to zero over every listed interval and to 1 from l to r. They give the hidden changes or the weights of §4.2.
 
 Thus for unrestricted integers and these operations alone, a path is necessary and sufficient. Here odd and even boundaries are separate. Reading `[0,1)` distinguishes the arrays. Allowing that edit enables every interval edit. For instance, lower the first entry and raise both to raise just the second.

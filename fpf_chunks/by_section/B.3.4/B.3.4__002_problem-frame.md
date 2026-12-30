@@ -6,12 +6,12 @@ section_id: "B.3.4:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.3.4/B.3.4__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.3.4 — Can Earlier Evidence Still Support This Use? — Evidence Decay and Epistemic Debt"
   - "B.3.4:1 — Problem Frame"
-line_start: 51099
-line_end: 51108
+line_start: 51152
+line_end: 51161
 dependencies:
   - "A.10"
   - "B.3"
@@ -26,7 +26,7 @@ keywords:
 
 **Use this when.** Decide whether earlier evidence can still support a named use, or design the way a recipient will notice and act on a consequential change. Start with the claim, the use and when the decision must be made. For a question about past reliance, distinguish the conditions that held then from what the decision maker could know at the time.
 
-**Examples of what can invalidate an earlier assessment.** A bridge assessment can cover years of traffic within its assessed load range. A heavier vehicle can fall outside that range before the next review is due. A software library can stay unchanged while a change to one dependency undermines a claim about the software. In both examples, trace which part of the earlier argument the intended use still needs.
+Trace which part of the earlier argument the intended use still needs. Check for a change in the use, in the assessed object or in a dependency of the argument, even before review falls due (§§4.1, 4.5, 10).
 
 **Practical gain.** Reconsider the affected support in time to change the decision, while retaining useful results whose relevant premises still hold.
 

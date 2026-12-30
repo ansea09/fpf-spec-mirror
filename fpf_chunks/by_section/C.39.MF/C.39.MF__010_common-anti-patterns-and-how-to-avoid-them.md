@@ -6,12 +6,12 @@ section_id: "C.39.MF:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MF/C.39.MF__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.MF — Choose and Reopen a Method Development Focus"
   - "C.39.MF:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 100882
-line_end: 100891
+line_start: 101238
+line_end: 101247
 dependencies:
   - "A.15.6"
   - "A.3.1"
@@ -25,7 +25,7 @@ keywords:
 
 | Anti-pattern | Repair |
 | --- | --- |
-| “The process failed, so change the Method.” | Identify the result, Work, view, Method, and non-Method conditions before selecting the subject. |
+| “The process failed, so change the Method.” | Find where the work first fell short of the intended result. Check what the performer could tell from any description available and what means they had. Compare changes to the description, the support, the way of working or a combination of these (§4). |
 | “These methods are our family.” | Use a local grouping unless governed membership is independently established. |
 | “The tracker shows the real process.” | Recover what the recorded claims concern and their coverage and loss; a tracker label establishes neither a Method nor a view. |
 | “Several contributors imply one composite.” | Establish the relations for a claim about an existing composite. Use B.1.5.CM to investigate or design a proposed whole when that is the question. |

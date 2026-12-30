@@ -6,12 +6,12 @@ section_id: "A.6.M:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.M/A.6.M__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.M — Module and Interface Claim Repair"
   - "A.6.M:4 — Solution"
-line_start: 27389
-line_end: 27597
+line_start: 27522
+line_end: 27732
 dependencies:
   - "A.10"
   - "A.20"
@@ -140,11 +140,13 @@ InterfaceSpecification claim content:
 
 A signature declares vocabulary, laws, and applicability. Use A.6.5 only for `SlotSpec` positions in a `RelationSignature`, A.6.1 for operation arguments and results, and the representation convention for field positions. Resolve variation points through their platform grammar. A protocol or schema constrains interaction. A mechanism reference can substantiate a realization relation. Evidence relations, source relations, reliance relations, and conformance expectations substantiate reliance only when the corresponding evidence, source-use, assurance, or conformance claim is being made. A referenced specification may contain all the conditions needed for a simple interface; its citation alone does not establish that a candidate satisfies them. Any explanatory `nonAdmissibleUse` or `unsupportedModuleInference` is optional: retain it only when an independently grounded, plausible misreading changes truth or use under F.19:4.
 
-**Will the parts work together under those terms?** To check a proposed guarantee, start from the allowed initial combinations of states and versions. At each reachable stage, what can one side send or do, and what can the other accept then, with what meaning and effect? Compare in each required direction. Include allowed timings and failures. Follow the resulting joint states, accounting once for each shared limit. A mismatch rules out the guarantee if the interaction can actually occur. A missing response can also violate a duty even if every exchange that occurs is acceptable.
+**What must the rest of the whole be able to rely on?** For a proposed substitution, trace each dependency across the boundary in both directions. Check what the rest supplies against the assumptions of the replacement, and what the replacement provides against every use the rest makes of it. Check the dependencies together under the changes that the policy permits. If different versions can be used together during the change, check each permitted combination against the uses it must still support. Include earlier commitments and unfinished work that depend on the previous version. If a constituent is an episteme, identify the premises it draws on and the conclusions or grounds other parts need from it. Check that the inferences still hold with the meanings in use. A change can preserve a conclusion and lose a required justification. Recover the substitution policy before claiming that the change is admissible.
+
+**For interacting systems, will the parts work together under those terms?** To check a proposed guarantee, start from the allowed initial combinations of states and versions. At each reachable stage, what can one side send or do, and what can the other accept then, with what meaning and effect? Compare in each required direction. Include allowed timings and failures. For requests drawing on a common supply, check each permitted order and overlap. Subtract what each use consumes and count what becomes available again by the next use. Check concurrent use against the sharing rule. Follow the resulting joint states, accounting once for each shared limit. A mismatch rules out the guarantee if the interaction can actually occur. A missing response can also violate a duty even if every exchange that occurs is acceptable.
 
 For a finite model, add the successors of each reached state until none is new. Keep whatever history matters for future choices and outstanding duties. Every reachable state is then covered, since the initial states are included and no transition leads outside. Follow each outstanding duty to discharge, expiry or a stop. Could it remain pending forever? In a finite model that would require returning to a state with the same duty still pending. Look for a reachable cycle that can repeat without discharging it. Check whether the timing and progress rules actually permit indefinite repetition. For a claim that the parties **can arrange** compatibility, identify which choices they control. [Find rules they can follow](https://fpf.tools/C.32.LCA:4.4) with their own information and check the interactions those rules still allow. A conflict they can avoid need not defeat that claim.
 
-For a proposed replacement, work from the states in which the change is allowed. Which earlier promises, pending exchanges and joint limits survive the change? Recheck them through the transition as well as in the new arrangement. Then apply the substitution policy, including any evidence it requires for this configuration.
+When replacing an operating unit, work from the states in which the change is allowed. Which earlier promises, pending exchanges and joint limits survive the change? Recheck them through the transition as well as in the new arrangement. Then apply the substitution policy, including any evidence it requires for this configuration.
 
 #### A.6.M:4.3 - Repair applications for overloaded words
 
@@ -168,7 +170,7 @@ For a proposed replacement, work from the states in which the change is allowed.
 
 1. Name the phrase and the practical situation.
 2. Recover the meaning using §4.3 when needed; a clear meaning needs no additional classification.
-3. For a module-interface claim, identify the whole and candidate module holons. Keep any other claim with its governing pattern.
+3. For a module-interface claim, ask what the user expects to be able to exchange, reuse or change separately. In what larger arrangement should that work? Trace what would still have to pass between the part and its surroundings, which conditions they must maintain together and what limits they share. Use those dependencies to identify the whole and candidate module holons. Keep any other claim with its governing pattern.
 4. State the boundary and the declared interface specification or explicit interface-specification gap.
 5. State the admissibility conditions needed by the claim. Recover substitution policy when replacement is claimed and change policy when separate change is claimed. Omit an inapplicable policy; keep a required but unestablished policy as an explicit gap.
 6. Apply the subject pattern for any remaining non-module claim; §12 identifies the relevant boundaries.
@@ -241,7 +243,7 @@ ModuleRelationRepairNote:
   stopCondition: use the correspondence to locate an architecture question; it supplies no compatibility result
 ```
 
-The third slice uses Conway-like mirroring as a diagnostic prompt. It does not make organization structure, communication relations, a system-role assignment, or delivery responsibility into module-interface structure by identity. Assess any team-delivery or on-call responsibility claim under its own admitted predicate for the actual Systems, scopes and intervals. Retain a supported claim, an adequately grounded negative, or an unresolved factual question as warranted. Return the A.6.RCD missing governor only when a needed defining, applicability or identity rule is absent.
+The third example uses Conway’s observation to suggest a comparison. Start with a use of the service, an agreed term or a proposed change. Trace what the user would receive to the contributions of the modules. Try changing one contribution to see which decisions must agree. Identify who designs each side. A prior agreement may suffice. Where choices remain interdependent, check how the designers can settle them, even within one team. For a past design, look for the actual exchanges and agreements (C.32.CONWAY §4.1.1). The comparison does not make organization structure, communication relations, a system-role assignment, or delivery responsibility into module-interface structure by identity. Assess any team-delivery or on-call responsibility claim under its own admitted predicate for the actual Systems, scopes and intervals. Retain a supported claim, an adequately grounded negative, or an unresolved factual question as warranted. Return the A.6.RCD missing governor only when a needed defining, applicability or identity rule is absent.
 
 If the repair proposes more modules, more open interfaces or more parallel transformation-flow paths, assess the possible costs before claiming improvement. Synchronization work, communication overhead, conformance work, shared-resource pressure, hidden exception cost, or cross-boundary change cost can become the claim being made. A.6.M repairs only the module-interface relation; speedup, bottleneck, modularity, measurement, work, and quality tradeoffs are governed by `C.29`, `E.18`, `C.31`, `C.16`, `A.15`, or the related subject pattern named by value when that related claim is being made.
 

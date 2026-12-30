@@ -6,12 +6,12 @@ section_id: "A.6.2:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.2/A.6.2__001_intro.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.2 — Effect-Free Episteme Morphing: Laws for Mathematical Relations Between Epistemes"
   - "A.6.2:intro — Intro"
-line_start: 20836
-line_end: 20865
+line_start: 20958
+line_end: 20987
 dependencies:
   - "A.6.0"
   - "A.6.1"
@@ -40,7 +40,7 @@ keywords:
 
 **Use this pattern when** a project needs to state and reuse a law-constrained mathematical relation between two epistemes while keeping that arrow distinct from a claim that it suits one use, an operation application, publication, and performed Work.
 
-**First useful move.** Identify the two endpoint epistemes, compare their claim content, EntitiesOfConcern and effective schemes, then state the arrow rule and laws required by the receiving use. A direct wording comparison or publication rendering can remain under its own pattern when no such mathematical relation is needed.
+**First useful move.** What must the recipient be able to infer or do? If you need only the mathematical relation between two given accounts, go directly to the endpoint comparison below (§4.1). If the receiving account is still to be written about the same subject, use A.6.3. To use one account for a conclusion about a different subject, work back from that conclusion to what the source establishes and what else would connect the two subjects. Draft the claim those grounds support if you need to write the second account. Check any proposed transfer under A.6.4. Where a use is at issue, try it with each account, including a proposed one. Identify the two endpoint epistemes and compare their claim content, EntitiesOfConcern and effective schemes. Trace each needed conclusion back to the claims that could support it. Use that correspondence to propose the arrow rule and test it against the laws below. A direct wording comparison or publication rendering can remain under its own pattern when no such mathematical relation is needed.
 
 **What goes wrong if missed.** A view, retargeting, refinement, representation change, publication rendering, mechanism application, or work occurrence is treated as the same operation, so the project can no longer tell whether the EntityOfConcern changed or only the episteme changed.
 

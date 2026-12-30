@@ -6,12 +6,12 @@ section_id: "C.37.MM.IE:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MM.IE/C.37.MM.IE__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.37.MM.IE — Design Independent Edits through Related Views"
   - "C.37.MM.IE:4 — Solution"
-line_start: 95580
-line_end: 95661
+line_start: 95820
+line_end: 95901
 dependencies:
   - "B.5.MR"
   - "C.36.RP"
@@ -26,14 +26,14 @@ keywords:
 
 #### C.37.MM.IE:4.1 - What must come back?
 
-Which values in the views do you want to set independently? Keep those choices apart from values calculated from them and details left open by the edit. A **setting** is the value selected for one such choice. Read the choices in a fixed order from each source model. Call the list its **settings**. A request selects a value for one choice. The editor must return a definite source model. Read it back. The requested value must appear and every other independent choice must keep its value. Recalculate dependent fields.
+Start with one request. Trace each displayed value it could affect back to the decision, calculation or observation that supplied it. Try asking for one value to change while another stays put. Check who is entitled to choose each and which combinations the work requires. Separate independent choices from the values calculated from them and details left open by the edit. A **setting** is the value selected for one such choice. Read the choices in a fixed order from each source model. Call the list its **settings**. A request selects a value for one choice. The editor must return a definite source model. Read it back. The requested value must appear and every other independent choice must keep its value. Recalculate dependent fields.
 
 Establish which source changes are permitted for each request, including a request for the current value. If reselection must leave the source unchanged, allow only that result. Respect prescribed edits. Retain the information, authority and means needed to do the work. Check that changing the source model is within the editor’s power. Acting on what the model describes is a separate undertaking.
 
 Compare any two finite sequences from the **same start** that end at the same settings. Include doing nothing. Ask what ought to agree:
 
 * **The source itself**, including what no view displays. With just the current source and the request, use §4.2. If a separate record can guide the edits, use §§4.3–4.4 with the identity of the source itself as the required entry at every destination.
-* **Exactly the same opportunities for work** at those settings. Establish whose work and what counts as the same opportunity. Include the ability to [revise a parent](https://fpf.tools/C.40:4.12.1), challenge a translation or reopen a decision when required. If the work calls for the original evidence, can you still produce it? Preserving [all guaranteed answers](https://fpf.tools/C.39:4.3.5) can still cost someone a choice. Use §§4.3–4.4.
+* **Exactly the same opportunities for work** at those settings. Identify who or what will need the result and what counts as the same opportunity for each. Compare the two destinations at the same settings. Take an action available at the first and try to complete it with the material, permissions and time available at the second. For a return to the starting settings include the unchanged source in this comparison. Repeat in the other direction to find any new choices. Check each opportunity the agreement covers, including any the user has yet to exercise. Include the ability to [revise a parent](https://fpf.tools/C.40:4.12.1), challenge a translation or reopen a decision when required. If the work calls for the original evidence, can you still produce it? Preserving [all guaranteed answers](https://fpf.tools/C.39:4.3.5) can still cost someone a choice. Use §§4.3–4.4.
 
 Use a finite number of choices. Any admitted model can be the start. There is at least one such model. At each turn the users can select any value for any one choice. The editor knows the current model and request. The same rules apply throughout. Nothing else changes between turns. Keep a [history of trials](https://fpf.tools/C.39:4.3.4.3) outside the source if it need not be restored.
 
@@ -49,7 +49,7 @@ Can the settings [combine freely](https://fpf.tools/C.31:4.1.1)? Asking for each
 
 The promise requires these comparisons because the final settings agree. Conversely, exchange adjacent requests on different choices until each choice has its own run. Keep only its last request. Insert selections of the initial values for untouched choices. Every sequence is now equivalent to setting all choices once in a fixed order. Only the start and final settings matter.
 
-**To construct an editor**, choose one complete list of settings as a reference. Imagine switching a model to that list. Call the result its partner. Switching back must restore the model, by comparison with doing nothing. Starting at the reference and switching out and back proves the converse. Thus at every list the models must pair one to one with the reference models. Each edit must preserve the partner: taking the edit first and then switching to the reference must give the same result as going straight there.
+**To construct an editor**, choose one complete list of settings as a reference. Imagine switching a model to that list. Call the result its partner. Switching back must restore the model, by comparison with doing nothing. Starting at the reference and switching out and back proves the converse. Thus at every list the models must pair one to one with the reference models. Each edit must leave the partner unchanged. Switching to the reference after the edit must give the same source model as switching there directly. This follows by comparing the two paths from the same start.
 
 For finite sets, start a group at each reference model. Give it one member at every other list, using every model exactly once. With unrestricted edits, equal counts at every list suffice: match by position in any fixed ordering at each list. With restrictions, try the following.
 

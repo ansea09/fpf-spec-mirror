@@ -6,12 +6,12 @@ section_id: "A.2.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.5/A.2.5__007_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.5 — SystemRoleAssignmentStateRelation - Assignment-State Recognition for Work Admission"
   - "A.2.5:4 — Solution"
-line_start: 7468
-line_end: 7576
+line_start: 7564
+line_end: 7672
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -55,7 +55,7 @@ A relied-on assertion uses a direct evidence-use relation. Another world-side oc
 
 #### A.2.5:4.2 - Predicate Meaning and Semantic Basis
 
-One `SystemRoleAssignmentStatePredicate` value names:
+To propose a condition on an assignment, trace the operation to what its holder must be able to do at the time. Consider what would prevent that contribution, such as lack of equipment or access. Check any admission rule and the rules on authority, suspension and conflicts. Try meeting the same terms with a different arrangement of equipment, access or support. Keep independently required conditions. Check the proposed alternatives together, since dropping one precaution may make another necessary. One `SystemRoleAssignmentStatePredicate` value names:
 
 - the local system-role kind for whose assignment species the predicate is defined;
 - normalized truth-condition ClaimGraph clauses, each naming its governed quality or relation, actual participants, and subject pattern;
@@ -131,7 +131,7 @@ A conjunction for one Work claim creates no composite system-role kind, assignme
 
 Use statecharts or state machines when mutually exclusive configurations, orthogonal regions, guarded changes, or event handling improve the subject-domain model. The notation describes possible configurations and changes; it does not replace the direct relation occurrence.
 
-A change arrow can describe a possible or observed change. If the model runs, which transitions and actions actually ran? Establish what connects those actions or observations to the truth of the predicate. Recover the changed object or relation under its subject pattern. Any prescribed order of work belongs to the Method description.
+Check whether an arrow shows a possible transition or reports one that occurred. If it has a condition, trace the inputs to that test. Which actions, if any, does the transition trigger? What could they change? Resetting a display can clear a warning while leaving the calibration unchanged. To test for an actual reset, match the command and its effect to the same device and occasion. If the model runs, which transitions and actions actually ran? Establish what connects those actions or observations to the truth of the predicate. Recover the changed object or relation under its subject pattern. Any prescribed order of work belongs to the Method description.
 
 When the model needs continuous coordinates rather than discrete labels, use `A.19` for the characteristic space and let the by-value state predicate select a region, band, ordering condition, or other condition. Measurement and evaluation stay with `C.16` and their direct patterns.
 

@@ -6,12 +6,12 @@ section_id: "C.3.1:7"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.1/C.3.1__009_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.3.1 — Kind Identity and Subkind Relations (U.Kind and U.SubkindOf)"
   - "C.3.1:7 — Archetypal Grounding"
-line_start: 62446
-line_end: 62460
+line_start: 62592
+line_end: 62614
 dependencies:
   - "A.1"
   - "A.11"
@@ -43,6 +43,14 @@ keywords:
 ---
 
 ### C.3.1:7 - Archetypal Grounding
+
+**Which candidates need another check (§5)?** One key opened every cabinet due for inspection. The supervisor brings some inspections forward and replaces the key. Try the new key on cabinets now due that were due later under the old schedule. For locks that the old key opened and the new one cannot, check which cabinets are due now. Without a reliable way to locate those locks it may cost less to try every cabinet now due.
+
+**Preserving change.** `CoolingPumpSignature-3` replaces litres-per-second with an exactly aligned SI expression, preserves the pump candidate domain, cooling-performance discriminator, intended member and non-member probes, and maintenance use. The same `CoolingPumpKind` continues; cite the declaration used. A new rendering alone would leave the declaration episteme unchanged (C.2.1).
+
+**Changing the criterion or the candidate?** Suppose a pump now qualifies when the register lists it as `CoolingPump`. With complete registration data, a working cooling pump known to be unlisted fails this new criterion. Now suppose we classify the rows themselves by label. Asking whether the physical pump is such a row returns `not-applicable`. Neither change preserves the original kind.
+
+**Locality change.** Journal and grant teams may reuse one `ReviewerSystemRole` when candidate Systems, required contribution, and acceptance condition remain aligned. If grant review requires a different contribution or admits a materially different candidate boundary, identify another kind. The two labels decide neither case.
 
 | Situation | C.3.1 move | Boundary |
 | --- | --- | --- |

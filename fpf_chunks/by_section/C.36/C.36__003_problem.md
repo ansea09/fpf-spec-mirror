@@ -6,12 +6,12 @@ section_id: "C.36:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36/C.36__003_problem.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.36 — Cultural Evolution and Cultural-Evolution Engineering"
   - "C.36:2 — Problem"
-line_start: 94103
-line_end: 94118
+line_start: 94308
+line_end: 94323
 dependencies:
   - "A.1"
   - "A.10"
@@ -61,7 +61,7 @@ keywords:
 
 ### C.36:2 - Problem
 
-What does “style” mean here? Like genre, scene, discipline, tradition, technique or regime, it can name different things. Which of the following does the claim concern?
+Someone wants to teach a style that audiences can already recognise. Start with what a new performer has to learn. Try giving the audience the same work with a different treatment, or having the performer use that treatment on other material (§4.1). What counts as the same style can differ between the two tasks. A similar difficulty arises with genre, scene, discipline, tradition, technique or regime. Trace the intended use of the term to the relevant subjects below.
 
 - a method family or method relation structure
 - a work family or family of performed works

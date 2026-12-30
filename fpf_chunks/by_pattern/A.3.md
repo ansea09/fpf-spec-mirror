@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3 — Transformer Quartet: Distinguish Work, Performer, Method and Method Description"
-line_start: 10479
-line_end: 10706
+line_start: 10577
+line_end: 10804
 dependencies:
   - "A.10"
   - "A.12-A.15"
@@ -68,7 +68,7 @@ Shorthand such as “actor,” “process” or “blueprint” can hide these d
 
 ### A.3:5 - Solution — The Transformer Quartet
 
-For work enactment, A.3 distinguishes four objects: the performer or performers at the scale of the work, with their assignment basis, a MethodDescription edition when the use relies on one, the enacted Method, and the dated Work. Another independently grounded actor-side claim uses only the participants and relations required by its direct governing pattern. These distinctions qualify that acting-side claim; they are not occurrence conditions for every `U.Transformation`.
+If you have only a process box or a log entry, ask who put it there and on what occasion. Read the legend or the recording rule. The box might prescribe a step, show what usually happens or report a particular event. An entry can record a plan. Follow an instruction to the choices it gives the performer (A.3.1.DR). Follow an event record back to what triggered it. Could a different participant have produced the same trace? Follow the contribution you want to attribute to the point where the accounts would differ, and look for evidence there. Could the same entry appear after someone issued a command that the machine never carried out? Look at the machine’s response before crediting it with the work (§5.5). For work enactment, A.3 distinguishes four objects: the performer or performers at the scale of the work, with their assignment basis, a MethodDescription edition when the use relies on one, the enacted Method, and the dated Work. Another independently grounded actor-side claim uses only the participants and relations required by its direct governing pattern. These distinctions qualify that acting-side claim; they are not occurrence conditions for every `U.Transformation`.
 
 #### A.3:5.1 - The four anchors (terms & types)
 
@@ -84,7 +84,7 @@ For work enactment, A.3 distinguishes four objects: the performer or performers 
 
    A `U.Episteme` may assert or describe those facts and designate the occurrence; a ticket, log row, record, or carrier is not the Work. The occurrence neither requires one universal MethodDescription edition nor establishes an actual change, result, production, delivery, acceptance, or aggregate merely by occurring.
 
-> **Memory line:** *A MethodDescription may describe a Method; one dated world-side Work occurrence may enact that Method; a Work assertion may designate that occurrence.* The description, occurrence, and assertion are different holons, and none of these relations alone establishes actual change or result.
+> **Memory line:** *A MethodDescription may describe a Method. One or more Systems can perform dated Work that enacts that Method. A Work assertion may designate that occurrence.* The description, occurrence, and assertion are different holons, and none of these relations alone establishes actual change or result.
 > A local system-role kind and an obtaining assignment are distinct (A.2/A.2.1); a Method is a reusable way of doing; a Work individual is the performed behaviour occurrence.
 
 #### A.3:5.2 - System-role assignment (`U.SystemRoleAssignment`) for actor-side enactment
@@ -120,7 +120,7 @@ An assertion or description episteme about one Work occurrence makes recoverable
 
 If several ways of working would explain the same observations, use A.3.1.MR §4.2 to find what could tell them apart. If the way is known and the question is who devised it, look earlier. Who devised the rule for generating alternatives? Who decided which ones to test? Which proposals could never reach the recorded comparison? Use C.40 §4.2.1 when you need to change that selection.
 
-**What would a replacement have to do?** Work back from the result to the choices that made it possible. Establish what will come with the request and who will still supply each contribution. In [a trial of the replacement](https://fpf.tools/A.3.1.WT:4.1), leave it the choices it must make in use. Supplying an intermediate result can test the later operations while leaving the ability to obtain that result untested.
+**What would a replacement have to do?** For an existing result, work back to the choices that made it possible. For a new job, start with what the recipient will require and ask who could supply the means and make the necessary choices. Establish what will come with the request and who will still supply each contribution. In [a trial of the replacement](https://fpf.tools/A.3.1.WT:4.1), leave it the choices it must make in use. Supplying an intermediate result can test the later operations while leaving the ability to obtain that result untested.
 
 #### A.3:5.6 - Didactic dictionary
 
@@ -132,7 +132,7 @@ If several ways of working would explain the same observations, use A.3.1.MR §4
 ### A.3:6 - Illustrative scenarios (substrate‑neutral)
 
 #### A.3:6.1 - Physical system — Cooling loop
-The world-side occurrence `run-2025-08-08-T14:03` is independently admitted under `U.Work` through A.13/A.15.1 with `PumpUnit#3` as performer and an actual `enactsMethod` relation to `CirculateCoolingFluid@CoolingLoop`. If the receiving use also needs attribution under the same `U.SystemRoleAssignment` occurrence, cite its obtaining F.6 `performedUnderAssignment` relation. Cite `centrifugal_pump_curve.ld` when this Work claim relies on its content. Treat its claim-bearing episteme as a `U.MethodDescription` only if A.3.2 establishes that its EntityOfConcern is `CirculateCoolingFluid@CoolingLoop` and that it makes a substantive claim about that Method as a way of doing. A separately obtaining resource-use relation connects the Work individual to the 3.6 kWh use; the measured ΔT=6 K and any actual fluid change remain separately governed measurement, transformation, and work-to-change claims.
+Suppose a control panel says “circulating”. Does it read the start command, shaft rotation or flow through the cooling loop? Check the signal source and how the pump is connected. Even a flow reading might come from a second pump. To identify the contribution of pump 3, look for the flow through its own branch during the run. Check the direction, valve positions and whether another source could have driven that flow. Suppose these observations and the drive record establish that pump 3 circulated the fluid. The world-side occurrence `run-2025-08-08-T14:03` is independently admitted under `U.Work` through A.13/A.15.1 with `PumpUnit#3` as performer and an actual `enactsMethod` relation to `CirculateCoolingFluid@CoolingLoop`. If the receiving use also needs attribution under the same `U.SystemRoleAssignment` occurrence, cite its obtaining F.6 `performedUnderAssignment` relation. Cite `centrifugal_pump_curve.ld` when this Work claim relies on its content. Treat its claim-bearing episteme as a `U.MethodDescription` only if A.3.2 establishes that its EntityOfConcern is `CirculateCoolingFluid@CoolingLoop` and that it makes a substantive claim about that Method as a way of doing. A separately obtaining resource-use relation connects the Work individual to the 3.6 kWh use; the measured ΔT=6 K and any actual fluid change remain separately governed measurement, transformation, and work-to-change claims.
 
 #### A.3:6.2 - Epistemic change — Proof revision
 The world-side occurrence `lemma-42-check-2025-08-08` is independently admitted under `U.Work` through A.13/A.15.1 with `LeanServer` as performer and an actual `enactsMethod` relation to `CheckAndReviseLeanProof@Lean`. If the receiving use also needs attribution under the same `U.SystemRoleAssignment` occurrence, cite its obtaining F.6 `performedUnderAssignment` relation. `proof_tactic.lean`, any exact MethodDescription edition, the theorem episteme, carrier or episteme change, and the check log remain separately governed. An exact evidence-use relation may use the log to support a receiving claim; production by the performer does not itself confer evidence status or support.
@@ -147,7 +147,7 @@ A trial with a complete proof can still settle whether the new checker accepts t
 A technician needs to know what the instrument changes when it “calibrates itself.” In this instrument, the sensor receives a known reference input. Its controller compares the indicated value with the reference and stores the resulting offset for later readings. The controller performs the correction; the offset used to interpret subsequent sensor readings is what changes.
 
 #### A.3:6.4 - Joint or non-separable physical participation
-A tide-related change of seawater can be one independently grounded `A.3.4` transformation. Moon–Earth–ocean gravitational coupling, joint dynamics, and causal participation are recovered through their direct relation, dynamics, interaction, and causality owners. Coupling or a minimal physical-agentivity reading alone does not make the Moon a holder of `TransformerRole@Context` and does not create `U.Work`. Use `C.26` only if a residual probe-, frame-, order-, incompatible-read-, or no-faithful-export lens issue remains.
+A tide-related change of seawater can be one independently grounded `A.3.4` transformation. Moon–Earth–ocean gravitational coupling, joint dynamics, and causal participation are recovered through their direct relation, dynamics, interaction, and causality owners. Coupling or a minimal physical-agentivity reading alone does not make the Moon a holder of `TransformerRole@Context` and does not create `U.Work`.
 
 #### A.3:6.5 - Reflexive work — scratching oneself
 A person scratches the back of their left hand with the right index finger. Asked who acted, an observer can name the person. To explain the local change, follow the movement and contact: the right finger presses and displaces skin on the left hand. The finger and the skin are parts of the person; displacement is a change in the skin. The person remains the same throughout.

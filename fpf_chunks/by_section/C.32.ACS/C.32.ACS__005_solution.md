@@ -6,12 +6,12 @@ section_id: "C.32.ACS:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ACS/C.32.ACS__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.ACS — Architecture Characteristic Criteria Set"
   - "C.32.ACS:4 — Solution"
-line_start: 89218
-line_end: 89288
+line_start: 89406
+line_end: 89476
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -65,15 +65,15 @@ Work in this order:
 
 1. Name the described holon, architecture use, and improvement cycle or one-pass eval use. Connect the receiving role and situation to a needed result, the quality that matters, the structures or binding constraints that determine it, and an observation, justified bound or existing result that can answer the criterion. Keep a Method, its description, a performed Work occurrence and the performing System distinct when choosing that bearer. For every admitted row, bind the claim scope and relevant context slices, effective reference scheme and applicable plane, with any qualification or evaluation window required by the criterion or receiving use. Preserve every declared slice selector. A proposed row can retain a missing binding as an explicit question until admission. Designate a selected A.1.1 `BoundedModelUseStructure` only when it independently changes that row's interpretation.
 
-   **Where does the limit come from?** Work back from the result needed in use. Vary what the proposed design contributes, keeping dependencies intact. Which values still allow that result with the other contributions? For a guarantee cover the promised range. Use a limiting combination only when it bounds the others. If the boundary depends on another property, keep that [relation](https://fpf.tools/C.25:4.4) in the criterion. Test both properties when a change that helps one could harm the other.
+   **Where does the limit come from?** For a limit imposed by a rule or agreement, establish which designs and uses it covers. To derive a limit from the work, identify the result the recipient must still be able to obtain. Vary what the proposed design contributes to it, keeping dependencies intact. Which values still allow that result with the other contributions? For a guarantee cover the promised range. Use a limiting combination only when it bounds the others. If the boundary depends on another property, keep that [relation](https://fpf.tools/C.25:4.4) in the criterion. Test both properties when a change that helps one could harm the other.
 2. Use C.32.HCS when a family starting point is needed. Directly recoverable project pressure or adequate existing criteria can supply the starting point. Source catalogues supply possible heads whose project bindings need examination.
 3. Build draft project criteria rows. There may be dozens of draft rows when broad scanning is needed, but each row must have a possible bearer, use reason, and pattern for the next question.
 4. For each source or starter head, decide whether it is one architecture characteristic, one C.25 Q-Bundle, one Q-Bundle slot, or only source vocabulary.
-5. Narrow the optimization indicators where this preserves the choice. Could alternatives agree on the retained rows and still change order under an applicable preference? Could dropping a row reverse a trade-off? Preserve those distinctions, every binding constraint and the necessary guardrails. When dropping several rows, repeat the comparison with earlier omissions still in force.
+5. Try shortening the list of indicators that guide improvement. For the same eligible alternatives, establish what the full preference implies. Try to recover that comparison from the shorter list. If you cannot apply the rule directly, check whether the remaining values determine the missing contribution or bound it closely enough. Look for a reversal, a new tie or a lost option, including alternatives that look identical on the shorter list. If you have no designs yet, vary a property you propose to leave out, respecting the other design constraints. Keep an indicator if losing it could change the guidance or ranking you need. Check the reported grounds too. Keep all binding constraints and necessary guardrails. Test all omissions together.
 6. Classify remaining admitted rows as `monitoredGuardrail` or `contextOnly`. A guardrail protects a binding condition or guards against a loss caused by optimizing another row; a context-only row helps interpretation but does not drive optimization now.
 7. Bind each admitted row to its bearer or selected structure, scale form, applicable polarity, current reading or no-reading reason and receiving use. Examine material proxy risk and protect the characteristics or constraints it could compromise. Add a source-return condition when returning to omitted source detail can change that use.
 8. Which observations can answer several of these questions? Compare the effort of obtaining and renewing the evidence for the set, allowing for shared data. Keep an unanswered criterion visible if the affordable observations miss the distinction it needs. Use [C.32.ACE](https://fpf.tools/C.32.ACE:4) to develop an evaluation for the declared rows, including inputs to `A.19.SelectorMechanism`.
-9. Reopen the criteria set when the holon family changes, a B.2 whole reidentification changes the bearer, a guardrail degrades, an eval program no longer fits its use conditions, including a parity frame when the inference relies on one, or the source-currentness relation changes the acceptable trade-off.
+9. Reopen the affected criteria when the recipients change what they want to achieve or how they value the outcomes, when a rule or commitment changes, or when a change in the work or its environment could make an old limit inadequate. Reopen the set also when the holon family changes, a B.2 whole reidentification changes the bearer, a guardrail degrades, an eval program no longer fits its use conditions, including a parity frame when the inference relies on one, or the source-currentness relation changes the acceptable trade-off.
 
 #### C.32.ACS:4.3 - Row use classes
 

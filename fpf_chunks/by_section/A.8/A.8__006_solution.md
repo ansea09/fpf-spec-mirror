@@ -6,12 +6,12 @@ section_id: "A.8:3"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.8/A.8__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.8 — Universal Core Principle: Test a U-Kind Across Domains"
   - "A.8:3 — Solution"
-line_start: 31060
-line_end: 31099
+line_start: 31195
+line_end: 31234
 dependencies:
   - "A.11"
   - "C.3"
@@ -37,7 +37,7 @@ Recover the basis for the three-domain falsification test through `E.24.UK`:
 
 In either case, the candidate description and the domain evidence must support the comparison independently of the conclusion being sought.
 
-**Which domains could expose a hidden local condition?** State what the proposed kind lets someone identify, infer or do. Separate that contribution from the way the home discipline recognises an instance, establishes a claim about it or permits its use. Look for a field within scope where one of those grounds changes or is unavailable. Obtain that field’s own grounds for the object and for the inference. Can the field still make the proposed distinction? If it can, trace what supplies it there. If it cannot, determine whether the proposal fails, the correspondence is mistaken or the evidence is missing.
+**Which domains could expose a hidden local condition?** State what the proposed kind lets someone identify, infer or do. Separate that contribution from the way the home discipline recognises an instance, establishes a claim about it or permits its use. Look for a field within scope where one of those grounds changes or is unavailable. Find a task in that field where the distinction would matter. How does a practitioner handle it? Try making the distinction on the field’s own materials, even if nobody there has made it before. Vary the proposed member independently of the thing it is most easily confused with, wherever their own rules permit. Check both against the proposed distinction. Can the field still make the proposed distinction? If it can, trace what supplies it there. If it cannot, determine whether the proposal fails, the correspondence is mistaken or the evidence is missing.
 
 For each proposed comparison, ask what could go wrong here even if all the others succeeded. Look for a different dependence on identity, warrant or use when an additional field merely repeats a test. If a local condition can vary without losing the common contribution, leave that condition with the field that needs it. If the contribution itself fails in a supported case, revise the claim and reconsider the uses that needed the stronger version.
 

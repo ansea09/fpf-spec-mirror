@@ -6,12 +6,12 @@ section_id: "E.10.D2:6"
 section_title: "Invariants"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.D2/E.10.D2__007_invariants.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.10.D2 — EntityOfConcern, Description Episteme, and Specification-Use Discipline"
   - "E.10.D2:6 — Invariants"
-line_start: 126570
-line_end: 126589
+line_start: 126991
+line_end: 127010
 dependencies:
   - "A.7"
   - "C.2.1"
@@ -40,7 +40,7 @@ keywords:
 
 **D2-2 (Entity-description distinction).** Recover the independently identified EntityOfConcern and the claim-bearing episteme without treating a description as its subject merely by appearance. They may be the same episteme in a C.2.1 self-description; different constitution triples identify different epistemes.
 
-**D2-3 (Specification is a use).** A specification use requires checkable claims and a named harness or validation relation. Preserve or update the selected viewpoint when the named describing use depends on it. Establish adoption under the applicable rule when claiming that these criteria govern acceptance.
+**D2-3 (Specification is a use).** A specification use requires checkable claims and a named means capable of checking the claims for the stated use. A measurement relation can suffice when the measured quantity, comparison rule and tolerance settle the criterion (§4.1.3). Preserve or update the selected viewpoint when the named describing use depends on it. Establish adoption under the applicable rule when claiming that these criteria govern acceptance.
 
 **D2-4 (Conditional neighbors).** Grounding, viewpoint, view, claim scope, model-use structure, evidence, edition, publication, carrier, currentness, and representation enter only through their subject patterns when the receiving use depends on them.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.3.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.3 — Episteme viewing - EntityOfConcern-preserving episteme construction"
-line_start: 21305
-line_end: 21566
+line_start: 21427
+line_end: 21688
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -48,7 +48,7 @@ Then name or show the rule that selects, rewrites, or combines the claims. Do no
 
 ### A.6.3:1 - Problem frame
 
-Engineering work often needs a different body of claims about the same thing. Examples include a safety-focused slice of a system description, a normalized technical card, a conservative translation between notations, or a coverage view built from requirements and design epistemes plus stated correspondence claims.
+Engineering work often needs a different body of claims about the same thing. Examples include a safety-focused slice of a system description, a normalized technical card, a conservative translation between notations, or a coverage view built from epistemes describing intended behaviour and design plus stated correspondence claims.
 
 Several neighboring facts can all be true but are not the same fact:
 
@@ -93,7 +93,7 @@ When Y is still to be written, identify X, its subject and the reading under whi
 
 Inside each connected group, separate cases by what the recipient will know independently. If one suitable action suffices, find one that works and is both available and permitted in every case left together. If the recipient must keep every choice, [compare the full sets of actions](https://fpf.tools/F.19:4.3.1), including who can make each choice and which choices can be combined. For an exact answer, check that all those cases require the same answer. If the required test fails, even identifying the group would leave the recipient short of what the task requires. Trace the links responsible. Which observation could the author obtain earlier? What could the recipient check directly?
 
-If the test passes, try to express each group distinctly using claims supported throughout it (§4.3). If permitted and understood, those reports let the recipient identify the group and recover the required answer, a suitable action or the full choice, as agreed. When groups share a report, repeat the recipient’s test on their union. For finite lists try assigning each group a report the author can produce in time. Check the terms and support for the whole assignment. Trying all such assignments covers every deterministic reporting rule because each must give one report per group. With several recipients of the same report, one assignment must serve them all. For interdependent actions [check the choices together](https://fpf.tools/C.32.LCA:4.4). If the message itself changes what the recipient may do, [rebuild the choices under its actual terms](https://fpf.tools/A.6.B:4.5).
+If the test passes, try to express each group distinctly using claims supported throughout it (§4.3). Take what the recipient needs to distinguish and compare the members. Where values differ, report the alternatives, bound their range or use a condition all meet. Try combining such claims. If the reports distinguish the groups, the terms permit them and the recipient can interpret them in time, the recipient can identify the group and recover the required answer, a suitable action or the full choice, as agreed. When groups share a report, repeat the recipient’s test on their union. For finite lists try assigning each group a report the author can produce in time. Check the terms and support for the whole assignment. Trying all such assignments covers every deterministic reporting rule because each must give one report per group. With several recipients of the same report, one assignment must serve them all. For interdependent actions [check the choices together](https://fpf.tools/C.32.LCA:4.4). If the message itself changes what the recipient may do, [rebuild the choices under its actual terms](https://fpf.tools/A.6.B:4.5).
 
 For a proposed viewing with both endpoints available, identify each episteme under C.2.1 by its
 
@@ -162,21 +162,21 @@ Directly authored Y can qualify as a view without establishing an A.6.3 source-t
 
 **Direct viewing.** Y is constructed from X and fixed configuration only. The declaration names the claim selection or rewriting rule and any loss. No generic correspondence object is required.
 
-**Correspondence-mediated viewing.** Y depends on several source epistemes or on relations between their claim-bearing contents. Recover each direct correspondence, realization, trace, equivalence, or consistency relation under its governing pattern before using it. Then identify the C.2.1 episteme that states or describes those relations if the construction must cite it.
+**Correspondence-mediated viewing.** Y depends on several source epistemes or on relations between their claim-bearing contents. Take a claim you want to include. Check what it concerns in its source and in Y. Now examine each inference that combines claims from several sources. Which entities, conditions or versions would it need to match? Trace each claim back to what it describes and test the proposed match. Recover each direct correspondence, realization, trace, equivalence, or consistency relation under its governing pattern before using it. Then identify the C.2.1 episteme that states or describes those relations if the construction must cite it.
 
 Plain `correspondence model` may name that claim-bearing episteme. It is not a public `U.CorrespondenceModel` kind. A graph edge or table cell may state or support a correspondence claim; its presence does not establish that the relation obtains. Judge the content and any evidence under the relation's governor and A.10. If a needed relation lacks a governor, return the missing-relation blocker or use A.6.RCD.
 
 The viewing declaration cites the source epistemes and correspondence claims on which Y depends. If Y asserts facts about a correspondence episteme, evidence, or evaluation result, those assertions belong to Y's claim content and follow C.2.1's identity rule. The cited objects remain independently identified, and the assertions still require the support specified by the viewing law.
 
-**What must be the same across several claims?** Suppose a reader needs one configuration meeting several requirements. Start with the configurations linked to the first requirement as meeting it. For each further requirement keep only those that meet it too. Any survivor meets them together. To establish that none does, check that the configurations and links cover all possibilities (C.37.MM §4.2).
+**What must be the same across several claims?** Suppose a reader needs one configuration that meets several criteria. Check what each link establishes. If it identifies only a design element, trace that element into the configurations that use it. Establish from the design or from evidence of operation which of those complete configurations meet the criterion under the conditions in question. Check what else has to be the same across the tests. If one setting must serve throughout, compare configuration and setting together. If each test permits a fresh setting, check that the performer can select and apply it with the information and time then available. Start with the candidates shown to meet the first criterion. For each further criterion keep only those shown to meet it too. Any survivor meets them together. A missing link can leave a candidate’s eligibility open. To establish that none qualifies, cover all possible candidates and show that each fails at least one criterion (C.37.MM §4.2).
 
-**What if we have only totals?** Among the same `N` distinct configurations, `nᵢ` meet requirement `i`. How many meet them all?
+**What if we have only totals?** Decide what counts as one candidate. For tests of the configurations themselves, count each configuration once. If one setting must pass every test of a configuration, count each permitted configuration–setting pair once instead. The bounds then count pairs. To count the configurations for which some setting works throughout, group the successful pairs by configuration and count each group once. Totals alone can leave this grouping unknown. Totals that allow a fresh setting for each test may not answer the question. Among the same `N` distinct candidates, `nᵢ` meet criterion `i`. How many meet them all?
 
 `max(0, N − Σᵢ(N − nᵢ)) ≤ number meeting all ≤ minᵢ nᵢ`.
 
-Each requirement rules out `N − nᵢ`. Together the exclusions can remove at most their sum. The smallest group meeting any one requirement limits the total. With only these totals, both bounds are attainable. For the lower bound, assign each requirement’s exclusions to distinct configurations, using those still eligible first. For the upper bound, use one fixed list. Let its first `nᵢ` meet requirement `i`. Known links can tighten either bound. See FPF.Reference §16.7.2 for a decision from trial counts.
+Each criterion rules out `N − nᵢ`. Together the exclusions can remove at most their sum. The smallest group meeting any one criterion limits the total. With only these totals, both bounds are attainable. For the lower bound, work through the criteria. For each, exclude distinct candidates, starting with those that have survived so far. For the upper bound, use one fixed list. Let its first `nᵢ` meet criterion `i`. Known links can tighten either bound. See FPF.Reference §16.7.2 for a decision from trial counts.
 
-**Which combinations can we promise?** Suppose a catalogue pools the requirements met by a finite nonempty set of fixed configurations. A configuration qualifies exactly when it meets every requirement in a request. What will be known when it must be chosen?
+**Which combinations can we promise?** Suppose a catalogue covers a finite nonempty set of fixed configurations. It lists each criterion met by at least one of them. A configuration qualifies for a request exactly when it meets every criterion in that request. What will be known when it must be chosen?
 
 If the supplier learns the request first, each permitted request can use a different configuration. In a finite family, test the requests that no other strictly contains (C.29.PO §4.2.1). Their solutions cover their subsets. One failure defeats the promise. For a choice in advance, test the union of all possible requests. With partial notice test the union still possible on each signal. One configuration must cover that whole union since it must work whichever request follows. A proof of coverage may leave the supplier unable to name a configuration. To supply one, keep or recover the links that let the chooser identify it in time (§§4.1, 5.5).
 
@@ -204,7 +204,7 @@ A composition requires the middle episteme to match. A claim that two routes yie
 
 For ordinary use, this can be enough:
 
-> For a hazard review of Plant-7 in configuration C, copy from its description X to summary Y the hazards and linked mitigations with their conditions. Omit maintenance costs unless a retained claim depends on them. Check that X supports every claim in Y.
+> State what the recipient needs to recover about the same subject. Give the source, the rule for selecting or combining its claims and any other grounds used. Keep the conditions each retained claim depends on. Check what the source warrants in the summary. Then work back from what the recipient needs. Could a required item have disappeared because a related entry was absent? State any relevant loss and when it is acceptable (§§4.1–4.3).
 
 Add a reusable declaration, explicit mathematical arrow, correspondence episteme, evaluation result, work occurrence, production claim, or publication objects only when a named receiving work or decision depends on that object.
 
@@ -212,7 +212,7 @@ Add a reusable declaration, explicit mathematical arrow, correspondence episteme
 
 #### A.6.3:5.1 - Safety-focused system description
 
-The reviewer of plant S needs to know which hazards have a documented mitigation for the configuration under review. The source description X covers several configurations. Construct Y by selecting the hazards for the requested configuration and tracing each proposed mitigation to the conditions under which X links it to that hazard. A mitigation listed solely for another configuration leaves support open in this one. Y can report that gap. Both epistemes concern plant S. The selection rule and its conditions explain what the resulting account establishes. If the reviewer also commissions a `U.View` under safety viewpoint P, resolve P and establish `EpistemeViewpointConformanceRelation(Y,P)`.
+The reviewer of plant S needs to know which hazards have a documented mitigation for the configuration under review. The source description X covers several configurations. Construct Y by selecting the hazards for the requested configuration and tracing each proposed mitigation to the conditions under which X links it to that hazard. A mitigation listed solely for another configuration leaves support open in this one. In Y keep the hazard and qualify what can be claimed about its mitigation. To report an absence in X itself, check all relevant parts of X and state the scope searched. That finding concerns the source and need not imply that the plant lacks protection. Both epistemes concern plant S. The selection rule and its conditions explain what the resulting account establishes. If the reviewer also commissions a `U.View` under safety viewpoint P, resolve P and establish `EpistemeViewpointConformanceRelation(Y,P)`.
 
 #### A.6.3:5.2 - Directly authored view
 
@@ -230,13 +230,13 @@ A later publication occurrence makes Y available through a TechCard form. Y is c
 
 #### A.6.3:5.5 - Cross-model coverage
 
-Requirements episteme R and design episteme D concern system S. Realization relations connect requirements to design elements. A correspondence assertion episteme states those occurrences.
+Episteme R states criteria for the intended behaviour of system S. Episteme D describes its design. Realization relations connect the criteria to design elements. A correspondence assertion episteme states those occurrences.
 
-Receiving episteme Y selects only requirements with an obtaining realization relation. A.6.3 records the correspondence-mediated construction from the sources to Y; the assertion episteme and matrix representation remain separate from the realization occurrences.
+Receiving episteme Y selects only criteria with an obtaining realization relation. A.6.3 records the correspondence-mediated construction from the sources to Y; the assertion episteme and matrix representation remain separate from the realization occurrences.
 
-**What can a successor choose from the list?** Y lists A, B and C. The same list could come from three configurations, each meeting a different requirement and no others. In fact P meets just A and B, Q just B and C, and T just A and C. These are all the configurations. Checking those links once lets us promise any listed pair when we can select after learning the pair (§4.5). To supply the matching configuration, keep or recover which one meets each pair.
+**What can a successor choose from the list?** Y lists A, B and C. The same list could come from three configurations, each meeting a different criterion and no others. Suppose the only available configurations are P, Q and T and we have checked all three as complete systems under the same operating conditions. P meets just A and B, Q just B and C, and T just A and C. On that basis we can promise any listed pair if we can select after learning the pair (§4.5). To supply the matching configuration, keep or recover which one meets each pair.
 
-Now a user asks for all three. Only P meets both A and B. It fails C. The list would be identical if P also met C. Can we make P meet C while retaining A and B? If the next proposal names P, who selected it? A tool may have done so before presenting the task. Compare the alternatives the developer saw, the developer’s first proposal and what the tool submitted (§4.6).
+Now a user asks for all three. Only P meets both A and B. It fails C. The list would be identical if P also met C. Can we make P meet C while retaining A and B? If the next proposal names P, who selected it? A tool may have done so before presenting the task. Compare the alternatives the developer saw, the developer’s first proposal and what the tool submitted (§4.6 and A.6.1 §4.5.1).
 
 #### A.6.3:5.6 - Retargeting boundary
 

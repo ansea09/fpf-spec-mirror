@@ -6,12 +6,12 @@ section_id: "E.4.PFIP:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.PFIP/E.4.PFIP__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.4.PFIP — Principle-Framework Publication Integration and Preservation"
   - "E.4.PFIP:5 — Archetypal Grounding"
-line_start: 119469
-line_end: 119486
+line_start: 119855
+line_end: 119872
 dependencies:
   - "C.2.1"
   - "C.33"
@@ -33,7 +33,7 @@ keywords:
 
 **One form split into two.** One predecessor pattern-text form is split into two candidate forms. The accepted split decision names all three expressions. The complete predecessor inventory allocates a shared working-situation claim to both candidates, three predecessor claims to one candidate pattern card, and one obsolete tool instruction to an accepted content-retirement decision.
 
-A predecessor non-use warning appears in neither candidate. Retiring the old form does not retire the warning, so the missing line blocks preservation until the warning is restored or its content change or retirement is accepted.
+The predecessor warns readers when the method does not apply. Check both new entries at the point where readers decide whether to proceed. A different instruction that lets them recognise the same exception in time preserves the predecessor warning’s use. Here neither entry does so. The split authorised no change to that use. Report the loss. It blocks the preservation claim until repaired or until an authorised decision changes or retires that content.
 
 **Architecture diagram.** One FPF architecture-diagram form is replaced one-to-one by a candidate diagram for the same orientation use. The diagrams have no useful line diff. The maintainer uses the FPF pattern that defines or constrains that diagram form to select named framework parts, dependency edges, and legend distinctions for the inventory. They use `C.33` to record captured and lost structure and `C.34` to record the declared correspondence.
 

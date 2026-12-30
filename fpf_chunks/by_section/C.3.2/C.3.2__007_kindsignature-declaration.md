@@ -6,12 +6,12 @@ section_id: "C.3.2:5"
 section_title: "KindSignature Declaration"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.2/C.3.2__007_kindsignature-declaration.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.3.2 — Kind Intent, Membership Judgment, and Extension"
   - "C.3.2:5 — KindSignature Declaration"
-line_start: 62568
-line_end: 62584
+line_start: 62722
+line_end: 62738
 dependencies:
   - "A.14"
   - "A.2.6"
@@ -29,7 +29,7 @@ keywords:
 
 ### C.3.2:5 - KindSignature Declaration
 
-Author a reusable `KindSignature` when needed for reuse or reliance and no suitable declaration is available. Its claim content declares:
+Author a reusable `KindSignature` when needed for reuse or reliance and no suitable declaration is available. If the distinction is yours to devise, start with what the recipient must learn or do. Group cases the recipient cannot yet tell apart. For a list or count, try varying which candidates qualify and see whether the required names or total would change (§7). For an action, try the permitted choices on each group. Where no common action works, use the conditions that rule out the alternatives to propose a distinction the recipient can apply (C.3 §5). When an existing rule governs, recover that rule and its range. The declaration specifies:
 
 - the exact kind that is its `EntityOfConcern`;
 - the candidate `ValueKind` or exact value interpretation admitted as input;

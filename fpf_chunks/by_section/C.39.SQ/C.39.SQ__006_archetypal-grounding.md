@@ -6,12 +6,12 @@ section_id: "C.39.SQ:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SQ/C.39.SQ__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.SQ — Evaluate and Improve a Synthesis"
   - "C.39.SQ:5 — Archetypal Grounding"
-line_start: 99341
-line_end: 99401
+line_start: 99693
+line_end: 99753
 dependencies:
   - "A.19.ECS"
   - "C.16"
@@ -62,13 +62,13 @@ Could a pupil still do both jobs? Someone who knows that a common shift cancels 
 
 **Who chose the observations (§4.2)?** A teacher replaces “Find out which observations the theory would need” with “Explain the observations supplied”. The pupil may explain every observation correctly. This leaves open whether the pupil could identify a missing measurement. Before showing the readings, ask what to measure and why. If deciding *when* to investigate matters, even that question supplies a cue. Observe an occasion to initiate the investigation. Establish what the class's work warrants before using the mark to assign responsibility for an actual survey (§4.5).
 
-**Which operation does the name suggest (§4.3)?** A pump display calls a pressure reading a “control signal”. Will the operator try to change the indicated state by reproducing the reading? Find where the signal goes. If an adjustment changes only the displayed pressure, correct the instruction and distinguish the indication from the command at the point of use. The wording suggests an error to investigate. We still need to observe which action the operator takes.
+**Which operation does the name suggest (§4.3)?** A pupil used to adding changes from the first point might read “known starting value” as a reason to seek a measurement there. Suppose only the last point has a known elevation. Can the pupil start there? Follow the traverse backwards, reversing the signs (§5.1). In the leaflet say “start at any point in the stretch whose elevation you know”. For the music class start at any note in the stretch whose pitch is known. To find out what the wording actually prompts, observe where pupils start before showing them a direction or a worked solution.
 
 #### C.39.SQ:5.4 - What separates 3 from 4 and 4 from 5?
 
-Here are examples to try against the evidence required for 4 in §4.4. In the middle column, identify the usable part before awarding 3. A mistaken attribution or an inaccessible instruction may defeat even that part. For the last column, first establish sufficiency, including the repair of the indicated limit. Ask whether the further gain was wanted, required or irrelevant. Only a valued gain beyond the requirement can justify 5.
+Here are examples to try against the evidence required for 4 in §4.4. In the middle column, identify the usable part before awarding 3. A mistaken attribution or an inaccessible instruction may defeat even that part. For the last column, first establish sufficiency, including the repair of the indicated limit. Establish who would benefit from the gain and why it matters for this evaluation. If the work depends on it or the assignment already calls for it, include it in the judgement for 4. For 5 identify a worthwhile gain beyond that point and compare its cost.
 
-| Property | Where a partial answer might stop | What more could matter after the requirement is met? |
+| Property | Where a partial answer might stop | What else might help once the practitioner can do the job? |
 |---|---|---|
 | Purpose | A handbook helps readers check a proposed team but always supplies one, even when readers must also select a team. | Readers can also renegotiate a constraint that would prevent selection. |
 | Extent | Separate uses covered but a joint use left out. | A justified extension to a previously excluded population. |

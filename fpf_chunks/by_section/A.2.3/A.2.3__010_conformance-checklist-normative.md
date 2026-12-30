@@ -6,12 +6,12 @@ section_id: "A.2.3:7"
 section_title: "Conformance Checklist (normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.3/A.2.3__010_conformance-checklist-normative.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.3 — U.PromiseContent — Promised Outcomes and Acceptance Criteria"
   - "A.2.3:7 — Conformance Checklist (normative)"
-line_start: 6837
-line_end: 6917
+line_start: 6931
+line_end: 7011
 dependencies:
   - "A.2.2"
   - "A.2.8"
@@ -64,13 +64,13 @@ Resource and time actuals belong to the performed `U.Work` occurrence under A.15
 When delivery depends on provider ability, use the A.2.2 qualified ability claim about the provider System and the separate capability-fit predicate for the planned delivery work. Do not insert capability into promise-content identity or infer capability or fit from a system-role designation or assignment.
 
 **CC-A2.3-9 (Edition and promise-use interval).**
-A change to `content`, `promisedOutcomeSpecRef`, or `effectiveReferenceScheme` creates a new promise-content episteme edition under the C.2.1 identity rule. Each `PromiseContentUse` occurrence has one promise-content edition and one delivery-work occurrence as participants and `PromiseUseIntervalSlot` as its temporal qualifier; an untyped `version` or `timespan` entry fills none of those positions.
+A change to `content`, the `OutcomeSpec` designated by `promisedOutcomeSpecRef`, or `effectiveReferenceScheme` identifies another promise-content episteme under C.2.1. To claim a successor edition, establish the historical link too. Each `PromiseContentUse` occurrence has one promise-content edition and one delivery-work occurrence as participants and `PromiseUseIntervalSlot` as its temporal qualifier; an untyped `version` or `timespan` entry fills none of those positions.
 
 **CC‑A2.3‑10 (Lexical rule).**
 Apply E.10 **L-SERV** and **A.6.P:4.11a** only when *service* or access-like wording occurs in a relied-on FPF claim, recommendation, decision, gate, assurance, publication, or reuse and hides the concrete subject, participant, predicate, kind, permission, Work occurrence, or next route. The author **MUST** name that hidden choice or stop the relied-on use; quoted, historical, illustrative, and harmless ordinary wording is outside this rule.
 
-**CC‑A2.3‑11 (No mereology).**
-Do **not** place a promise content clause in PBS or SBS, or treat it as a part or component. Structural assemblies live in PBS and SBS; the promise clause is an episteme (A.2.3). For hidden service referents, see CC-A2.3-10.
+**CC‑A2.3‑11 (Promise clauses and the whole they belong to).**
+A promise content clause is an episteme. Do **not** list it in a system’s PBS or SBS as a component of the system, including a system that provides access or delivery. To decide whether the clause is part of a larger episteme, apply that episteme’s rule for incorporating claims (A.1 §§4.3, 4.5). For hidden service referents, see CC-A2.3-10.
 
 **CC-A2.3-12 (Plan, work, and evidence stay distinct).**
 Planned-work windows and calendars are content of `U.WorkPlan` (A.15.2). Performed delivery belongs to `U.Work` (A.15.1). Exact affected referents, pre-work and post-work states, and direct actual-change, production, delivery, or acceptance relations remain separate. Evidence epistemes and evidence-use relations support assertions about those facts; they are not slots or parts of the Work occurrence.

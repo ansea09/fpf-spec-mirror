@@ -6,12 +6,12 @@ section_id: "C.39.WI:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WI/C.39.WI__011_rationale.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
   - "C.39.WI:10 — Rationale"
-line_start: 101304
-line_end: 101309
+line_start: 101660
+line_end: 101665
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"
@@ -25,5 +25,5 @@ keywords:
 
 C.39.MF selects the subject of Method development once a relevant difficulty is visible. C.40.NP continues from an achieved result. The recurring contribution here connects discovery across actual or credibly anticipated work, whole-burden comparison, diagnosis of the needed change, implementation and return. That connection lets a practitioner decide what deserves methodological attention before selecting a familiar repair.
 
-The same construction can support an enterprise practice, a domain repertoire or a transdisciplinary framework. Their objects, professional Methods and maintenance duties differ; framework level is not a rank of the work's importance. Developing a framework is worthwhile only when its contribution reaches the intended users under obtainable conditions.
+The same construction can support an enterprise practice, a domain repertoire or a transdisciplinary framework. Their objects, professional Methods and maintenance duties differ; framework level is not a rank of the work's importance. Developing a framework is worthwhile only when the intended users can get and use its contribution with the time, preparation and support they can obtain.
 

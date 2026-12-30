@@ -6,12 +6,12 @@ section_id: "C.28.IE:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.IE/C.28.IE__003_problem.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.28.IE — Intervene and Keep the Evidence Needed Later"
   - "C.28.IE:2 — Problem"
-line_start: 78112
-line_end: 78115
+line_start: 78266
+line_end: 78269
 dependencies:
   - "C.11.DUA"
   - "C.28.CM"

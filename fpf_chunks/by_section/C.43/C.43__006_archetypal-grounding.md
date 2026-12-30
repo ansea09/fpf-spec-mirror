@@ -6,12 +6,12 @@ section_id: "C.43:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43/C.43__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.43 — Control a Process: Coordinate Planning and Correction"
   - "C.43:5 — Archetypal Grounding"
-line_start: 110462
-line_end: 110642
+line_start: 110828
+line_end: 111010
 dependencies:
   - "A.12"
   - "C.11"
@@ -68,7 +68,7 @@ Now suppose both durations include the same one-hour inspection. Its result meet
 
 Suppose the repair must start at 10:00. By 10:00 the specialist can receive and interpret the inspection report and choose the right one of two procedures. The specialist can carry out either in the three hours reserved. With these timings, an authorized team can promise both deliveries before the inspection.
 
-Now suppose the two procedures need incompatible first operations at 10:00 and only the inspection report can tell the specialist which to use. If the report arrives at 10:15, the specialist has time for either procedure and no reliable way to choose at 10:00. The team could arrange for the specialist to receive and interpret the finding before starting. Alternatively, could both procedures begin with the same work? Check whether that work would allow time to receive the finding at 10:15, interpret it and choose while still leaving enough time to finish either repair by 13:00. The useful deadline for the finding depends on when the work has to diverge and how long the specialist needs to act on the information.
+Now suppose the two procedures need incompatible first operations at 10:00 and only the lab’s reading of the inspection data can tell the specialist which to use. The specialist can collect the data but needs the lab report to interpret them. Either procedure fits the three hours from 10:00 to 13:00. If the report arrives at 10:15, the specialist cannot choose reliably at 10:00. Waiting for the report leaves only two hours and forty-five minutes, even before allowing time to interpret it. The team could arrange for the specialist to receive and interpret the finding before starting. Alternatively, try revising the procedures. Look for preparation both need that could begin before either irreversible step. Check whether doing that work first would allow time to receive the finding at 10:15, interpret it and choose while still leaving enough time to finish either repair by 13:00. The useful deadline for the finding depends on when the work has to diverge and how long the specialist needs to act on the information.
 
 When the distinct work requires seven hours, possible changes include obtaining another qualified hour usable on the work in time, agreeing with the affected recipient on a different scope or deadline, or asking the authorized participant to choose which consequence to accept.
 
@@ -113,7 +113,9 @@ If the service overwrites the schedule on every revision, the final record alone
 
 With that evidence available, compare buying diagnosis, practising the judgement and reserving help for exceptions. An expert can detect the need for revision today. Would the team learn to do it while the expert was doing all the comparisons? A change of order can be visible before the reason is known. If it is the only available sign, can the service cover every change that could call for review (§4.2)? If every job would qualify, compare reviewing them all with improving the evidence.
 
-Suppose the team can reserve two practice periods a week and expert feedback for six weeks while keeping existing commitments. It values the expected gain in independent judgement above other uses of the time. The adviser recommends keeping delivery support and practising the missing comparison. The team accepts and reserves the time. Begin with feedback, then leave it to the team to notice the need among ordinary cases. Check on fresh work under the support conditions expected later. An AI assistant can supply contrasts or perform calculations. Establish who selected the relevant assumption, what distinguished its failure from an error in calculation and which judgement the receiving work confirmed.
+Suppose the team can reserve two practice periods a week and expert feedback for six weeks while keeping existing commitments. It values the expected gain in independent judgement above other uses of the time. Before recommending practice, the adviser looks for evidence of what the team noticed and checked in ordinary cases before anyone suggested comparing schedules. Without such evidence, it remains unclear whether the team noticed the need on its own.
+
+The adviser recommends keeping delivery support and practising the comparison. The team accepts and reserves the time. In practice, let the team decide which cases call for comparison before the expert gives feedback. Leave that choice open again on later occasions. Check on fresh work under the support conditions expected later. An AI assistant can supply contrasts or perform calculations. Establish who selected the relevant assumption, what distinguished its failure from an error in calculation and which judgement the receiving work confirmed.
 
 **Can the team choose both times?** For the last two periods the adviser undertakes to get the team to practise both reconstructing the original order and judging whether it could have met the deadline. One exercise gives practice only in reconstruction, the other only in judging feasibility. Either exercise can be repeated. The team will choose and finish one offered exercise per period. In the last period only the missing exercise will do. If the adviser will learn which one the team completed first, both can be offered initially (§4.8).
 
@@ -179,7 +181,7 @@ A pump’s pressure rises while a bypass returns all the extra flow. Station del
 
 **How much power is left for the next run?** Two drives account for all the station’s demand. The limit is 11 kW averaged over one specified ten-minute period. At the midpoint we can set the total power for the remaining five minutes. One display shows 6 kW averaged over the preceding ten minutes, the other shows 4 kW over the preceding five. These are time means. Could we run at 9 kW for the rest of the period?
 
-The first drive can draw anything from 0 to 10 kW. Its means over the two successive five-minute intervals add to 12 kW. Its mean during the five minutes that count could be as low as 2 or as high as 10. It could have run first at 10 and then at 2, or in the reverse order. Together the drives could therefore have averaged 6 to 14 kW in the first half. At the upper end we can still use **8 kW** for the second half, since (14 + 8)/2 = 11 (§4.1.1).
+The first drive can draw anything from 0 to 10 kW. Its means over the two successive five-minute intervals add to 12 kW. Its mean during the five minutes that count could be as low as 2 or as high as 10. It could have run first at 10 and then at 2, or in the reverse order. Suppose both histories of the first drive are compatible with the second drive’s reported mean and the station’s operating limits. The combined mean in the first half then lies between 6 and 14 kW, and both extremes are possible. At the upper end we can still use **8 kW** for the second half, since (14 + 8)/2 = 11 (§4.1.1).
 
 To use 9 we need the first half’s combined mean to be at most 13. The first drive’s contribution must then be at most 9. Was its mean in the five minutes **before** the period at least 3? That single answer would settle the choice. Adding the two displayed values would have allowed 9 whatever the answer.
 

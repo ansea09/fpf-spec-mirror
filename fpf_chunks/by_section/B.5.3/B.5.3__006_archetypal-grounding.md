@@ -6,12 +6,12 @@ section_id: "B.5.3:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.3/B.5.3__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.3 — Interpret Domain Vocabulary for an FPF Claim (Domain-Concept Bridge)"
   - "B.5.3:5 — Archetypal Grounding"
-line_start: 57241
-line_end: 57280
+line_start: 57327
+line_end: 57366
 dependencies:
   - "A.13"
   - "A.15"
@@ -47,7 +47,7 @@ keywords:
 An engine report uses “system” for the working gas. The equipment register uses it for the engine. Which energy transfers belong in the engineer’s balance? First recover the boundary used in the source.
 
 * During a closed-valve part of the cycle a fixed mass of gas expands against the piston. For a balance on that gas, work done on the piston crosses the system boundary. For a balance on gas and piston together, the same exchange is internal. Use the boundary of the subject whose energy change the engineer needs.
-* “Macrostate” can denote a state description or characteristic bundle over pressure, volume, temperature and particle amount. State the scheme and units.
+* “Macrostate” can denote a state description or characteristic bundle over pressure, volume, temperature and particle amount. State the scheme and units. For a balance, trace each value to its observation, derivation or assumption. For each state of the fixed mass of gas, check that the values describe that sample at the intended time. Convert units and reconcile conventions before combining values. Keep the balance conditional on any assumptions.
 * In [Reynolds and Colonna's control-volume formulation](https://www.cambridge.org/core/books/abs/thermodynamics/control-volume-energy-analysis/420AFDFE9F5A1CA8ACE69378F42A4F2A), "control volume" denotes a selected region of space. Identify its boundary and the matter and energy transfers across it considered by the model. An engineer could say, “If we choose the outer surface of this casing as part of our control-volume boundary, heat leaving through that surface counts as an outward transfer in our energy balance.”
 
 
@@ -78,7 +78,7 @@ Here the increase is 32 ms. An upper bound below 32 ms on the increase in the re
 | Anti-Pattern | What it looks like | Better FPF move |
 | :--- | :--- | :--- |
 | **Subtype explosion** | Every domain expression becomes a new root kind. | Keep the source-local wording when it suffices. Use C.3 for a needed kind and E.24.UK for a proposed durable public FPF U-kind. |
-| **Magic synonym** | A table says "sensor = component" and is treated as identity or permission. | Recover each local claim and the FPF value used. If two distinct cells must be related, test the F.9 relation and judge the named use separately. |
+| **Magic synonym** | A table says "sensor = component" and is treated as identity or permission. | Recover each local claim and the FPF value used. Does “sensor” identify the device, a measurement capability, a publication about the sensor or the assignment of a system to the sensing role? If two distinct cells must be related, test the F.9 relation and judge the named use separately. |
 | **Role-for-everything** | Evidence, status, local meaning, responsibility, and document use are all called roles. | Apply E.10.ROLE, then name the value or relation and use the pattern that defines or constrains it. A local system-role kind or assignment is only one possible result. |
 | **Description collapse** | A diagram label is treated as the entity, interface, or method. | Keep entity, description episteme, conventions for reading the representation, and publication form distinct. |
 

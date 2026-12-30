@@ -6,12 +6,12 @@ section_id: "C.33:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.33/C.33__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.33 — Assess Structural Information for Architecture Use"
   - "C.33:5 — Archetypal Grounding"
-line_start: 93418
-line_end: 93439
+line_start: 93621
+line_end: 93642
 dependencies:
   - "A.22"
   - "A.6.3.NAR"
@@ -58,17 +58,17 @@ C.33 assesses what selected structure a partial carrier captures, what it leaves
 
 To answer which interfaces actually use event-carried integration, inspect evidence about the installed interfaces. A verified as-built inventory attached to the same record can already supply it. Use C.30.AD for the architecture description or C.32.ADR for the decision record. Reopen the decision under C.32.PAD if the rule itself needs to change.
 
-Episteme case. A relation graph records observed dependencies and inferred module roles. Identify the basis for each relation used in the answer and which regions the inquiry covered. The same graph can contain confirmed relations and leave other modules unexamined. Record the consequential gap, including runtime or deployment relations the graph cannot reveal.
+**What does the graph justify?** A graph records observed dependencies and links them to inferences about module roles. Follow a proposed role back to the dependencies cited for it. Could the same observations support another role? If the graph omits the grounds for choosing between them, look for those grounds in the underlying analysis. The graph can establish which observations the author cited even if the role remains uncertain. To judge the modules themselves, establish the basis for each relation used in the answer and which regions the inquiry covered. The same graph can contain confirmed relations and leave other modules unexamined. Record the consequential gap, including runtime or deployment relations the graph cannot reveal.
 
 The graph can inform `C.34` preservation checks or be assessed under `C.35` for its next architecture use; it does not by itself prove an internal-belief claim, qualify as release evidence, or establish full architecture adequacy.
 
-Neural architecture case. A neural-network architecture review says a model changed attention, SSM block, router, cache placement, pruning mask, and distillation path. C.33 recovers the selected structures and changes being described: dataflow relation, path-selection relation, memory placement, cache placement, and block substitution. A change of router weights can leave the available paths intact. Establish which paths the routing rule, mask and execution conditions permit. Compare the paths selected on the same inputs, including any random inputs. Matching runs can leave different paths available.
+**Did the available paths change?** When a review reports a change to a router, follow an input to the operation that chooses the path (§8). A change of router weights can leave the available paths intact. Establish which paths the routing rule, mask and execution conditions permit. Compare the paths selected on the same inputs, including any random inputs. Matching runs can leave different paths available.
 
 C.33 separately names affected characteristics such as latency, compute, memory, and robustness. Retain clear source-local meanings. Use `C.30.STRAT`, `C.30.TFS-REL`, `C.31`, `C.32`, `C.16` or `C.32.ACE` when a structure, relation or characteristic needed for the current claim remains unresolved.
 
 Architecture narrative case. A team narrative says "we moved from candidate A to candidate B because data custody forced placement P and made latency trade-off T acceptable." C.33 records the structural content and decision context the narrative captures: the move from candidate A to candidate B, data-custody constraint, placement constraint, and trade-off.
 
-The narrative gives the stated reason for the change. To identify who chose B, establish who selected it and, for a choice attributed to the team, why that act counts as the team's decision. To report the grounds they relied on, establish how the explanation relates to that decision. An authoritative account can supply both answers. To use B under a tighter latency limit, establish that its latency meets the new limit under the intended load. An existing validated bound can settle that question. If both A and B remain eligible and the commission calls for choosing between them, compare them under the criteria that decide this choice. To establish which placement was installed, check applicable as-built evidence. Use the evidence already in the account when it settles the question.
+The narrative gives the stated reason for the change. To identify who chose B, look for a record or witness of the choice. For a team decision check whose act counted under the rule in force then. For a project commitment also establish which act made it binding. Look for evidence of how the stated reason entered the choice, such as a comparison showing why A was set aside. A condition could have been discussed and dismissed. Use the original account directly where it establishes these facts. To use B under a tighter latency limit, establish that its latency meets the new limit under the intended load. An existing validated bound can settle that question. If both A and B remain eligible and the commission calls for choosing between them, compare them under the criteria that decide this choice. To establish which placement was installed, check applicable as-built evidence. Use the evidence already in the account when it settles the question.
 
 The account is sufficient when it establishes what the carrier supports for the intended use. A further claim may need an architecture description, view, evaluation, evidence, decision or authorization under its own rule; C.33 identifies the missing structural contribution and returns that question to the applicable pattern.
 

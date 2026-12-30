@@ -6,12 +6,12 @@ section_id: "C.37.MP:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MP/C.37.MP__008_bias-annotation.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.37.MP — Maintain a Method Representation Profile"
   - "C.37.MP:6 — Bias-Annotation"
-line_start: 95059
-line_end: 95070
+line_start: 95275
+line_end: 95286
 dependencies:
   - "A.10"
   - "A.3.1"
@@ -28,7 +28,7 @@ keywords:
 | --- | --- | --- |
 | artifact-as-Method bias | A diagram or playbook becomes the Method itself. | Return every row to the admitted Method or candidate account and current description edition. |
 | use-boundary collapse | One selection is reused for another action because the user, carrier, or Method is unchanged. | Give every receiver/action pair one complete embedded C.37 claim group and another row for another action. |
-| layer borrowing | Publication, provenance, evidence classification, or profile membership is treated as reliance or permission. | Keep the subject result, optional A.2.4 classification, reliance basis and any needed A.10 account, receiving conditions and actual action result separately recoverable. |
+| Grounds used for the wrong claim | Publication, provenance, evidence classification, or profile membership is treated as reliance or permission. | Keep the subject result, optional A.2.4 classification, reliance basis and any needed A.10 account, receiving conditions and actual action result separately recoverable. |
 | viewpoint reification | A management label creates a Work or forces different direct subjects into one Work. | Recover each subject under A.15.6; apply each claimed view's conformance separately and complete the same-action selection under C.37. |
 | plan-as-work bias | A representation of intended enactment is reported as performed Work. | Preserve WorkPlan status and return the failed or absent Work-dependent result. |
 | graph metaphor bias | Any connected Method material is called a graph. | Ground a mathematical graph claim in the formal object and correspondence; use `C.29` only for a remaining representation, transfer, or reliance question. |

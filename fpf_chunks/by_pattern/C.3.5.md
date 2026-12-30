@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.3.5.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.3.5 — KindAT — Intentional Abstraction Facet for Kinds (K0…K3)"
-line_start: 63215
-line_end: 63368
+line_start: 63371
+line_end: 63524
 dependencies:
   - "A.2.6"
   - "C.2.2"
@@ -51,7 +51,7 @@ keywords:
 
 Teams need a quick answer to a planning question: is this local kind intended as a curated instance-like cohort, a behavioral pattern, a formal invariant-bearing kind, or a kind considered up to structural equivalence? The answer can guide where declaration rigor and assurance effort are likely to pay off. An ordinary description of those planning needs is sufficient when a shared tag adds no useful distinction. If a structural match must survive further edits, check what the recipient can still choose (§3.4).
 
-**K0–K3 describe the intended treatment of a kind.** For L0–L4, compare what the models let you conclude about a fixed question under a shared interpretation ([B.5.MR §4.3](https://fpf.tools/B.5.MR:4.3)). A consistent revision that retains all earlier constraints and excludes a previously admissible answer narrows the possible answers. The same kind with the same K tag may occur in both models.
+**K0–K3 describe the intended treatment of a kind.** For L0–L4, compare what the models let you conclude about a fixed question under a shared interpretation ([B.5.MR §4.3](https://fpf.tools/B.5.MR:4.3)). A consistent revision that retains all earlier constraints and excludes a previously admissible answer narrows the possible answers. The same kind with the same K tag may occur in both models. When the test changes, check which answers it admits and excludes in both directions. To establish strict refinement, show that the revised model has a completion, that every completion under the shared interpretation satisfies the earlier constraints and that at least one earlier answer is now excluded (§9, K0). Use C.2.3 to assess what the notation lets the user express or compute.
 
 ### C.3.5:2 - Orthogonality and rationale
 
@@ -79,9 +79,9 @@ Teams need a quick answer to a planning question: is this local kind intended as
 
 **Cues.** A `KindSignature` may use controlled prose, behavioral obligations, or executable acceptance predicates.
 
-**Non-example.** A kind with stable explicit predicates and order relations belongs nearer K2.
+**Non-example.** If the planned work depends on explicit conditions that every member must meet and on the relation to narrower or broader kinds, consult K2 as well. An executable test of behaviour alone can still serve K1.
 
-**Planning.** Invest in making the signature criterion evaluable and in testing behavioral diversity. For a bridge that compares behavioral distinctions, its assertion states the demonstrated preservation and loss.
+**Planning.** Make the signature criterion evaluable. Identify what must still hold under the admitted variations in behaviour and check it across those variations. When action depends on incomplete information, vary what could already have happened by the time the performer has to act while keeping the available information the same (§9, K1). For a bridge that compares behavioral distinctions, its assertion states the demonstrated preservation and loss.
 
 #### C.3.5:3.3 - K2 — Formal kind/class
 
@@ -91,7 +91,7 @@ Teams need a quick answer to a planning question: is this local kind intended as
 
 **Non-example.** An informal cohort or role cue does not become K2 merely because it is stored in a schema.
 
-**Planning.** Develop the expression properties the receiving use needs under C.2.3; plan assurance across relevant subkinds and boundary cases. KindBridge assertions may support medium or high `CL^k` only from demonstrated signature/order preservation.
+**Planning.** Develop the expression properties the receiving use needs under C.2.3; plan assurance across relevant subkinds and boundary cases. For each added invariant, ask whether it could fail even when the broader criterion holds. If it concerns intermediate states, check the allowed sequences, including those with the same final result (§9, K2). KindBridge assertions may support medium or high `CL^k` only from demonstrated signature/order preservation.
 
 #### C.3.5:3.4 - K3 — Up-to-Iso
 
@@ -101,7 +101,7 @@ Teams need a quick answer to a planning question: is this local kind intended as
 
 **Non-example.** A class whose candidate identity matters beyond the declared structure is not K3.
 
-**Planning.** State which structure a correspondence must preserve. Show the correspondence and establish that the recipient accepts it for this use. Does the membership verdict survive the substitution? If the use also depends on particular conditions of the criterion, check each of those separately. A changed condition can leave the verdict intact. High `CL^k` requires grounds that the obtaining bridge preserves the relevant equivalence structure.
+**Planning.** Start with the membership rule and the job for which one representative will stand in for another. What must the recipient inspect or be able to change? Identify the parts, connections and designated positions this work depends on (§9). State which of these the correspondence must match. Show the correspondence and establish that the recipient accepts it for this use. Does the membership verdict survive the substitution? If the use also depends on particular conditions of the criterion, check each of those separately. A changed condition can leave the verdict intact. High `CL^k` requires grounds that the obtaining bridge preserves the relevant equivalence structure.
 
 **Will the recipient keep working on the result?** Recover the permitted operations on each representative. Include which parts the agent can select and change. Match each permitted choice to one that leaves corresponding results **with the rights and means for the next choice**. Can the agent identify and carry out a matching choice with the information available then? Before cases can be distinguished, one choice must work across them. If every step preserves the correspondence on these terms, repeat the match to carry across any finite sequence. For interchangeability check both directions on the same corresponding pairs. If a match fails, identify the property or permission on which it turned. Require that too in choosing a representative, restore the option separately or limit what the substitution promises. A fixed goal may still be reachable. For the case where the agent chooses the operation but cannot select its result, see [C.40 §4.12.1](https://fpf.tools/C.40:4.12.1).
 
@@ -164,10 +164,10 @@ These are planning cues, not default F values, R values, classification results,
 
 ### C.3.5:9 - Worked mini-examples (informative)
 
-- **K0.** `Account_US_GAAP_2025_Q1_Cohort`: suppose the approved quarter roster defines this cohort. Check the account identifier against that edition of the roster. Counting the confirmed entries answers a separate question.
+- **K0.** `Account_US_GAAP_2025_Q1_Cohort`: suppose the approved quarter roster defines this cohort. Check the account identifier against that edition of the roster. Counting the confirmed entries answers a separate question. An executable test can speed up this lookup. Check both inclusions against the roster, including accounts the test must exclude. Now ask which cohort accounts may be used. Suppose all were eligible and a new rule restricts use to some but not all of them. The permitted choices have narrowed while the cohort remains the same (§1).
 - **K1.** `RetrySafeRequest`: the declared criterion permits repeating a request after a lost reply without duplicating its intended effect. Check that property for the admitted failures, including a reply lost after the first execution completed.
-- **K2.** `Account`: use explicit posting and balance invariants, test relevant subkinds, and evaluate each candidate with the signature edition and slice.
-- **K3.** Treat two simple undirected graphs alike for this use if a one-to-one pairing of all vertices preserves adjacency both ways. A four-vertex path and a triangle with an isolated vertex both have three edges, yet no such pairing exists. A distinct-kind correspondence still needs its own grounds under C.3.3.
+- **K2.** `Account`: suppose a local rule requires the closing balance to equal the opening balance plus the signed entries for the period. For an account that must also stay nonnegative after every entry, test both rules. Start with 20. Withdraw 30 and deposit 40. The account closes at 30 but dips to −10. Reversing those entries gives the same closing balance and the account stays nonnegative. Use the signature edition and period that apply to each account. Check other relevant subkinds under their own rules.
+- **K3.** Treat two simple undirected graphs alike for this use if a one-to-one pairing of all vertices preserves adjacency both ways. A four-vertex path and a triangle with an isolated vertex both have three edges, yet no such pairing exists. The isolated vertex would need a partner with no neighbours, and every vertex of the path has one or more. A distinct-kind correspondence still needs its own grounds under C.3.3.
 
 **Now change the use.** A builder can attach one new leaf only at a designated vertex. Two four-vertex paths still match as plain graphs. If the designated vertex is an end on one and internal on the other, only the first can grow into a five-vertex path in one step. Ask the supplier to identify the attachment point and match that too. If any vertex is available on both paths, the original pairing carries every choice across. [C.40 §4.12.1](https://fpf.tools/C.40:4.12.1) shows when one representative can support further changes.
 

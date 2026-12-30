@@ -6,12 +6,12 @@ section_id: "G.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.1/G.1__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.1 — Author a Reusable CG-Frame Generator and Selector Kit"
   - "G.1:4 — Solution"
-line_start: 154691
-line_end: 155017
+line_start: 155177
+line_end: 155505
 dependencies:
   - "A.10"
   - "A.15.2"
@@ -112,7 +112,7 @@ GCoreLinkageManifest := ⟨
 **Core artefact:** `CGFrameReadyGeneratorKit := ⟨M1, M2, M3, M4, M5, M6⟩`, where each `Mi` is a **card** with an explicit I/O surface and stable identifiers.
 `CGKitId` identifies the versioned **kit manifest** (`CG‑Kit@CG‑Frame`) that lists the six card ids and the minimal wiring pins needed to treat the chassis as a reusable unit (this is **not** a shipping pack; shipping remains governed by `G.10`).
 
-Start with the result users must obtain on successive uses. For a shortlist, work back to what makes a candidate eligible, which source, transformation or generator can supply each needed alternative, and which source claims establish those properties. If the receiving work is only to declare agreed members, use G.5:4.4b to trace their inclusion to the agreement. An agreement can supply the members without generating or shortlisting candidates. In a reusable kit, describe separately any future choice its users will actually make. Decide which facts the kit can fix for its whole scope and which must be supplied afresh, including any choice left to the local user. Which jobs can the user still confuse when they must commit? If one alternative suffices, look for one they may use in all those jobs. If the kit must give the exact set, check for a difference in membership. Where a distinction is needed, show who can obtain it in time, which card carries it and how it affects selection. If it cannot be made, state what the kit can still deliver. When the intended result depends on a combination, identify the candidate at that scale and the conditions under which its parts can work together. Constituents that qualify separately can still form an ineligible combination.
+Start with the result users must obtain on successive uses. For a shortlist, work back to what makes a candidate eligible, which source, transformation or generator can supply each needed alternative, and which source claims establish those properties. If the receiving work is only to declare agreed members, use G.5:4.4b to trace their inclusion to the agreement. An agreement can supply the members without generating or shortlisting candidates. In a reusable kit, describe separately any future choice its users will actually make. To find what the kit can fix across jobs, take an input to the inclusion rule, selection or comparison and vary it within the agreed scope. Try a change that could reverse a verdict or undermine its grounds. Repeat for inputs that can change together. Trace each consequential difference to the source that could establish it. A rule or bound for the whole range can let you dispense with a local observation. Identify what has to be supplied afresh and any choice left to the user. Group the jobs by what that user can tell when they must commit. In each group, compare what would qualify on each job. If one alternative suffices, look for one they may use in all those jobs. If the kit must give the exact set, check for a difference in membership. Where a distinction is needed, show who can obtain it in time, which card carries it and how it affects selection. If it cannot be made, state what the kit can still deliver. When the intended result depends on a combination, identify the candidate at that scale and the conditions under which its parts can work together. Constituents that qualify separately can still form an ineligible combination.
 
 The chassis inventories the cards and their connections so readers can view them together. The specifications it cites define CN, CG, CHR, CAL and selection semantics.
 
@@ -155,13 +155,15 @@ M2 binds the harvested set to the chassis. When a use relies on coverage, cite G
 
 ##### G.1:4.2.3 - M3 — VariantPool (candidate inventory + emitter trace)
 
+**Where could a first candidate come from?** Choose a task the kit must cover. Work back from a required result to an operation that would supply it. Look in the accounts from M2 for a practice that already supplies this or part of it. Trace the proposed way forward through the local conditions of use. If a step is missing, look for another contributor or change where the work passes from one participant to the next (C.38 §4.1). For a missing operation use C.39.INV §4.1. Try the whole proposal on the original task and any earlier uses the change could disrupt. Check the terms still in force. Describe the way of generating candidates separately from the inventory below (§4.4).
+
 **What if all the proposals fail for the same reason?** Take a use the kit must serve. Where would the work first stop without the rejected means? [Look for another source of the effect needed there](https://fpf.tools/C.40.NU:4.2). Can the user capture it where an earlier step already produces it? Could [one action serve across all the situations](https://fpf.tools/C.39.INV:4.1) that the blocked step was meant to distinguish? Check whether the distinction itself is owed. Check the alternative together with the rest of the work. For repeated use, show how the kit can supply such an option and how the user can recognise when it applies. One option can cover several requests that the user cannot tell apart in time. A promise to return every eligible option requires recovering the differences in membership too.
 
 
 **Governs (kit surface):**
 
 * `VariantPoolId` bound to `CG‑FrameContext`
-* source, applicable edition and grounds for including each candidate in the pool. For a candidate generated for this pool, also retain the actual emitter, `EmitterPolicyRef` and applicable method or generator references. To replay a selection retain the exact pool or enough to regenerate it, including inputs and consequential random choices. For an imported proposal, distinguish its origin, where known, from the work of selecting it for this pool. Attribute a choice to a particular participant on evidence of that participant’s contribution.
+* source, applicable edition and grounds for including each candidate in the pool. For a candidate generated for this pool, also retain the actual emitter, `EmitterPolicyRef` and applicable method or generator references. To replay a selection retain the exact pool or enough to regenerate it, including inputs, consequential ordering and random choices. Recover the selection rule and its other inputs separately (§4.4.2). For an imported proposal, distinguish its origin, where known, from the work of selecting it for this pool. Attribute a choice to a particular participant on evidence of that participant’s contribution.
 * optional, per‑candidate **assurance preview pointers** (e.g., `PathSliceId?` and/or `SCRId?` when early assurance is recorded) and optional **QD/Open‑Ended scaffolding stubs** (only when introduced by explicit `GPatternExtension` blocks)
 
 **Guardrails (via G.Core):**
@@ -205,7 +207,7 @@ Use this branch of M4 when the recipient needs a shortlist. A completed selectio
 * `RefreshReadinessCardId` bound to `CGFrameLibraryId` (and thus to `CG‑FrameContext`)
 * `CGKitId` identifies the versioned kit manifest that binds `M1…M6` into a single reusable unit. The manifest MUST enumerate the card ids and MAY cite deprecations or edition changes issued under the governing definitions.
 * declared telemetry hooks (what signals are observed, with what pins)
-* declared RSCR wiring: which `RSCRTriggerKindId` are relevant (canonical ids), with minimal required payload pins. For a planned baseline, include the `A.15.2` WorkPlan reference and its local baseline locator; filling an independently declared position under `A.15.3` also requires the governing declaration reference, member designator and plan-local filling-row locator.
+* the changes to watch and the checks they could reopen. Start from a rule, finding or input a selection, generation step or declaration could depend on. Include what might have kept a candidate out of the pool. Try a revision that could alter the result or its grounds. Trace it to the affected uses. Record the corresponding `RSCRTriggerKindId` values under G.Core §4.3 with the minimum required payload pins. For a planned baseline, include the `A.15.2` WorkPlan reference and its local baseline locator; filling an independently declared position under `A.15.3` also requires the governing declaration reference, member designator and plan-local filling-row locator.
 
 **Boundary:** orchestration semantics are governed by `G.11`.
 M6 prepares *refresh‑readiness metadata* and wiring stubs; it does not define scheduling/priority heuristics.

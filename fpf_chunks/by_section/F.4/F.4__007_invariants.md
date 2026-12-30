@@ -6,12 +6,12 @@ section_id: "F.4:5"
 section_title: "Invariants"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.4/F.4__007_invariants.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.4 — SystemRoleKindDescription — Describing an Exact System-Role Kind"
   - "F.4:5 — Invariants"
-line_start: 146123
-line_end: 146136
+line_start: 146555
+line_end: 146568
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -52,10 +52,10 @@ keywords:
 3. **Description boundary.** The description is a `U.Episteme`; it is not the kind, candidate, classification judgment, assignment, holder system, capability, Method, Work, or status-use relation.
 4. **System range.** A candidate must independently pass A.1 as `U.System`. Use the local membership rule to determine which Systems qualify. Establish any restriction to personal, organizational or machine performance from that rule.
 5. **No hidden assignment.** Classification under a local kind neither creates nor proves a `U.SystemRoleAssignment` occurrence.
-6. **No hidden capability.** Capability requirements may be cited, but the description proves no capability.
-7. **No hidden Method.** Method requirements may be cited, but the description is not a MethodDescription.
+6. **No hidden capability.** The description may cite what a holder has to be able to do. If a claim depends on a particular system having that capability, establish it separately under A.2.2.
+7. **No hidden Method.** The description may cite a method or a rule prescribing its use. That reference alone does not make it a `U.MethodDescription`.
 8. **No hidden Work.** The description may support later Work-attribution checks, but it is not evidence that Work occurred.
-9. **No status or episteme-use fusion.** Status, evidence, source, requirement, publication, and assurance uses remain direct relations, not another description branch.
+9. **No status or episteme-use fusion.** Describe status, evidence, source, publication and assurance through their direct relations. For a clause, distinguish what someone uses it for from any grounds for treating it as binding (§7.3). Keep these claims separate from the description of the kind.
 10. **Position discipline.** Bare *role* that denotes participation, a declaration slot, interface place, or representation position is recovered through E.10.ROLE and A.6.RSIR rather than made a system-role kind.
 11. **Name after meaning.** Durable naming follows F.18 only after the exact kind, description, scheme, and local sense are recovered.
 

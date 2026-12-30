@@ -6,12 +6,12 @@ section_id: "E.18.NET:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.NET/E.18.NET__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.18.NET — Network of Transformation-Flow Structures"
   - "E.18.NET:4 — Solution"
-line_start: 137992
-line_end: 138189
+line_start: 138412
+line_end: 138609
 dependencies:
   - "A.1.STM"
   - "A.12"
@@ -80,7 +80,7 @@ The selected direct-member nesting is acyclic. No direct or transitive member pa
 
 An analyst can group selected flows into functional layers of a model to show how they contribute to the result under study. A production design can also allocate transformations to functional layers. To establish such an organization in operation, identify the participants performing those transformations and the results, handovers or uses on which the grouping depends. In a build-the-builder case, one flow produces a system that performs work in another flow; recover the production, use and participation relations that connect them.
 
-A roastery can group grinding and packing by the transformations they perform. The two groups alone leave the route open. One line packs whole beans directly; another packs grounds received from the grinder. For this batch, the order of supply follows the product and the receiving operation. A tool-building flow supplies a different kind of input when the next flow uses the resulting tool. State which of these relations the proposed layering preserves. If there are transfers in both directions between two groups, retain both wherever a single ordering would lose a return that the decision needs.
+For a proposed layering, trace what each receiving operation would take from another group, if anything. For work already done, establish what it actually took. Distinguish material to be transformed from a tool to be used. State which connections and directions the grouping preserves. Retain transfers in both directions wherever a single ordering would lose a return that the decision needs. A roastery can group grinding and packing by function whether a line packs whole beans directly or packs grounds from the grinder. Only the latter route requires the grinder’s output for that batch.
 
 Nesting one selected network inside another records member grouping for the current question. The depth of that nesting does not determine the functional layers or a modular hierarchy. Use C.30.STRAT:4.2 to keep functional layers distinct from levels in a module and interface structure.
 
@@ -103,7 +103,7 @@ ExposedFlowPositionRef := <
 
 Every hop in `memberPath[]` resolves through the preceding network's direct members. Its final member is the TFS named by `leafFlowPositionRef`. When the path crosses a nested network, the leaf position must be one of the boundary positions that nested network exposes for the current use by the containing network. Two different paths to the same leaf TFS position are two different exposures. That difference alone establishes no cross-member relation.
 
-The parent network may compose the finite path and use the exposed boundary. It must preserve the nested member’s internal structure without copying or flattening it. A separate mathematical description may flatten the nesting for a declared use when it states what the flattening preserves and loses. `FlowValuation`, `PathSliceId`, actual fillings, and `DesignRunTag` qualify use of a position; they are not part of `FlowPositionRef` or `ExposedFlowPositionRef` identity.
+The parent network may compose the finite path and use the exposed boundary. It must preserve the nested member’s internal structure without copying or flattening it. A separate mathematical description may flatten the nesting for a declared use when it identifies which connections still resolve and which membership paths or boundary conditions the reader can no longer recover (§4.7). `FlowValuation`, `PathSliceId`, actual fillings, and `DesignRunTag` qualify use of a position; they are not part of `FlowPositionRef` or `ExposedFlowPositionRef` identity.
 
 #### E.18.NET:4.4 - Keep valuation and design/run state leaf-local
 
@@ -181,7 +181,7 @@ TransformationFlowStructureNetworkRecord@Context <: U.Episteme:
   returnCondition
 ```
 
-The C.2.1 record describes the selected network. The network and record have different identities. The record’s member and relation rows cite objects that already exist and occurrences that already obtain.
+The C.2.1 record describes the selected network. The network and record have different identities. The record’s member and relation rows cite objects that already exist and occurrences that already obtain. For `preservedNetworkStructure` trace a connection the recipient needs through those rows. For `lostOrHiddenNetworkStructure` compare that reading with the selected network. Show where the recipient would have to return to the member’s account, for example to tell which build supplied a released file.
 
 An architecture-correspondence row is a qualified reading only. It contributes no member or selected cross-flow relation unless a separately grounded relation occurrence and endpoint bindings also satisfy the network identity.
 
@@ -208,7 +208,7 @@ Resolve the record ref first, then match `crossFlowRelationRows[]` by the occurr
 
 **Which systems do the work, and how do they do it?** For a handover, evaluation or shared constraint, establish its own participants and test (§4.5). For production and use across flows, locate the result that connects them. Identify the work that produced it and the work in which it was used. At each end, recover the performer and the method it applied (A.3, A.15). The same connection can matter in two different accounts.
 
-* **A view of the performers** shows which system made or changed what, and which system used it. When one system builds another, trace the built system from the work that produced it to its part in the next transformation. What, if anything, did the system perform? How, if at all, did another performer use it, its action or its result? Both contributions are possible (A.15 §4). For example, a system that carries out a test may also serve the reviewer who uses the warning to stop a release.
+* **A view of the performers** shows which system made or changed what, and which system used it. When one system builds another, trace the built system from the work that produced it to its part in the next transformation. Trace any inputs and actions of the built system. Check separately whether another performer used the system, its action or its result. An operator can use a fixed support without that support performing a job. For an automated check, compare the recorded run with what reached the reviewer and with the grounds for the reviewer’s decision. Both contributions are possible (A.15 §4). For example, a system that carries out a test may also serve the reviewer who uses the warning to stop a release.
 * **A view of the methods** shows how the result obtained by one method contributes to work by another. Identify the operation in which the next performer uses a value, works with a tool or learns how to proceed from a description. Where one method was used to devise another, name the method used and the one devised. To claim that one is a constituent of the other, identify the operation it supplies within that method (B.1.5).
 
 Try replacing the performer while keeping the method, then changing the method while keeping the performer. Can you identify which work supplied the result and what the recipient did with it from the view alone? Return to the work and its participants for any missing link. Several systems can use one method, and one system can use several. A method description can reach a team that never uses the method. To change views, keep the producing occurrence fixed while going from its performer to its method. Do the same at the receiving end. The two occurrences can be years apart. Follow the particular result from one to its use in the other. If the question is who chose the method, identify who still had alternatives, then trace the actual selection to the method used. If more than one participant could have made the choice and the evidence does not settle who did, leave that attribution open. The choice can precede construction of the system that carries it out.

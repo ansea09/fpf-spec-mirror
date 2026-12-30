@@ -6,12 +6,12 @@ section_id: "B.5.PI:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.PI/B.5.PI__011_rationale.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.PI — Initiate Inquiry from Work"
   - "B.5.PI:10 — Rationale"
-line_start: 57630
-line_end: 57635
+line_start: 57716
+line_end: 57721
 dependencies:
   - "A.1.STM"
   - "A.15.11"

@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__005_forces.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:3 — Forces"
-line_start: 90927
-line_end: 90942
+line_start: 91120
+line_end: 91135
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -25,7 +25,7 @@ keywords:
 
 | Force | Tension that can change the arrangement |
 | --- | --- |
-| Subject integrity and local adaptation | A supplied Method needs its operative conditions preserved, while local work may require a different input, support condition or variation. |
+| Subject integrity and local adaptation | A local change in inputs or help may let the practitioner do the work, or it may change the very operation the method calls for. |
 | Reuse and specialization | Shared preparation and infrastructure can save effort, while subject judgement and local knowledge can remain non-substitutable. |
 | Personal mastery and supplied results | A provider can obtain a correct result without developing the receiver's ability to obtain it. Some uses need one; others need both. |
 | Local autonomy and joint consequences | Local decisions can use timely knowledge, while their effects can consume shared resources or defeat another participant's contribution. |

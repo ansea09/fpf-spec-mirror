@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.3.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.3 — Kinds, Intent and Extent, and Typed Reasoning"
-line_start: 62163
-line_end: 62341
+line_start: 62313
+line_end: 62491
 dependencies:
   - "A.1"
   - "A.11"
@@ -59,7 +59,7 @@ Use C.3 to classify a candidate, compare kinds or find all qualifying cases. A l
 
 **Primary EntityOfConcern.** A `U.Kind` with its candidate domain and membership distinction, any required `U.SubkindOf` comparison and the candidate question under C.3.2. Recover the effective scheme from the `KindSignature` edition. Neither scheme nor source provenance identifies the kind.
 
-**First useful move.** What would make this candidate qualify here? Work back from the criterion to the facts needed to settle it. If a record reports an effect, check which candidates could have produced it before attributing it to one of them. For instance, an operating report counts a pump if it circulated coolant through the exchanger during the interval. The meter established that flow during the interval. It required a pump, and only pump #14 could have driven it. This qualifies #14. Use a separate declaration or list when the recipient needs one.
+**First useful move.** What would make this candidate qualify here? Work back from the criterion to the facts needed to settle it. If you rely on an effect to establish a candidate’s contribution, first establish that the effect occurred. Could it have occurred without that contribution? If the evidence and applicable constraints rule this out, use the contribution in applying the criterion (§7). If they leave it open, seek other grounds or retain the uncertainty (§4). Use a separate declaration or list when the recipient needs one.
 
 **Other questions.** Use `E.24.UK` for public U-kind admission, the direct subject pattern for the condition that determines membership, `A.2.6` for scope and `C.29` for a separate mathematical representation or transfer issue.
 
@@ -111,11 +111,11 @@ Use the lightest object that answers the current typed-reasoning question.
 
 **Does the claim concern a kind or each of its members?** To resolve an unfamiliar claim, ask what the speaker or the form classifies. If it classifies the kind itself, apply the receiving criterion to that kind. If it classifies the members, look for the rule that covers them, or check all the relevant members when the question concerns a closed inventory. One member that fits can make the reading intelligible. A member of the narrower kind that fails the broader criterion can rule out inclusion within the claimed scope. The recipient’s question tells you which claim needs support. To establish what the speaker meant, consult the source’s rule, an example that distinguishes the readings, or the speaker. If the reading stays open, carry forward only the conclusions the supported readings share.
 
-**Which distinction would let someone act?** If the request fixes a kind, apply its criterion. If you must choose a classification, take the information the recipient will have when acting. Before proposing a classification, group the cases the recipient cannot distinguish on that information. To test a proposal, also hold its reported result fixed within each group. What could still vary? For each possible case find the acceptable actions, including any grounds the recipient must provide. To guarantee an acceptable choice on this information alone, one action must work across the entire group. Otherwise every choice fails somewhere. If one works, the information suffices for that choice. Check that the recipient can find and carry it out in time (C.43 §4.2).
+**Which distinction would let someone act?** If the request fixes a kind, apply its criterion. If you must choose a classification, take the information the recipient will have when acting. Before proposing a classification, group the cases the recipient cannot distinguish on that information. To test a proposal, find out who can classify the cases in time and what that person or service can observe. For each report the recipient could get, keep together the cases that can still look alike to the recipient. Include silence if the report might arrive late. What could still vary? For each possible case find the acceptable actions, including any grounds the recipient must provide. To guarantee an acceptable choice on this information alone, one action must work across the entire group. Otherwise every choice fails somewhere. If one works, the information suffices for that choice. Check that the recipient can find and carry it out in time (C.43 §4.2).
 
-If none works and the group is finite, remove cases one at a time whenever the rest still have no common action. Stop when no further removal is possible. An impossible case left alone calls for a change in what can be done or required. Otherwise any adequate classification must split this remaining group. For each case, take an action that works for all the others. Which condition makes it fail here? What would let the recipient recognise that difference in time? If no timely distinction is possible, state what has to change in the information supplied, the possible actions or the requirement. Try the resulting distinction on the **original** group and check each new group for a common action. Distinguishing just one conflict may leave others. This comparison concerns the use of the distinction. It cannot establish that two kinds are identical. See F.19:4.3.1 for retaining the distinction in prose.
+If none works and the group is finite, remove cases one at a time whenever the rest still have no common action. Stop when no further removal is possible. An impossible case left alone calls for a change in what can be done or required. Otherwise any adequate classification must split this remaining group. For each case, take an action that works for all the others. Trace where that action fails in this case. Look for a difference there that could reach the recipient in time. If none can, identify what other information or action would help, or what change in the intended result would restore a choice. Check who could accept that change. Test any proposed distinction on the **original** group and check each new group for a common action. Distinguishing just one conflict may leave others. This comparison concerns the use of the distinction. It cannot establish that two kinds are identical. See F.19:4.3.1 for retaining the distinction in prose.
 
-**Can I work from the old list?** Start with the new requirement at the time of use. Could something qualify without appearing on the list? Look for a case outside the old criterion, an omission despite meeting it or a change since the list was made. If every qualifying item had to appear, restrict the search to the list. Now ask whether every listed item still qualifies. If so, each of those entries is usable even if the list is incomplete. For one suitable candidate you may be able to stop at the first confirmed match. For all of them you still need coverage. With both directions established, the list gives exactly the membership needed. To count by rows also check for repetitions and grouped entries.
+**Can I work from the old list?** Find the rule for deciding which items qualify when you need to use the list. Where possible, compare it with the rule used to compile the list. Could something qualify without appearing on the list? Look for a case outside the old criterion, an omission despite meeting it or a change since the list was made. If you can establish that every item qualifying at the time of use is on the list, you can restrict the search to it. Now ask whether every listed item still qualifies. If so, each of those entries is usable even if the list is incomplete. For one suitable candidate you may be able to stop at the first confirmed match. For all of them you still need coverage. With both directions established, the list gives exactly the membership needed. To count by rows also check for repetitions and grouped entries.
 
 1. **Recover the kind.** Name the candidate domain, membership distinction and continuity rule (§1). A source change invites comparison. It cannot decide identity.
 2. **Test inclusion (C.3.1).** Prove criterion entailment under an aligned interpretation or examine a deliberately closed finite domain exhaustively. Mutual inclusion can let you order equivalence groups without merging kinds.
@@ -141,7 +141,7 @@ Typed reasoning composes with F-G-R and USM in this order: recover kind compatib
 | Another durable public `U.*` kind? | E.24.UK before naming. |
 | What identifies the candidate or its decisive feature? | Its direct subject pattern. Classification notation cannot create it. |
 
-To compare a constructive trace or working model with its typed or logical representation, name both, the correspondence, the loss and the limits of substitution. Recover F.9 or C.3.3 relations when relied on, and `CL` or `CL^k` when required by the assurance or calibration in use. Keep evidence and proof with their own patterns. See §15 for the optional record and structural analysis.
+To compare a constructive trace or working model with its typed or logical representation, trace each classification the user needs back to the construction. Which operation or feature qualifies an item? How does the rule in the representation test for it? Try changing a feature the criterion uses while keeping the represented facts fixed. Could the rule admit an unsuitable item? Could it miss a suitable one? Try values on either side and at the boundary where a threshold applies. For a general substitution, establish the required direction over the whole range. Identify both accounts, the correspondence, the loss and the limits of substitution. Recover F.9 or C.3.3 relations when relied on, and `CL` or `CL^k` when required by the assurance or calibration in use. Keep evidence and proof with their own patterns. See §15 for the optional record and structural analysis.
 
 ### C.3:7 - Archetypal Grounding
 
@@ -153,7 +153,7 @@ To order fittings for **all** compatible seats, the buyer needs a way to find co
 
 | Situation | C.3 typed-reasoning move | Boundary |
 | --- | --- | --- |
-| Pump #14 is evaluated as a cooling pump. | Use one local kind, one declared criterion, one exact plant slice, and one `true`/`false`/`unknown` judgment. | The pump and its cooling, flow, and measured-state facts remain under direct physical and measurement governors. |
+| An operating report counts a pump if it circulated coolant through the exchanger during the interval. | The meter established that flow during the interval. It required a pump, and only pump #14 could have driven it. This qualifies #14 for the report (§0). | The pump and its cooling, flow, and measured-state facts remain under direct physical and measurement governors. |
 | A maintenance episteme is classified by its instruction content while PDF and HTML forms circulate. | Judge the exact episteme against the local kind criterion. | Changing only publication form or carrier leaves this content-based judgment unchanged. |
 | A temperature value is classified into an interval. | Keep the value under its unit and measurement interpretation and judge the value directly. | Do not fabricate a value-shaped entity merely to classify it. |
 | A schema labels a row `Customer`. | Treat the label as a cue to recover the candidate and criterion. | Schema spelling alone yields neither `true` nor a public U-kind. |
@@ -202,7 +202,7 @@ A revised declaration can preserve a kind. A change of state can move a candidat
 
 ### C.3:13 - SoTA-Echoing
 
-For one supported classification the ordinary conclusion in §0 can suffice. Keep the criterion, admissibility and grounds recoverable. To find every qualifying item, completeness can be local. [Razniewski and Nutt](https://www.vldb.org/pvldb/vol4/p749-razniewski.pdf) derive completeness of query answers from coverage of relevant data. In the fitting example (§7), a register of every compatible mount on every seat can settle the fitting order even if it omits desks, when compatibility and quantity exhaust the requirements.
+For one supported classification an ordinary conclusion can suffice (§0, pump #14 in §7). Keep the criterion, admissibility and grounds recoverable. To find every qualifying item, completeness can be local. [Razniewski and Nutt](https://www.vldb.org/pvldb/vol4/p749-razniewski.pdf) derive completeness of query answers from coverage of relevant data. In the fitting example (§7), a register of every compatible mount on every seat can settle the fitting order even if it omits desks, when compatibility and quantity exhaust the requirements.
 
 ### C.3:14 - Detail Map
 | I need to… | Use | Recover |

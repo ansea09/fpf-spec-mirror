@@ -6,12 +6,12 @@ section_id: "F.17:12"
 section_title: "Archetypal Grounding - worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.17/F.17__014_archetypal-grounding-worked-cases.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.17 — Make a Settled Naming Decision Recoverable for Reuse (Unified Term Sheet)"
   - "F.17:12 — Archetypal Grounding - worked cases"
-line_start: 151312
-line_end: 152087
+line_start: 151739
+line_end: 152514
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -87,7 +87,7 @@ The UTS may expose selected names for these distinct values; it does not admit a
 
 #### F.17:12.4a - Manufacturing batch across material and planning contexts
 
-A furnace team uses `batch` for one physically handled set of shafts that shares a heat-treatment run and traceability basis. A planning dashboard uses `batch` for a grouping of intended PlanItems. Spelling does not make these one governed value. If the comparison depends on physical identity or membership, obtain the production rule for tracing shafts through a run. Could a substitution leave the plan unchanged? Use A.15.2 for the planning group and its relation to the intended PlanItems. If only the plan is available, leave the actual membership open.
+A furnace team uses `batch` for one physically handled set of shafts that shares a heat-treatment run and traceability basis. A planning dashboard uses `batch` for a grouping of intended PlanItems. Spelling does not make these one governed value. If the comparison depends on physical identity or membership, obtain the production rule for tracing shafts through a run. Trace the actual load through production records or markings as that rule permits. If the plan specifies particular shafts, compare their identities and any replacements. A plan specifying only quantity and grade lets you check those conditions while leaving individual names open. A substitute shaft may have gone into the furnace without a change of plan. Use A.15.2 for the planning group and its relation to the intended PlanItems. If only the plan is available, leave the actual membership open.
 
 When the row gate is met, record separate rows for the distinct governed values. A needed semantic comparison may cite an obtaining F.9 Bridge and a separate affirmative C.2.1 claim stating direction, correspondence rule and tolerated loss with current reliance; those facts do not combine the values into one row.
 

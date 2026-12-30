@@ -6,12 +6,12 @@ section_id: "C.40.NP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NP/C.40.NP__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.40.NP — Continue from a Result to New Attainable Problems"
   - "C.40.NP:4 — Solution"
-line_start: 108189
-line_end: 108232
+line_start: 108549
+line_end: 108592
 dependencies:
   - "C.18"
   - "C.19"
@@ -42,7 +42,7 @@ Recover what made the result possible. Distinguish an operation someone can perf
 
 * **Something had to be known.** Find who used it first, then where they got it. Could the next performer act before learning it? For each possible situation recover the actions that still permit success. The early commitment has to work throughout the situations the performer cannot yet tell apart. After a report, repeat the comparison using the report and what else the performer knows. Where later decisions also depend on what can be learned, require a continuation the performer can follow with the information available at each decision. If no early commitment works, [derive what must be learnt in time](https://fpf.tools/C.43:4.2) or what must become possible without it.
 * **Something had to be supplied.** Try obtaining it from the result alone. If two valid origins of the result require incompatible next actions, no reading of that result alone can settle the choice. Even if each pair of origins admits a common action, check for one that works for [all the origins still possible](https://fpf.tools/C.39.QR:4.2). What other evidence or authority would survive transfer? Could the next performer secure it or change the operation that needs it? [B.5.PI](https://fpf.tools/B.5.PI:4.1) and [C.40.CD](https://fpf.tools/C.40.CD:4.2) develop the question ([§5.2](https://fpf.tools/C.40.NP:5.2)).
-* **Someone kept finding the right occasion.** Look upstream of their intervention. What could have prompted them? Could the next participant get such a signal, recognise it and act before it disappears (§4.3)? This can make the way of finding problems itself worth developing.
+* **Someone kept finding the right occasion.** Compare the work just before they intervened with a similar occasion on which no intervention was called for. Trace any telling difference to what they could notice at the time. Check whether the next participant could also recognise it and act in time (§4.3). If no such comparison is on record, follow the work as if nobody had intervened. Which result or later step could fail, or which obligation could go unmet? Look for another way to supply what was needed or meet the obligation in time. Try a case where that way would be available without intervention. What could signal the difference in time? A constructed comparison leaves the reason for the earlier intervention open. This can make the way of finding problems itself worth developing.
 
 **Did we gain the freedom to choose later?** Even when every job was possible before, we may have had to settle which one to take too early. For each preparation we can now make, include its [rule for using later information](https://fpf.tools/C.40.LG:4.2). Which jobs can we leave open for the next participant to choose from? Suppose only one will be chosen. Compare the same range of jobs under the same outside conditions. Include only preparations that meet the commitments already in force. Suppose varying the offer alone leaves the means, possible observations and responses for each job unchanged. Can we support this whole choice with any one earlier preparation and rule? If so, that earlier way could meet every narrower offer too.
 

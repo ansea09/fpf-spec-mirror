@@ -6,12 +6,12 @@ section_id: "C.32:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32/C.32__013_relations.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32 — Architecture Candidate Synthesis"
   - "C.32:12 — Relations"
-line_start: 87647
-line_end: 87684
+line_start: 87835
+line_end: 87872
 dependencies:
   - "A.10"
   - "A.15"
@@ -75,7 +75,7 @@ keywords:
 | A defect needs repair before the candidate can serve its intended use. | `C.32.FAIL` |
 | Candidate eval results are needed before later comparison or selection. | `C.32.ACE` |
 | A source, description, view, decision record, eval report, handoff, or realized observation captures only part of selected structure. | `C.33` |
-| Candidate or source structures need preservation adequacy or correspondence adequacy. | `C.34` |
+| We need to know which connections a proposal keeps or a description lets us recover, and whether the correspondence suffices for a particular use. | `C.34` |
 | Recover the kind and assess the adequacy of a generated or discovered result before candidate palette use. | `C.35` |
 | Mathematical representation choice, transfer or reliance remains unresolved. | `C.29` |
 

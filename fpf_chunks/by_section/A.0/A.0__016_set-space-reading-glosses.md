@@ -6,12 +6,12 @@ section_id: "A.0:QF.2a"
 section_title: "Set/space reading glosses"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.0/A.0__016_set-space-reading-glosses.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.0 — Generative Search Onboarding Glossary (NQD & E/E‑LOG)"
   - "A.0:QF.2a — Set/space reading glosses"
-line_start: 3008
-line_end: 3039
+line_start: 3102
+line_end: 3133
 dependencies:
   - "A.19"
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW"
@@ -85,5 +85,5 @@ The set/space terms have the following meanings:
   - it explains why motion or cross-scale state change is read a certain way; it does not by itself decide policy, planning, or publication
 - `BridgeDistortionNote`
   - a note describing fidelity limits in a useful bridge, projection, aggregation, or derived reading
-  - it identifies where comparison is distorted or information is lost, so claims of bridging, substitution, or reliance stay within the stated limits
+  - start with the use of the mapped result. Compare what the original and mapped data tell you about the candidate or combination, including whether it qualifies. For an ordering, compare candidates before and after mapping, including ties. Trace which distinctions the rule discards or adds and where a comparison can reverse. Report the limits across the stated range so claims of bridging, substitution or reliance stay within them
 

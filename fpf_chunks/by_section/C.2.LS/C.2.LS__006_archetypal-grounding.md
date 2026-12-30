@@ -6,12 +6,12 @@ section_id: "C.2.LS:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.LS/C.2.LS__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2.LS — Language-State Facet Profile: Publish Readings and Use Conditions Together"
   - "C.2.LS:5 — Archetypal Grounding"
-line_start: 60504
-line_end: 60510
+line_start: 60636
+line_end: 60642
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -47,5 +47,5 @@ A team may say a draft is "still forming" for different reasons. The profile let
 
 **Operator alert.** An operator alert note can have stable alert terms and structure and low closure, while participating in an operator acknowledgement-and-check procedure.
 
-**Inquiry note.** A station note records the service identifier, date and actual arrival time for each of three trains at the same station. The reader can identify all three events. To compare their delays, obtain each scheduled arrival from the applicable timetable and compare it with the matching actual arrival on the same time basis.
+**Inquiry note.** In §13.2 a reader can locate the reported observation and still lack grounds for naming its cause. Contrast the explicit alternatives in §13.1. A further observation can narrow those alternatives while leaving the original alert unchanged. Check which account the profile assesses (§13.5).
 

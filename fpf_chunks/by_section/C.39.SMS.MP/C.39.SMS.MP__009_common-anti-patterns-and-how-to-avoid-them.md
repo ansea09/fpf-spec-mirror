@@ -6,12 +6,12 @@ section_id: "C.39.SMS.MP:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS.MP/C.39.SMS.MP__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.SMS.MP — Decide Which Models to Supply and Whom to Teach"
   - "C.39.SMS.MP:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 99115
-line_end: 99122
+line_start: 99463
+line_end: 99470
 dependencies:
   - "C.22.1"
   - "C.3.3"

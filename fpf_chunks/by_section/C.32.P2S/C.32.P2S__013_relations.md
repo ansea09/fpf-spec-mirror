@@ -6,12 +6,12 @@ section_id: "C.32.P2S:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.P2S/C.32.P2S__013_relations.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.P2S — Problem-to-Structure Architecturing Unfolding"
   - "C.32.P2S:12 — Relations"
-line_start: 88832
-line_end: 88889
+line_start: 89020
+line_end: 89077
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -43,7 +43,7 @@ keywords:
 | `A.1.STM:4.4` | A missing dependency when that basis is already sufficient. |
 | `C.22.2` | Problem-side recovery. |
 | `C.30`, `C.30.AD`, and `C.30.ASV` | Grounded architecture, architecture-description adequacy, and structural-view adequacy. |
-| `C.33` and `C.34` | Structural-information capture and preservation. |
+| `C.33` and `C.34` | Which connections someone could recover from a record or still rely on after a change. |
 | `C.35` | Recover the kind of a generated or discovered result and assess its adequacy for the next architecture use inside the flow. |
 | `C.32` | Candidate architecture synthesis. |
 | `C.32.HCS`, `C.32.ACS`, and `C.32.ACE` | Characteristic starter heads, project criteria rows, and eval programs. |

@@ -6,12 +6,12 @@ section_id: "A.11.OP:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.11.OP/A.11.OP__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.11.OP — Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory"
   - "A.11.OP:5 — Archetypal Grounding"
-line_start: 32423
-line_end: 32474
+line_start: 32552
+line_end: 32603
 dependencies:
   - "A.10"
   - "A.11"
@@ -78,7 +78,7 @@ Once that change takes effect, the technician can use the original. If the chang
 
 **Example of a recovery aid.** After an interruption, a progress marker tells the analyst where to resume a long analysis. Without it, the analyst could repeat completed work or miss an unfinished part. On a short job where the analyst can already see where to resume, the marker is optional.
 
-**Example of a distinction that changes the remedy.** A team has chosen a Method with a check that would have caught a fault. Did its instructions call for the check? Did the team perform it in the Work under review? If the instructions omit the agreed check, correct them. If they specify it and the team skipped it, find out why they skipped it. A report used to choose the remedy needs to distinguish the Method, its description and its performance.
+**Example of a distinction that changes the remedy.** A team has chosen a Method with a check that would have caught a fault. Compare the instructions available to the team at the time with the agreed check. Trace the team’s actions through the observations or test records for this job. If the records are inconclusive, look for evidence of the check itself or ask the team. Leave performance open if the evidence still falls short. If the instructions omit the agreed check, correct them. If they specify it and the team skipped it, find out why they skipped it. A report used to choose the remedy needs to distinguish the Method, its description and its performance.
 
 #### A.11.OP:5.5 - Speculative compliance without a receiver
 

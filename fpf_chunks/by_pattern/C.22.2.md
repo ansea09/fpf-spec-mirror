@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.22.2.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.22.2 — ProblemCard"
-line_start: 71994
-line_end: 72626
+line_start: 72148
+line_end: 72778
 dependencies:
   - "A.10"
   - "A.15"
@@ -77,7 +77,7 @@ Judge support under the assertion's direct subject rule. A.2.4 governs a questio
 
 Forecast, scenario, counterfactual, and anticipated-condition claims retain their assumptions, horizon, and direct governor and do not assert a current PFR.
 
-A solvability claim concerns the available methods, evidence, constraints and intended use. Selecting a repair leaves an independently adverse condition in place. If the requirement is readiness to act, check whether obtaining the method itself restores readiness (C.22.PFR §4.6). Only non-adversity or cessation of either participant ends the episode. A gap in the evidence can leave that change unresolved.
+A solvability claim concerns the available methods, evidence, constraints and intended use. Selecting a repair leaves an independently adverse condition in place. If what matters now is being able to act, check whether the participant can use the method in time with the means and authority available (C.22.PFR §4.6). Only non-adversity or cessation of either participant ends the episode. A gap in the evidence can leave that change unresolved.
 
 ### C.22.2:1 - Problem Frame
 
@@ -96,7 +96,7 @@ The first substantive use is the Thin form. It is a practitioner-facing prompt f
 **Develop the content from accessible material.** If the concern is still a rough signal, use the constructive examination in B.5:4.1.2 at the scale needed here:
 
 1. Follow an actual episode, inspect the artifact or recover the source statement that prompted attention. Separate what it shows from a proposed cause or solution. Trace what result is used, by whom or by what next operation, and what happens there.
-2. Recover why that consequence matters. Read the applicable purpose, acceptance condition, commitment or constraint, or ask the participant responsible for that use. Identify the entity affected in that use and trace how the observed condition bears on its criterion. The source of the signal, the subject of the card and the entity affected can differ. If the criterion or connection is unknown, preserve that specific inquiry rather than asserting an actual Problem.
+2. Recover why that consequence matters. Trace who gains or loses from the effect on the work, including people who did not raise the issue. Compare what they could do if the effect changed. Check the relevant aims, criteria, commitments or limits with the participants or their sources. Identify the entity affected in that use and trace how the observed condition bears on its criterion. The source of the signal, the subject of the card and the entity affected can differ. If the criterion or connection is unknown, preserve that specific inquiry rather than asserting an actual Problem.
 3. Form the claim at the extent the material supports. Identify the participants and relation, the cases or conditions covered, and the meaning of the terms used. Distinguish a reported current condition from a forecast, an explanation to test or a claim about available means. Inspect a contrasting case when it can distinguish materially different formulations; retain an adequate existing formulation directly.
 4. When the next use needs a check, derive it from the claim the recipient must decide. A clarification can be tested by asking which recorded event satisfies the applicable rule. An improvement in service needs a comparison of service outcomes across the relevant work under comparable conditions. Identify the observation or argument that can settle the claim. Use an adequate existing result or method; obtain the particular missing observation, interpretation or subject assistance when it prevents that check. A source inquiry can still be the sufficient next use before such a check is available.
 5. Carry the supported formulation and its consequential uncertainty into the Thin form below. Choose the next operation because its available inputs and attainable result answer the remaining question. If no useful operation can yet be described, return to the episode or request help on that missing connection.
@@ -137,13 +137,11 @@ Trace the signal to the work affected and what its recipients need to do. If the
 
 Distinguish detection, actual adversity, an anticipated condition, an improvement check, a proposed acceptance criterion, available methods, monitored risk and possible distortion by a proxy. Add only the distinctions on which the next use depends. If the concern, meaning, scope or use changes (§13), establish the representation transition, retargeting or structural reinterpretation needed for reuse. Apply F.9 when the correspondence needs a Bridge. Ordinary wording cleanup can preserve the previous decision about use.
 
-**The order was filled. Who still has a problem?** Recover what was promised for the next assignment. Who chose the preparation last time, with what advance knowledge? For each possible preparation, keep its commitments fixed across the assignments still open when it must be made. Work back from each promised result to what has to be ready by then ([C.22.1 §7.1](https://fpf.tools/C.22.1:7.1)). If each assignment is feasible but there is no common preparation, locate the conflicting requirements on the early choices. A combination of choices can be at issue even when each alone could stay the same. Who could bring that information forward, defer the commitment or change the means available? Recheck the offer after each proposed change. If the requirement is to stand ready now, apply [C.22.PFR §4.6](https://fpf.tools/C.22.PFR:4.6).
+**The order was filled. Who still has a problem?** Find out what the next assignment could call for. Check what the work depends on, what the rules prescribe and what anyone has promised (§2.1). For a previous order, check who chose the preparation and what they knew then. At each point where someone must commit, group the possible assignments by what that participant can tell in time. Try the same commitment throughout each group, even if someone else has already chosen the assignment. Work back from each result and its deadline to what must be ready at each earlier choice ([C.22.1 §7.1](https://fpf.tools/C.22.1:7.1)). If each assignment is feasible but there is no common preparation, compare the early choices still possible for each assignment and find which combinations cannot be made together. A combination of choices can be at issue even when each alone could stay the same. Find out when the participants could learn which assignment they will get. Who could arrange earlier notice, delay the choice or make other means available? After each proposed change, check what the preparation would support and whether that covers any offer or commitment. If the work, a rule or a promise calls for readiness now, apply [C.22.PFR §4.6](https://fpf.tools/C.22.PFR:4.6).
 
 If an adequate preparation is feasible, what shows that this performer can devise it with the promised help? For a claim of loss, establish earlier availability for the same holder under comparable demands. Losing access to a record can hide a capability that remains intact.
 
-In [C.22.1:9](https://fpf.tools/C.22.1:9) suppose the supplier knew the requested pair and fitted the fixtures. The technician supplied good material. Now fix the fixtures before any message and keep them through the test. The test must cover a member of the requested pair. AB, AC and BC need at least two fixtures because no material occurs in all three. DE needs another. A, B and D suffice if the customer can name one fitted member before testing. At least three messages are needed when each determines a single test, since the selected tests must cover the same pairs. With only two places, can the manager extend the bench, or the customer allow a timely fixture change after the message?
-
-To establish who chose the earlier setup, look for the instructions and setup record. What the technician could devise with room for three is still open. To investigate that, preserve the technician’s first choice and grounds on a feasible task before showing any setup ([C.22.1:7.1](https://fpf.tools/C.22.1:7.1)).
+For a choice made before the request becomes known, see [C.22.1 §9](https://fpf.tools/C.22.1:9). To establish who chose the preparation and what they knew, recover the instructions and the record of the setup. To investigate what the performer could devise, preserve their first choice and grounds on a feasible task before showing a solution ([C.22.1 §7.1](https://fpf.tools/C.22.1:7.1)).
 
 **Return to the next use.** Could the proposed change also remove the signal that would lead someone to challenge it? At planning time trace which cases the proposal would admit, what could still be reported about the others and who could act on it ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1)). Compare a history with a missed case against one without it. If both leave the same reports, further reading of those reports cannot settle which happened. Look for an independent consequence or evidence available before selection. To protect a later inquiry, retain access to what would distinguish the histories while that is still possible. If permission to try depends on the missing evidence, [check how a review could start](https://fpf.tools/C.23:4.2.1).
 
@@ -157,7 +155,7 @@ What must the reader establish elsewhere before using this card? Keep the refere
 | Archive, pool, front, shortlist, selected set, retained candidate, or set-return source | `sourceSetRef`, source-set kind, selection or retention criterion, budget or window when current, and declared next use. | `C.18`, `C.19`, `G.5`, `G.9`, `G.11`, `A.6.P:4.11`, or `C.16.Q` according to the relation named by value. |
 | Method family, work planning, work-entry readiness, performed work, result record, evidence, provenance, assurance, gate, or autonomy | Problem-side cue, source reference when it changes formulation, and stop condition before that outside use. | `G.5`, `A.15`, `A.15.5`, `A.10`, `G.6`, `B.3`, `A.21`, or `E.16` according to the claim named by value. |
 | Temporal, causal-use, representation-transition, retargeting, bridge, structural-reinterpretation, or wording-use relation | Relation reference plus the inheritance boundary: what can be reused from the old card and what relation is reopened. | `C.27`, `C.28`, `A.6.3.RT`, `A.6.4`, `E.17`, `F.9`, `E.18`, or `E.10` according to the relation named by value. |
-| First-principles or mathematical structure cue | Candidate structure, preserved and lost structure when current, practical payoff for problem formulation, problem-formulation follow-up reason, and stop condition. | `C.29` for mathematical-lens use; `A.6.0` for a `FormalSubstrate` `U.Signature` declaration when that signature declaration is current. |
+| First-principles or mathematical structure cue | Proposed structure or model, what it lets you infer about the subject and which distinctions it leaves open when these matter (§10), how this helps pose the problem, what to examine next and when to stop. | `C.29` for mathematical-lens use; `A.6.0` for a `FormalSubstrate` `U.Signature` declaration when that signature declaration is current. |
 | Agentic safe probe or world-affecting next action | Probe need, risk condition, bounded next action, and the safety, autonomy, gate, work, evidence, or assurance claim kind that blocks local action. | `C.24`, `E.16`, `A.21`, `A.15`, `A.10`, `G.6`, or `B.3` according to the relation named by value. |
 
 If you find yourself classifying patterns before you can describe the concern, return to §2.1. Reopen this aid only for the question that changes the next use.
@@ -223,7 +221,7 @@ Try the Thin form (§2.1) against the worked cases in §20. Use only the relevan
 
 * Can the reader find the concern without accepting the proposed solution? A request, a reference to evidence or an assertion of authority cannot replace any required item. Leave method choice, planning and actual work with their own decisions.
 * Drop fields that serve no next use. To claim `P2W-ready`, keep an improvement check or acceptance probe. For a claim outside the card, identify its kind and pattern (§2.3).
-* If a readiness score replaces a set, order, indicator, Goldilocks, NQD, OEE or stepping-stone judgement, recover the distinctions it hides. For a mathematical argument, show the practical gain, relevant structure preserved and lost, reason for follow-up and stopping point.
+* If a readiness score replaces a set, order, indicator, Goldilocks, NQD, OEE or stepping-stone judgement, recover the distinctions it hides. For a mathematical argument, trace the result back to the operations or conditions it relates. With the inputs to the calculation fixed, try varying conditions it leaves open. Could the conclusion about the subject change? If so, look for what would settle it or make finding that out part of the task (§10). Explain the gain, any follow-up and when to stop.
 
 #### C.22.2:2.7 - Conformance Checklist Requirements
 
@@ -384,7 +382,7 @@ The problem card may ask whether a first-principles or mathematical structure he
 
 The practitioner-facing use is:
 
-> If the structure is unclear, follow a proposed or attempted operation from what it needs to what it can produce. Which connections does it require, or what prevents it from working? Use that cue to propose a structure (C.29 §§4.2b, 4.1). Derive its consequence and say how that changes the formulation. When the inference relies on a representation or transfer, explain the correspondence, assumptions and omitted distinctions that bound its use.
+> If the structure is unclear and you have only a record, trace how it was made and what anyone could do with it. Try to find two histories that would leave the same record but call for different action. Trace the difference to evidence that could still be obtained (§20.1a). For a proposed or attempted operation, follow it from what it needs to what it can produce. Which connections does it require, or what prevents it from working? Use that cue to propose a structure (C.29 §§4.2b, 4.1). Derive its consequence and say how that changes the formulation. When the inference relies on a representation or transfer, explain the correspondence, assumptions and omitted distinctions that bound its use.
 
 Distribution by principles:
 
@@ -520,7 +518,7 @@ For a claim extending beyond these uses, obtain its support under the pattern th
 | P2W inputs or intended use | Check the named follow-up, validation boundary, readiness and blocked uses against the current signal, subject and probe. Carry an outside question to its own pattern (§2.3). |
 | Source set, selection, parity, archive, pool, front, budget, window or freshness | Check the exact `sourceSetRef`, set kind, retention or selection criterion and next use under the applicable set, comparison and refresh rules. A winner or score cannot supply them. |
 | A generated proposal, evaluator feedback, supporting result or condition of use | Identify the contribution to the claim or continuation. Check support, currentness and entry conditions (§11), including for a variant retained for later development. |
-| A mathematical result or proposed structure | What formulation does it improve? Check its relation to the subject (C.29 for a mathematical lens), what it preserves or loses, the reason for follow-up and where to stop. |
+| A mathematical result or proposed structure | Trace the quantities or relations to their counterparts in the subject (§10, C.29 for a mathematical lens). Try using what you can now calculate, infer or ask to formulate the task. Compare it with what the job requires. State any lost distinction, the reason to continue and when to stop. |
 | A taxonomy or object model | Check the kinds, subject and relations against the work before fixing them. Which distinctions survived? Establish any representation change, Bridge or retargeting needed for reuse (§13). |
 
 ### C.22.2:16 - Rationale
@@ -619,7 +617,7 @@ For the unrelated branch, `InspectionReleaseAssignment` is a declared `U.SystemR
 
 A person, an automated service, or a team using such a service may formulate and maintain a `ProblemCard`. For P2W or selector-facing use, establish what the card says, what supports its claims and which subject-pattern cues bear on that use. For a claim about who recognized the problem, selected its subject, checked the evidence or issued the card, identify the contribution actually made. Retain personal review or approval when the commission calls for it.
 
-Check the Thin content in §2.1 against the available source material. A substantiated finding may be used directly regardless of who expressed it. Preserve unsupported candidates as proposals and apply the same record budget to human and machine contributions.
+Check the Thin content in §2.1 against the available source material. Start also from the original concern. Suppose every test in the draft passes. Follow the result to what the people affected could then do or establish. Compare that with the original difficulty, any request and what the work now calls for. Recover any missing task or evidence from that comparison. A substantiated finding may be used directly regardless of who expressed it. Preserve unsupported candidates as proposals and apply the same record budget to human and machine contributions.
 
 Check problem-formulation follow-up reason, validation boundary, freshness or expiry, unknown handling, source-set reference, representation or retargeting relation, and outside-pattern cues only when that content is current for the chosen next use. Omit a non-current field; do not invent a value or write `unknown` merely because the drafting aid exposes that field.
 

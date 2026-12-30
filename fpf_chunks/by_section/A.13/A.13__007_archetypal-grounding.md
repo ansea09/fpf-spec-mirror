@@ -6,12 +6,12 @@ section_id: "A.13:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.13/A.13__007_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.13 — The Agential Role & Agency Spectrum"
   - "A.13:5 — Archetypal Grounding"
-line_start: 33024
-line_end: 33074
+line_start: 33153
+line_end: 33203
 dependencies:
   - "A.10"
   - "A.12"
@@ -87,5 +87,5 @@ For a local didactic convention, assign Grade 3 within this controller family wh
 
 **Changed receiving condition.** Tighten the residual-error target to 0.05 °C while keeping the three-update budget. The profile values and local Grade remain supported, but the calibration result fails the new target: even the lower residual bound after three updates is 0.055 °C.
 
-For a tolerance `e` in °C, the stated bound guarantees success after `n` successful updates without rounding when `0.6 / 2ⁿ + 0.02 ≤ e`. At four updates the interval `[0.0175, 0.0575] °C` straddles 0.05. At five the upper bound is 0.03875 °C. Compare allowing the extra time with changing the Method. Which rule S7 could select for itself is a separate question.
+For a tolerance `e` in °C, the stated bound guarantees success after `n` successful updates without rounding when `0.6 / 2ⁿ + 0.02 ≤ e`. At four updates the interval `[0.0175, 0.0575] °C` straddles 0.05. At five, the residual interval is `[−0.00125, 0.03875] °C`, so even the largest absolute error allowed here is small enough. To promise a completion time, establish how many successful updates can be guaranteed by the deadline. Check whether the controller keeps the stored estimate through an interruption and whether the error bound still applies. Allow for any loss. With the stated model and one retained update per minute, five minutes suffice. The failed commit in the bench population shows why counting scheduled attempts alone could mislead. Compare allowing the extra time with changing the Method. Which rule S7 could select for itself is a separate question.
 

@@ -6,12 +6,12 @@ section_id: "C.32.MWA:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA/C.32.MWA__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.MWA — Synthesize an Architecture Account of Methods and Their Use"
   - "C.32.MWA:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 90651
-line_end: 90665
+line_start: 90844
+line_end: 90858
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -46,7 +46,7 @@ keywords:
 | **Local win, invisible burden** | The apparent improvement exports cost, delay, evidence, control, or residual to another structure. | Name the receiving scope and compare the moved burden with the claimed gain. |
 | **Product comparison everywhere** | A guidance-product decision is imposed on an unrelated architecture question. | Compare product boundaries when what practitioners can obtain or maintain depends on those boundaries. |
 | **Product comparison nowhere** | One favored publication arrangement conceals an independent field or maintenance need. | Compare the arrangements that could meet that need and give the reasons to the product decision maker. |
-| **Model equals its subject** | A view or matrix is treated as a world-side whole or relation. | State the described subject, model use, correspondence, and preserved and lost distinctions. |
+| **Model equals its subject** | A view or matrix is treated as a world-side whole or relation. | Trace an inference from an entry to its subject, such as a method, a provider or a particular performance. Try varying what the model shows and what it leaves open. State what the model lets you infer about that subject and what remains unresolved (§4.1, step 5). |
 | **Project choice equals cultural success** | A deliberate intervention is taken as proof of later recognition, spread, selection, or retention. | Keep the project claim and each cultural-change claim separate; use `C.36` for the latter. |
-| **Notation without its use** | The account becomes precise but unusable to the practitioner who must act on it. | Which observations or design choices determine the values? What can the practitioner infer or change from the answer? |
+| **Notation without its use** | The account becomes precise but unusable to the practitioner who must act on it. | Show how a practitioner gets the values from observations or design choices, uses the notation to work something out and applies the result. Explain when that inference is warranted. |
 

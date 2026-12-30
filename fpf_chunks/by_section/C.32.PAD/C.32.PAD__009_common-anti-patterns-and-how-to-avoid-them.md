@@ -6,12 +6,12 @@ section_id: "C.32.PAD:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.PAD/C.32.PAD__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.PAD — Project Architecture Decision After Candidate Synthesis"
   - "C.32.PAD:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 92692
-line_end: 92705
+line_start: 92889
+line_end: 92902
 dependencies:
   - "A.1.STM"
   - "A.10"
@@ -69,7 +69,7 @@ keywords:
 | `ADRBeforeDecisionRelation` | The team starts from an ADR template and fills prose before the selected option, trade-off, and work consequences are recoverable. | Develop the selected option, grounds, trade-off and consequences while drafting; preserve proposal versus actual decision status. Use `C.32.ADR` for the needed description, without requiring a second record. |
 | `CandidateWinnerByMetric` | One score, benchmark, or eval reading is treated as the architecture decision. | Recover the missing criterion, evaluation or comparison basis through its applicable pattern. Decide only when the affected structures, trade-offs and accepted losses support the intended use. |
 | `StructureOnlyDecision` | The decision names a target structure but leaves teams unable to tell what they can change independently. | State the expected effect, shared conditions, readiness and scope of independent choice. Cite a specific Method when the decision fixes it. Separate planned assignments from current ones and identify performers and their classification where those facts matter. Add responsibility, authority, permission, or commitment only under its independent direct predicate. If no predicate is admitted, record the missing governor. If actual Work is claimed, recover each performer through A.13 and let A.15.1 independently admit the `U.Work`. Add an F.6 ref only when precise assignment-bound attribution is consumed; its absence or failure alone leaves independently admitted Work intact. Recheck any admission premise questioned by the same finding and its dependent conclusions. |
-| `MethodOnlyDecision` | The decision says which style, pattern, or tool to use but not which target structures it is expected to produce or preserve. | Name the intended selected structures and architecture-characteristic trade-offs; use `C.30`, `C.30.ASV`, or `C.32` if the structure is not recoverable. |
+| `MethodOnlyDecision` | The decision names a style, pattern or tool. Developers cannot tell how the parts are supposed to work together. | Trace the reason for choosing that method back to what the arrangement must achieve. Identify the required structures and the gains and losses expected from them. Use `C.30`, `C.30.ASV` or `C.32` if the intended arrangement is unclear. |
 | `FrozenArchitectureDecision` | The decision has no source-return or reopen condition. | Add eval guardrails, source-currentness return, architecture-influence/transformed-side fit trigger, or supersession rule. |
 | `LensOrQBundleAsDecisionAuthority` | A view, structural-information lens, measurement row, Q-Bundle, or eval reading is treated as if it selected the architecture. | Use the subject predicate for the source: the mathematical rule and, when representation choice, transfer or reliance is unresolved, `C.29`; `C.25` for Q-Bundle, `C.16` for measurement, `C.32.ACE` for eval, and PAD for the actual decision relation. |
 | `GovernanceByImplication` | Teams are expected to follow the decision, but no readiness, gate, evidence, assurance, or governance exit is named. | Add refs to the patterns for the next questions; do not import those statuses into PAD. |

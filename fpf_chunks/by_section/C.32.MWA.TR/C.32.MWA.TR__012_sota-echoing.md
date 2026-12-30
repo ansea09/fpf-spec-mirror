@@ -6,12 +6,12 @@ section_id: "C.32.MWA.TR:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.TR/C.32.MWA.TR__012_sota-echoing.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.MWA.TR — Choose What to Hand Over and Keep the Means to Intervene"
   - "C.32.MWA.TR:11 — SoTA-Echoing"
-line_start: 92120
-line_end: 92131
+line_start: 92313
+line_end: 92324
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.JD"
@@ -27,7 +27,7 @@ keywords:
 
 **Does delegation change skill?** [Affonso and Steyvers](https://doi.org/10.1016/j.tics.2026.10.007) connect human monitoring with judgements of AI capability, communication of uncertainty and the structure of the task. In §4.2 check the reliability of the warnings against the work and the attention actually available. For a service acting on its own, establish what a person could still detect and change. Evidence about choosing whether to use advice does not settle that question. In [Huang and Vishnoi's model, equations (3) and (5)](https://arxiv.org/pdf/2603.02950v2#page=6) skill and reliance can change one another under specified assumptions about practice and decay. In §4.6 derive a local practice requirement under the averaging assumption and test whether an allocation can protect a minimum. These conditional results do not predict how an individual learns. Compare a change in skill with loss of access or authority. A different assignment can restore access immediately. Investigate how the particular skill develops and persists before predicting a loss or prescribing practice.
 
-**Could we wait until the contract ends?** The UK Cabinet Office’s [*Sourcing Playbook*, §§3 and 13](https://www.gov.uk/government/publications/the-sourcing-and-consultancy-playbooks/the-sourcing-playbook-html) compares ways of supplying components and connects the outgoing supplier’s exit to the next provider’s start. Section 13 calls for a supplier commitment to stand behind the data returned at exit and agreement on content and format. In [§4.5](https://fpf.tools/C.32.MWA.TR:4.5) ask which later changes the incoming team must also obtain. [§5.2](https://fpf.tools/C.32.MWA.TR:5.2) shows why access to those changes affects the time needed to resume. Allow for both providers’ demands on the people running the current service. Use its [guidance on knowledge and skills, §5.2, Table 3](https://www.gov.uk/government/publications/the-consultancy-playbook/knowledge-and-skills-generation-transfer-and-sharing-guidance-note-html) to choose how to share what the team needs, considering how quickly it will date and what can be explained in a record. In §4.5 use the first unfinished job to find missing preparation, then test the whole workload. A changed notice period, different help at exit or a new source of current records can change which preparations are worth keeping.
+**Could we wait until the contract ends?** The UK Cabinet Office’s [*Sourcing Playbook*, §§3 and 13](https://www.gov.uk/government/publications/the-sourcing-and-consultancy-playbooks/the-sourcing-playbook-html) compares ways of supplying components and connects the outgoing supplier’s exit to the next provider’s start. Section 13 calls for a supplier commitment to stand behind the data returned at exit and agreement on content and format. In [§4.5](https://fpf.tools/C.32.MWA.TR:4.5) ask which later changes the incoming team must also obtain. [§5.2](https://fpf.tools/C.32.MWA.TR:5.2) shows why access to those changes affects the time needed to resume. Allow for both providers’ demands on the people running the current service. Use its [guidance on knowledge and skills, §5.2, Table 3](https://www.gov.uk/government/publications/the-consultancy-playbook/knowledge-and-skills-generation-transfer-and-sharing-guidance-note-html) to choose how to share what the team needs, considering how quickly it will date and what can be explained in a record. In §4.5 take an unfinished job if there can be one, or the first job due after return, to find missing preparation. Then test the whole workload. A changed notice period, different help at exit or a new source of current records can change which preparations are worth keeping.
 
 **Would instructions and a demonstration do?** [Ejodame and Oshri, propositions 1–4](https://journals.sagepub.com/doi/10.1057/s41265-016-0007-5) draw on seven returns of IT services. They propose different ways to bring knowledge back depending on how much the work requires local understanding and how strongly the tasks depend on each other. In §4.5 use those differences to choose what to try before the supplier leaves. Records alone can leave people unable to settle a disagreement that changes other work. Joint trials take time from delivery. The study does not establish that one arrangement will work for every return of that kind.
 

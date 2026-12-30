@@ -6,12 +6,12 @@ section_id: "E.17:8"
 section_title: "Archetypal Grounding (SoTA-aligned Local Tests)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17/E.17__009_archetypal-grounding-sota-aligned-local-tests.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.17 — Multi‑View Publication Kit"
   - "E.17:8 — Archetypal Grounding (SoTA-aligned Local Tests)"
-line_start: 133138
-line_end: 133158
+line_start: 133561
+line_end: 133581
 dependencies:
   - "A.10"
   - "A.15.4"
@@ -47,11 +47,11 @@ keywords:
 
 ### E.17:8 - Archetypal Grounding (SoTA-aligned Local Tests)
 
-Use these examples to test the MVPK invariants. A source’s reputation does not establish that a face passes a test.
+Use these examples to see which invariant to test. Apply §§5–6 to the publication and uses in question. A source’s reputation does not establish that a face passes a test.
 
 **Ordinary two-reader publication.** An accepted interface account already states the service boundary, messages, and failure conditions. A project lead needs a short explanation and an integrator needs the typed details. Suppose the integrator needs a separate card to use with the tools. Publish one `PlainView` and one `TechCard`, both pointing to that same account and stating what they omit. Do not create `InteropCard`, `AssuranceLane`, a new viewpoint bundle, or a formal composition witness unless a later use needs them. The face labels establish neither `U.View` membership nor assurance.
 
-Suppose the interface account permits a retry after an explicit rejection before processing and requires a status inquiry after a lost acknowledgement. A short card for finding the interface account can stop at its reference. A card for deciding whether to retry must make the two cases distinguishable before the next send. An integrator can follow the reference to the identified rule in time. An offline shift can use a checked local copy of that edition too. If the shift has no timely authorized route to the rule, put its operative terms on the card with the source edition, or limit the card to orientation. If the lead must explain why the actions differ, a list of the two instructions can leave the question open. The source may establish that the first request could already have taken effect when an acknowledgement is lost. Carry that ground into the lead’s account. If the source gives only the instructions, publish those and identify the missing ground for the requested explanation.
+Suppose the interface account permits a retry after an explicit rejection before processing and requires a status inquiry after a lost acknowledgement. A short card for finding the interface account can stop at its reference. For a retry decision, try to tell from the reply or the request history, before the next send, whether the recipient rejected this request before processing. If the display reports only ‘failed’, can the operator check its status under the rule in either case? Give the common instruction if supported. Show which result of that inquiry, if any, would permit a retry. If the rule still leaves the operator unable to decide, identify what must be established before proceeding. An integrator can follow the reference to the identified rule in time. An offline shift can use a checked local copy of that edition too. If the shift has no timely authorized route to the rule, put its operative terms on the card with the source edition, or limit the card to orientation. If the lead must explain why the actions differ, a list of the two instructions can leave the question open. The source may establish that the first request could already have taken effect when an acknowledgement is lost. Carry that ground into the lead’s account. If the source gives only the instructions, publish those and identify the missing ground for the requested explanation.
 
 The remaining examples exercise optional formal or load-bearing branches.
 
@@ -59,7 +59,7 @@ The remaining examples exercise optional formal or load-bearing branches.
     `f: Parse → Normalize`, `g: Normalize → Score`.
     `InteropCard(g∘f)` is an interoperability face whose path claim matches the declared relational composition of the two source claims. `AssuranceLane(g∘f)` cites the A.10 evidence/provenance path and, only when replay needs a stable path address, its G.6 `PathId` or `PathSliceId`. The faces neither establish that composition nor become evidence carriers.
 2. **Control loop morphism (`TechCard` + `PlainView`).**
-    * For `h: Setpoint → Actuation`, `TechCard(h)` is a typed card with units; `PlainView(h)` narrates the same mapping with no new claims. (Monotone formalization echoes refinement‑typed specification toolchains.)
+    * Suppose the source specifies `h: Setpoint → Actuation` for a fixed feedback state. Keep that restriction and the material units recoverable in both `TechCard(h)` and `PlainView(h)`. If the same setpoint calls for different commands at different feedback states, omitting that restriction would suggest a mapping that the source cannot supply over those states (§6).
 3. **Optics-informed composition witness.**
     * Emit the face for `g∘f`, compose the emitted faces for `f` and `g`, and compare them using the selected equality. This decides the question about the Parse–Normalize–Score pair. If these are the only two generating arrows in a free path category, extending their assigned images by path composition and sending empty paths to identities supplies a functor on it. For a published mapping defined independently, check that its action agrees with that extension. Additional generators or equations change the proof obligation.
 

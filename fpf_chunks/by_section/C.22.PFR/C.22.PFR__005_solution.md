@@ -6,12 +6,12 @@ section_id: "C.22.PFR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.PFR/C.22.PFR__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.22.PFR — Problematic-For Relation"
   - "C.22.PFR:4 — Solution"
-line_start: 71640
-line_end: 71861
+line_start: 71794
+line_end: 72015
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -159,7 +159,7 @@ Establish support for reliance under the assertion's direct subject rule; use A.
 
 #### C.22.PFR:4.4 - Identify repeated adverse episodes from world-side continuity
 
-The direct occurrence rule is ontic. With the two participant occurrences fixed, one PFR occurrence is the maximal continuous episode during which both participants obtain and the selected condition point is actually on the adverse side. Actual cessation of either participant or actual movement to the non-adverse side ends that occurrence. Later renewed adverse truth starts a later PFR occurrence. Measurement, evaluation, demonstration, assessment, and evidence availability neither start nor end either occurrence.
+The direct occurrence rule is ontic. With the two participant occurrences fixed, one PFR occurrence is the maximal continuous episode during which both participants obtain and the selected condition point is actually on the adverse side. Actual cessation of either participant or actual movement to the non-adverse side ends that occurrence. Later renewed adverse truth starts a later PFR occurrence. Discovering an episode or reporting an assessment does not itself set its boundaries. Did the check change the condition or its governing terms? For example, opening the reference file for a test may grant a team the very access being checked. Count any such grant or subsequent loss in §4.5.1. Establish the state before and after the change separately.
 
 Use this world-side identity basis:
 
@@ -228,9 +228,9 @@ C.22.2:20.1b illustrates all three branches:
 - Robot-7 and Robot-8 PFRs have no direct joint EntityOfConcern and force two ClaimGraphs and cards;
 - Two differently qualified cards retain the unchanged `PFR-InspectionAssignment-17` reference.
 
-**What can already be wrong at planning time?** Compare the projected consequence of adopting a proposal with the requirement in force now. For a required future outcome, bring the forecast back to the choice while it can still change ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1)). To assess a present obligation to guarantee a response, ask what the holder could do with the information, means and authority available at each decision. Work back from the required outcome through the allowed contingencies. Where the holder could not yet distinguish them, one available move must leave a way to finish in each ([C.43 §4.3](https://fpf.tools/C.43:4.3)). If no permitted first move, including waiting, preserves a workable response throughout, the promised capability is already missing even before a request fails. An unresolved search leaves that claim open.
+**What can already be wrong at planning time?** Find what the work or an undertaking calls for, who depends on it and when. Distinguish an outcome sought later from the ability to act that may be needed now. For a future outcome, bring the forecast back to the choice while it can still change ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1)). To assess a present obligation to guarantee a response, ask what the holder could do with the information, means and authority available at each decision. Work back from the required outcome through the allowed contingencies. Where the holder could not yet distinguish them, one available move must leave a way to finish in each ([C.43 §4.3](https://fpf.tools/C.43:4.3)). If no permitted first move, including waiting, preserves a workable response throughout, the promised capability is already missing even before a request fails. An unresolved search leaves that claim open.
 
-Apply the same criterion after a proposed repair. Finding a method can itself restore readiness if the holder can now use it as required. To establish a change in the delivered result, follow the work through to its effect. To attribute cessation to it, establish what the work changed and why that made the difference ([C.28](https://fpf.tools/C.28)). A requirement may also have lapsed (§4.4).
+Apply the same criterion after a proposed repair. Finding a method can itself restore readiness if the holder can now use it as required. To establish a change in the delivered result, follow the work through to its effect. To attribute cessation to it, establish what the work changed and why that made the difference ([C.28](https://fpf.tools/C.28)). Check also whether the criterion ceased to apply to that entity or use (§4.4). The episode can end that way even when the underlying state persists.
 
 Repeated problematization, method search, work, evaluation, and continuation occur in work and transformation flows governed by `E.18.1` and `E.23`. A claim or plan may carry a reference to the same PFR while work and transformation occurrences participate in a selected transformation-flow structure. Neither that reference use nor any flow-structure relation enters PFR identity. A later PFR is a later occurrence because a participant changes or because actual adverse truth begins again after actual cessation, not because another card, assessment, or flow visit exists.
 

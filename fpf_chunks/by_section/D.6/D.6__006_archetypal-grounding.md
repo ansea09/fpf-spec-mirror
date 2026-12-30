@@ -6,12 +6,12 @@ section_id: "D.6:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.6/D.6__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "D.6 — Multiscale Ethics — Choosing Ends, Means and Your Part in the Work"
   - "D.6:5 — Archetypal Grounding"
-line_start: 114621
-line_end: 114640
+line_start: 115005
+line_end: 115024
 dependencies:
   - "A.1.CSD"
   - "C.11.CRC"
@@ -38,7 +38,7 @@ keywords:
 
 #### D.6:5.1 - System: what should the workshops keep?
 
-A cooperative runs a shared repair service. Member workshops earn more by accepting extra jobs. They borrow the hours from apprenticeships. Today the service clears its queue. As specialists retire, the workshops depend on one another for skills none can afford to teach alone. If each keeps borrowing, no one will be ready to succeed the retiring specialists.
+A cooperative runs a shared repair service. Member workshops earn more by accepting extra jobs. They borrow the hours from apprenticeships. Today the service clears its queue. Suppose the records also show shorter waits for customers than on comparable days and shorter repair times for today’s specialists on comparable jobs. If the workshops judge success by waiting time, the change looks good. Now include the apprentices among those the service should benefit. The workshops need to find out which repairs the apprentices can already do and who could teach the rest. A shorter wait tells them neither. A missing instructor can send them back to reconsider how many extra jobs to accept. As specialists retire, the workshops depend on one another for skills none can afford to teach alone. Suppose that if all workshops continue at this rate, each apprentice will miss supervised practice in an essential operation they have yet to learn before the specialists retire, with no other way to learn it in time. Then none will be ready to take over.
 
 The workshops have reason to preserve access to those skills. Must they preserve the cooperative (§4.4)? Another school offers to take over. It can teach the next intake but will not take the present apprentices. Closing now without securing the teaching already promised to this class would leave that commitment unmet (§4.3). The workshops could pool instructors until the current class qualifies and arrange places at the school before offering new apprenticeships. They need agreement on protected teaching time and a way to cover urgent repairs. Without that provision the transfer remains a proposal. The case for teaching the present class can stand even if there is no case for keeping this cooperative indefinitely.
 
@@ -50,7 +50,7 @@ The workshops ask their adviser, who has agreed to certify only supported result
 
 The workshops can proceed with one signature and a second adviser is willing to sign. Willingness is not a signature. If either signature suffices and the second adviser may not sign in time, the first could still help secure approval. If the other signature has already secured it irrevocably, she cannot help obtain that approval, though her name may still persuade others to rely on the report. What could she reasonably believe about the other signature when she had to decide? Having a willing replacement weakens the first adviser's expectation of stopping the transfer by declining. Neither situation changes the first adviser's duty to attest only what the evidence supports. She can certify the shorter repair times, decline the inference about training and offer a forecast conditional on the skills and places available through the transition. She may have good grounds for proposing a transfer and good grounds for declining to sign this report.
 
-Suppose the workshops tell the apprentices to assume that both advisers endorse the report unless told otherwise. Requests for review must reach the workshops before Friday, when instructors will be reassigned. A private refusal could leave them believing that both advisers endorse the claim about joint training. How soon would the apprentices need to hear what she declined to certify, consider her reasons and get a request to the workshops? What has she undertaken to tell them? What other reasons might she have to speak up (§4.6)?
+Suppose the workshops tell the apprentices to assume that both advisers endorse the report unless told otherwise. Requests for review must reach the workshops before Friday, when instructors will be reassigned. If the adviser declines privately, the apprentices could still believe that both advisers endorse the claim about joint training. Work back from receipt before Friday, allowing for delivery of the request, preparation and the time the apprentices need to consider her reasons. She can compare the time left with the time her correction would need to reach them. To judge what she owes them, check the terms of her undertaking. Even if it says nothing about notifying them, the risk of losing a chance to object gives her a reason to consider speaking up (§4.6). Check her authority to disclose the information separately.
 
-**Did she change her standard?** Last year she certified that both classes could continue at the new school. She had verified the school’s commitments in signed agreements and checked places for both classes. This year she is asked to certify a different claim. Would a place for each apprentice establish that joint training was no longer needed? Compare like claims as well (§4.3). Suppose instead that last year she declared joint training unnecessary on the strength of repair times alone. What justifies a different judgement now? She should check who still relies on the earlier forecast and whether a correction can yet help.
+**Did she change her standard?** Last year she certified that both classes could continue at the new school. She had verified the school’s commitments in signed agreements and checked places for both classes. This year she is asked to certify a different claim. A place for each apprentice could still require instructors from the workshops to teach together. Check what the school undertakes to teach and how it could provide that teaching. Compare like claims as well (§4.3). Suppose instead that last year she declared joint training unnecessary on the strength of repair times alone. What justifies a different judgement now? She should check who still relies on the earlier forecast and whether a correction can yet help.
 

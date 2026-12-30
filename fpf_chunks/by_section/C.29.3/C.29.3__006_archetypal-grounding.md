@@ -6,12 +6,12 @@ section_id: "C.29.3:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.3/C.29.3__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.29.3 — Computational Realization"
   - "C.29.3:5 — Archetypal Grounding"
-line_start: 80797
-line_end: 80916
+line_start: 80975
+line_end: 81094
 dependencies:
   - "A.3.3"
   - "A.6.1"
@@ -94,24 +94,24 @@ decoded result = 20 × [Vout expressed in volts]
 
 For x = 8 and y = 6, preparation gives 0.8 V and 0.6 V. The node gives 0.7 V. Decoding returns 14. Reusing the input scale, ten units per volt, would return 7.
 
-The abstract and physical routes now agree. Input preparation and output interpretation use different factors because the intervening operation halves the voltage sum.
+The calculated sum now agrees with the decoded voltage in the stipulated circuit model. To use a reading from an actual channel, establish that the wiring, loading and time allowed for settling justify the model. Input preparation and output interpretation use different factors because the intervening operation halves the voltage sum.
 
-Now allow each prepared input voltage an error of at most 0.001 V. Suppose the readout indication has an additional error of at most 0.002 V under the same circuit model. The worst-case error in the indicated output is:
+Now allow each prepared input voltage an error of at most 0.001 V. Suppose the readout indication has an additional error of at most 0.002 V under the same circuit model. Adding the separate bounds gives an upper bound for the error in the indication. The errors need not reach their limits together.
 
 ~~~text
-0.5 × 0.001 V + 0.5 × 0.001 V + 0.002 V = 0.003 V
+absolute error in the indication ≤ 0.5 × 0.001 V + 0.5 × 0.001 V + 0.002 V = 0.003 V
 decoded-result error ≤ 20 × 0.003 = 0.06
 ~~~
 
-An absolute tolerance of 0.1 is therefore met under these bounds. A tolerance of 0.01 is not established by them. Better input setting or readout, a different realization, or a weaker receiving requirement would need comparison. The bound is deterministic; no cancellation or probability distribution has been assumed.
+An absolute tolerance of 0.1 is therefore met under these bounds. A tolerance of 0.01 is not established by them. Compare better input setting or readout with a different realization. Consider relaxing the tolerance only if the receiving work permits it and any change to an agreed limit is authorized. The bound is deterministic. It assumes neither cancellation nor a probability distribution.
 
 If the instrument loads the node or the resistor values differ, the stated averaging relation needs revision. Those changes belong in the circuit and measurement account, through C.16 where appropriate. The common realization method supplies the preparation/execution/readout comparison and the receiving error calculation. Electrical design supplies the physical law and component behavior.
 
-#### C.29.3:5.3 - Preserve a bound during material admission operations
+#### C.29.3:5.3 - Limit admissions and estimate how many visitors are inside
 
 A demonstration room has a capacity of three visitors. It starts empty with three distinct cards in a free stock. One card is issued to a visitor before entry; the visitor retains it inside and returns it after exit. Every entry follows this rule, each visitor inside holds one card, each card is exclusively assigned, and cards are not lost or duplicated.
 
-The computation is the continuing admission decision and preservation of the capacity bound. People and material transfers execute its finite-state procedure.
+At each arrival the attendant has to decide whether to admit the visitor. The rule must keep the number inside at or below three, including while other people enter and leave. The attendants can carry out this computation with the cards themselves.
 
 A card can be Free, Reserved outside, Inside with its visitor, or Awaiting return after exit. Let F, R, I and E count those states. The fixed stock gives:
 
@@ -133,7 +133,7 @@ A second entrance can share the same stock or receive a partition of it, such as
 
 Partitioning can cause waiting at one entrance while a card is free at the other. Moving an existing free card preserves the total; creating another accepted card changes it. This separates the capacity property from the additional question of useful service across entrances.
 
-The result is a conditional admission arrangement, its preserved bound and an occupancy bound derived from the free stock. The administrative method supplies controlled entry, exclusive possession and return. The mathematical construction makes explicit which physical and procedural properties the computation consumes.
+Under these rules at most three visitors can be inside. Subtract the number of free cards from three. This gives an upper bound on how many visitors are inside now. Some issued cards may still be outside. The administrative method supplies controlled entry, exclusive possession and return. The count works because each visitor inside has a different card from that stock and none of those cards is free.
 
 #### C.29.3:5.4 - What the separate results leave open
 

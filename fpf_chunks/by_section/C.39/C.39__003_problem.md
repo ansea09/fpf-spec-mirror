@@ -6,12 +6,12 @@ section_id: "C.39:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__003_problem.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:2 — Problem"
-line_start: 95984
-line_end: 95989
+line_start: 96226
+line_end: 96231
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -35,5 +35,5 @@ keywords:
 
 A desired result and a plausible label leave a gap. A found source can describe something successful without showing how to reproduce the relevant contribution under different conditions. Conversely, a useful description may be rejected because its vocabulary differs from the receiving practice.
 
-A diagram can show where a result goes and leave the recipient unable to use it. Who converts the input, makes a choice, keeps a shared condition in force or brings the work back after a failure? Explaining that connection can settle feasibility when the individual operations are already understood.
+A diagram can show where a result goes and leave the recipient unable to use it. Who converts the input, makes a choice, keeps a shared resource available or a shared safeguard in place or brings the work back after a failure? Explaining that connection can settle feasibility when the individual operations are already understood.
 

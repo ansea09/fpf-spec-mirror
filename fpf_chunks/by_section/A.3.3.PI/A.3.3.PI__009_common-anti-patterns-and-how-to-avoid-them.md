@@ -6,12 +6,12 @@ section_id: "A.3.3.PI:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.PI/A.3.3.PI__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.3.PI — Retain the Information Needed for Prediction"
   - "A.3.3.PI:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 14840
-line_end: 14850
+line_start: 14964
+line_end: 14974
 dependencies:
   - "A.3.3"
   - "A.3.3.CC"
@@ -33,5 +33,5 @@ keywords:
 | Turn a recovered value into a measurement without carrying its assumptions | Algebraic reconstruction can amplify errors and depends on the supplied law. | Propagate the reading uncertainty and inspect the admitted domain. |
 | Repeat a one-step predictor beyond its supported use | Prediction error can accumulate, or the retained output may lack its own update. | Construct an adequate state update or a predictor for the required horizon. |
 | Keep a longer history without the intervening inputs | Similar observations can follow different actions and call for different forecasts. | Retain the actions that enter the transition account. |
-| Seek a full state estimate when a bound settles the choice | Extra work now may have no further use. | Use the bound. Before discarding state evidence check whether later predictions will need it and whether it can be recovered then. |
+| Seek a full state estimate when a bound settles the choice | Extra work now may have no further use. | Use the bound for that choice. Honour a separate request for the state itself. Before discarding the evidence check whether later predictions or explanations will need it and whether it can be recovered then. |
 

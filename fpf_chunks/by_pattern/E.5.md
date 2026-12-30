@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.5.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.5 — Four Guard‑Rails of FPF"
-line_start: 119580
-line_end: 119673
+line_start: 119966
+line_end: 120061
 dependencies:
   - "E.2"
   - "E.3"
@@ -68,11 +68,13 @@ For the detailed rule behind each guard-rail, see **E.5.1 – E.5.4**.
 
 ### E.5:5 - Archetypal Grounding (System / Episteme)
 
+The columns name what the practitioner is judging. In GR‑3 follow the dependence of one instruction on another in doing that work.
+
 | Guard‑Rail | `U.System` example | `U.Episteme` example |
 |------------|-------------------|----------------------|
 | GR‑1 | Test whether a description format belongs in the definition of a system. If the pump drawing is exported from CAD to PDF while the same assembled pump moves the water, the export has changed its representation. The working pump still meets the same physical recognition criteria. | Test whether a proof checker belongs in the definition of an episteme. A proof text can still state its claim when the checker is unavailable. Whether that proof was successfully checked by the named program is a further question about a particular check. |
 | GR‑2 | The assembly record for pump P17 lists impeller I4 as an installed component. Spare I5 is still in stores. For the installed-parts count, a diagram of P17 preserves the table's boundary if it gives the same membership for every item: I4 counts, I5 does not. | An inspection claim states that the gauge error on this block is at most 0.1 mm at 20 °C. In the formula and in the graph, find the error bound, the temperature condition and the cited calibration. If the graph drops the temperature, restore ‘at 20 °C’ from the calibration before using the graph to report the bound. For preservation of the whole F–G–R assessment, check its formality and warrant as well as its scope in each expression. |
-| GR‑3 | A sizing helper imports Core invariants. Core supplies their meaning independently of the helper. | A learning guide uses the Core definition of R‑score. A Core reader may follow a return link for an illustration and can interpret the definition without it. |
+| GR‑3 | A sizing guide uses Core’s rule for identifying the parts of an assembled system. Take away the guide. Can a Core reader still tell what would establish membership? If only the guide gives the criterion the Core rule needs, restore it in Core. The assembly facts come from the job. | A learning guide uses the Core definition of R‑score. A Core reader may follow a return link for an illustration and can interpret the definition without it. |
 | GR‑4 | The author limits “the earlier check settles acceptance” to the diameter criterion and the shaft state the measurement covers. A bound on one side can be combined with a check on the other. | The author establishes what the register’s date field records and limits the conclusion to that date until there are grounds for using it as the date of the event. |
 
 ### E.5:6 - Conformance Checklist
@@ -82,7 +84,7 @@ For the detailed rule behind each guard-rail, see **E.5.1 – E.5.4**.
 | **CC‑GR.1** | A Core pattern **SHALL** name the guard-rails whose interpretation, realization or interaction changes its design or use, and explain that relation. | Makes material rule interactions recoverable. |
 | **CC‑GR.2** | Core, Tooling and Pedagogy respect GR-1 through GR-4 at their own layer. Implementation and runnable teaching remain in their sources. Necessary subject-defining syntax follows E.5.1 and interpretation/mapping follows E.5.2. | Preserves both portability and applicable concrete-subject rules. |
 | **CC‑GR.3** | A change to a guard-rail's governing meaning **REQUIRES** an E.9 Design-Rationale Record stating the reason and Pillar impact under the E.3 precedence model. | Grounds a changed constitutional obligation while preserving E.9's ordinary editorial branch. |
-| **CC‑GR.4** | The aggregate of guard‑rail rules **MUST** remain internally consistent and acyclic. No guard‑rail may override another without explicit precedence edges. | Preserves deterministic governance. |
+| **CC‑GR.4** | The aggregate of guard‑rail rules **MUST** remain internally consistent and acyclic. No guard‑rail may override another without explicit precedence edges. | Check the proposed action against the rules together (E.3 §4.2). Acyclic priorities prevent circular overrides. If the rules leave a conflict unsettled, hold the affected action and find who can resolve it. |
 | **CC‑GR.5** | Every Core pattern **MUST** make its primary EntityOfConcern or primary relation recoverable at first mention. Declare **CHR:ReferencePlane** (`world` \| `concept` \| `episteme`) when the defining rule or receiving use requires that distinction. | Preserves the intended referent and any plane-dependent interpretation. |
 
 *The guard-rails and their interpretation are defined in Core. A reliable check can establish the particular property it tests in a submitted instance. A word scan can flag a passage for examination. The meaning of the passage and the authority to accept a change follow from the applicable rule and practice. Executable checks belong in Tooling or Pedagogy.*

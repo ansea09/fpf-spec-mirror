@@ -6,12 +6,12 @@ section_id: "E.22:8"
 section_title: "Common anti-patterns and repairs"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.22/E.22__009_common-anti-patterns-and-repairs.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.22 — Improvement-Oriented Quality Evaluation Question Framing"
   - "E.22:8 — Common anti-patterns and repairs"
-line_start: 140676
-line_end: 140691
+line_start: 141096
+line_end: 141111
 dependencies:
   - "A.19.ECS"
   - "C.17-C.19"
@@ -32,7 +32,7 @@ keywords:
 
 | Anti-pattern | Repair |
 |---|---|
-| **"Review this" prompt.** The evaluator infers purpose. | In a `QualityEvaluationQuestionFrame`, name the exact object version, space, criterion, ClaimScope, consumer, purpose and boundary. |
+| **"Review this" prompt.** The evaluator infers purpose. | Recover the intended use from the request or the recipient. To test a proposed criterion, vary a condition the use depends on and see whether the test detects a resulting failure (§4.0). When a `QualityEvaluationQuestionFrame` is needed, name the exact object version, space, criterion, ClaimScope, consumer, purpose and boundary. |
 | **Context-labelled frame.** Project, domain, dashboard, cadence, or context label supplies identity or evaluation scope. | Identify the frame by its C.2.1 claim content and exact EntityOfConcern; bind the exact `U.ClaimScope` and other use values separately. |
 | **Floor pass sold as excellence.** Readiness is mistaken for exceptional improvement. | State `exceptionalImprovementEvaluation` if wanted. |
 | **Frame replaces result.** The question frame names a purpose but returns prose, a two-column value table, or proposal rows without the named evaluation's result form. | Complete the missing evaluation judgements and return the named evaluation's declared coordinates, evidence basis, rationales, payload fields, and typed result binding or direct result relation, reusing supported parts under E.22:4.3. If the result asserts dated Work, establish the A.13 basis of the System or Systems credited with the asserted work and apply A.15.1 independently; add F.6 only for an expressly represented precise assignment-bound attribution. When the result asserts an A.6.1 application, name the operation bindings. The frame alone establishes none of these occurrences or results. |

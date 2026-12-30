@@ -6,12 +6,12 @@ section_id: "C.2.6:15"
 section_title: "Local Summaries and Precision Restoration"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.6/C.2.6__016_local-summaries-and-precision-restoration.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2.6 — Sources, Evidence and Conditions for Using an Episteme"
   - "C.2.6:15 — Local Summaries and Precision Restoration"
-line_start: 61269
-line_end: 61282
+line_start: 61403
+line_end: 61416
 dependencies:
   - "A.10"
   - "A.16"
@@ -47,7 +47,7 @@ keywords:
 #### C.2.6:15.1 - Local summary rule
 A repeated comparison may benefit from a nominal Characteristic summarizing one aspect of the recovered facts. Define that aspect and its subject/input signature, the Scale, the rule mapping the relevant facts to a value, and the receiving comparison that uses it under A.18/A.19. Account for jointly satisfied conditions and keep incomplete information separate from a value. A new relation is not automatically a new value of an existing Scale.
 
-For example, is a check available? Fix the claim, check, recipient and time. A missing prerequisite can settle a refusal even when skill is unknown. For a positive answer show how the recipient can meet the requirements **together** (A.3.1.QM §4.1.1). Access to the instrument today and to the only qualified helper tomorrow will not suffice for a joint reading today. If availability is unresolved, ask what would decide it. Would access, assistance or learning change that answer? Existing evidence may already settle the underlying claim.
+For example, is a check available? Fix the claim, check, recipient and time. A missing prerequisite can settle a refusal even when skill is unknown. For a positive answer, follow the check through to the judgement the recipient must make (§4.1.1). If another performer may supply the check, establish that the recipient can obtain and use the result in time. Show that whoever must perform the check can and may do so with the help allowed, and that the means, access and assistance it needs are available **together** when called for (A.3.1.QM §4.1.1). Access to the instrument today and to the only qualified helper tomorrow will not suffice for a joint reading today. If availability is unresolved, ask what would decide it. Would access, assistance or learning change that answer? Existing evidence may already settle the underlying claim.
 
 When the summary is used in a language-state chart, declare its Characteristic as its own slot. A changed aspect or Scale changes that chart's meaning under A.19:5.1.2; preserve or establish an explicit mapping when an old position must be compared with it. C.3.2 governs any separate classification using these readings.
 

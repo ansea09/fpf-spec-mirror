@@ -6,12 +6,12 @@ section_id: "C.30.LCA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.LCA/C.30.LCA__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.30.LCA — Control Structure View Adequacy (LCA)"
   - "C.30.LCA:4 — Solution"
-line_start: 84518
-line_end: 84711
+line_start: 84704
+line_end: 84897
 dependencies:
   - "A.10"
   - "A.20"
@@ -47,7 +47,7 @@ keywords:
 
 ### C.30.LCA:4 - Solution
 
-Start with the controlled holon and the decision at hand. For design work, recover the observation, command, reference or supervision relations that the proposed structure specifies, including the meaning of each participant. For a claim about a running loop, establish which of those relations obtained in the named configuration and period. A full structural view also requires the selected control structure, its described-holon trace and the E.17.0 viewpoint conformance. Include an architecture relation only on its C.30 basis. For B.2.5 feedback, retain the compound assertion alongside its base relations.
+Start with what must be controlled and what the recipient wants to decide or establish. If the controlled holon is unclear, take a command or a reading. Trace what the command can affect or what the instrument observes. Follow the use of the reading (§4.1) before calling that quantity the one the controller regulates. For design work, recover the observation, command, reference or supervision relations that the proposed structure specifies, including the meaning of each participant. For a claim about a running loop, establish which of those relations obtained in the named configuration and period. A full structural view also requires the selected control structure, its described-holon trace and the E.17.0 viewpoint conformance. Include an architecture relation only on its C.30 basis. For B.2.5 feedback, retain the compound assertion alongside its base relations.
 
 Add participating Systems, local kinds, separate System-classification judgments, assignment species and obtaining occurrences, Methods, and Work only when the corresponding fact is independently established. Use A.22 to identify the selected structure from its constituents, selected obtaining relation occurrences, applied constraint claims, and receiving-use frame; a note, diagram, list, description, kind, or assignment creates none of them. If a source label is not yet control-specific, apply `C.30.STRAT` first. Then state the supported conclusion and any further pattern needed by the question.
 
@@ -79,9 +79,9 @@ ControlStructureViewNote:
 
 Use `rateBandRef?`, `controlLayerRelationRef?`, and `externalityBoundaryRef?` only when that object or relation changes the control-structure use. Read the feedback-closure state for the selected return path, operating configuration and interval. One control relation and its feedback-closure state can answer a bounded question; name a further pattern only if its contribution is needed. Generic stratification labels stay with `C.30.STRAT` until a control-specific relation is recovered.
 
-For a control arrangement organized into functional layers, identify the behavior their cooperation must provide and establish how a proposed decomposition or replacement preserves it. A qualified assumption–guarantee contract, a common constraint on the reachable joint states, or evidence that covers the combined behavior can supply the ground. Use `interLayerControlRelationRefs?` for an identified control relation on which the design or assurance claim relies.
+For a control arrangement organized into functional layers, identify the response under study and the operating modes it concerns. To propose a target, follow a change in the controlled system to what it enables or prevents in use. Vary the response and its timing to see where the intended effect would be lost. Check any separately specified limits. Work back to what each layer must supply and when. Trace the same inputs through the proposed split or replacement. Check the response of the whole over the range claimed or prescribed, including the delays and disturbances possible in each mode. A qualified assumption–guarantee contract, a common constraint on the reachable joint states, or evidence that covers the combined behavior can supply the ground. Use `interLayerControlRelationRefs?` for an identified control relation on which the design or assurance claim relies.
 
-**Can the layers rely on each other?** Check that the commands, rates and disturbances admitted by the upper layer and environment stay within the lower layer’s assumptions. Does the response then meet the upper layer’s needs, including timing? If each guarantee assumes the other, establish how the loop starts and why the coupled evolution keeps both assumptions true. Two conditional promises alone can leave start-up impossible.
+**Can the layers rely on each other?** Find which function sets a target or limits for another. Call it the upper layer for this interaction. Take the commands and update rates it can issue together with the disturbances the environment can impose. Check that the lower layer can accept those combinations and supply the required response in time. If each guarantee assumes the other, start before the first response. Identify the initial target, the observation or other input available then and how each layer can start. Follow every allowed joint update, including what can happen between updates. Show why the assumptions of both layers hold throughout every such course ([C.43 §4.1.5](https://fpf.tools/C.43:4.1.5)). Two conditional guarantees can each hold even if neither layer can start.
 
 ```text
 InterLayerControlRelationNote:
@@ -172,7 +172,7 @@ Authoring, A.6.3 construction, a `viewpointRef`, query, selection, bundle member
 
 For publication use, each carrier reference resolves to an independently identified physical or digital entity whose actual state or realization yields the relevant expression. The carrier's domain supplies its identity rule. When the bearing claim needs inspection, recover its `PublicationExpressionBearingRelation` and exact expression under E.24.PUB. A reusable form has its separate conformance relation. A file object, immutable snapshot value and individual copy retain their different identity rules.
 
-For every positive control-relation reference, identify the occurrence and use the relevant pattern to recover what its participants mean. Identify any participating System, local classification, assignment, Method, Work, or F.6 attribution independently on its own admitted basis. A classification or assignment establishes neither control nor action.
+For a proposal trace what the design specifies each participant would send or use. For a claim that a control relation obtains in a particular configuration, check the direction and use against the interface and the rule in force. Establish the relation and each participant’s contribution under the relevant pattern (§4.1). Identify any participating System, local classification, assignment, Method, Work, or F.6 attribution independently on its own admitted basis. A classification or assignment establishes neither control nor action.
 
 The description, control note, view record, and diagram create none of these occurrences. Representation, publication occurrence, form, and carrier likewise remain separate from the selected structure and view episteme.
 
@@ -200,7 +200,7 @@ Use the `SafetyLossControlStructureNote` in [C.30.ASV §4.5](https://fpf.tools/C
 
 For dated Work involving an episteme, identify the System and the assignment that held under A.13. Establish the occurrence and the Method under A.15.1. Use F.6 for precise attribution to that assignment. Distinguish publication, supply of the description and actual reliance on it (A.15 §4).
 
-**Transformation-flow boundary.** An `E.18` transformation-flow path slice may supply flow-structure, path, crossing, or transformation-flow-structure input to the control view when that relation is being used. The transformation-flow description may use a mathematical graph expression under `E.18.2`; the description is a `U.View` only when E.17.0 conformance obtains. The expression describes the selected organization. When the controller uses an expression to select a command, identify the revision actually loaded, establish which part it executed and follow the output to the actuator. The publication and the execution can involve different revisions (§5).
+**Transformation-flow boundary.** An `E.18` transformation-flow path slice may supply flow-structure, path, crossing, or transformation-flow-structure input to the control view when that relation is being used. The transformation-flow description may use a mathematical graph expression under `E.18.2`; the description is a `U.View` only when E.17.0 conformance obtains. The expression describes the selected organization. When the controller uses an expression to select a command, find which revision was loaded, which part ran, what it issued and whether the command reached the actuator. Compare with the published revision if there is one. To identify the branch, compare the rule for selecting it with evidence from that run, such as the controller’s execution record. A record of the output can leave the branch open. The publication and the execution can involve different revisions (§5).
 
 **Use of a mathematical model.** A proof can settle the response of the modeled loop for all disturbances and operating conditions covered by its assumptions. To apply that proof to the installed loop, identify the operating mode and check the feedback path, plant response and timing on which the conclusion depends. A successful trial can establish the response in that trial. C.29 handles the transfer, A.3.3 the dynamics, C.27.TA and C.27 the temporal claims, and C.28 a claim about the effect of changing the controller.
 

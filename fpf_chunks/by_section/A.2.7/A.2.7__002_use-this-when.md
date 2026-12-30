@@ -6,12 +6,12 @@ section_id: "A.2.7:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.7/A.2.7__002_use-this-when.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.7 — SystemRoleKindRelationStructure - Relations among System-Role Kinds"
   - "A.2.7:0 — Use This When"
-line_start: 8762
-line_end: 8793
+line_start: 8860
+line_end: 8891
 dependencies:
   - "A.2"
   - "A.2.1"
@@ -50,7 +50,7 @@ Typical working moments include these:
 - a surgical procedure needs surgeon, anesthetist, and scrub-practitioner assignments together, with three distinct holders;
 - `RoboticsEngineerSystemRole` may be a subkind of `EngineerSystemRole`, but neither a nested label nor one assignment can establish that order.
 
-**First useful result.** Identify the participant kinds, recover the predicate and establish whether the relation holds. State the supported conclusion in readable form. Add occurrence identity or a structure only for a use that needs it.
+**First useful result.** Find the clause that lets someone in, keeps two duties apart, requires a team or defines a qualification (§4.8). Identify the kinds involved and when the clause applies. Check whether the relation it describes holds for those kinds (§§4.1–4.7). For a claim that one kind includes another, compare their membership criteria (§4.4). If your starting point is a chart, use §4.9. State the supported conclusion in readable form. Add occurrence identity or a structure only for a use that needs it.
 
 **Primary EntityOfConcern.** For a direct question, first identify the relation kind or `C.3.1 U.SubkindOf`, the participant kinds and its predicate. An assertion about a recovered obtaining occurrence uses that occurrence as its EntityOfConcern; claims without such an occurrence follow §4.7. When several such occurrences must be selected together, it is one `SystemRoleKindRelationStructure`: a dependent `U.Structure` selected from local system-role-kind constituents and obtaining relations under the applied constraints and one named selection-use frame.
 

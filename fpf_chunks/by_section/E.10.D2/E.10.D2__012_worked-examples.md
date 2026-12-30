@@ -6,12 +6,12 @@ section_id: "E.10.D2:11"
 section_title: "Worked examples"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.D2/E.10.D2__012_worked-examples.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.10.D2 — EntityOfConcern, Description Episteme, and Specification-Use Discipline"
   - "E.10.D2:11 — Worked examples"
-line_start: 126705
-line_end: 126770
+line_start: 127126
+line_end: 127191
 dependencies:
   - "A.7"
   - "C.2.1"
@@ -44,11 +44,11 @@ A method author needs readers to recognize the local kind currently named `Chang
 
 For the named operations-review use, record the exact operations viewpoint only if it changes which work-facing claims the review reads or checks; otherwise name the use and omit viewpoint selection. The ClaimGraph may cite credential criteria, a mandate window, separation-of-duty constraints, capability expectations, and a direct `SystemRoleAssignmentStateRelation` when those neighbors are current. Its claims may state criteria or cite a checklist, graph or assignment. Each cited object retains its own identity. The description admits no holder and creates no `U.SystemRoleAssignment`.
 
-The receiving use needs recognizability, not specification force, so the practitioner stops with the description. A specification use opens only if exact checkable system-role-kind claims and their checking harness are named.
+The receiving use needs recognizability, not specification force, so the practitioner stops with the description. For a specification use, identify the checkable claims about the kind and establish how a named check can test them (§4.1.3).
 
 #### E.10.D2:11.2 - Method description
 
-A team wants to teach `BacklogRefinement`, an independently admitted `U.Method`. `BacklogRefinementMethodDescription` is one C.2.1 episteme about that exact method. A.3.2 admits the same episteme as `U.MethodDescription` only when its claims make a substantive statement about the method as a way of doing—for example its applicability, preconditions, effects, bounds, enactment concern, or internal composition. A description of when to refine can qualify. To teach how to split an item, recover the grounds for the split or give the missing instruction.
+A team wants to teach `BacklogRefinement`, an independently admitted `U.Method`. `BacklogRefinementMethodDescription` is one C.2.1 episteme about that exact method. A.3.2 admits the same episteme as `U.MethodDescription` only when its claims make a substantive statement about the method as a way of doing—for example its applicability, preconditions, effects, bounds, enactment concern, or internal composition. A description of when to refine can qualify. To teach how to split an item, find or supply an instruction the team can use before it has a split. For example, if the aim is earlier use, follow what the recipient plans to do with the full delivery. Try postponing one part. What could the recipient still do? Work back to everything that action requires. Try separating the work that supplies it and check that the recipient could start sooner and the rest could still be finished as promised. If only an earlier delivery is required, check what can be handed over and accepted separately.
 
 The organized claims expressed by a practice card may constitute that episteme. Its filled expression X can follow reusable form F and be borne by sheet or file C; any representation correspondence is established separately.
 
@@ -60,7 +60,7 @@ A.15.1 separately states the exact relation by which an actual dated Work occurr
 
 An architecture review asks how `PaymentService` is organized for the operations concern. The architecture-description episteme has that exact holon as its EntityOfConcern; its claims identify the selected structure and state whether C.30's `ArchitectureRelation` obtains. The named review use selects the exact operations viewpoint because that concern changes which claims it reads and checks. If it did not change the reading, checking, or permitted conclusion, the use would remain named and the viewpoint selection would be omitted.
 
-The episteme is a `U.View` only if the E.17.0 conformance relation to an exact viewpoint obtains. Distinguish asserted structure in G, a graph expression X representing that structure, and reusable formation rules F. Use an adequate mathematical result with its interpretation and subject-side grounds. C.29 applies when a separate choice, transfer or reliance question about that mathematical representation remains. An ADR or dashboard creates no permission, assurance, or work relevance without the corresponding direct claim.
+The episteme is a `U.View` only if the E.17.0 conformance relation to an exact viewpoint obtains. Distinguish asserted structure in G, a graph expression X representing that structure, and reusable formation rules F. For example, if each arrow denotes an allowed call, a path can suggest how to reach a payment processor. At each step compare what the component receives with the data and permissions needed for its next call under the same operating conditions. For a completed payment, follow the transaction through the corresponding events. Use an adequate mathematical result with its interpretation and subject-side grounds. C.29 applies when a separate choice, transfer or reliance question about that mathematical representation remains. An ADR or dashboard creates no permission, assurance, or work relevance without the corresponding direct claim.
 
 If work uses the description, state the exact premise, reference, decision-use, or operation-argument relation through which the performed work consumes it.
 
@@ -68,7 +68,7 @@ If work uses the description, state the exact premise, reference, decision-use, 
 
 An integration team needs to decide whether a service-interface description is fit to drive a conformance test. The exact interface is the EntityOfConcern of `PaymentInterfaceDescription`; its ClaimGraph states message, ordering, error, and tolerance claims under the effective interface scheme. Name the current integration-test use. Record an exact integration viewpoint only if it changes which interface claims are read or checked or what the team may conclude from the test; otherwise omit viewpoint selection.
 
-The team may call the episteme `PaymentInterfaceSpec` for this use once the relevant claims are checkable and the exact harness or validation relation is named. If viewpoint selection affects reliance, preserve or explicitly update the selected viewpoint for the named describing use. The team can run the test against a proposed interface. If the tested behavior is required under the applicable agreement, a sound failing test can establish nonconformance. Apply the governing rule to that finding. It may settle acceptance directly or reserve rejection, acceptance or a waiver to a party with that authority.
+The team may call the episteme `PaymentInterfaceSpec` for this use once it identifies the checkable claims and a named means capable of checking them (§4.1.3). Try the same messages in two possible orders, one allowed and one forbidden. If the harness cannot distinguish the orders, its result alone cannot settle compliance with that sequence rule. Limit its use to the claims it can test, or retain the order and check that rule too. If viewpoint selection affects reliance, preserve or explicitly update the selected viewpoint for the named describing use. The team can run the test against a proposed interface. If the tested behavior is required under the applicable agreement, a sound failing test can establish nonconformance. Apply the governing rule to that finding. It may settle acceptance directly or reserve rejection, acceptance or a waiver to a party with that authority.
 
 Formal notation or an approval signature can help interpret or constrain a neighboring claim, but neither substitutes for those conditions. A changed test result changes the result or reliance claim; it does not reidentify the interface or the episteme.
 
@@ -95,8 +95,8 @@ A project note says, “The architecture dashboard approves the deployment role.
 * `PaymentServiceArchitectureDescription` is the C.2.1 episteme about the exact `PaymentService` holon; read its claims to establish which structure is described and what, if anything, the description asserts about C.30's `ArchitectureRelation`;
 * the receiving use is the operations discussion; record the exact operations viewpoint only if it changes what that discussion reads or checks or may conclude, and otherwise omit viewpoint selection;
 * the dashboard may be a publication form, carrier, representation, or view only under the recognition rule for that exact use;
-* no checkable-claims-plus-harness basis has been named, so specification force is not admitted;
+* the legend alone leaves open which claims can be checked and by what means for this use. Keep the description name until the team has that basis for specification use (§4.1.3);
 * no gate verdict, permission relation, acting system, system-role assignment, or performed deployment work has been established.
 
-If the operations audience can obtain the selected edition for its discussion from a dashboard expression on the identified display or file, and that same expression follows the dashboard form, state that this publication occurrence makes the edition available for that use. “Approves” and “deployment role” remain non-assertable until their direct governors and case facts are named. The practitioner stops there instead of replacing the original sentence with another overloaded noun.
+If the operations audience can obtain the selected edition for its discussion from a dashboard expression on the identified display or file, and that same expression follows the dashboard form, state that this publication occurrence makes the edition available for that use. “Approves” and “deployment role” remain non-assertable until their direct governors and case facts are named. That settles which description the team can discuss. For the authority question, consult the release terms and check what grants or decisions cover this deployment and who may carry it out. If the evidence is unavailable, report that gap.
 

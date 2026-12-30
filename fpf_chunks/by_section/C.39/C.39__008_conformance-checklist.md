@@ -6,12 +6,12 @@ section_id: "C.39:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__008_conformance-checklist.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:7 — Conformance Checklist"
-line_start: 97417
-line_end: 97434
+line_start: 97659
+line_end: 97676
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -40,11 +40,11 @@ keywords:
 - Where an answer selects a later inquiry, can the practitioner obtain it before committing the time or means? With the illustrations set aside, can the practitioner derive the choice and see what could defeat it?
 - Can the practitioner use an unsuccessful attempt to construct another method or identify a distinction worth making? Before claiming that an observation is necessary, what rules out every way of acting that could do without it?
 - When combining paradigms, can I devise a different method by changing what is given, what I can choose or what I try to establish? What operation and justification can I recover for each way of working, with only the illustrative details set aside and the grounds retained? On returning to an example, what plays each part and what made the step possible there? Which choices remain open to the performer?
-- A proposed connection explains its inputs, contribution and defeating condition.
+- A proposed connection explains what it uses, what it contributes and what could prevent it from working.
 - For [tracking structural coordinates in reasoning](https://fpf.tools/C.39:4.3.5), can a practitioner find which distinctions matter, track a change along one order or between branches and explain when another relation or mode of reasoning is needed? Try an easily recovered jump and a subtle shift that needs a marker. Check what the recipient can still decide on returning. With the same question and facts, vary the mathematical model, the procedure and the notation separately. Which differences affect the first answer, which affect revision and which justify attributing a recurring preference?
-- Further refinement is tied to a result-, feasibility- or burden-changing gap.
+- Further refinement is tied to a gap that matters to the result, its required grounds, feasibility or burden.
 - The returned explanation, unresolved support and actual realization remain distinguishable.
-- The next inquiry has a use that can warrant its effort, or the search stops.
+- Complete inquiries owed in their own right. For any further search, identify a use that could warrant the effort or stop.
 - For a connected use, result transfer, composition, enactment, variation and replacement are distinguished where their consequences differ; independent Methods retain their direct uses.
 - An explanation intended for later performance or change supplies the needed inputs, actions, reasons, conditions and returns without making the promised construction an undeclared reader prerequisite.
 - A changed-condition claim identifies affected connections and retained uses; a correct construction, practical fit and worthwhile application have the evidence their distinct claims need.

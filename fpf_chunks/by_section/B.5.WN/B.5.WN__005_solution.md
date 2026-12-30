@@ -6,12 +6,12 @@ section_id: "B.5.WN:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.WN/B.5.WN__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.WN — Develop Lines of Thought with Notes"
   - "B.5.WN:4 — Solution"
-line_start: 52803
-line_end: 52898
+line_start: 52861
+line_end: 52956
 dependencies:
   - "A.15.10"
   - "A.15.11"
@@ -58,7 +58,7 @@ What could change this thought or change because of it? Look for a use across su
 
 **Can a reason become a construction?** Take a step that recovered an input from a result. Choose a desired result first, keep the other inputs and use that step to propose the missing one. Run the original operation forward and check the conditions on the proposed input. If the note now gives several candidates, what lets the recipient choose a valid one? A proof that some candidate always works can still leave the choice open ([C.39.RO §4.6](https://fpf.tools/C.39.RO:4.6)). See §5.2.
 
-**I have only one note.** Where did I stop? Try completing “I set this aside because I couldn’t …”. What would I have needed first? What could I already have done with it? File the thought where I would look for that contribution. Seek a match for the need among [other unfinished work](https://fpf.tools/C.39:4.3.4.5). A failed conjecture may leave an observation I can use. If I never wrote the thought down, what would still lead me to its source?
+**I have only one note.** For a success, look in unfinished work for a step that needed the result or the operation that produced it. If none comes to mind, trace one step back to what it used. On paper, vary an input or withhold it. How far can I still get, and what would I have to supply another way? For a difficulty, find where I got stuck. Finish the sentence “I set this aside because I couldn’t …”. What would I have needed first? What could I already have done with it? File the thought where I would look for that contribution. Seek a match for the need among [other unfinished work](https://fpf.tools/C.39:4.3.4.5). A failed conjecture may leave an observation I can use. If I never wrote the thought down, what would still lead me to its source?
 
 **Rearrange by how I got the evidence.** Did one procedure hide what another revealed? Put the accounts back in the order of the work. At what step could the difference still be seen? Return to the source for that step. If the evidence was never obtained, can I borrow the way of observing it from the other procedure? What would I have to supply for it to work? If I cannot carry it over, ask what would come out differently under the competing explanations. [Look where the difference first matters](https://fpf.tools/C.39.INV:4.3.1). Keep the response or let it guide the choice there. Check whether the conclusions still agree. What can the new observation establish about the original occasion (§5.3)?
 
@@ -86,7 +86,7 @@ Use a journal for sequence, a network of notes for relations across episodes or 
 
 **What should I keep before I know what to ask?** Start with a difference I could still recover now. If I exchanged the grounds of two claims or changed which observation went with which occasion, what would that change in my reasoning? Look for a decision that still worked despite the exchange. What further report, objection or change of purpose could bring the difference out? This gives me possible questions and a reason to keep the connection (§5.5).
 
-**Can I shorten the note?** Try two earlier accounts that would leave me the same shorter note. If I have to request a report, could I still choose the right request in time using the shorter note? For each report that could arrive, keep the accounts consistent with it and include what else I could learn by then. Could I reach different answers to a question I want to keep open? If so, keep [how the facts go together](https://fpf.tools/A.6.3.RT.OE:4.3) or secure another way to recover the difference. If the longer accounts leave several answers possible, compare the sets of answers they support after the report. If those sets coincide for every account that still fits, I can recover the same possibilities from the shorter note by considering all those accounts. Check combinations too when I need to know which answers can hold together.
+**Can I shorten the note?** Take a connection I might omit. Change it while keeping the proposed note fixed. Which earlier accounts could leave that note? If I need a report, try making the request with only the short note and what else I would know at the time. The same request must be possible in every case I cannot yet tell apart. For each possible reply, including silence by the decision, keep the accounts that fit it and the other information I will have by then. Could I reach different answers to a question I want to keep open? If so, keep [how the facts go together](https://fpf.tools/A.6.3.RT.OE:4.3) or secure another way to recover the difference. If the longer accounts leave several answers possible, compare the sets of answers they support after the report. If those sets coincide for every account that still fits, I can recover the same possibilities from the shorter note by considering all those accounts. Check combinations too when I need to know which answers can hold together. If one possible reply still leaves a gap, try another request before sending this one.
 
 If I want to ask **any** question about which histories remain possible, try each history in turn. Could it still have happened? Losing even one such distinction loses that question. Keeping the same possible histories suffices for every question settled by them. I still need a way to work out the answer in time. This test offers no guarantee for questions that require something I never observed. To notice such a gap, follow the contribution into the work where it would be used (§4.3).
 

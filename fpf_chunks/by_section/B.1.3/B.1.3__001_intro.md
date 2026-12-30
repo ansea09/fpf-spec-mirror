@@ -6,12 +6,12 @@ section_id: "B.1.3:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.3/B.1.3__001_intro.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.1.3 — Knowledge Aggregation (Γ_epist): Synthesis and Target-Scheme Compilation"
   - "B.1.3:intro — Intro"
-line_start: 47105
-line_end: 47120
+line_start: 47158
+line_end: 47173
 dependencies:
   - "A.1"
   - "A.10"
@@ -50,7 +50,7 @@ keywords:
 
 **Not this pattern when.** Use C.2.1 for episteme identity and edition continuity, A.14 for a proper temporal restriction of one unchanged episteme, A.15.1 for Work parts or occurrences, B.1.4 for a bounded aggregation of already recovered order or temporal relations, and B.3 for the assurance claim that consumes the aggregate.
 
-**What changes in practice.** Start from the conclusion the recipient needs. Use an existing argument directly if it settles that question in light of the evidence and no separate check is required. For a synthesis of evidence, work back to the premises, sources and dependencies to combine. State what they establish together and why. For transfer, check what survives a change of grounds (§4.5). To devise a method across schools use C.39.SMS. Use B.1.3 for the support that account needs.
+**What changes in practice.** Start from what the recipient needs to establish. If the conclusion is still open, take a finding from one source. Try applying it to the subject and conditions in the question. What could make that answer wrong? Check those possibilities against the other findings (§§4.3–4.4). Use an existing argument directly if it settles that question in light of the evidence and no separate check is required. For a synthesis of evidence, work back to the premises, sources and dependencies to combine. State what they establish together and why. For transfer, check what survives a change of grounds (§4.5). To devise a method across schools use C.39.SMS. Use B.1.3 for the support that account needs.
 
 **Mereology and identity (A.14/C.2.1).** Use **ConstituentOf** for semantic parts. Measure a text or data split on its selected expression or carrier under C.2.1 and E.24.PUB; use **PortionOf** only when those measured entities independently meet A.14:5.1. Use `PhaseOf` only for a proper interval of one unchanged C.2.1 episteme. When a MethodDescription or document episteme's claim content, EntityOfConcern, or effective ReferenceScheme changes, identify another episteme and assert `EpistemeEditionRelation` only when its historical-continuation predicate obtains. Work segmentation uses A.15.1; no **ComponentOf** is used here.
 

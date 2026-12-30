@@ -6,12 +6,12 @@ section_id: "B.1.2:5"
 section_title: "Archetypal Grounding (Worked Cases)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.2/B.1.2__007_archetypal-grounding-worked-cases.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.1.2 — Coordinate Decisions About System Aggregation and Delimitation"
   - "B.1.2:5 — Archetypal Grounding (Worked Cases)"
-line_start: 47009
-line_end: 47038
+line_start: 47062
+line_end: 47091
 dependencies:
   - "A.1"
   - "A.10"
@@ -46,7 +46,7 @@ A team can order one executable test, choosing input 9 or 10. Each test includes
 
 Apply [§4.3](https://fpf.tools/B.1.2:4.3) to the smaller promise. To exercise the runner, either test suffices. If the supplier already sees the scheduled input for each run and must supply it, one request to deliver the scheduled test can secure either input under that schedule. Can the team itself change the schedule in time? If it must also take over from the supplier, [how will it obtain the expected answer](https://fpf.tools/B.1.5:4.1)?
 
-Under the first agreement, suppose the team must order the same input again tomorrow but will have no record of today’s choice. If it merely needs to exercise the runner twice on the same input, it can agree in advance to request 9 on both days. If it must accept either choice from a customer today, that agreement gives up a promised option. How could it recover the choice tomorrow ([§4.3](https://fpf.tools/B.1.2:4.3))?
+Under the first agreement, suppose the team must order the same input again tomorrow but will have no record of today’s choice. If it merely needs to exercise the runner twice on the same input, it can agree in advance to request 9 on both days. If it must accept either choice from a customer today, that agreement gives up a promised option. Try arranging for the customer or supplier to report today’s order before tomorrow’s deadline. If both choices can still look alike then, the team cannot guarantee the repeat ([§4.3](https://fpf.tools/B.1.2:4.3)).
 
 #### B.1.2:5.1 - Pump Skid
 

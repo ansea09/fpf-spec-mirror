@@ -6,12 +6,12 @@ section_id: "C.16.MR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.MR/C.16.MR__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.16.MR — Construct a Measurement Relation"
   - "C.16.MR:5 — Archetypal Grounding"
-line_start: 66394
-line_end: 66456
+line_start: 66554
+line_end: 66616
 dependencies:
   - "A.3.3"
   - "B.5.FM"
@@ -19,6 +19,8 @@ dependencies:
   - "B.5.RC"
   - "C.11.DUA"
   - "C.16"
+  - "C.26"
+  - "C.26.1"
   - "C.29.2"
 keywords:
 ---
@@ -84,5 +86,5 @@ Here d is the least nonnegative remainder of r1−r0 modulo 16. The nonnegative 
 
 With fewer than 16 events, N = 5. With w observed transitions from 15 to 0, N = 16w + r1 − r0, since each wrap takes 16 off the running count. Without such information the displayed difference and even d may mislead. For later measurements choose a wider counter or shorter intervals against a bound on events, or record the wraps.
 
-To infer elapsed time, another relation is needed: the counter must count timing ticks with an applicable tick-duration account. A counter of arbitrary work events alone measures no duration. This identifies a missing relation.
+To infer elapsed time, establish what the events tell you about time. For regular ticks, count those after the start up to and including the end. Multiply by the period. Add the time since the last tick at the end and subtract the time since the last tick at the start. If the two offsets are unknown, allow for a difference of up to one period. For jobs of known duration, count only time inside the interval, count overlapping time once and include any gaps when finding total elapsed time. A count of arbitrary work events alone gives no duration. This identifies a missing relation.
 

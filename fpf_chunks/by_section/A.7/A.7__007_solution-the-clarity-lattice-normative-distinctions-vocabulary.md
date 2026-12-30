@@ -6,12 +6,12 @@ section_id: "A.7:5"
 section_title: "Solution — The Clarity Lattice (normative distinctions & vocabulary)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.7/A.7__007_solution-the-clarity-lattice-normative-distinctions-vocabulary.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.7 — Distinction: Repair Conflations of FPF Objects (Clarity Lattice)"
   - "A.7:5 — Solution — The Clarity Lattice (normative distinctions & vocabulary)"
-line_start: 30057
-line_end: 30203
+line_start: 30192
+line_end: 30338
 dependencies:
   - "A.1"
   - "A.10"
@@ -61,7 +61,7 @@ A.7 establishes the following **distinction groups**. Use their **names** and **
 #### A.7:5.2 - System-role kind vs function-like wording, functional behaviour, capability, method, and work
 
 * **System-role kind.** One local `U.Kind` with `U.System` candidates and an operative condition for a stable, assignable, work-facing contribution. Its member/non-member boundary and continuity rule complete the C.3 recovery. A practice or source reference locates defining content; the reference label alone identifies no kind. An obtaining assignment occurrence may relate a system to that kind only through a directly admitted `U.SystemRoleAssignment` species. The kind is not the behaviour. Example: the kind currently named `CoolingCirculatorSystemRole`, whose ThermalLoop-7 provenance locates one definition.
-* **Function-like wording.** A source phrase such as "function", "behaviour", "service", or "does X" may name a required transformation or effect (A.3.4), functional behaviour (A.6.F), a capability envelope, a method, performed work, a quality, or a structure. Recover the governed claim before choosing the FPF term.
+* **Function-like wording.** A source phrase such as "function", "behaviour", "service", or "does X" may name a required effect or functional behaviour (A.6.F), an actual change (A.3.4), a capability envelope, a method, performed work, a quality, or a structure. Recover the governed claim before choosing the FPF term.
 * **Under a system-role assignment.** A System or acting holon that holds an assignment may have a **Capability** to enact a **Method** under conditions. A precise Work claim still uses A.13 to identify the actual performer and A.15.1 to admit the dated occurrence independently. Add F.6 only if the claim must also identify the assignment under which that Work was performed. The system-role kind, assignment, Method, Capability, transformation, and effect do not substitute for the Work or performer.
 
 **System identity and changing contributions.** A `U.System` can keep its identity while its classifications and obtaining assignments change. A contribution named by a system-role kind may call for a Method, a Capability envelope to enact that Method under conditions, and possible Work occurrences; none follows from the kind alone.
@@ -70,7 +70,7 @@ Use **system-role kind** for that local `U.Kind`, an admitted direct species und
 
 #### A.7:5.3 - MethodDescription vs Method vs Capability vs Work (description vs way-of-doing vs ability envelope vs occurrence)
 
-* **MethodDescription** — one already identified claim-bearing `U.Episteme` whose C.2.1 `EntityOfConcern` is one admitted `U.Method` and whose claims, under its effective reference scheme, say something substantive about that Method as a way of doing. A transformation or enactment concern, generic participant meanings, applicability, precondition, intended effect or preserved condition, bound, or internal method composition can satisfy the positive threshold. The labels *algorithm*, *SOP*, *recipe*, *script*, *procedure*, code, diagram, or design-time artifact are cues only. Authoring, revision, citation, publication, approval, or use time establishes neither episteme identity nor `U.MethodDescription` membership. Its publication cites A.10 carrier/source-currentness refs when the carrier is used as evidence or source.
+* **MethodDescription** — one already identified claim-bearing `U.Episteme` whose C.2.1 `EntityOfConcern` is one admitted `U.Method` and whose claims, under its effective reference scheme, say something substantive about that Method as a way of doing. A transformation or enactment concern, generic participant meanings, applicability, precondition, intended effect, a rule for acting, a condition on what must remain possible or stay within limits during the work, a property that holds throughout an operation or at specified points in it, a bound, or internal method composition can satisfy the positive threshold. The labels *algorithm*, *SOP*, *recipe*, *script*, *procedure*, code, diagram, or design-time artifact are cues only. Authoring, revision, citation, publication, approval, or use time establishes neither episteme identity nor `U.MethodDescription` membership. Its publication cites A.10 carrier/source-currentness refs when the carrier is used as evidence or source.
 * **Method** — the **reusable way of doing under stated applicability**, whose composition is governed by B.1.5. A Method is not an occurrence, description episteme, or system ability. Actual participation and operation values require their corresponding direct relations or A.6.1 bindings to obtain; a dated Work claim separately requires the basis in :2.
 * **Capability** — a named holder System's **bounded ability** for a Work family or result class under stated conditions and attained bounds. Operating and resource conditions, including time when it changes the ability claim, qualify that proposition. Qualification windows and currentness conditions concern reliance on its support and are stated when the receiving use requires them. Name a Method or system-role assignment only when that condition or fit input is current. It is not the MethodDescription and not the performed Work.
 * **Work** — the **dated run-time occurrence** (what actually happened), with resource spend (Γ\_work) and temporal coverage (Γ\_time).
@@ -95,7 +95,7 @@ A MethodDescription alone does not establish that its Method was performed. Its 
 
 #### A.7:5.5 - Episteme vs publication carrier and source-currentness record
 
-* **Episteme** — one C.2.1 knowledge holon identified by its complete claim content, `EntityOfConcern`, and effective `ReferenceScheme`. Its content may include a claim, model, or requirement set.
+* **Episteme** — one C.2.1 knowledge holon identified by its complete claim content, `EntityOfConcern`, and effective `ReferenceScheme`. Its content may include a claim, a model, a proposed test programme or a set of agreed clauses.
 * **Publication carrier** — the physical or digital bearer of an episteme publication or stored representation (file, volume, dataset item).
 * **Source-currentness record** — a record of claims about source currentness for a stated use and conditions, distinct from the source episteme and the carrier bearing the record. Use the applicable A.10/G.11 relations when the receiving evidence, source, or reliance claim depends on them.
 * **Use:** Evidence use relates an episteme to the claim for which it is used (A.2.4). Arguments and validity concern its claims; provenance and reproducibility also need the source, production, carrier, or checking conditions on which the particular use depends. Apply A.10 and B.3 only for the provenance, reliance, or assurance claims made.
@@ -117,7 +117,7 @@ When “we updated the spec” matters, identify what changed. Did the claims, E
   - **PhaseOf** — a proper temporal restriction of the same continuing individual, admitted under A.14 and its direct identity rule; Work parts use A.15.1.
   - **System-role assignment** — a System is the `HolderSystemSlot` value in one obtaining occurrence of a directly admitted `U.SystemRoleAssignment` species.
 
-Formal inclusion establishes no world-side belonging. Collection belonging establishes neither constructive parthood nor holonhood and does not make either impossible. If a grouping is claimed to act, test it against all six `A.1` matters. Add a local system-role kind, assignment, Method, Work, or constructive part relation only when that separate claim obtains.
+To use a list to establish membership, compare the rule for adding or removing an entry with the rule for joining or leaving the group. For a count, fix the instant or period and what counts as one member. Use the events that confer or end membership to check for missing, premature, obsolete and duplicate entries. Count each qualifying member once. If the rule makes entry itself effective, verify that the roster is the one it designates and that the entry took effect. Formal inclusion alone establishes no world-side belonging. Collection belonging establishes neither constructive parthood nor holonhood and does not make either impossible. If a grouping is claimed to act, test it against all six `A.1` matters. Add a local system-role kind, assignment, Method, Work, or constructive part relation only when that separate claim obtains.
 
 #### A.7:5.7 - Match composition to its subject
 
@@ -139,7 +139,7 @@ Select the rule for the composition claim. For domain “process” or “behavi
 
 Different descriptions, views, viewpoints, publication units, or role-method-interest positions may concern the same `EntityOfConcern`, different entities of concern, or an unresolved candidate set. A.7 does not accept sameness by publication title, view label, carrier continuity, shared ordinary name, or common reader interest.
 
-Use this split when the text needs to say whether two descriptions or views are about the same thing:
+Read what each description claims and how it identifies its subject. Where needed, trace it back to what the author inspected, specified or calculated. Two maintenance reports may name the same position on a machine. If the question concerns the installed pump, check the installation record for a replacement between inspections. If it concerns the position, the reports may still be about the same one. Use the following distinctions:
 
 | Case | A.7 relation case | Admissible move |
 | --- | --- | --- |
@@ -188,7 +188,7 @@ An `OutcomeSpec` is a specification-use episteme form, not a new U-kind, a Work 
 * `ResultOnly` constrains the nominated referent and its required state under the conditions and at the time specified in the promise; and
 * `Composite` constrains both.
 
-**Example.** `The provider cuts and styles the client's hair within 20 minutes, and the resulting hairstyle meets the stated evening-style condition.` The first clause constrains delivery Work and may name the Method. The second constrains the client's post-work hairstyle state. Affected-referent, actual-change, production, delivery, acceptance, and evidence-use relations are stated only when the receiving claim needs them. No `U.Work.Delta` field or universal delta record is required; an optional mathematical change expression remains a separate lens when a named comparison uses it.
+Read the terms for constraints on the work and on the resulting state. Where the facts can vary separately, change one while holding the other fixed. Would that breach the promise? If the two must vary together, use the terms to establish which facts they constrain. Affected-referent, actual-change, production, delivery, acceptance, and evidence-use relations are stated only when the receiving claim needs them. No `U.Work.Delta` field or universal delta record is required; an optional mathematical change expression remains a separate lens when a named comparison uses it.
 
 Evidence can support a claim about the required state, selected Work or a direct relation. A.2.3:4.1.2 identifies the agreed unit and how it is counted. A count of sites that met a condition can be established without a corresponding count of delivery jobs. Evidence, the facts it supports and the rule for counting accepted units have distinct uses.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.2.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.2 — Source-Local Term Harvesting & Normalisation"
-line_start: 145501
-line_end: 145711
+line_start: 145933
+line_end: 146143
 dependencies:
   - "A.11"
   - "A.7"
@@ -89,7 +89,7 @@ The ordinary result is a source-local lexical note. When later work needs a dura
 
 #### F.2:6.1 - Move A — Recover the basis
 
-Ask which expressions in this source could change the answer the reader needs. For a glossary, recover how the source uses the words in its declared scope. For a question about the practice described, look for the wording of the relevant action or relation, including an expression that connects several passages.
+Take a passage that contributes to the answer. Find the words for what happens, to whom or what, and on what terms. Try dropping a qualifier or replacing a phrase with the familiar term. Keep the wording that makes a difference to the answer or its grounds. For a glossary, recover how the source uses the words in its declared scope. For a question about the practice described, look for the wording of the relevant action or relation, including an expression that connects several passages.
 
 Name the source and edition, locate the passages that support the meaning, and recover the effective reference scheme with F.0.1. Quote representative wording when it helps the reader recover that meaning. Keep each supported reading. If the basis leaves a choice open, say which distinction it fails to resolve.
 
@@ -97,7 +97,7 @@ Name the source and edition, locate the passages that support the meaning, and r
 
 Ask: **“How does this source express the meaning?”**
 
-Choose the LNF with minimal editing and explain the LocalSenseClaim. When the receiving use needs an additional label, keep the Tech designation in the source's idiom; add a Plain designation when it helps the intended reader recover the same meaning. Preserve meaningful head nouns and modifiers. Include a source-grounded equation, obligation or kind criterion when it is part of that meaning. Establishing a factual instance, performance, obligation or classification remains a separate claim under its direct pattern.
+Choose the LNF with minimal editing and explain the LocalSenseClaim. When the receiving use needs an additional label, keep the Tech designation in the source's idiom; add a Plain designation when it helps the intended reader recover the same meaning. Preserve meaningful head nouns and modifiers. To test a shorter explanation, put it back into a source rule and its exceptions. Look for a case the short wording would now admit or rule out. Restore any lost condition and try again. Include a source-grounded equation, obligation or kind criterion when it is part of that meaning. Establishing a factual instance, performance, obligation or classification remains a separate claim under its direct pattern.
 
 #### F.2:6.3 - Move C — Fence the result
 
@@ -120,10 +120,10 @@ A local reading establishes what the expression denotes in its source. For a pro
 
 > One worked note below supplies the exact source basis. The other items are recognition cues for candidate expressions; complete their source, edition, passage, effective scheme and attested use before relying on them as lexical notes. Their proximity asserts no relation.
 
-* **BPMN 2.0 (2011), effective BPMN scheme** — expression and LNF `process`; Tech **process**; Plain **workflow graph**; claim: “A graph of flow nodes and sequence flows specifying orchestration among participants.”
+* **BPMN 2.0 (2011), effective BPMN scheme** — expression and LNF `process`; Tech **process**; Plain **description of how activities proceed**. In [Chapter 10, p. 145](https://www.omg.org/spec/BPMN/2.0/PDF#page=175), find which flow elements constitute the Process, what work it describes and how the graph depicts it.
 * **Worked note — [W3C PROV-O Recommendation, 30 April 2013, §3.1, Starting Point Terms](https://www.w3.org/TR/2013/REC-prov-o-20130430/#description-starting-point-terms).** Receiving question: what does `prov:Activity` mean in this source? Effective scheme: the PROV-O vocabulary of that edition, with `prov` denoting `http://www.w3.org/ns/prov#`. Expression and LNF `prov:Activity`; Tech **activity (PROV-O)**; Plain **occurrence over time that acts on or with entities**; LocalSenseClaim: “Something that happens over a time interval and involves acting on or with entities.” Attested cue: “occurs over a period of time”. The note answers this local question; no durable cell or cross-source relation is needed.
 * **ITIL 4 (2020), selected service-management use** — expression and LNF `service-level objective`; Tech **SLO**; Plain **service target**; claim: “A target value or range for a service characteristic.”
-* **NIST RBAC (2004), RBAC scheme** — expression and LNF `role`; Tech **access role**; Plain **permission grouping**; claim: “A named grouping of permissions used in access-control assignment.”
+* **NIST RBAC.** For the permission-grouping sense use [NISTIR 7316, glossary](https://nvlpubs.nist.gov/nistpubs/legacy/ir/nistir7316.pdf#page=54). Check the 2004 standard separately if that edition governs. **RBAC in NISTIR 7316** uses the expression `role` (LNF `role`). Here the technical label **access role** refers to a **group of permissions**. Check the permissions grouped under that name before relying on a claim about access.
 * **SOSA/SSN (2017), SOSA scheme** — expression and LNF `observation`; Tech **observation**; Plain **act of observing**; claim: “An act applying a procedure to a feature of interest to obtain a result.”
 * **IEC 61131-3, candidate expression `task`.** A possible plain reading is “unit that invokes programs on a cycle or in response to an event”. Find the applicable edition and runtime clause and check which invocations it covers before using that reading in a lexical note.
 
@@ -168,13 +168,13 @@ Use the completed PROV-O note as one source-backed input. The BPMN, SOSA/SSN and
 * **IEC 61131-3.** For `task` check which invocations the applicable runtime clause covers (§8).
 * **ITIL Foundation: ITIL 4 Edition (AXELOS, 2019), §5.2.5, Incident management** — `incident`. The source defines it as “An unplanned interruption to a service or reduction in the quality of a service.” A qualifying interruption may be unreported. If a contract starts its response clock at notification, establish that event separately.
 
-For the reported fault, establish whether the service suffered the interruption or reduction in quality described by the source. A record of an outage alone can fit both a planned stop and an unplanned interruption. If that difference decides the classification, establish whether this outage was the scheduled stop. An unrelated failure can coincide with a scheduled stop. For a contractual question about the response clock, apply its agreed start condition.
+For the reported fault, establish whether the service suffered the interruption or reduction in quality described by the source. A record of an outage alone can fit both a planned stop and an unplanned interruption. If that difference decides the classification, compare the authorised maintenance window and equipment with the operator’s actions and the events that interrupted the service. An unrelated failure can coincide with a scheduled stop. For a contractual question about the response clock, apply its agreed start condition.
 
 #### F.2:11.3 - Kind, method, and knowledge sources
 
 * **OWL 2 profile source** — `subClassOf`; Plain **class inclusion**; claim: “Every instance of the first class is an instance of the second.”
 * **Formal concept analysis.** Under the incidence relation, a `formal concept` pairs a set of objects with all their shared attributes and includes all objects with those attributes.
-* **SPEM 2.0 and ISO 24744.** Recover what each source means by `method` separately. Would ‘way of doing’ preserve both claims?
+* **SPEM 2.0 and ISO 24744.** Recover what each source means by `method` separately. Try ‘way of doing’ in the rules or examples that rely on each meaning. Check which operations, conditions and distinctions a user could still recover. If the source distinguishes a reusable description from the way it describes, does the gloss still tell the reader which one is at issue?
 * [SOSA/SSN (2017), §4.8.2.1](https://www.w3.org/TR/2017/REC-vocab-ssn-20171019/#SOSAProcedure). The label “observation recipe” narrows `sosa:Procedure`. The reusable instructions can also specify how to take a sample or operate an actuator.
 
 Classifying an FCA concept as a root kind or identifying a Method from a procedure description requires a separate claim under the relevant pattern. Once recovered, the source meanings can inform those judgements.

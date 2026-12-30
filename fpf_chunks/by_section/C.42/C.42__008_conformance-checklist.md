@@ -6,12 +6,12 @@ section_id: "C.42:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.42/C.42__008_conformance-checklist.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.42 — Reduce Work While Preserving the Needed Result"
   - "C.42:7 — Conformance Checklist"
-line_start: 109762
-line_end: 109775
+line_start: 110126
+line_end: 110139
 dependencies:
   - "A.11.OP"
   - "A.3.1.MI"
@@ -28,7 +28,7 @@ Inspect an explanation or application claiming this Method:
 
 | Check | Passing content |
 | --- | --- |
-| Needed result | The receiving use and consequential preserved conditions are recoverable; ending a result is distinguished from obtaining it more cheaply. |
+| Needed result | The account identifies what the recipient must still be able to do or obtain, when and under what conditions. It distinguishes dropping a result from obtaining it more cheaply. |
 | Obtaining construction | The proposed action changes a named operation or condition, and the explanation carries that difference through to the needed result. |
 | Loss distinction | The diagnosis preserves differences among redundant production, preventable rework, useful inquiry or practice, waiting and processing. |
 | Whole comparison | Relevant preparation, transition, ordinary use, exceptions, support, maintenance and transferred burdens are included without double counting; horizon and incompatible quantities remain explicit. |

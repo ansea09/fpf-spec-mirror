@@ -6,12 +6,12 @@ section_id: "A.6.3.CSC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.CSC/A.6.3.CSC__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.3.CSC — Controlled Semantic Coarsening: Shorten an Account for a Bounded Use"
   - "A.6.3.CSC:4 — Solution"
-line_start: 21627
-line_end: 21780
+line_start: 21749
+line_end: 21902
 dependencies:
   - "A.15"
   - "A.20"
@@ -32,7 +32,7 @@ keywords:
 
 ### A.6.3.CSC:4 - Solution
 
-For a new account, name the reader and the intended use. Trace what the reader must establish or do back to the claims and conditions in the source. Vary those conditions, together where necessary. Which cases, if combined, would leave the reader unable to justify the required answer, choose a suitable action or exercise a promised choice? Write the candidate to preserve the distinctions the reader needs, taking account of what else they will know in time (A.6.3 §4.1). For a supplied candidate, take its actual text and compare it directly with the source for the intended use. Establish what remains available to the reader, what material loss limits use, and whether any claim is added or strengthened beyond the source. Give the supported use and the condition for returning to the source. If the recipient must recognize when to return, try the instruction with only what they will have then (§4.5.1). Apply F.19:4 to any explicit excluded-use statement.
+For a new account, name the reader and the intended use. Trace what the reader must establish or do back to the claims and conditions in the source. Vary those conditions, together where necessary. Which cases, if combined, would leave the reader unable to justify the required answer, choose a suitable action or exercise a promised choice? Try leaving out a step or replacing detailed alternatives by a claim that follows in every alternative. Can the reader still obtain the answer and its grounds or make the required choice with what else they will know in time (A.6.3 §4.1)? Try the omissions together. Where they fail, restore a premise or operation the reader would otherwise have to invent. If you are comparing levels of model abstraction, check what further answers have become possible (B.5.MR §4.2.2). For a supplied candidate, take its actual text and compare it directly with the source for the intended use. Establish what remains available to the reader, what material loss limits use, and whether any claim is added or strengthened beyond the source. Give the supported use and the condition for returning to the source. If the recipient must recognize when to return, try the instruction with only what they will have then (§4.5.1). Apply F.19:4 to any explicit excluded-use statement.
 
 In ordinary use, provide the shorter candidate with the distinctions and grounds its recipient needs. Someone who must check fidelity needs access to the source or adequate evidence of its claims. Where disclosure is restricted, a custodian can provide authorized review (§4.4). The surrounding text may already make the use, loss and means of review clear. Use §4.1 when the receiving work benefits from a separate comparison record.
 
@@ -88,7 +88,7 @@ This first check establishes source-to-candidate fidelity within the comparison 
 
 For a short orientation, a redacted partner note, a workshop explanation or a lookup handle, the comparison and a usable route for any required review may suffice. Review can be direct or through an authorized custodian. The six-row form is optional.
 
-Open the exact branch only when independent reuse, dispute, reliance, citation, cross-scheme interpretation, policy, bridge, work, gate, privacy, engineering justification, or assurance makes identity material. Then:
+Open the exact branch when the account must travel independently. In other cases open it only when identity matters to the dispute, reliance, citation, cross-scheme interpretation, policy, bridge, work, gate, privacy, engineering justification, assurance or other receiving use. Then:
 
 1. identify source episteme `X` and receiving coarsened episteme `Y` by claim content, EntityOfConcern, and effective interpretation rules (`ReferenceScheme`);
 2. confirm that both concern the same EntityOfConcern;
@@ -131,7 +131,7 @@ A branch cue changes only the additional rule named in its row. Scheme differenc
 
 Identify the distinctions whose loss can change the answer, its grounds, its allowed use or the reader’s ability to recover what is needed. Explain how omission, aggregation, redaction or a change of representation affects those distinctions. When the commission calls for an inventory of every omission, compare the full source with the result under the stated unit of comparison. Redaction and aggregation describe how a loss arose; neither substitutes for the lost qualifier, uncertainty, alternative, evidence path, relation, scope, trace, or inspection possibility. Use a loss label when it helps the reader recognize a use condition or choose what to do. A concrete account can already establish why the present decision remains warranted. If a publication-facing case also needs an E.17 source-relation status, use the exact literal `source-loss-declared`; that literal says that loss was declared and does not say what was lost.
 
-Recoverability and admissible use remain separate. Use the choices below only when the proposed use needs a lost distinction; otherwise retain the sufficient bounded result. Name every required recovery, then read the rows in order for that proposed use. Keep all unmet requirements visible even when one of them determines the next move.
+Recoverability and admissible use remain separate. Use the choices below only when the proposed use needs a lost distinction; otherwise retain the sufficient bounded result. Name every required recovery. When testing sufficiency in each row, include what the intended user can already establish in time without that recovery. State which part the candidate or the source itself must supply. At each step keep what has already been established and check whether the proposed combination settles the use. Read the rows in order for that proposed use. A separately required trial, check or delivery remains due even if the answer is already known. Keep track of every missing distinction still needed and every outstanding task even when just one determines the next move.
 
 | Immediate next action | Use it only when |
 | --- | --- |

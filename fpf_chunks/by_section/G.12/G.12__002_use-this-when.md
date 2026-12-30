@@ -6,12 +6,12 @@ section_id: "G.12:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.12/G.12__002_use-this-when.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.12 — DHC Dashboards (Discipline-Health Time Series and Views)"
   - "G.12:0 — Use This When"
-line_start: 160166
-line_end: 160173
+line_start: 160648
+line_end: 160655
 dependencies:
   - "A.19"
   - "A.2.6"
@@ -53,7 +53,7 @@ keywords:
 
 Use G.12 to arrange recorded C.21 results across windows, present one or more of them on a dashboard or keep that view up to date.
 
-Start with the decision or explanation the view should support. Choose the discipline, population, part or combination at issue and the windows that matter to that use. Look for C.21 results covering that work and period. Could different groups or interactions give the same readings but a different answer? Use §4.2 to select what the reader needs to tell them apart. Use a local view when that supplies the whole requested result.
+Start with what the reader needs to establish, explain or decide. For a requested figure, use its definition to find the observations, scope and period it requires (C.21 §4.1). Choose the discipline, population, part or combination at issue and the windows that matter to that use. Look for C.21 results covering that work and period. Could different groups or interactions give the same readings but a different answer? Use §4.2 to select what the reader needs to tell them apart. Use a local view when that supplies the whole requested result.
 
 Do not use G.12 for one ordinary field-health claim, to manufacture measurements from rows, to turn a dashboard into evidence or authority, or to require publication and telemetry for every C.21 use.
 

@@ -6,12 +6,12 @@ section_id: "G.12:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.12/G.12__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.12 — DHC Dashboards (Discipline-Health Time Series and Views)"
   - "G.12:4 — Solution"
-line_start: 160207
-line_end: 160374
+line_start: 160689
+line_end: 160856
 dependencies:
   - "A.19"
   - "A.2.6"
@@ -118,8 +118,8 @@ DashboardSlice := <
 
 **Stage A — Select what the view is about**
 
-1. **Select results from the receiving question.** Establish whether the reader needs a trend in the whole discipline, a change within a particular practice, or a relation between the practices that make a joint outcome possible. A series for the whole and a breakdown for its parts can come from the same records and answer different questions. Hold the displayed values fixed and ask whether a different distribution, interaction or change of membership could change the answer. If so, seek the grounds that distinguish those possibilities. When a result or justified bound already answers the question, use it. Select the corresponding persisted C.21 coordinate-result refs for the identified discipline.
-2. **Fix use, scope, and windows.** Name IntendedUse and ClaimScope. Add a `TargetSliceRef` only when the computation or publication consumes it, and state its relation to the scope.
+1. **Select results from the receiving question.** Establish whether the reader needs a trend in the whole discipline, a change within a particular practice, or a relation between the practices that make a joint outcome possible. A series for the whole and a breakdown for its parts can come from the same records and answer different questions. Hold the displayed values fixed and vary what could have produced them. For a total, try giving one group a larger share. Check whether it could do that much and how the other groups could account for the rest. For a trend, try replacing members between periods. To see whether the same units changed their practice, match them across periods. If identity is uncertain, try the possible matches together with all permitted entries and exits. Bound the change across the accounts that fit (C.21 §4.2). If the answer depends on how the groups work together, follow one contribution from its producer to its use. Where these possibilities give different answers, seek evidence that distinguishes them. When a result or justified bound already answers the question, use it. Select the corresponding persisted C.21 coordinate-result refs for the identified discipline.
+2. **Fix use, scope, and windows.** Name IntendedUse and ClaimScope. Add a `TargetSliceRef` only when the computation or publication consumes it, and state its relation to the scope. Use the event the protocol dates to assign a result to a window. A later report can change what is known about an earlier cohort without changing what happened then (§11).
 3. **Check replay identity.** For every coordinate, resolve the C.21 `DHCReplayBasis`: Characteristic, Scale, Unit when current, `DHCMethodRef.edition`, the Method used, MethodDescription edition when used, model or calibration pins when used, time or population basis, and any active distance or definition-set edition.
 4. **Choose the comparison branch.** For a direct comparison establish the C.16 conditions for the intended use, even when the names and meanings agree. Check the population, observation protocol and time available for follow-up. When the comparison uses a relation between distinct local senses, cite the obtaining F.9 relation, observed loss, and a separate affirmative bounded-use claim naming direction, use rule, and loss tolerance, with the current supporting reliance required by F.9. Add reference-plane routing only when the use crosses reference planes; cite its exact basis, and assess any numerical assurance consequence under the applicable B.3 model for the named use.
 5. **Choose panels for the receiving use.** Portfolio, QD, open-ended, method-family admission evidence, SoTA, shipping, and advanced-view fields appear only through their extension blocks.
@@ -128,7 +128,7 @@ DashboardSlice := <
 
 1. When new coordinates are required, obtain their C.16 measurement results and coordinate-result epistemes with the active C.21 replay basis. Identify the Method used and the dated measurement Work, and the MethodDescription, model, and calibration basis required for that measurement use. Keep these objects separate. G.12 creates none of them from a dashboard row.
 2. When the receiving use needs one series episteme, assemble or revise the `DHCSeries` ClaimGraph from exact coordinate-result refs and windows. If a series episteme is unnecessary, construct the local view over the result refs. Series assembly may be dated Work; its resulting episteme remains separate from the Work or work record.
-3. Apply A.18 and the A.19/G.0 rules used for comparison, normalization, distance or aggregation. Nominal and ordinal values remain non-arithmetic unless an explicit lawful transformation creates another Scale.
+3. Apply A.18 and the A.19/G.0 rules used for comparison, normalization, distance or aggregation. You can count cases in each category. For two nonempty groups graded by the same rule on a finite, totally ordered scale, take each grade in turn and compare the shares reaching at least that grade (G.3 §4.3 S5). Arithmetic on nominal or ordinal codes, such as averaging them as measurements, requires a separately justified scale that supports the operation.
 4. Construct the `DHCRow` and `DashboardSlice` representations. Link each displayed claim to its result and replay basis. Label a reported rate with the population it describes. A filter can change the question the panel answers (§11).
 
    **Can the view settle a question about a wider population?** Use the basis for extending the result in C.21:4.2. Give the range, estimate or supported bound needed for the question. State which conclusions it settles and what else the reader would need. Retain the assumptions and uncertainty of an estimate. For a definite verdict from incomplete counts, establish that at least one account of the population fits the records. With that account in hand, keep the displayed facts fixed and seek an admissible account that reverses the verdict (C.29.1:4.4). Vary eligibility and outcomes together where the same fact affects both. Two such accounts establish that the view leaves the decision open. To settle it, rule out the opposite verdict. A bound wholly on one side of the threshold can do that. A bound spanning both sides may be too loose. If no account fits, report the conflict. If consistency is still in doubt, say which facts a reader can use independently.
@@ -197,7 +197,7 @@ DashboardSlice := <
 * `GPatternExtensionKind`: `DisciplineSpecific`
 * `GoverningPatternId`: `G.8`
 * Conditional values: the finding, its scope, the decision that uses it, and its source or evidence path. Cite `AdmissionEvidenceRef[]?` when the findings have been published as separate descriptions.
-* A refresh-wired view uses `RSCRTriggerKindId.EvidenceSurfaceEdit` when a changed finding can affect the decision or its grounds. A display edit alone supplies no new decision. Check that readers can still recover what the finding supports.
+* A refresh-wired view uses `RSCRTriggerKindId.EvidenceSurfaceEdit` when a changed finding can affect the decision or its grounds. A display edit alone supplies no new decision. Follow the revised view to the cited input. Check whether the reader can tell which work and period the finding covers, what it supports and what it leaves open. If a decision used it, trace how.
 
 
 

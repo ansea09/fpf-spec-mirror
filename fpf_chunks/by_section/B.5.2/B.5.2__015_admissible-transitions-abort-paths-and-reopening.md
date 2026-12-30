@@ -6,12 +6,12 @@ section_id: "B.5.2:14"
 section_title: "Admissible Transitions, Abort Paths, and Reopening"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2/B.5.2__015_admissible-transitions-abort-paths-and-reopening.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.2 — Generate and Compare Candidate Explanations (Abductive Loop)"
   - "B.5.2:14 — Admissible Transitions, Abort Paths, and Reopening"
-line_start: 56628
-line_end: 56655
+line_start: 56718
+line_end: 56745
 dependencies:
   - "A.10"
   - "A.16"
@@ -44,7 +44,7 @@ Not every abductive run should end in a prime hypothesis. Three non-selection ou
 
 #### B.5.2:14.3 - Reopening and rival reinstatement
 
-Name the prior prime hypothesis and what prompted review. New evidence, changed scope or a contradiction? Which rival returns or enters? Did the ranking, the account of the question or the question change? A new question needs entry grounds (B.5.2.0:4.2.1–4.2.2).
+Recover the earlier decision and its grounds from the comparison. Which conjecture, if any, was preferred? Which rival might return or enter now? Trace the new evidence, scope or conflict to the first conclusion it affects, including a decision to stop, defer or split. Reassess the affected rivals, ranking and question. A new question needs entry grounds (B.5.2.0:4.2.1–4.2.2).
 
 **Missing rival?** Recover what [reached comparison](https://fpf.tools/C.40:4.8.4). If a rival was proposed, trace its first exclusion where possible (C.40:4.2.1). Did it fail a filter or contradict an observation? Reconsider the grounds. To introduce a rival try §4.2. Direct the search if it missed an expressible alternative. Change the representation if it precludes one (C.40:4.11).
 

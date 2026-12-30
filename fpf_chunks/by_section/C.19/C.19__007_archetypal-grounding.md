@@ -6,12 +6,12 @@ section_id: "C.19:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19/C.19__007_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.19 — Explore-Exploit Live-Pool Governor"
   - "C.19:5 — Archetypal Grounding"
-line_start: 69585
-line_end: 69693
+line_start: 69740
+line_end: 69848
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -50,15 +50,15 @@ keywords:
 
 #### C.19:5.1 - System grounding
 
-A product-search or architecture-search team can keep several family regions alive even after one line looks best locally. `keep_frontier` under `frontier_sweeper_v3` is warranted while those regions' prospective contribution and commitments fit the pool policy. Graduation is reconsidered when `graduation_condition_v3` is satisfied; continued exploration or retention is reconsidered when its own basis changes. The team need not choose between premature exploitation and indefinite funded search.
+For the system in §5.5, check which tasks the diagnostic agent can perform under the conditions of use. Keeping a line of work open on further tasks can preserve the chance to investigate them while that capability remains unestablished (§4.0).
 
 #### C.19:5.2 - Episteme grounding
 
-A source collection may retain one tradition for the range of its evidence and another because it makes a different family of questions accessible. Decide whether those contributions warrant their continuing cost under the current pool policy. To call a tradition nondominated, also establish under the declared comparator that no eligible rival dominates it. A line kept for later exploration may already have a dominating rival.
+A collection can retain an account for the evidence it brings or the question it lets an investigator ask. In §5.4 the accounts agree when two advantages occur together. Compare their predictions when only one advantage remains. Would the retained accounts still reveal the disagreement? Compare the value of preserving that question with the cost of keeping the account. A rival may dominate it under the current comparator and retention can still be worthwhile. To claim nondominance, rule out domination by any eligible rival.
 
 #### C.19:5.3 - Collective and contextual grounding
 
-A regional or stakeholder-diverse pool may have to sunset one line while keeping others alive to preserve coverage, fairness quotas, or contextual fit. Use `C.19` to state and test that pool-treatment decision only while the question is still about the live set. Once the result must become one local choice, one enactment plan, or one declared selected set, apply the pattern that defines and tests that result.
+In §5.4 two selectors may choose independently. Compare the places needed to preserve both disagreements when each selector is free to fill a quota and when the two selectors can agree on the pair. To decide who may prescribe the pair, recover the governing policy and the authority of each participant (§4.1a).
 
 #### C.19:5.4 - How would the governing lens change the allocation?
 
@@ -85,7 +85,7 @@ livePool = frontier_F
 governingLens = frontier_sweeper_v3
 currentTreatment = keep_frontier
 changeTrigger = one retained line satisfies graduation_condition_v3 or the cost or prospective contribution no longer warrants retention
-whyNotLocalChoice = three family regions remain live
+whyNotLocalChoice = this policy keeps each region available for further exploration without itself selecting the next probe
 ```
 
 **A capability claim supports pool treatment.**
@@ -124,12 +124,12 @@ livePool = family_region_beta
 governingLens = curriculum_expansion_policy_v3
 currentTreatment = sunset_line
 changeTrigger = a feasible beta route or changed prospective contribution warrants its continuation cost
-whyNotLocalChoice = other regions still remain live under the same pool policy
+whyNotLocalChoice = this decision ends the live commitment to beta without itself selecting the next use of the setup
 ```
 
 **Obtaining an initially missing beta basis.** Start with the alpha and beta configuration artifacts, their code and input definitions, a beta trial log, a saved input capture and one shared test window. Read the beta output and the receiving analysis: the output has elapsed time and scores, while the receiving analysis joins scores to equipment events by event identifier. The failed trial reports unmatched rows.
 
-Following the producer code shows that its projection after sorting omits the identifier. This yields a question: can the identifier be preserved through that operation so the receiving analysis can use the scores? The capture still contains the identifiers, and the replay Method works on that saved capture. A small replay can examine the mapping before using the shared setup.
+Following the producer code shows that its projection after sorting omits the identifier. To use the scores the analyst needs to know which event each belongs to. Can the producer carry that link through the sort? The capture still contains the identifiers, and the replay Method works on that saved capture. Try carrying each identifier with its event through the sort and including it with the corresponding score in the output. Before using the shared setup, look in the capture for two events whose order the sort reverses. Replay the revised procedure on that material. Check each pairing against an independent trace or independently established, distinct scores for the two events. A successful join alone could miss transposed identifiers. If the capture offers no such check, say what further evidence you need.
 
 Ask the receiving team which comparison would consume the joined data and read the corresponding protocol. That use supplies the reason to investigate the mapping; the diagnostic value of beta's scores remains to be established by the comparison.
 

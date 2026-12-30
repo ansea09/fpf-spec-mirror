@@ -6,12 +6,12 @@ section_id: "E.24:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.24/E.24__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.24 — U.Ontic and Ontic Introduction Discipline"
   - "E.24:4 — Solution"
-line_start: 142115
-line_end: 142608
+line_start: 142543
+line_end: 143036
 dependencies:
   - "A.19.ECS"
   - "A.6.0"
@@ -46,7 +46,7 @@ The `ClaimGraph` at E.24 defines `U.Ontic` as the FPF kind for a connected actio
 
 For a dependent use requiring an adopted unit, establish the decision or applicable rule that made its introduction effective. The introduction decision states its primary subject kind, exact identity, constitution, or recognition rule, a minimal exact relation set needed by dependent use, any identity-bearing direct relation selected by an exact identity assertion, any reusable RelationSignature declarations, rule-content locators, named dependent-use reliance, and non-use boundary.
 
-**Which relations belong?** Start with a set that lets the named users perform their work together. For each relation, what inference, identification or operation would they lose without it? Remove dispensable relations and check what still works. A minimal set has no sufficient proper subset. Tests of single removals establish this when enlargement within the set preserves sufficiency (E.11.DSG). Otherwise joint removal may work where a single removal fails. Least cost requires grounds against alternatives under the stated cost measure. If only sufficiency is established, keep minimality open.
+**Which relations belong?** To build a first set, follow each use back from the intended result. For each inference or action, trace which participants must be related and how the user can establish that relation. Try the rules together. Supply any missing connection on which the work depends (§4.1). For each relation, what inference, identification or operation would they lose without it? Remove dispensable relations and check what still works. A minimal set has no sufficient proper subset. Tests of single removals establish this when enlargement within the set preserves sufficiency (E.11.DSG). Otherwise joint removal may work where a single removal fails. Least cost requires grounds against alternatives under the stated cost measure. If only sufficiency is established, keep minimality open.
 
 `Connected` is an admission condition. State why each independently defined relation belongs. Identify an identity-bearing relation only when an exact identity assertion selects it.
 
@@ -116,7 +116,7 @@ For structural identity, recover the subject’s direct identity rule and the co
 
 Use C.13 when the receiving use needs an inspectable construction account. When B.3.5 coverage is elected or a named requirement calls for that profile, apply the E.14/B.3.5 Working-Model requirements with the branch-specific `validationMode` and `tv:groundedBy` support, including the appropriate reconstructible `Γ_m.sum`, `Γ_m.set` or `Γ_m.slice` trace where that branch requires it.
 
-Each constructor retains its own subject and conditions. A graph, tuple or other mathematical expression of that trace is a separate C.29 representation. The account, profile and representation do not replace the direct identity or construction facts.
+Each constructor retains its own subject and conditions. A graph, tuple or other mathematical expression of that trace is a separate C.29 representation. To use it for a claim about the whole, follow the construction steps back to the identified parts and the operations that would join them. For a claim about an actual assembly, check which of those operations took place and which connections resulted. The account, profile and representation do not replace the direct identity or construction facts.
 
 For a non-structural ontic, use the exact identity, grounding, or recognition assertion and defining `ClaimGraph` located by its direct subject-pattern reference. Open `E.24.UK` only for U-kind admission, C.2.1 only for an episteme's identity, `E.24.PUB` only for current availability, and the other rows of `E.24:4.3a` only when their selection question is true.
 
@@ -287,7 +287,7 @@ A derived-kind candidate proceeds only with a proposed direct subject settlement
 
 A candidate qualifies as a durable ontic only when it has stable identity beyond one local wording issue, source expression, or bounded local episteme used for first explanation.
 
-Ask:
+Use the rule for the subject (examples below). Keep the subject of the inquiry fixed as you try different answers. Vary the presentation alone, then a fact to which the identity rule applies. Check whether the same individual is still at issue. Separately vary the rule itself and check whether the proposed ontology unit would change (§4). Follow each change into the judgements that rely on it. Use these comparisons to answer the following questions.
 
 1. What exact candidate entity, proposal episteme, or source-construct entity is independently identifiable before judgment, and what direct rule identifies it as the fixed EntityOfConcern of the decision episteme?
 2. Which exact result payload follows from each available disposition without replacing that fixed EntityOfConcern: closing assertions, a bounded episteme, a selected ontology-unit individual, or an unresolved reason?
@@ -364,7 +364,7 @@ Open only the rows whose selection question is true for the chosen branch. Later
 | Durable ontology unit | Must multiple current patterns reuse one independently identified unit or otherwise duplicate or disagree about identity, constitution, or the minimal relation set? | ontology-unit individual, primary subject kind, identity or constitution rule, minimal relation set and governors, governing ontic pattern, E.24.UK result when current, and dependent reliance |
 | Publication object | Is availability of one selected episteme to an audience current? | under E.24.PUB/E.17, distinguish E, audience and use declarations, exact expression X, carrier C and the obtaining publication occurrence; reusable form F and its conformance apply when selected; keep broader availability at its actual quantified granularity |
 | View | Does one identified episteme conform to an exact viewpoint for the receiving use? | E.17.0 conformance for the same episteme as `U.View`; A.6.3 construction only when that history is current; viewpoint use does not change episteme identity |
-| Representation | Does a modeling or reasoning use need a correspondence? | recover the representation, its elements, operative conventions and correspondence to the independently identified subject; A.6.3.RT and A.6.3.RT.OE govern expression construction, with C.29 additionally governing a mathematical lens and inference |
+| Representation | Does a modeling or reasoning use need a correspondence? | recover the representation, its elements and operative conventions. Check what a mark means under those conventions and how it bears on the intended inference. Trace production and actual use when the claim depends on them. Establish its correspondence to the independently identified subject, checking any rival reading that could change the inference; A.6.3.RT and A.6.3.RT.OE govern expression construction, with C.29 additionally governing a mathematical lens and inference |
 | Source expression | Does source wording or provenance change what use is authorized? | exact expression, source episteme, current source publication occurrence when relevant, carried content, source-use status, admissible use, and smallest stronger-use condition |
 | Dependent-pattern reliance | Does another current pattern consume this accepted result? | that pattern and the exact ontic identity, direct relation rule, or reusable declaration it relies on; do not copy the rule |
 

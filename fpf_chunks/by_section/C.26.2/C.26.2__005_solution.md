@@ -6,12 +6,12 @@ section_id: "C.26.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.2/C.26.2__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.26.2 — Enacted Distributed State Evidence"
   - "C.26.2:4 — Solution"
-line_start: 74764
-line_end: 74958
+line_start: 74918
+line_end: 75112
 dependencies:
   - "A.10"
   - "A.15"
@@ -73,7 +73,7 @@ Consider these alternatives when they change the proposed claim. Explaining obse
 | Policy, command, coercion or management pressure | A command may explain an enacted freeze; it does not establish voluntary agreement. Keep the supported freeze claim and use work or authority patterns for the distinct command claim. |
 | Shared incentive or common external stimulus | The evidence may establish only parallel responses. Retain a collective coordination claim only when the needed relations among responses are supported. |
 | Routine, habit, script or playbook | An observed routine can establish the current operating pattern. Its presence alone does not establish a new shared intention or durable culture. |
-| Dashboard-following, metric gaming or social desirability | Determine whether the output evidences the claimed state or behavior induced by the reporting arrangement. Use `C.26.1` for the unresolved probe question. |
+| Dashboard-following, metric gaming or social desirability | Check what the output establishes about collective action and whether the reporting arrangement helped bring it about. For earlier coordination, look for the connections in work during the period in question. To test whether coordination preceded even the expectation of reporting, look for them before participants had reason to expect a report. Use `C.26.1` for the unresolved probe question. |
 | Copied artifact, template, policy sentence or API response | Copying the statement does not establish its enactment. Locate the observed actions and any export loss. Use `F.9` only for a cross-context sense correspondence, and the publication pattern only for a publication question. |
 | Diffusion, contagion, media amplification or signaling | Keep the observed pattern and qualify the proposed mechanism or expectation claim according to its grounds. |
 
@@ -81,7 +81,7 @@ Consider these alternatives when they change the proposed claim. Explaining obse
 
 **Trace one dependence at a time.** When the result arrived, which step or choice could it still inform? Follow the value from production through dispatch, receipt and interpretation to the rule actually applied or the grounds of the decision. An answer arriving after commitment cannot have informed that commitment. It may still have guided a later revision. An earlier arrival establishes opportunity only. Applying a rule to the value can establish use even if a second condition independently settles the verdict.
 
-**What survived the handoff?** Start with a distinction that could change the required finding, its grounds or the next action. Follow how people and equipment stored it, changed its form, combined it with other results or left it out. Include what a participant could recover locally. At each transformation try two inputs requiring different uses. If the two inputs leave the recipient with the same output and the same other evidence, can the recipient still do the required work (§4.4)? A copied identifier can link the records without showing that anyone consulted the result. Conversely, an earlier decision can shape the work of a later participant who never receives the original value.
+**What survived the handoff?** Start with a distinction that could change the required finding, its grounds or the next action. Follow how people and equipment stored it, changed its form, combined it with other results or left it out. Include what a participant could recover locally. At each transformation vary a detail the work requires, such as the version tested. Allow the accompanying details to change as the job requires. Try to find two inputs for which the recipient should proceed differently. Could two jobs require different versions but arrive under the same product name? If the two inputs leave the recipient with the same output and the same other evidence, can the recipient still do the required work (§4.4)? A copied identifier can link the records without showing that anyone consulted the result. Conversely, an earlier decision can shape the work of a later participant who never receives the original value.
 
 **Did a proposal change the plan before anyone acted on it?** Find who anticipated a consequence, who could still revise the choice and how the forecast entered that choice ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1)). The revision may avert the very event the warning described. To establish collective coordination, connect the participants’ contributions to that revision. Establishing who used the warning leaves open what would have happened without it.
 
@@ -89,9 +89,9 @@ Consider these alternatives when they change the proposed claim. Explaining obse
 
 Trace the effects on neighbouring work. If a participant can change the order, timing or content of a handoff, which adjustments are the others relying on? Can they tell that an adjustment is needed while it is still possible? A local improvement can remove a recipient’s opportunity to act. To claim that a group can absorb the change, show how the participants can continue together on what each can tell in time (§§4.7, 5.1).
 
-**What would changing the performer or the rule contribute?** Identify who chose, configured, applied and could revise the rule. Compare performers under the same rule where possible. Compare rules with the same performer. Hold the relevant starting conditions and receiving demand fixed ([E.18.NET §4.7](https://fpf.tools/E.18.NET:4.7), [B.1.5.EW §4.3](https://fpf.tools/B.1.5.EW:4.3)). These comparisons isolate different changes. If a pairing is impossible, record why. Use [causal grounds](https://fpf.tools/C.28.CM:4.4) before attributing an observed difference to the change.
+**What would changing the performer or the rule contribute?** Identify who chose, configured, applied and could revise the rule. Compare performers under the same rule where possible. Compare rules with the same performer. Trace the contribution to the step that uses it. Hold fixed the relevant starting conditions, the work arriving and what that step needs from the performer ([E.18.NET §4.7](https://fpf.tools/E.18.NET:4.7), [B.1.5.EW §4.3](https://fpf.tools/B.1.5.EW:4.3)). These comparisons isolate different changes. If a pairing is impossible, record why. Use [causal grounds](https://fpf.tools/C.28.CM:4.4) before attributing an observed difference to the change.
 
-If both are to change, follow the **proposed pairing** through to use. The new performer may need information the new rule omits. On one additive scale, subtract the old rule’s result from the new rule’s result for each performer. Take the change for the new performer minus the change for the original performer. A nonzero difference means that the gain or loss from changing the rule depends on the performer. To recover the joint result, add this difference to the original result and both gains measured separately from the original pairing. This calculation requires all four comparable results or grounds that determine them. To decide whether the new pairing itself suffices, a direct test of it against the demand can be enough (§5.1).
+If both are to change, follow the **proposed pairing** through to use. The new performer may need information the new rule omits. On one additive scale, subtract the old rule’s result from the new rule’s result for each performer. Take the change for the new performer minus the change for the original performer. A nonzero difference means that the gain or loss from changing the rule depends on the performer. To recover the joint result, add this difference to the original result and both gains measured separately from the original pairing. This calculation requires all four comparable results or grounds that determine them. To decide whether the new pairing itself suffices, it can be enough to check directly whether the pair supplies what the receiving step needs under that workload (§5.1).
 
 **If the records have lost their links**, first check whether failures, retries and repeated deliveries are visible. Keep only matches allowed by identity, version, time and the handoff rule. Try to break the claimed connection while preserving the records. One feasible connected history and one feasible parallel history leave the distinction open. If both orders stopped on failure, C.26.1 §4.4.1 can settle a lower bound on conflicts even without names. To infer use, follow the actual choice. A conflict count cannot identify its chooser.
 
@@ -141,7 +141,7 @@ A group may act together before any participant describes what it is doing. Star
 5. Connect the observed actions under the declared bearer and formulate the smallest supported collective-state claim. Keep its causal explanation distinct; a supported routine or command may explain that state.
 6. When an attempted export carries the claim, state its fidelity criterion and loss. Otherwise retain the supported local reading.
 7. State the supported use and any material limitation. Name another subject question only when it remains needed.
-8. Add `B.3` assurance only when a named assurance claim is current; `QLP-3` requires that claim and a `B.3` assurance result for the target claim and receiving use. Consequence level, audit, release, or accountability use may also impose a direct domain requirement for that claim.
+8. Add `B.3` assurance only when a named assurance claim is current; `QLP-3` requires that claim and a `B.3` assurance result for the target claim and receiving use. Check whether a domain rule calls for that claim given the stakes or its use in audit, release or accountability.
 
 Return the supported distributed-state reading and its necessary qualifications, or the gap that prevents it. A useful result may preserve only observations or a narrower trace-population claim when collective-system identity or coordinated organization remains unestablished.
 

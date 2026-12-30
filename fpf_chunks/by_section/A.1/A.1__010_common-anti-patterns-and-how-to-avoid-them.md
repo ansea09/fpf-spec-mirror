@@ -6,12 +6,12 @@ section_id: "A.1:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1/A.1__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.1 — Recognize a Whole with Parts (U.Holon and Admitted Holon Kinds)"
   - "A.1:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 3407
-line_end: 3418
+line_start: 3501
+line_end: 3512
 dependencies:
   - "A.1.1"
   - "A.1.STM"
@@ -51,6 +51,6 @@ keywords:
 | Collection as actor | A list, batch, pool, fleet, or community is said to decide or perform Work. | Identify the Systems claimed to decide or perform Work. If the collection is claimed to act as one System, establish its constructive recognition and acting eligibility; retain a mere membership or collection-characteristic claim at that scope. |
 | Interaction as one umbrella | Signal, source use, publication use, transformation, measurement, and control are all called interaction. | Recover the direct relation; use F.9 for a needed semantic correspondence or difference between two local senses from different semantic contexts, and `A.3.4` when bounded change is current. |
 | Omnibus participation relation | References to system-role-kind classification or assignment, capability, method, work, transformation, evidence, and time are packed into one additional relation-shaped record. | Keep the direct relation occurrences separate; select their organization as `U.Structure` only when that organization changes the receiving use. |
-| Boundary by drawing | A box, folder, section, dashboard view, or diagram is treated as the holon boundary. | Recover the delimitation relation, criterion, or selected structure from its direct pattern; keep the drawing as a description or view. |
+| Boundary by drawing | A box, folder, section, dashboard view, or diagram is treated as the holon boundary. | Use the key, grouping rule or view settings to find out why the items appear together. Test membership against the candidate’s construction (§4.6). Recover the delimitation relation, criterion, or selected structure from its direct pattern; keep the drawing as a description or view. |
 | Architecture without holon | A selected structure is discussed without the holon whose structure is selected. | Use A.1 to name the holon, then `A.22` and `C.30` for selected structure and architecture. |
 

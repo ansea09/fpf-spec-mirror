@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.7.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.7 — Display Source-Local Comparisons in a Concept-Set Table"
-line_start: 147009
-line_end: 147254
+line_start: 147437
+line_end: 147682
 dependencies:
   - "A.6.9"
   - "B.3"
@@ -103,7 +103,7 @@ Use F.9 only for a relation between distinct local meanings. For every other rel
 
 ### F.7:6 - The table
 
-Choose columns that make the current argument recoverable. Try removing one. Which comparison would the reader lose?
+Take the conclusion the reader needs and trace it back to the claims and conditions used together (§7). Put the distinctions the reader has to compare in adjacent columns, or start with the headings below. Try removing one column and reconstruct the argument from what remains. Restore any lost grounds or link to them where the reader can use them in time.
 
 | Comparison or use | Exact source-local entries | Obtaining relations and direction | Loss and boundary | Basis and evidence | Receiving-use conclusion |
 | --- | --- | --- | --- | --- | --- |
@@ -116,7 +116,7 @@ For a teaching contrast, **none asserted** and **keep distinct** can suffice. Fo
 2. **Relations stay direct.** For each relation, cite the pattern that defines, constrains, or tests it and the evidence supporting the claim.
 3. **Use stays separate.** “These may be compared for this report” is a claim with its own basis, not a property of the row.
 4. **Unknown stays unknown.** A blank or unresolved relation is not an invitation to infer similarity.
-5. **Loss stays visible.** If the limit needs more than one line, link to the underlying relation or evidence rather than compressing it away.
+5. **Loss stays visible.** If the limit needs more than one line, state where the comparison stops and link to the underlying relation or evidence. Include the necessary explanation if the reader must use the table on its own.
 
 
 ### F.7:7 - Conceptual construction
@@ -162,7 +162,7 @@ Can the service owner use the monitoring report to accept this hour of service? 
 
 | Comparison or use | Exact source-local entries | Obtaining relations | Loss and boundary | Basis | Conclusion |
 | --- | --- | --- | --- | --- | --- |
-| Does the hour meet its target? | Agreement and monitoring report | Compare the population, start and stop events, hour, statistic and treatment of timeouts. Convert seconds to milliseconds. | A median can conceal long waits. | The agreed mean on the same completed requests | 180 ms meets 200 ms. For the three requests the same median allows both verdicts. |
+| Does the hour meet its target? | Agreement and monitoring report | Compare the population, start and stop events, hour, statistic and treatment of timeouts. Convert seconds to milliseconds. | A median can conceal long waits. | The agreed mean on the same completed requests | An exact mean of 180 ms meets the 200 ms limit. For the three requests the same median allows both verdicts. |
 
 
 
@@ -171,7 +171,7 @@ Can the service owner use the monitoring report to accept this hour of service? 
 
 | Comparison or use | Exact source-local entries | Obtaining relations | Loss and boundary | Basis | Conclusion |
 | --- | --- | --- | --- | --- | --- |
-| Prevent homonym collapse | BPMN workflow graph; PROV time-bounded activity; thermodynamic trajectory | **None asserted by this row** | Design structure, occurrence, and trajectory are different subjects | F.0.1, F.3, and direct source passages | Keep distinct. A later claim about their relation needs its own grounds. |
+| Prevent homonym collapse | BPMN Process (flow elements describing how activities proceed); PROV time-bounded activity; thermodynamic trajectory | **None asserted by this row** | Process definition, occurrence and trajectory answer different questions | F.0.1, F.3, and direct source passages | Keep distinct. A later claim about their relation needs its own grounds. |
 
 ### F.7:10 - Anti-patterns & remedies
 
@@ -181,9 +181,9 @@ Can the service owner use the monitoring report to accept this hour of service? 
 | **AP-2** | Scope label as licence | “Naming-only” or another row label is treated as permission. | The receiving-use claim and its evidence disappear. | Write the use conclusion separately. |
 | **AP-3** | `senseFamily` typing | One broad label is used instead of explaining the comparison. | Hidden kinds and relations remain unnamed. | State the intensional comparison and direct relation. |
 | **AP-4** | Temporal blur | Design descriptions and Work occurrences are treated as interchangeable. | MethodDescription and Work collapse. | Show the distinction and any actual relation through F.11, A.3, and A.15. |
-| **AP-5** | Loss denial | A relation is shown without its material limitation. | Readers over-transfer. | Add the loss and a concrete counterexample. |
+| **AP-5** | Loss denial | A relation is shown without its material limitation. | Readers over-transfer. | Show what the relation fails to preserve and why it matters here. Keep a counterexample that establishes the limit. Add one for illustration only if it helps readers recognise the limit. |
 | **AP-6** | Row CL | A minimum or average CL is computed across heterogeneous relations. | One number collapses unrelated claims. | Use optional CL only for its F.9 relation; assess the receiving use separately. |
-| **AP-7** | Overwide row | Many sources are added “for completeness”. | Differences hide and the entry cost rises. | Retain only answer-changing entries; split the display when needed without losing a required comparison. |
+| **AP-7** | Overwide row | Many sources are added “for completeness”. | Differences hide and the entry cost rises. | Retain the entries needed together for the answer or its grounds. Split the display when needed without losing a required comparison. |
 | **AP-8** | Minted paraphrase | A cell replaces the source expression with a new umbrella term. | Provenance and locality vanish. | Cite the exact local claim; put any selected designation in its own column. |
 | **AP-9** | Duplicate rows by wording | The same argument is repeated under different labels. | Readers infer distinct concepts where none were established. | Keep one comparison and let F.5 manage aliases. |
 | **AP-10** | Automatic transitivity | A–B and B–C are used to assert A–C. | Relation composition may not hold or may add loss. | State only relations whose composition is justified by their direct patterns. |
@@ -208,11 +208,11 @@ For actual Work and its performer use A.15.1 and A.13. Add F.6 for attribution t
 
 #### F.7:11.3 - Measured value and target
 
-Return to the 180 ms mean in §9.2. Another agreement keeps the 200 ms limit and counts each timeout as 2,000 ms. In the same hour, n > 0 chargeable requests completed with that exact 180 ms mean and m timed out. These classes exhaust the chargeable requests without overlap. The agreement's mean is (180n + 2,000m)/(n + m) ms. It meets the limit exactly when n is at least 90m. With a rounded mean, bound the total before deciding. For n = 90 and m = 1, completion means of 179.9 and 180.1 ms both round to 180 ms to the nearest millisecond. The allowed total is 18,200 ms. The totals of 18,191 and 18,209 ms give opposite answers. A sample or composite indicator requires separate grounds for the agreed statistic and population.
+Return to the 180 ms mean in §9.2. Another agreement keeps the 200 ms limit and counts each timeout as 2,000 ms. In the same hour, n > 0 chargeable requests completed with that exact 180 ms mean and m timed out. These classes exhaust the chargeable requests without overlap. The agreement's mean is (180n + 2,000m)/(n + m) ms. It meets the limit exactly when n is at least 90m. With a rounded mean, take the range of completion means that could give the displayed value under the rounding rule. Multiply by n and add 2,000m ms. Compare this range with 200(n + m) ms, allowing for which endpoints are included. If both verdicts remain possible, seek more precise data. For n = 90 and m = 1, completion means of 179.9 and 180.1 ms both round to 180 ms to the nearest millisecond. The allowed total is 18,200 ms. The totals of 18,191 and 18,209 ms give opposite answers. A sample or composite indicator requires separate grounds for the agreed statistic and population.
 
 | Comparison or use | Exact entries | Relation | Boundary | Basis | Conclusion |
 | --- | --- | --- | --- | --- | --- |
-| Does the revised agreement pass? | Monitor mean over completions and counts by outcome | Add completed time and timeout charges over the same hour | Disjoint, exhaustive outcomes, same timing rules, exact completion mean 180 ms | The agreed arithmetic mean over all chargeable requests | For n > 0 completions with this exact mean and m timeouts charged at 2,000 ms each, the 200 ms limit holds iff n ≥ 90m. Check bounds if the mean is rounded. |
+| Does the service meet the limit this hour under the revised agreement? | Monitor mean over completions and counts by outcome | Add completed time and timeout charges over the same hour | Disjoint, exhaustive outcomes, same timing rules, exact completion mean 180 ms | The agreed arithmetic mean over all chargeable requests | For n > 0 completions with this exact mean and m timeouts charged at 2,000 ms each, the 200 ms limit holds iff n ≥ 90m. Check bounds if the mean is rounded. |
 
 #### F.7:11.4 - Class inclusion and FCA order
 
@@ -220,7 +220,7 @@ A contrast row may show OWL class inclusion, FPF `U.SubkindOf`, and FCA concept 
 
 #### F.7:11.5 - *Role* trigger word
 
-Show NIST RBAC **role** as a permission grouping. Beside it, show the local claim that identifies a system-role kind whose members are Systems. Mark them **distinct subjects**. Use E.10.ROLE to recover other uses such as relation participation or signature position. Shared spelling alone gives no basis for assigning one `senseFamily`.
+Use the permission-grouping meaning of **role** in [NISTIR 7316, glossary](https://nvlpubs.nist.gov/nistpubs/legacy/ir/nistir7316.pdf#page=54). Beside it, show the local claim that identifies a system-role kind whose members are Systems. Mark them **distinct subjects**. Use E.10.ROLE to recover other uses such as relation participation or signature position. Shared spelling alone gives no basis for assigning one `senseFamily`.
 
 ### F.7:12 - Reasoning with a comparison row
 

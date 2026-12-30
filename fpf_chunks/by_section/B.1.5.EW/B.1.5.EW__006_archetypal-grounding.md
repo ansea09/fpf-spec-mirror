@@ -6,12 +6,12 @@ section_id: "B.1.5.EW:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.EW/B.1.5.EW__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.1.5.EW — Recover How Constituent Actions Enact Encompassing Work"
   - "B.1.5.EW:5 — Archetypal Grounding"
-line_start: 48304
-line_end: 48345
+line_start: 48353
+line_end: 48394
 dependencies:
   - "A.15.1"
   - "A.22.CGUS"
@@ -30,7 +30,7 @@ During one beat, a dancer transfers weight while adjusting the direction and siz
 
 A step the dancer can perform alone pulls the partner off the shared line. Here a shorter step keeps both partners on the line through the turn at the required time. That is why the partnered figure calls for a smaller step. A slower phrase changes when weight transfer must finish and how long the connection must last.
 
-A different dancer has adequate strength and static axis control and knows the figure, but cannot maintain balance during its rotation. The missing performance lies between available muscular actions and the known figure. More strength practice or sequence recall need not repair this stipulated gap. If the dancer needs to maintain balance during the turn themselves, develop that coordination in practice and return to the figure under the relevant variations. If a supported turn meets the performance brief, establish how the partners maintain it together. The supported turn can meet the joint aim while leaving each dancer’s unaided balance open.
+For the separate question of unaided balance during the turn see A.22.CGUS §5.1. A supported turn can meet the joint aim while leaving each dancer’s unaided balance open.
 
 The selected Work structure here connects the performed movement, coordinated figure and phrase through their constituent–whole relations. Playing the recording is external support under this boundary. If the recital notes list only “coordination”, ask what the dancer adjusted in response to the partner (§4.1). To change the step, recover the demand of this turn at the new tempo (§4.4).
 
@@ -62,5 +62,5 @@ A service built a test for “accept 10 and above”. A runner tried 9, 10 and 1
 
 Suppose the developer’s comparison shows that two candidates rejected 9 and accepted 11. Only the faster candidate accepted 10. The developer’s decision record identifies the response at 10 as the reason for choosing it. Now suppose the runner obtained exactly the same answers, but the developer had already selected the faster candidate before learning either answer at 10. The same candidate won. The developer used the result at 10 later, when deciding whether to accept the selected candidate for use.
 
-In either history, inspect which version the developer actually used to construct the next proposal. Who tested that proposal, against which requirement? A record that the parent passed leaves testing of the new proposal open. If the service changes the order of its reports, return to §4.3 for each use and to B.1.5.RS §4.3 for what the change must preserve.
+In either history, inspect which version the developer actually used to construct the next proposal. Check who tested that proposal and which responses counted as a pass. A record that the parent passed leaves testing of the new proposal open. If the service changes the order of its reports, return to §4.3 for each use and to B.1.5.RS §4.3 for what the change must preserve.
 

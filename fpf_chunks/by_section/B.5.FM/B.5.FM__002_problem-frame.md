@@ -6,12 +6,12 @@ section_id: "B.5.FM:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.FM/B.5.FM__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.FM — Construct a Model for the Question"
   - "B.5.FM:1 — Problem frame"
-line_start: 54931
-line_end: 54938
+line_start: 54991
+line_end: 54998
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -26,9 +26,9 @@ keywords:
 
 ### B.5.FM:1 - Problem frame
 
-Use this pattern when you need to reason about a situation or formal problem but do not have an account on which to perform the needed inference. You may know relevant laws, facts or techniques while being unable to choose the participants, distinctions and relations that make them useful here.
+**Use this when** you need to reason about a situation or formal problem and do not yet know what to use as a model. You may have equations, observations, a device you can experiment with or a useful account of a similar situation. You still have to find out how working with any of them could help you answer your question.
 
-Begin with what the answer should help you understand or do, the observations or formal rules available, and enough subject knowledge to propose a relation. Construct a provisional model, obtain a consequence and use it to answer the question or locate the next missing contribution. A sketch and a limiting argument may provide that first result.
+Start from what you hope to learn or do. Work back to the people, things and interactions on which the answer depends. With the facts, rules and means you have, try to reproduce a useful part of that dependence or reason about it (§4.3). Derive a consequence. Try using it to answer the question or locate the next missing contribution. A sketch and a limiting argument may give a first result. You will need enough subject knowledge to propose a connection and judge it.
 
 “First” means the first usable model for this question. An earlier model, an analogy or a specialist's explanation can supply its starting material. Use an adequate existing model when construction is unnecessary. If an available concept is understood but its correspondence to the situation is missing, B.5.4 supplies that interpretation work. If the required inference needs subject knowledge you cannot recover, obtain that contribution.
 

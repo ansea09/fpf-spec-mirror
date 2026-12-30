@@ -6,12 +6,12 @@ section_id: "E.15:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.15/E.15__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.15 — Pattern Change, Edition Continuity, and Impact Analysis"
   - "E.15:4 — Solution"
-line_start: 130732
-line_end: 130831
+line_start: 131153
+line_end: 131252
 dependencies:
   - "C.18"
   - "C.19"
@@ -82,7 +82,7 @@ Keep hard constraints separate from quality comparisons. A failed identity rule,
 
 #### E.15:4.5 - Preserve the predecessor by independent probes
 
-For a material rewrite, derive a predecessor-use inventory from the predecessor before relying on the author's preservation map. Include each distinct working situation, first move, input, condition, warrant, result, prohibition, example function, consequence, source-derived contribution, and consumer-facing promise that the predecessor carried.
+For a material rewrite, derive a predecessor-use inventory from the predecessor before relying on the author's preservation map. Include each distinct working situation, first move, input, condition, warrant, result, prohibition, example function, consequence, source-derived contribution, and consumer-facing promise that the predecessor carried. For a method, try it from the material the reader would have before seeing the answer. Which inputs and operations did the reader have to find or devise? Follow how the text helped them obtain each one, including any move supplied only in a diagram or example.
 
 Then test each probe against the candidate:
 

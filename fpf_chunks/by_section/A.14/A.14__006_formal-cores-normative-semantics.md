@@ -6,12 +6,12 @@ section_id: "A.14:5"
 section_title: "Formal cores (normative semantics)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.14/A.14__006_formal-cores-normative-semantics.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.14 — Mereology: Components, Portions, Aspects & Phases"
   - "A.14:5 — Formal cores (normative semantics)"
-line_start: 33301
-line_end: 33396
+line_start: 33430
+line_end: 33525
 dependencies:
   - "A.1"
   - "A.15"
@@ -91,7 +91,7 @@ Either object may also support a separate PortionOf claim when it satisfies the 
 
 **Intent.** Capture “the same holon during a sub‑interval”, preserving identity through change.
 
-**Applicability.** Any `U.Holon` that persists across time with a recognised **holon identity**.
+**Applicability.** An enduring `U.Holon` with a recognised **holon identity** whose rule admits this restriction. Exclude Methods and use A.15.1 for Work (CC‑PHA‑5).
 
 **Primitive.** `PhaseOf(x, y)` means: *x is y itself restricted to a proper time interval*. Identify that temporal part of the holon; a time-limited use of y or a claim about y retains its own applicability rule.
 
@@ -122,7 +122,7 @@ Either object may also support a separate PortionOf claim when it satisfies the 
 
 **Obtaining conditions and properties (A14-ASP-*).**
 
-- **ASP-1 (Identified occurrence).** Name x, y, f, the relation occurrence, and the aspect-identity rule. The facet rule states what distinguishes x from the rest of y and what change preserves or ends this aspect.
+- **ASP-1 (Identified occurrence).** To look for x, start with the property or contribution at issue. Follow how y makes that contribution or comes to have that property. In thought, change a part or how the parts fit together. Trace the effect to locate a possible structural part x. Check how x depends on this bearer. Using the proposed facet rule, say what has to persist for x to continue. Where the bearer could remain the same through different changes, try to distinguish a change that would preserve this part from one that would end it (§5.3, ThermalEnvelope-7). Name x, y, f, the relation occurrence, and the aspect-identity rule. The facet rule states what distinguishes x from the rest of y and what change preserves or ends this aspect.
 - **ASP-2 (Structural dependence).** `AspectOf(x,y;f)` implies `ut:StructPartOf(x,y)`, `x != y`, and asymmetry for that occurrence. It implies none of ComponentOf, ConstituentOf, PortionOf, PhaseOf, collection belonging, or independent systemhood.
 - **ASP-3 (Facet-local and non-transitive).** An occurrence under f gives no occurrence under another facet. `AspectOf` is not assumed transitive through another bearer or facet; state every relied-on relation directly.
 - **ASP-4 (Bearer and aspect identity).** If the bearer is reidentified, or f and the aspect-identity rule no longer identify x, the old occurrence ends. A changed view, diagram, name, or measurement does not by itself change the world-side occurrence.
@@ -130,13 +130,13 @@ Either object may also support a separate PortionOf claim when it satisfies the 
 
 **Didactic tests.**
 
-- ✓ In this constructed case, Reactor-7 and ThermalEnvelope-7 are independently admitted holons. The thermal-boundary rule distinguishes ThermalEnvelope-7 as the connected enclosure of insulation panels, seals, and boundary interfaces that constrains heat transfer across the reactor boundary. ThermalEnvelope-7 is identified by the continuing enclosure under that rule, not by a fixed panel list. `AspectOf(ThermalEnvelope-7, Reactor-7; thermal-boundary)` obtains while that enclosure and Reactor-7 continue. Replacing one panel under the same rule preserves the aspect; dismantling the enclosure, replacing the facet rule with a different boundary, or reidentifying Reactor-7 ends the occurrence. A changed temperature reading or dashboard view does not.
+- ✓ To find what limits heat loss from Reactor-7, follow the paths heat can take across its boundary. Inspect what limits transfer along those paths and how the pieces fit together. In this constructed case, Reactor-7 and ThermalEnvelope-7 are independently admitted holons. Here the thermal-boundary rule requires an enclosure without gaps. It distinguishes ThermalEnvelope-7 as the enclosure of insulation panels, seals, and boundary interfaces that constrains heat transfer across the reactor boundary. `AspectOf(ThermalEnvelope-7, Reactor-7; thermal-boundary)` obtains while that enclosure and Reactor-7 continue. Compare two changes under that rule. If the enclosure remains gap-free throughout a panel replacement, the aspect persists even though the panel list changes. If a gap opens, that occurrence of the aspect relation ends even if the panels remain connected elsewhere and the gap is later closed. Dismantling the enclosure, replacing the facet rule with a different boundary or reidentifying Reactor-7 also ends it. A changed temperature reading or dashboard view does not.
 - ✗ “Safety is an aspect of the design” when *safety* is only a Characteristic, concern, viewpoint, or heading. Recover that claim first.
 - ✗ “Pump-7 during warm-up is its thermal aspect.” Use `PhaseOf` for the proper temporal restriction and `A.19` for a measured thermal Characteristic when those claims obtain.
 
 #### A.14:5.4 - CT2R-LOG and Compose-CAL handshake
 
-- A direct structural parthood claim is usable without this assurance handshake. If the publication elects B.3.5 or a named current requirement demands it, link the claim through `tv:groundedBy` to its applicable current C.2.1 `Γ_m.sum` or `Γ_m.slice` construction-trace episteme and declare `validationMode=axiomatic`.
+- A direct structural parthood claim is usable without this assurance handshake. For each assertion check whether B.3.5 is prescribed or someone with authority to choose it has done so. The terms can give that choice to the recipient. If the profile covers this claim, link the claim through `tv:groundedBy` to its applicable current C.2.1 `Γ_m.sum` or `Γ_m.slice` construction-trace episteme and declare `validationMode=axiomatic`.
 
   The direct relation pattern decides whether the occurrence obtains and how it is identified; the relevant entity pattern decides identity through change. The trace only reports that basis.
 - **PortionOf** uses the measured-portion `slice` account in `C.13:4.1.1` when B.3.5 is elected: identify the portion and whole, delimiting boundary, same-stuff/content basis, extensive measure and compatible unit. The aspect profile of `slice` has different conditions.
@@ -144,7 +144,7 @@ Either object may also support a separate PortionOf claim when it satisfies the 
 - **PhaseOf** is temporal parthood and shall not be grounded through `Γ_m`. Its assurance follows the same-holon and proper-interval criteria, the separately declared selected-partition rule when one is claimed, and `Γ_time` ordering (`B.1.4`).
 - A collection's own belongs-to relation remains distinct from constructive parthood (`CC-MEM-2`). State its participants, what makes it obtain, and whether later belonging is the same occurrence or a new one under the collection's pattern. A direct claim needs no B.3.5 fields.
 
-  If B.3.5 assurance is elected, link `validationMode=axiomatic` to one current `C.13 set` trace that reports the relation that already obtains. The trace supports neither a ComponentOf inference nor a universal prohibition on separately grounded parthood.
+  If B.3.5 covers the assertion of belonging, declare `validationMode=axiomatic` and link the assertion through `tv:groundedBy` to one current `C.13 set` trace that reports the relation that already obtains. The trace supports neither a ComponentOf inference nor a universal prohibition on separately grounded parthood.
 
 Two identity tests apply before relying on a trace. The same listed constituents can form a different whole when their direct assembly relations or rule differ. Conversely, a permitted constituent replacement can preserve the same whole. An equal input list, a repeated trace, or `validationMode=axiomatic` decides neither case.
 

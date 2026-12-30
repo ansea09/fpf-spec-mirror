@@ -6,12 +6,12 @@ section_id: "C.39.RO:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RO/C.39.RO__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.RO — Turn a Construction into a Reusable Operation"
   - "C.39.RO:1 — Problem frame"
-line_start: 100468
-line_end: 100477
+line_start: 100824
+line_end: 100833
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -28,7 +28,7 @@ keywords:
 
 Use this when a construction that worked once must serve a changed use or supply a step in another operation. You may be [correcting the result](https://fpf.tools/C.39.RO:4.3) on every run, regrouping activities when conflicts change, or trying to repeat a physical action that worked once. What could you build into the way you make it?
 
-**First move.** Vary an input the next user will supply. Where would the old choice first leave a requirement unmet? Work back from that requirement to the choices still possible, then forward from what the user can set. The overlap gives you choices to offer on the new input.
+**First move.** Try the old construction on new material, in changed circumstances or for a different purpose. If you have no new case yet, vary an input the next user could supply. Follow the result into use. At the first shortfall, trace it back to a step that could supply what is missing. Compare the choices that would supply it with those the user can make in time. For each use cross out the choices that would fail there or come too late. Try one that remains for all the uses it must serve (§4.3). If it fails, try another. To rule them all out, show what defeats every available choice (§§4.3–4.5).
 
 Develop just the missing operation. Give the next practitioner its inputs, how to obtain the result and when to rely on it. Give a formula, procedure or diagram the practitioner can use. Demonstrate a difficult step where that helps. Use an adequate operation as it stands.
 

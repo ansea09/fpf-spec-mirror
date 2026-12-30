@@ -6,12 +6,12 @@ section_id: "E.17.1:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.1/E.17.1__008_conformance-checklist.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.17.1 — Viewpoint Bundle Library - Reusable Viewpoint Reference Bundles"
   - "E.17.1:7 — Conformance Checklist"
-line_start: 132001
-line_end: 132013
+line_start: 132418
+line_end: 132430
 dependencies:
   - "A.16.0"
   - "A.22"
@@ -46,5 +46,5 @@ keywords:
 - `CC-VBL-6` Changes to member references, targets, family meaning, or compatibility constraints create another catalogue edition carrying the revised or new family declaration; publication or annex-only change does not reidentify unchanged P.
 - `CC-VBL-7` Multi-bundle imports preserve catalogue provenance. A comparison identifies its predicate, participants, scope and operative interpretation and applies the subject method. A cross-local-sense use additionally retains the F.17 endpoints, obtaining F.9 Bridge and separate `<u,d,r,t>` claim; affirmative reliance needs the same-use A.10 provenance and the applicable ordinary-reliance or named-assurance result under F.9:4.2. Keep only the conclusion supported by these grounds.
 - `CC-VBL-8` E.24.PUB expression, bearing, publication, recurrence, rendering work, and mathematical representation under C.29 remain distinct, grant no viewpoint or view membership, and make no represented world-side relation obtain.
-- `CC-VBL-9` A bundle intended for non-expert reuse should provide references that resolve under their applicable schemes to archetypal-grounding examples or sections for its member viewpoints. Grounding aids recognition but grants no membership.
+- `CC-VBL-9` For non-expert reuse, identify what readers need to recognise to choose or use the members. Where they need help, point to the section or worked contrast that makes the distinction clear. Check that the references resolve under the applicable schemes. Grounding aids recognition but grants no membership.
 

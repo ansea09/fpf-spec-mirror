@@ -6,12 +6,12 @@ section_id: "A.3.1.WT:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.WT/A.3.1.WT__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.1.WT — Design and Interpret a Method Work Trial"
   - "A.3.1.WT:4 — Solution"
-line_start: 11935
-line_end: 12019
+line_start: 12054
+line_end: 12138
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -25,7 +25,7 @@ keywords:
 
 *What must the recipient learn or receive? → Which alternatives matter? → What could the performer try, and which choice must they make themselves? → What could each of us observe? → When must we stop? → What was actually done, with whose help? → What can we now establish?*
 
-A.15.1 identifies performed Work and A.10 governs a claimed evidence use. Construct the trial from the distinction the recipient needs to make. Ask which plausible alternatives for this Method or its use would lead them to different decisions. Find conditions the participants can arrange and observations that could distinguish the alternatives. Choose what the performer needs to do and what would warrant stopping. A design can be complete before any trial takes place. Reuse an existing observation when its conditions and reach answer the evidence question. A separately commissioned new trial remains a performance to deliver.
+A.15.1 identifies performed Work and A.10 governs a claimed evidence use. For a measurement, establish what to measure, how precisely and under which conditions. Check what the request specifies. If someone will use the reading, trace it into their calculation, inference or choice. For each plausible reading, consider the range of values consistent with it under the proposed error bounds. Would the result still be precise enough, the conclusion justified or the choice sound? To compare alternatives, ask what difference could matter to the recipient. First work out what each alternative would predict for the same task. Locate a step where their actions, reasons or predictions may diverge (§4.1.1). Find conditions the participants can arrange and observations that could distinguish the alternatives. Choose what the performer needs to do and what would warrant stopping. A design can be complete before any trial takes place. Reuse an existing observation when its conditions and reach answer the evidence question. A separately commissioned new trial remains a performance to deliver.
 
 For a design, return the arrangement and its limits after checking feasibility. For a performed trial, return what the commissioned test or observation establishes. Its result may also supply evidence when a later decision about coherence, fit, transfer or worth depends on it.
 
@@ -44,13 +44,13 @@ For a design, return the arrangement and its limits after checking feasibility. 
 
 ##### A.3.1.WT:4.1.1 - Which trial could tell the explanations apart?
 
-A trial can expose a failure while leaving its explanation open. If the failure alone settles the question, that finding can suffice. If the explanation changes what to do next, start with two accounts that still fit the evidence and would call for different responses (A.3.1.MR:4.2).
+A trial can expose a failure while leaving its explanation open. If the failure alone settles the question, that finding can suffice. If the explanation matters in its own right or changes what to do next, trace how the result could have been produced and how someone learned of it. Look for a change in the work or in the observation that could explain what you saw. Try two accounts that differ on that point and fit what you know (A.3.1.MR:4.2).
 
 **Find what each account says can vary without changing the response.** What does the performer act on according to each account? Where the two cues have always coincided, try keeping one fixed while changing the other. Work out what each account requires, allows or rules out in the changed situation. If the difference would show up in an intermediate action, check who could observe it then. A later report may preserve only the final decision.
 
-**Design backwards from what the recipient can tell.** Try to give the recipient the same record under both accounts. Could different actions lead to that record? Could the same action satisfy both rules? In the first case, look for a task where the difference survives reporting, or preserve the observation that would be lost. In the second, look for a situation where the rules require different actions. A difference in permission may have to be settled from the instructions in force. A performer can keep choosing the action both rules allow.
+**Design backwards from what the recipient can tell.** Try to give the recipient the same record under both accounts. Could different actions lead to that record? Could the same action satisfy both rules? In the first case, look for a task where the difference survives reporting, or preserve the observation that would be lost. In the second, vary a condition the rules use differently, seeking a task with no common action. If only the reasons differ, look for records of what the performer consulted or calculated before deciding. A difference in permission may have to be settled from the instructions in force. A performer can keep choosing the action both rules allow.
 
-**Try the remaining explanations against the trial as a whole.** After each possible finding, keep the accounts that could still produce everything observed so far. If none remain, recheck the observations and the proposed accounts. If the remaining accounts call for different responses, use the remaining time and access to construct the next comparison. Could a stop end the trial while the same record still supports conflicting answers? If so, seek an earlier observation or change the trial where permitted. Allow for what the performer could learn or change between tasks. If the recipient gets only a summary, compare possible summaries of whole runs. For a total, look for differences that cancel. Can you vary the number of tasks of one kind while keeping the predicted responses to each task valid? For the choice between individual verdicts and a count, use §4.4. Choose a follow-up permitted and feasible in every situation the selecting agent still cannot distinguish in time. If none suffices, reconsider the earlier choices (C.39:4.3.4).
+**Try the remaining explanations against the trial as a whole.** After each possible finding, keep the accounts that could still produce everything observed so far. If none remain, recheck the observations and the proposed accounts. If they still disagree on what the trial must establish, use the remaining time and access to design the next comparison. Could a stop end the trial while the same record still supports conflicting answers? If so, seek an earlier observation or change the trial where permitted. Allow for what the performer could learn or change between tasks. If the recipient gets only a summary, compare possible summaries of whole runs. For a total, look for differences that cancel. Can you vary the number of tasks of one kind while keeping the predicted responses to each task valid? For the choice between individual verdicts and a count, use §4.4. Choose a follow-up permitted and feasible in every situation the selecting agent still cannot distinguish in time. If none suffices, reconsider the earlier choices (C.39:4.3.4).
 
 To guarantee a distinction, show that every possible record at the decision time settles the required question among the proposed accounts. One shared record defeats that guarantee if it leaves conflicting answers. Other records may still settle the question. When the aim is to weigh evidence, even a shared observation can favour one account if the accounts give it different likelihoods and the estimates have grounds (RMP.2:4.4). An account that fits all observed decisions may still give the wrong reason for them. A new trial tests the predictions under its own conditions. To explain an earlier choice, establish what guided that choice then.
 
@@ -102,7 +102,7 @@ If more than one rule can predict a pass on the same test, the bounds based on o
 
 ##### A.3.1.WT:4.4.1 - Test the developer’s choice to keep or change the trial
 
-Which difference does the present test preserve? Hold the decision fixed and change what the report reveals. Can the developer obtain the missing distinction elsewhere, change how the results are produced or establish that no permitted trial will do? Then keep the report fixed and change the decision. A distinction that has disappeared may no longer be needed.
+What can the team distinguish from the present report? Hold its question fixed. If the report separates the rules, try hiding a difference it shows. If two rules could give the same report, try restoring something that would distinguish them (§4.1.1). Can the developer obtain the missing distinction elsewhere, change how the results are produced or establish that no permitted trial will do? Then keep the report fixed and change the decision. A distinction that has disappeared may no longer be needed.
 
 Beforehand, work out which alternatives the developer might investigate first and what could reveal the order of those choices. Keep that analysis with the observer. Preserve what the developer actually received and tried before any hint (§4.1.2). If the assignment already named the loss, assess how the developer dealt with it. To credit them with noticing it independently, look for evidence before it was pointed out (§5.5).
 

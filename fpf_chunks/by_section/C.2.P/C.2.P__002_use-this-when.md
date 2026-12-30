@@ -6,12 +6,12 @@ section_id: "C.2.P:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.P/C.2.P__002_use-this-when.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2.P — Clarify Episteme, Publication, and Source Wording (Epistemic Precision Restoration)"
   - "C.2.P:0 — Use this when"
-line_start: 59013
-line_end: 59056
+line_start: 59111
+line_end: 59154
 dependencies:
   - "A.10"
   - "A.15"
@@ -61,7 +61,7 @@ Use C.2.P when an unresolved distinction keeps the reader from selecting or safe
 **First useful move.**
 
 1. Say what the sentence is doing: defining, claiming, instructing, comparing, locating a source, describing a publication, or supporting a project use.
-2. Recover whichever distinctions still affect that use. Resolve dependent ambiguities together.
+2. Try the sentence in the work it guides. Compare what the wording and its source establish with what that work requires. A match can settle transcription while leaving the inference open (§4.1.3). Resolve dependent ambiguities together.
 3. Rewrite directly or take the remaining claim to the pattern that governs it. Check completion under §4.6.
 
 **Not this pattern when.** If the receiving pattern and its field at issue are already recoverable, apply that pattern directly. A clear ordinary phrase needs no C.2.P record. Use A.6.P for a relation problem whose publication or source-expression side is already clear, F.18 for a stable reusable name, A.7 for EntityOfConcern-description-carrier separation, E.17 for reader-facing publication of an accepted account, and E.24.PUB for publication-occurrence, form, or carrier distinctions.

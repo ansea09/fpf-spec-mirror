@@ -6,12 +6,12 @@ section_id: "B.1:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1/B.1__002_use-this-when.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.1 — Holon Aggregation and Part-Whole Construction"
   - "B.1:0 — Use This When"
-line_start: 46471
-line_end: 46495
+line_start: 46524
+line_end: 46548
 dependencies:
   - "A.1"
   - "A.14"
@@ -49,7 +49,7 @@ Typical moments:
 
 - If the question is the local relation word, use `A.14`.
 - If the question is constructive part-whole grounding, use `C.13`.
-- If a publication choice or named current requirement elects the Working-Model assurance profile for the relation claim, use `B.3.5`.
+- Use `B.3.5` if the Working-Model assurance profile is prescribed for this claim or has been selected by someone entitled to choose it.
 - For unresolved uses of “role” start with `E.10.ROLE`. For a relation among local system-role kinds use `A.2.7`. See §4.2 for classification, assignment, participation, Method structure and mathematical representation.
 - If the question is performed-work occurrence parts, use `A.15.1`.
 - If the question is whole reidentification or emergence-family wording, use `B.2` or `B.2.P`.

@@ -6,12 +6,12 @@ section_id: "C.3.4:10"
 section_title: "Worked Examples"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.4/C.3.4__012_worked-examples.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.3.4 — KindUseAdaptationDeclaration — Tailor the Use of an Existing Kind"
   - "C.3.4:10 — Worked Examples"
-line_start: 63166
-line_end: 63187
+line_start: 63322
+line_end: 63343
 dependencies:
   - "A.2.6"
   - "C.2.1"
@@ -35,7 +35,7 @@ Surface, rig, and time conditions used only to bound the claim remain Scope. If 
 
 `FrontendAuthHeaderUse-2026` binds `authHeader` to local spelling `X-Auth` and adds no candidate condition. Its judgment therefore equals the admissible base judgment.
 
-When another team uses the same request kind, establish the classification its declaration requires. The earlier result may still apply to the request. If the receiving rule requires another check, identify who must perform it and on which request. For independently identified distinct kinds, establish any required bridge separately.
+When another team uses the same request kind, establish the classification its declaration requires. The earlier result may still apply to the request. For any further check called for by the receiving rule or commissioned separately, establish who must perform it and on which request (KUA-09). For independently identified distinct kinds, establish any required bridge separately.
 
 #### C.3.4:10.3 - `AdultPatient@Clinic` Composite Use
 

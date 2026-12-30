@@ -6,12 +6,12 @@ section_id: "C.39.SMS.MP:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS.MP/C.39.SMS.MP__008_conformance-checklist.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.SMS.MP — Decide Which Models to Supply and Whom to Teach"
   - "C.39.SMS.MP:7 — Conformance Checklist"
-line_start: 99108
-line_end: 99114
+line_start: 99456
+line_end: 99462
 dependencies:
   - "C.22.1"
   - "C.3.3"

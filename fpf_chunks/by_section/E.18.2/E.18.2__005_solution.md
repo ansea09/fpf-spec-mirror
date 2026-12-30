@@ -6,12 +6,12 @@ section_id: "E.18.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.2/E.18.2__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.18.2 — Transformation Flow Mathematical Description"
   - "E.18.2:4 — Solution"
-line_start: 137116
-line_end: 137229
+line_start: 137526
+line_end: 137643
 dependencies:
   - "A.10"
   - "A.15"
@@ -44,9 +44,13 @@ If a separate representation, transfer or adequacy question remains beyond the s
 
 #### E.18.2:4.1 - First-use account
 
-Start with what the recipient wants to infer about the selected structure or network. If you are to choose the expression, ask which changes in its participants or their connections could alter that inference. Could two arrangements have the same graph or summary and require different answers? Retain the distinguishing relation, supply an independent premise, or limit the inference to what both arrangements support. If the expression is given, establish which of those conclusions it already supports.
+Start with what the recipient wants to infer about the selected structure or network. To choose an expression, trace the result back from its use to the work that supplied it. For a proposed flow, start with what the next operation requires and look for ways to supply it. Follow each contribution forward to see which later results depend on it (E.18 §5.1 and E.18.NET §4.7). To find what depends on a result, trace where it enters the work of others. You might draw a graph, adding one link for each direct dependency you establish. Where several inputs must work together, show the combinations that can supply the result. If a quantity must balance, write how the inputs, outputs and changes within the boundary are related (§4.2). Try varying the supplier, the result used or the way contributions are combined within the conditions of the task. Keep the connections that affect the answer.
 
-State the subject, mathematical object, correspondence, what the expression preserves and loses, and its declared use in ordinary prose or equations when sufficient. Use this compact record when the receiving use needs a separately inspectable description:
+For example, given a gearbox, trace its run back to the cell, the calibration in force and the rig used. To investigate the rig’s manufacture, continue to the work that produced it.
+
+Given only a faulty rig, use the calibration records and the rig’s movements to find which calibrations could have involved it while it was faulty. Match them to the cells, production runs and gearboxes they could have affected. Check whether a later calibration ended that dependence and if so when. Before ruling out other gearboxes, [check that the search covered all uses in scope](https://fpf.tools/E.18:5.13). Suppose two rigs were available. If exchanging them between jobs would leave the proposed summary unchanged yet change which gearboxes need attention, retain the link from rig to job, obtain it independently or limit the answer to what holds whichever rig was used.
+
+If the expression is given, take a conclusion the recipient needs. Find the entries, connections and rules you would use to derive it. Check how they relate to the work, using the definitions or tracing how the author obtained them. Test a variation left open by the expression and other grounds. If replacing the supplier or run changes the selected structure under E.18 §5.1, compare two possible subjects of the same visible expression. Do not treat them as two valuations of one subject. Work out whether the conclusion still follows. A list of rigs assigned to a shop can supply the same names as a record of use. Check the meaning against the instructions for making the list, then check actual use against the job record or other evidence of the operation. If the source of the entry is unknown, report only what the available grounds support. State the subject, mathematical object, correspondence, distinctions retained or lost and intended use in ordinary prose or equations when sufficient. Use this compact record when the receiving use needs a separately inspectable description:
 
 ```text
 TransformationFlowMathematicalDescription@Context:
@@ -57,8 +61,8 @@ TransformationFlowMathematicalDescription@Context:
   CandidateMathObject:
   ExpressionKind:
   MappingMode:
-  PreservedStructure:
-  LostStructure:
+  PreservedStructure:  # Trace a dependence in the work. Show how to find it in this expression.
+  LostStructure:       # Try changing the supplier or the way inputs fit together. Name any difference this expression cannot show.
   DeclaredUse:
   BoundaryStop:
   C29LensUseRef?:
@@ -71,7 +75,7 @@ Exactly one of `DescribedTransformationFlowStructureRef?` and `DescribedTransfor
 
 `CandidateMathObject` identifies the mathematical object; `ExpressionKind` names its expression family. `MappingMode` states how its relevant elements and operations correspond to the described subject, the direction of inference, and the assumptions on which that correspondence relies. Distinguish analogy, fitted representation, simulation and an exact structure-preserving map as C.29 requires.
 
-`PreservedStructure`, `LostStructure`, `DeclaredUse`, and `BoundaryStop` follow the C.29 discipline when the expression is claim-bearing. `PublicationFaceRef?` points to a separate E.17 publication face.
+For `DeclaredUse`, name the conclusion or operation needed. Under `PreservedStructure` give the actual dependency or other property and show how to recover it from the representation. For instance, each calibration record identifies the rig the team used. Following the link from a run to the calibration then identifies the rig if the record is for the calibration in force at the run. Under `LostStructure` identify what could differ in the work without a difference in that representation. A list of rigs in the shop alone would leave the link open. If no relevant distinction is lost, explain why the user can recover all they need. For `BoundaryStop`, state how far the conclusion holds. If a further inference needs a missing detail or other grounds, identify them. Follow C.29 for these fields when the expression is claim-bearing. `PublicationFaceRef?` points to a separate E.17 publication face.
 
 The compact record has no generic neighboring-object reference. When the receiving use needs a neighboring claim, cite its C.2.1 claim-bearing episteme in the subject-specific account; identify an ontic subject or relation occurrence only through a separately named, correctly typed reference supplied by the pattern for that claim.
 
@@ -93,8 +97,8 @@ For a guaranteed ceiling, a bound covering all admissible outcomes suffices if t
 | mathematical path or path slice | reachability, carried relation, currentness slice, refresh locality, or crossing-local replay | not a project procedure or performed sequence |
 | tuple, record, slot relation, or typed relation expression | slot positions, relation arity, locus typing, and value placement | not a new U-kind and not a replacement for A.6.5 slot discipline |
 | morphism, composition, category, operad, optic, or wiring expression | composition, interface, substitution, transfer law, or decomposition of selected transformations | use the mapping and grounded premises about interfaces, capacity, access and timing to establish the compatibility or feasibility they support. Actual execution has its own occurrence |
-| quotient, fold, coarsening, refinement, or factorization | coarser or finer partitions, aggregation, retained or lost structure, and alternative decomposition | Compare the answer before and after this operation using §4.1. To claim strict model refinement under B.5.MR:4.2, hold the inquiry and interpretation fixed, show a feasible completion, establish preservation by all new completions and identify a previously admissible answer now excluded. |
-| algebra, semiring, equation system, or constraint system | operation law, conservation, admissible composition, or constraint propagation over the selected structure | Apply A.6.0 for a separately needed formal-substrate declaration, A.6.1 for a reusable law-governed operation declaration and its application or realization claims, and the relevant subject and evidence patterns for any empirical-law claim. For a proposed cycle, [what must return to its starting value](https://fpf.tools/C.29.BB:4.3)? What may change while [leaving the next use possible](https://fpf.tools/PHY.3:4.1)? [Check any discrepancy](https://fpf.tools/C.29.BB:4.5) against the exchanges accounted for and the uncertainty in their values. |
+| quotient, fold, coarsening, refinement, or factorization | coarser or finer partitions, aggregation, retained or lost structure, and alternative decomposition | For two partitions of the same set, check that each new block lies within an old one. If so, splitting at least one old block gives a strictly finer partition. Compare the answers separately (§4.1). A finer partition may leave them all unchanged (§4.5). To claim strict model refinement under B.5.MR:4.2, hold the inquiry and interpretation fixed, show a feasible completion, establish preservation by all new completions and identify a previously admissible answer now excluded. |
+| algebra, semiring, equation system, or constraint system | operation law, conservation, admissible composition, or constraint propagation over the selected structure | Apply A.6.0 for a separately needed formal-substrate declaration, A.6.1 for a reusable law-governed operation declaration and its application or realization claims, and the relevant subject and evidence patterns for any empirical-law claim. For a proposed cycle, [identify which quantities must return to their starting values and what the next use requires](https://fpf.tools/PHY.3:4.1). For each additive quantity that must return, [check that its net change over the cycle is zero](https://fpf.tools/C.29.BB:4.3). [Check any discrepancy](https://fpf.tools/C.29.BB:4.5) against the exchanges accounted for and the uncertainty in their values. |
 | learned representation, embedding, simulation object, or differentiable surrogate | approximate structure, optimization, similarity, or predictive proxy over transformation-flow structure | not architecture adequacy, OOD guarantee, causal proof, or release readiness by itself |
 
 Use these families to recognize expressions. They introduce no new FPF kinds. A local expression may combine several families; the record still names exactly one selected TFS or network subject, one current described part when relevant, and the declared use.

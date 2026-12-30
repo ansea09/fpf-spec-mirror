@@ -6,12 +6,12 @@ section_id: "A.6:4"
 section_title: "Solution — A stack + a classification matrix"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6/A.6__005_solution-a-stack-a-classification-matrix.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6 — Signature Stack: Classify and Place Boundary Claims"
   - "A.6:4 — Solution — A stack + a classification matrix"
-line_start: 15848
-line_end: 16080
+line_start: 15970
+line_end: 16202
 dependencies:
   - "A.10"
   - "A.15"
@@ -39,7 +39,7 @@ dependencies:
   - "F.9"
 keywords:
   - "Confuses deontics with mathematical admissibility"
-  - "Rewrite as declarative predicate"
+  - "State the definition"
   - "Work versus non-Work effect"
   - "acceptance"
   - "actual occurrence"
@@ -48,7 +48,6 @@ keywords:
   - "delivery"
   - "in invariants"
   - "publication face"
-  - "reference predicates by ID or canonical location from CC when needed"
   - "separate result"
   - "signature and mechanism declarations"
   - "six-way authority-word branch"
@@ -67,7 +66,7 @@ The **Signature Stack** arranges boundary claims by their dependence on reusable
 * From a claim about a particular implementation or observation, find the public declaration it relies on. Which definition, law or condition matters to this use?
 * From a proposed change, find the claims that would need new grounds. An implementation or a way of collecting evidence can change while the declaration stays in force. Check which constraints the replacement must still meet (§4.7).
 
-**Where could a different implementation start?** Pick a constraint that the current implementation observes. Can you trace it to a boundary claim? Consider removing it. Trace the change through every promise that depends on it. Can you meet those terms another way, or would you have to change them? Even if they all hold, a client may rely on a convention the terms leave open. To keep that use working, preserve the convention or find how to adapt the client (§§4.7, 5.2).
+**Where could a different implementation start?** To find out what the client needs from a replacement, follow what they do with the current service. For a request, trace the step that uses the reply, handles silence or tries again. Where a client relies on continued availability, try an interruption. Try changing the reply, its timing or what the service actually does while sending the same reply. Where the client’s next step would fail, work back to what the replacement would have to do. Take the behaviour you think would help, or a constraint the implementation already observes. Check whether a boundary claim calls for it. Imagine doing without it. Trace the change through every promise that depends on it. Can you meet those terms another way, or would you have to change them? Even if they all hold, a client may rely on a convention the terms leave open. To keep that use working, follow the convention or find how to adapt the client (§§4.7, 5.2).
 
 The first four positions below classify boundary claims; the final two distinguish their actual subjects and publication uses:
 
@@ -108,7 +107,7 @@ An `AssuranceLane` explains adjudication. Add a new boundary claim to its govern
 
 **What could be missing from every record we inspected?** Derive the population at issue from the conditions that bring the rule into force. Work back before the first selection that could have dropped a case. Use grounds independent of the records under examination to establish which cases arose. Where the population is uncertain, retain the possibilities. For each possible course of events, follow the traces it would produce through recording, combination, retention and access by the decision time. Keep cases with no matching trace. Where matches are ambiguous, fit them together under the actual rules for sharing and duplication. Check the matches jointly. A record that could meet any one of several demands need not meet them together. Establish that at least one account fits the evidence. If none does, resolve the conflict in the records or assumptions before inferring compliance, breach or absence.
 
-**What would the recipient actually see?** Start with the effect or reply owed to that recipient. A transport acknowledgement can confirm delivery yet leave the content wrong. Distinguish the recipient's request from each internal attempt. Determine when the recorder assigns an identifier, which activities it records, which records it selects for export and which arrive intact. An identifier can survive without a recording and a recording without an export. For each aggregation recover the population, interval and operation. Can different underlying observations yield that same summary but different decisions under the claim? If so, obtain observations that distinguish the cases requiring different decisions before that difference becomes inaccessible. If you cannot obtain that distinction in time, limit the conclusion.
+**What would the recipient actually see?** Start with the effect or reply owed to that recipient. A transport acknowledgement can confirm delivery yet leave the content wrong. Distinguish the recipient's request from each internal attempt. Determine when the recorder assigns an identifier, which activities it records, which records it selects for export and which arrive intact. An identifier can survive without a recording and a recording without an export. For each aggregation recover the population, interval and operation. Can different observations give that same summary when the recipient needs to report different findings? If so, trace how the observations that change the finding disappear into the summary. Could the recipient still settle the question from another record in time? Otherwise keep or report enough to distinguish all cases needing different findings before the underlying observations disappear. If the evidence still leaves several findings possible, state what follows in all of them. For action alone, check whether one response would serve throughout (§4.7.1).
 
 **Must the verifier recover the whole distribution?** To check that a value at rank k in increasing order falls strictly below a limit, count the eligible values strictly below that limit. For a valid rank starting at one, the k-th is among them exactly when the count is at least k. For disjoint parts covering the population, add those counts. Add the part sizes too if k depends on the total. Separate values at local ranks may not reveal how many qualify. [What can a service summary establish?](https://fpf.tools/A.6:5.6)
 
@@ -165,7 +164,7 @@ If a Work or reliance claim lacks its required source, narrow it to what the ava
 
 **What did the source leave open?** For each proposed reading ask which subject, party, act, criterion and time it commits the reader to. Can you change any of these without contradicting the source? Compare the resulting claims for the intended use. Where the answer changes, seek the missing ground. A classification under an added premise is conditional on that premise. A general rule about behaviour does not report any particular occurrence. See the separation of rule, duty and observation in §5.5 and of performance, measurement and enforcement in §5.6.
 
-**Does a statistical separation settle the boundary?** When a source invokes a Markov blanket or an active inference model, recover the variables, distribution and proposed conditional independence ([C.29 §4.2b](https://fpf.tools/C.29:4.2b)). With the separating variables fixed, would further knowledge of the outside variables change the conditional distribution of the inside ones? If not, the outside adds nothing to that prediction under the model. Find out whether the intended observer can obtain the separating values. For a proposed physical interface, component, local dynamics, description or agency threshold, identify the separate claim and [what would establish it](https://fpf.tools/A.1:4.6).
+**Does a statistical separation settle the boundary?** When a source invokes a Markov blanket or an active inference model, recover the variables, distribution and proposed conditional independence ([C.29 §4.2b](https://fpf.tools/C.29:4.2b)). Hold the separating variables fixed. Compare what the model predicts about the inside variables before and after specifying the outside ones. In a finite probability table, restrict attention to separating values of positive probability. Within that part of the table, add the probabilities of the rows giving a particular combination of inside values and divide by the probability of that part. Compare this share with the one you get by also fixing the outside values, using the restricted group’s probability as the denominator. Check every inside combination and every such group of positive probability. To establish conditional independence, repeat for every possible setting of the separating variables with positive probability. If the conditional distributions agree throughout, the outside adds nothing to that prediction under the model. Find out whether the intended observer can obtain the separating values. For a proposed physical interface, component, local dynamics, description or agency threshold, identify the separate claim and [what would establish it](https://fpf.tools/A.1:4.6).
 
 See **A.6.B:4–A.6.B:6** for the normative square, quadrant form constraints, and explicit cross‑quadrant link patterns (notably: **D→A**, **E→A**, **D→E**, and **A/E→L**).
 
@@ -239,7 +238,7 @@ Ask separately what the claim is about. Which item could change and thereby make
 Check the placement by changing the wording while preserving the claim. Express the relation explicitly so that its kind need not be guessed from a modal verb alone. Conversely, the same verb can express claims that depend on different grounds. In case of doubt, return to the intended action and the source of the constraint (§§4.2.1, 4.4).
 
 * If a sentence combines a duty with an entry condition, split it into (A) a gate predicate (`A-*`) and (D) either a general prescription or a claim about one exact `U.Commitment` borne by an actual System or other admitted party (`D-*` referencing the gate by ID or canonical location). When observability matters, add an E claim only on a separate actual observation or result basis. A need for evidence does not assign a duty to retain it. A system-role kind or assignment may establish applicability only through an independently obtaining rule; neither bears the duty.
-* When something needs to be enforceable but is mathematical, prefer predicate blocks rather than deontic language in the L/A blocks, per E.8’s deontics vs admissibility guidance.
+* For a mathematical rule, identify what it concerns and when it applies. Name the quantities, objects or events and state which values or combinations satisfy the rule. Write that test as a predicate in L for a definition, law or invariant and in A for an admission condition. If someone must perform the test or enforce its result, state that duty separately in D and cite the predicate (E.8).
 
 #### A.6:4.6 - Classification sanity rules (informative, concept-level)
 
@@ -249,7 +248,7 @@ These are *writing diagnostics*, not tool requirements.
 - **`E-*` with no exact actual occurrence or evaluated predicate, or with a carrier but no evidence relation for the claimed use** → incomplete effect/evidence claim. Ground Work through A.15.1 only when it obtains; otherwise use A.3/A.3.4 or the exact interaction or causal-use pattern. A carrier supports the claim but does not create the effect.
 - **A duty expressed only by reference to an entry condition.** What must the bearer do? Enforcing the condition and supplying what it calls for are different actions (§5.5). State the required action and cite the `A-*` condition and any `L-*` definition by ID or canonical location. Repeating them risks changing the rule.
 - **A face adds a claim.** Classify it and add it at its canonical source before publishing the face. Put definitions in L, entry predicates in A, duties and rights in D, actual decisions, exercise and findings in E. Commentary can explain existing claims.
-- **A requirement attributed to a system or service without distinguishing a direct behavior claim, general prescription, or exact individual commitment with its actual bearer and constitutive basis** → unresolved subject and modality. Recover the System or other party, state an actual `E-*` behavior claim separately only when its basis is supplied, and for a normative reading recover the prescription or the actual A.2.8 commitment. A service label, system-role kind, or assignment proves none of these claims.
+- **“The system must …” with no basis for “must”.** Follow the proposed behaviour into use. Find whose work depends on it and how. For a claim about a request, identify who asked for what. For a design claim, find what the design specifies. For a prescription identify the rule. For an individual commitment establish the actual bearer and constitutive basis under A.2.8. State an actual `E-*` behaviour claim separately when the evidence supports it. A service label, system-role kind or assignment establishes none of these by itself.
 
 #### A.6:4.7 - Use the claim dependencies to judge a boundary change
 

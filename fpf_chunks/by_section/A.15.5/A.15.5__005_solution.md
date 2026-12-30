@@ -6,12 +6,12 @@ section_id: "A.15.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.5/A.15.5__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.15.5 — Work-Entry Readiness and Full-Kit Preparation"
   - "A.15.5:4 — Solution"
-line_start: 35907
-line_end: 35996
+line_start: 35952
+line_end: 36041
 dependencies:
   - "A.10"
   - "A.15"
@@ -79,7 +79,7 @@ The result episteme states the readiness judgement. If a current claim says that
 
 **What do we still need?** Is a fresh observation, a particular method or someone’s own contribution required? Keep every such condition. What already meets the terms, and what requires new work? Where the means are open, consider other ways of satisfying the need, including reuse. Establish that it serves the same use under the actual conditions. Keep each sufficient combination intact. For each combination, what is already secured, what can you dependably obtain in time and what remains to arrange before starting? To postpone an arrangement, establish who can make it and how late they can still do so. Include any preparation the performer will need.
 
-**What must be ready together?** For each condition find the starts that let you meet it when required. A condition may have to hold at entry, throughout an operation or again at a later use. Intersect the sets of starts within one feasible arrangement. For each combination of demands you must serve, count an exclusive resource only once at a time. For stock, fix the opening time and [follow the balance](https://fpf.tools/C.29.BB:4.3) from the usable quantity then. Count each later supply once, when we can rely on using it. At each withdrawal time check whether the remainder covers the quantities due together, then deduct them. Two jobs can each have a suitable start and still compete for the same resource. Where each job needs one of its eligible slots and distinct slots are compatible, [find a joint assignment](https://fpf.tools/C.32.MWA.PP:4.7.1) under its stated conditions ([§5.4](https://fpf.tools/A.15.5:5.4)).
+**What must be ready together?** For each condition find the starts that let you meet it when required. For one continuous period of availability and fixed offsets from the start, subtract the delay to first use from the opening time and the delay to last use from the closing time. Keep starts between those two limits, respecting the endpoint rules. If the lower limit exceeds the upper, the work cannot fit. For separate periods of availability, test each required stretch of use and keep the starts that fit them all. If the timing can vary, check the combinations you have to cover (§4.2 below). If the rig must be available from ten to thirty minutes after starting and is free from 09:00 to 10:00, start no earlier than 08:50 and no later than 09:30, assuming handovers at the endpoints are allowed. A condition may have to hold at entry, throughout an operation or again at a later use. Intersect the sets of starts within one feasible arrangement. For each combination of demands you must serve, count an exclusive resource only once at a time. For stock, fix the opening time and [follow the balance](https://fpf.tools/C.29.BB:4.3) from the usable quantity then. Count each later supply once, when we can rely on using it. At each withdrawal time check whether the remainder covers the quantities due together, then deduct them. Two jobs can each have a suitable start and still compete for the same resource. Where each job needs one of its eligible slots and distinct slots are compatible, [find a joint assignment](https://fpf.tools/C.32.MWA.PP:4.7.1) under its stated conditions ([§5.4](https://fpf.tools/A.15.5:5.4)).
 
 **What can only be learned by doing?** Secure the means of finding out, including access to anyone whose judgement you will need. Work out what each finding would let you do. Where others must act on it, establish how they will recognize it and coordinate any joint response. For each preparation ask [what you can still learn in time](https://fpf.tools/C.32.MWA.PP:4.7.2), including late or missing answers. Allow for the cost and delay of finding out. Distinguish a choice you can settle now from one you must leave open to someone else. For a guarantee, find a preparation that allows you to honour every choice still owed. At each decision choose one action that works across the possibilities the chooser still cannot distinguish, with the authority and resources then available. Apply [C.43 §4.3](https://fpf.tools/C.43:4.3) to later decisions. If only the inquiry can be assured, define what would complete it and when to stop and reconsider the larger undertaking ([§5.2](https://fpf.tools/A.15.5:5.2)).
 

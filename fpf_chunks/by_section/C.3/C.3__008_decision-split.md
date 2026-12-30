@@ -6,12 +6,12 @@ section_id: "C.3:6"
 section_title: "Decision Split"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3/C.3__008_decision-split.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.3 — Kinds, Intent and Extent, and Typed Reasoning"
   - "C.3:6 — Decision Split"
-line_start: 62247
-line_end: 62262
+line_start: 62397
+line_end: 62412
 dependencies:
   - "A.1"
   - "A.11"
@@ -58,5 +58,5 @@ keywords:
 | Another durable public `U.*` kind? | E.24.UK before naming. |
 | What identifies the candidate or its decisive feature? | Its direct subject pattern. Classification notation cannot create it. |
 
-To compare a constructive trace or working model with its typed or logical representation, name both, the correspondence, the loss and the limits of substitution. Recover F.9 or C.3.3 relations when relied on, and `CL` or `CL^k` when required by the assurance or calibration in use. Keep evidence and proof with their own patterns. See §15 for the optional record and structural analysis.
+To compare a constructive trace or working model with its typed or logical representation, trace each classification the user needs back to the construction. Which operation or feature qualifies an item? How does the rule in the representation test for it? Try changing a feature the criterion uses while keeping the represented facts fixed. Could the rule admit an unsuitable item? Could it miss a suitable one? Try values on either side and at the boundary where a threshold applies. For a general substitution, establish the required direction over the whole range. Identify both accounts, the correspondence, the loss and the limits of substitution. Recover F.9 or C.3.3 relations when relied on, and `CL` or `CL^k` when required by the assurance or calibration in use. Keep evidence and proof with their own patterns. See §15 for the optional record and structural analysis.
 

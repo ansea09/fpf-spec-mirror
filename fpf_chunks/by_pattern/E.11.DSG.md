@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.11.DSG.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.11.DSG — Architectural Reference"
-line_start: 129473
-line_end: 129814
+line_start: 129894
+line_end: 130235
 dependencies:
   - "C.2.1"
   - "C.2.P"
@@ -129,7 +129,7 @@ Give such a decision a recognizable title and section address. Connect related d
 
 For a decision needed to understand, combine or revise the language, make these answers recoverable:
 
-1. **Question and conditions.** What difficulty or requirement does the choice address, and which competing forces shape it?
+1. **Question and conditions.** What would the choice let the reader achieve or overcome? Which competing forces shape it?
 2. **Selected arrangement.** What is constituted or separated, which relations hold, and where are they realized in the language? Distinguish the selected architecture from a proposed alternative or an illustrative case.
 3. **Grounds and alternatives.** Why is this arrangement useful under those conditions? Compare the serious alternatives that could change the choice, with their sources and limits. An unexplained preference or reference to an inaccessible DRR supplies no rationale.
 4. **Consequences and revision.** What can readers obtain with this arrangement, what does it cost or leave unresolved, and which Methods or connections depend on it? Explain what changed condition would justify reconsideration and what related claims would then need examination.
@@ -184,7 +184,7 @@ Add a DPF product series' or edition's state, field promise, detailed locator, a
 
 State a boundary shared by the entries once at Reference or section level. Do not repeat empty fields or turn ordinary architectural decisions into pattern-index entries. Use section addresses for the account. If the publication also carries declared E.8 patterns, retain their distinct entries and full bodies under E.11.PFP.
 
-**Will readers have to take a lesson to get the answer?** Start with the question a practitioner brings to the Reference. Which choice must they make first? Can they tell how and why from that entry? If the entry gives a decision without its grounds, restore the reasoning. Try to make the choice without the worked cases. Give direct access to any shared explanation and show how to use it here. Keep the assumptions that could change the choice in view. Follow the branches and shared steps until the reader has a sufficient answer.
+**Will readers have to take a lesson to get the answer?** Start with the question a practitioner brings to the Reference. What must they establish, do or decide first? Can they tell how and why from that entry? If the entry gives a conclusion without its grounds, restore the reasoning. Try the work without the worked cases. Give direct access to any shared explanation and show how to use it here. Keep the assumptions that could change the choice in view. Follow the branches and shared steps until the reader has a sufficient answer.
 
 At Reference level, state whose information need is served, how the publication is presented and made available, how readers return to its sources, and where later review or retirement is decided. Future revision or continued availability requires a separate commitment.
 
@@ -228,7 +228,7 @@ Recommendation, alternative, dependency, compatibility, and co-listing remain se
 
 #### E.11.DSG:4.4 - Test sufficiency and each item's necessity
 
-What must the reader be able to establish or decide from this entry? Identify the result, preparation and range in the commission. For a request to find one usable combination, check the selected resources against that result and the sufficiency rule. If asked for the smallest combination or for all eligible alternatives, establish what makes a resource eligible. Track which eligible resources the search or a general bound covers. When the entry exposes only part of that range, a sufficient set found there can still be used. State the range within which any stronger conclusion follows.
+What must the reader be able to establish or decide from this entry? Identify the result, preparation and range in the commission. For a request to find one usable combination, try the work with what readers already have. Where they would have to guess, describe what is available and what the next operation requires. Use those words to look for a resource that supplies the missing step or its grounds (E.11.FIND §§4.1–4.4). Follow it to the point of use. Can they obtain and use the contributions together, with the time, help and access they can count on? Check the resulting combination against the requested result and the sufficiency rule (E.11.PUR §4.3). If asked for the smallest combination or for all eligible alternatives, establish what makes a resource eligible. Track which eligible resources the search or a general bound covers. When the entry exposes only part of that range, a sufficient set found there can still be used. State the range within which any stronger conclusion follows.
 
 To test one deletion, remove the item, keep the other resources and conditions fixed, and judge whether the promised result is still available. Report which deletions defeat this particular combination. Before shortening an entry, work back from each finding and decision the practitioner owes, including a change of course. Which difference would alter the conclusion, its grounds or the choice? Locate where the reader could notice it, including cues in ordinary work. Remove the proposed material together. Can the reader still find the right contributions, connect them and justify the result? Restore a missing connection in the answer. Where learning is also promised, keep practice and feedback separately accessible (E.11.PFP:4.4).
 
@@ -262,13 +262,13 @@ A comparison across Suites can belong to the FPF Library Architectural Reference
 
 #### E.11.DSG:5.1 - Organization change and continuing operation
 
-Who can keep taking orders throughout a reorganization? If the sole authorized dispatcher has two simultaneous, incompatible duties, change their timing or arrange qualified cover. A roster settles coverage if it establishes who is qualified, authorised and free for each duty throughout. At each handover check the incoming dispatcher’s authority, access to outstanding orders and ability to take new ones. A project’s use of two DPFs creates no dependency between them.
+Who can keep taking orders throughout a reorganization? A Management Suite entry can start with `OCE.11` §§4.1–4.4. Fit change duties and continuing service into the same roster. At each overlap, compare the orders due with the capacity of those qualified, authorised and free then. If the sole authorised dispatcher would face incompatible duties, check whether the work can move or a qualified substitute can be authorised in time. For unpredictable orders, take that roster and the terms for accepting and assigning orders to `OPS.13` §4.3. At each decision, can the dispatcher choose one response, including any permitted wait, for situations still indistinguishable and meet all commitments through later arrivals within the promised range? Return the result to the overlap decision. Check authority, available capacity, access to outstanding orders and ability to take new ones at each handover. An uncovered duty defeats that roster. If the evidence leaves coverage uncertain, identify the gap. Both fields belong to this Suite (`Management.Reference:2`). Joint use alone establishes no dependency between editions.
 
 If the decision is safety-critical or legally constrained, add the exact source date, jurisdiction or applicability, authority boundary, warning, and reopen condition because those values change the answer and action. The simple and expanded answers use the same distinctions; they carry different justified detail.
 
 #### E.11.DSG:5.2 - External suppliers and a translated Reference
 
-A lesson planner wants learners to notice a change of narrator and repair an ambiguous attribution. Use the narrative account to locate the switch, the language account to identify a cue and the teaching account to find out whether learners notice the switch without a hint and can repair the attribution. Adding names throughout can clear up the reading even if they missed the switch. Identify the suppliers as constituents or external sources from the field architecture.
+A lesson planner wants learners to notice a change of narrator and repair an ambiguous attribution. For a capability-development entry, start with `HCD.6` §4.3. The planner needs an external basis for judging the reading (`HCD.Reference:14`). Use `NSTD.4` §4.1 to distinguish who speaks from who observes. Compare the possible speakers against the words on each side (`NSTD.9` §§4.2–4.4). If the passage also supports an unchanged narrator, keep both readings open. To test recognition of a definite switch, use material that lets learners distinguish the speakers without being told where the change occurs. Use `HCD.11` §§4.1–4.3 to judge what the learner did. Leave them the passage with its original cues. Observe their first reading and proposed attribution before pointing out a switch or asking who took over the narration. Look for evidence in their first account of how they placed the words on either side of the change. If it fits both readings, leave unaided recognition open. Check how they repair the attribution and what help they used. Adding names throughout can clear up the reading even if they missed the switch. The narrative judgement supplies the criterion here. Its use in the lesson does not make narrative studies a constituent of Human Capability Engineering.
 
 For one working combination, establish that these contributions together suffice. If the planner needs to omit resources, test the proposed omissions, using the criterion in §4.4 for a claim about every proper subset. Retain the alternatives still available.
 
@@ -335,7 +335,7 @@ In both cases the author first explains an arrangement that the user needs to ap
 | --- | --- | --- |
 | Unnoticed architectural account | The file and its links work, but the entrance never tells readers that the language’s arrangement is explained or why that explanation matters. | Offer the architectural question and its direct answer at the point of choosing a reading route; test recognition from that entrance, not only retrieval by a supplied title. |
 | DPF list as Reference answer | Titles do not say whether an entry returns an available result, a MethodDescription, source evidence, or a missing result, nor what it contributes. | State the question, classify each return, name its direct contribution or blocker, and stop or return. |
-| Reference hides an unwritten Method | A short answer or application supplies a Solution without a recognizable problem, construction, conditions and cases. | Use E.4.CM §4.5 to complete an existing account or develop a distinct pattern. Keep the shared reasoning and a direct return to the Method here. |
+| Reference hides an unwritten Method | A short answer or application supplies a Solution but leaves readers to infer a needed construction, its conditions or the problem it solves from a particular outcome alone. | Use E.4.CM §4.5 to complete an existing account or develop a distinct pattern. Keep the shared reasoning and a direct return to the Method here. |
 | Reference performs lookup | Publication content is mistaken for dated Work or an operation application. | When a direct claim needs lookup Work, use A.13 to identify its actual performer and A.15.1 to admit the dated occurrence independently. If the claim must also identify the assignment under which the lookup was performed, check that relation separately through F.6. Keep the Method and any A.6.1 application bindings separate. |
 | Disciplinary composition from navigation | Co-listing makes outside suppliers appear to be subdisciplines, or an open link is treated as proof that its answer remains usable. | Return to the C.20-grounded Suite architecture for composition and to the supplying contribution for applicability and currentness. |
 | Mandatory answer record | Every conversation produces a lookup-result object. | Keep ordinary answers in prose; persist only for named review, reuse, publication, or reliance. |

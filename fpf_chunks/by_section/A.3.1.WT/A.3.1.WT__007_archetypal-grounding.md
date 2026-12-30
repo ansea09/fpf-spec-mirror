@@ -6,12 +6,12 @@ section_id: "A.3.1.WT:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.WT/A.3.1.WT__007_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.1.WT — Design and Interpret a Method Work Trial"
   - "A.3.1.WT:5 — Archetypal Grounding"
-line_start: 12020
-line_end: 12101
+line_start: 12139
+line_end: 12220
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -39,7 +39,7 @@ Before using the replay, establish whether SSFD is an admitted Method for the cu
 | Project 32 | The report exposes difficulty representing the relation between a closed-loop sensor and controller. | A discriminating representation difficulty for A.3.1.CC and an unlike-situation comparison for A.3.1.FT. A.3.1.CC uses the direct representation governor for the affected action and C.37 when a selection question remains; when a Method-specific cross-use profile is needed, it checks the affected action and cross-use dependency under C.37.MP:4.2. The report establishes neither selection result by itself. | Do not turn the difficulty into general Method failure or claim that Project 11 supplies the counterfactual. |
 | 41-report evidence set | The investigators identified 95 instances of benefits in 41 project reports and examined how SSFD figured in those accounts, including uses of its outputs in subsequent work. | The documented outputs and the investigators' interpretation of the pathways can inform later comparison of domain results, burdens and evidence strength in C.11.MV. | An estimate of what would have happened without SSFD requires additional grounds. A claim about a participant's current capability requires evidence about that participant's work. |
 
-**Which trial could reveal a loss of feedback (§4.1.1)?** Some engineers modelled the main flow while leaving out control feedback. Suppose the next analyst must recover what the controller should do when the sensor reading changes. Hold the main flow fixed. Choose two readings requiring different responses. Can the analyst distinguish those responses from the model with the support normally available? If another source supplies the difference, record its contribution. This proposed trial takes the difficulty in Project 32 as a starting point. The study leaves its outcome open.
+**Which trial could reveal a loss of feedback (§4.1.1)?** Some engineers modelled the main flow while leaving out control feedback. Suppose the next analyst must recover what the controller should do when the sensor reading changes. Find in the control specification what should make the controller switch commands. Choose two permitted cases that call for different commands and look at what the model shows before the controller acts. Keep the main flow the same if the installation allows that comparison. If the sensor measures the very flow you would have to hold fixed, check whether the flow alone already tells the analyst enough. To test timing, look for a change in the reading for which acting on the current and the preceding reading would give different commands. Compare what the analyst could tell when the command was due. An earlier and a later response may leave the same total (§5 of A.3.1.FT). Can the analyst distinguish those responses from the model with the support normally available? If another source supplies the difference, record its contribution. This proposed trial takes the difficulty in Project 32 as a starting point. The study leaves its outcome open.
 
 Use the reported workplace conditions, results, burdens and gaps separately for coherence, transfer and worth (§4.1).
 

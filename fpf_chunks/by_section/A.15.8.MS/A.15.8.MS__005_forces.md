@@ -6,12 +6,12 @@ section_id: "A.15.8.MS:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8.MS/A.15.8.MS__005_forces.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.15.8.MS — Configure Methodological Support for Work"
   - "A.15.8.MS:3 — Forces"
-line_start: 37272
-line_end: 37282
+line_start: 37313
+line_end: 37323
 dependencies:
   - "A.15.8"
   - "A.19"
@@ -29,5 +29,5 @@ keywords:
 | Tool assistance | Search, PLM, CI, prompts, and automation can reduce burden, while their presence alone establishes no authority. |
 | Organizational precision | Relations and constraints may need an A.22 structure, while a proposal must remain useful before selection facts exist. |
 | User and provider boundaries | Human and non-human user Systems and provider Systems can contribute differently, while vague “support” wording can merge performance, service, capability, permission, authority, and result. |
-| Testing | Observed user performance is needed to test the arrangement, while a successful bounded task proves neither general capability nor Method effectiveness. |
+| Testing | Access rules or resource bounds can settle whether an arrangement covers the tasks. Establish what users actually did from evidence of their performance. Success on a bounded task alone establishes neither general capability nor Method effectiveness. |
 

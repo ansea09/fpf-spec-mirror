@@ -6,12 +6,12 @@ section_id: "C.31.IA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31.IA/C.31.IA__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.31.IA — Group Changes for Independent Adoption"
   - "C.31.IA:4 — Solution"
-line_start: 86595
-line_end: 86684
+line_start: 86787
+line_end: 86876
 dependencies:
   - "C.31"
   - "C.32"
@@ -30,9 +30,9 @@ keywords:
 
 Name the work to protect and follow it through the change. Who must be able to start, continue or finish what? Include work accepted under earlier terms. At each handover, what can the next person still obtain, understand and use? Check when people receive a revised instruction and when they can obtain what it calls for.
 
-Choose the decisions people could take separately. Give each one a place in a complete arrangement. At that place name what would be in use, including a local copy, an old way of working or an alternative source where it makes a difference. If two recipients can adopt the same release at different times, allow for both decisions. One publication can supply people who make many such choices.
+Follow the work to protect through both arrangements. Include what would happen on a job only one of them can handle. Wherever a participant could switch what they use or provide, identify that decision and who can take it. Keep any obligation to switch together for §4.4. Give each decision a place in a complete arrangement. At that place name what would be in use, including a local copy, an old way of working or an alternative source where it makes a difference. If two recipients can adopt the same release at different times, allow for both decisions. One publication can supply people who make many such choices.
 
-**Which arrangements work? Which must we offer?** For each arrangement trace the joint work under the same requirements. Include preparations and [claims on shared means](https://fpf.tools/C.32.MWA.PP:4.7). Keep a failed requirement with the mixture that defeats it. Leave an unknown case open. Check that the arrangements the parties insist on retaining work. If even one fails, no grouping solves the problem on those terms. Return to what must change in the work or the agreement. Separate the arrangements promised from the rest of the acceptable ones.
+**Which arrangements work? Which must we offer?** At each handover identify what the participants need to obtain and by when. Check any commitments already made. Trace the joint work in each arrangement against those same needs and commitments. Include preparations and [claims on shared means](https://fpf.tools/C.32.MWA.PP:4.7). For each failed mixture, keep track of what someone would lose or be unable to honour. Leave an unknown case open. Check that the arrangements the parties insist on retaining work. If even one fails, no grouping solves the problem on those terms. Return to what must change in the work or the agreement. Separate the arrangements promised from the rest of the acceptable ones.
 
 First settle what can **be in use together**. For the constructions below assume the relevant decisions and their alternatives are finite, at least one complete arrangement must remain on offer, and the acceptability of each mixture is fixed independently of how we group the decisions. Could two different histories leave the same versions in use but different rights, knowledge or unfinished work? If so, retain the distinctions or use the result only for the part of the question it settles (§4.5).
 
@@ -48,7 +48,7 @@ With known outcomes, every path of allowed steps to the new arrangement gives a 
 
 **May anyone start, provided we direct the rest?** Find which first moves have at least one feasible continuation. If each group must be free to start, each needs such a continuation, not necessarily the same one. Check that whoever directs the rest can secure it in time, including any commitments needed before the first move is known (§4.5).
 
-**Can a trial decide who goes first?** Distinguish an order you must fix now from one you may choose after seeing the result. If the order is to be fixed on receipt of a report, keep for each report the orders that work in every case it leaves open. Compare their first commitments, including any preparations due before the report. If a choice has to be made earlier, find one such choice with a continuation for every possible report. For successive tests work back from the last decision (§4.5). Choosing an order after a trial does not give the groups a free choice of order. [Try it with a limit on joint changes](https://fpf.tools/C.31.IA:5.3).
+**Can a trial decide who goes first?** Distinguish an order you must fix now from one you may choose after seeing the result. If the order is to be fixed on receipt of a report, keep for each report the orders that work in every case it leaves open. If the report can be missing or late, include what the participants will have to decide without it. Compare the first commitments, including any preparations due before the report. If a choice has to be made earlier, find one such choice that still lets you finish for every possible report and in the absence of a timely report, if that can happen. For successive tests work back from the last decision (§4.5). Choosing an order after a trial does not give the groups a free choice of order. [Try it with a limit on joint changes](https://fpf.tools/C.31.IA:5.3).
 
 **When all restrictions on mixtures are between pairs**, draw an arrow from one change to another if the first in its new form cannot work with the second in its old form. An arrow requires its destination to change before its source or at the same time. Since both complete arrangements work, every forbidden pair has one old and one new member. For changes that must go together, draw arrows both ways.
 
@@ -90,7 +90,7 @@ If the search is too costly, present a justified division and the freedoms it bu
 
 **With every acceptable arrangement promised**, shrink a failure until dropping any one of the remaining choices would allow an acceptable completion. Join **all** the remaining groups. Every proper subset of the choices occurs in some acceptable arrangement, so any split would let the parties repeat the failure. Each join is forced. When all mixtures work, we have the finest division. This is the [modularity question in C.31](https://fpf.tools/C.31:4.1.1). If only some acceptable arrangements are promised, a completion may use one we need never offer. Use §4.4 instead.
 
-**Finding a failure from a complete table.** Establish that at least one complete arrangement is promised and every promised arrangement works. Otherwise settle the requirements or revise the designs first. Take one row per distinct acceptable combination of the decisions. Count a combination just once however many ways we can realize it. Keep any difference that affects fit among the decisions or fix it in the conditions.
+**Finding a failure from a complete table.** For this calculation start with at least one complete arrangement to keep on offer. If none has been promised, establish which to retain (§4.1). Check that each arrangement you must retain works. If one fails, no division can preserve it and work as specified. Revise the design or settle a different offer with those entitled to decide. Take one row per distinct acceptable combination of the decisions. Count a combination just once however many ways we can realize it. Keep any difference that affects fit among the decisions or fix it in the conditions.
 
 For the current grouping, keep only rows in which each group takes an option on offer. A row need not itself have been promised. Multiply the numbers of distinct options on offer across the groups. Equality with the remaining row count proves that every mixture works: each remaining row is a different mixture, and the product counts them all. You can stop multiplying as soon as the product exceeds that count.
 
@@ -100,7 +100,7 @@ A list of successful installations alone rarely establishes which other mixtures
 
 #### C.31.IA:4.5 - Can we make the switches we have promised?
 
-**Try the transfer, including the time between its steps.** Who can decide, supply the means and get the others to act on the same decision? If people who must switch together can receive the change at different times, could anyone have to act with only part of it in place? Arrange a common handover, keep the old service available or examine those additional mixtures too. To leave work in progress on the old terms, who can still finish it that way? Before withdrawing support, account for the old commitments. Which jobs and rights to call on it have ended, which have moved with the users' agreement and which still need it? Who can establish this for users you have not heard from? A quiet period alone leaves open a right to return.
+**Try the transfer, including the time between its steps.** Who can decide, supply the means and get the others to act on the same decision? If people who must switch together can receive the change at different times, could anyone have to act with only part of it in place? Arrange a common handover, keep the old service available or examine those additional mixtures too. To leave work in progress on the old terms, who can still finish it that way? Before withdrawing support, account for the old commitments. Which jobs and rights to call on it have ended, which have moved with the users' agreement and which still need it? For users you have not heard from, check the terms that entitled them to support and any evidence of expiry, fulfilment or transfer. If a claim could still arrive in time, establish who could honour it before you switch. A quiet period alone leaves open a right to return.
 
 For a proposed division, take each reachable situation and each next move people may demand. If requests can overlap, take the requests due together and include work already in progress. A right to go first need not include a right to start while another change is under way.
 

@@ -6,12 +6,12 @@ section_id: "B.5.RC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RC/B.5.RC__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.RC — Recover a Construction from Its Description"
   - "B.5.RC:4 — Solution"
-line_start: 54083
-line_end: 54178
+line_start: 54143
+line_end: 54238
 dependencies:
   - "A.6.3.RT"
   - "B.5"
@@ -30,7 +30,7 @@ Work backward from the required result to its prerequisites, then forward from t
 
 #### B.5.RC:4.1 - Fix the result and starting situation
 
-Say what the next user needs to obtain and what they will do with it. Vary the starting material, the way of making the object and the form of the result in turn. Which changes would prevent that use or violate the commission? Keep the corresponding conditions (§§5.1–2).
+State what you need to obtain. Where a further use matters, say what the recipient must be able to do with it. Vary the starting material, the way of making the object and the form of the result in turn. Which changes would defeat the construction, violate the commission or prevent an intended use? Keep the corresponding conditions (§§5.1–2).
 
 Identify what the task supplies and what it leaves you to construct. For an exact reproduction, recover which objects, operations or resulting features must be the same. When an equivalent result is allowed, work back from the property its recipient needs. Follow a proposed substitution through every operation that uses the changed object. A substitute can fit one operation and defeat another. If proving existence settles the question, the proof can finish the work. If a particular object is due, locate the operation that can produce it.
 
@@ -44,7 +44,7 @@ Read the description for ways of forming, transforming or combining the objects.
 - the conditions under which it can be used;
 - what it produces.
 
-This information can appear in a definition, diagram, earlier construction or convention used by the source. A verb such as “combine” is enough only when its operation is recoverable. Otherwise ask which parts are combined and how.
+This information can appear in a definition, diagram, earlier construction or convention used by the source. A verb such as “combine” is enough only when its operation is recoverable. Otherwise ask which parts are combined and how. In a drawing, follow a mark back to the convention that put it there. Does a crossing mean contact? To build or examine the device, check what actually links the parts, using the design or the assembly as the question requires.
 
 In a mathematical account, include the formation and equality rules that the construction uses. A rule for forming an object and a claim about its properties do different work: the first supplies an object for a later operation, while the second may justify applying that operation. Both can be needed.
 
@@ -74,7 +74,7 @@ Begin with the available inputs. Apply an operation when its prerequisites and c
 
 If the construction uses a notation you can read but cannot operate with, use A.6.3.RT to prepare a usable expression under its rules. If interpreting the notation remains the difficulty, obtain that missing preparation. A more legible expression helps only when it preserves the relation required by the operation.
 
-If the source guarantees existence, can you obtain a suitable object? For one use an object already at hand may suffice. To recover a repeatable procedure, look for the first choice made in a worked construction. Which features of the input direct that choice? Can the performer obtain them before choosing? Follow the proposed rule for an arbitrary permitted input. Establish that each step is available, that it preserves the conditions needed later and that the procedure reaches the promised result. A successful trial can suggest a rule while leaving its generality and the author's actual choice open.
+If the source guarantees existence, can you obtain a suitable object? For one use an object already at hand may suffice. To recover a repeatable procedure from a worked construction, start with its first choice or, if the steps are fixed, the first step you cannot perform. If only the required property is given, try it as a constraint on the output of a permitted operation. Work back to inputs that could meet it (§4.3), then try the operation and check the result. This gives a choice to examine. Which features of the input direct that choice? Can the performer obtain them before choosing? Follow the proposed rule for an arbitrary permitted input. Establish that each step is available, that it preserves the conditions needed later and that the procedure reaches the promised result. A successful trial can suggest a rule while leaving its generality and the author's actual choice open.
 
 ##### B.5.RC:4.4.1 - Who gets to choose the result of an operation?
 
@@ -84,12 +84,12 @@ For a guarantee, start with a request you may make. Establish timely delivery or
 
 If you can choose how to ask, fix one way to form the request from what the sender will know. For each reply as the recipient will see it, collect the original tasks that could have produced it. Split this group only by other information the recipient will still have. Can you give the recipient a procedure that works for every task left in each group? Test every permitted form of the reply. A failed group rules out that way of asking with those resources. Another way of asking can change which tasks are grouped together (§5.1).
 
-* **Before asking**, what permits an unsuitable answer? Change the request to exclude the whole family that fails for that reason. Check authority, feasibility and every remaining answer against the original task.
+* **Before asking**, what permits an unsuitable answer? Change the request to exclude the whole family that fails for that reason. Check authority, feasibility and every remaining answer against the original task. If the same visible reply can come from tasks that require incompatible continuations and the recipient cannot tell them apart otherwise, look for a feature of the query the sender can vary and whose effect the recipient can recognise in every permitted reply. For two tasks with no common continuation, try making their sets of visible replies disjoint. For a larger group it can suffice to split it into groups that each admit a common continuation. Check that the recipient can still construct the required result from each reply with the information they will have (§5.1).
 * **After receiving**, what does even an unsuitable answer give you? Look for an operation that preserves the required properties while changing the choice the service made. Can you reach a suitable result from **each** possible starting point? You can change both the request and the conversion.
 
 **Can we recover all the results from one?** Look for a change that preserves the defining conditions and takes one permitted result to another. Can the recipient perform it with what remains? For two results, retaining the reply and applying a known operation that exchanges them gives both from either. For a finite family of reusable results with decidable equality and a finite list of single-input transformations with decidable applicability and definite outputs, start with the reply. Apply each transformation to each newly obtained result where it applies, retaining only new results. This stops because each result needs processing once. A first missing result along any sequence would have been obtained when we processed its predecessor. The collection therefore contains everything reachable by these transformations. Does it exhaust the required family from every permitted start? Where operations consume their inputs, check that one execution can supply the required collection (§4.3).
 
-**When may we discard a duplicate?** Before treating two results as the same, check that each transformation is available on both or neither and gives equal results where available (MATH.2 §4.3). Two reports can agree even when only one of the underlying objects allows the next step. In that case keep the objects distinct.
+**When may we discard a duplicate?** Before discarding one result as a duplicate, check what the recipient must still be able to tell apart, including which objects they must receive. Check also that each transformation is available on both or neither and gives equal results where available (MATH.2 §4.3). Two reports can agree even when only one of the underlying objects allows the next step. In that case keep the objects distinct.
 
 **What must we prepare before the reply?** Suppose one choice of extra inputs has to serve a finite list of possible replies, all distinguishable in time to choose how to finish. The preparation leaves the possible replies unchanged. Under the conditions in §4.3, find the alternative sets of additions for each reply. If one reply has no sets, that reply defeats the guarantee. Otherwise take one set for each reply and form the union, trying every combination. Again drop duplicates and strict supersets. Any preparation that works must contain one sufficient set for each reply, hence one of these unions. Covering a union suffices because the recipient can choose the corresponding construction on receiving the reply (§5.2).
 
@@ -105,7 +105,7 @@ Separate any operation you devised from what the description supplied. Did the r
 
 #### B.5.RC:4.5 - Establish the property and continue
 
-Recover why the constructed object has the property the next use requires. An auxiliary construction can make the argument possible; an established property can permit the next construction step. Use B.5.RA when the argument is present but its reasoning remains unclear.
+Recover why the constructed object has the property specified in the task or needed for the next use. If both matter, establish both. An auxiliary construction can make the argument possible; an established property can permit the next construction step. Use B.5.RA when the argument is present but its reasoning remains unclear.
 
 The stopping point can be:
 

@@ -6,12 +6,12 @@ section_id: "C.30:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30/C.30__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.30 — Architecture and Selected-Structure Adequacy"
   - "C.30:5 — Archetypal Grounding"
-line_start: 82070
-line_end: 82139
+line_start: 82250
+line_end: 82319
 dependencies:
   - "A.1"
   - "A.10"
@@ -80,7 +80,7 @@ keywords:
 | --- | --- |
 | Tell | A project team says "architecture" while looking at a diagram, model, generated relation graph, ADR, or module list. C.30 asks which subject relations obtain, which A.22 structure is selected, what is established and what is still a proposal or an open question, how the inspected material is being used, and what architecture move remains admissible. |
 | Show: `U.System` | In §5.1 the payment system’s actual invocation under K establishes the dependency. The proposed replacement still needs its own examination. A maintenance lead can use the station’s module layout to locate the pump to be changed. To decide whether production can continue during that change, the lead establishes how the required supply can be maintained for the duration of the change. A functioning bypass or standby unit might carry the duty. With enough usable stock for a bounded outage, production can also continue while the pump is isolated. |
-| Show: `U.Episteme` | An `ArchitectureClaim`, architecture description, model, view, generated relation graph, ADR-like note, safety-case view, or dashboard is an episteme or publication-side object. It can state or describe actual, negative, unresolved, candidate, or expected content and can participate in source or grounding relations, but it does not by itself create the selected structure, `ArchitectureRelation`, evidence sufficiency, gate result, assurance case, or project decision. Check for an act that takes effect under a rule (§4.1). |
+| Show: `U.Episteme` | Take the argument in §5.1 itself as the subject. Why does it conclude that checkout depends on the reply? An early reply is compatible with independent checkout. The argument states that the installed code and traces establish that Orchestrator1 calls Scorer1 under K and waits for its reply. Withhold that finding. The timing alone cannot establish the claimed dependency in PaymentStructure1. The finding belongs to the argument. The code and traces it draws on remain outside it. This dependence helps explain how the argument is organised. To establish the operation of the payment system, examine the system itself. An `ArchitectureClaim`, architecture description, model, view, generated relation graph, ADR-like note, safety-case view, or dashboard is an episteme or publication-side object. It can state or describe actual, negative, unresolved, candidate, or expected content and can participate in source or grounding relations, but it does not by itself create the selected structure, `ArchitectureRelation`, evidence sufficiency, gate result, assurance case, or project decision. Check for an act that takes effect under a rule (§4.1). |
 
 #### C.30:5.1 - What does the payment system actually use?
 
@@ -100,12 +100,12 @@ ArchitectureQuestionCard@Project:
   inspectedMaterialUse: publication form carrying possible architecture structural-view material
   inspectedMaterialUseRelationRefs: publication occurrence or representation relation when independently current
   selectedStructureKindRefs: FunctionalStructure, ModuleInterfaceStructure, TransformationFlowStructure
-  firstArchitectureMove: recover whether payment orchestration currently invokes fraud scoring and which interface and change conditions that dependency uses
+  firstArchitectureMove: establish whether payment orchestration calls fraud scoring in the current configuration. If so, identify the interface, the changes it allows and the exchanges that must still work after a change
   claimPatternRefs: C.30.ASV
   non-admissible overread: treating the depicted dependency as an established actual relation
 ```
 
-**Continue the payment question.** In a constructed case, take an independently identified payment-system holon, `PaymentSystem1`, and an A.22 module-interface structure, `PaymentStructure1`, selected for its latency and replacement concern. Its constituents are `Orchestrator1` and `Scorer1`; supplied subject facts establish that Orchestrator1 synchronously invokes Scorer1 under interface contract K. The selected structure's constraints and invariants hold, and this dependency organizes PaymentSystem1 in the declared way. These premises establish the ArchitectureRelation between that holon and that selected structure. A diagram showing a direct bypass is only a candidate until its subject relations obtain.
+**Continue the payment question.** In a constructed case, take an independently identified payment-system holon, `PaymentSystem1`, and an A.22 module-interface structure, `PaymentStructure1`, selected for its latency and replacement concern. Its constituents are `Orchestrator1` and `Scorer1`. To establish a call, match a checkout request in the running configuration with the request received by Scorer1. Check how Orchestrator1 uses the reply. A reply logged before checkout ends could have arrived while checkout proceeded independently. In this case the installed code and traces establish that Orchestrator1 invokes Scorer1 under interface contract K and waits for the reply before proceeding. The selected structure's constraints and invariants hold, and this dependency organizes PaymentSystem1 in the declared way. These premises establish the ArchitectureRelation between that holon and that selected structure. A diagram showing a direct bypass is only a candidate until its subject relations obtain.
 
 A code optimization inside Scorer1 can reduce its response time while leaving these participants, selected relations and invariants unchanged. If the architecture predicate continues to hold, retain that relation occurrence; assess the latency change on its own measurement basis.
 
@@ -134,13 +134,13 @@ The plant’s maintenance lead asks about maintainability, evolvability, resilie
 | `EvidenceAssuranceStructure` | Evidence package reused across variants. | Assurance maintainability or release readiness. | Explicit affected-structure and source-return boundary. | Evidence-structure view as assurance verdict. |
 | `WorkMethodStructure` | Method description, work plan, or work enactment relation with explicit exception path. | Operability, auditability, or maintainability. | Bounded repeatability and recoverable exception handling. | Work-method diagram as work authorization or evidence sufficiency. |
 
-**“The backup-pump architecture is safe because the loop is redundant.”** For the plant and operating conditions in question, follow the required supply through each outage. Trace the control, flow, placement, interface and maintenance dependencies. Which sources of power are shared? Could the reserve cover the switch? Use the findings in the safety assessment. Causal attribution, sufficiency of evidence, permission to work and gate passage each need their own grounds when claimed.
+**“The backup-pump architecture is safe because the loop is redundant.”** For the plant and operating conditions in question, follow the required supply through each outage. Trace the control, flow, placement, interface and maintenance dependencies. Trace each pump’s power supply to find any point whose loss would disable both. Allow for the time it takes to detect the outage and restore delivery. Check how fast the reserve can reach the user during the switch and whether enough remains at every required instant (C.29.BB §4.3). Use the findings in the safety assessment. Causal attribution, sufficiency of evidence, permission to work and gate passage each need their own grounds when claimed.
 
-**"We replaced the neural-network block, so the architecture improved."** Recover what `block` names through C.30.STRAT when unclear. Then identify the changed structure or relation and the characteristic for which improvement is claimed. [The neural-network replacement in C.30.ASV §5.3](https://fpf.tools/C.30.ASV:5.3) shows the conditional recovery of flow, module-interface, preserved or lost structure, source use and decision grounds. A modification need not assert all those claims; the claimed improvement needs its comparison basis.
+**"We replaced the neural-network block, so the architecture improved."** Recover what `block` names through C.30.STRAT when unclear. Then identify the changed structure or relation and the characteristic for which improvement is claimed. [The neural-network replacement in C.30.ASV §5.3](https://fpf.tools/C.30.ASV:5.3) shows how to check what passes between modules before and after a change, which dependencies a description reveals or hides and what grounds the sources give for a decision. A modification need not assert all those claims; the claimed improvement needs its comparison basis.
 
 #### C.30:5.3 - Could this model miss a different response?
 
 A proposed controller halves the deviation at each update in a model with a fixed reference and no disturbance. Repeated halving proves convergence for every initial deviation admitted by that model. A wiring diagram with the same arrows also permits a controller with the correction sign reversed. Both give zero deviation when started exactly at the reference. A run at the reference therefore leaves the sign open. The installed correction law, its timing and the plant response over the intended range determine whether the convergence proof applies. Use C.29 when the model or this inference still needs work.
 
-For a nonzero deviation, the same model with the sign reversed adds half the deviation instead of subtracting it. The first update then multiplies the deviation by 1.5 instead of 0.5. A measurement that can tell these responses apart under the assumed conditions distinguishes the two laws. Return to [§4.8](https://fpf.tools/C.30:4.8) before relying on the model over a wider range.
+For a nonzero deviation, the same model with the sign reversed adds half the deviation instead of subtracting it. The first update then multiplies the deviation by 1.5 instead of 0.5. For a known starting deviation of magnitude d, the predicted readings after the first update differ by d. If each reading can be in error by at most e and d > 2e, the two ranges cannot overlap. With d = 2e they meet at one reading. Check the allowed starting range, the accuracy of the initial setting and when the measurement can be made. If the initial value is uncertain, include its possible variation in both ranges. This comparison distinguishes the two laws under the assumed conditions when the ranges are disjoint. Return to [§4.8](https://fpf.tools/C.30:4.8) before relying on the model over a wider range.
 

@@ -6,12 +6,12 @@ section_id: "E.13:12"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.13/E.13__011_consequences.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.13 — Pragmatic Utility and Proxy-to-Value Alignment"
   - "E.13:12 — Consequences"
-line_start: 130198
-line_end: 130205
+line_start: 130619
+line_end: 130626
 dependencies:
   - "A.10"
   - "A.21"
@@ -44,5 +44,5 @@ keywords:
 - Improvement loops gain a simple value-proxy stop condition.
 - An expected consequence can follow from the structure of the work. A claim about achieved improvement needs evidence of the work and an appropriate comparison.
 - Some attractive proxy improvements are rejected, split, or lowered.
-- When a visible measure becomes a target, incentive or reason to release or repair something, allow for the cost of checking its connection to value, including the work of finding incompatible requirements (§4.5.1).
+- When a visible measure becomes a target, incentive or reason to release or repair something, allow for the cost of checking its connection to value. Include the effort of tracing what each assessor can see and which comparisons they must respect. Together these can force approval of a proposal the assessors must refuse (§4.5.1).
 

@@ -6,12 +6,12 @@ section_id: "C.2.8:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.8/C.2.8__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2.8 — ExtractableStructuralInformation — Structure This Reader Can Recover"
   - "C.2.8:5 — Archetypal Grounding"
-line_start: 61661
-line_end: 61733
+line_start: 61801
+line_end: 61881
 dependencies:
   - "A.17"
   - "A.18"
@@ -56,7 +56,7 @@ The reader is an engineer familiar with durable writes and replicas. Select thes
 - the rejected alternative with its reason;
 - the reconsideration condition.
 
-Both expressions expose the same claims; the described architecture is unchanged. Compare recovery with the same three-minute budget and source access. The diagram's presence alone establishes no advantage.
+Both expressions expose the same claims; the described architecture is unchanged. Compare recovery with the same three-minute budget and source access. The diagram's presence alone establishes no advantage. To locate the dependency, try returning “stored” before confirmation. What assurance would be lost? A short prediction could read, “Both expressions state why the reporting replica was chosen. For engineers familiar with replication, with the same access and three minutes to read, I expect the diagram to make the source of report updates easier to trace.”
 
 “Reports read the Replica” locates the source. Someone following the diagram alone could say this without knowing why the designers rejected queries to the Store. To test discovery, leave the choice of what to investigate open. To test the reason directly, ask what failure the design was intended to prevent. Look for the link between report bursts and delayed writes.
 
@@ -99,11 +99,19 @@ For a reader who can already use those evaluation questions, the existing ration
 
 #### C.2.8:5.5 - Who chose the cases and who supplied the criteria?
 
-A teacher and a learner arrange a lesson. Either can make either of two choices, with exactly one person making each choice. Record who chose the cases (A) and who supplied the criteria (B). For each lesson we can also ask whether the same person did both (S). Match the two choices by lesson before answering. A record of who taught the lesson alone would leave all four assignments open under these rules (§4.3).
+A teacher and a learner arrange a lesson. Either can make either of two choices, with exactly one person making each choice. Record who chose the cases (A) and who supplied the criteria (B). For each lesson we can also ask whether the same person did both (S). For an actual lesson, look for who proposed the cases, who could replace them and whose choice settled which ones to use. For B identify who supplied the criteria for this lesson. Check separately who devised them and who chose which ones to use if those questions matter. Match both contributions by lesson. If the participants chose jointly, the assumed two single choices need revision. A record of who taught the lesson alone would leave all four assignments open under these rules (§4.3).
 
 **What if I can inspect two fields?** Any two of A, B and S determine the third. Compare A and B to obtain S. Given A and S, keep the person in A if S says “same”, otherwise take the other person. Given B and S, apply the same rule starting from B to recover A. With more participants, “different” may leave several candidates. If the third question concerned an independent choice with two possible answers, all eight lists could occur. Two bits together would then fail even though the possible answers to each pair of questions look exactly as before (§4.6).
 
 **What if I can read just one bit for the question asked?** I need three fields for guaranteed answers to all three questions. Suppose I have room for two. Each assignment is equally likely and the request is independent of the assignment. Reading A or B alone leaves the chances of “same” and “different” equal. Storing A and S instead of A and B saves `Pr(S asked) − Pr(B asked)` bits per question on average under §4.6. I would keep B in preference to S if asked about B more often.
 
 For the question about S alone, **adding** S to A and B lowers the best one-read loss by one bit. Allow the reader to compare A and B and that gain falls to zero. Neither reading tells us whether the learner could have chosen the criteria without help.
+
+#### C.2.8:5.6 - Did the legend tell the editor which paper to open?
+
+An editor has to check a citation. A diagram from a citation index is at hand. Which paper does the index say made the citation? The diagram shows A → B. In one index the arrow starts at the paper that cites the other. In another it ends there. Establish the convention independently, for instance by checking how the index was built. In the first index the arrow records a citation by A. In the second it records one by B. An editor who knows one index can get the right answer there without reading its legend.
+
+Use two legends. “The paper at the tail cites the paper at the tip” and “The paper at the tip cites the paper at the tail” use exactly the same words. For each convention, try a paraphrase too. The first can read “An arrow points from a paper to one of its sources.” The second can read “An arrow points from a source to a paper citing it.” Compare first readings by similarly prepared editors. Show each editor the diagram with just one of the four instructions or with none. Compare which paper, if any, they identify as the citing paper and why. Without the convention or another clue, either direction fits the diagram. Allow an editor to report that uncertainty. Choosing a paper to inspect first can be sensible under either convention. If editors identify A as the citing paper whichever legend they read, they may be using a familiar convention. Following both conventions on separate occasions would show an ability to apply supplied rules. Allow for the effect of the first reading on the second.
+
+To find out whether editors can discover the convention, give them the index without the legend and access to papers before showing either rule. To see whether they notice the need to investigate it, give them the citation check itself without suggesting a search for the convention. Watch how they use the papers. They could follow one arrow, open both reference lists and check which paper names the other. If each names the other, they need a pair with a citation in just one direction. One such pair can settle the convention when the index uses one of these two rules throughout and the entry is reliable. To support a claim about the papers themselves, check the citation in the paper.
 

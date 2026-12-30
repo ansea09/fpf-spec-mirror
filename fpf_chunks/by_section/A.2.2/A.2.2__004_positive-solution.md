@@ -6,12 +6,12 @@ section_id: "A.2.2:3"
 section_title: "Positive Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.2/A.2.2__004_positive-solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.2 — System Capability: Conditions, Measures and Fit"
   - "A.2.2:3 — Positive Solution"
-line_start: 6225
-line_end: 6271
+line_start: 6317
+line_end: 6363
 dependencies:
   - "A.1"
   - "A.15"
@@ -36,7 +36,7 @@ keywords:
 
 1. **Identify the required work and whose ability matters.** Start with the proposed or required result for each recipient. Include any work already promised. Which operations, decisions or performances are entrusted to a particular holder? Which may be supplied by someone else? An organized team or a configured machine can be the holder when the required result depends on its parts working together. A claim about what one participant can do needs grounds for that participant's own part.
 2. **State the qualified ability.** Name the work family, the criterion the holder meets and the configuration, tools, assistance and other conditions on which this depends. A holder can carry out a decision supplied by a helper. To assess whether the holder can choose or adapt the Method, use §2.1. To establish who actually made that choice and how the holder used the help, follow the work (A.15 §4).
-3. **Recover sufficient grounds for this use.** Comparable earlier work, an applicable qualification, or an argument from how the System is organized may already establish what the holder can do. Check its relevance to the required action and the help that will actually be available. A first assignment under permitted supervision can be justified on those terms. Apply the receiving use's evidence and currency requirements. Preserve uncertainty when it could change the result.
+3. **Recover sufficient grounds for this use.** Comparable earlier work, an applicable qualification, or an argument from how the System is organized may already establish what the holder can do. Check its relevance to the required action and the help that will actually be available. A first assignment under permitted supervision can be justified on those terms. Check which evidence the applicable rule calls for and whether the support still covers the holder’s configuration, help and work at the time in question. Preserve uncertainty when it could change the result.
 4. **Compare the claim with the demand.** Use A.2.6 to compare the WorkScope and performance with the proposed `JobSlice`, including units, bounds, translations and qualification policy. Return the supported fit, mismatch or open question. If the assessment of fit is all that was asked for, stop here. To find what would have to change, keep the terms of use fixed and work back from the criterion to the range of performance that would suffice.
 5. **Establish what can be assigned together.** Recover the terms for the whole service. A result made once can serve several recipients if each can obtain it in time and the terms permit reuse. Separate performances, independent judgements or continuous coverage require their own provision. If the terms specify a minimum number or share, use the specified population, period and counting rule and preserve any promises to named recipients. A justified bound can settle the threshold.
 6. **Test the whole promise.** Include existing commitments, shared support and every allowed coincidence of demands and outages. One feasible allocation can settle a choice entrusted to the planner. For a guarantee the plan must work across the permitted cases, including choices left to recipients. At each decision require one authorized action with a feasible continuation for all cases the participant cannot yet distinguish. Pairwise agreement can leave none. Check the participants’ rules together with the information each will have in time (C.27.RTA §4.4). Use C.32.MWA.PP §4.7 to construct the arrangement. For a risk allowance establish the risk over the specified population and horizon.

@@ -6,12 +6,12 @@ section_id: "A.1.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.1/A.1.1__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.1.1 — Bounded Model-Use Structure: Applicability, Use and Expression Coherence (DDD Bounded Context)"
   - "A.1.1:4 — Solution"
-line_start: 3759
-line_end: 4013
+line_start: 3848
+line_end: 4104
 dependencies:
   - "A.1"
   - "A.14"
@@ -79,7 +79,9 @@ The structure depends on its constituents and the selected organization of relat
 
 #### A.1.1:4.2 - Recover the direct relations
 
-A.1.1 states each direct predicate and its occurrence-identity rule. An obtaining occurrence is an instance of a relation kind already admitted under `U.Relation`; its existence does not depend on a project deciding to expose it. A named receiving use may justify explicit individuation and reference under `A.6.REL`. A reusable `RelationSignature` episteme declares the participant SlotSpecs. An assertion or occurrence description may designate the actual participants by value or reference. Each table below is a readable presentation of one signature declaration.
+**Which model are we using here?** The model in `ModelApplicabilityRelation` and `ModelUseRelation` is an episteme. Recover the claims the person or system could use and what they concern. When the engineer is actually experimenting with one device to learn about another, use [B.5.FM §4.3](https://fpf.tools/B.5.FM:4.3) for that comparison. The apparatus, the model used to design the experiment and the report can all play different parts in the same inquiry. To establish use of the report as a model, find the claim someone used, who used it and in which work.
+
+A.1.1 states each direct predicate and its occurrence-identity rule. An occurrence is an instance of a relation kind already admitted under `U.Relation`. It can hold even if nobody in a project needs to identify it separately. A named use may justify explicit individuation and reference under `A.6.REL`. A reusable `RelationSignature` episteme declares the participant SlotSpecs. An assertion or occurrence description may designate the actual participants by value or reference. Each table below presents one such declaration.
 
 The two named temporal-extent ValueKinds below are local to A.1.1, not U-kinds. They can type a temporal extent stated in an assertion or occurrence description; they are not participant ValueKinds in either RelationSignature. For `ModelApplicabilityRelation` and `ModelUseRelation`, the direct obtaining history determines the maximal continuous extent used by the occurrence-identity rule. A filled assertion may state an open or closed extent.
 
@@ -126,9 +128,9 @@ The Work designation denotes one independently identified A.15.1 occurrence `W`,
 
 The occurrence is reidentified from the four participant identities and the derived maximal continuous `ModelUseInterval`.
 
-**Where did the model enter the work?** Which distinction, prediction or rule did the performer use in deciding how to proceed? What reached the performer in time? Follow a supplied conclusion back to whoever derived it. Did the performer apply the model, act on an answer or do both (A.15 §4)? Check what each contributed before any combination or correction. Use in planning can leave use in execution open.
+**Find where the model entered the work.** Take a choice or conclusion and follow the information the performer had in time to use it. Look for the distinction, prediction or rule that guided the work. If someone supplied a conclusion, follow it back to whoever derived it. The performer may have relied on the answer, applied the model or done both (A.15 §4). Check what each person or system contributed before anyone combined or corrected the results. Use in planning can leave use in execution open.
 
-To find a revealing test, vary that distinction between two model editions while keeping other relevant conditions fixed. In what case would following one edition call for a different response? Examine that choice before any retry or correction. A difference in a rehearsal shows what the change can affect. To establish use on the original occasion, return to the evidence from that occasion. A later correction can even give the same final response as a correct first attempt (§5.1).
+If the model is implicit, trace a decision back to the information the performer had. Try a rule that gives the observed response when one of those facts holds. Could a rule using a different fact, omitting a condition or shifting a limit give the same response? Treat these rules as hypotheses. Compare the two rules or model editions on the same permitted input. Hold the other influences fixed where possible and vary linked facts together. Look for a case to which just one rule applies. Where both apply, try a response allowed by only one rule. Compare the responses each permits or requires. Examine that choice before any retry or correction. A difference in a rehearsal shows what the change can affect. To establish use on the original occasion, return to the evidence from that occasion. A later correction can even give the same final response as a correct first attempt (§5.1).
 
 Scope delimitation is not another direct relation kind here. The `U.ClaimScope` participating in `ModelApplicabilityRelation` is a set-valued scope over `U.ContextSlice`; A.2.6 governs its primitive membership predicate. A membership assertion or an evaluation result is an episteme about that predicate.
 
@@ -163,7 +165,7 @@ The Bridge profile carries relation semantics only. Comparison direction, use-sp
 
 One occurrence is participant-determined by `<M,E,P,R>`; it has no temporal-extent discriminator and no later recurrence for the same tuple. Changed claim content identifies another episteme and tuple. Changed predicate value or comparison scheme likewise changes the tuple. Changed evidence, bounded-use claim, reliance result, card, publication, evaluator, or timestamp does not.
 
-**Can the expression preserve the required responses?** Where the model allows a set of responses to each case, group cases the expression has to treat alike. Each group needs at least one common permissible response. Test what the expression actually prescribes, including every alternative it leaves open. If choices are linked, test the combinations as well. Use the criterion’s own scope, comparison scheme and loss rule.
+**Compare the responses the model allows with those the expression makes available.** First settle how the rule is to be read or [distinguish the remaining readings](https://fpf.tools/C.2.3:4.3) from choices granted to the user. Group cases the expression has to treat alike. If it must prescribe one permissible response on that information alone, each group needs at least one in common. If the user retains a choice, check whether every promised option can still be selected and conveyed in time, including any distinctions the choice depends on (A.6.S §4.1). Test what the expression actually prescribes, including every alternative it leaves open. If choices are linked, test the combinations as well. Use the criterion’s own scope, comparison scheme and loss rule.
 
 Try to break the comparison. Which allowed input would expose an omitted distinction or a reversed response? Can the tests generate that case and retain it through selection? Would the checker detect a deliberately wrong response? Test these steps separately. After a change derive the expected responses again. Check delivery of any assumed input in use separately from what the expression prescribes if it arrives ([§5.1](https://fpf.tools/A.1.1:5.1)).
 
@@ -177,7 +179,7 @@ Failed maintenance work remains actual work even when the changed episteme tuple
 
 Coherence can hold before any maintenance. Changing either episteme, the predicate or the comparison scheme calls for assessment of a different tuple. With all four identities fixed, successful or failed maintenance, automated or otherwise, leaves the same coherence question. New observations can change what we can establish about it ([§5.1](https://fpf.tools/A.1.1:5.1)).
 
-**Use guidance — unsupported crossing.** First identify both endpoint `BoundedModelUseStructure` values without the crossing and state source, target, direction, required fit, permitted loss, and claim scope. **Well-formedness constraint `WF-A1.1-CROSS`.** A positive cross-structure member exists only when a current direct pattern supplies compatible endpoint SlotKinds, an obtaining crossing predicate, an occurrence-identity rule, and all four A.22 discriminators; the proposal, F.9 sense Bridge, label, diagram, or card supplies none of them. Otherwise preserve the six-part proposal, omit it from both endpoint identities and every positive cross-structure member, and return `missing CROSS-LOCALITY-BRIDGE governor`.
+**Use guidance — unsupported crossing.** First identify both endpoint `BoundedModelUseStructure` values without the crossing and state source, target, direction, required fit, permitted loss, and claim scope. **Well-formedness constraint `WF-A1.1-CROSS`.** To assert a cross-structure member, find a current pattern that defines the direct relation. It must specify compatible endpoint SlotKinds, the crossing predicate and how to identify an occurrence. Establish the crossing on the facts. Identify the encompassing structure by its constituents, selected occurrences, applied constraints and selection-use frame under A.22. A proposal, F.9 sense Bridge, label, diagram or card alone cannot establish these facts. If these grounds are missing, retain the six-part proposal and omit it from both endpoint identities and every positive cross-structure member. Return `missing CROSS-LOCALITY-BRIDGE governor` when the governing rule is missing. Under an available rule distinguish a failed condition from missing facts about the crossing or the proposed structure.
 
 A.1.1 is the subject pattern for these three relation kinds. `A.6.0` governs their RelationSignature epistemes, `A.6.5` governs the SlotSpecs inside those declarations, and `A.6.REL` governs progressive explicit individuation. A.2.6 separately governs claim-scope membership. `BoundedModelUseStructure` is the selected organization of the resulting occurrences under those scope values; no context record copies their participants.
 
@@ -280,7 +282,7 @@ Only then may a distinct A.22 structure select several such endpoints and indepe
 
 A candidate context-mapping episteme may carry claims about a proposed crossing organization without designating an exact structure. Once the direct crossing and A.22 identity exist, a corresponding C.2.1 episteme may designate that exact cross-structure and its participants.
 
-A diagram, prose account, or interactive representation may show the structure or proposal through its stated correspondence to the participants, crossings, direction, and qualifications. Use A.6.3.RT when the intended operation on this material depends on changing its representation language or reasoning medium. Use A.6.3.RT.OE:4 to construct a suitable expression and C.29 when the question needs a mathematical lens. The episteme is a `U.View` only after exact E.17.0 conformance obtains.
+For a line on a map, check the drawing convention and the work that produced the line. Does it show a call, who sets a rule, or a proposal? For a claim about current practice compare the account with an actual exchange and check who could change its terms. For a proposal, follow the planned exchange into the receiving decision and check what each side would have to adopt (§4.6). Preserve uncertainty when the evidence does not distinguish these readings. A diagram, prose account, or interactive representation may show the structure or proposal through its stated correspondence to the participants, crossings, direction, and qualifications. Use A.6.3.RT when the intended operation on this material depends on changing its representation language or reasoning medium. Use A.6.3.RT.OE:4 to construct a suitable expression and C.29 when the question needs a mathematical lens. The episteme is a `U.View` only after exact E.17.0 conformance obtains.
 
 #### A.1.1:4.7 - Preserve the lightweight path
 

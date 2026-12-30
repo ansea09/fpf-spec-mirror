@@ -6,12 +6,12 @@ section_id: "C.39.WI:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WI/C.39.WI__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
   - "C.39.WI:5 — Archetypal Grounding"
-line_start: 101148
-line_end: 101266
+line_start: 101504
+line_end: 101622
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"
@@ -35,15 +35,15 @@ The change also needs twenty hours from an employed engineer for configuration a
 
 A second qualified option introduces review aids and enables one additional accepted package per month. Supported demand exists, and each additional package contributes 250 after all its additional operating payments. Obtaining and supporting the aids costs 1,400 over the year; the same twenty engineering hours are required, with no other differing payment. Its first-year net cash gain is 12 × 250 − 1,400 = 1,600.
 
-Both changes meet existing service commitments and participant-protection conditions. Under the stated comparison, the owner selects preparation: it gains 1,800 against continuing current practice, or 200 against choosing the review aids. The greater output of the second option does not make it financially preferable by itself.
+Assume either change would let the provider keep its service commitments and maintain the safeguards for the people involved. Under the stated comparison, the owner selects preparation: it gains 1,800 against continuing current practice, or 200 against choosing the review aids. The greater output of the second option does not make it financially preferable by itself.
 
 The review-aid option remains available for a changed demand, contribution or implementation cost. If the options have other material consequences, those also enter the choice rather than being silently priced at zero.
 
-A third possibility automates reconciliation that already meets its quality and timing requirements. It needs the same twenty engineering hours and would release forty salaried hours a year, without a payment change or a presently warranted further use. The people concerned identify no material reduction in harmful or onerous work. The owner retains this possibility for a change in its receiving use rather than counting forty hours as a cash saving.
+A third possibility automates reconciliation. The team already delivers usable reconciliations on time and meets the agreed quality and timing limits. Automating the work would take the same twenty engineering hours and would release forty salaried hours a year, without a payment change or a presently warranted further use. The people concerned identify no material reduction in harmful or onerous work. The owner retains this possibility for a change in its receiving use rather than counting forty hours as a cash saving.
 
-The owner commissions the provider's reuse operation and allocates the engineer's twenty hours. Existing invoices and acceptance records can show whether the charge changed while quality, timing and review load were preserved; a failed acceptance condition returns the change for repair or withdrawal. The stipulated implementation and support costs already include this introduction and qualification.
+The owner commissions the provider's reuse operation and allocates the engineer's twenty hours. The owner compares the invoices with the acceptance records for the same packages. The invoices show the charge and the acceptance records show whether each delivery met the quality and timing limits. The owner matches accepted orders to deliveries to find any omissions. The reviewers’ work records show when and how much effort each attempt took, including unsuccessful ones. Did the load still fit the time available without displacing other commitments? The owner checks the safeguards as well and sends the change back for repair or withdrawal if any term of acceptance is breached. The stipulated implementation and support costs already include this introduction and qualification.
 
-At the end of the case's first year of ordinary use, those records show 360 accepted packages at the new charge, the stated change payments and preserved acceptance conditions. The owner retains the change and closes this undertaking.
+At the end of the case's first year of ordinary use, the records show 360 accepted packages at the new charge, the stated change payments and compliance with the same quality and timing limits. The order comparison shows no missed deliveries. The reviewers’ records show the same total effort as before, with the work fitting each review period. In this case the checks also confirm that the provider kept its other service commitments and maintained the safeguards. The owner retains the change and closes this undertaking.
 
 Now change one premise. The twenty hours would instead displace a committed contribution that brings 4,000 in additional net cash over the same horizon, with its own avoidable costs already deducted. The salary is unchanged.
 
@@ -65,7 +65,7 @@ The earlier saving supplies resources and a changed starting position; it does n
 
 #### C.39.WI:5.2 - A costly goal cycle exposes a methodology question
 
-A framework maintainer receives repeated reports that goal preparation and review occupy substantial time. An hour spent reviewing goals, coordinating work and coaching the team counts once in the total. Model a workforce of 100 over 40 weeks. Assume that the following activities take separate time. The two columns describe alternative schedules, with hours per participant unless otherwise indicated.
+A framework maintainer receives repeated reports that goal preparation and review occupy substantial time. An hour spent reviewing goals, coordinating work and coaching the team counts once in the total. Model a workforce of 100 over 40 weeks. Assume that the following activities take separate time. The two columns describe alternative schedules, with person-hours calculated from the number of participants, the number of occasions and the hours per participant on each occasion, except where a total is supplied directly.
 
 | Activity | Shorter schedule | Longer schedule |
 | --- | ---: | ---: |
@@ -110,7 +110,7 @@ This is a proposed mechanism and observation design. Actual traces and receiving
 
 #### C.39.WI:5.4 - Choose the repair from what kept producing the failure
 
-In this constructed case, a software provider maintains five customer guides. Its writing method requires a caution when a credible mistaken use would change the customer's action or result. Two guides describe imports that overwrite stored settings; customers need that condition before importing. Three guides concern navigation and display layout, and the available use evidence supplies no comparable caution for those instructions.
+In this constructed case, a software provider maintains five customer guides. Its writing method requires a caution when a credible mistaken use would change the customer's action or result. Two guides describe imports that overwrite stored settings. Customers need to learn in time that importing will replace their settings, so they can decide whether to proceed. Three guides concern navigation and display layout, and the available use evidence supplies no comparable caution for those instructions.
 
 The review template nevertheless requires a caution in every guide. Revision records show that authors added generic cautions to the three navigation guides to obtain approval. Review accepted them by checking presence, without establishing the cautions' contribution. An editor later removed those cautions, improved the examples and explained the writing rule at a team meeting. The next review again rejects the three guides for lacking cautions. The provider needs usable customer instructions and a warranted release judgement.
 

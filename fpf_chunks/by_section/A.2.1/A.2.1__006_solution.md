@@ -6,12 +6,12 @@ section_id: "A.2.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.1/A.2.1__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.1 — U.SystemRoleAssignment - Contextual System-Role Assignment"
   - "A.2.1:4 — Solution"
-line_start: 5831
-line_end: 5936
+line_start: 5923
+line_end: 6028
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -54,13 +54,13 @@ When the holder and assigned kind exhaust the participants, establish what selec
 
 Hold the system, assigned kind and time fixed. Could two assignments coexist? What could end one while leaving the other in force? Use the appointment or installation rule to find the difference. If a commission, position, locus or other participant changes the predicate or occurrence identity, declare it in this species ([§5.3](https://fpf.tools/A.2.1:5.3) and [5.5](https://fpf.tools/A.2.1:5.5)).
 
-The domain rule determines which values participate. A decision record, roster entry or evidence about a participant can help identify it. Check separately whether the record itself plays any part in constituting the assignment.
+The domain rule determines which values participate. A decision record, roster entry or evidence about a participant can help identify it. Find what brings the assignment into force under the appointment or installation rule. Where a record is involved, check how the entry is made. Could someone correct it without a new assignment, or could the assignment end before the entry changes? Check separately whether making that entry helps constitute the assignment.
 
 If no current pattern admits the proposed participant kind or direct predicate, return `A.6.RCD missing-governor` for that specialized assignment. Do not hide the gap in an optional field.
 
 #### A.2.1:4.3 - Occurrence Identity
 
-An occurrence of a declared species begins when that species' direct predicate starts obtaining for fixed participant values. It continues over the maximal uninterrupted predicate-true interval. It ends when a participant changes or the predicate ceases to obtain. A later resumption is another occurrence even when every participant value is the same.
+Identify the event or circumstances that put the assignment into effect under the rule for that species. Follow the assignment until it ceases to be in force or one of the participants changes. A pause in the work can leave the assignment in force. A brief release followed by reinstatement separates two assignments even if no work fell due during the break. In the formal description one occurrence spans the maximal uninterrupted interval during which the direct assignment predicate is true for those fixed participant values. A later resumption is another occurrence.
 
 A reference field ending in `...SystemRoleAssignmentRef` uses `U.RelationRef constrained to U.SystemRoleAssignment` and resolves to the exact occurrence while keeping its declared species recoverable.
 
@@ -83,7 +83,7 @@ holderSystem(RA : U.SystemRoleAssignment) = RA.HolderSystemSlot
 assignedSystemRoleKind(RA) = RA.AssignedSystemRoleKindSlot
 ```
 
-The projection does not erase additional participants or assert that another occurrence exists.
+Reading off the holder and kind from an established assignment leaves all its participants in place and adds no occurrence. Keep the link to the assignment if the reader must recover those other participants. The two projected values alone can be identical for different commissions (§5.5).
 
 #### A.2.1:4.5 - Assignment and Classification Are Independent
 

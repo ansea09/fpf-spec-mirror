@@ -6,12 +6,12 @@ section_id: "F.7:11"
 section_title: "Worked example and application sketches"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.7/F.7__012_worked-example-and-application-sketches.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.7 — Display Source-Local Comparisons in a Concept-Set Table"
   - "F.7:11 — Worked example and application sketches"
-line_start: 147161
-line_end: 147194
+line_start: 147589
+line_end: 147622
 dependencies:
   - "A.6.9"
   - "B.3"
@@ -57,11 +57,11 @@ For actual Work and its performer use A.15.1 and A.13. Add F.6 for attribution t
 
 #### F.7:11.3 - Measured value and target
 
-Return to the 180 ms mean in §9.2. Another agreement keeps the 200 ms limit and counts each timeout as 2,000 ms. In the same hour, n > 0 chargeable requests completed with that exact 180 ms mean and m timed out. These classes exhaust the chargeable requests without overlap. The agreement's mean is (180n + 2,000m)/(n + m) ms. It meets the limit exactly when n is at least 90m. With a rounded mean, bound the total before deciding. For n = 90 and m = 1, completion means of 179.9 and 180.1 ms both round to 180 ms to the nearest millisecond. The allowed total is 18,200 ms. The totals of 18,191 and 18,209 ms give opposite answers. A sample or composite indicator requires separate grounds for the agreed statistic and population.
+Return to the 180 ms mean in §9.2. Another agreement keeps the 200 ms limit and counts each timeout as 2,000 ms. In the same hour, n > 0 chargeable requests completed with that exact 180 ms mean and m timed out. These classes exhaust the chargeable requests without overlap. The agreement's mean is (180n + 2,000m)/(n + m) ms. It meets the limit exactly when n is at least 90m. With a rounded mean, take the range of completion means that could give the displayed value under the rounding rule. Multiply by n and add 2,000m ms. Compare this range with 200(n + m) ms, allowing for which endpoints are included. If both verdicts remain possible, seek more precise data. For n = 90 and m = 1, completion means of 179.9 and 180.1 ms both round to 180 ms to the nearest millisecond. The allowed total is 18,200 ms. The totals of 18,191 and 18,209 ms give opposite answers. A sample or composite indicator requires separate grounds for the agreed statistic and population.
 
 | Comparison or use | Exact entries | Relation | Boundary | Basis | Conclusion |
 | --- | --- | --- | --- | --- | --- |
-| Does the revised agreement pass? | Monitor mean over completions and counts by outcome | Add completed time and timeout charges over the same hour | Disjoint, exhaustive outcomes, same timing rules, exact completion mean 180 ms | The agreed arithmetic mean over all chargeable requests | For n > 0 completions with this exact mean and m timeouts charged at 2,000 ms each, the 200 ms limit holds iff n ≥ 90m. Check bounds if the mean is rounded. |
+| Does the service meet the limit this hour under the revised agreement? | Monitor mean over completions and counts by outcome | Add completed time and timeout charges over the same hour | Disjoint, exhaustive outcomes, same timing rules, exact completion mean 180 ms | The agreed arithmetic mean over all chargeable requests | For n > 0 completions with this exact mean and m timeouts charged at 2,000 ms each, the 200 ms limit holds iff n ≥ 90m. Check bounds if the mean is rounded. |
 
 #### F.7:11.4 - Class inclusion and FCA order
 
@@ -69,5 +69,5 @@ A contrast row may show OWL class inclusion, FPF `U.SubkindOf`, and FCA concept 
 
 #### F.7:11.5 - *Role* trigger word
 
-Show NIST RBAC **role** as a permission grouping. Beside it, show the local claim that identifies a system-role kind whose members are Systems. Mark them **distinct subjects**. Use E.10.ROLE to recover other uses such as relation participation or signature position. Shared spelling alone gives no basis for assigning one `senseFamily`.
+Use the permission-grouping meaning of **role** in [NISTIR 7316, glossary](https://nvlpubs.nist.gov/nistpubs/legacy/ir/nistir7316.pdf#page=54). Beside it, show the local claim that identifies a system-role kind whose members are Systems. Mark them **distinct subjects**. Use E.10.ROLE to recover other uses such as relation participation or signature position. Shared spelling alone gives no basis for assigning one `senseFamily`.
 

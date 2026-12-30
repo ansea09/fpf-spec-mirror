@@ -6,12 +6,12 @@ section_id: "E.10:12"
 section_title: "Archetypal grounding: three examples (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10/E.10__014_archetypal-grounding-three-examples-informative.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
   - "E.10:12 — Archetypal grounding: three examples (informative)"
-line_start: 124406
-line_end: 124449
+line_start: 124833
+line_end: 124876
 dependencies:
   - "A.10"
   - "A.15"
@@ -80,9 +80,9 @@ Any edition identity needed by the plan is selected through a separate `U.Episte
 
 #### E.10:12.2 - Manufacturing (assembly line)
 
-**Source sentence:** “The welding **function** provides air-tight seams; the **process** costs 3 min.” In this constructed case, the available capability assessment identifies Robot_SN789 and its qualified Weld_MIG_v3 conditions; the run observations identify this robot performing WeldWork-SN789-4711, its three-minute duration and the affected joint.
+**Source sentence:** “The welding **function** provides air-tight seams; the **process** costs 3 min.” In this constructed case, the available capability assessment identifies Robot_SN789 and the operating range E for which it was qualified to run Weld_MIG_v3, with the corresponding measures M. The run observations identify this robot performing WeldWork-SN789-4711, its three-minute duration and the affected joint.
 
-**Repair:** “`Robot_SN789` can execute `Weld_MIG_v3` within envelope E at measures M. The run `WeldWork-SN789-4711` lasts three minutes and changes the workpiece joint. The run observation establishes the duration. To accept this seam as air-tight, obtain an applicable test result or other grounds allowed by its acceptance terms. Carry out a fresh or specified operator’s test when those terms require it.”
+**Repair:** “`Robot_SN789` can perform `Weld_MIG_v3` within operating range E at the levels reported for measures M. The run `WeldWork-SN789-4711` lasts three minutes and changes the workpiece joint. The run observation establishes the duration. To accept this seam as air-tight, obtain an applicable test result or other grounds allowed by its acceptance terms. Carry out a fresh or specified operator’s test when those terms require it.”
 
 For one run, recover `Robot_SN789` as the actual performer through A.13 and let A.15.1 independently admit `WeldWork-SN789-4711` from its performer, time, Method, and containing-System facts. Add F.6 only when this account or its receiving use expressly consumes precise assignment-bound attribution through the same obtaining A.13 assignment; F.6 identifies neither assignment nor performer. A missing or failed attribution alone leaves independently admitted Work intact; recheck any A.13 or A.15.1 premise invalidated by the same finding under A.15.1:4.1. Add `WelderSystemRole` only when that classification matters.
 

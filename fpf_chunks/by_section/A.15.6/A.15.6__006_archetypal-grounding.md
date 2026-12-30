@@ -6,12 +6,12 @@ section_id: "A.15.6:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.6/A.15.6__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.15.6 — Recover What Project, Process, or Case Wording Refers To"
   - "A.15.6:5 — Archetypal Grounding"
-line_start: 36423
-line_end: 36474
+line_start: 36468
+line_end: 36519
 dependencies:
   - "A.1"
   - "A.1.STM"
@@ -43,7 +43,7 @@ keywords:
 
 The following constructed cases illustrate the distinctions with stipulated admission and relation facts; they are not field observations. Whenever a case stipulates an admitted Work, that premise includes the full A.15.1:4.1 test for that occurrence, including its independently grounded A.1:4.2 common construction and complete-occurrence containment facts under a declared local rule. The Work-specific facts highlighted below explain the case; they are not a replacement admission test.
 
-**Integrated pump-modernization case: one project, several subjects.** When someone asks whether the project is finished, find out what their next decision depends on. The contractor may need to account for the work it completed. The operator may need to know whether the pump can go back into service. These questions direct you to different subjects and grounds even when both parties quote the same project number. Before performance, `PumpUpgradePlan-7 : U.WorkPlan` describes intended upgrade Work, the existing `PumpUnit-3`, a proposed replacement controller, and expected later pumping use. At this point there is no actual project Work, no replacement-controller System, and no achieved vibration reduction.
+**Integrated pump-modernization case: one project, several subjects.** When someone asks whether the project is finished, find out what they need to establish and whether a further decision depends on it. The contractor may need to account for the work it completed. The operator may need to know whether the pump can go back into service. These questions direct you to different subjects and grounds even when both parties quote the same project number. Before performance, `PumpUpgradePlan-7 : U.WorkPlan` describes intended upgrade Work, the existing `PumpUnit-3`, a proposed replacement controller, and expected later pumping use. At this point there is no actual project Work, no replacement-controller System, and no achieved vibration reduction.
 
 The stipulated upgrade history runs from 08:00 UTC on 2026-07-20 to 16:00 UTC on 2026-07-23. The candidate composite occurrence has an independently established A.1:4.2 common construction. Its performers, `MaintenanceTeam-4` and `ControllerAssemblyCell-2`, are independently admitted Systems. The local `UpgradeCoordinatorRole` and `ControllerProductionPerformerRole` criteria require respectively goal-directed upgrade coordination and condition-sensitive controller production; observations support those classifications. The declared `UpgradeCoordinationAssignment` and `ControllerProductionAssignment` species assign those kinds when the project designation and relevant control connection obtain. The stipulated designations and connections establish `RA-Upgrade-Team4` and `RA-Controller-Cell2` for the stated scope and window.
 
@@ -69,14 +69,14 @@ Suppose the operator starts `PumpingRunWork-8` after `PumpUpgradeWork-7` has end
 
 **Try the same questions in four other settings.** Which finite undertaking did the participants carry out? Which way of working could they use again? What must they follow to close this case?
 
-In each example assume the finite effort qualifies as project Work under §4.1, with independently admitted parts and established Work parthood. Start the process inquiry with the reusable Method. When its organization matters, use §4.2 to select a method-side structure under A.22 or a transformation-flow structure, according to the question. For each observation of practice, establish actual enactment under A.15.1 or the declared operation and typed application bindings under A.6.1, as the claim requires.
+In each example assume the finite effort qualifies as project Work under §4.1, with independently admitted parts and established Work parthood. To identify a way of working the participants could use again, start with the Method. For questions about organization, identify the relations and use §4.2 to decide whether to select a structure. For a question about the observations themselves, follow the events to the subjects they concern. For a claim that someone followed a Method, establish enactment under A.15.1. For a result of applying an operation, recover the declaration and actual bindings under A.6.1.
 
 * **Construction.** Vasya builds a wall by laying bricks. The plan, resources and completion criterion guide the job. To account for a defect, ask whether an existing brick changed, something went wrong in production or the wall changed later. Use A.3.4 for a change to a continuing object. Establish when the wall first existed before attributing changes to it. Completion needs its own grounds.
 * **Medicine.** A hospital introduces and evaluates a care arrangement. The clinical pathway describes a way to deliver care across many episodes. To close one case, follow the patient's condition if that is what the question concerns. A diagnosis, the treatment performed and the decision made on the evidence answer different questions. The improvement plan, care team and patient record have their own identities.
-* **Learning.** A team redesigns a course. Compare the teaching Method across cohorts. To judge one learner's mastery, follow that learner. What the learner could read in the syllabus, progress card or dashboard depends on the content and publications available (C.2.1, E.24.PUB). Establish what the learner actually mastered separately.
+* **Learning.** A team redesigns a course. Compare the teaching Method across cohorts. To judge one learner's mastery, follow that learner. What the learner could read in the syllabus, progress card or dashboard depends on the content and publications available (C.2.1, E.24.PUB). Establish what the learner can do from their own work under the conditions in question. For an independent choice of Method, look at what the learner tried on a fresh task before anyone suggested how to proceed. Check the help already available. A completed exercise that named the Method can leave that choice untested.
 * **Research.** A materials team prepares alloy specimens, performs load tests and analyses measurements. Follow each specimen through preparation and testing. The same experimental Method may survive a revision of the protocol. Apply A.3.2 before treating that episteme as its MethodDescription. Distinguish the hypothesis, preregistered claims and measurement results (C.2.1) from their publication in an article (E.24.PUB). A specimen can be much stronger than expected. Is that a Problem? Establish the condition and the criterion’s applicability, then check whether the value falls on its adverse side (C.22.PFR:4.3). A sound rejection of the hypothesis can satisfy the research commission while leaving product fitness or a creator's capability to be established.
 
-**Return to the claim.** Finishing the project, improving the Method and closing the case can come apart. Which one does the next decision require?
+**Return to the claim.** Finishing the project, improving the Method and closing the case can come apart. Which of these does the recipient need, and how would it bear on any decision they must make?
 
 **Situation-wording contrast.** The Plain word *situation* does not select one common kind.
 

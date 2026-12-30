@@ -6,12 +6,12 @@ section_id: "E.24.UK:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.24.UK/E.24.UK__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.24.UK — U-kind Admission and Ontic Settlement"
   - "E.24.UK:4 — Solution"
-line_start: 143678
-line_end: 143965
+line_start: 144110
+line_end: 144397
 dependencies:
   - "A.1.1"
   - "A.11"
@@ -269,7 +269,7 @@ The decision and its two outputs are three distinct C.2.1 epistemes. Each output
 
 #### E.24.UK:4.3 - Practitioner-first Admission Tree
 
-1. **Recover the candidates and criterion.** Begin with the decision the classification is to support. Identify the decision subject, the individuals to classify and the inference that depends on membership. An accepted criterion and suitable evidence can settle the classification before a future classifier is named. Establish who originated the criterion, who applied it or who admitted it when that contribution is at issue. If several classifications are used together, establish the relationship required by that inference. When the use needs classification, identify the candidate individuals, stable membership or identity rule, intended extent and nearest non-member. Look for a case a user might mistake for a member. Keep the feature that suggests membership and try changing a condition the rule requires. What rules the case out? Missing evidence can leave membership open. For a relation kind, use the rule that defines its participant meanings, obtaining, applicability, and occurrence identity, and cite the PatternID that locates that rule; an `A.6.RCD` application may record a derived or primitive candidate only with a proposed direct subject settlement. If the decision subject cannot be identified, keep the inquiry open. If classification is needed but its criterion is missing, the inquiry also stays open. A positively identified use that needs no classification can instead support `reject` under step 6.
+1. **Recover the candidates and criterion.** Begin with the question, decision or other work the classification is to support. Classification itself may be the requested result. If you are to devise a criterion, trace what the user expects membership to warrant back to the conditions needed for that conclusion. Try varying a condition to find where the conclusion would fail. Try the identified conditions together. Ask whether they would admit cases where the conclusion fails or exclude cases meant to qualify, including cases that warrant the same conclusion on different grounds. Revise the proposal and check it over the intended range. Keep it distinct from an established rule. Identify the decision subject, any individuals to classify and any further inference that depends on membership. An accepted criterion and suitable evidence can settle the classification before a future classifier is named. Establish who originated the criterion, who applied it or who admitted it when that contribution is at issue. If several classifications are used together, establish the relationship required by that inference. When the use needs classification, identify the candidate individuals, stable membership or identity rule, intended extent and nearest non-member. Look for a case a user might mistake for a member. Keep the feature that suggests membership and try changing a condition the rule requires. What rules the case out? Missing evidence can leave membership open. For a relation kind, use the rule that defines its participant meanings, obtaining, applicability, and occurrence identity, and cite the PatternID that locates that rule; an `A.6.RCD` application may record a derived or primitive candidate only with a proposed direct subject settlement. If the decision subject cannot be identified, keep the inquiry open. If classification is needed but its criterion is missing, the inquiry also stays open. A positively identified use that needs no classification can instead support `reject` under step 6.
 2. **Try an admitted durable kind.** If one accepted result already preserves those individuals, the criterion, extent, boundary, and use, record `reuse` through that result and stop.
 3. **Try bounded classification.** If bounded classification supplies the required judgement or quantification, identify or make the C.3.2 declaration that supplies its criterion and record `local-kind` for that use. When another practice needs to rely on it, establish whether that criterion applies there, or which correspondence permits the intended inference. Several practices can share a local criterion. Different criteria can also serve them when the relationship between the resulting judgements is sufficient. Hold the local classifications and permitted correspondences fixed. Could the requested judgement still differ? If so, identify the distinction they fail to carry and test whether a bounded repair would supply it. If the judgement follows throughout the required range, use that reasoning directly.
 4. **Test the need for a new durable kind.** Proceed to positive admission only when repeated cross-pattern use needs one stable membership law that existing durable kinds and direct relations cannot preserve. Run the eight tests and name each downstream question, its defining or testing rule, and the PatternID that locates that rule.
@@ -286,7 +286,7 @@ The PatternID locates the applicable rule content. C.3 states the membership and
 
 Use this conversion guide when a source ontology, schema, standard, class hierarchy, or top-level ontology uses words such as type, class, category, object type, entity type, kind, or subtype. BFO-style, ISO-style, OWL/RDF, database-schema, programming-language, and discipline-local type systems are source ontologies or representation regimes; they do not become FPF `U.*` names by translation.
 
-First recover the source construct by value:
+First recover the source construct by value. Follow a use of the term through a source rule, query or worked case. Change one feature of a candidate in thought. Trace whether the source would now exclude the candidate, reject an encoding or disallow an operation on it. Check that reading against the applicable source definitions and exceptions (F.0.1). Recover the following distinctions where they matter.
 
 - source name and source ontology or schema;
 - source identity rule, membership rule, extent rule, or recognition rule;
@@ -327,5 +327,5 @@ Do not keep a false `U.*` structural name for memory or search convenience. Use 
 
 When positive admission fails, select a non-admission exit only when its own basis holds: `reuse` with one accepted result, `local-kind` with one C.3.2 declaration, or `reject` when no classification result is needed for the receiving use and the actual object is recovered under its defining or testing rule. If a missing law or fact prevents a truthful result, keep admission unresolved.
 
-A participating entity keeps its intrinsic kind. A declaration component stays an A.6.5 SlotSpec. A designation or claim field stays in its episteme. A structure stays under A.22, and a publication form stays under E.24.PUB. A representation stays under its applicable subject-description or representation rule, with C.29 supplying unresolved mathematical representation, transfer or reliance work. A measure or source expression stays with its measurement or wording-use rule. Public naming waits until that recovery is complete.
+A participating entity keeps its intrinsic kind. A SlotSpec stays part of its A.6.5 relation declaration. Keep other components with the declarations that define them. A designation or claim field stays in its episteme. A structure stays under A.22, and a publication form stays under E.24.PUB. A representation stays under its applicable subject-description or representation rule, with C.29 supplying unresolved mathematical representation, transfer or reliance work. A measure or source expression stays with its measurement or wording-use rule. Public naming waits until that recovery is complete.
 

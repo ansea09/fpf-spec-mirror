@@ -6,12 +6,12 @@ section_id: "E.4.CM:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.CM/E.4.CM__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.4.CM — Develop Connected Methods as Framework Contributions"
   - "E.4.CM:5 — Archetypal Grounding"
-line_start: 116405
-line_end: 116484
+line_start: 116789
+line_end: 116868
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -51,11 +51,11 @@ For an order to supply the eligible pair, the team can accept T3–T4 from a qua
 
 Suppose an author has explanations for probing an unfamiliar device, comparing architecture alternatives and retaining a shared way of working. A practitioner still needs to turn an unexpected response into a repeatable delivery use.
 
-The necessary connection is not “do all three.” A response supports only a bounded claim; the intended use determines whether that claim is sufficient. If it is insufficient, the next probe must distinguish the relevant alternatives. A chosen use then determines which preparation and environmental support to preserve, and a receiving participant's attempt can reopen the arrangement rather than the original causal question.
+The necessary connection is not “do all three.” A response supports only a bounded claim; the intended use determines whether that claim is sufficient. To propose a use, look for work where the observed effect could supply an input, save a step or reveal a difference (C.40.CU §4.2). If the claim falls short, try the proposed use under every remaining account. To distinguish accounts that call for different action or explanation, vary an input the practitioner can control. Look for different predicted responses they can elicit and observe in time (C.40.CU §4.3). A chosen use then determines which preparation and environmental support to preserve, and a receiving participant's attempt can reopen the arrangement rather than the original causal question.
 
 C.40.CU develops this whole. Its suppliers remain useful, but subtracting their individually supplied operations leaves the selection and return relations above. A normal FPF pattern is appropriate because those relations recur across constructs and uses.
 
-The explanation connects several relations. A supported fixed-task response can permit use while an unfamiliar-task claim remains unknown and calls for another probe; these are conditioned continuations, not a compulsory inquiry sequence. Guide inspection and loading are constituent actions of delivery, and the delivery deadline constrains their combined performance. The tested configuration's success remains distinct from the controller's independently held capability. Each distinction changes the construction.
+The explanation connects several relations. A supported fixed-task response can permit use while an unfamiliar-task claim remains open. A use that depends on that claim can call for another probe. In [the corridor delivery](https://fpf.tools/C.40.CU:5.1), timing starts with the preflight checks and ends after unloading. Include the guide check, loading, travel and unloading. The physical guide fixes the route. Successful delivery along it leaves open whether the controller could choose the route unaided. Each distinction changes the construction.
 
 A short entry can say “take the response, bound the claim, construct a useful arrangement, and reproduce it under the receiving conditions.” That sentence is a reminder, not the complete explanation.
 
@@ -91,7 +91,7 @@ To decide each use, establish a bound on the timing error over each receiving in
 | --- | --- |
 | Problem frame and Problem | A reader must use one prepared recording for two purposes with different tolerances for timing error, but the separate method descriptions leave that choice and its prerequisites unclear. |
 | Forces | Sharing preparation saves work; unequal tolerances and interval qualifications limit what can be shared. More elaborate correction may require unavailable support. |
-| Solution | Construct and qualify preparation, apply each receiver's condition, preserve independent branches and return only the failed connection to development. |
+| Solution | Prepare one recording and verify the correction over the interval in use. Compare the remaining timing error with each user’s tolerance. If the evidence suffices for only one use, proceed with that use and examine what prevents the other. |
 | Archetypal Grounding | Carry the 40/42/45 ms case through correction, both receivers and the change from 3 to 2 ms, with the independent interval and editing premises. |
 | Bias-Annotation | The example stipulates qualified domain inputs and access; their availability to another studio is not established. |
 | Conformance Checklist | Recover the relevant interval, correspondence, bound, editing qualification and each receiver's tolerance before making the respective reliance claim. |
@@ -107,7 +107,7 @@ Under E.8:11, state the best-known line, the alternative's action-changing defec
 
 Answer these questions in connected prose, referring to the passages that supply each answer. The Architectural Reference can explain why a change affects only one of the two uses without adding twelve headings. If the design method warrants its own pattern, give it the full E.8 form, including its own developed Solution and limits.
 
-A short reminder can say: “Recover the receiving uses; construct and qualify preparation; apply each use's conditions; return the failed connection to development and preserve qualified branches.” In the resulting publication it returns to the full explanation, including the domain comparison and its limits. Reading the reminder in order requires neither development during every use nor a sequence between the independent receivers.
+For the recording, a short reminder might read “Find what each user needs. Prepare the recording and check the timing for each use. If the error could be too large for one, revisit what that use depends on. Continue with the uses you have justified.” Give a way back to the full explanation, including the domain comparison and its limits. Reading the reminder in order requires neither development during every use nor a sequence between the independent receivers.
 
 The ordinary studio practitioner obtained a workable conditional arrangement through C.39. The framework author has drafted its public explanation, chosen its maintained scope and placement, made direct uses reachable, and identified the missing domain SoTA comparison. The numerical argument and selective return remain useful under their stated premises. The DPF account is complete for publication only after that comparison is answered and its consequences incorporated.
 

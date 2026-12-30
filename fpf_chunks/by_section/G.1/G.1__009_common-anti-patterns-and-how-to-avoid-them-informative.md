@@ -6,12 +6,12 @@ section_id: "G.1:8"
 section_title: "Common Anti‑Patterns and How to Avoid Them (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.1/G.1__009_common-anti-patterns-and-how-to-avoid-them-informative.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.1 — Author a Reusable CG-Frame Generator and Selector Kit"
   - "G.1:8 — Common Anti‑Patterns and How to Avoid Them (informative)"
-line_start: 155063
-line_end: 155079
+line_start: 155545
+line_end: 155561
 dependencies:
   - "A.10"
   - "A.15.2"
@@ -55,17 +55,17 @@ keywords:
 ### G.1:8 - Common Anti‑Patterns and How to Avoid Them (informative)
 
 * **Anti‑pattern: “Shadow CN/CG spec inside the chassis.”**
-  *Avoid:* keep CN/CG as cited governing spec refs; use pins and governing definition references only.
+  *Repair.* Cite the governing CN and CG specifications and refer to their definitions by the applicable edition pins.
 
 * **Anti‑pattern: “Chassis hard‑codes a favourite algorithm.”**
-  *Avoid:* keep M3 core method‑agnostic; add algorithm families only via Extensions with explicit governing patterns and edition pins.
+  *Repair.* Keep M3 independent of the method. Add algorithm families only through Extensions with explicit governing patterns and edition pins.
 
 * **Anti‑pattern: “Shortlist = one winner.”**
-  *Avoid:* return the selected set even if it has one member. Choosing one among several selected candidates requires an explicit downstream decision rule.
+  *Repair.* Return the selected set even if it has one member. Choosing one among several selected candidates requires an explicit downstream decision rule.
 
 * **Anti‑pattern: “Refresh plan described as prose triggers.”**
-  *Avoid:* record canonical `RSCRTriggerKindId` and payload pins; aliases only as labels and only if docked.
+  *Repair.* Record the canonical `RSCRTriggerKindId` and payload pins. Use a local alias only as a label with its declared mapping.
 
 * **Anti-pattern: “Packaging implies shipping governance.”**
-  *Avoid:* treat M5 as a library index; treat M6 as readiness wiring; ship only via `G.10`.
+  *Repair.* Use M5 as a library index and M6 to declare what is ready for refresh and how to trigger it. Ship only via `G.10`.
 

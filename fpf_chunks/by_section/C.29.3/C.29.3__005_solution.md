@@ -6,12 +6,12 @@ section_id: "C.29.3:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.3/C.29.3__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.29.3 — Computational Realization"
   - "C.29.3:4 — Solution"
-line_start: 80702
-line_end: 80796
+line_start: 80880
+line_end: 80974
 dependencies:
   - "A.3.3"
   - "A.6.1"
@@ -41,11 +41,11 @@ Enter at an available contribution. A known device behavior can guide a revised 
 
 #### C.29.3:4.1 - Determine what the receiving work needs
 
-Which inputs are admitted? What must the receiver obtain from them?
+Start from the work to be done with the result. Trace which inputs can arise in that work. Check the operating limits and any agreed scope, including cases specified separately for investigation. A device may accept other inputs as well, or reject one you need.
 
-* Does the receiver need an exact result, a guaranteed interval or a decision that holds throughout the interval? If a computed result guides a physical action, which relation connects that result to the effect (§5.1)?
-* For continued interaction, which property must hold across histories? Check whether the requirement applies at completion or at every intermediate state (§5.3).
-* For sampling, determine how much discrepancy the receiving work tolerates in the distribution or statistic. Two adequate samplers can give different draws. In learning or control, what accuracy does the next decision need?
+* If someone uses a value to decide, try the same decision throughout the proposed error interval. An interval can suffice even when recovering an exact value would be expensive. For a physical action, trace the command to its effect, as with the travel per wheel revolution (§5.1). If the value itself is also needed or due, obtain it to the precision called for or identify what remains unknown even when a bound settles the decision.
+* For continued interaction, locate when someone could act on the result or be affected by it. If a restriction applies throughout, include every intervening state, even one the next report will miss (§5.3). A requirement confined to completion allows a different test.
+* For sampling, determine how much discrepancy the receiving work tolerates in the distribution or statistic. Two adequate samplers can give different draws. For a decision in learning or control, vary the estimate within its error limits and check which actions the resulting choices would permit.
 
 Assumptions can justify a conditional design. To report an execution, establish its actual conditions and observations. Carry out any required checks. For an optional test, compare what it could add to the finding, its grounds or the decision with its cost and delay (C.11.DUA §4.2).
 
@@ -53,18 +53,18 @@ Assumptions can justify a conditional design. To report an execution, establish 
 
 For each input, derive the system states you can prepare from the controls and starting conditions. Include finite range, reference point, units and uncertainty. Can two required inputs leave the executor in the same state with the same remaining information? To guarantee the result, an action based on that information must serve both. Apply [C.29 §4.1.2](https://fpf.tools/C.29:4.1.2) to the whole group. Which distinction must reach the executor, and by when?
 
-If the input cannot be set, change the encoding, apparatus, admitted inputs or computation. Splitting a large integer works only if execution preserves the composition. Express rounding and other losses in the quantity at issue. Stop at a sufficient bound. Identify the lost distinction before buying precision.
+If the input cannot be set, try another encoding, apparatus or computation. A narrower range can suffice if it still covers the work and any agreed cases (§4.1). Otherwise give the restricted result with its limits. Treat a proposed change of scope as agreed only once those entitled to decide have accepted it. For a split command, compute the effect of the first part and apply the second to that state. Two relative moves can add. Two absolute commands may just set the last target. Express rounding and other losses in the quantity at issue. Stop at a sufficient bound. Identify the lost distinction before buying precision.
 
 #### C.29.3:4.3 - Construct the actions that execute the operations
 
-Which circuit, interaction or procedure leaves the state needed next (A.3.3, A.6.1 §4.6)?
+Start with one available action. From the states the preparation can produce, derive which states the action can leave. Compare each with what the next step needs. If something is missing, trace it back to an earlier control or try another sequence (A.3.3, A.6.1 §4.6).
 
 * **Several actions.** Mark the last state before commitment and the first one with the intended effect. Between them, what else can happen? Include intermediate states whenever another action can use, interrupt or depend on them.
 * **Shared state.** To enforce a fixed capacity, issue at most one exclusive claim per unit. Require a distinct claim for each unit in use and release it only after use ends or the reservation is cancelled before use. Issue claims one at a time from a common stock or allocate disjoint stocks. At any instant, units in use are bounded by claims outstanding, including those reserved or awaiting release. To establish service as well as this bound, show how the next user can obtain a claim in time.
 * **Repetition.** Compose the actual state changes in order. For an additive effect the completed increments sum. An operation that sets a target can leave it unchanged on repetition. Check interruption, completion and reset before substituting a sequence for one operation.
 * **Physical evolution.** Choose preparation, controls, interval, readout and, where needed, a temporal model. A sampler may need stationarity, an estimator a transient.
 
-**Can we start before we know the whole input?** [Bring the requirement back](https://fpf.tools/C.39:4.3.4.4) through the actual device. For a guarantee, work back from completion. Where the performer cannot yet distinguish histories, seek one command covering them. After it, can the performer still finish within the limits, whatever happens? At each choice group all histories still possible by what the performer can then tell, including earlier information still accessible (C.43 §4.3). If histories merge, reconcile earlier plans. Can one executable rule still secure completion? A command can leave several possible states. Separate successes may rely on unavailable information. For a statistical target derive the distribution or statistic the rule produces (§§4.4–4.5).
+**Can we start before we know the whole input?** [Work back from the possible ways to finish](https://fpf.tools/C.39:4.3.4.4). For a guarantee, work back from the acceptable results to the states and commands of the device that would secure one of them. Include the different ways of finishing when they could change which earlier commands will work. At each choice group the histories the performer cannot yet tell apart. Include what the performer still knows from earlier steps (C.43 §4.3). Try a single available command for each group. Drop a proposal if any possible outcome prevents timely completion. If earlier plans call for different commands on the same information, try another way of finishing, or arrange to supply the missing information before that choice. Check that a single executable rule works for the whole task. Separate successes may rely on unavailable information. For a statistical target derive the distribution or statistic the rule produces (§§4.4–4.5).
 
 ##### C.29.3:4.3.1 - Which command can I issue before I know the target?
 
@@ -86,7 +86,7 @@ If several outcomes still look alike, keep what follows across them all. Suppose
 
 #### C.29.3:4.5 - Compare the routes over the claimed scope
 
-Follow admitted inputs through preparation, execution and readout. Use operating rules, evidence or both. For an actual execution recover its observations and conditions. A finite domain may allow complete analysis. For an invariant check the initial state and preservation at every step. Propagate approximation errors into the receiving quantity.
+Follow admitted inputs through preparation, execution and readout. Use operating rules, evidence or both. For an actual execution recover its observations and conditions. A finite domain may allow complete analysis. For a property that must hold throughout, establish it at the start. For each permitted action show why it still holds afterwards. Where the claim includes the intervening states, cover the whole action too. Include any other changes the system allows. Propagate approximation errors into the receiving quantity.
 
 For a probability requirement, identify the event in the interpreted output and derive which execution histories produce it. Sum their probabilities for a finite set of histories. Compare that probability or a bound with the target and tolerance. Estimating it from observations requires sampling assumptions and an uncertainty calculation.
 
@@ -104,7 +104,7 @@ Separate three possible outcomes:
 
 Repair preparation for an unrepresentable input, execution for a violated operation or interpretation for a misread output. If the state omits a relevant distinction, revise the model.
 
-Compare repairs including preparation, conversion, repeated operation and readout. Restricting the range may suffice. Splitting commands can extend it at a cost in time. If a bound settles the action, the existing sensor may suffice.
+Compare repairs including preparation, conversion, repeated operation and readout. A restriction may suffice if the remaining range covers the task (§4.2). Splitting commands can extend it at a cost in time. If a bound settles the action, the existing sensor may suffice.
 
 Recheck dependent uses of the changed quantity, meaning or condition. Retain results whose premises hold. When changing both model and apparatus, ask which computation the available operations support (C.29.2) and which physical change would ease execution or improve reliability (B.5.MPC). Identify any further model or notation design needed.
 
@@ -112,7 +112,7 @@ Recheck dependent uses of the changed quantity, meaning or condition. Retain res
 
 Give the usable realization and the conditions that make its result interpretable. For an execution order, prepare the specified input, perform the operations and return the interpreted result. When designing continuing service, establish how preparation, operation and readout remain available across the admitted histories and how service can resume within the promised time. When entrusted with operating it, use the available observations to act or secure the required response from its responsible operator in time. Establish whether the promised behavior continued or was restored. A claim about service already provided needs evidence from the period concerned. A question confined to the design can be settled from its operating conditions.
 
-When it matters who made a choice, trace it back through the calculation (A.15 §4). Who supplied the physical relation? Who chose the computation, who ran it, and how did the result enter the command that was issued? If a performer could have got the same result another way, what evidence would tell you which route they used (§5.1)?
+When it matters who made a choice, trace the result in use or the last step you can establish (A.15 §4). Distinguish who supplied the physical relation, who selected the computation, who ran it and who used the result. For a command, trace which value the controller actually used. A stored value could have produced the same command. Look for a reading or access record that distinguishes the sources (§5.1). Give only the attribution the evidence supports.
 
 A conditional design can finish before a device is built. An observed execution can establish a result under its conditions. An identified incompatibility can stop an unsuitable implementation and open another. Further information or assurance is obtained when the receiving use requires its contribution.
 

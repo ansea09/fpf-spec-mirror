@@ -6,12 +6,12 @@ section_id: "C.17:8"
 section_title: "Evidence, uncertainty, and resistance to gaming"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.17/C.17__010_evidence-uncertainty-and-resistance-to-gaming.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.17 — Characterising Generative Novelty and Value"
   - "C.17:8 — Evidence, uncertainty, and resistance to gaming"
-line_start: 68343
-line_end: 68371
+line_start: 68498
+line_end: 68526
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -72,7 +72,7 @@ When that receiving use requires independent assessment or segregation of duties
 
 #### C.17:8.1 - Cross-scale and cross-source limits
 
-When a reading moves across scales, state which Characteristics are preserved, aggregated, projected, or lost and cite the aggregation, projection, transition, temporal cross-scale, or Bridge relation on which the reading depends. Keep a plain distortion note next to the projection. If the receiving use needs the named A.0 qualifier structure, use `A.0:QF.2a` and its optional `OutcomeMapRef`, `TransitionRelationRef`, or `BridgeDistortionNote`; otherwise the plain loss statement is enough.
+What changes between the source and the intended use? When using results for parts to assess a whole, trace how the parts work together. For a claim that operations can overlap, locate when each needs the shared means. Can the available resources meet the demands that coincide? Try permitted changes of timing or allocation before ruling out overlap. For results over different intervals, check which observations each interval includes and how they contribute to its total or rate. For an inference across scales in either direction, identify the characteristics you can recover or combine, those still unknown, and cite the aggregation, projection, transition, temporal cross-scale, or Bridge relation on which the reading depends. Keep a plain distortion note next to the projection. If the receiving use needs the named A.0 qualifier structure, use `A.0:QF.2a` and its optional `OutcomeMapRef`, `TransitionRelationRef`, or `BridgeDistortionNote`; otherwise the plain loss statement is enough.
 
 Different projections of the same retained set or frontier may preserve different information. A useful projection is not automatically information-preserving.
 

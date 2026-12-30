@@ -6,12 +6,12 @@ section_id: "F.12:6"
 section_title: "The binding, as eight practical rules"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.12/F.12__007_the-binding-as-eight-practical-rules.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.12 — Evaluate Promise Fulfilment from Work Evidence (Service Acceptance)"
   - "F.12:6 — The binding, as eight practical rules"
-line_start: 149257
-line_end: 149348
+line_start: 149685
+line_end: 149776
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -101,9 +101,9 @@ Keep the result on its declared acceptance scale. When the evidence leaves more 
 
 **Find the earliest event the promise covers.** For each change of equipment or rule, [find the first place an eligible case could disappear](https://fpf.tools/A.1.CSD:4.1). Who could still observe it before this happens? Whom could that observation miss? Trace eligible cases to the result the terms require. Include every route that could change the verdict. A record of sending can leave receipt, response and the continued ability to send undecided. Which of these was promised?
 
-**Before withdrawing the old monitor**, follow a case that starts before the change and could finish after it. Which terms apply to that case? Can you still recognise the same occurrence on both sides, tell a repeat report from a new event and measure from the agreed start? If the terms still measure from the original event, neither switching nor rolling back restarts the clock. [What provision does the transition need](https://fpf.tools/SYSE.55:4.2)? Keep what you will need to match events and responses across the change, including responses by other means. [Could moving the observation closer to the user](https://sre.google/workbook/implementing-slos/) reveal a failure? [Could the comparison itself change who gets through](https://fpf.tools/SYSE.17:4.1)?
+**Before withdrawing the old monitor**, follow a case that starts before the change and could finish after it. Use the terms governing that case. Trace the agreed start time and any case identifier across the change. If the identifier changes or is missing, compare the originating event, the recipient and the sequence of reports. Check whether more than one match still fits. Try matching a repeated report and a second event with the same description. If the records would look alike, find what could still distinguish the events or bound the effect of the uncertainty (§6.2). If the terms still measure from the original event, neither switching nor rolling back restarts the clock. [What provision does the transition need](https://fpf.tools/SYSE.55:4.2)? Keep what you will need to match events and responses across the change, including responses by other means. [Could moving the observation closer to the user](https://sre.google/workbook/implementing-slos/) reveal a failure? [Could the comparison itself change who gets through](https://fpf.tools/SYSE.17:4.1)?
 
-**If only counts survive**, what could both monitors miss? Suppose each records at most once per case and nothing else. On the same `n` eligible cases, the old monitor records `a` and the new one `b`. [How many of the cases in the new record could also have appeared in the old one](https://fpf.tools/C.29.1:4.4.1)? Use inclusion in the old record as the binary outcome. With just those totals, the number `r` recorded by both can be any integer from `max(0, a + b − n)` to `min(a, b)`. Thus `a − r` cases visible to the old monitor disappear from view and `n − a − b + r` appear in neither record. Use the same `r` for both. Without a bound on the number of cases, the two logs alone put no ceiling on omissions ([§9.5](https://fpf.tools/F.12:9.5)).
+**If only counts survive**, what could both monitors miss? Suppose each records at most once per case and nothing else. On the same `n` eligible cases, the old monitor records `a` and the new one `b`. [How many of the cases in the new record could also have appeared in the old one](https://fpf.tools/C.29.1:4.4.1)? Use one counter per eligible case. Mark any `a` counters to represent the old record. You need no names to find the possible counts. To minimise overlap, choose as many of the `b` new entries as possible from the `n − a` unmarked cases. To increase overlap by one without changing either total, replace an unmarked case in the new record with a marked one outside it. Repeat until all `b` are marked or all `a` marked cases are in the new record. With just those totals, the number `r` recorded by both can be any integer from `max(0, a + b − n)` to `min(a, b)`. Thus `a − r` cases visible to the old monitor disappear from view and `n − a − b + r` appear in neither record. Use the same `r` for both. Without a bound on the number of cases, the two logs alone put no ceiling on omissions ([§9.5](https://fpf.tools/F.12:9.5)).
 
 **Which question are you asking?**
 
@@ -113,7 +113,7 @@ Keep the result on its declared acceptance scale. When the evidence leaves more 
 
 **Who did the work?** What action was due and who performed it ([§9.5](https://fpf.tools/F.12:9.5))? Trace what reached the recipient and any subsequent use that matters (A.2.3 §4.3). If the promise calls for a qualified responder, establish when the qualification had to hold and what happened at any handover (A.2.5 §4.5).
 
-**When you need to know who improved the rule**, start with a case it could miss. Who identified the omission? Compare a report of it with the evidence and hints available to its author beforehand. A reviewer asked to verify a known omission can confirm it without having discovered it. Who chose the change? Follow the proposal into the version installed and the decisions in which it was used. Who tested the revision? Look for the comparison that showed what happened both to the missed case and to cases the old rule handled correctly. An admission log alone can leave all three contributions open.
+**When you need to know who improved the rule**, trace the change back to a case that the old rule could miss or handle differently. For a possible omission, look for evidence of who noticed it and how. An early report can lead you to whoever recognised the gap or to someone passing on another’s finding. Trace the observation to the evidence and hints available to whoever made it at the time. To credit a first discovery, check what is known about earlier attempts. A reviewer asked to verify a known omission can confirm it without having discovered it. Who chose the change? Follow the proposal into the version installed and the decisions in which it was used. Who tested the revision? Look for the comparison that showed what happened to the case that prompted the change and to cases the old rule handled correctly. An admission log alone can leave all three contributions open.
 
 #### F.12:6.2 - Which unresolved cases could change the verdict?
 
@@ -137,7 +137,7 @@ The terms may be clear while some facts that determine eligibility are still mis
 
 For **any later minimum** and positive total eligible weight, the record with that evidence must determine the success share. If two shares differ, any minimum above the smaller and at most the larger separates them. Conversely the exact share settles every such test. Keeping the total eligible weight and the weight of successes suffices. For unit weights keep the two counts. Apply the terms for an empty group or zero total weight separately. If eligibility can change, return to §6.1. [Which information can an earlier pass or failure hide](https://fpf.tools/F.12:9.6)?
 
-**For your own evaluation**, look for the fact that links the cases before treating them as independent choices. When groups depend on each other, one answer can settle several contributions at once. Recompute the attainable range under each answer, observing the joint conditions. The largest individual contribution can then point you to the wrong question. If the evidence permits no consistent account, resolve the conflict before relying on the calculation. For a duty to reply in an individual case, establish separately who was bound and on what grounds (A.2.8).
+**For your own evaluation**, trace each disputed case to the condition that would make it count. Check which other cases the same approval, period or event would include or exclude. When groups depend on each other, one answer can settle several contributions at once. Recompute the attainable range under each answer, observing the joint conditions. The largest individual contribution can then point you to the wrong question. If the evidence permits no consistent account, resolve the conflict before relying on the calculation. For a duty to reply in an individual case, establish separately who was bound and on what grounds (A.2.8).
 
 **Further reading.** Feng, Huber, Glavic and Kennedy, [*Efficient Uncertainty Tracking for Complex Queries with Attribute-level Bounds*, §3.2](https://arxiv.org/pdf/2102.11796#page=4), explain how alternative completions of incomplete data affect query results. The calculation here uses the stated eligibility conditions to identify attainable totals.
 

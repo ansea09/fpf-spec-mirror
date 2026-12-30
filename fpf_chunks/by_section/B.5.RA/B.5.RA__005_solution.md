@@ -6,12 +6,12 @@ section_id: "B.5.RA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RA/B.5.RA__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.RA — Recover an Argument for Use"
   - "B.5.RA:4 — Solution"
-line_start: 54326
-line_end: 54451
+line_start: 54386
+line_end: 54511
 dependencies:
   - "B.5"
   - "B.5.MPC"
@@ -49,11 +49,11 @@ Read a claim about a whole back onto its subject. Which parts have to work toget
 
 Distinguish a supplied premise, an earlier result and a temporary assumption. Recover where the argument discharges the assumption and what follows then. If this reasoning is unfamiliar, obtain an explanation before using the assumption as a fact.
 
-**Did the author have to choose that way?** Removing a step can break this proof while leaving the result attainable. Keep the requirements fixed. A successful construction without the step settles that it was optional. To prove necessity, derive a condition every successful construction must meet and show why omitting the step would violate it. Make sure the argument excludes replacements as well.
+**Did the author have to choose that way?** Removing a step can break this proof while leaving the result attainable. Keep the intended result and limits on permitted constructions fixed. A successful construction without the step settles that it was optional. To prove necessity, derive a condition every successful construction must meet and show why omitting the step would violate it. Make sure the argument excludes replacements as well.
 
-**When the requirement just attains a bound**, recover where each inequality could become strict. If the result must equal both ends of a chain of inequalities, every link must be an equality. Read those equalities back as restrictions on the choices. Where a condition applies only at certain stages, derive what must hold at each of them. What can still vary in between? To describe all solutions, show both that every permitted variation works and that no solution escapes the description (§5.1). An enforced property may still leave several ways to obtain it.
+**When the target value equals a bound**, recover where each inequality could become strict. If the result must equal both ends of a chain of inequalities, every link must be an equality. Read those equalities back as restrictions on the choices. Where a condition applies only at certain stages, derive what must hold at each of them. What can still vary in between? To describe all solutions, show both that every permitted variation works and that no solution escapes the description (§5.1). An enforced property may still leave several ways to obtain it.
 
-**What did the performer actually do?** Keep the surviving observations fixed. Could another allowed construction have produced them? If so, find where the alternatives first differ and what could still carry evidence of that difference. An argument from the required result alone needs grounds that the performer met the requirement.
+**What did the performer actually do?** Keep the surviving observations fixed. Could another way of doing the work have produced them, even one the rules would forbid? Check which restrictions the performer actually observed. If alternatives remain, find where they first differ and what could still carry evidence of that difference. Before inferring a step from the intended result, check that the performer actually obtained that result.
 
 A lemma's statement and conditions may suffice to apply it. To change a proof, recover the reasoning affected by the change.
 
@@ -85,7 +85,7 @@ Split a sentence when it contains claims that can be accepted or challenged sepa
 
 Clarify only as far as the next use requires. Replacing “works well” with a measured criterion can make a claim testable, but an invented threshold is your proposal until the speaker or source supports that reading. Rhetorical questions can convey commitments, and imperatives can express recommendations. Recover the proposed commitment from context instead of treating every question mark as disposable filler. A literal command alone does not state its justification.
 
-If the conclusion is unstated, propose the claim the offered reasons appear intended to establish. For example, a successful rehearsal with unchanged equipment may support another successful display; it does not by itself establish that another test is unnecessary or that this is the best venue. Keep a reconstructed conclusion distinct from a conclusion you decide to argue for yourself.
+If the conclusion is unstated, propose the claim the offered reasons appear intended to establish. Check how far the offered reasons reach before attributing a stronger recommendation (§5.3). Keep a reconstructed conclusion distinct from a conclusion you decide to argue for yourself.
 
 ##### B.5.RA:4.4a.2 - Compare consequential readings and try a scheme
 
@@ -99,9 +99,9 @@ A missing scheme premise gives a question, not permission to invent its answer. 
 
 ##### B.5.RA:4.4a.3 - Recover the intermediate conclusions and missing grounds
 
-Work backward from the proposed conclusion and forward from its offered reasons. Ask at each join what these reasons, if accepted, support immediately. A booking report may establish availability; availability together with a claim about the rehearsal's requirements may establish feasibility; feasibility needs a choice rationale before it supports selecting the venue. Write an intermediate conclusion when this distinction changes what can be challenged or reused. It has both roles: the result of one inference and a premise of another.
+Work backward from the proposed conclusion and forward from its offered reasons. Ask at each join what these reasons, if accepted, support immediately. A permitted action may still be infeasible. Even feasibility leaves open why to prefer it (§5.4). Write an intermediate conclusion when this distinction changes what can be challenged or reused. It has both roles: the result of one inference and a premise of another.
 
-To find a hidden premise, explain why the stated reason bears on its target. Look for the condition, comparison, generalization or value judgement that would license that move. Ask whether the supplied reason could hold while the conclusion fails; the resulting counterexample can reveal an omitted qualification. For “the hall is available, so use it”, a hall too small for the cast exposes a requirement that availability alone cannot answer. An unfamiliar subject inference needs its subject method, not a sentence invented merely to make the arrow look complete.
+To find a hidden premise, explain why the stated reason bears on its target. Look for the condition, comparison, generalization or value judgement that would license that move. Ask whether the supplied reason could hold while the conclusion fails; the resulting counterexample can reveal an omitted qualification. Try to defeat the proposed use while keeping the offered reason true (§5.4). An unfamiliar subject inference needs its subject method, not a sentence invented merely to make the arrow look complete.
 
 Retain the different grounds for an addition. A context-supported implicit premise belongs to the recovered interpretation, with the supporting context made clear. An unresolved candidate premise remains a question about which premise, if any, the source supports. A premise you independently investigate or introduce belongs to your repaired argument. One bracket style is optional; these distinctions are not. Do not add a premise equivalent to “these premises establish this conclusion” as an explanation of why they do.
 
@@ -121,9 +121,9 @@ The selected structure can be used for criticism. An answer may require changing
 
 Turn the scheme's **critical questions** into questions about this case. For expert opinion, ask about relevant competence, the domain of the claim, the statement made, reliability, disagreement and the underlying evidence. Select questions whose answers could change this use, and add a question exposed by the circumstances even if it is absent from the standard list. Name what answer or evidence would resolve the concern.
 
-The question ‘Did the specialist assess this adapter?’ can lead to confirmation, a request for evidence, or a finding that the cited assessment concerns another setup. Those outcomes require different revisions.
+Compare the scope of the reported assessment with the configuration now at issue (§5.3). Use a confirmed match, seek evidence for an extension or limit the claim to what was assessed.
 
-To construct a question rather than repeat a catalogue, isolate a consideration carrying the inference and ask both what supports its application here and what could make that application fail. For Dana's expertise, ask which experience supports this assessment and which part of the setup might fall outside that experience. Seek the relevant facts on both sides; do not invent adverse evidence to fill the second answer. Add a contextual consideration when its absence could change the conclusion, such as whether the tested configuration is available. Explain how the answers affect support in this case; they are not votes.
+To construct a question rather than repeat a catalogue, isolate a consideration carrying the inference and ask both what supports its application here and what could make that application fail. Seek the relevant facts on both sides; do not invent adverse evidence to fill the second answer. Add a contextual consideration when its absence could change the conclusion, such as whether the tested configuration is available. Explain how the answers affect support in this case; they are not votes.
 
 Place an objection at its target:
 

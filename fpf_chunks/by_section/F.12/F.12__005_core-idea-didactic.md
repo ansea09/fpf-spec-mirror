@@ -6,12 +6,12 @@ section_id: "F.12:4"
 section_title: "Core idea (didactic)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.12/F.12__005_core-idea-didactic.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.12 — Evaluate Promise Fulfilment from Work Evidence (Service Acceptance)"
   - "F.12:4 — Core idea (didactic)"
-line_start: 149208
-line_end: 149241
+line_start: 149636
+line_end: 149669
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -57,9 +57,9 @@ keywords:
 
 **Choose the check from the promise.** Ask which fact would settle whether the promised act occurred or the outcome held. If a record is missing, check what the terms say about that record. It may be evidence about delivery, an input to the acceptance calculation or something the provider separately promised to supply. The same record can serve all three purposes. For the outcome itself, ask how much the gap could change the result. Recover a dated evaluation Work when its performance is itself in question.
 
-**Could the recipient have chosen otherwise?** If the promise included keeping a choice open, what options did it cover (A.2.3)? What ends the right to choose? Has that happened? For the time it was in force, reconstruct what the provider had already done and could still do. At each change that could have closed an option, ask how the provider could have honoured any choice still allowed then. Start from the actual preparations. Could [one rule cover all the choices](https://fpf.tools/C.39:4.3.4.14) on the information available then, including silence at the deadline? Allow different responses once the provider could tell which one to make. Before concluding that an option was lost, account for any other way to deliver in time.
+**Could the recipient have chosen otherwise?** If the promise included keeping a choice open, identify the options under the terms and what, if anything, would end the right (A.2.3). Look for evidence of each such event and when it happened. If several events could end it, use the applicable terms to determine which counts (§9.4). Where the evidence leaves that open, check how far the verdict depends on the timing. For the time it was in force, reconstruct what the provider had already done and could still do. At each change that could have closed an option, ask how the provider could have honoured any choice still allowed then. Start from the actual preparations. Could [one rule cover all the choices](https://fpf.tools/C.39:4.3.4.14) on the information available then? If the provider might still have no message at the deadline, consider every choice that could already bind the parties by then. If the terms also cover the customer making no choice, include what would be due in that case. Allow different responses once the provider could tell which one to make. Before concluding that an option was lost, account for any other way to deliver in time.
 
-If one permitted choice became impossible while the right still held, later fulfilment of the selected order cannot restore that lost option. [When did the customer commit](https://fpf.tools/F.12:9.4)?
+If one permitted choice became impossible while the right still held, later fulfilment of the selected order cannot restore that lost option. The promise can also fail even if each choice could be honoured with advance notice. A provider who must commit before learning the choice needs a preparation that still works either way. [When did the customer commit](https://fpf.tools/F.12:9.4)?
 
 Establish what was available throughout the agreed period, including any part in which the right went unused. A better arrangement devised today matters to this finding only if the provider could actually have used it then.
 

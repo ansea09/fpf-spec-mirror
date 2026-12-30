@@ -6,12 +6,12 @@ section_id: "A.15.8.MS:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8.MS/A.15.8.MS__007_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.15.8.MS — Configure Methodological Support for Work"
   - "A.15.8.MS:5 — Archetypal Grounding"
-line_start: 37373
-line_end: 37537
+line_start: 37414
+line_end: 37578
 dependencies:
   - "A.15.8"
   - "A.19"
@@ -121,7 +121,7 @@ The EC-417 B2 material exists, but `TraceReviewer-17`, `SafetyReviewer-17`, and 
 | Task row | Mandatory pass and stop observations |
 | --- | --- |
 | retrieval by `TraceReviewer-17` | Recover `MBE-EC417-B2-1`, candidate status, prompt episteme `ATP-2`, confidentiality boundary, and D0 stop. |
-| tailoring by `SafetyReviewer-17` | Use the non-confidential fixture, preserve signed-before-closure, reject a stale edition, and stop on missing permission or authority. |
+| tailoring by `SafetyReviewer-17` | Use the non-confidential fixture, require signed evidence before closing the safety review (signed-before-closure), reject a stale edition, and stop on missing permission or authority. |
 | branch selection by `ReleaseDecider-17` | Distinguish A, B2 and R. For this illustration check the B2 stop with assignment, permission, authority, confidentiality and reversibility each missing on its own. |
 
 In this support test, `TraceReviewer-17` retrieves the edition and prompt for use in preparing a trace review. `SafetyReviewer-17` uses the tailoring aid on the fixture. `ReleaseDecider-17` uses the selection aid to choose a branch under test conditions. The project has a separate question. What did each use in the release itself?
@@ -149,7 +149,7 @@ The supplied EC-417 account takes the three Work occurrences below as admitted p
 | User Work | System interaction and observed result | Result boundary |
 | --- | --- | --- |
 | `W-MESUP-EC417-Retrieve-1` by `TraceReviewer-17` | The user retrieves `MBE-EC417-B2-1` through `SYS-EC417-PLM-1` and recovers candidate status, `ATP-2`, the confidentiality boundary, and the D0 stop. The local `SupportSystemUsedInWork@EC417` occurrence obtains for that Work-System pair and interaction interval. | The result establishes this retrieval task only; it creates no general access entitlement, capability, or authority. |
-| `W-MESUP-EC417-Tailor-1` by `SafetyReviewer-17` | The user applies the tailoring aid with a non-confidential `SYS-EC417-CI-1` fixture, recovers signed-before-closure, and rejects the stale edition. Its separate direct System-use occurrence obtains. | The result establishes these observations only; the [tailoring operation remains undefined](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a158ms531---missing-tailoring-definition), and stopping on missing permission or authority remains untested. It neither performs release Work nor approves closure. |
+| `W-MESUP-EC417-Tailor-1` by `SafetyReviewer-17` | The user applies the tailoring aid with a non-confidential `SYS-EC417-CI-1` fixture, identifies the rule requiring signed evidence before safety closure, and rejects the stale edition. Its separate direct System-use occurrence obtains. | The result establishes these observations only; the [tailoring operation remains undefined](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a158ms531---missing-tailoring-definition), and stopping on missing permission or authority remains untested. It neither performs release Work nor approves closure. |
 | `W-MESUP-EC417-Select-1` by `ReleaseDecider-17` | Suppose the user applies the selection aid through `SYS-EC417-PLM-1` to distinguish pre-entry A, bounded B2, and post-entry R and stops B2 in five separate challenges. Each withholds one required condition while the others hold (assignment, permission, authority, confidentiality or reversibility). Its separate direct System-use occurrence obtains. | Only these conditions are covered. Combinations of failures remain open. Decision and authority remain with the user where assigned. |
 
 `RES-MESUP-EC417-B2-1` returns `task-pass` for retrieval and, under these premises, for the bounded branch selection. It retains the observed tailoring fixture, signed-before-closure and stale-edition results, but returns `missing-task-set[tailoring-input-action-result]` and the separate `missing-task-test[tailoring-permission-authority-stop]` for the full tailoring task.

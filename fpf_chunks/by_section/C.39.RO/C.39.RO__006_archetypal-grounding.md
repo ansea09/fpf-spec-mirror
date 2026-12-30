@@ -6,12 +6,12 @@ section_id: "C.39.RO:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RO/C.39.RO__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.RO — Turn a Construction into a Reusable Operation"
   - "C.39.RO:5 — Archetypal Grounding"
-line_start: 100599
-line_end: 100670
+line_start: 100955
+line_end: 101026
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -60,7 +60,7 @@ Now allow presets A, B and C with different effects at different markers. Suppos
 | 40, 42, 40, 45, 45 | Markers 3 and 4 force a change after marker 3. Use 41 ms and then 45 ms. |
 | 40, 45, 42, 40, 45 | Changes are needed between markers 1 and 2, somewhere between 2 and 4, and between 4 and 5. Changing after markers 1, 3 and 4 suffices. |
 
-The first two plans each use one change but require different gaps. To provide just one gap, distinguish the recordings before fixing it. Now allow two opportunities but still at most one actual change. For either of the first two jobs start at 40 ms. Switch to 43.5 ms after marker 2 for the first recording and after marker 3 for the second. We need to distinguish them by the first of those opportunities because the allowed shifts at marker 3 are disjoint. Even with all four gaps available, the one-change limit leaves the developer two changes short on the third job. Ask for more adjustments or another operation. In all three the earlier refusal of a constant shift remains sound.
+The first two plans each use one change but require different gaps. To provide just one gap, distinguish the recordings before fixing it. Now arrange two opportunities in advance, letting the editor decide as the edit proceeds which one to use. Still allow at most one actual change. For either of the first two jobs start at 40 ms. Suppose the editor knows the job is one of these two and can read the original offset at marker 2 in time to switch just after it. A reading of 40 ms identifies the first recording and 42 ms the second. Switch to 43.5 ms after marker 2 in the first case and after marker 3 in the second. We need to distinguish them by the first of those opportunities because the allowed shifts at marker 3 are disjoint. Even with all four gaps available, the one-change limit leaves the developer two changes short on the third job. Ask for more adjustments or another operation. In all three the earlier refusal of a constant shift remains sound.
 
 This settles the marker question. For the whole recording establish the bounds between markers, where the edit can take effect and how each join affects timing (C.39:5.3). A join that changes later feasibility or a goal of minimizing unequal switching costs requires a fresh argument.
 
@@ -76,7 +76,7 @@ Suppose we expect one new conflict. The recipient will learn which one before se
 
 **Can the same catalogue meet two demands at once (§4.6)?** In a test procedure a writer and its matching reader can both use absolute values or both use offsets from a known limit. Give four such pairs the rows `00, 01, 10, 11`. Each column specifies one procedure. All pairs start with absolute values. A 1 switches both members of that pair to offsets. Switching just the writer would leave its reader treating an offset as an absolute value. Each two rows differ in some column. If approval instead allows switching just one writer and its reader per procedure, two procedures would leave two rows untouched. Three switches in three separate procedures, one for each of the first three rows, suffice.
 
-**What if a change can spread in only one direction (§4.6)?** Suppose instead that switching a pair to offsets requires every later pair to use offsets too. There is no requirement in reverse. The original columns `0011` and `0101` would distinguish all four pairs, but the second violates the rule. Assume all procedures obeying this rule work and can be approved together. The three columns `0111`, `0011` and `0001` are permitted and sufficient. The first alone separates neighbours one and two, the second alone separates two and three, and the third alone separates three and four. No two permitted columns can cover all three comparisons.
+**What if a change can spread in only one direction (§4.6)?** Suppose instead that switching a pair to offsets requires every later pair to use offsets too. Earlier pairs can still use absolute values. The original columns `0011` and `0101` would distinguish all four pairs, but the second violates the rule. Assume all procedures obeying this rule work and can be approved together. The three columns `0111`, `0011` and `0001` are permitted and sufficient. The first alone separates neighbours one and two, the second alone separates two and three, and the third alone separates three and four. No two permitted columns can cover all three comparisons.
 
 Return to the original two columns and allow free switching again. Now require the first row to differ from both the second and the third in the same procedure. Each column meets just one of those demands. A further procedure switching just the first writer and reader meets both.
 
@@ -92,7 +92,7 @@ A dispenser delivered 50 millilitres in 2.5 seconds. Should we change all its op
 
 At a new steady rate of 10 that would deliver 40. Doubling the time for the next attempt repairs the setting and spoils the old one if applied there too. Work back from the volume to the choice of duration (§4.3). Use the rate of the setup as an input. At steady positive rate q deliver V by opening for V/q seconds, here 8. Obtain the rate in time to set the duration.
 
-Suppose the new display shows “10”. Is this the measured flow or the rate requested from the pump? On this model it is the request. The display can read 10 while the actual steady flow is 20. Eight seconds would then dispense 160 millilitres. Check the flow independently before choosing a duration. If the flow is 10 but the valve can stay open for only 6 seconds, the largest single delivery is 60 millilitres. Ask whether the order permits two openings and check how the flow resumes before splitting the delivery (§4.5).
+Suppose the new display shows “10”. Is this the measured flow or the rate requested from the pump? On this model it is the request. The display can read 10 while the actual steady flow is 20. Eight seconds would then dispense 160 millilitres. Check the flow independently before choosing a duration. For example, if a trial is permitted, measure the delivered volume over a known time under the intended operating conditions. Divide the volume by that time to obtain the average rate. Check whether this average applies for the proposed duration, allowing for opening and closing. If the flow is a steady 10 millilitres per second but the valve can stay open for only 6 seconds, one opening can deliver at most 60 millilitres. To obtain 80 with two openings, check that the valve can reopen and the flow resumes as expected. Allow for both openings and the pause in the delivery time. Check whether the recipient can use what arrives, in one portion or two. Check separately whether any applicable rules or terms of the order restrict the number of openings or how the volume must be delivered (§4.5).
 
 These predictions need physical grounds for reuse. When flow varies during discharge, retain the steady rule where it applies and develop the missing relation elsewhere (C.16.MR for measurement, A.3.3.TR for changing state).
 

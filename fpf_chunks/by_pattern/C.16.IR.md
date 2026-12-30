@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.16.IR.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.16.IR — Determine What a Measurement Indication Can Resolve"
-line_start: 66523
-line_end: 66783
+line_start: 66683
+line_end: 66943
 dependencies:
   - "A.3.3.PI"
   - "B.5.MPC.R"
@@ -32,7 +32,7 @@ keywords:
 
 Use this pattern when an available measurement relation leaves open what can be inferred from an indication. A loaded voltmeter reading can fit several source voltages. A saturated sensor can establish that a quantity exceeds one threshold while leaving a higher threshold unresolved. A stored counter remainder can correspond to several event counts.
 
-**First useful move.** Try to construct two cases that fit the same indication and stated conditions but give different answers to the receiving question. If an ideal instrument reports the square of a signed displacement, a reading of 9 square metres fits both +3 and -3 metres. It determines the magnitude but leaves the direction unresolved. Restricting displacement to nonnegative values would resolve that difference only when the subject conditions support the restriction.
+**First useful move.** Start with the reported indication. Work back through the procedure to a value that could give it (§4.2). Try changing the value enough to affect the requested answer. Could an unknown offset, the response of the instrument or a change during the measurement still give that same indication? Test both cases against all the stated conditions. Before discarding either case, identify the condition on the subject or procedure that excludes it (§§4.1, 5.4).
 
 The Method determines what the indication resolves under the available relation, domain and uncertainty assumptions. Its result can be a value, a compatible range, a settled comparison, two remaining alternatives or an incompatibility among the premises. C.16 supplies the subject, Characteristic, Scale, performed measurement and result meanings. C.16.MR constructs a missing measurement relation.
 
@@ -135,7 +135,7 @@ What would the success rate be at a different mix? Each observation succeeds or 
 
 **With just a total**, fill the lowest weights first for a lower bound, highest first for an upper bound. While a success at a higher weight can move to a vacant lower weight, moving it lowers the sum. Once none can move, the lowest places are filled up to ties. Reverse the argument for the upper bound. With unrestricted outcomes both extremes are attainable, so opposite verdicts leave a threshold open. One lower bound above the other's upper bound establishes a higher rate. This is necessary too if those extremes can coexist. Restrictions may exclude an extreme (§4.2).
 
-**Which counters should we keep?** Choose the grouping before observing the outcomes. Suppose all binary assignments are possible, each observation goes into exactly one counter, and only the counts will be available. A counter gives the number of successes in its group. Imagine a borderline pass. Could exchanging one success and one failure tip the verdict? That is how [voting theory distinguishes the influence of two voters](https://arxiv.org/pdf/1411.0944#page=3). Apply the exchange to the comparisons you promise. Pool two observations exactly when no assignment of the remaining outcomes lets a swap change any required answer.
+**Which counters should we keep?** If the questions are known in time and you can compute and retain the answers before discarding the outcomes, consider doing so (§5.5). For a plan that can keep only counts, choose the grouping before observing the outcomes. Suppose all binary assignments are possible, each observation goes into exactly one counter, and only the counts will be available. A counter gives the number of successes in its group. Imagine a borderline pass. Could exchanging one success and one failure tip the verdict? That is how [voting theory distinguishes the influence of two voters](https://arxiv.org/pdf/1411.0944#page=3). Apply the exchange to the comparisons you promise. Pool two observations exactly when no assignment of the remaining outcomes lets a swap change any required answer.
 
 * If swaps AB and BC are harmless, so is AB, BC, AB, which swaps A and C. Swaps within each resulting group connect all allocations with its count. To recover the answers, place its successes anywhere inside it. A harmful swap within a counter would be invisible. So these are the coarsest groups.
 * For exact rates compare the [weights](https://fpf.tools/MATH.11:4.3) at every required mix. If all mixes matter, count each kind separately.
@@ -202,7 +202,7 @@ A second counter starting at zero over **the same events** reports 4 modulo 17. 
 
 **What remains after measurement?** Weighing a dry residue gives a lower bound on wet mass if the sample lost only water. Two samples with the same dry mass could have held different amounts of water. Weighing all the water removed from this sample would let us add its mass back. Drying another sample would require grounds for relating the two (§4.2).
 
-**Which error affects the decision?** Return to the [pump in C.2.P §4.1.3](https://fpf.tools/C.2.P:4.1.3). The planner calls for inspection when the pressure rise is below 3 bar. This time the outlet and inlet gauges read 4 and 2 bar at the same operating point and against the same pressure reference, with stable additive offsets of up to 1 bar either way. In bar the true rise is `2 − (e_out − e_in)`. A common offset cancels. If all combinations are possible, the rise can be anywhere from 0 to 4. Apply equal pressure to both gauges. Their difference gives `e_out − e_in` even at unknown pressure. By §4.3 we need only know whether it exceeds −1 bar. At exactly −1 bar the rise is 3 bar and this rule does not call for inspection.
+**Which error affects the decision?** Return to the [pump in C.2.P §5.3](https://fpf.tools/C.2.P:5.3). The planner calls for inspection when the pressure rise is below 3 bar. This time the outlet and inlet gauges read 4 and 2 bar at the same operating point and against the same pressure reference, with stable additive offsets of up to 1 bar either way. In bar the true rise is `2 − (e_out − e_in)`. A common offset cancels. If all combinations are possible, the rise can be anywhere from 0 to 4. Apply equal pressure to both gauges. Their difference gives `e_out − e_in` even at unknown pressure. By §4.3 we need only know whether it exceeds −1 bar. At exactly −1 bar the rise is 3 bar and this rule does not call for inspection.
 
 **Can the operator act?** Suppose a counter can reset during motion. For a target position, how closely must we know the original start from the new zero? For an increment, how far might the device have moved before it starts the increment? [The same current reading](https://fpf.tools/B.5.MPC.R:5.4) can leave both questions open. If a previous command can still move the device afterwards, include that movement for both choices. Return to §4.5 to decide which distinction to recover.
 
@@ -259,7 +259,7 @@ The same reasoning connects physical measurement, mathematical inverse relations
 
 **Practice question.** What does an indication determine when an available relation has influential unknowns, lost distinctions or consequential input uncertainty?
 
-Prefer an adequate calibration or estimate with uncertainty. Otherwise use compatible cases or bounds. In §5.1 a 5 V reading gives the open-circuit voltage for one source and hides 10 V for the other. Even for changing voltage a bound on the change can suffice. In §5.2 a measurement settles a threshold question while the exact value remains open.
+Prefer an adequate calibration or estimate with uncertainty. Otherwise use compatible cases or bounds. A bound on the change between observations can suffice to answer a question about the earlier state (§5.1). A threshold can be settled while the exact value remains open (§5.2).
 
 **Measurement-model contribution.** [JCGM GUM-6:2020, §11.4 and §§13.5–13.6](https://www.bipm.org/documents/20126/2071204/JCGM_GUM_6_2020.pdf) distinguishes calibration and analysis functions, permits directly estimating an analysis function, and retains implicit measurement models under a stated local-uniqueness assumption. **Adapt** that direction distinction in :4.1–4.3. When uniqueness is unavailable, :4.4 returns the alternatives needed by the question. The document supplies quantitative measurement-model practice.
 

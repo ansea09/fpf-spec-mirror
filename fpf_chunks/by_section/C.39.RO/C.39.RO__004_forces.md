@@ -6,12 +6,12 @@ section_id: "C.39.RO:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RO/C.39.RO__004_forces.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.RO — Turn a Construction into a Reusable Operation"
   - "C.39.RO:3 — Forces"
-line_start: 100482
-line_end: 100492
+line_start: 100838
+line_end: 100848
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -32,6 +32,6 @@ keywords:
 | Cost | One missing step may justify development before a whole library would. |
 | Explanation | Short expressions travel easily. What must the recipient know to use one? |
 | Grounds | A deduction and an empirical expectation warrant different uses. |
-| Composition | A result must meet the next operation’s conditions and mean what it needs. |
+| Composition | The next practitioner needs the right input, with the meaning the operation depends on and in time to use it. |
 | Revision | A failure can change the operation or the question and leave other uses intact. |
 

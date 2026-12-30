@@ -6,12 +6,12 @@ section_id: "E.23:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23/E.23__013_relations.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.23 — Quality Improvement Loop Method"
   - "E.23:12 — Relations"
-line_start: 141385
-line_end: 141419
+line_start: 141811
+line_end: 141845
 dependencies:
   - "A.19.ECS"
   - "A.22.CGUS"
@@ -52,7 +52,7 @@ keywords:
 | `C.22.1`, `C.24` | Govern durable task-family adaptation and tool-call planning when the loop makes those claims. |
 | `C.17`, `C.18`, `C.19`, `G.5`, `G.9`, `G.11` | Govern OEE and NQD candidate characteristics, archive, front, pool, selected set, parity, and refresh. |
 | `E.18`, `E.18.3` | When the selected A.22 improvement structure also satisfies transformation-flow membership and boundary conditions, recognize that same `U.Structure` as the current transformation-flow unfolding structure. A visible loop, method, record, or series of Work occurrences supplies neither membership nor a second TFS by shape. |
-| `E.18.1` | Carries accepted problem-side records or generated seed records toward the next FPF relation, including DPF seed-to-hardening routes before a quality-improvement loop is ready. |
+| `E.18.1` | Carries a distinction, intended result, applicable limit or open question from an accepted problem card or another accepted record of the problem into the work that needs it. For a generated DPF seed, recover the source contribution and its limits before starting the improvement loop (§4.1b of E.18.1). For a direct question without an accepted problem record, use E.11.PUA (E.18.1 §1.4). |
 | `E.4.DPF` | Governs DPF authoring routes and publication carriers when a fast local framework seed is the object being carried toward use or admission. |
 | `E.4.PFAD`, `E.4.PFR` | Govern framework architecture decisions and framework relation records; `E.23` may improve a declared artifact version but does not decide those framework slots. |
 | `A.21` | Governs the profile application, check-result mapping, gate decision and bounded action consequence. Monitoring, retry, escalation or a green harness state does not supply that decision. E.17 and E.24.PUB govern its publication when needed. |

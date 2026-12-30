@@ -6,12 +6,12 @@ section_id: "A.22:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.22/A.22__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.22 — Structure and Structural Views"
   - "A.22:1 — Problem frame"
-line_start: 45594
-line_end: 45642
+line_start: 45645
+line_end: 45693
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -71,12 +71,12 @@ keywords:
 
 Use this pattern to choose which organization of constituents and relations someone needs to understand a situation, make a decision or design an arrangement. When that organization is claimed as a `U.Structure`, it can be the `EntityOfConcern` in its own right. Its constituents and selected relation occurrences must have independent grounds.
 
-Start from the use that calls for a structural account. Which change of arrangement could change what the recipient can conclude or do, or on what grounds?
+Start from the use that calls for a structural account. To find a relevant arrangement, trace what must arrive, meet or work together for the intended result. Keep the participants and try changing who connects to whom, where or when. Follow the consequences for the result or its justification. To design an arrangement, take a contribution the result needs. Look for who or what could supply it, for example by examining the outputs of available operations. Try connecting a supplier to the step that needs that contribution. If you already have an arrangement, try rerouting or sharing a contribution as well as filling gaps. Check the conditions on both sides and the demands on shared resources.
 
 1. Identify the subject and the relations on which the required conclusion or decision depends. Two independent organizations can authorize a handover through a relation between them. When composition matters, trace a part to the whole whose use it affects, or trace a whole result to the parts whose arrangement can change it. Another System may use a part's output without containing that part. Where several kinds matter, distinguish, for example, the operations of a Method from the performers or performances it calls for.
 2. Choose the relations and constraints that account for that difference. Does the answer depend on a property of each participant, on what one supplies to another or on a condition they must meet together? Identify the participants in each selected relation. Establish each claimed occurrence under its own predicate, including any membership in a whole used in the argument.
-3. At the scales the question uses, decide what the description must distinguish. Try an allowed change of arrangement that leaves the proposed description the same. If it changes the answer, the required action or its justification, that pair defeats sufficiency. Restore the distinction or limit what you claim. To rely on it, show how the distinctions it retains determine the required answer across the stated range.
-4. State the selection-use frame, the constraints applied, the selected organization and the conclusion it warrants. A design can describe how proposed relations would meet the requirement. Establish that they obtain before using them as the actual structure of an installation.
+3. At the scales the question uses, decide what the description must distinguish. Try an allowed change of arrangement that leaves the proposed description the same. For an exact answer or specified justification, a required difference defeats sufficiency. If any suitable action will do, work out the actions available under each arrangement. One must serve across all arrangements the recipient still cannot distinguish when choosing. If the description falls short, restore the distinction or limit what you claim. To rely on it, show how to get the required answer or choose a suitable action throughout the stated range using the distinctions available in time.
+4. State the selection-use frame, the constraints applied, the selected organization and the conclusion it warrants. For a design, work through the intended use assuming the proposed connections. Trace how each needed contribution would reach its recipient. Explain what the proposed connections would make possible and how to test that expectation. Establish that those connections obtain before using them as the actual structure of an installation.
 
 When the account asserts dated selection Work, establish its independent grounds under §4.1. The act of selecting an organization gives the selector no automatic place in it. If the judgment must persist, identify a separate C.2.1 result episteme whose claim content designates the selected structure.
 
@@ -89,8 +89,8 @@ StructureQuestionCard@Project:
   obtaining relation occurrences selected:
   constraints applied:
   selected structure:
-  preserved structure:
-  lost, hidden, or excluded structure:
+  which constituents, relations, constraints or operations you can recover, and how the account shows them:
+  which arrangements the account leaves indistinguishable or excludes:
   admissible conclusion or action:
   stop or non-admissible overread: stop or return condition
   grounded non-admissible overread, optional:

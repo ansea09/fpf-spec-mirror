@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.13.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.13 — Lexical Continuity & Deprecation"
-line_start: 149555
-line_end: 149859
+line_start: 149983
+line_end: 150286
 dependencies:
   - "F.1"
   - "F.17"
@@ -97,7 +97,7 @@ If meaning changes, first apply that subject rule and use F.8 to decide what nam
 
 ### F.13:6 - Solution — Continuity
 
-For a question about earlier usage, recover what the passage meant then. An author's use of a word can be clear even if the claim made with it is doubtful. For continuity with a later name, recover the subject's identity or change under its own rule and choose the weakest relation that answers the question. Establish which choice took effect, where and when (§4).
+For a question about earlier usage, read the passage with its original definitions, instructions and exceptions (F.0.1). If several readings fit, try what each would let the reader infer or do then. Keep those supported by the original account and leave any remaining ambiguity open (§12.3) before applying a current label. An author's use of a word can be clear even if the claim made with it is doubtful. For continuity with a later name, recover the subject's identity or change under its own rule and choose the weakest relation that answers the question. Establish which choice took effect, where and when (§4).
 
 #### F.13:6.1 - Continuity relations (normative meanings)
 
@@ -199,17 +199,16 @@ Temptation: “Let’s rename *process* to *activity*.”
 
 #### F.13:11.1 - KD‑CAL × Services — *metric target* labels over time
 
-* **Contexts:** *ITIL 4 (services, design)*; *SOSA/SSN (sensing, run)*.
-* **Before:** An illustrative local service-objective description used **“SLO”** (plain “target”), and older texts also used **“service target”** for the same locally recovered meaning.
-* **Move:** `renames("SLO" → "service‑level objective")` (Context: ITIL). Keep `aliases("service target" ↔ "service‑level objective")`.
-* **Why:** The example assumes the same scheme, local-sense claim and use. Retain each expression's exact cell and the later naming settlement; SOSA/SSN labels are unchanged.
-* **Pay‑off:** Runtime **Observations** (SOSA) are later compared to **service‑level objective** clauses (ITIL) without Cross‑context aliasing.
+* **Contexts.** The local service vocabulary in §9.1 and the SOSA/SSN observation vocabulary.
+* **Move.** Suppose the authorized maintainer adopts the rename proposed in §9.1. From its effective date prefer **“service-level objective”** to **“SLO”**. If older manuals use **“service target”** in exactly that sense, propose retaining it as a local alias where readers need it.
+* **Why.** Keep each expression’s exact cell and the later naming settlement. The change leaves the observation vocabulary alone.
+* **Pay-off.** Compare the result of an Observation with the service objective after matching the measure, population and period (F.12).
 
 #### F.13:11.2 - Sys‑CAL × LCA‑CAL — separating *execution* vs *actuation*
 
 * **Contexts:** *IEC 61131‑3 (run)*; *state‑space control texts (design)*.
 * **Temptation:** Rename **“task execution”** to **“actuation”** “to sound control‑ish”.
-* **Diagnosis.** In the two passages being compared, one expression identifies a program run and the other the control output it produces. The same run can return the output or fail before returning it. A rename would erase a difference on which the reader’s report depends.
+* **Diagnosis.** In the two passages being compared, one expression identifies a program run and the other the control output it produces. One run of the program may return the output and another may fail before doing so. A rename would erase a difference on which the reader’s report depends.
 * **Move:** **No rename.** Keep the labels. Establish any actual Work-to-signal production or output relation under the pattern for that relation, following F.11. Add F.9 only when a separate semantic correspondence between the particular local senses is needed. Then keep the bounded-use claim and reliance separate.
 * **Pay-off.** The reader can distinguish a running program from its control output. To claim that plant writers have changed their usage, compare what their earlier and later texts actually say.
 
@@ -224,8 +223,8 @@ Temptation: “Let’s rename *process* to *activity*.”
 #### F.13:11.4 - Enactment × KD‑CAL — replacing a misleading metaphor
 
 * **Context:** *BPMN 2.0 (design)*.
-* **Legacy:** Team jargon **“heartbeat”** used for a **timer event**. Newcomers confuse it with **sensor heartbeats** (KD‑CAL).
-* **Move:** `renames("heartbeat" → "timer event")` for the team’s unchanged BPMN timer-event meaning. Keep a local historical read-path; the sensor-liveness use remains a different local meaning.
+* **Legacy:** Team jargon **“heartbeat”** used for a **timer event**. A new reader could take this as an instruction to wait for a sensor report.
+* **Move:** If the team adopts ‘timer event’ for the unchanged BPMN meaning, record `renames("heartbeat" → "timer event")`. Check what an old instruction tells the reader to wait for. A timer can expire even when the sensor sends no report. Keep the historical link to the timer meaning where that reading holds. A sensor-liveness report has its own meaning.
 * **Pay-off.** In the revised vocabulary the reader can tell a timer event from a sensor-liveness report. Whether teams have adopted the designation is a question about their actual usage.
 
 #### F.13:11.5 - Concept‑Set row refactor after duplicate comparison is established
@@ -301,7 +300,7 @@ All Part C patterns when editions shift; all examples and tutorials when teachin
 
 ### F.13:14 - Migration notes (conceptual playbook)
 
-1. **Recover the same meaning and use first.** Distinguish the expression from its exact cell and governed value. Use `renames` only for unchanged meaning and use; recover any subject change before settling the later name.
+1. **First check whether meaning and use stayed the same.** Distinguish the expression from its exact cell and governed value. Use `renames` only for unchanged meaning and use; recover any subject change before settling the later name.
 2. **Keep aliases local.** Different semantic projections open F.9 only for a needed correspondence; the difference itself establishes no Bridge.
 3. **Choose for the audience.** When proposing a new name under F.5, explain which actual reading difficulty it would resolve. An observed improvement in recognition requires a comparison with the previous form under relevant reading conditions.
 4. **Keep useful read-paths.** Preserve the legacy expressions readers need to interpret historical or continuing uses; keep unused synonyms out of the main presentation.

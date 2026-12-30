@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.LS.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2.LS — Language-State Facet Profile: Publish Readings and Use Conditions Together"
-line_start: 60435
-line_end: 60680
+line_start: 60567
+line_end: 60812
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -103,9 +103,9 @@ When the receiving use relies on a threshold, make its condition and input readi
 Can a reviewer find the assessed edition, scope, facet selection, readings, any chart and relied-on source or use claims, here or in an applicable source? Can they recover the threshold and inputs for each use? Link informative notes and overlays to the explicit facets. Apply the governing test to each claimed move, Bridge, gate state or downstream result.
 
 #### C.2.LS:4.3 - Composite readings
-Begin with the judgement hidden in the description. Could someone recover the question and every proposed answer yet still have no grounds for choosing among them? Compare what the expression distinguishes with what the evidence excludes. For a diagnosis, derive what each explanation requires, then identify which requirements conflict with the observations. A clearer question may leave the same explanations open. New evidence can settle the choice without changing the original message. Assess the revised account separately. If the judgement depends on how the signal was encoded, examine that encoding at its source. The symbols a reader sees can be produced from different internal codes.
+Begin with the judgement hidden in the description. Could someone recover the question and every proposed answer yet still have no grounds for choosing among them? Compare what the expression distinguishes with what the evidence excludes. For a diagnosis, derive what you could observe under each explanation. Rule out an explanation when no prediction it permits fits the observations at the available precision. A clearer question may leave the same explanations open. New evidence can settle the choice without changing the original message. Assess the revised account separately. If the judgement depends on how the signal was encoded, examine that encoding at its source. The symbols a reader sees can be produced from different internal codes.
 
-**Can we use an earlier report under a changed rule?** Which inputs does the new rule use? Which of them can you recover from the old report and other sources? With the recipient’s other information fixed, could two inputs give the same report but call for different findings or decisions now ([C.2.2a §4.10](https://fpf.tools/C.2.2a:4.10))? If so, look for the distinction at its source. If the old rule also determined which cases were recorded, apply the comparison to the omitted cases too. Even a complete account of each selected case can leave it impossible to identify newly eligible ones. Use the [changes under consideration](https://fpf.tools/C.40:4.2.10) to derive what to capture before selection. Who can change what is captured there ([C.40 §4.2](https://fpf.tools/C.40:4.2))?
+**Can we use an earlier report under a changed rule?** Which inputs does the new rule use? Which of them can you recover from the old report and other sources? Hold the report and the recipient’s other information fixed. Vary the inputs they leave open within the applicable rules. Check whether the verdict or its required justification could change. If an action is due, try each permitted one and strike it out if a compatible case defeats it ([C.2.2a §4.10](https://fpf.tools/C.2.2a:4.10)). If the grounds or verdict can change, or no action remains, look for the missing distinction at its source. If the old rule also determined which cases were recorded, apply the comparison to the omitted cases too. Even a complete account of each selected case can leave it impossible to identify newly eligible ones. Use the [changes under consideration](https://fpf.tools/C.40:4.2.10) to derive what to capture before selection. Who can change what is captured there ([C.40 §4.2](https://fpf.tools/C.40:4.2))? See §13.1 for a change that divides the reported cases and another that admits previously omitted ones.
 
 #### C.2.LS:4.4 - Corridor map note
 For a map of the related language-state patterns, see `C.2.2a:15`.
@@ -115,7 +115,7 @@ A team may say a draft is "still forming" for different reasons. The profile let
 
 **Operator alert.** An operator alert note can have stable alert terms and structure and low closure, while participating in an operator acknowledgement-and-check procedure.
 
-**Inquiry note.** A station note records the service identifier, date and actual arrival time for each of three trains at the same station. The reader can identify all three events. To compare their delays, obtain each scheduled arrival from the applicable timetable and compare it with the matching actual arrival on the same time basis.
+**Inquiry note.** In §13.2 a reader can locate the reported observation and still lack grounds for naming its cause. Contrast the explicit alternatives in §13.1. A further observation can narrow those alternatives while leaving the original alert unchanged. Check which account the profile assesses (§13.5).
 
 ### C.2.LS:6 - Bias-Annotation
 Making selected facet readings explicit costs more than using one stage adjective. It makes their contribution to the receiving judgement inspectable, including any threshold that judgement uses; retain the ordinary wording or existing reading when that already serves the use.
@@ -196,10 +196,10 @@ Can the operator who selects the next diagnostic check also change what the serv
 An observer reports a vibration just after startup. The note identifies the machine, the observer and the occasion. It leaves open what changed and which part vibrated. The next investigator can locate the observation and seek a comparison or a trace. If a later summary proposes a cause, identify which evidence supports that claim. A.16.1 can preserve the initial cue. Use A.6.P for an unclear relation or B.5.2 when the material supplies the conditions for an abductive prompt.
 
 #### C.2.LS:13.3 - Architecture-description case
-A note evaluates whether a named edition of an architecture description assigns a responder to each failure mode. For one mode the description names two possible responders and gives no rule for choosing between them. The note can express this finding precisely. The assignment remains open in the description. To determine who responded in service, inspect the record of that incident.
+A note evaluates whether a named edition of an architecture description assigns a responder to each failure mode. For one mode the description names two possible responders and gives no rule for choosing between them. The note can express this finding precisely. The assignment remains open in the description. To determine who responded in service, inspect the incident record. What counts as a response here? Does the record show an assignment, an acknowledgement or work on the fault? Trace the response to the person or service that performed it. If the record stops at assignment, seek evidence from the work or leave the response open.
 
 #### C.2.LS:13.4 - Same `F`, different profile
-For the formality comparison, ask whether each note gives an explicit threshold predicate with a named quantity and unit. The operator’s note says `p_indicated(P7,t21) < 90 kPa` and leaves the cause open. A second note tests a discharge requirement: `p_out ≥ 100 kPa`. It reports an accepted lower bound of 101 kPa at the specified load. Both express the threshold in the required form. The first guides the next observation. The second settles compliance at that load.
+For the formality comparison, ask whether each note gives an explicit threshold predicate with a named quantity and unit. The operator’s note says `p_indicated(P7,t21) < 90 kPa` and leaves the cause open. A second note checks the specified lower limit on discharge pressure: `p_out ≥ 100 kPa`. It reports an accepted lower bound of 101 kPa at the specified load. Both express the threshold in the required form. The first guides the next observation. The second settles compliance at that load.
 
 #### C.2.LS:13.5 - Reuse the selection while readings or thresholds change
 
@@ -213,7 +213,7 @@ A diagnostic meeting needs the explicit question and contrasts supplied at AE4. 
 When publishing a language-state facet profile:
 
 1. identify the decision or operation for which the recipient will use the profile;
-2. work back from that decision or operation to the facet readings and conditions it requires. With the recipient’s other information fixed, could two cases agree on what you propose to publish yet call for different conclusions, actions or justifications? If so, recover the missing distinction (§4.3). Cite the assessments that supply the readings and conditions you use;
+2. work back from that decision or operation to the facet readings and conditions it requires. With the recipient’s other information fixed, could two cases agree on what you propose to publish yet call for different conclusions, actions or justifications? Recover any distinction that the required conclusion or justification depends on (§4.3). For a choice, also try applying each proposed action to all the cases the report leaves open. Even if each pair admits a common action, the recipient may still be unable to cover them all with one choice. Cite the assessments that supply the readings and conditions you use;
 3. state or cite any threshold the recipient must apply or needs to check the finding or decision;
 4. when a label such as "mature", "raw", or "ready" carries an operational claim, make the relevant facet readings and conditions visible.
 

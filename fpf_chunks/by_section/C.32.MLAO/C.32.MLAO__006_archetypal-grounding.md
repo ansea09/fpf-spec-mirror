@@ -6,12 +6,12 @@ section_id: "C.32.MLAO:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MLAO/C.32.MLAO__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.MLAO — Architecture Candidates to Reduce Cross-Scope Residuals"
   - "C.32.MLAO:5 — Archetypal Grounding"
-line_start: 90336
-line_end: 90362
+line_start: 90527
+line_end: 90553
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -64,7 +64,7 @@ An assignment proposed below is part of a plan. To change responsibility identif
 | Clinical triage speeds up intake but misses more escalations | Intake procedure and hospital escalation. Distinguish a patient class, a proposed assignment and the escalation itself. | If urgent cases wait behind routine work, compare a direct route for that class with a dedicated intermediary. Who can recognize urgency in time to choose the route? | Ethical mediation and staffing decisions require their own grounds (D.3, D.4 or the governing staffing rule). |
 | AI-agent review setup where local agent quality improves while policy violations increase | Agent task scope against policy-control scope; control and evidence-refresh structures | Trace a missed violation. Was a decision allowed without a check, or did the check use obsolete evidence? Compare supervision, narrower permissions and earlier refresh accordingly. | Stop before safety, gate, release, or causal claims unless their subject patterns are current. |
 | ML inference workflow where the searched functional graph improves quality and exceeds edge-device resource limits | Functional graph against deployment and resource scopes; module-interface, placement, and resource structures | Identify the limiting resource. Check peak demand or total use over the relevant period as appropriate. Try splitting the function, changing placement or adding capacity. Include the cost of communicating across the split. Reject a design that cannot fit. | Stop before release, benchmark, G.5 result declaration, or publication claims unless the definition and test for each current claim are applied. |
-| A template saves authoring effort and takes longer to review | The author gains time while reviewers must reconstruct the basis of local changes. | Preserve the original arrangement. Compare a shared template with per-document review and a template that carries accepted checks on its common material. Trace where the remaining checks can start. | The review appointment can reverse the order of delivery even when the total effort saved stays the same (C.32:5.1). |
+| A template saves authoring effort and takes longer to review | The author gains time while reviewers must reconstruct the basis of local changes. | Include the original arrangement in the comparison. Compare a shared template with per-document review and a template that carries accepted checks on its common material. Trace where the remaining checks can start. | The review appointment can reverse the order of delivery even when the total effort saved stays the same (C.32:5.1). |
 | A digital twin hides details needed for maintenance | The asset family and the particular intervention. Reference designations, information and maintenance plans. | Which component could the technician mistake for another? Compare a separate detailed view, timely access to the original designation and changing who is responsible for the identification. | Assess the description, publication and use of evidence separately where needed (C.30.AD.BA for the description, E.24.PUB for publication, E.17 for a source-backed face and A.10 for the evidence path). |
 
 #### C.32.MLAO:5.1 - Would a common reserve let both teams finish?

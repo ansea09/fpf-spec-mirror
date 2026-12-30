@@ -6,12 +6,12 @@ section_id: "C.37.CF:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.CF/C.37.CF__011_architectural-rationale.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.37.CF — Compare Content and Form Changes"
   - "C.37.CF:10 — Architectural Rationale"
-line_start: 95352
-line_end: 95357
+line_start: 95590
+line_end: 95595
 dependencies:
   - "A.3.2.DE"
   - "C.2.8"
@@ -23,5 +23,5 @@ keywords:
 
 A.3.2.DE asks whether a description exposes the claims a use needs. C.37.MP organizes complementary representations across uses. A.3.1.CC checks agreement and repair ownership. None of those results alone answers which difference between revised descriptions explains an observed improvement.
 
-This pattern joins established representation-preservation and validation Methods around that professional revision question. It does not replace experimental design, produce a universal representation ranking or merge description usability with Method performance.
+To answer that revision question, compare what the reader can recover and do in each version and trace any difference back to the instructions, their expression or what the reader brought to the task. This comparison supports a judgement about using the description under the stated conditions. Claims about causal effects need an appropriate study. The Method’s performance in use and any ranking across uses need their own grounds.
 

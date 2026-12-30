@@ -6,12 +6,12 @@ section_id: "E.16:4"
 section_title: "Solution — Rule‑of‑Constraints (RoC) for Autonomy"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.16/E.16__005_solution-rule-of-constraints-roc-for-autonomy.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.16 — RoC‑Autonomy Budget & Enforcement"
   - "E.16:4 — Solution — Rule‑of‑Constraints (RoC) for Autonomy"
-line_start: 130980
-line_end: 131141
+line_start: 131401
+line_end: 131562
 dependencies:
   - "A.10"
   - "A.13"
@@ -55,7 +55,7 @@ This RoC **applies whenever** wording about a local system-role kind, Method, or
 
 **How much can be left to the performer?** Start with the decisions the performer needs to make. If you are still choosing them, try giving the performer fixed instructions for the proposed task. Vary what could happen before the work is due. Where would the instructions fail? Who could recognise the need to act differently in time? Try leaving that choice to an eligible performer or reserving it for prior approval. [Check who can authorise, limit or withdraw that freedom and when the change could take effect](https://fpf.tools/A.21.AU:4.1). Before granting that freedom, [follow a proposed choice into its consequences and back](https://fpf.tools/C.43:4.1.1). What could the performer commit before anyone else notices? Include the delay until an authorised intervention would take effect and any work it could no longer stop. Combine the consequences of choices that different performers can make together.
 
-For a shared spending limit, subtract expenditure and outstanding unavoidable charges from the limit, counting each once. How much more could all holders commit between the last reliable observation and an effective stop? Each unit of time can add at most the upper bound on their combined rate of continuous commitments. Multiply that rate by the longest possible interval, including the wait for the next observation. Add an upper bound on the sum of separate one-time commitments over that interval. Set the intervention point early enough to leave that much room. A conservative bound that exceeds the room available calls for a tighter analysis or a different arrangement. An attainable overrun rules out that guarantee.
+For a shared spending limit, subtract expenditure and outstanding unavoidable charges from the limit, counting each once. How much more could all holders commit between the last reliable observation and an effective stop? For each holder look at what the system will actually allow per unit of time. Add the upper bounds on continuous rates in common units, or use a tighter bound on the combined rate where a shared limit is enforced. Multiply that rate by an upper bound on the interval, including the wait for the next observation. Start from the time the figures cover, allowing for delayed reporting. If the next report might never arrive, establish what independently limits further commitments before relying on a finite interval. Add an upper bound on the sum of separate one-time commitments over that interval. Set the intervention point early enough to leave that much room. A conservative bound that exceeds the room available calls for a tighter analysis or a different arrangement. An attainable overrun rules out that guarantee.
 
 Where even one permitted action could have an unacceptable effect before intervention, identify the last choice that could prevent it. Reserve that choice for prior approval, limit the action itself or provide an independent stop that can take effect in time. Check that the performer can still deliver what was entrusted to them under the proposed [oversight profile](https://fpf.tools/E.3:6).
 
@@ -177,7 +177,7 @@ The declaration names the A.2.7 incompatibility species and its predicate. Befor
 
 Apply the actual-Work species when its condition concerns the existing target Work, or the separately declared prospective species when the policy concerns allocation to the proposed override action. Resolve the actual assignments, holders, subject identity, windows and applicability for every pair the rule covers. Reject a prohibited allocation. Different labels or assignment IDs alone do not establish separation.
 
-Check authority for the proposed override independently. Once the override is performed and admitted under A.15.1, record its `overrideWork` ledger entry and policy-specified zero, negative or other budget delta. Match that performance to prior permission by the policy's action rule. Establish when the override takes effect and which permissions and ongoing steps it covers. Check the effect by the required time. Did the affected steps stop on Pause, did Resume enable only permitted steps, did Narrow enforce the new limit or did Escalate transfer the decision? The order alone leaves its effect open.
+Check authority for the proposed override independently. Once the override is performed and admitted under A.15.1, record its `overrideWork` ledger entry and policy-specified zero, negative or other budget delta. Match that performance to prior permission by the policy's action rule. Establish when the override takes effect and which permissions and ongoing steps it covers. Check the effect by the required time. Trace the order to the affected performer and examine the work or a reliable record of it across that boundary. A reply acknowledging the order may arrive while an earlier action can still complete. Check what the controls now allow as well. A quiet interval alone can mean there was nothing to do. Did the affected steps stop on Pause, did Resume enable only permitted steps, did Narrow enforce the new limit or did Escalate transfer the decision? The order alone leaves its effect open.
 
 **E.16-S5 (Depletion behavior).**
 When a budget depletes — no tokens remain, an envelope is exceeded, or a cap is breached:

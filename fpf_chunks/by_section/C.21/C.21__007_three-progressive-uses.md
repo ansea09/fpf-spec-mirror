@@ -6,12 +6,12 @@ section_id: "C.21:5"
 section_title: "Three progressive uses"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.21/C.21__007_three-progressive-uses.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.21 — Field Health & Structure (Discipline-CHR)"
   - "C.21:5 — Three progressive uses"
-line_start: 70745
-line_end: 70758
+line_start: 70899
+line_end: 70912
 dependencies:
   - "A.10"
   - "A.17-A.18"
@@ -50,7 +50,7 @@ keywords:
 
 #### C.21:5.1 - Minimal readable health claim
 
-State the discipline, intended use, one Characteristic, the ClaimScope, comparison or observation basis, time stance, and ordinary result. Name the support relied on. Stop when this answers the working question. Do not require an EvidenceGraph, UTS row, registry, dashboard, definition set, series, or publication occurrence.
+State the discipline, intended use, one Characteristic, the ClaimScope, comparison or observation basis, time stance, and ordinary result. Name the support relied on. Stop when this answers the working question and any separately required check or explanation is complete. Do not require an EvidenceGraph, UTS row, registry, dashboard, definition set, series, or publication occurrence.
 
 #### C.21:5.2 - Measurement, comparison, or aggregation
 

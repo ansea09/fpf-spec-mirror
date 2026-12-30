@@ -6,12 +6,12 @@ section_id: "B.1.6:5"
 section_title: "Aggregation Rules"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.6/B.1.6__008_aggregation-rules.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.1.6 — Work-Resource Aggregation"
   - "B.1.6:5 — Aggregation Rules"
-line_start: 48977
-line_end: 49012
+line_start: 49026
+line_end: 49061
 dependencies:
   - "A.1"
   - "A.10"
@@ -47,7 +47,7 @@ keywords:
 
 **Measurement before aggregation.** Use an accepted measurement result to the extent that its subject, scope and the accounting rule warrant its inclusion. Raw meter output, indication, stock, attributed value, aggregation input and later efficiency verdict remain distinct.
 
-**What is shared?** For an additive total over two groups, subtract the value of their common contributions from the sum of the two totals. They entered the sum twice. With nonnegative contributions on the same basis, the union lies between the larger total and the sum. A ceiling at or above the sum holds even if the overlap is unknown. To allocate a shared use, apply the assignment rule and reconcile the shares to the amount being distributed. Distinct uses of one person, tool or meter can each contribute.
+**What is shared?** For an additive total over two groups, subtract the value of their common contributions from the sum of the two totals. They entered the sum twice. With nonnegative contributions on the same basis, the union lies between the larger total and the sum. A ceiling at or above the sum holds even if the overlap is unknown. For shares, apply the assignment rule and reconcile the result to the amount distributed. If you must design that rule, first separate any use traceable to individual jobs. For the rest, check whether the agreement sets the shares. Where you can choose, trace how each job draws on the shared process. If use is proportional to a measurable quantity, multiply the shared amount by each job’s share of the total of that quantity, provided the total is positive. For a fixed shared cost, seek an agreed split or give the joint amount pending a choice. A total alone leaves that split open. Distinct uses of one person, tool or meter can each contribute.
 
 **What remains available?** For an interchangeable stock, start with the opening quantity. Add usable receipts and deduct withdrawals and losses as they occur. For a new commitment, free stock equals stock on hand less the amount still held exclusively for earlier commitments. When a withdrawal fulfils a reservation, reduce both stock on hand and the outstanding reservation by the amount used against it. The free amount stays the same. A withdrawal beyond the reservation draws on the free amount. Release unused stock only when the applicable terms allow it. A forecast of a receipt can support a conditional plan. To count on that receipt, establish what secures it by the time of use.
 
@@ -55,13 +55,13 @@ For capacity that becomes available again after use, compare simultaneous demand
 
 **What would we pay for again?** For a decision now, start from what is still usable. Which preparation, execution, assessment, transition and recovery work remains under each option? Count a common setup once if it actually serves the selected trials together. Include any repeat a change of version, state or timing requires. To compare creating the alternatives from a common start, put back their respective preparation costs (C.31.ASAP §4.3, C.42 §§4.5 and 5.1).
 
-For example, selection and acceptance each use the same trial. The test consumes six machine-hours, including two for setup. The two reviews use no further machine time. Count six machine-hours. A required repeat with the same setup adds four, or six if the rig must be reset. Allocating some of that charge to acceptance leaves the total unchanged.
+For a repeat, establish which preparation remains usable and whether another job can share it (§6).
 
 **Return to the choice.** For additive costs, include a shared setup once if the chosen tests still require it. Count unavoidable future commitments under both options, even with no tests. Equal charges cancel in the difference but still count against each option’s limit. Compare with the cost of recovering earlier observations and establishing what they still warrant (B.1.5.CM §4.1). When choosing a combination of methods, C.40 §4.11.2 counts each new trial once even when several changes call for it.
 
 **Apply the agreed rule.** Give the resulting value and qualifications (§5.1). A claim about who performed the aggregation needs its own grounds.
 
-**Uncertainty and provenance.** Propagate measurement, model and conversion uncertainty under the rule where it affects the result or use. Use jointly possible inputs. A bound covering even more combinations can establish compliance. Its excess alone cannot establish a violation. Propagate a shared calibration error across the readings it affects. Keep the necessary sources and derivations recoverable (§5.1). A planned amount retains its planning basis. Keep resource readiness under A.15.5.
+**Uncertainty and provenance.** Propagate measurement, model and conversion uncertainty under the rule where it affects the result or use. Use jointly possible inputs. A bound covering even more combinations can establish compliance. Its excess alone cannot establish a violation. For a common calibration error, vary the same error across all affected readings in each calculation. An equal additive error can cancel in a difference and accumulate in a sum. Keep the necessary sources and derivations recoverable (§5.1). A planned amount retains its planning basis. Keep resource readiness under A.15.5.
 
 **Efficiency and yield.** Establish the quantities, direction of comparison and scope of the ratio. For total output per unit of resource, combine the outputs and the inputs separately on their respective bases. Divide only for a positive input total. For disjoint activities with additive quantities and positive inputs, each output equals its input times its own yield. Hence the combined yield weights each yield by its share of the input. If several activities serve the same output or share inputs, establish their joint totals first. A change in the mix alone can move the combined yield. Use B.2 for a remaining question of whole identity.
 

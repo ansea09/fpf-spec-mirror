@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.11.OP.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.11.OP — Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory"
-line_start: 32280
-line_end: 32561
+line_start: 32415
+line_end: 32690
 dependencies:
   - "A.10"
   - "A.11"
@@ -61,13 +61,7 @@ For a proposed inquiry whose worth is still open, use `C.11.DUA` to compare what
 
 For ordinary use, a short explanation of the decision and what depends on it suffices. Keep a record when another participant needs one.
 
-**Examples of contributions to check before adopting a rule.**
-
-- A team has added a second status update before a repair decision. Every possible status leaves the same repair action, and no later user relies on the duplicate update.
-- A laboratory considers a bounded probe that leaves today's setup unchanged but can determine which of two methods will be used next week.
-- A release route contains both a deterministic build step that creates the selected publication and an assurance check whose evidence is consumed by the release decision.
-
-For each proposal, identify which work depends on the step and how. That tells you where to look for the consequence of leaving it out, even if today’s decision stays the same.
+Even if the immediate decision stays the same or none is due, could omitting the step cost someone a result, the grounds to rely on it, a means of recovery or a later choice? Trace the contribution to the work that needs it and the last time it can help (§4.1).
 
 **What goes wrong if missed.** Steps accumulate because each sounds prudent. They take time from the work they were meant to support. The opposite error removes exploration, deterministic realization, safety evidence, recovery support or a discriminating cue because the next administrative action stays the same.
 
@@ -117,7 +111,7 @@ A contribution can justify keeping a step available. Before insisting on it, est
 #### A.11.OP:4.1 - Name the use and nearest substantive horizon
 
 1. State which step someone proposes to make mandatory, in which work and on which occasions. Check what the participants have already agreed to deliver or perform (§4.4).
-2. Trace the proposed step to the nearest decision, resulting change, use of evidence or recovery that depends on it. Identify who relies on that contribution and by when.
+2. Follow what the step supplies, changes or prevents. Trace each contribution to the nearest decision, required result, use of evidence or recovery that depends on it. A duplicate message to a dispatcher can be the only warning a later shift receives. Identify who relies on that contribution and by when.
 3. Ask what the participants could still do if they left the step out. Include available results and any alternatives that will remain available. If several steps could go, ask what would happen without them together. A record of completion matters here only if a further use relies on what it certifies.
 
 The nearest substantive horizon is not necessarily the next event. It may include a later decision when the dependency from the present result to that decision is stated. End it before any further use whose receiver and dependency have not been named.
@@ -132,7 +126,7 @@ The nearest substantive horizon is not necessarily the next event. It may includ
 
 **Test the step and then the rule.** Compare the work with and without the step on the occasion in question. Check how far any earlier result still serves each affected use (C.19.2). For example, a stored calculation can settle a design choice while an agreement to repeat the calculation independently still calls for work. Establish what the agreement covers (§4.4).
 
-For a recurring method, identify the occasions on which omission would cost someone a result, a choice or the means to verify or recover. Ask what the performer can observe **before** deciding to skip the step. Take a case where it is safe to omit the step. Could the performer see the same signs in a case where omission would cause that loss? If so, find a better way to distinguish the cases or keep the protection for both. If the performer can distinguish them in time, specify when to perform the step and how to handle an uncertain case.
+For a recurring method, identify the occasions on which omission would cost someone a result, a choice or the means to verify or recover. Ask what the performer can observe **before** deciding to skip the step. Take a case where it is safe to omit the step. Could the performer see the same signs in a case where omission would cause that loss? If so, work back from the loss to an earlier sign. Check that the performer can learn of it and act in time even without the step. Skipping an inspection can remove the only warning of the defect. If cases remain indistinguishable, look for protection the performer can provide across all of them. If the performer can distinguish them in time, specify when to perform the step and how to handle an uncertain case.
 
 Before prescribing one operation, consider leaving the means to the performer. If another available way provides the same result and protection in time, what would be lost by allowing it? Before making several steps optional, check the omissions that would then be allowed together. Two steps may each replace the other. If the result requires one of them, require a sufficient alternative and check who can provide it. Keep a common means where repetition or comparison itself requires one. C.42 §4.1 develops the change across all affected uses.
 
@@ -220,7 +214,7 @@ Once that change takes effect, the technician can use the original. If the chang
 
 **Example of a recovery aid.** After an interruption, a progress marker tells the analyst where to resume a long analysis. Without it, the analyst could repeat completed work or miss an unfinished part. On a short job where the analyst can already see where to resume, the marker is optional.
 
-**Example of a distinction that changes the remedy.** A team has chosen a Method with a check that would have caught a fault. Did its instructions call for the check? Did the team perform it in the Work under review? If the instructions omit the agreed check, correct them. If they specify it and the team skipped it, find out why they skipped it. A report used to choose the remedy needs to distinguish the Method, its description and its performance.
+**Example of a distinction that changes the remedy.** A team has chosen a Method with a check that would have caught a fault. Compare the instructions available to the team at the time with the agreed check. Trace the team’s actions through the observations or test records for this job. If the records are inconclusive, look for evidence of the check itself or ask the team. Leave performance open if the evidence still falls short. If the instructions omit the agreed check, correct them. If they specify it and the team skipped it, find out why they skipped it. A report used to choose the remedy needs to distinguish the Method, its description and its performance.
 
 #### A.11.OP:5.5 - Speculative compliance without a receiver
 
@@ -262,7 +256,7 @@ Scope: **Universal** for the cross-domain admission question governed by this pa
 | Anti-pattern | What fails | Repair |
 | --- | --- | --- |
 | **Fewest steps wins** | Deterministic realization, exploration, assurance, or recovery is deleted because it adds work. | Apply all three branches and compare substantive consequences, not step count. |
-| **Next-click horizon** | A probe is judged useless because it changes a later decision rather than the next administrative action. | End the horizon at the nearest named substantive receiver and state the dependency. |
+| **Next-click horizon** | A probe is judged useless because it changes a later decision rather than the next administrative action. | Follow each contribution to its nearest substantive use and state the dependency. Include the later choice or recovery if it still depends on this step (§4.1). |
 | **Infinite downstream usefulness** | A step stays mandatory because it might help an unnamed future user. | Identify the decision, result, assurance or recovery that depends on it. Where none does, leave it optional within the discretion available. |
 | **Administrative self-receiver** | A receipt is justified because it updates the route state that exists only to carry the receipt. | Name a subject decision or reliance outside the process for recording completion. |
 | **Fabricated alternatives for deterministic work** | A build or transformation step must invent outcome branches to look decision-relevant. | Identify what it produces and when that result would otherwise be missing. |

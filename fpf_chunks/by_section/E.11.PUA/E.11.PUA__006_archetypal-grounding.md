@@ -6,12 +6,12 @@ section_id: "E.11.PUA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.PUA/E.11.PUA__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.11.PUA — Apply a Selected Pattern and Use Its Result in the Original Work"
   - "E.11.PUA:5 — Archetypal Grounding"
-line_start: 128420
-line_end: 128503
+line_start: 128841
+line_end: 128924
 dependencies:
   - "A.13"
   - "A.15"
@@ -38,7 +38,7 @@ keywords:
 
 #### E.11.PUA:5.1 - Episteme result: a usable problem card
 
-A team has a vague recurring pump-failure concern and asks whether it can be articulated well enough to guide later method selection. In cheap ordinary use it can say, "Use C.22.2 to make a usable problem card," then state the bounded concern, affected entity, obstacle, stakes, evidence state, and honest next use. Those contents can leave the exact C.22.2 `ProblemCard` episteme and `selectedPatternApplicationFlowResult` position recoverable without stating or recording either one. Name them explicitly only when a nearby kind confusion or named reliance requires replay; C.22.2 and C.2.1 still govern the episteme.
+A team has a vague recurring pump-failure concern and asks whether it can be articulated well enough to guide later method selection. For a first attempt the team can say, "Use C.22.2 to make a usable problem card," then ask who needs the pump to do what. Suppose the crew needs a minimum flow throughout a filling cycle. Look in the filling procedure for the intended flow and when it matters. If the minimum for successful filling is unclear, vary the flow in a model or an authorised trial and check when filling can still proceed as intended. Treat an estimate from those cases as provisional. Compare the readings with the estimated minimum for filling. Allow for uncertainty in both the readings and the estimate. Check any agreed minimum separately over the period it covers. If the team later tests a remedy, compare performance before and after it under comparable conditions. Check which cycles and intervals the readings cover. To claim success throughout a cycle, account for the gaps between readings. A low reading can justify investigating the meter as well as the pump. State the bounded concern, affected entity, obstacle, stakes, criterion, evidence state and next use. Those contents can leave the exact C.22.2 `ProblemCard` episteme and `selectedPatternApplicationFlowResult` position recoverable without stating or recording either one. Name them explicitly only when a nearby kind confusion or named reliance requires replay; C.22.2 and C.2.1 still govern the episteme.
 
 If the card did not exist before this exercise and the team claims that the drafting episode first constituted it, identify the dated drafting `U.Work`, the card's C.2.1 identity rule, the actual changes, and the local A.15.PROD entity-identity-inception claim. That claim establishes the card's Work-attributed inception, not by itself that the card is this PUA use's result.
 
@@ -58,7 +58,7 @@ E.11.PUR governs the identity and content of one `PatternUseRecommendation@Conte
 
 If the recommendation participates in later planning, state how its content is used and retain the applicable predicate, A.6.1 binding, or supported local claim that establishes this participation. Identify exact source and receiving flow positions only when the receiving question needs the selected E.18 organization; an asserted crossing between independently identified TFS values retains the direct relation and endpoint bindings required by E.18.NET. If a required basis is missing, keep the recommendation and plan distinct and state the corresponding unresolved claim or binding. Neither the recommendation nor the plan becomes the machined component expected from downstream subject work.
 
-**Build-the-builder recognition case.** An executable compiler edition occupies one exact result-bearing position (`FlowPositionRef`) in a compiler-build TFS and participates at one exact compiler-use position (`FlowPositionRef`) in a separately identified program-compilation TFS through a direct compiler-use relation occurrence. Its applicable predicate identifies that occurrence; the compiler edition keeps its kind. Use E.18 when either TFS-local position is unresolved; use E.18.NET when the question is how the separately identified build and compilation TFS values form a network, including a recursive one.
+**Build-the-builder recognition case.** Which compiler did the build produce, and which did the next job run? Compare the build output with the executable actually selected for that compilation, allowing for another installed version or reuse of an earlier output. Suppose the next job actually ran the edition produced. To credit a particular build with supplying it, trace the copy used back to that build. An executable compiler edition occupies one exact result-bearing position (`FlowPositionRef`) in a compiler-build TFS and participates at one exact compiler-use position (`FlowPositionRef`) in a separately identified program-compilation TFS through a direct compiler-use relation occurrence. Its applicable predicate identifies that occurrence; the compiler edition keeps its kind. Use E.18 when either TFS-local position is unresolved; use E.18.NET when the question is how the separately identified build and compilation TFS values form a network, including a recursive one.
 
 With no compiler-use kind or predicate, return `missing-governor`; with undecided case facts, keep the relation open; with a false predicate, assert no compiler-use occurrence; with an obtaining occurrence but a missing endpoint binding, return `missing-endpoint-binding` and name that binding. None of these branches permits calling the compiler edition the second flow's input by label alone.
 
@@ -100,7 +100,7 @@ A completed lesson, assessment plan, or filled record cannot occupy the learned-
 
 #### E.11.PUA:5.4 - Pre-existing result: inspection does not reproduce it
 
-A maintenance engineer inspects an installed pump that predates the current pattern use. Current measurements may ground the pump for a compatibility question only through the exact measurement, observation, diagnostic, or evidence-use relations defined by the applicable patterns; the historical production claim lies outside the basis.
+A maintenance engineer inspects an installed pump that predates the current pattern use. For a proposed coupling, for instance, use the interface drawings or specifications to find the mating dimensions and permitted fits. For each fit, calculate the possible clearance or interference from the two mating dimensions. For measured parts include measurement uncertainty. Compare the resulting range with the specified limits. A range crossing a limit can leave dimensional compatibility open. Current measurements can support a compatibility claim about the pump only through the exact measurement, observation, diagnostic, or evidence-use relations defined by the applicable patterns; the historical production claim lies outside the basis.
 
 State the present grounding and its direct basis; use `PreExistingResultGroundingFinding@Context` and its exact `GroundingBasisPair` values when a named reliance needs that addressable account. An inspection note or record may describe the pump and support evidence use, but it cannot replace the physical pump or occupy the expected subject-result position. Keep producing-work provenance absent. The current inspection neither manufactures the pump nor proves how it was manufactured. If the direct grounding relation cannot be recovered, return that blocker instead of treating inspection proximity as grounding.
 

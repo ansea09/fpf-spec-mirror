@@ -6,12 +6,12 @@ section_id: "C.41:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41/C.41__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.41 — Select Checklist Questions for a Work Result"
   - "C.41:4 — Solution"
-line_start: 108397
-line_end: 108448
+line_start: 108757
+line_end: 108808
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -29,7 +29,7 @@ What must someone establish, explain or decide about the result? Recover intende
 
 #### C.41:4.1 - Recover the work and the consequential difference
 
-Begin with the proposal itself. [Return its expected effects to the person choosing the plan](https://fpf.tools/C.41.OF:4.1). What could they prevent now that a later inspection could only reveal?
+For a finding about work already done, start with what the recipient wants to know. Trace the event to anyone who could have observed it or to a record it could have left. Check which other outcomes would fit that evidence. When planning work, start with the action proposed or, if none has been proposed, with the intended result in use or what someone has undertaken to supply. Trace a possible omission back to an action that could prevent it. [Show the person choosing the plan what to expect from that action](https://fpf.tools/C.41.OF:4.1). What could they prevent now that a later inspection could only reveal?
 
 Work back from what the recipient must do. Which condition could change the finding, the decision or its grounds? When could an omission still be corrected in time for the recipient to use the result? Find where that condition was established or could have been lost. Compare reports of failures with the work from which they were drawn. Who could recognise a failure there? Which ones would reach the record? Ask earlier if a timely answer could save work.
 
@@ -43,7 +43,7 @@ Why does this characteristic matter? When the procedure affects the conclusion, 
 
 #### C.41:4.2 - Propose questions and test their contribution
 
-**How can we obtain the questions?** Use the least costly source that can supply the missing distinction. For a specified obligation, extract its terms. For a recurrent failure, ask a practitioner where even work meeting those terms can fail. If coverage is uncertain, [construct a revealing contrast](https://fpf.tools/C.40:4.6) or ask a generator for one. What could we omit while keeping every current answer favourable? If the procedure repairs that omission, when might the repair be unavailable? Follow the effect into use. Judge proposed questions against that use, including which answers to expect on each side of the contrast. [Challenge doubtful criteria](https://fpf.tools/C.41.QC:4.2). Count the effort of judging and combining suggestions. Stop generating them when another round is unlikely to change the work enough to warrant that effort.
+**How can we obtain the questions?** Use the least costly source that can supply the missing distinction. For a specified obligation, extract its terms. For a recurrent failure, ask a practitioner where even work meeting those terms can fail. If coverage is uncertain, [construct a revealing contrast](https://fpf.tools/C.40:4.6) or ask a generator for one. Try omitting a contribution the recipient relies on. Could every current answer still count as satisfactory, or could the remaining evidence still support the same report? If the procedure repairs that omission, when might the repair be unavailable? Follow the effect into use. Trace the difference to something the user could inspect, obtain or work out in time. Ask about that condition in the terms of the job. If a user would have to invent the inspection or reasoning, supply it or point to a usable method (C.41.TF §4.1). Judge each proposal by the answers the evidence warrants in both cases and what those answers let the user do. [Challenge doubtful criteria](https://fpf.tools/C.41.QC:4.2). Count the effort of judging and combining suggestions. Stop generating them when another round is unlikely to change the work enough to warrant that effort.
 
 To compare two lists, look for a difference in what they ask or count as a pass. Could the work pass one list and fail the other? Which judgement is warranted? Even where they admit the same work, compare what they prompt and the effort to use them. Split a question when one reply would conceal which findings to report, which grounds support them or who needs to do what. Combine questions when one reply preserves what each user needs and saves enough work. Keep any separate checks still required. If only the observation is shared, keep the separate questions and use the observation for both.
 

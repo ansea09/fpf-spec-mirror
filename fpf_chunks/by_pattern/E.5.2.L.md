@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.5.2.L.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.5.2.L — Languages, Expressions and Interpretation"
-line_start: 119885
-line_end: 119988
+line_start: 120273
+line_end: 120376
 dependencies:
   - "A.6.3.RT"
   - "C.2.1"
@@ -26,7 +26,7 @@ keywords:
 
 ### E.5.2.L:1 - Problem frame
 
-Use this pattern when the question concerns how someone can form an expression, read it, or use it to identify an entity. An engineer may need to select the notation for a calculation, compare two specifications, or identify equipment from a code. Start with the expression and what the recipient needs from it. When colleagues already understand an ordinary instruction in the same way and can act on it, that can suffice for carrying it out. A question about what the issuer meant or which equipment the code designated may still be open.
+Use this pattern when the question concerns how someone can form an expression, read it, or use it to identify an entity. An engineer may need to select the notation for a calculation, compare two specifications, or identify equipment from a code. Start with what the recipient needs from the expression and inspect it if you have it. To choose a notation before writing, try a step the recipient needs to perform. Which things must they distinguish or put together? Try expressing that distinction or operation under the candidate conventions (§4.1 and A.6.3.RT.OE). Check how the intended reader could use the result. When colleagues already understand an ordinary instruction in the same way and can act on it, that can suffice for carrying it out. A question about what the issuer meant or which equipment the code designated may still be open.
 
 ### E.5.2.L:2 - Problem
 
@@ -92,7 +92,7 @@ The added criteria entail the preceding criteria for the same individual: Refere
 
 ### E.5.2.L:6 - Bias-Annotation
 
-A published grammar makes formal conventions easy to inspect. In a workplace, people can learn a convention through use. Ask which new constructions they accept and how they read them when the answer matters. Shared spelling or agreement on a familiar example can conceal a difference elsewhere.
+A published grammar makes formal conventions easy to inspect. In a workplace, people can learn a convention through use. When the answer matters, ask which new constructions they accept and how they read them. Start with a familiar expression. Try changing a part, moving it or combining it with another expression. If you already suspect a difference in conventions, choose a change they would treat differently. Check formation and reading separately. Shared spelling or agreement on a familiar example can conceal a difference elsewhere.
 
 ### E.5.2.L:7 - Conformance Checklist
 
@@ -103,7 +103,7 @@ A published grammar makes formal conventions easy to inspect. In a workplace, pe
 
 ### E.5.2.L:8 - Common Anti-Patterns and How to Avoid Them
 
-Routing a job because the printed code matches can send it to the wrong equipment. Resolve the designation under the applicable assignment. Treating a more formal wording as a stricter rule can also change a decision without warrant. Apply B.5.MR:4.2 to the rules as models of the same inquiry. Show that at least one performance satisfies the revised rule, that every performance it permits meets the earlier requirements under the same interpretation, and that a formerly possible answer to the question is now excluded.
+Routing a job because the printed code matches can send it to the wrong equipment. Resolve the designation under the applicable assignment. Treating a more formal wording as a stricter rule can also change a decision without warrant. Apply B.5.MR:4.2 to the rules as models of the same inquiry. Show that at least one performance satisfies the revised rule, that every performance it permits also satisfies the earlier rule under the same interpretation, and that a formerly possible answer to the question is now excluded.
 
 ### E.5.2.L:9 - Consequences
 

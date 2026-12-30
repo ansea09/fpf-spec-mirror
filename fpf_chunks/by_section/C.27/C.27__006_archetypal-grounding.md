@@ -6,12 +6,12 @@ section_id: "C.27:4"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27/C.27__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.27 — Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change"
   - "C.27:4 — Archetypal Grounding"
-line_start: 75876
-line_end: 75962
+line_start: 76030
+line_end: 76116
 dependencies:
   - "A.10"
   - "A.3.3"
@@ -93,7 +93,7 @@ Source claim: “Slowing rollout for two weeks will keep CheckoutSystem-1 inside
 
 Apply §3.1 to the proposed change of setting. Use the exact slow-rollout claim as `sourceTemporalClaimRef`, its two-week cadence claim under C.27.TA as `positiveTemporalAspectClaimRef` and the separate C.26.3 envelope claim for this A.1 System. The proposal delays feature availability. Service demand can continue.
 
-What would establish that “the engineer slowed the rollout”? Find the engineer’s actual change to the release setting and when it took effect. If the team simply issued the assignment and no one used that setting, the plan can still enter the comparison. The attribution needs its own evidence ([§3.2](https://fpf.tools/C.27:3.2)).
+What would establish that “the engineer slowed the rollout”? Find the engineer’s actual change to the release setting and when it took effect. If the claim concerns the pace of deployment, follow the releases too. Could another limit already have held them below the new cap? Compare the observed pace with the pace to expect under the old setting. Check how releases would have been scheduled within that cap and whether demand or other constraints would also have differed (C.28). If the team simply issued the assignment and no one used that setting, the plan can still enter the comparison. The attribution needs its own evidence ([§3.2](https://fpf.tools/C.27:3.2)).
 
 The proposal and bounds let the team compare scenarios. To choose this one on the grounds that it preserves viability, establish what the slower rollout does to the constrained quantities **throughout** those weeks, including effects that could defeat it. A C.26.3 analysis can already supply this result. For spot checks try §3.5. Reconsider if demand, disturbances, bounds or the rollout change. If the effect is still uncertain, a limited trial needs its own authority and risk decision.
 
@@ -117,7 +117,7 @@ Comparable records before and during the scheduled period can establish a change
 | Does A improve faster than B? | Separate trend and intervention, match baselines, effort and windows. Check hidden costs before generalizing. | G.9, C.16, C.28 for cause |
 | Equal final scores | How long to adapt, at what cost in effort, rework, recovery and validity? | G.9 |
 | Velocity rose after becoming the target | Separate changed work, gaming, selection and proxy divergence. | C.16, E.13, C.28 for cause |
-| Does higher team throughput imply organizational agility? | Check aggregation, mix and continuity across bearers. What licenses the transfer (§5)? Every team can raise output yet be unable to switch products. | C.18.1 for a scale variable |
+| Does higher team throughput imply organizational agility? | Take a change the organisation needs to handle, such as switching products. Trace an actual or proposed request through the teams. Who can change course, what else must move with them and when can the organisation deliver? Check which work and teams entered each total and how it was formed (§5). Every team can raise output yet be unable to switch products. | C.18.1 for a scale variable |
 | Adoption after incentives stop | Identify what sustains it, how long and what would defeat it. | §3.3 |
 | Transfer a recovery policy | Where do the old and proposed policies overlap? Which responses remain untried? | Evaluation or control |
 | Faster processing of orders, invoices, shipments and tickets | Trace interactions and queues before combining rates. | Object-centric evidence |
@@ -126,7 +126,7 @@ Comparable records before and during the scheduled period can establish a change
 | Shortlist arrived earlier | Faster narrowing can lose novelty, diversity or frontier coverage. | C.17–C.19 |
 | Will twice the resources double the improvement? | Identify the variable, range, probes, elasticity and parity. | C.18.1, G.9 |
 | More releases but worse recovery and higher demand | Check hidden cost and whether to brake. | C.26.3, C.25, harm and safety |
-| Can we halve review time for a regulated release? | Time saved leaves the grounds for release open. | Legal, quality, safety and gate requirements |
+| Can we halve review time for a regulated release? | Check whether the shorter review can still establish each ground for release in time. | Applicable legal provisions, quality and safety criteria, and the release rule |
 | “The process is agile.” | Recover the local meaning before asking about braking or redirection. | A.6.P |
 | “This chapter accelerates orientation.” | Stop at ordinary prose unless used to explain a change, decide, compare, promise or intervene. | §0 |
 | Dashboards, probes, tokens or active sensing | Start with measurement, planning, evidence and control. | C.26 for a residual QL question |

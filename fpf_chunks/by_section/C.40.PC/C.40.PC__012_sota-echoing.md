@@ -6,12 +6,12 @@ section_id: "C.40.PC:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.PC/C.40.PC__012_sota-echoing.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.40.PC — Construct a Worthwhile Problem and Proposed Contribution"
   - "C.40.PC:11 — SoTA-Echoing"
-line_start: 106203
-line_end: 106216
+line_start: 106563
+line_end: 106576
 dependencies:
   - "A.15.9"
   - "A.2.3"
@@ -34,7 +34,7 @@ keywords:
 
 **Can the offer change the brief?** We **adapt** the return from a tentative design to the problem in [Dorst and Cross (2001), §3, Fig. 5](https://sites.cc.gatech.edu/classes/AY2018/cs8803cc_spring/research_papers/Dorst_Cross2001.pdf#page=11) and its extension to the brief and later projects in [*Co-evolution and emergence in design* (2019), §§2–3](https://www.sciencedirect.com/science/article/pii/S0142694X19300614). Those observations and arguments warrant looking again. They cannot show that this user values the new possibility.
 
-**What would count as success?** We **adopt** the separation of promise content, delivery and evaluation in [A.2.3 §4.3](https://fpf.tools/A.2.3:4.3). Our additional move is to replace the supplier while preserving the delivery, then supply each missing condition in turn (§§4.1, 4.5). This can expose a requirement on who develops an ability and a separate obstacle to benefit (§5.1). It costs another comparison where the distinction matters. It warrants a revised question even before anyone makes a promise. Actual effects still need evidence from the work.
+**What would count as success?** We **adopt** the separation of promise content, delivery and evaluation in [A.2.3 §4.3](https://fpf.tools/A.2.3:4.3). Our additional move is to replace the supplier while preserving the delivery, then vary what else the recipient has to work with, separately where possible and together where one change entails another (§§4.1, 4.5). This can reveal who needs to develop an ability and what else prevents the recipient from benefiting (§5.1). It costs another comparison where the distinction matters. It warrants a revised question even before anyone makes a promise. Actual effects still need evidence from the work.
 
 **Reopen.** Reopen the affected move if current practice supplies a better low-burden way to expose false need, overpromised benefit, or consequential missing participants while preserving a usable first return; or if a relied-on source changes the problem, value, or promise boundary.
 

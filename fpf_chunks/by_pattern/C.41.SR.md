@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.41.SR.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.41.SR — Reconcile Checklist Results Across Shared Work"
-line_start: 109060
-line_end: 109247
+line_start: 109420
+line_end: 109607
 dependencies:
   - "A.10"
   - "B.1.5"
@@ -77,13 +77,13 @@ Choose the communication arrangement for its consumers. An exchange can suffice 
 
 #### C.41.SR:4.2 - Test how the contributions support the whole
 
-**Work back from the decision.** For each acceptable way of obtaining the whole, identify what must hold together. Start with what the recipient must be able to do. At each connection, what must one participant supply for the next to do their part? Check meaning, timing, access and joint demands (§4.4). Ask which local answers establish these conditions for the same occasion. If all the answers could stay true while a required connection fails, identify what varies and obtain grounds for that connection.
+**Work back from the shared conclusion or decision.** For each acceptable way of obtaining the whole, identify what must hold together. Start with what the recipient must be able to do. At each connection, what must one participant supply for the next to do their part? Check meaning, timing, access and joint demands (§4.4). Ask which local answers establish these conditions for the same occasion. If all the answers could stay true while a required connection fails, identify what varies and obtain grounds for that connection.
 
-**Is some complete alternative feasible?** Establish that at least one situation fits the evidence. If none does, examine the conflict before drawing a conclusion. For each remaining situation, which alternatives would meet all the conditions? If every situation admits at least one, some way exists in each. If none admits any, the answer is No. One failed requirement common to all alternatives suffices to prove No. If some situations admit a solution and others do not, look for evidence that would settle the difference. Tell the decision maker what the local answers already establish.
+**Is some complete alternative feasible?** Establish that at least one situation fits the evidence. If none does, examine the conflict before drawing a conclusion. For each remaining situation, which alternatives would meet all the conditions? If every situation admits at least one, some way exists in each. If none admits any, the answer is No. For instance, one prerequisite shared by all alternatives rules them all out if it fails in every situation still compatible with the evidence. If some situations admit a solution and others do not, look for evidence that would settle the difference. Tell the decision maker what the local answers already establish.
 
 **Can we choose how to proceed?** Several alternatives can cover all situations while each fails somewhere. If someone has to commit now, find a way that works across the situations they cannot yet distinguish. It may include obtaining information and choosing later where the terms permit. [Check who can choose what together](https://fpf.tools/C.32.LCA:4.4). A promise to support a choice by the recipient requires keeping every promised option available until that choice. If you can wait for more evidence, group the situations again by what the person making the next commitment will know then. Could that person face the same choice without knowing which earlier arrangement was made? Try one instruction for each set of circumstances that person still cannot tell apart. Check those instructions together, including the resources each earlier arrangement leaves. If none work together, revisit the earlier choices too (§5.1).
 
-Recover the connection independently of checklist nesting. What enabled the work, what constrained it and what merely described it? For physical composition, identify the actual part and whole. What does each observation establish for each conclusion? [Trace separate judgements to their sources](https://fpf.tools/C.41.QC:4.2). Two assessments of the same observation still leave us with one observation. For independent observations, establish how each was obtained. Trace changes in a shared premise to every claim using it.
+Start with the work behind the entries, whatever their arrangement. Trace what a performer needs, what enables or limits the work and which contributions must reach the next participant. Check each proposed connection against those conditions. For a report of completed work, distinguish what was described from what actually reached the recipient. Nesting in a checklist can also reflect who reports to whom. For physical composition, identify the actual part and whole. What does each observation establish for each conclusion? [Trace separate judgements to their sources](https://fpf.tools/C.41.QC:4.2). Two assessments of the same observation still leave us with one observation. For independent observations, establish how each was obtained. Trace changes in a shared premise to every claim using it.
 
 The construction of an encompassing Method determines which local Methods it admits. [FPF B.1.5](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#b15---gamma_method---order-sensitive-method-composition-and-work-enactment) explains the composition distinction; its consequence here is to examine the whole's conditions when interpreting constituent work. To explain an actual shared job, establish which performance was part of that Work and which Method it enacted. An outside service or an earlier conclusion can support the job through its result.
 
@@ -164,7 +164,7 @@ A central record can also shift maintenance work to whoever has the least author
 For the shared conclusion being used, inspect:
 
 - Which local claims support it, and do their subject, meaning and occasion match its use?
-- Which conditions and connections does the shared decision require, which do the available answers establish, and what, if anything, remains open?
+- Which conditions and connections does the shared conclusion or decision require, which do the available answers establish, and what, if anything, remains open?
 - Are missing arrangement, missing observation and substantive conflict distinguished?
 - Does each changed premise reopen the reliance it affects?
 - Can participants recover the next contribution in their working tools without unnecessary duplication?

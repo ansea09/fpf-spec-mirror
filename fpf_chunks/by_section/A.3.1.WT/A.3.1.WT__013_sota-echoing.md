@@ -6,12 +6,12 @@ section_id: "A.3.1.WT:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.WT/A.3.1.WT__013_sota-echoing.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.1.WT — Design and Interpret a Method Work Trial"
   - "A.3.1.WT:11 — SoTA-Echoing"
-line_start: 12151
-line_end: 12160
+line_start: 12270
+line_end: 12279
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -25,7 +25,7 @@ keywords:
 
 | Source | Contribution | Boundary and practitioner implication |
 | --- | --- | --- |
-| Yildirim, Campean, and Uddin, [function-modeling evaluation in industry practice](https://doi.org/10.1017/dsj.2026.10056) | The investigators traced how engineers used SSFD across different projects and interpreted the documented links between its use and reported benefits. **Adapt** the feedback difficulty to choose a trial that varies the response while preserving the main flow (§5.2). | The reports concern one automotive OEM and a larger methodology. A claim about the effect of changing SSFD alone, or about another workplace, requires grounds specific to that question. |
+| Yildirim, Campean, and Uddin, [function-modeling evaluation in industry practice](https://doi.org/10.1017/dsj.2026.10056) | The investigators traced how engineers used SSFD across different projects and interpreted the documented links between its use and reported benefits. **Adapt** the feedback difficulty to compare the commands the controller should issue, keeping the main flow fixed where feasible (§5.2). | The reports concern one automotive OEM and a larger methodology. A claim about the effect of changing SSFD alone, or about another workplace, requires grounds specific to that question. |
 | Tsai, Zdravkovic, and Söder, [DBE-design Method action research](https://doi.org/10.1007/s10270-022-01068-z) | In §3.3 the cycles of action research inform a design for a health-services ecosystem. **Adapt** by recovering the starting arrangement and changes at each cycle (§4.1, step 8). | The evaluation is ex ante and case-specific; it establishes neither long-term effect nor transfer to the other elicited domains. |
 | Faludi, Yiu, and Agogino, [empirical tests of sustainable-design Methods](https://doi.org/10.1017/dsj.2020.17) | **Adapt** the comparison of individual activities and ways of thinking. Reopen a participant’s overall rating when the next trial changes one activity (§4.1, step 9). | Immediate self-report establishes neither long-term product results, causal superiority, nor the effectiveness of recombined variants. |
 | Türker, Hierons, Barlas et al., [Incomplete Adaptive Distinguishing Sequences for Non-deterministic FSMs](https://eprints.whiterose.ac.uk/id/eprint/200869/1/Adaptive_Distinguishing_Set_of_NFSMs_accepted.pdf), 2023, Definition 3.4 | An adaptive test defined at both states separates them when the two sets of possible complete input and output traces have no trace in common. | **Adapt** in §4.1.1. Require a common feasible next test while the chooser cannot tell the situations apart. Compare what can actually reach the recipient. A summary can erase the separation. |

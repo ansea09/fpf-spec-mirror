@@ -6,12 +6,12 @@ section_id: "F.14:10"
 section_title: "Worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.14/F.14__011_worked-cases.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.14 — Anti-Explosion Control for System-Role and Status Name Families"
   - "F.14:10 — Worked cases"
-line_start: 150067
-line_end: 150136
+line_start: 150494
+line_end: 150563
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -94,14 +94,14 @@ Candidate family: `EvidenceRole`, `RequirementRole`, `StandardRole`, `SourceRole
 Result:
 
 * No work-facing system-role kind is recovered from suffix alone.
-* Route each recovered claim separately: bounded evidence reliance goes to A.10; an actual named assurance claim goes to B.3; description-use ambiguity goes to E.10.D2 for recovery only; and publication occurrence, form, or carrier goes to E.24.PUB. For `RequirementRole`, ask what the entry lets its reader conclude. In a register, “reply by Friday” could record a request or an accepted deadline. Find who requested a reply and who, if anyone, undertook to deliver it. Use E.10:0.2b.1 and the direct pattern for the request, commitment, standard, source, access or policy use. If none exists, return `missing-governor`.
+* Route each recovered claim separately: bounded evidence reliance goes to A.10; an actual named assurance claim goes to B.3; description-use ambiguity goes to E.10.D2 for recovery only; and publication occurrence, form, or carrier goes to E.24.PUB. For `RequirementRole`, ask what the entry lets its reader conclude. In a register, “reply by Friday” could record a request, an accepted deadline or when the following operation needs the reply. Find out what depends on the date. Identify who, if anyone, proposed it, requested a reply by then or undertook to meet it. Use E.10:0.2b.1 and the direct pattern for the use, proposal, request, commitment, standard, source, access or policy in question. If none exists, return `missing-governor`.
 * A durable name may be admitted for the recovered relation, but not as a local system-role kind.
 
 #### F.14:10.5 - Same spelling across two local-sense bases
 
 A plant team uses `Operator` for one local system-role kind. An access-control team uses `Operator` for one permission grouping. Recover both independently under their direct patterns; neither spelling nor organizational proximity makes them one value.
 
-If each expression serves its local readers at no greater total cost than the alternatives, keep both for those uses. Otherwise apply F.8 to the local choice. For readers who encounter both meanings, check whether they can distinguish them where it matters. If a cross-local naming use needs a semantic correspondence, resolve the two exact F.17 `SchemeSenseCell` endpoints and test the proposed F.9 relation. Cite a Bridge only when its predicate obtains, then state the use direction, rule, tolerated loss, polarity, and reliance separately.
+If each expression serves its local readers at no greater total cost than the alternatives, keep both for those uses. Otherwise apply F.8 to the local choice. Where readers encounter both meanings, test the instructions they will use. For example, use the duty rule and shift list to find who should respond and the access policy and relevant assignments to find who may open the file. Even when the same person qualifies, can readers recover the grounds they need for each answer? Try a change to one assignment that the other rules permit. If a cross-local naming use needs a semantic correspondence, resolve the two exact F.17 `SchemeSenseCell` endpoints and test the proposed F.9 relation. Cite a Bridge only when its predicate obtains, then state the use direction, rule, tolerated loss, polarity, and reliance separately.
 
 A Bridge, NameCard, cell, or row imports no access permission as `U.SystemRoleAssignment`, capability, authority, or performed Work. Publish an F.17 row only when the public or durable reuse threshold independently holds.
 
@@ -111,7 +111,7 @@ A project says: "Vasya is an engineer, he works on musical robots, and he is als
 
 Result:
 
-* Ordinary prose may remain `robotics engineer and musician` or `engineer-musician` when the reader needs only an informal identification by occupation. If the reader needs to know who teaches the robots, retain that action and its performer. Create no Tech kind merely to explain the phrase, and do not require a `SystemRole` suffix in ordinary prose.
+* Ordinary prose may remain `engineer and musician` when the reader needs only an informal identification by occupation. If the reader needs to know who teaches the robots, retain that action and its performer. Create no Tech kind merely to explain the phrase, and do not require a `SystemRole` suffix in ordinary prose.
 * If the sentence supports a load-bearing FPF claim, apply E.10.ROLE and recover only the supported branch: for example, a local system-role kind and classification, an assignment occurrence, a capability, a participation or contribution relation, a Method or Work claim, or a finding that no pattern yet defines the needed claim. Do not infer two kinds from the two nouns.
 * Any claim about an engineering or music-teaching Method, robot-training Work, or performed music Work stays under its direct pattern and remains separate from the ordinary phrase. Such a claim does not by itself justify a system-role-kind name.
 * A durable qualified system-role-kind name becomes a candidate only after A.2 with C.3 independently admits that exact local kind through its candidate domain, operative work-facing membership condition, member/non-member boundary, and continuity rule.

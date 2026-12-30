@@ -6,12 +6,12 @@ section_id: "G.10:7"
 section_title: "Archetypal grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.10/G.10__008_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.10 — SoTA Pack Shipping"
   - "G.10:7 — Archetypal grounding"
-line_start: 159599
-line_end: 159610
+line_start: 160085
+line_end: 160096
 dependencies:
   - "A.10"
   - "A.15.3"
@@ -56,12 +56,12 @@ keywords:
 ### G.10:7 - Archetypal grounding
 
 **World‑plane (benchmark shipping).**
-A team working within a CG-Frame ships QD archive results (for example, from MAP-Elites-class or CMA-ME-class methods), a declared selector outcome derived from them, and generator-family results (for example, from POET-class environment generation). The shipped `SoTA‑Pack(Core)` cites the CHR/CAL packs and records the QD/OEE extension-required pins through the extension blocks so downstream parity and refresh can locate the affected `PathSliceId`s and reconsider their dependent uses.
+A team working within a CG-Frame ships QD archive results (for example, from MAP-Elites-class or CMA-ME-class methods), a declared selector outcome derived from them, and generator-family results (for example, from POET-class environment generation). Suppose the recipient wants to know whether a new run produced at least one design that passed both specified tests. Some entries came from earlier runs. Start with any candidate that the production records attribute to the new run. Check its origin and follow both test results back to that design (G.8 §6). One such success suffices. To rule it out for the run, account for all its designs, including any the archive discarded. If the evidence stops at the retained entries, limit the conclusion accordingly. If the test concerns a particular manufactured item, check the identity of that item as well. A count of occupied cells leaves both the origin and the test results open. The shipped `SoTA‑Pack(Core)` cites the CHR/CAL packs and records the QD/OEE extension-required pins through the extension blocks so downstream parity and refresh can locate the affected `PathSliceId`s and reconsider their dependent uses.
 
 **Episteme‑plane (synthesis shipping).**
-A collection manager opens a published review to choose a way to record the sound of an unamplified singer. One method records score entries and one records the sound in the room. The review admits both for documenting a rehearsal and identifies what each captures. To hear an improvised note the singer adds to the written part, choose the room recording and check where to place the microphone so it picks up the singer.
+A collection manager opens a published review to choose a way to record the sound of an unamplified singer. One method copies the written part into a catalogue. The other records the sound in the room. The review admits both for documenting a rehearsal and identifies what each captures. For hearing departures from the score, what establishes that the voice will be audible over the accompaniment? If relying on a trial, cite the passage and recording conditions. A report that a recording was made leaves audibility open. A reader with access can listen for the relevant notes and check whether the conditions match the intended use.
 
-To make a review of this kind useful in another rehearsal, publish which methods were admitted and what each can preserve. Score entry and a room recording remain options for documenting the rehearsal even though only the recording serves the manager’s immediate listening purpose. In a CG‑Frame the team delivers the admissible methods with the literature review and synthesis on which the selection rests. Here the shipped pack carries the CN/CG spec references, evidence path citations and an account of how the result was obtained. A downstream selector can retain both methods for documentation or just the recording for listening. If no method qualifies, preserve the actual G.5 outcome and its grounds. Recheck dependent uses when the synthesis or key references change.
+For the next rehearsal, tell readers what they can do with the results of each admitted method. The catalogue lets them look up the written part. A clear recording lets them hear the performance. To check for notes beyond the written part, establish which version the singer used and compare it with what they sang. Here the two records can be useful together. The difference alone leaves open whether the singer had planned the addition. In a CG‑Frame the team delivers the admissible methods with the literature review and synthesis on which the selection rests. Here the shipped pack carries the CN/CG spec references, evidence path citations and an account of how the result was obtained. A downstream selector may retain both methods for documentation. For listening alone the recording method can suffice if the evidence supports intelligible playback in the intended conditions. If no method qualifies, preserve the actual G.5 outcome and its grounds. Recheck dependent uses when the synthesis or key references change.
 
-For the G.5 §0.5 pump review, cite the two rows and their decision. ThresholdTrendReview and SpectralResidualReview both fit the 24-hour input and 30-minute budget. The decision gives no preference. For Friday’s job check availability and apply the agreed choice rule. If both fit, the planner can choose either when entrusted with the choice. If proposing a method from another trial, check its eligibility. A proposal to use two methods together still needs a decision to include both for the named use and grounds for their joint feasibility.
+For the G.5 §0.5 pump review, cite the two rows and their decision in the `Shortlist` declaration. Keep any archived trial of a third method separate from that selection. ThresholdTrendReview and SpectralResidualReview both fit the 24-hour input and 30-minute budget. The decision gives no preference. For Friday’s job check availability and apply the agreed choice rule. If both are available for that job, the rule permits either and the choice is entrusted to the planner, the planner may choose either. If proposing a method from another trial, check its eligibility. A proposal to use two methods together still needs a decision to include both for the named use and grounds for their joint feasibility.
 

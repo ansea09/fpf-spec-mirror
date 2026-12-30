@@ -6,12 +6,12 @@ section_id: "C.38:5"
 section_title: "Worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.38/C.38__006_worked-cases.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.38 — Construct Comparable Ways to Obtain One Result"
   - "C.38:5 — Worked cases"
-line_start: 95853
-line_end: 95878
+line_start: 96095
+line_end: 96120
 dependencies:
   - "A.10"
   - "A.15.9"
@@ -35,7 +35,7 @@ keywords:
 
 A project needs one accepted result: a named greenhouse configuration maintains the required temperature and humidity envelope through the next operating horizon. Its first list says *build*, *buy*, *provider*, and *AI*.
 
-The team resolves those labels into three materially different ways: integrate internally owned equipment and control Work; obtain a configurable control System and perform local integration and operation; or obtain a provider-operated climate-control result with continuing sensing, access, support, and exit dependence. An AI Agent may perform forecasting or tuning Work inside any way; it is not a peer arrangement kind.
+Work back from a change in humidity. Who could detect it, decide when to intervene and operate the equipment? Move the handover (§4.1). The greenhouse team could integrate its own equipment and run the control process. A vendor could deliver a configurable control system for local integration and operation. Or the provider could operate it and take responsibility for the agreed climate, subject to continuing provisions for sensing, access, support and exit. An AI agent might forecast conditions or tune a controller in any of these arrangements. The label alone leaves open who would do the rest.
 
 The same parity questions expose plant interfaces, commissioning evidence, response to sensor loss, maintenance, operating capability, data access, affected crops, support, and exit. For sensor loss, trace who would detect it and switch to a qualified fallback. Allow for provider delay and the plant’s response time. Check that temperature and humidity stay in range through the transition and subsequent operation. Use the engineering methods for the actual bounds and the assurance claim. `C.38` supplies only the same-result formation and comparison, then hands the finite set to `C.11`. After a choice, the first unsupported realization branch returns to the direct Systems Engineering Method.
 
@@ -43,11 +43,11 @@ The same parity questions expose plant interfaces, commissioning evidence, respo
 
 A music project commissions a particular performance and a recording from which a later learner can recover the order and interval between two groups’ entries and where they stood relative to one another. Before the performance it compares local capture, a specialist mobile team and the venue’s service for that same use. An earlier rehearsal can help test a proposed recording method. The commissioned performance still lies ahead.
 
-For each way the team asks how the later learner could establish both relations, what they would have permission to use and which parts of the proposal still need testing. The team can send the alternatives to `C.11` before the performance.
+For each way the team follows both the sound and the placement information from the performers to the material the learner would be allowed to inspect. Check whether the learner could identify both entries on a common time scale, allowing for any difference in recording delays. Try exchanging the groups’ positions in thought. If the received material could be identical, seek a record of placement for that performance. Check what could be tried at rehearsal and what still needs testing at the performance. The team can send the alternatives to `C.11` before the performance.
 
-After the performance the learner can retrieve two time-aligned tracks identified with that run and labelled by group. Both start before either group enters, and the first musical entry of each group can be identified on its track. Subtract the difference in channel delays from the difference in recorded onset times. Equal delays cancel here. To date each entry on an external clock, also establish its clock and delay corrections or sufficiently tight bounds. If the delay difference is uncertain, check whether the resulting interval bounds still settle the required order and timing. The recorder took the two groups’ feeds directly and saved no positions. The same pair of tracks is compatible with either group on the left. A cue sheet recording the actual placements for that performance may settle the remaining question if the learner can match it to the tracks and access it on the agreed terms. If a single annotated recording was ordered, use the sheet to complete that recording. If the existing material already meets the agreed terms, the order needs no further production. If placement cannot be recovered, record that limit.
+After the performance the learner can retrieve two time-aligned tracks identified with that run and labelled by group. Both start before either group enters, and the first musical entry of each group can be identified on its track. Call the groups A and B. Subtract A’s recorded entry time from B’s. Do the same for their channel delays, again taking B minus A. Subtract the delay difference from the recorded time difference. A negative result means B entered earlier. Equal delays cancel here. To date each entry on an external clock, also establish its clock and delay corrections or sufficiently tight bounds. If the delay difference is uncertain, check whether the resulting interval bounds still settle the required order and timing. The recorder took the two groups’ feeds directly and saved no positions. The same pair of tracks is compatible with either group on the left. A cue sheet recording the actual placements for that performance may settle the remaining question if the learner can match it to the tracks and access it on the agreed terms. If a single annotated recording was ordered, use the sheet to complete that recording. If the existing material already meets the agreed terms, the order needs no further production. If placement cannot be recovered, record that limit.
 
-The production Method governs capture, use rights and acceptance of the recording. If the commission also calls for a learner who can interpret a later recording independently, examine that learner’s work. When a tutor identifies both entries, the learner may still measure the interval. The measurement leaves open whether the learner could identify the entries unaided. If devising a rule for future recordings is also commissioned, the learner can choose how to distinguish an entry from a tuning sound and justify when the rule applies.
+The production Method governs capture, use rights and acceptance of the recording. If the commission also calls for a learner who can interpret a later recording independently, examine that learner’s work. When a tutor identifies both entries, the learner may still measure the interval. The measurement leaves open whether the learner could identify the entries unaided. If devising a rule for future recordings is also commissioned, ask the learner to propose and justify a rule for identifying entries. If the task includes noticing what could be mistaken for an entry, wait for that attempt before asking how the rule handles a tuning sound. To teach this after their attempt, compare passages whose roles are known from the performance plan and confirmation by the performers. Look for a cue also available on future recordings. Where the same audible cue can mark either event, try a cue from the conductor’s record or state where the evidence runs out.
 
 #### C.38:5.3 - Direct Method-base stop
 

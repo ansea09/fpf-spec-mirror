@@ -6,12 +6,12 @@ section_id: "C.37.CF:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.CF/C.37.CF__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.37.CF — Compare Content and Form Changes"
   - "C.37.CF:4 — Solution"
-line_start: 95161
-line_end: 95239
+line_start: 95377
+line_end: 95457
 dependencies:
   - "A.3.2.DE"
   - "C.2.8"
@@ -29,13 +29,13 @@ Compare the description change at the receiving use, separate the available cont
 
 Name the reader or consuming system, the Method or candidate account, the intended action or decision, and the result and stop the description should let the reader recover. Keep the task facts, relevant source conditions, tools and opportunity to act comparable.
 
-State what has to survive for the action, including applicability, uncertainty, result, stops and grounds for returning to a source. Compare what readers can infer in each version using its stated conventions. Can the same situation now lead to a different warranted action or explanation? Check the effect of a missing condition, an added link or an altered order ([C.37.MP §4.4](https://fpf.tools/C.37.MP:4.4)). Record changes of notation, arrangement, salience, navigation or interaction separately.
+Trace the work from what that reader has at the start to the result they need. At each step find out what they must recognise, obtain, choose or justify. Include when to use the method, what remains uncertain, where to stop and when to return to a source. Compare what readers can infer in each version using its stated conventions. Can the same situation now lead to a different warranted action or explanation? Check the effect of a missing condition, an added link or an altered order ([C.37.MP §4.4](https://fpf.tools/C.37.MP:4.4)). Record changes of notation, arrangement, salience, navigation or interaction separately.
 
-Use A.6.3.RT when a change of representation language or reasoning medium affects the operation. For a formal rule and its explanation in words, [try to recover the work from each](https://fpf.tools/A.6.3.RT.OE.LR:4.4.1). Within one language and medium, use the relevant comparison of wording, narrative or omitted distinctions. These findings establish what is available to compare. Improved performance needs its own evidence. If the Method's reusable semantics also changed, retain the A.3.1.MV identity/variant question and bound the description comparison accordingly.
+Use A.6.3.RT when a change of representation language or reasoning medium affects the operation. For a formal rule and its explanation in words, [try to recover the work from each](https://fpf.tools/A.6.3.RT.OE.LR:4.4.1). Within one language and medium, use the relevant comparison of wording, narrative or omitted distinctions. A reader can explain a formula exactly and still put the wrong events into it. Follow the choice of subject through the calculation and back to the work, as in §5.4. Try changing the notation while keeping the interpretation fixed. Then keep the notation and test another reading of what its terms denote. If the reader has to devise a way to calculate or act, check where each text gives them that move. These findings establish what is available to compare. Improved performance needs its own evidence. If the Method's reusable semantics also changed, retain the A.3.1.MV identity/variant question and bound the description comparison accordingly.
 
 #### C.37.CF:4.2 - Choose the smallest informative contrasts
 
-When only content changed in a fixed form, compare those two versions. When only form changed and the relevant content is preserved, compare those two forms.
+Try carrying out the same job in both versions. Where one gives the reader an answer, check whether the other supplies the premises and an operation to get it. Compare how the answers could be justified as well as which ones are possible. Use the two versions directly when the relevant content changed in a fixed form or the form changed for the same content.
 
 When both changed and you need to distinguish their contributions, use:
 
@@ -46,7 +46,7 @@ When both changed and you need to distinguish their contributions, use:
 | C | Same revised content as B | Proposed | C against B: the form difference at the revised content. |
 | D, conditional | Prior | Proposed | D against A isolates form at the prior content. C against D isolates content in the proposed form. |
 
-A, B and C give two local contrasts. If B is unavailable, try A, D and C. To ask whether the effect of form depends on content, compare the difference between C and B with the difference between D and A on the same scale. With only three cells the missing fourth can change that answer. Four cells alone supply neither replication nor causal identification.
+A, B and C give two local contrasts. If B is unavailable, try A, D and C. To ask whether the effect of form depends on content, compare the difference between C and B with the difference between D and A on the same scale. With only three cells the missing fourth can change that answer. Use a scale on which both differences and their comparison have meaning. With classifications alone, compare the transitions themselves. Four cells alone supply neither replication nor causal identification.
 
 If a cell cannot be constructed without changing another load-bearing feature, say so. A bundle comparison may still support a local choice. Do not describe it as an isolated content or form result.
 
@@ -64,13 +64,15 @@ When the question is how much selected structure the reader can extract, use [`C
 
 Keep a design estimate separate from an actual recovery observation or a mapped formal estimate. A response establishes what was returned in that trial. Attribute recovery or application to the reader when their observed work and the help available support that inference. A correct answer of unknown origin can still serve its intended use while authorship stays open. One response reaching a proven upper bound establishes attainability of that maximum. To estimate reliability across a population, justify how the observations represent it.
 
-Before interpreting a correct answer, recover what each reader received. Work back from the answer to the choice you want to assess. When was it still open? Did the presentation [pick the things to compare](https://fpf.tools/C.2.8:4.3)? Did a tool perform the comparison the reader devised or suggest it? [Who chose the cue](https://fpf.tools/A.15.11:4.5)? Following a supplied rule can be exactly the intended use.
+Before interpreting a correct answer, recover what each reader received. Include any information given in the choice and ordering of the task materials. For a question about the contribution of the explanation itself, try the task also with readers who have comparable preparation, tools and task material but do not receive that explanation. Keep any guidance they would normally have and account for previous exposure. If the success might come from familiar words alone, keep the words and change what the participants can do with the things they name (§5.4). Work back from the answer to the choice you want to assess. When was it still open? Did the presentation [pick the things to compare](https://fpf.tools/C.2.8:4.3)? Did a tool perform the comparison the reader devised or suggest it? [Who chose the cue](https://fpf.tools/A.15.11:4.5)? Following a supplied rule can be exactly the intended use.
 
 **Did a demonstration change the content?** [Set the illustrative details aside](https://fpf.tools/E.8:4.2.1.3). What could make the demonstrated answer fail within the intended range? Can the reader justify the answer throughout, or determine when and how to choose another operation? If only the demonstration supplied the decisive condition or inference, restore that contribution in the general explanation. To study the help from seeing the operation performed, keep that explanation available in both versions and vary the demonstration. An observed benefit on the demonstrated task can leave independent use elsewhere open.
 
 A stronger claim may be that the reader can turn a general method into a rule for work in a discipline. Give the reader the general method and material from that discipline. Leave the consequential modeling choices open. Ask them to construct and justify a rule that another practitioner could apply. Where plausible rules remain and their difference matters, use a change that distinguishes them. A justified construction can already cover the variations in the commission. A request for an actual trial also requires its execution. An illustration of the principle or a fresh set of numbers for an already specified calculation provides different evidence. B.5.MR:4.3 explains how to test a claim that someone used a transdisciplinary principle (L3) to construct a repeatable rule for a discipline (L2).
 
 If the comparison also concerns selecting the general approach, start a later trial with a new request in the relevant practice. Use an unfamiliar field when the claim includes that transfer. Before pointing out a type or picking the decisive records, let the reader say which concept bears on the request, derive the objects and relations to look for, and find out whether they obtain here. For example, a request to substantiate a catalogue entry can lead the reader to trace the independence of two accounts. Another request may ask only what one account says and be settled from that copy. When the brief named independence or supplied the decisive pair of accounts, the response can show what the reader did with that help. To assess their own selection, leave that choice open on subsequent, separated occasions with the help permitted in the real work.
+
+To learn where readers get stuck, compare what they can report or explain with what they do. Check the order. A question before the attempt can teach the move. Asked afterwards, it can elicit something the reader learnt from the attempt. Where reports give only separate totals for the same people, work out how many must have had both outcomes and how many could have (§5.5, A.6.3 §4.5).
 
 A missing basis leaves the affected conclusion open. A result under changed conditions can support that use within the conditions examined.
 
@@ -82,7 +84,7 @@ In AI probes, keep the model, supplied context and available tools recoverable w
 
 #### C.37.CF:4.4 - When testing a changed-condition return
 
-**Which change would reveal what the reader can revise?** Start with a condition readers have missed or might overlook. To find one, work back from the action to its requirements (§4.1). Where does each version give them? Look for a condition missing from one version or one the reader must retrieve separately or infer before acting. Apply the rule with that condition and again omitting it. If both give the initial answer, look for a permissible change that defeats the condition while the other requirements still hold ([C.37.MP §4.4](https://fpf.tools/C.37.MP:4.4)). Follow its effects through the work. If the actions still agree, do the grounds or the need to return to a source differ? A reader can keep the right answer for a reason that has just failed. If the two readings agree throughout on everything the user needs, this difference alone gives no reason to add a trial. Carry out any trial the agreement requires.
+**Which change would reveal what the reader can revise?** Start with a condition readers have missed or might overlook. To find one, work back from what the reader must do or explain. What makes the action possible, permitted or obligatory? Trace the grounds for the action or explanation in each version (§4.1). Look for a condition missing from one version or one the reader must retrieve separately or infer before acting. Apply the rule with that condition and again omitting it. If both give the initial answer, try a case where the condition fails. Choose the remaining facts so that the difference could affect the answer or its grounds ([C.37.MP §4.4](https://fpf.tools/C.37.MP:4.4)). If you cannot vary that fact alone, follow what else would have to change with it. Compare the readings on that attainable combination. Follow the effects through the work. If the actions still agree, do the grounds or the need to return to a source differ? A reader can keep the right answer for a reason that has just failed. If the two readings agree throughout on everything the user needs, this difference alone gives no reason to add a trial. Carry out any trial the agreement requires.
 
 Keep the initial response before disclosing the change. To see how the reader **handles a warning**, give it and follow the revision to the next use. To see whether they **notice the need**, let them encounter the changed material in the course of the work. [Asking what to revise can supply the warning](https://fpf.tools/C.28.CM:4.6.2). To assess who **devised the comparison**, trace who proposed the alternatives and chose the premise to vary, including any earlier help.
 

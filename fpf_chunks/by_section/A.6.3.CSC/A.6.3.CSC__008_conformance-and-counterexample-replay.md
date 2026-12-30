@@ -6,12 +6,12 @@ section_id: "A.6.3.CSC:7"
 section_title: "Conformance and counterexample replay"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.CSC/A.6.3.CSC__008_conformance-and-counterexample-replay.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.3.CSC — Controlled Semantic Coarsening: Shorten an Account for a Bounded Use"
   - "A.6.3.CSC:7 — Conformance and counterexample replay"
-line_start: 21823
-line_end: 21866
+line_start: 21945
+line_end: 21988
 dependencies:
   - "A.15"
   - "A.20"
@@ -32,7 +32,7 @@ keywords:
 
 ### A.6.3.CSC:7 - Conformance and counterexample replay
 
-A check is retained only if it changes the next admissible use, blocks a concrete overclaim, or preserves the source-return path.
+Keep checks needed to establish a requested fact, comparison or justification, and any check required in its own right. Retain an additional check when it can change the next admissible use, block a concrete overclaim or preserve the source-return path.
 
 #### A.6.3.CSC:7.1 - CSC-Core
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.28.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.28 — CausalUse-CAL: Causal-Use Questions, Identification, and Realizability"
-line_start: 76638
-line_end: 77524
+line_start: 76792
+line_end: 77678
 dependencies:
   - "A.10"
   - "A.15"
@@ -372,11 +372,11 @@ With only these margins and freely assignable probability mass, every such h and
 
 **Can the evidence settle the claim?** Hold fixed the laws supplied by the observations and experiments and every justified assumption. First establish that at least one model fits. If none does, resolve the conflict in the premises. Is the target defined in every compatible model? If it is undefined in some, identify the missing condition or agree a question that applies throughout. For a defined target, try to construct two permitted models that agree on these laws and differ on the target. One such pair defeats identification. More observations of the very same laws cannot separate them. To establish point identification, show that the target has the same value in every compatible model. For a threshold, ask whether compatible answers could fall on opposite sides, including equality on the side specified by the rule (§5.2).
 
-For a supplied causal model, [derive the consequence by replacing the selected mechanisms](https://fpf.tools/C.28.MR:4.3). Keep the other mechanisms and joint input law. Solve the relations needed by the query and [compare the alternatives within each account](https://fpf.tools/C.28.MR:4.5). Observing the output can change which inputs we consider possible. Forcing that output changes how it is produced. See §5.2 and [F.0.2:5.5][fpf-f0-2-5-5-ref] for the use of that distinction when comparing explanations.
+For a supplied causal model, [derive the consequence by replacing the selected mechanisms](https://fpf.tools/C.28.MR:4.3). Keep the other mechanisms and joint input law. Solve the relations needed by the query and [compare the alternatives within each account](https://fpf.tools/C.28.MR:4.5). An observed output can rule out inputs that could not produce it under the procedure in use at the time. Even when all inputs remain possible, their relative support can change. With prior weights and a probability model for the observation, update those weights by the likelihoods (C.28.MR §5.1). Forcing the output changes how it is produced. To learn about an earlier input from a later observation, follow the possible inputs through the actual intervention and recording steps (C.26.1 §4.4). See §5.2 and [F.0.2:5.5][fpf-f0-2-5-5-ref] for the use of that distinction when comparing explanations.
 
 #### C.28:4.5 - Counterfactual sampling realizability
 
-Use this result to answer whether a declared target distribution can be sampled under current constraints. [Raghavan and Bareinboim, 2025, Definition 3.4 and Theorem 3.5](https://proceedings.iclr.cc/paper_files/paper/2025/file/e59c4efcaed615db8911fecb84c1d51b-Paper-Conference.pdf) give a construction-or-failure decision for their graph and available-action setting. The result is prospective: it does not say that sampling was planned, performed, or yielded data.
+Use this result to answer whether a declared target distribution can be sampled under current constraints. Unpack one required draw. Match its outcomes to units, assignments and any earlier history they must share. Compare these demands with the permitted operations and accessible histories. For a proposed way of drawing, follow the assignments and any selection of cases through to the joint distribution they produce. Show why it agrees with the target under the stated assumptions. A conflict can defeat one procedure. Check the other permitted constructions before ruling out sampling itself. [Raghavan and Bareinboim, 2025, Definition 3.4 and Theorem 3.5](https://proceedings.iclr.cc/paper_files/paper/2025/file/e59c4efcaed615db8911fecb84c1d51b-Paper-Conference.pdf) give a construction-or-failure decision for their graph and available-action setting. The result is prospective: it does not say that sampling was planned, performed, or yielded data.
 
 ```text
 CounterfactualSamplingRealizabilityResult:
@@ -497,7 +497,7 @@ CausalTransportabilityResult:
   unresolvedAssumptionRefs?
 ```
 
-Identify every endpoint dimension that differs in the current claim. Population, domain, environment, data-generating regime, and semantic scheme answer different questions. A shared label does not establish transportability; a semantic Bridge is added only when its F.9 relation independently obtains.
+Compare how cases enter, how work is assigned and done, and how outcomes are recorded in each setting. Include cases that can enter only one setting. For a proposed use, follow the arrangements planned for it. Identify every endpoint dimension that differs in the current claim. Could the same action face a different load, or the same outcome be recorded differently? Locate the estimates, comparisons or other steps that rely on the old conditions. Population, domain, environment, data-generating regime, and semantic scheme answer different questions. A shared label does not establish transportability; a semantic Bridge is added only when its F.9 relation independently obtains.
 
 **Off-policy evaluation.** Follow the new policy from the target starting conditions. Can the logs support its actions at the histories it could reach? At each choice check comparability, support for the proposed actions, their effect on the next observations and transfer to the target. Where coverage ends, use a justified model, give bounds or leave that part open.
 
@@ -539,7 +539,7 @@ CausalVariableRepresentationRecord:
 
 When the outcome is an aggregate, establish how its constituents contribute to the outcome the question asks about. When the intervention itself is specified on an aggregate, establish which changes to its constituents count as implementing it. Follow the permitted implementations to the requested outcome under the retained mechanisms. If their answers differ, identify the intended implementation, justify the distribution over implementations, or give the supported range. If every permitted implementation meets the required threshold, that bound can answer the question. State the interventions and queries for which the representation preserves the required conclusion.
 
-To challenge an abstraction, keep the proposed representation fixed. Can a difference it hides alter an admissible intervention, the response along a later path or the answer at a longer horizon? Recover that difference or limit the representation to the questions it preserves (§5.3).
+To challenge an abstraction, keep the proposed representation fixed. Find what the representation treats alike. Work back through its construction to the observations, possible states or ways of intervening that it combines. Test which hidden differences can alter an admissible intervention, the response along a later path or the answer at a longer horizon. Recover that difference or limit the representation to the questions it preserves (§5.3).
 
 #### C.28:4.7 - Graph and calculus names
 
@@ -618,7 +618,7 @@ For each live alternative explanation, identify a difference that can reach the 
 - `unsupported`: an established gap or conflict defeats the proposed justification. This can leave the effect itself open.
 - `undecided`: whether the grounds suffice is still open. State what remains to be settled.
 
-For `undecided`, consider seeking evidence, abstaining or using a non-causal result. Apply the receiving decision conditions separately within the supported limits. Even “report association only” leaves the decision to publish, choose or deploy to the recipient.
+For `undecided`, consider seeking evidence, abstaining or using a non-causal result. For a decision, trace any finding you can support to its proposed use. Check what that use needs beyond the finding, which rules apply and who can act. Even “report association only” leaves open whether to publish, choose or deploy and who may do so.
 
 #### C.28:4.10 - Causal action policy class
 
@@ -666,7 +666,7 @@ Thus the condition is also necessary for a guarantee across all populations admi
 
 To design **one** rule we can evaluate, use its actual chances again. When d is nonnegative, follow with probability d and assign each fixed action a with probability `cₐ`. When `d = −b < 0`, each `cₐ` is at least b because `cₐ − b` is a probability. With probability `(K − 1)b` switch uniformly among the other actions. Assign each fixed action a with the remaining weights `cₐ − b`. These weights sum to `1 − (K − 1)b`, and the switch restores b to each action except the proposal. Check whether the resulting procedure is permitted and what information it needs to run (§5.4).
 
-**Bound the gain of one rule g over another h.** Keep the single-choice conditions above. Use one way of obtaining the proposal throughout. Take the ordinary choice N or the reply R under one specified request, available before the choice of rule can influence it. Use that same procedure for the proposal shares, the means n and mₐ and the gains Δ below. Equal frequencies of N and R can conceal different outcomes from following them ([C.28.CM §5.3](https://fpf.tools/C.28.CM:5.3)). For binary success, let pᵢ be the share proposing i and dᵢ the share proposing i **and** succeeding when that proposal is followed, both out of all jobs. Picture one row per proposal i and one column per action a. A cell is the share of all jobs in row i that would succeed under a. Its capacity is pᵢ. Each column totals mₐ and its diagonal cell is dₐ.
+**Bound the gain of one rule g over another h.** Keep the single-choice conditions above. Use one way of obtaining the proposal throughout. Take the ordinary choice N or the reply R under one specified request, available before the choice of rule can influence it. Use that same procedure for the proposal shares, the means n and mₐ and the gains Δ below. Equal frequencies of N and R can conceal different outcomes from following them ([C.28.CM §5.3](https://fpf.tools/C.28.CM:5.3)). For binary success, let pᵢ be the share proposing i and dᵢ the share proposing i **and** succeeding when that proposal is followed, both out of all jobs. Picture one row per proposal i and one column per action a. For equal weights, count jobs in row i that would succeed under a and divide by the number of jobs in the whole population. Enter that fraction in the cell. For unequal weights use the corresponding joint share. Its capacity is pᵢ. Each column totals mₐ and its diagonal cell is dₐ.
 
 Use shares throughout. For B equally weighted jobs, multiply all margins and capacities by B, including B(1 − pₐ) outside the diagonal. Require integer counts with row counts summing to B. Keep the coefficients below unchanged, allocate whole jobs and divide the final difference by B. For probabilities only the stated margins constrain allocations. For fixed unequal job weights use the whole-job calculation below.
 
@@ -732,7 +732,7 @@ Distinguish an obstacle to the offered justification from evidence against the c
 
 ### C.28:5 - Archetypal Grounding
 
-**System.** Higher completion among recipients of X than other eligible users in the same period gives a group difference. With recipients alone use :4.16. For deployment examine assignment, comparison and conditions of use.
+**System.** Higher completion among recipients of X than other eligible users in the same period gives a group difference. With recipients alone use :4.16. Before relying on the difference for deployment, compare the proposed use with the study. Check who would get X instead of what alternative, how it would be delivered and what would count as completion. Check what warrants attributing the difference to X (§§4.4, 4.9).
 
 **Counterfactual fairness.** For this claim after a policy change, recover the rung, estimand and extra identification assumptions. If using an estimate, check consistency too. Missing grounds reduce support even with more data. D.5 makes the audit judgement in `BiasAuditReport@Context`.
 
@@ -775,7 +775,7 @@ The two compatible models give different values of `E[Y|do(X=1)]-E[Y|do(X=0)]`. 
 
 For this stipulated population law with consistency and binary outcomes, every observed 0 under action 0 gives the interval `[0,1]`. So does every observed 1 under action 1. The mean gain therefore lies in `[0,1]`, with M0 and M1 attaining the endpoints. This rules out a negative mean effect but leaves open whether the mean improves by at least 0.25.
 
-An intervention changing X in the same target population would separate the predictions of M0 and M1. To establish what evidence we could obtain, check assignment, measurement and whether the intervention would preserve the other mechanisms (§§4.3–4.4).
+Set X to 1 throughout the same target population. M0 predicts a probability for Y = 1 of 0.5 and M1 predicts 1. Merely replacing X with an independent fair draw would leave the marginal probability of Y = 1 at 0.5 in both models. In that experiment, compare outcomes by assigned value. To establish what evidence we could obtain, check assignment, measurement and whether the intervention would preserve the other mechanisms (§§4.3–4.4).
 
 **Replayable sensor case: observation and intervention.** Let `H` denote binary high load and `S` a binary alarm. Stipulate `P(H=1)=0.5`, `P(S=1|H=1)=0.9` and `P(S=1|H=0)=0.1`. Bayes' rule gives `P(H=1|S=1)=0.9` and `P(H=1|S=0)=0.1`. These are observational questions about the stated joint distribution.
 
@@ -791,7 +791,7 @@ For the same past episode, conditioning on the alarm that actually sounded and t
 
 **Constructed non-DML estimate.** A randomized trial cites `random_assignment_identification_4`, `trial_data_8`, `DifferenceInMeansMethod_2`, `standard_error_result_5`, and its attrition sensitivity check. It needs no orthogonal-score, nuisance-model, or cross-fitting fields. The estimate supports only the declared population, outcome, assignment, and follow-up window.
 
-**Constructed representation case.** `WardStateRepresentation-4` derives three state variables from monitor traces through `WardStateAbstractionMethod-2`. Its intervention-validity result covers dosage interventions, its invariance result covers the two hospitals in the training and hold-out comparison, and its query-preservation result passes the declared one-step counterfactual query but fails the long-horizon query. Use the representation for that first query. Performance under a policy still needs identification and evidence for the target. Recheck preservation for a new hospital, sensor scheme or intervention family.
+**Testing a proposed representation.** A staffing record gives the hours available each day. Move some hours from the early shift to the late one without changing the total. Can the early shift still carry out the proposed intervention? If the answer changes, retain the timing or restrict the claim to what holds across the permitted allocations (§4.6). Even when both shifts can act, follow the change through later work. If a later answer changes, a representation adequate for the first decision may still fail for the longer horizon. For performance under a policy establish identification and evidence for the target. Check the correspondence again for another site, measurement scheme or family of interventions.
 
 An authenticated meter log can establish a reading when calibration, configuration and time match the question, even if the operator is unnamed. Two reports copied from that reading share one observation. Which additional fact would we need to attribute the reading to a named operator (§4.8)?
 
@@ -831,7 +831,7 @@ To switch A to C the dispatcher need only know whether B was proposed. Both othe
 | simulation used causally | “The validated model supports this conditional comparison. We have no field or intervention evidence from it.” |
 | metric-only fairness | “Disparity measured. Causal fairness open.” |
 | logged policy | “Evaluation covers these policies and overlap. Optimality open.” |
-| cross-rung benchmark | “Questions differ. Publish the bridge and loss, qualify parity or abstain.” |
+| cross-rung benchmark | “Trace each comparison to its question. State the grounds for carrying any part of the result across, and what remains open. Qualify parity or abstain.” |
 
 **What would it take to defend the stronger claim (§4.16)?**
 
@@ -857,7 +857,7 @@ Recover the question, support components, live threats, supported statement, uns
 1. The outcome, intervention or offered claim and the causal question it raises remain identifiable through to the supported answer and its limits.
 2. Every reference required by the current use resolves to the exact question, target or result defined at :4.0; a sentence-level triage can finish without such references.
 3. Data regime, identification, estimate, sampling realizability, performed sampling evidence, simulation, and transport remain distinct and may be combined.
-4. A downstream decision uses the causal-support result within its stated limits and checks its remaining conditions under the receiving pattern, as required by :4.9.
+4. Those using a causal-support result for a decision stay within its stated limits. They use the receiving pattern to check what else the decision needs and who may act (:4.9).
 5. For identification (§4.4), give the identifying expression or derivation, the bound on possible values or the obstruction to identification, as applicable. For a narrower supported use (§4.9), state what the evidence supports and what remains open.
 6. A causal estimate cites an identification or explicit design-based result. Method-family details appear only when that Method is selected.
 7. Resolve each relevant threat from available grounds or restrict the affected conclusion (§4.3).

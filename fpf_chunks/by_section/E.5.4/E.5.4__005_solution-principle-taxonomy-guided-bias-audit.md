@@ -6,12 +6,12 @@ section_id: "E.5.4:4"
 section_title: "Solution — Principle‑Taxonomy‑Guided Bias Audit"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.5.4/E.5.4__005_solution-principle-taxonomy-guided-bias-audit.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.5.4 — Cross‑Disciplinary Bias Audit"
   - "E.5.4:4 — Solution — Principle‑Taxonomy‑Guided Bias Audit"
-line_start: 120090
-line_end: 120105
+line_start: 120475
+line_end: 120490
 dependencies:
   - "E.3"
   - "E.5"
@@ -28,7 +28,7 @@ Match the grounds to the conclusion. A derivation together with a warranted inte
 
 **What does the available evidence settle here?** Interpret each finding for the subject, state and time it actually concerns. Trace what could have changed before the receiving decision. Combine findings by keeping the possibilities consistent with all their warranted implications for that decision. Establish that at least one such possibility exists. If none does, find which assumptions, observations or translations conflict before drawing a conclusion.
 
-Try to satisfy the receiving condition and to violate it while preserving the evidence. Ruling out violation establishes the condition. Ruling out satisfaction establishes its failure. If both are possible, compare what would differ between them. Can the recipient observe that difference in time? Reconsider all possibilities left by the answer. An agreed rule for acting under uncertainty may already settle what to do while the fact remains open. Other conditions and the authority to act still apply.
+Try to satisfy the receiving condition and to violate it while preserving the evidence. Ruling out violation establishes the condition. Ruling out satisfaction establishes its failure. If both are possible, compare what would differ between them. Can the recipient observe that difference in time? Reconsider all possibilities left by the answer. An agreed rule for acting under uncertainty may already settle what to do while the fact remains open. If tasked with finding a justified action, work out what each remaining possibility allows. Can one action serve them all with the time and means available? If it depends on a further reply, include any case in which that reply might not arrive in time. Keep a separate request to establish the fact open until answered or its limit reported. Other conditions and the authority to act still apply.
 
 **Test the boundary.** Which premise could fail in another discipline? Derive what would follow there. A single counterexample can rule out the proposed range. If an instance meets the stated conditions and contradicts a factual conclusion asserted for every such instance, revise that claim. For a normative rule, distinguish breaking the rule from a valid exception to it. An unauthorized release can show a violation. An authorized exception can disprove the claim that every release requires the same approval. To retain a narrower rule, name a condition the practitioner can establish independently of the promised result and show why the conclusion follows within it. A case outside the conditions can expose a limit to use. It can also defeat a separate promise that every intended recipient will meet those conditions. For a claim about frequency or average effect, examine what the observations support about that frequency or effect.
 

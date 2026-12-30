@@ -6,12 +6,12 @@ section_id: "G.0:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.0/G.0__001_intro.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.0 — Define Admissible Comparison and Aggregation for a Frame (CG-Spec)"
   - "G.0:intro — Intro"
-line_start: 154252
-line_end: 154261
+line_start: 154734
+line_end: 154743
 dependencies:
   - "A.10"
   - "A.17"
@@ -57,7 +57,7 @@ keywords:
 > **Status:** Stable
 
 **Tag.** Architectural pattern (foundational Standard; constrains G.1–G.5)
-**Stage.** *Design time.* Which comparisons can the recipient justify, about what and with which evidence? Use §4.5.1 to derive the basis if it is open. To use an established one, check the subjects, conditions and permitted operations in §§4.2–4.3.
+**Stage.** *Design time.* Start with the question the recipient needs to answer. Work back to the findings you would need to compare or combine. If someone has proposed an operation, try justifying it with the material available. Locate any missing observation, rule or ground for treating these results as comparable. Use §4.5.1 to derive the basis if it is open. To use an established one, check the subjects, conditions and permitted operations in §§4.2–4.3.
 **Primary output.** `CG‑Spec` specifies which comparisons and aggregations a `CG‑Frame` permits, independently of notation. Publish the specification and its edition pins in UTS for downstream reproducibility and RSCR.
 **Primary hooks.** `U.ClaimScope` (G), admitted task and object kinds, `entityOfConcern`, `SCP`, `MinimalEvidence`, `CNSpecRef`, `Γ‑fold`, `Φ(CL)` / `Φ_plane` policy pins, `UTS` publication (Name Cards + edition pins).
 

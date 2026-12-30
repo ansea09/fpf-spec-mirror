@@ -6,12 +6,12 @@ section_id: "F.18:8"
 section_title: "Anti-Patterns And Repairs"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.18/F.18__010_anti-patterns-and-repairs.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.18 — Local-First Unification Naming Protocol"
   - "F.18:8 — Anti-Patterns And Repairs"
-line_start: 153138
-line_end: 153151
+line_start: 153571
+line_end: 153584
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -51,7 +51,7 @@ keywords:
 | “Evidence role” for a report, source, or standard. | Turns an episteme or source-use relation into a work-facing classification or assignment. | Recover evidence-use, source-use, status-use, publication-use, or assurance-use relation. |
 | “Night operator role” when only schedule differs. | Bakes temporal admission into local-kind identity. | Keep the exact operator system-role kind; put the time window in the assignment, status, or WorkPlan. |
 | “Certified engineer role” when certification is evidence or admission. | Bakes capability evidence or admission into the kind name. | Keep `EngineerSystemRole` only when that exact local kind is admitted; record capability evidence, admission, or status relation separately. |
-| “Role-derived method” treated as a role-relation result. | Confuses role wording with Method identity. | Name the Method or Method family under A.3.1. If a separately identified `U.MethodDescription` episteme is current, name it separately under A.3.2 only when its exact `EntityOfConcern` is that Method; cite the exact system-role-kind or assignment requirement separately when it is current. |
+| “Role-derived method” treated as a role-relation result. | Confuses role wording with Method identity. | Name the Method or Method family under A.3.1. If a separately identified `U.MethodDescription` episteme is current, name it separately under A.3.2 only when its exact `EntityOfConcern` is that Method. If a rule restricts who may perform the Method, cite it separately and say which kind of role or actual assignment it calls for. |
 | "Method algebra" treated as the method or plan. | Confuses a mathematical or representation lens with exact method-side relations, their optional A.22-selected `MethodRelationStructure`, a MethodDescription, WorkPlan, or performed Work. | Before naming, recover the exact relation, optional selected structure, method description, `C.29` lens use, work plan, or work occurrence through the rule that identifies or tests that value. |
 | Action nominal, WBS element, or Work Package treated as performed work. | Function/method morphology or intended-work content is mistaken for one dated occurrence; a nearby result is folded into the work name. | Recover the exact `A.15.1` occurrence basis, apply `A.6.P.WMR` if the relation is still hidden, and name neighboring production claims, measurement results, evaluation results, delivery occurrences, and acceptance verdicts separately. |
 | Role-looking interface wording for API, port, or boundary. | Uses role morphology to avoid recovering port, signature, boundary, or interface-specific relation. | Use `A.6.RSIR` and the subject-pattern locator; name the recovered relation, signature, port, or bounded interface value only when its exact admission predicate is satisfied. |

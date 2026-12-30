@@ -6,12 +6,12 @@ section_id: "E.21:5"
 section_title: "Archetypal Grounding - worked slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.21/E.21__006_archetypal-grounding-worked-slices.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.21 — FPF Pattern-Quality Evaluation CharacteristicSpace"
   - "E.21:5 — Archetypal Grounding - worked slices"
-line_start: 140055
-line_end: 140182
+line_start: 140475
+line_end: 140602
 dependencies:
   - "A.17-A.19"
   - "A.19.ECS"
@@ -78,7 +78,7 @@ PrecisionRestorationProfile:
 
 | Coordinate | Value | ShortRationale |
 |---|---:|---|
-| `WorkingSituationAndUseBoundaryRecognizability` | `3` | The edition states the rule-reuse situation, first move, stop, and grounded background-reading boundary, so `2` understates recognition; `4` would require the missed harm and practical payoff to be early and explicit rather than inferred from the later case. |
+| `WorkingSituationAndUseBoundaryRecognizability` | `3` | The edition gives the occasion for reuse, first move, stop and background-reading boundary. These support more than `2`. It states the gain in traceability before the example. Only the last sentence introduces the decision about reopening. Readers have to infer how the pin helps them make that decision, which falls short of `4`. |
 | `EntityOfConcernAndClaimScopeStability` | `4` | Every sentence stays on a source rule reused by one decision, so `3` understates stability; `5` would overstate one simple case that does not exercise a changed or competing source. |
 | `PatternApplicationGuidance` | `2` | The reader can pin the edition and recover rule 7, so `1` would miss a usable operation. When an editorial update leaves rule 7 untouched, the final instruction still reopens the schedule. Following it cannot yield the required choice in that case, which rules out `3`. |
 | `ClosureAndBoundedNonUseRecoverability` | `2` | EX.1 gives an actual stop for a missing edition and excludes mere background reading, which exceeds `1`. Its return rule cannot identify when to leave a valid decision in force, so `3` would overstate it. |
@@ -131,7 +131,7 @@ E.21 finding:
   Closure test: Which alternative did the author check, on what current grounds, and what instruction does the comparison justify keeping or changing?
 ```
 
-The worked evaluation establishes what must change before someone follows EX.1 to decide whether to reopen an inspection schedule. Its deliberate defect serves the instructor’s exercise. To find out what a new evaluator has learned, examine that evaluator’s own judgement on the assigned material.
+The worked evaluation establishes what must change before someone follows EX.1 to decide whether to reopen an inspection schedule. Its deliberate defect serves the instructor’s exercise. To examine the new evaluator’s judgement, obtain it before revealing the defect or the worked evaluation. To assess learning, compare earlier work with the evaluator’s own judgement on a comparable task, accounting for prior exposure and help.
 
 **Precise names without a first move.** A pattern has precise Tech names and current source rows but no first user-facing action. Lower `PatternApplicationGuidance` for the missing action. Check separately whether readers can still recognise the situation and establish the practical gain. Current source rows cannot establish ordinary usability.
 
@@ -139,7 +139,7 @@ The worked evaluation establishes what must change before someone follows EX.1 t
 
 **Precision-restoration profile in a non-semio pattern.** A pattern tries to introduce a non-semio `EntityOfConcern` through a catalog of other claim kinds or objects outside its own subject. Its membership rule—outside this pattern's subject—does not explain which distinctions the reader needs. If the catalogue displaces the opening explanation, cap `EntityOfConcernPrimacyAndSemioBiasResistance` at `2` (§4.4a). If it only obstructs the later return to the action across sections, cap it at `3`.
 
-Lead with this pattern's own subject, first useful move, practitioner action, practical delta, and positive guidance. Add one local explanation, stop, or non-use boundary only when it passes F.19:4's full independent-ground, plausible-reader, contribution, and smallest-clear-correction test. Replace other copied doctrine with the relevant pattern ID and its concrete contribution. If the doctrine is distributed across sections, repair that distribution rather than only its sentences.
+Lead with this pattern's own subject, first useful move, practitioner action, practical delta, and positive guidance. Explain how to make and justify the first choice and when to stop. For an explicit caution or non-use boundary apply F.19:4’s test of independent grounds, reader plausibility, contribution and smallest clear correction. Replace other copied doctrine with the relevant pattern ID and its concrete contribution. If the doctrine is distributed across sections, repair that distribution rather than only its sentences.
 
 **Reference apparatus before Solution content.** A Solution can send a reader to the right pattern yet leave the subject or first action obscure. Apply §4.4a to the displacement. For application guidance and practical gain, identify what the reader can still do. Judge the use of the neighbouring pattern on the relation it actually supplies.
 
@@ -160,5 +160,5 @@ Repair by moving the evidence to the `E.21` result, `E.19` run record, README, T
 
 **Quality table without rationale.** A result gives values but no adjacent-value rationale. Recover or perform the judgement and supply `ShortRationale` under §4.3. Keep the evaluation in draft until the dependent value is established. Retain independently supported coordinate values. Lower the affected value only for an established weakness under its declared anchor; lowering an unsupported number does not supply the missing judgement.
 
-**Goodharted improvement.** A rewrite improves source refs and proof sketches but becomes hard to use, or treats every non-`5` coordinate as a defect to be fixed with more apparatus. Re-evaluate affordability, repair locality, proxy-for-value, and corpus ecology before stopping. When exceptional improvement is requested, look for a substantive improvement to the pattern. Additional proof alone does not provide it. Bound a no-proposal conclusion by the comparison in §4.7.
+**Goodharted improvement.** A rewrite improves source refs and proof sketches but becomes hard to use, or treats every non-`5` coordinate as a defect to be fixed with more apparatus. Re-evaluate affordability, repair locality, proxy-for-value, and corpus ecology before stopping. When exceptional improvement is requested, look for a substantive improvement to the pattern. Credit a proof that lets the intended reader justify a claim or establish a limit they could not establish before. More evidence of editorial diligence alone leaves that task unchanged. Bound a no-proposal conclusion by the comparison in §4.7.
 

@@ -3,15 +3,15 @@ chunk_kind: "child"
 pattern_id: "E.9"
 pattern_title: "Design-Rationale Record (DRR) for FPF Content Decisions"
 section_id: "E.9:5"
-section_title: "Archetypal Grounding (System / Episteme)"
+section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
-output_path: "by_section/E.9/E.9__007_archetypal-grounding-system-episteme.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+output_path: "by_section/E.9/E.9__007_archetypal-grounding.md"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.9 — Design-Rationale Record (DRR) for FPF Content Decisions"
-  - "E.9:5 — Archetypal Grounding (System / Episteme)"
-line_start: 122193
-line_end: 122232
+  - "E.9:5 — Archetypal Grounding"
+line_start: 122613
+line_end: 122649
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -36,12 +36,9 @@ dependencies:
 keywords:
 ---
 
-### E.9:5 - Archetypal Grounding (System / Episteme)
+### E.9:5 - Archetypal Grounding
 
-| Holon flavour | DRR analogue | Minimum kernel illustrated |
-|---------------|--------------|-----------------------------|
-| **`U.System`** (physical target) | The author compares options for a pump-motor change; the selected answer specifies brushless DC and exact control/maintenance loci. | The C.2.1 DRR episteme records inefficiency/plant-use problem, alternatives, energy-versus-cost/authority rationale, selected loci, control-schema and supplier consequences, and validation obligation. |
-| **`U.Episteme`** (knowledge target) | The author compares options for a theory revision; the selected answer specifies a new axiom and exact theory/teaching loci. | The DRR episteme records conflicting data, alternatives, explanatory/Pillar rationale, selected distribution, predictions, curriculum consequences, and downstream validation obligation. |
+Suppose we are deciding what FPF should teach about carrying a result forward. For a finding about a system, [E.5.4 §5](https://fpf.tools/E.5.4:5) asks whether the measured part is still in the relevant state. For a claim about a record, it asks which event the date records. Both uses require grounds connecting the earlier result to the present question. Record why one rule can serve both and what each use must establish afresh. Keep the common test in that pattern’s §4 and show those different grounds in §5. Reconsider that choice if an intended use requires a step the common test omits. A rule for accepting that particular part or a decision on the date of the photograph would answer a different question.
 
 #### E.9:5.1 - Decide what support a conversion pattern should carry
 
@@ -64,13 +61,13 @@ The comparison does not demonstrate that every reader is faster with a table. It
 A short decision account can now carry the useful result:
 
 - **Problem frame:** the existing conversion method is available, but authors lack the worked choice between explanatory comparison and a mandatory record for each conversion.
-- **Decision:** explain how to choose the expression in E.8:4.2.1.2. Show the source-qualified comparison and the conditional reduced view in [E.8 §5.3](https://fpf.tools/E.8:5.3). Preserve the selection by source. Stop when the order remains unresolved and either it changes the date or the user requires the order itself. Do not prescribe a card for every row or change the converter's subject method.
+- **Decision:** explain how to choose the expression in E.8:4.2.1.2. Show the source-qualified comparison and the conditional reduced view in [E.8 §5.3](https://fpf.tools/E.8:5.3). Choose the date order for each row from the guarantee that covers its source and edition. Use a verified date when it answers the request. If the remaining interpretations yield different dates and no independent evidence settles the date, stop that conversion. Keep any separate request for the order open until it too is settled. Do not prescribe a card for every row or change the converter's subject method.
 - **Rationale:** the different outputs for identical raw text require an interpretation supplied by the applicable source. A juxtaposed comparison teaches this relation. Re-entering a value already supplied by the session is a separate burden with no additional contribution to that local operation. Detached reuse changes that judgement.
 - **Consequences:** keep the guarantee's scope and source return beside the operation; restore row-level context for mixed or separated use. First draft the explanation and the expressions being compared at the named locus. Examine whether the intended reader can recover and apply the selection under the stated preparation. Do not claim observed learning, speed or universal usability from this construction.
 
 These paragraphs supply the bounded content decision; they are not answers copied into every inspection row. Its exact grounds are the existing E.8 explanation, the stipulated supplier guarantees and the performed comparison. The related conversion operation remains unchanged. No new date kind, source-independent interpretation or general record schema is selected. A changed supplier guarantee reopens the affected interpretation; an actual reader failure would reopen the explanation or its support.
 
-Now South changes to mixed orders without row-level information. Consider a new South row containing `03/04/2026`. The author can still settle the content decision to preserve the earlier results, represent the new unknown and stop that row's conversion pending a trustworthy interpretation. The missing date order does not prevent explaining that boundary. It does prevent choosing between March 4 and April 3 from this record alone. If the proposed public method instead promised to convert every row without obtaining such information, the author would have to change that promise or stop the dependent decision.
+Now South changes to mixed orders without row-level information. Consider a new South row containing `03/04/2026`. “The source order for this row is unknown” can be a valid investigation result. “Convert this row using day/month/year” would require the missing premise. The author can still settle the content decision to preserve the earlier results, represent the new unknown and stop that row's conversion pending a trustworthy interpretation. The missing date order does not prevent explaining that boundary. It does prevent choosing between March 4 and April 3 from this record alone. If the proposed public method instead promised to convert every row without obtaining such information, the author would have to change that promise or stop the dependent decision.
 
 Suppose South then supplies a verified date of April 3 for that specific row. That is also the date the same characters gave in the earlier South files. What did the new evidence restore? The reader can use that date for this row. For the next South row with the same characters and no such evidence, either interpretation is still possible. The author can show how to use a separately confirmed result while keeping the instruction to stop an unresolved conversion. Restoring the old supplier-wide rule would give readers a way to make an unwarranted choice on the very next row.
 

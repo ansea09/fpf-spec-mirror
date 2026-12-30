@@ -6,12 +6,12 @@ section_id: "A.22:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.22/A.22__007_bias-annotation.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.22 — Structure and Structural Views"
   - "A.22:6 — Bias-Annotation"
-line_start: 46010
-line_end: 46020
+line_start: 46061
+line_end: 46071
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -72,7 +72,7 @@ keywords:
 | Bias risk | Mitigation |
 | --- | --- |
 | Architecture bias | Do not make architecture the parent of all structure. A.22 stays upstream; C.30 carries grounded architecture and selected-structure adequacy. |
-| Mathematical-formalism bias | A mathematical lens can expose preserved structure and lost structure, but C.29 still defines the lens-use result, admissibility, and stop condition. |
+| Mathematical-formalism bias | Use C.29 to test the proposed inference and its limits. For instance, follow a directed edge back to a design connection before relying on its direction (§4.8). |
 | Diagram bias | A useful diagram or generated relation graph is attractive enough to be mistaken for the structure. Description, specification-use, and publication boundaries stay explicit. |
 | Review-only bias | A check returns the supported recognition, conclusion or action needed for the receiving use. Repair a defect when the check exposes one. |
 

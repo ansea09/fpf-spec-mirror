@@ -6,12 +6,12 @@ section_id: "A.3.1:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1/A.3.1__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.3.1 — U.Method: Reusable Way of Doing with Explicit Applicability"
   - "A.3.1:1 — Problem frame"
-line_start: 10713
-line_end: 10742
+line_start: 10811
+line_end: 10840
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -47,7 +47,7 @@ When observed performances or evidence about performances may show a reusable wa
 
 For reusable-way claims proposed or described in documentary guidance, use `A.3.1.DR` when their source meaning or status needs recovery. Choose by the source's role in the question: a document can contain both guidance and performance evidence.
 
-When you must devise a reusable way, begin with what its future user must achieve or preserve and where they will start. Construct the way in §4.1, then identify it under this pattern. If a candidate is already supplied, go directly to the identification or comparison the project needs.
+When you need a new way of working, start from the job. Find out where the performer starts, what they must deliver and what others may need while the work is under way. If the job itself is in question, imagine omitting or changing a step and trace the consequences. Check them with the people concerned where possible (§4.1). Construct the way in §4.1, then identify it under this pattern. If a candidate is already supplied, go directly to the identification or comparison the project needs.
 
 Typical moments:
 
@@ -57,11 +57,11 @@ Typical moments:
 * a graph, query, table, dashboard or checklist predicate is read as a sequence of instructions;
 * a developer needs to revise a method and has only the instructions for using it (§4.5.1).
 
-**Primary EntityOfConcern.** The `EntityOfConcern` is the `U.Method`: one reusable semantic way of doing under stated participant meanings, applicability, preconditions, intended effects or preserved conditions, and bounds. Cite an exact effective reference scheme and local senses only when their variation changes that method meaning.
+**Primary EntityOfConcern.** The `EntityOfConcern` is the `U.Method`: one reusable way of doing the work. Its meaning includes the kinds of participants and how they take part, when the method applies, what it requires at the start, the intended results, what the performer must keep working or within limits and when, and any other bounds. Cite an exact effective reference scheme and local senses only when their variation changes that method meaning.
 
 `U.Method` is a non-agentive holon kind: methods can have submethods, compose into whole methods, and participate as submethods of larger methods. A step label or step description is not a method part unless the recovered object is itself a `U.Method`.
 
-**First useful move.** Ask what the performer needs to accomplish, under which conditions, and which choices the performer must make. If the way is missing, work back from the result to the operations and conditions that could produce it. If no operation comes to mind, look for work that already supplies part of the result (§4.1). For a known method, say how the performer obtains the result. Which participants does the method require? Where does it apply? What can vary while the way of doing the work stays the same? Cite the effective reference scheme and local senses when their meanings affect that answer.
+**First useful move.** Start with the work at hand or a request the method is meant to cover. Trace what the performer can do with the information and means available to them. Identify which choices are theirs. If the way is missing, identify what the job must achieve or maintain and what others need along the way. Work back from each result to operations that could supply it. If no operation comes to mind, look for work that already supplies part of the result (§4.1). For a known method, say how the performer obtains the result. Which participants does the method require? Where does it apply? What can vary while the way of doing the work stays the same? Cite the effective reference scheme and local senses when their meanings affect that answer.
 
 **What goes wrong if missed.** Readers may mistake a diagram for work authorization, a query plan for performed work, a program for proof of operational success, or a graph path for a route actually followed.
 

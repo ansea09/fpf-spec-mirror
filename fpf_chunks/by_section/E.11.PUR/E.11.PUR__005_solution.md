@@ -6,12 +6,12 @@ section_id: "E.11.PUR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.PUR/E.11.PUR__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.11.PUR — Pattern-Use Applicability, Recommendation, and Coordination"
   - "E.11.PUR:4 — Solution"
-line_start: 128618
-line_end: 128858
+line_start: 129039
+line_end: 129279
 dependencies:
   - "A.10"
   - "A.15"
@@ -149,7 +149,7 @@ The candidate pattern use, the earlier result episteme, a later reliance relatio
 
 #### E.11.PUR:4.3 - Coordination without forced order
 
-For a question about sequence, state the candidates, whether they are unordered, partially ordered or totally ordered, the reason for any precedence, and the stop boundary. For a question about their joint use, follow each required contribution into the same decision or work and check that the contributions can serve together under its conditions. Match the subject, version, conditions and time of each result to the next use. Could producing one input consume a resource or alter the evidence needed for another? Check that the participants can obtain the combination in time. Two uses in the right order can still concern incompatible versions. Retain the rationale and any established ordering relations in an addressable account when a later use needs them.
+For a question about sequence, state the candidates, whether they are unordered, partially ordered or totally ordered, the reason for any precedence, and the stop boundary. For a question about their joint use, follow each required contribution into the same decision or work and check that the contributions can serve together under its conditions. Match the subject, version, conditions and time of each result to the next use. Could producing one input consume a resource or alter the evidence needed for another? Work back from when each contribution is needed. Try fitting the operations into the participants’ available time together, counting any shared capacity only once. For a choice due before a reply, work back from each possible answer to the preparations that could still support it. Include silence where possible. For a guarantee, try eliminating preparations that fail under any of those possibilities. Find one that leaves a feasible continuation throughout. Check each later choice with the information available to whoever must make it (E.11.FIND §4.5). For a claim about completed work, check which contributions the participants actually used together. Two uses in the right order can still concern incompatible versions. Retain the rationale and any established ordering relations in an addressable account when a later use needs them.
 
 ```text
 PatternUseOrderingModeValue = unordered | partialOrder | totalOrder

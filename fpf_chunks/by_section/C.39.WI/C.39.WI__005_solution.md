@@ -6,12 +6,12 @@ section_id: "C.39.WI:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WI/C.39.WI__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
   - "C.39.WI:4 — Solution"
-line_start: 100958
-line_end: 101147
+line_start: 101314
+line_end: 101503
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"
@@ -27,11 +27,11 @@ Discover a consequential limitation from work, estimate its relevant consequence
 
 #### C.39.WI:4.1 - Find consequential work from the current position
 
-Start with a decision or result you have, or one still needed. Who depends on it and what do they do next? If work never began, ask what they would do with the result and what held up the start. Where must people reconstruct the way of working, find missing inputs, wait, negotiate incompatible commitments, check and repair? On an undertaking that occurs only once, look inside it for an operation people have to repeat. At either scale ask what useful work could be done with the same means.
+Start with a decision or result you have, or one still needed. When you know who relies on the result, follow their next step. To find a first use for a success, identify what someone can now tell, make or change. Look for a step that stalled for lack of that contribution or took extra work to obtain it. Compare how the work could proceed with and without it (§4.6). If nothing was waiting for it, examine what the success itself depended on (C.40.NP §4.2). If work never began, ask what the intended recipient would do with the result and what held up the start. Look for effort spent reconstructing the way of working, finding missing inputs, waiting, renegotiating commitments, checking or repairing. On an undertaking that occurs only once, look inside it for an operation people have to repeat. At either scale ask what useful work could be done with the same means.
 
 Look beyond reported failures. Examine a successful result whose preparation or support remains expensive, a recurring difficulty treated as normal, and an important contribution nobody can yet obtain. The last case may have no hours recorded because the work was abandoned or never attempted. State that opportunity and its basis; do not assign it an invented cost.
 
-Recover the affected work population and horizon. For a recurring occasion, separate how often the work occurs from how often the difficulty occurs within it. For an uncommon but consequential choice, identify the later work or loss it can influence. Use records of the work, invoices and participants’ accounts. When a change also affects which occasions get reported, look for an independent way to find the work that could have needed help. A sample can reveal a mechanism without establishing its prevalence.
+Identify which jobs the change could affect and over what period. For a recurring occasion, separate how often the work occurs from how often the difficulty occurs within it. For an uncommon but consequential choice, identify the later work or loss it can influence. Use records of the work, invoices and participants’ accounts. When a change can also affect reporting, look for occasions independently of the reports. For work attempted, look where the difficulty could occur. To find work due but never started, check what was promised or assigned. Use the question at hand to decide whether to count jobs due, attempts or results. When assessing help, trace where it could have made a difference, for instance by observing a step where people get stuck even if nobody asks. Check agreements or accepted orders separately to find out whether anyone undertook to help, whom and when. A sample can reveal a mechanism without establishing its prevalence.
 
 **How much could omissions matter?** If you know the total number of occasions and have distinct, correctly classified findings for some, count the observed occurrences of the difficulty. When each occasion counts at most once, the total lies between that count and the count plus the number unexamined. Both ends are possible if nothing constrains the missing cases. To compare the rates for two periods, divide the bounds by the respective positive population sizes. Subtract the earlier upper rate from the later lower one and the earlier lower rate from the later upper one. Could the sign reverse? Where the same omissions or obligations link the periods, compare only combinations that could hold together. These are bounds on what happened. Attribution needs further grounds (§§4.4.1, 4.6). See the comparison in §5.4.
 
@@ -39,7 +39,7 @@ To propose an improvement, try tracing a delay to what the next step needs. Who 
 
 #### C.39.WI:4.2 - Make the burden and possible gain comparable
 
-Describe the incumbent and proposed alternatives over the same receiving result and horizon. Retain any material difference in quality, uncertainty, accepted demand, service conditions or participant protection. A cheaper result with a different acceptance boundary is a different offer, not automatically a more efficient way.
+Compare the old and proposed ways of serving the same purpose over the same period. Identify whose work each covers, what each person could obtain, when, with what effort and with what uncertainty. Check differences in quality, the requests accepted, any promises made and how each participant is protected. If a cheaper offer changes what counts as acceptable, compare those effects before crediting an efficiency gain.
 
 For recurring work add the effort of each participant on each occasion, including time spent switching tasks and recovering the work. With uniform participation and effort, multiply the number of occasions by the number of participants and the effort per participant. If larger groups also need longer, multiplying separate averages can understate the effort. For recovery work use the additional effort on each failure. For a forecast, estimate how often failure occurs and how much effort recovery takes under those conditions. Separate roles and use ranges where the choice depends on them. Only part of the total may be avoidable.
 
@@ -64,15 +64,15 @@ Use C.11.DUA for the value and burden of further inquiry and C.11.MV for a conse
 
 #### C.39.WI:4.3 - Relate local savings to the encompassing work
 
-Identify the whole result whose accepted output, completion time or conditions might change. Ask whether the proposed remedy acts on a currently limiting relation, changes the load reaching it, protects it from rework, or only changes another contribution.
+Follow the local change to the output of the whole. Check what recipients could use or accept, the time to completion and what each participant would have to supply or give up. Ask whether the proposed remedy acts on a currently limiting relation, changes the load reaching it, protects it from rework, or only changes another contribution.
 
-The operating constraint for sustained output, the conditions determining a deadline and the resource-constrained critical chain of a project need not select the same action.
+If timing matters, find when the recipient needs the effect. Work back through what they still have to do after delivery, including waits, to find when delivery would let them finish in time. Compare those delivery times with any agreed deadline. Meeting a deadline, increasing sustained output and shortening a project’s critical chain with the resources at hand can call for different changes.
 
 **Would a quicker response be early enough?** Trace the delay from the event through noticing, interpreting, deciding and acting to the first effect the recipient needs. Which waits overlap? Can a change of permission or policy remove a wait? Does an earlier answer leave the recipient able to act earlier?
 
 For a fixed finite network with no cycles, suppose the only restrictions are known durations and required predecessors. Include transfers. All steps are required. Start each as soon as all its predecessors finish. From a common start add durations along each path to the required finish. At every join take the latest arrival. Thus the longest path gives the earliest finish ([C.27.TA §4.4](https://fpf.tools/C.27.TA:4.4)).
 
-If only one step can be shortened, find the longest time A on paths through it and B on paths avoiding it. Cutting its duration by x moves the earliest finish from max(A, B) to max(A − x, B). Without an avoiding path the full cut counts. If an avoiding path exists, finishing by D is possible this way exactly if B ≤ D and you can cut at least max(0, A − D). For several cuts, each path that exceeds D must lose at least its excess. This suffices when the cuts can be achieved together and all other conditions hold. If the change introduces new work or competition for the same resources, recover the feasible schedule first (§5.1).
+If only one step can be shortened, find the longest time A on paths through it and B on paths avoiding it. Cutting its duration by x moves the earliest finish from max(A, B) to max(A − x, B). Without an avoiding path the full cut counts. If an avoiding path exists, finishing by D is possible this way exactly if B ≤ D and you can cut at least max(0, A − D). For several cuts, each path that exceeds D must lose at least its excess. This suffices if all the cuts can be made together and the same network and assumptions about scheduling still apply. If the change introduces new work or competition for the same resources, recover the feasible schedule first (§5.1).
 
 When accepted demand and a limiting relation are adequately supported, compare the useful effect of relieving it. A faster nonlimiting operation does not by itself increase the whole's output. Do not count extra intermediate products as accepted throughput or remove protective capacity solely because it is not fully occupied.
 
@@ -80,11 +80,11 @@ Also compare consequences that do not require more output: avoided variable char
 
 Include what improvement takes from the whole: scarce professional attention, interruption, transition failures, review, qualification, support and displaced delivery. A useful nonconstraint improvement can be postponed, performed by another capable participant or made smaller when its current implementation would displace a more valuable contribution at the constraint. Conversely, an independently attainable saving need not wait for every constraint initiative to finish.
 
-Use OPS.9 when the operating limiting relation is disputed, B.1.5.EW for the relevant encompassing Work, and C.32.MWA.PP when changing the arrangement across performance, provision and development is the live question. Do not impose a throughput model on every purpose. Binding service, authority and protection conditions retain their force even when a proposed alternative has an attractive economic comparison.
+Use OPS.9 when you need to establish what limits output, B.1.5.EW for the relevant encompassing Work, and C.32.MWA.PP when changing the arrangement across performance, provision and development is the live question. Do not impose a throughput model on every purpose. Check any service commitments, who may act and which safeguards apply. Respect those limits however large the saving.
 
 #### C.39.WI:4.4 - Distinguish the missing way from missing means and failed use
 
-Before investing in a better way to perform the work, recover why the receiving result needs it. If a simpler contribution could suffice, compare removing or reducing the work or changing the demand that creates it. Preserve the acceptance conditions and obligations; changing a requirement needs its responsible authority.
+Before investing in a better way to do the work, trace what depends on it. Work out how the recipient would proceed if you did less or left the step out. Trace any remaining need to its source. Could a change in the design or in what people ask for remove that dependency? Honour the commitments and follow the rules that apply to the work and its acceptance. If a proposal depends on changing them, establish who may change the rule or whose agreement is needed. Rely on revised terms only where and when they take effect.
 
 If the work remains necessary, examine its way and support.
 
@@ -96,18 +96,18 @@ Use the distinction that changes the remedy:
 | --- | --- |
 | No adequate obtaining way or a necessary connection is available | Develop or adapt the Method or its relations through C.39. |
 | A way is known, but its description does not supply the promised selection, adaptation, joins or reasons | Develop its explanation, preserving a usable whole and direct constituent uses. |
-| Adequate content is available but cannot be found or recovered in the receiving conditions | Repair entry, access, representation or retention. |
+| The content would suffice, but the practitioner cannot find or reconstruct it with the access, help and time available | Repair entry, access, representation or retention. |
 | The intended performer lacks relevant capability, tools, information, time, assistance or authority | Obtain or change that provision; do not infer a Method defect from its absence. |
 | Adequate guidance and means were available, but the action departed from them | Examine the selection and execution conditions, including attention, incentives and competing obligations; repair the supported cause. |
 | The result is adequate but a newly feasible way offers a better combination of consequences and burden | Compare the current and new arrangements without first manufacturing a failure. |
 
-Several rows can apply. Ask which condition each proposed change would leave in force. Even after repairing access, check which instruction actually directs the choice (§5.3).
+Several rows can apply. For each proposed change, work out which difficulties would remain and which rules would still apply. Even after repairing access, check which instruction actually directs the choice (§5.3).
 
 Conversely, a newly available agent can make a professional result obtainable without teaching every recipient its production Method. Preserve an intended human mastery result when that is what the undertaking promises.
 
-For a source or framework adequacy question, recover the source's substantive difficulties, remedies, conditions and constructive organization before distributing them among familiar owners. Compare those contributions with the available explanations and intended reader preparation. Which conclusions and choices can the reader recover from the common explanation? Set the illustrations aside. If the reader still has to invent a connection, work out how the contributions fit. When practitioners choose the combination as a method in its own right, [give the whole its own pattern](https://fpf.tools/E.4.CM:4.5).
+For a source or framework adequacy question, recover the problems the source addresses, how it teaches people to solve them, when the ways work and how they fit together. Do this before dividing the work among the familiar topics or specialists. Compare those contributions with the available explanations and intended reader preparation. Which conclusions and choices can the reader recover from the common explanation? Set the illustrations aside. If the reader still has to invent a connection, work out how the contributions fit. When practitioners choose the combination as a method in its own right, [give the whole its own pattern](https://fpf.tools/E.4.CM:4.5).
 
-**What would reveal a lost contribution?** Derive a test from a distinction the source needs. Find the first decision it changes. Construct situations in the assigned range that look alike under the proposed explanation. Vary the condition the source uses, with its necessary consequences. Can the practitioner still choose or explain what is needed in each? Include a use outside a proposed restriction if the source still covers it. When several responses are allowed, test for a common acceptable one across all situations the practitioner cannot distinguish. Check separately any promise to preserve every option or explain the difference. Restore the missing distinction where the choice is made. [Repeat the comparison](https://fpf.tools/C.39.SQ:4.5) with the old and new accounts (§5.2).
+**What would reveal a lost contribution?** In the original practice, trace an achievement back to a choice or inference the practitioner must make. At the first step that needs the source’s contribution, set its answer aside. Try changing a fact that step relies on. Use the difference it makes to what the practitioner can derive, devise or justify to design the test ([C.39.SMS §4.1](https://fpf.tools/C.39.SMS:4.1)). Construct situations in the assigned range that look alike under the proposed explanation. Vary what the source relied on at that step. Include whatever else has to change with it. If you change only the way the situation is described, check separately what the practitioner could still recognise. Can the practitioner still choose or explain what is needed in each? Include a use outside a proposed restriction if the source still covers it. When several responses are allowed, test for a common acceptable one across all situations the practitioner cannot distinguish. Check separately any promise to preserve every option or explain the difference. Restore the missing distinction where the choice is made. [Repeat the comparison](https://fpf.tools/C.39.SQ:4.5) with the old and new accounts (§5.2).
 
 A few successful cases support those cases; they cannot establish that an assigned field or source repertoire is covered. Known constituent Methods also do not settle whether a new domain framework or a better organized explanation would improve use.
 
@@ -121,13 +121,13 @@ The failed use identifies what needs restoration. Evidence about how it was prod
 
 What happens after the intervention can reopen the explanation or the repair's reach. These connections let a repair finish with a usable result while leaving the cause uncertain. If an explanation is due, say which causes still fit and what could distinguish them. Preserve any evidence the inquiry will need and may retain.
 
-**Recover the episode and the result it had to supply.** Start with what the next participant needed to decide or do, the applicable Method and the condition that was not met. Establish that condition on the receiving practice's grounds. A useful result can be rejected by a mistaken local check; the checking criterion then needs examination.
+**Recover the episode and the result it had to supply.** Try the next participant’s task with what reached them. Compare what they could decide, do or justify in time with what their work called for. Use the standards of that practice. If they succeeded, trace any extra effort or help it took. If a method was prescribed or proposed, compare what happened with what it calls for. Check separately whether anyone missed a commitment. A useful result can be rejected by a mistaken local check; the checking criterion then needs examination.
 
 Follow available evidence from the input and its interpretation through the consequential choice and action to the result and its use. Recover the assignment, material and edition, available support and relevant constraints. A connected account from the performer can locate a missed transition; compare it with the passage, action or result that bears on the claim.
 
 Distinguish an observed operation, a participant's account and an inferred cause.
 
-Opening a document establishes access; a retrospective account from an AI agent does not expose its hidden reasoning.
+Check which part of the document reached the reader in usable form and when. A file opening can leave a table unreadable. Access alone does not establish use. Even a plausible reconstruction can be new work. In particular, a retrospective account from an AI agent does not expose its hidden reasoning.
 
 Keep unavailable history unknown and obtain a comparable present observation when it can distinguish the remedies.
 
@@ -137,7 +137,7 @@ Locate the earliest supported loss while preserving later contributions that rem
 
 A source that permits the wrong move and evidence that this source directed the observed move support different claims; retain that distinction in the diagnosis.
 
-If the result passed a check or returned after repair, include those interactions. Recover what the checker or previous repairer had to establish, the information and feedback they received, the criterion they applied and the relevant condition they changed.
+If the result passed a check or returned after repair, include those interactions. Recover what the checker or previous repairer had to establish, the information and feedback they received, the criterion they applied, what they changed and what reached the next performer.
 
 A shared mistaken criterion can direct both production and checking. A corrected source may never reach the working template. A previous intervention may reach its user yet address a different cause.
 
@@ -155,11 +155,11 @@ If the surviving accounts support the same sufficient repair, preserve that unce
 
 If the repairs conflict, trace the first predicted difference to a record, action or response that could still reveal it. Can you recover it before intervening? [Design a comparison or work out what one repair would have to do in all the remaining situations](https://fpf.tools/C.39.INV:4.3.1). Keep the choice open if neither route settles it. Give priority to explanations that would change the repair.
 
-**Change the contributing condition and make the change usable.** Choose the object of repair from the supported account. Use C.39 for a missing way or explanation; A.15.8.MS for method-use support; and the responsible provider for missing capability, inputs, resources or authority. A.15.10 helps restore lost continuation meaning, and A.15.11 brings an applicable Method into consideration. Use an already sufficient contribution.
+**Change what allows the failure to recur. Make the change usable.** Choose the object of repair from the supported account. Use C.39 for a missing way or explanation; A.15.8.MS for method-use support; and the responsible provider for missing capability, inputs, resources or authority. A.15.10 helps restore lost continuation meaning, and A.15.11 brings an applicable Method into consideration. Use an already sufficient contribution.
 
 Correct a wrong criterion where it is maintained and in the working forms that supply it at the decision. Remove the obsolete instruction when leaving it alongside a reminder would preserve the conflict.
 
-When the criterion is sound, establish whether the performer can use it and whether it actually governs the consequential choice. A performer can demonstrate the operation once the omission has been pointed out. Both a repaired practice and the old practice with that extra prompt can produce this demonstration. At the next ordinary decision, supply the information and authority available there and observe which result gets accepted. A direct demonstration can also suffice: identify a condition the earlier faulty decision required and establish that the changed practice rules out that condition at the relevant point. Receiving the right information still leaves open whether it governs the choice. Preserve the useful operation and change the support its use requires.
+When the criterion is sound, distinguish whether the performer can use it from whether it actually governs a choice. Success after someone points out the omission fits both the repaired practice and the old one with that prompt. To establish ordinary use, look at the decision before adding a prompt. What information, authority and help did the performer have, what did they do and which result, if any, was accepted? If you supply extra help for a comparison, including information or authority, check which choices it may already have settled. A successful choice after a prompt can show what worked with that help while leaving the earlier failure unexplained. Sometimes you can rule out a particular recurrence by reasoning. Work back from the earlier mistake to a circumstance without which it could not have occurred. Show why the revised practice excludes that circumstance at the point of choice, even allowing for the other ways of doing the work. Check separately whether the revised choice serves its purpose. Receiving the right information still leaves open whether it governs the choice. Keep the operation where it works. If missing or misleading support prevents its use, change what reaches the performer or how it reaches them.
 
 When the remedy changes the Method, identify and qualify that change. A.3.1.MI connects introduction with the comparison of delivery, mechanism and context; IS.2 and IS.3 supply diagnosis and strategy within a helping undertaking. Their adequate results can enter this repair without repeating their work.
 
@@ -169,7 +169,7 @@ For an AI system, distinguish changes to instructions, retrieval, external state
 
 Make the corrected contribution obtainable at the relevant occasion, with its needed means and authority.
 
-Select verification that can expose the remaining failure: does the corrected criterion reach the user, is the intended operation performed, or does the proposed cause defeat it? A changed condition is useful when it tests the relation being repaired.
+Choose a check that could expose a remaining failure. Follow the change to where the practitioner could use it. For a claim about what they can do there, work through the choice with the information, means and authority available then. For actual use, establish what they did, including which criterion they applied. To test a proposed cause, trace how it could still interfere. Carry out any check prescribed by the applicable rules or separately commissioned. If a comparison is needed, find or arrange cases that differ in something the proposed explanation depends on. Before comparing the results, predict how that difference would affect the outcome and why.
 
 Reuse checks whose grounds apply. Include diagnosis, transition, verification and continuing support in sections 4.2–4.5's comparison.
 
@@ -195,9 +195,9 @@ Compare materially different remedies for the same receiving need. Include conti
 
 Estimate the whole burden of reaching and sustaining the useful result. Include discovery, source recovery, construction, qualification, introduction, learning, coordination, publication where needed, recurring support and later refresh. Compare usable changes with their coupled dependencies. For a change to an explanation count both the cost of putting it into use and maintaining it and any repeated reconstruction it would spare.
 
-Compare expected and adverse consequences at the strength the evidence permits. Use common assumptions for the alternatives. Compare their differences under each credible condition. A high cost for one and a low cost for the other may be impossible together. If the choice reverses, identify what could tell you which conditions apply while you can still act. Where the same choice survives the plausible range, check for any findings or tests still due. Omit optional measurement that adds nothing to the choice, the findings or their grounds. For noncommensurable gains, state the trade-off and the responsible decision instead of hiding it in an arbitrary score.
+Compare expected and adverse consequences at the strength the evidence permits. For each plausible situation, work out what each alternative would cost and achieve, starting from the same circumstances. Include changes that the alternatives themselves would bring about. A high cost for one and a low cost for the other may be impossible together. If the preferred option changes with the situation, trace the difference in cost or effect back to what the participants could find out before committing. If they cannot tell in time, check which risks they may take. For a guarantee, work back from the result in each case to what you need to secure now. Try preparing now and choosing later. At each choice test the same proposed move across the cases the performer still cannot tell apart. Follow its possible continuations in the same way. Can the participants achieve the promised result in every case they must cover? See C.40.NP §4.2. If the plan can fail, it gives no such guarantee. Before ruling out a guarantee altogether, cover every permitted plan. State what remains unresolved. Where the same choice survives the plausible range, check for any findings or tests still due. Omit optional measurement that adds nothing to the choice, the findings or their grounds. For noncommensurable gains, state the trade-off and the responsible decision instead of hiding it in an arbitrary score.
 
-When a change is worthwhile, choose one whose required conditions can be met when the work needs them. A decision today can secure a later window if there are grounds for relying on the required performers, means and permissions by the relevant dates. Identify who will do the work, who will use its result, what must remain protected and which commitments still depend on confirmation. If the choice is deferred, carry the date or event that calls for a decision in the existing programme or decision account. If a justified upper bound on the gain over the remaining uses falls short of the required return even on the most favourable admissible terms, give the recipient the grounds to stop now.
+For a worthwhile change, work back from when its effects are needed. Choose an option the participants can put into effect in time. A decision today can secure a later window if there are grounds for relying on the required performers, means and permissions by the relevant dates. Identify who will do the work, who will use its result, what must remain protected and which commitments still depend on confirmation. If the choice is deferred, carry the date or event that calls for a decision in the existing programme or decision account. Before ruling out an option for too little gain, establish what return would be indispensable and why. It may follow from the cost of the change or from a decision by those entitled to set the terms. If even a justified upper bound on the gain over the remaining uses falls short on the most favourable admissible terms, explain why the recipient can set that option aside now. Keep any work still owed in view.
 
 #### C.39.WI:4.6 - Follow the change into use and renew the search
 
@@ -207,7 +207,7 @@ Observe the effect at the promised scope, including new burdens and displaced pr
 
 Return a missing operation, explanation, provision or execution mechanism to its supported owner. Keep a successful local remedy local when transfer is unsupported. When a reusable contribution is warranted, carry its reasons, limits and consequential variations into the maintained repertoire. E.4.CM supplies the framework-publication form when a public pattern is the selected receiving product.
 
-Reconsider the next improvement from the changed position. A constraint may have moved; a recurring payment may have disappeared; a previously unavailable agent may change the attainable division of work; or a new practitioner may reveal an explanation gap. C.40.NP develops the next worthwhile problem from an achieved result. An unresolved opportunity can remain in the existing programme with a meaningful reconsideration condition. Adequate ordinary practice can continue without another improvement task.
+Reconsider the next improvement from the changed position. A constraint may have moved; a recurring payment may have disappeared; a previously unavailable agent may change the attainable division of work; or a new practitioner may reveal an explanation gap. C.40.NP develops the next worthwhile problem from an achieved result. For an opportunity you leave in the programme, identify what could make it worth pursuing and how you will notice in time. Adequate ordinary practice can continue without another improvement task.
 
 Fit the recurrence to change in the work, meaningful accumulated loss, an existing planning occasion or a qualified signal. “Continuous” means retaining the capacity to notice and act over time. It does not require a permanent survey, constant monitoring of every method, or a fixed quota of changes.
 

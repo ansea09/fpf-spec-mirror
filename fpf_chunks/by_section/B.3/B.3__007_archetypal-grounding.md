@@ -6,12 +6,12 @@ section_id: "B.3:6"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.3/B.3__007_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.3 — Is This Claim Supported for This Use? — Trust and Assurance Calculus"
   - "B.3:6 — Archetypal Grounding"
-line_start: 50851
-line_end: 50892
+line_start: 50904
+line_end: 50945
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -77,5 +77,5 @@ Use A.22 only if a separately selected organization contributes another needed p
 
 **Was the warning about the original sequence justified?** The two operations require 40 and 30 minutes of the same operator’s exclusive attention, with no shared work. The original plan allows one hour and requires both in that hour. Under these terms 70 minutes of work cannot fit. The team then moves the first operation to an earlier shift and succeeds. This leaves the original calculation intact. To credit the warning for the change, ask what the team would have done without it (§4.8).
 
-**Can a passing test hide a wrong boundary?** A service takes the running program’s answer as the reference answer. The program accepts equality where the requirement calls for a strict inequality. The service reports no discrepancy. A reviewer with the boundary input, raw answer and requirement can still establish the error. A revised program that retains that response on the same input fails the same requirement, even if it too passes the copied test (§4.9).
+**Can a passing test hide a wrong boundary?** A service takes the running program’s answer as the reference answer. Suppose the rule for admission calls for a strict inequality. The program accepts equality and the service reports no discrepancy. Apply the admission rule directly to the boundary input and compare the verdict with the program’s raw answer. Any revision that still accepts that input under the same rule repeats the error, even if it too passes the copied test (§4.9).
 

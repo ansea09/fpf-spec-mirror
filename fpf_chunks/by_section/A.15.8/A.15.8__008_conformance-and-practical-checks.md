@@ -6,12 +6,12 @@ section_id: "A.15.8:7"
 section_title: "Conformance and practical checks"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8/A.15.8__008_conformance-and-practical-checks.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.15.8 — Work-Performance Configuration and Recovery Testing"
   - "A.15.8:7 — Conformance and practical checks"
-line_start: 37144
-line_end: 37162
+line_start: 37185
+line_end: 37203
 dependencies:
   - "A.1"
   - "A.10"
@@ -44,7 +44,7 @@ keywords:
 A use conforms to this pattern only when it passes the checks that its claimed result needs:
 
 1. A cold reader can obtain the first result without deciding whether cognition or mind is extended.
-2. A service-design claim states the promised result, proposed arrangement, recovery conditions and scope. A claim about a particular performance or plan identifies the admitted `U.Work` or present `U.WorkPlan` it concerns. Intended performance in the plan remains declaration-local content.
+2. A service-design claim states the result sought, any commitments and the proposed arrangement. State which uses the claim covers, which disruptions the arrangement can withstand, what recovery depends on and how quickly service can resume. A claim about a particular performance or plan identifies the admitted `U.Work` or present `U.WorkPlan` it concerns. Intended performance in the plan remains declaration-local content.
 3. Actual performers, intended performers, supports, values, and environmental conditions remain distinct. Every attempted relation claim names participants and the receiving use, applies a current governor when one exists, and preserves its `factually unsupported`, `missing-information`, inapplicable, negative, or other result; `missing-governor` is used only when no rule can state or test that claim.
 4. No arrangement becomes a System, performer, Agent, capability holder, Structure, architecture, or evidence merely by inclusion or wording.
 5. Continuation-critical state names its concern, bearer or carrier, update and use relations, currentness or consistency condition, and return condition when each matters. For remembering, check the contribution claimed. Can the performer recover past content and its source when needed, even if the question first arose today? For an intention, can the performer notice when to act during other work, recover the current decision and recognize a case already settled? Identify any help on which the answer depends.

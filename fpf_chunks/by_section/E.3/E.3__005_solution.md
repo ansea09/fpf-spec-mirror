@@ -6,12 +6,12 @@ section_id: "E.3:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.3/E.3__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.3 — Principle Taxonomy, Precedence and Agent Autonomy Profiles (ABL)"
   - "E.3:4 — Solution"
-line_start: 115490
-line_end: 115531
+line_start: 115874
+line_end: 115915
 dependencies:
   - "E.1"
   - "E.2"
@@ -48,7 +48,7 @@ keywords:
 
  #### E.3:4.2 - **Precedence Stack**
 
-Identify who would do what, for whom or to what, and when. Which provisions govern that decision? Can a course of action meet them together? A rule can require an action, forbid it, reserve a choice to a participant, or let another decision maker choose. A team can select a common format if the governing rule delegates that choice to the team. If the rule reserves the choice to each sender, a team instruction that removes the sender’s choice conflicts with it. Apply compatible provisions together. If applicability turns on a missing fact, compare what each possible rule would allow or require. If all allow the same action on the same terms, it can proceed once the required checks are complete. Establish the fact when a finding, the grounds you must give, the procedure or the decision still depends on it. If it remains unknown, state what you can conclude under each provision.
+Identify who would do what, for whom or to what, and when. Which provisions govern that decision? Start from the instruction, mandate or agreement that gives someone the choice or assigns the duty. Check which terms were in force for that action, including any exceptions. If the order of events matters, find out when each act took effect. Can a course of action meet them together? A rule can require an action, forbid it, reserve a choice to a participant, or let another decision maker choose. A team can select a common format if the governing rule delegates that choice to the team. If the rule reserves the choice to each sender, a team instruction that removes the sender’s choice conflicts with it. Apply compatible provisions together. If applicability turns on a missing fact, compare what each possible rule would allow or require. If all allow the same action on the same terms, it can proceed once the required checks are complete. Establish the fact when a finding, the grounds you must give, the procedure or the decision still depends on it. If it remains unknown, state what you can conclude under each provision.
 
 The **FPF precedence rank** orders applicable provisions in the FPF constitution. A smaller number gives the provision priority where the two conflict. Rank 1 belongs to the eleven pillars themselves. The derived BLP policy also printed in E.2 has its own terms in §6. A passage that quotes a binding rule takes its force from that rule. When an organization adopts guidance for its own work, the terms of adoption establish where it binds.
 
@@ -69,7 +69,7 @@ Apply the priority to the disputed choice and retain the other obligations. Seve
 
 When the case would need an exception, use only an exception the governing terms authorize for these circumstances. If the mandate does not cover the conflict, keep the affected action on hold. To change a rule or priority for future cases, obtain the decision of the body or bodies empowered to change it. Record the rationale, affected scope, Pillar Impact Analysis and edge effects of an FPF change under E.9. For an exception governed by the FPF policy in §6, its DRR, rationale and expiry are required. An organization’s own policy sets the terms for exceptions within its authority. An earlier ruling governs a later case only when the governing terms give it that reach.
 
-**Graph Rule.** The precedence graph MUST be acyclic. Reject a proposed explicit edge that would create a cycle among governing priorities. Apply defaults only within those priorities. Check them together. If several default edges would jointly complete a cycle, retain the governing priorities and hold the choices the defaults leave unresolved. The order in which you read the defaults cannot settle that conflict.
+**Graph Rule.** The precedence graph MUST be acyclic. For a proposed explicit priority of one provision over another, reject a proposed priority over itself. Otherwise start at the second provision and follow its priorities over others before applying defaults. If they lead back to the first, reject the proposed edge. Check a proposed set together, since a path can use several new priorities. Apply defaults only within those priorities. Check them together. If several default edges would jointly complete a cycle, retain the governing priorities and hold the choices the defaults leave unresolved. The order in which you read the defaults cannot settle that conflict.
 
 A release-schedule rule classified as Gov takes priority over a conflicting performance-tuning preference classified as Prag when the ranks and applicable explicit priorities leave the choice to the class order.
 

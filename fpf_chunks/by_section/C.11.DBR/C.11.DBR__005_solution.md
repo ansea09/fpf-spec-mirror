@@ -6,12 +6,12 @@ section_id: "C.11.DBR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DBR/C.11.DBR__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.11.DBR — Reconsider a Decision When Its Relied-on Basis Changes"
   - "C.11.DBR:4 — Solution"
-line_start: 64794
-line_end: 64854
+line_start: 64954
+line_end: 65014
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -41,11 +41,11 @@ Keep separate grounds separate. A choice of operating arrangement may rely on an
 
 Establish what was observed, where, when and under which conditions, and what interpretation its evidence supports. A.10 supplies claim-specific reliance; C.16 and C.27 supply measurement and temporal qualification when these are missing. Completed intervention work establishes completion, not its intended consequence. Use C.28 when a proposed response depends on causal attribution.
 
-Compare the later result with the recovered basis at the same relevant subject, configuration, population, measure and horizon. For each difference in conditions, ask whether a justified transformation makes comparison possible, whether the earlier claim simply concerns another use, or whether the comparison remains unresolved. A weekly total and a per-case rate, for example, answer different questions until volume and scope are aligned.
+Compare the later result with the recovered basis at the same relevant subject, configuration, population, measure and horizon. For each difference in conditions, ask whether a justified transformation makes comparison possible, whether the earlier claim simply concerns another use, or whether the comparison remains unresolved. For an aggregate, check whether a directly comparable total already settles the question. If the composition or counting could affect the answer, recover which occurrences contributed, which contributions they shared and how each was counted. Can you recover or bound the result for the original unit and period under the original counting rule? If several allocations still fit, check whether they would change the conclusion (§5.1).
 
-Apply the condition that matters to this decision. One established violation within scope refutes the claim that the requirement holds throughout that scope. For a forecast, how did the observed cases enter the record? What supports using them to predict future occurrences under the expected conditions? Recover which action the forecast assumed. **Did the forecast change that action?** Trace what the proposal, warning or decision had already set in motion and compare the actual course with the one assumed. An outcome under the revised plan can test a prediction for that plan. To test a premise shared by both plans, identify an implication that still follows under the revision and compare it with the observation. Where the original prediction concerns only the abandoned course, its outcome remains unobserved ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1), [C.28.CM §4.6.1](https://fpf.tools/C.28.CM:4.6.1)).
+Recover the claim the decision relied on (§4.1). If it says a property holds in every case, one established exception within its scope refutes that claim. For a forecast, how did the observed cases enter the record? What supports using them to predict future occurrences under the expected conditions? Recover which action the forecast assumed. **Did the forecast change that action?** Trace what the proposal, warning or decision had already set in motion and compare the actual course with the one assumed. An outcome under the revised plan can test a prediction for that plan. To test a premise shared by both plans, identify an implication that still follows under the revision and compare it with the observation. Where the original prediction concerns only the abandoned course, its outcome remains unobserved ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1), [C.28.CM §4.6.1](https://fpf.tools/C.28.CM:4.6.1)).
 
-For a continuing choice, recompute feasibility or preference with the supported changes carried through **all** the alternatives that depend on them. Compare with the prior requirement or agreed condition for return. If none applies, obtain what the current use requires. Keep a new criterion distinct from the one the original chooser used.
+For a continuing choice, recompute feasibility or preference with the supported changes carried through **all** the alternatives that depend on them. Compare the result with the earlier criterion wherever it still applies. Check any agreement about when to reconsider. Where you need a new criterion, trace the intended use to what the alternatives must enable. Take any unresolved trade-off that matters to whoever can settle it. Keep a new criterion distinct from the one the original chooser used.
 
 **Before discarding evidence**, consider the revisions the recipient will have to make. Start from the grounds of the earlier choice (§4.1) and any rules for reconsideration. For each condition on which an option depends, vary what could happen to it before the recipient must act. Include changes that can occur together. Which options would remain open, and what evidence could still reach the recipient in time? Group together the courses of events that would leave the recipient with the same information. Which responses would be acceptable throughout a group? Where the recipient can freely choose one such response for each group, this information suffices. Where none exists for a group, every choice for it can fail. To see what to preserve now or recover in time, compare the conditions that rule out each response. For a guarantee in every case, seek observations that leave each group a common response. When a promise links several responses, test a whole rule against that promise ([C.11 §4.2.2](https://fpf.tools/C.11:4.2.2)). Preserve any evidence needed for the grounds the recipient must give, even if the same action suffices.
 

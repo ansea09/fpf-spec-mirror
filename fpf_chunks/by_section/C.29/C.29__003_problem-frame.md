@@ -6,12 +6,12 @@ section_id: "C.29:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29/C.29__003_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.29 — Mathematical Lens Use"
   - "C.29:1 — Problem frame"
-line_start: 78383
-line_end: 78410
+line_start: 78539
+line_end: 78566
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -69,19 +69,19 @@ C.29 addresses this representation choice and its use across a stated correspond
 
 > **A useful mathematical lens makes a needed inference possible through an explained correspondence.**
 
-Ask what the correspondence preserves, omits or introduces, which operations it supports, and how the resulting conclusion answers the working question.
+Start from either end. If you have an account of the work, follow one step that matters and try expressing it mathematically. If you have only a diagram, calculation or learned model, trace one of its results back to the way it was produced. Establish what it can tell you about the work before relying on it (§4.1).
 
 #### C.29:1.1 - First-minute working situation
 
-A production manager sees waiting work. Which change might help? Check arrivals, service, batching and storage. Speeding a station changes a service time (§4.4). Adding one can also change routing and which jobs can proceed together. Choose a model that represents the change under consideration (§4.2b).
+A production manager sees waiting work. Which change might help? Check arrivals, service, batching and storage. Speeding a station changes a service time (§7.6). Adding one can also change routing and which jobs can proceed together. Choose a model that represents the change under consideration (§4.2b).
 
 #### C.29:1.2 - Minimum scenario and anti-case set
 
-**Positive scenario.** In :4.4's two-station queue, the departure recurrence distinguishes a five-minute latency reduction from a change in sustained output. For sustained output investigate the slower station. Changed service time or finite-buffer blocking withdraws the affected calculation; actual capacity reliance requires checking the model against the line.
+**Positive scenario.** For the two-station queue in §7.6, the departure recurrence distinguishes a five-minute latency reduction from a change in sustained output. For sustained output investigate the slower station. Recalculate when service time changes or limited storage blocks a station. Check the model against the line before relying on the result for actual capacity.
 
 **Anti-case.** “The organization is a quantum system” supplies no mathematical object, correspondence or derived consequence. Keep a local metaphor when it helps orientation, or construct the needed model and its use boundary through C.29; apply C.26 when a residual contextual-model obstruction warrants that branch.
 
-**Under-lensed anti-case.** “The work stream has dynamics” or “this portfolio is a network” is offered as a diagnosis, but no model supplies its claimed consequence. Construct a candidate that could answer the diagnostic question, or keep the sentence as ordinary orientation.
+**A diagnosis without the model it needs.** “The work stream has dynamics” or “this portfolio is a network” might help someone get oriented. To explain a delay, for example, follow the item that waited. If there was a schedule, compare the time the job became ready with its next slot. Check whether it was waiting for earlier work, a release or an available resource. Use a dependence you can justify to try a calculation (§4.2b) and check it against the work (§4.1).
 
 **False-positive scenario.** A Markov kernel appears inside accepted local reliability modeling. When no separate representation or transfer question is open, complete the A.3.3 result without a C.29 output. If such a question arises, use the reliance rule in :4.4.
 

@@ -6,12 +6,12 @@ section_id: "E.10.ARCH:10"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.ARCH/E.10.ARCH__018_conformance-checklist.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.10.ARCH — Architecture for Recovering Ontological Meaning in Wording"
   - "E.10.ARCH:10 — Conformance Checklist"
-line_start: 125922
-line_end: 125954
+line_start: 126351
+line_end: 126383
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -67,9 +67,9 @@ keywords:
 
 Selecting a recovery pattern selects guidance. Kind admission, the truth of an exact claim, performed Work, and attribution are established under their direct rules. The checks below apply that shared condition to particular recovery families.
 
-**Relation-use recovery rule.** When wording hides a direct-relation claim, identify the predicate and whether the claim reports, denies, proposes or requires the relation. To confirm a reported occurrence, establish the actual participants under its defining rule. For a condition or proposal, specify the participants it fixes and leave any open position open. Individuate one `U.Relation` occurrence only when a named receiving use needs to distinguish it. Add a reusable `RelationSignature` and A.6.5 `SlotSpec` values only when reusable typed declaration is current. Add participant designations only inside a current assertion or relation-occurrence-description episteme; the designations do not replace the actual participants.
+**Relation-use recovery rule.** When wording hides a direct-relation claim, identify the predicate and whether the claim reports, denies, proposes or requires the relation. To confirm a reported occurrence, establish the actual participants under its defining rule. For a proposal or a stated prerequisite, identify the relation in question. Trace any claim of necessity to the work that would fail without it or to the terms that prescribe it. Specify the participants already fixed and leave any open position open. Individuate one `U.Relation` occurrence only when a named receiving use needs to distinguish it. Add a reusable `RelationSignature` and A.6.5 `SlotSpec` values only when reusable typed declaration is current. Add participant designations only inside a current assertion or relation-occurrence-description episteme; the designations do not replace the actual participants.
 
-A filled row can express an assertion. Identify its claim-bearing episteme under the applicable rule. A field, edge, diagram element, or table cell remains a publication form or C.29 representation element unless a defining rule establishes another object and an explicit correspondence. Use an E.24 `onticSlotRelation` only after durable ontic settlement makes that direct relation current. A mathematical tuple or argument position stays representation-side until an explicit correspondence relates it to a declared `SlotSpec`.
+A filled row can express an assertion. Identify its claim-bearing episteme under the applicable rule. For a field, edge, diagram element or table cell, distinguish the particular expression from any rule for its form and from what it represents. Check the correspondence under the applicable convention. Use C.29 when mathematical representation is at issue. Use an E.24 `onticSlotRelation` only after durable ontic settlement makes that direct relation current. A mathematical tuple or argument position stays representation-side until an explicit correspondence relates it to a declared `SlotSpec`.
 
 Using `E.10.ARCH` creates none of those objects; the author returns to the rules that define, constrain, or test them, with the PatternIDs serving only as locators.
 

@@ -6,12 +6,12 @@ section_id: "C.39.SMS.MP:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS.MP/C.39.SMS.MP__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.SMS.MP — Decide Which Models to Supply and Whom to Teach"
   - "C.39.SMS.MP:5 — Archetypal Grounding"
-line_start: 99064
-line_end: 99103
+line_start: 99412
+line_end: 99451
 dependencies:
   - "C.22.1"
   - "C.3.3"
@@ -27,15 +27,15 @@ keywords:
 
 A planning office sends its model of travel time to two crews. It answers every request for a revision. Does that let it stop teaching the crews how to estimate delays?
 
-Look back at journeys including those without requests (§4.1). A dispatcher comparing arrival times with road closures finds that the model missed queues that continued after reopening. The office gets the reopening times. Only the crews see the queues while there is time to change the route. Waiting for the next estimate is too late.
+Compare the estimate with observations from journeys both with and without requests for an update (§4.1). Match the observations to the route and time. Suppose the office learns when a road reopens and the model then allows no time for waiting. Suppose the crews’ reports identify the journeys on which they actually waited and give the duration of each wait. Even an on-time arrival can hide the missed delay. To assess a particular missed deadline, use the wait recorded for that journey. Subtract it from the arrival time only if the rest of the trip would have taken as long. Otherwise work out the remaining travel time from the earlier departure, using the options available then. If both timely and late arrival remain possible, the cause of the missed deadline is still open. To decide what to teach, find who can notice the discrepancy while a change of route is still possible. Suppose only the crews can see the queue from the last point where the route can change. The next estimate would arrive too late.
 
-Try sending the crews a rule for updating the delay. In the first trial they use it once the dispatcher points out the queue. That is evidence about use after a hint. Even a replay starting with the right journeys picked out could give the hint again.
+Try sending the crews a rule for updating the delay. In the first trial they use it only after someone alerts them to the queue. That is evidence about use after a hint. Even a replay starting with the right journeys picked out could give the hint again.
 
 Use new routes in the exercise, including trips with no need to revise. Let the crews decide when to take another reading. Vary training in recognising when to revise and access to a rule for estimating the wait from queue length and traffic flow. Where the office supplies the flow rate, send it routinely: sending it only when a queue matters could give the occasion away. Suppose only trained crews notice the need in time.
 
 **How much must the office still supply (§4.2)?** Leave the rule in place but withhold the rate. In two trials the crews see the same length of queue and the same time penalty for a detour. Nothing they can learn before the turn distinguishes the trials. Yet waiting is faster in one and slower in the other. A single choice cannot minimise travel time in both.
 
-Test the same two conditions on comparable first attempts with the rate available before the turn but no route recommendation. Suppose the trained crews use it to choose and take the faster route in time in both conditions. Keep the training and the timely rate for these conditions. We can drop the recommendation. Before dropping the rate too, find another way for the crews to tell which route to take.
+Suppose the delay differs because the queues clear at different rates. Repeat the comparison on comparable first attempts, now giving the crews the rate before the turn but no route recommendation. Suppose the trained crews use it to choose and take the faster route in time at both rates. Keep the training, access to the rule and the timely rate for these journeys. We can drop the recommendation here if the crews can repeat the choice whenever either traffic pattern recurs and no recommendation is due in its own right. Before dropping the rate too, establish how the crews could still choose in time and whether the office is free to discontinue that supply.
 
 **Has the question changed (§4.6)?** Asking earlier about the same queue might just give more time to act. Suppose both crews have learnt to estimate when they would reach a bridge on the detour. Only one vehicle can cross at a time. Before turning, one crew asks unprompted whether sending **both** across would make the second late. Neither asked this on comparable earlier journeys. Put the question to the other crew. Suppose it can work out the wait from the arrival times and the time to clear the bridge. Can the crews exchange estimates and obtain the crossing time before either turns? Two separate route recommendations can now leave a question unanswered. Price the extra work, even if the office still answers every old request.
 

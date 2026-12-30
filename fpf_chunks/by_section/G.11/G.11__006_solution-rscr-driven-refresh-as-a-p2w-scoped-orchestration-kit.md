@@ -6,12 +6,12 @@ section_id: "G.11:4"
 section_title: "Solution — RSCR-driven refresh as a P2W-scoped orchestration kit"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.11/G.11__006_solution-rscr-driven-refresh-as-a-p2w-scoped-orchestration-kit.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.11 — Decide Whether and How to Refresh SoTA Packs and Related Results (Telemetry and Decay)"
   - "G.11:4 — Solution — RSCR-driven refresh as a P2W-scoped orchestration kit"
-line_start: 159735
-line_end: 160023
+line_start: 160221
+line_end: 160509
 dependencies:
   - "A.10.1"
   - "A.6.RCD"
@@ -152,7 +152,7 @@ The line states applicability for a use, not that the subject claim is true or a
 
 Use the existing result or publication for a needed currentness conclusion or limitation. Use `RefreshPlan@Context`, `RefreshReport@Context`, `DeprecationNotice@Context` or `EditionBumpLog@Context` when the corresponding plan, performed work, deprecation or edition change occurs; do not add an empty ticket or notice for unchanged applicability.
 
-When the governed object is a reusable `A.6.RCD` predicate definition or an admitted derived relation kind, the currentness line pins the exact base definitions, named substrate and edition, authorized derivation operation, and applicability scope. A change to any of them reopens the affected derivation and its dependent uses under `A.6.RCD`; G.11 schedules the bounded refresh but does not redefine the relation or derivation.
+Establish the links used together on the substrate and editions the derivation permits. Links valid separately can fail that joint test (A.6.RCD §5.3). For a reusable `A.6.RCD` predicate definition or an admitted derived relation kind, the currentness line pins the exact base definitions, named substrate and edition, authorized derivation operation, and applicability scope. A change to any of them reopens the affected derivation and its dependent uses under `A.6.RCD`; G.11 schedules the bounded refresh but does not redefine the relation or derivation.
 
 #### G.11:4.3 - Orchestration semantics (conceptual; delegating to governing definitions)
 
@@ -167,16 +167,16 @@ Consume RSCR triggers from:
 * freshness and decay events (`B.3.4`),
 * evidence, bridge, policy, edition, relied-on base-definition, named-substrate-edition, or derivation-applicability edits (from the respective subject patterns' publication faces, forms, or units).
 
-Identify the changes behind each signal. Record an `RSCRTrigger` with canonical kind, scope and payload pins for each applicable cause and scope. Retain any alias used. A joint change of crossing bundle and penalty policy (`G.11:T4`) requires both kinds.
+Follow the signal back through the rule that raised it to the recorded condition or source. Compare what you find with what the earlier result relied on. Check for changes in the work, the way it was observed, the rules for using the result and the alert itself. If a summary leaves the change unclear, compare the possibilities it still allows (A.10.1 §4.4). Record an `RSCRTrigger` with canonical kind, scope and payload pins for each applicable cause and scope. Retain any alias used. A joint change of crossing bundle and penalty policy (`G.11:T4`) requires both kinds.
 
 ##### G.11:4.3.2 - Trace the affected uses and their dependencies
-Start from the changed premise and the receiving question. Establish the minimal dependency closure that includes every dependent use whose claim, grounds, action or required check can change. Minimality excludes unrelated uses. A smaller node count or the first slice found can leave a dependent use out. Follow:
+Start from the changed premise and the receiving question. At each use try applying the new premise in the earlier reasoning. Include any use whose conclusion, grounds, action or required check can change. Then do the same for the results of those uses. Continue until you can account for every such consequence in scope. Leave out unrelated uses. When all the dependencies in scope are accounted for, this gives the minimal dependency closure. A smaller node count or the first slice found can leave a dependent use out. Follow:
 
 * cited evidence and source relations, using G.6 `PathId` and `PathSliceId` refs where those dependencies are graph-expressed;
 * declared crossings, including G.7 sentinels and required `CrossingBundle` visibility; and
 * pinned editions and policies consumed by the receiving result.
 
-Recover the exact direct use at each step. A common evidence item, causal assumption, calibration or policy can feed several paths and a result that combines them. Include those branches and the combining use before choosing actions.
+Recover the exact direct use at each step. A common evidence item, causal assumption, calibration or policy can feed several paths and a result that combines them. Include those branches and the combining use before choosing actions. Check their joint effect even if each change alone would leave enough support. If a changed rule once excluded a candidate or study, return to what entered the earlier screening. Look also for people who might now take part and work that can now start (A.10.1 §4.4). See §5 for a shared qualification with different effects on two measurements and a choice that uses both.
 
 Repeated citations to one basis do not make it independent support. G.6 provides the representation and indexes; A.10.1 supplies source-change discovery, direct-use tests and coverage limits when the existing account is insufficient.
 
@@ -222,7 +222,7 @@ When a shipped result consumes C.28, inspect the following changes when they can
 | estimate shift | `CausalEstimateResult` | identification or design basis, data, estimator Method, diagnostics, uncertainty, sensitivity, and any live estimation-consistency result |
 | target-trial practice shift | protocol and mapping results | question/estimand, protocol-to-data mapping, assumptions, estimate/precision, sensitivity and reporting source edition |
 | causal-fairness shift | C.28 support result plus D.5 `BiasAuditReport@Context` | fairness estimand, extra counterfactual-identification assumptions, estimate and consistency result when used, support components and result, affected population, audit limits, and decision |
-| causal-representation shift | `CausalVariableRepresentationRecord` | intervention validity, invariance, abstraction fidelity, query preservation, shift and use limits |
+| causal-representation shift | `CausalVariableRepresentationRecord` | intervention validity, invariance, abstraction fidelity, query preservation, shift and use limits. For each claim relied on, check the actions the variables represent and the outcomes they let the recipient infer. Hold the recorded value fixed and vary what it could stand for, for example the allocation of the same total staff time across shifts (C.28 §4.6). Reopen the affected use if that difference could prevent the intervention, change the answer or undermine its grounds. |
 | off-policy or causal-RL shift | `OffPolicyCausalEvaluationResult` | behaviour/evaluation policies, horizon/history, confounding, overlap, endpoints, estimator and uncertainty |
 | simulation-validation shift | `simulationResultRef` in `CausalSupportComponentRefs` | model assumptions, validation, sensitivity, supported model use and unsupported realized/interventional use |
 | transport-endpoint shift | `CausalTransportabilityResult` | source/target population, domain, environment and data-generating regime, assumptions, windows, formula and unresolved limits |
@@ -333,5 +333,5 @@ Scheduling strategies (bandit-style allocation, queueing, cadence policies, earl
 * `RSCRTriggerKindId[]` comes from `G.Core`; scheduling policy does not mint trigger kinds.
 * the plan for refresh is the `U.WorkPlan` locally called `RefreshPlan@Context`; executed refresh is recorded in `RefreshReport@Context` or Work-bound audit.
 
-Use an applicable ordinary queue-order rule when it already settles the scheduling choice. If a needed priority or budget rule is missing, resolve that choice under its governing authority before the plan relies on it; missing required policy pins remain a blocker. A heuristic supplies no policy merely by appearing in a queue.
+Use an applicable ordinary queue-order rule when it already settles the scheduling choice. Where the order is still open, work back from when each affected result is needed. Allow time for review, correction and delivery. A shared step may serve several uses. Try a step that is ready to start. Allow for the resources it would use and check which obligations can still be met. With a short list of possible next steps, try each in turn, including waiting when it can help. For a guarantee, choose one move for all cases the scheduler cannot yet distinguish. Apply the same test after each possible report or delay, checking that all obligations can be met in time (A.10.1 §4.4, C.44 §4.5). If a needed priority or budget rule is missing, resolve that choice under its governing authority before the plan relies on it. Missing required policy pins remain a blocker. A heuristic supplies no policy merely by appearing in a queue.
 

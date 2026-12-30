@@ -6,12 +6,12 @@ section_id: "C.37.MP:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MP/C.37.MP__002_use-this-when.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.37.MP — Maintain a Method Representation Profile"
   - "C.37.MP:0 — Use This When"
-line_start: 94879
-line_end: 94899
+line_start: 95095
+line_end: 95115
 dependencies:
   - "A.10"
   - "A.3.1"
@@ -24,7 +24,7 @@ keywords:
 
 ### C.37.MP:0 - Use This When
 
-Use this pattern when a current MethodDescription or candidate Method account must support several unlike Method-related actions or decisions, and the practitioner needs to relate their use-specific representation selections without treating one text, diagram, table, model, or view as the Method for every user. Begin by asking: which action or decision must this receiving System perform, and which Method claim must become visible for it?
+Use this pattern when a person, team or other system needs to work out whether one or more accounts of a Method or proposed method can serve several uses. One person may need a reminder while doing the work and a full explanation when learning to vary it. What must each be able to do with the material available at the time? Follow one step in their work back to the instruction, example or observation they would need (§4.1).
 
 The first useful result is one complete use selection in a Method representation profile. Name the Method or candidate status and source edition, receiver, action, needed Method claims, direct basis, applicable reliance and receiving conditions, material loss, disposition and return. Retain the complete C.37 group in its owning profile row when a later use needs it; an immediate sufficient selection needs no new record or standalone duplicate.
 

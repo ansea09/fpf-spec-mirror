@@ -6,12 +6,12 @@ section_id: "B.5.QD.CF:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.QD.CF/B.5.QD.CF__004_forces.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.QD.CF — Reformulate a Problem by Examining Its Conflicting Assumptions"
   - "B.5.QD.CF:3 — Forces"
-line_start: 56149
-line_end: 56158
+line_start: 56237
+line_end: 56246
 dependencies:
   - "B.1.5.EW"
   - "B.5.FM"
@@ -28,7 +28,7 @@ keywords:
 | Force | Tension |
 | --- | --- |
 | Needed outcome and familiar means | A proven way is valuable, but familiarity can conceal an unsupported necessity claim. |
-| Clear conflict and hidden conditions | A small conflicting set is easier to inspect; other requirements can defeat its proposed repair. |
+| Clear conflict and hidden conditions | A small conflicting set is easier to inspect. The repair can still prevent someone from obtaining another result. |
 | Exploration and commitment | A temporary relaxation can reveal a possibility before anyone has the means or authority to realize it. |
 | Precision and effort | A formal construction can settle a consequential inference; ordinary reasoning may locate the question. |
 | Continuity and change | A narrower question may produce useful work while leaving the original need partly unanswered. |

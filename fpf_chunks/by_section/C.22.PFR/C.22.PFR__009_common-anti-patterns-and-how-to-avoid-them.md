@@ -6,12 +6,12 @@ section_id: "C.22.PFR:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.PFR/C.22.PFR__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.22.PFR — Problematic-For Relation"
   - "C.22.PFR:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 71927
-line_end: 71941
+line_start: 72081
+line_end: 72095
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -40,6 +40,6 @@ keywords:
 | Evidence-window splitting | Each measurement or assessment window creates a new Problem occurrence. | Use actual adverse inception and cessation for occurrence identity; keep support windows with the claims they warrant. |
 | Unknown-as-recovery or continuity | Missing evidence is treated as proof of recovery or as permission to bridge the gap. | Check what the surviving evidence and constraints allow (§4.5.1). Leave continuity unresolved if both histories remain possible. |
 | Open-interval churn | Every observation changes the identity key, or `open` is used for an unsupported evidence gap. | Keep participants plus actual adverse inception as the stable reference; use `open` only for supported current obtaining and add the recovered end to the claimed extent on closure. |
-| Method-selected resolution | The method is found, so the condition is assumed to have changed. | Check whether actual readiness was the requirement or the adverse condition still calls for repair (§4.6). |
+| Method-selected resolution | The method is found, so the condition is assumed to have changed. | Check separately whether the performer can now act as needed and whether the underlying problem still calls for repair (§4.6). |
 | Criterion-edition identity | Rewording or republishing the same criterion creates a new Problem. | Recover the by-value predicate; create another applicability occurrence only when a fixed participant changes or when actual applicability ceases and later obtains again. |
 

@@ -6,12 +6,12 @@ section_id: "C.40.JF:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JF/C.40.JF__012_sota-echoing.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.40.JF — Qualify Dependencies and Joint Reachability"
   - "C.40.JF:11 — SoTA-Echoing"
-line_start: 106684
-line_end: 106695
+line_start: 107044
+line_end: 107055
 dependencies:
   - "A.10"
   - "A.15.9"
@@ -29,7 +29,7 @@ keywords:
 
 Use an existing analysis if it answers the joint question. Otherwise **adopt** [A.15.9 §4.1](https://fpf.tools/A.15.9:4.1) to establish what each result warrants for this use. Individual answers can all hold and still rely on the same scarce means. **Adapt** [C.11.CRC §4, steps 7–8](https://fpf.tools/C.11.CRC:4) to trace the effects of a finite change on interactions, transition work and later choices (§§4.3–4.4). Compare what remains attainable under the same external conditions. A different preparation for each possible outcome may keep every method feasible in isolation while making a later choice impossible (§5.3).
 
-**How far should the comparison go?** A bound on unavoidable work may already exclude the combination (§5.1). A guarantee may require a common preparation and rules for later decisions. The cost of pursuing the alternatives is justified when some allocation, agreement or timely observation could change the answer. Leave the specialised estimates and the grounds for them with the supplying practice.
+**How far should the comparison go?** A bound on unavoidable work may already exclude the combination (§5.1). A guarantee may require a common preparation and rules for later decisions. If an allocation, agreement or timely observation could change the answer, compare that potential gain with the cost of pursuing the alternatives before extending an optional inquiry (§4.2). Leave the specialised estimates and the grounds for them with the supplying practice.
 
 **Adapt** the [NIST AI RMF Playbook, MAP 1.1 and MAP 4.1](https://airc.nist.gov/airmf-resources/playbook/map/). MAP 1.1 asks about the setting of use and alternatives without AI. MAP 4.1 directs attention to outside suppliers, their changes and the continuity of support. In §4.2 trace the means of the alternative as well. In §5.3 a manual method can escape a model failure yet depend on the same supplier for access. Checking that relationship can change what we reserve before the answer is known. The Playbook suggests the inquiry. The receiving organisation must establish the actual conditions. This guidance gives no general account of how people or AI systems develop.
 

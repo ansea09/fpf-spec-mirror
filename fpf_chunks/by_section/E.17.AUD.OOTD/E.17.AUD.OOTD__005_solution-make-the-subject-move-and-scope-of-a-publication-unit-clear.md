@@ -6,12 +6,12 @@ section_id: "E.17.AUD.OOTD:4"
 section_title: "Solution - make the subject, move and scope of a publication unit clear"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.AUD.OOTD/E.17.AUD.OOTD__005_solution-make-the-subject-move-and-scope-of-a-publication-unit-clear.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.17.AUD.OOTD — Clarify the Primary Subject of a Publication Unit (PublicationUnit Primary-Subject Discipline)"
   - "E.17.AUD.OOTD:4 — Solution - make the subject, move and scope of a publication unit clear"
-line_start: 135285
-line_end: 135425
+line_start: 135698
+line_end: 135832
 dependencies:
   - "A.10"
   - "A.15"
@@ -47,15 +47,9 @@ keywords:
 >
 > It becomes necessary when local repair is no longer enough and the publication unit still shifts among subject, concern, description, carrier, process, or downstream use while sounding unchanged.
 
-First recover what the reader needed to understand, choose or do before this text was written. Ask where the property or relation in that question could arise. The reader may need an account of how a practice repeatedly produces a result, while the draft explains one participant’s choice. Trace what that choice establishes about the practice. Keep the incident as the subject when the request concerns that incident. When the wider question remains, recover the organization or rule that connects the pertinent cases and show the reader how to use it (C.39.QR:4.1, C.39.SA:4).
+Start with what the reader needs to understand, choose or do. Use the request and the work in which the reader will consult the unit. When reusing an earlier text, compare this need with the one it originally served. Ask where the property or relation in that question could arise. The reader may need an account of how a practice repeatedly produces a result, while the draft explains one participant’s choice. Trace what that choice establishes about the practice. Keep the incident as the subject when the request concerns that incident. When the wider question remains, recover the organization or rule that connects the pertinent cases and show the reader how to use it (C.39.QR:4.1, C.39.SA:4).
 
-Examples of statements that clarify a unit’s scope include:
-- `this memo is about the architecture boundary, not yet about the rollout plan`;
-- `this review note is about the incident episode and the observed contrast, not yet a production-action recommendation`;
-- `this comparison sheet is about the options under review, not yet about approval or the downstream decision`;
-- `this semio note is about one pattern section or publication form, not the wider architecture policy around it`.
-
-If that is the clarification you need, start here.
+Check the reach of the proposed answer. A single covered failure can refute the claim that every member meets a requirement. To establish compliance for all, give grounds that cover every member under the stated conditions (§5.1). If a passage only raises a question, identify the part of the reader’s work that calls for that question. Keep the enquiry distinct from its eventual finding (§5.4). Use §4.3 for a short scope declaration.
 If the problem is still confined to one vague local lexical head, start with `E.17.AUD.LHR` (`Local Head Restoration`).
 
 #### E.17.AUD.OOTD:4.1.a - Plain working terms
@@ -113,9 +107,9 @@ Consider how the reader could consult this material:
 | **Retain one unit with one declared primary subject** | one question explains why the reader needs the connected subjects and moves together | the umbrella is a vague label hiding unrelated subjects or uses |
 | **Declare an explicit transition inside one short unit** | the same reader and bounded use need a small ordered shift, and naming the from/to subject, concern, or move costs less than a split | the transition leaves a change of use unclear, especially in an extract |
 | **Retain one multi-subject unit with marked sections** | the sections have clear local headings and moves, their dependency or shared decision question makes joint reading useful, and one scope/non-scope declaration prevents overread | section boundaries still leave audience, claim, or permitted-use changes hidden |
-| **Split into separate units** | a split permits needed reuse, access or approval that a combined unit would prevent or make too costly | the combined unit meets all requirements and the split adds cost without sufficient benefit |
+| **Split into separate units** | a split permits needed reuse, access or approval that a combined unit would prevent or make too costly | the combined unit already serves the readers’ purposes, including any necessary reuse, access and approval, and the split adds cost without sufficient benefit |
 
-Compare the work and risk of feasible arrangements serving the intended uses. Independent reuse or approval may require a separate section within the same publication. When the decision turns on a relation between two subjects, keep the comparison and its grounds available together in one passage or in connected, marked sections. Where there is no truthful umbrella subject or joint use, treat the material as separate units or split it. Give connected subjects their own headings when that helps the reader follow the relation. Expected savings in reading effort can guide a design choice. To report what particular readers actually understood, use evidence from their reading.
+Compare the work and risk of feasible arrangements serving the intended uses. For independent reuse, follow a reader’s intended inference or action with just the proposed extract and what that reader can obtain in time. Restore a missing premise or its accessible source before relying on the extract for that use (§5.3). Independent reuse or approval may require a separate section within the same publication. When the decision turns on a relation between two subjects, keep the comparison and its grounds available together in one passage or in connected, marked sections. Where there is no truthful umbrella subject or joint use, treat the material as separate units or split it. Give connected subjects their own headings when that helps the reader follow the relation. Expected savings in reading effort can guide a design choice. To report what particular readers actually understood, use evidence from their reading.
 
 #### E.17.AUD.OOTD:4.3 - Ordinary declaration and optional diagnostic
 

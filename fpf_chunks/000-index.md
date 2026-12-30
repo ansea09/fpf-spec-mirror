@@ -2,7 +2,7 @@
 
 Source: `FPF-Spec.md`
 
-Commit SHA: `471664ac441f48c38a36064dddaed493e9ed5740`
+Commit SHA: `4434196b18f2b8cd50da334ec143d8f2ce0be2ed`
 
 Chunking method: `pattern-aware`
 
@@ -439,7 +439,7 @@ Patterns: `445`
 - [F.16 — Worked-Example Template (Cross-Domain)](by_pattern/F.16.md)
 - [F.17 — Make a Settled Naming Decision Recoverable for Reuse (Unified Term Sheet)](by_pattern/F.17.md)
 - [F.18 — Local-First Unification Naming Protocol](by_pattern/F.18.md)
-- [F.19 — Ontology-First Plain Technical Rewriting](by_pattern/F.19.md)
+- [F.19 — Rewrite Technical Prose So Readers Can Use It](by_pattern/F.19.md)
 - [G.Core — Discipline SoTA Kit Invariants, Defaults and Refresh Triggers (Part G)](by_pattern/G.Core.md)
 - [G.0 — Define Admissible Comparison and Aggregation for a Frame (CG-Spec)](by_pattern/G.0.md)
 - [G.1 — Author a Reusable CG-Frame Generator and Selector Kit](by_pattern/G.1.md)

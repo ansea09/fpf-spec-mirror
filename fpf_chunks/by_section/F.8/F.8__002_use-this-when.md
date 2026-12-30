@@ -6,12 +6,12 @@ section_id: "F.8:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.8/F.8__002_use-this-when.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.8 — Mint-or-Reuse Decision for a Name"
   - "F.8:0 — Use This When"
-line_start: 147261
-line_end: 147293
+line_start: 147689
+line_end: 147721
 dependencies:
   - "A.11"
   - "A.15"
@@ -64,7 +64,7 @@ keywords:
 
 **Plain name.** Keep, reuse, or strengthen a name.
 
-Use F.8 after the subject is known and a project must choose the least burdensome adequate naming treatment for one expression and one use. Start only when these four facts are available: the expression, the governed value or relation, its subject pattern, and the proposed naming use.
+Use F.8 after the subject is known and a project must choose the least burdensome adequate naming treatment for one expression and one use. Before deciding, establish the expression, the governed value or relation, its subject pattern and the proposed naming use. If you still have to propose the wording or identify the use, start at §4.
 
 Typical triggers include:
 

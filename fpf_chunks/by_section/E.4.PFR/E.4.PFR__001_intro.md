@@ -6,12 +6,12 @@ section_id: "E.4.PFR:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.PFR/E.4.PFR__001_intro.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.4.PFR — Pattern-Framework Relation and Edition Discipline"
   - "E.4.PFR:intro — Intro"
-line_start: 118795
-line_end: 118820
+line_start: 119181
+line_end: 119206
 dependencies:
   - "A.10"
   - "A.6.0"
@@ -57,7 +57,7 @@ keywords:
 
 **Use this when** you need to establish what two passages define or constrain for the same use, even if they currently give the same answer. You may also need a stable row for one relation when maintaining a framework, comparing editions, assessing a change, repairing a publication or dependency, or updating the work. The relation may concern patterns, framework editions, publication or access carriers, source packs, decisions, generated carriers or quality results.
 
-**Begin with the assertion.** State the subject assertion in ordinary C.2.1 form. Name the subject or claim, identify the relation function and the ClaimGraph that defines or constrains it, and give the polarity and current fact or condition. If two passages appear to set the same rule, compare their contributions (§3.1). Stop there unless an identified maintainer or tool consumes standardized relation form.
+**Begin with the assertion.** With only two passages, try using each for the same job. Trace a step in that job to what it needs. Compare what each passage supplies with the rule for accepting it (§§3.1, 3.3, A.6.P §4.1). State the subject assertion in ordinary C.2.1 form. Name the subject or claim, identify the relation function and the ClaimGraph that defines or constrains it, and give the polarity and current fact or condition. If two passages appear to set the same rule, compare their contributions (§3.1). Stop there if the assertion answers the question. A maintainer or tool may need a standard record (§3.2). For a question about the premise or criterion actually used, establish the use under §3.5 even if nobody needs a record. For a requested family of bases see §3.6.
 
 **Primary object.** One already identified subject assertion, optionally represented by one `PatternFrameworkRelationRecord@Context` for a named framework-maintenance use.
 

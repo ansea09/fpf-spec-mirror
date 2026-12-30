@@ -6,12 +6,12 @@ section_id: "A.6.RSIG:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RSIG/A.6.RSIG__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.RSIG — Recognition Signatures: Find the Defining Episteme for a Description"
   - "A.6.RSIG:4 — Solution"
-line_start: 16477
-line_end: 16611
+line_start: 16597
+line_end: 16731
 dependencies:
   - "A.6"
   - "A.6.P"
@@ -104,7 +104,7 @@ Try the short cue in the intended setting. Which passage would the reader inspec
 
 ##### A.6.RSIG:4.2.2 - Which account does a fragment point to?
 
-A phrase can fit several descriptions, even in notes you wrote yourself. Ask what you would have to identify first under each reading. What would you do with it, and what could you conclude? Find the first difference that matters to the work. Look for it in the surrounding text, an earlier draft or a record of the use. Include the edition if a change of meaning matters. [What is the comparison meant to settle?](https://fpf.tools/A.6.RSIG:5.3)
+A phrase can fit several descriptions, even in notes you wrote yourself. If you have none in mind, look for what the next sentence uses from the fragment. With an isolated note, start with a term it gives or the operation you cannot yet carry out. Search for that term, action or subject in the available instructions, or ask whoever supplied the note. A match suggests an account to inspect. Ask what you would have to identify first under each reading. What would you do with it, and what could you conclude? Find the first difference that matters to the work. Look for it in the surrounding text, an earlier draft or a record of the use. Include the edition if a change of meaning matters. [What is the comparison meant to settle?](https://fpf.tools/A.6.RSIG:5.3)
 
 **To recover the source**, follow a reference known to have identified the source at the time or an established connection between the fragment and the defining account. Check the passage that supplies the operation and its conditions. For an earlier note, check when the reference entered the text. A later editor may have added it to recommend a method. If the connection is missing or several sources still fit, leave the origin open. A contradiction can disqualify a proposed source even when no alternative has been identified.
 

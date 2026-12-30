@@ -6,12 +6,12 @@ section_id: "A.6.H:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.H/A.6.H__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.H — Wholeness Language Unpacking — RPR-WHOLE"
   - "A.6.H:4 — Solution"
-line_start: 29744
-line_end: 29847
+line_start: 29879
+line_end: 29982
 dependencies:
   - "A.1"
   - "A.10"
@@ -85,7 +85,7 @@ Use the following sequence only as far as the current sentence requires:
 
 1. **Recover the working question.** State what a reader must decide, do, accept, measure, rely on, start, continue, or stop. The cue word selects no branch.
 2. **Name what the sentence is about.** Distinguish the referent entity, claim-bearing episteme, publication occurrence, publication form, presentation carrier, Method, MethodDescription, WorkPlan, performed Work, and evidence carrier. Keep only the subjects current in this case.
-3. **Recover a candidate whole only for a whole claim.** Identify the candidate individual, its direct identity pattern, relevant boundary or delimitation, environment, and at least one interaction, dependency, or constraint across that boundary when the use needs it.
+3. **Recover a candidate whole only for a whole claim.** What is meant to count as one thing here? Locate the contribution the claim concerns. What around it must be included under the source’s rule? Where continuity matters, try replacing a supposed part or obtaining its contribution elsewhere. What would the source still treat as the same whole? Identify the candidate individual, its direct identity pattern, relevant boundary or delimitation, environment, and at least one interaction, dependency, or constraint across that boundary when the use needs it.
 4. **Identify the alleged parts independently.** A label, location, list, graph node, file section, timestamp, or common name does not by itself establish the claimed parthood. Recover each component, constituent, entity said to belong to a collection, portion, temporal restriction, Method factor, Work part, or other object using the rule that defines or tests that claim.
 5. **State each needed direct relation claim separately.** Name its participants and test the predicate under the asserted polarity, modality or conditions. Identify an occurrence only when the receiving use needs that identity. Recognition of the whole or the mere presence of a trace, view or record does not establish the relation; relevant content can supply facts to test under its rule.
 6. **Add construction or selected structure only when the receiving use consumes it.** `C.13` may report already recovered parts, relations, constraints, and a construction rule. `A.22` may identify one selected structure when its selection basis and identity discriminators are current. Their presence alone establishes no direct part or relation; apply the relevant rule to the claims and grounds they supply.
@@ -111,17 +111,17 @@ If several readings remain possible, compare what each supports for the question
 | Intended claim | Required test and subject pattern | Typical non-inference |
 | --- | --- | --- |
 | Physical or structural component | Identify both entities, the direct `ComponentOf` predicate, boundary relevance, and obtaining facts under `A.14`/the structural pattern. | Diagram containment or removal from a list does not establish component parthood. |
-| Conceptual or content constituent | Identify the episteme or publication-unit whole and the constituent under `A.14`. Keep the described referent separate. | A section in a file is not therefore a component of the described system. |
+| Conceptual or content constituent | Identify the episteme or publication-unit whole and the constituent under `A.14`. For a claimed contribution to an argument, trace a conclusion back through the inference to the content used. Establishing that the content occurs in a publication answers a different question. Test indispensability only if claimed, considering other admissible derivations. Keep the described referent separate. | A section in a file is not therefore a component of the described system. |
 | Measured portion | Name the whole, portion, extensive measure μ, compatible unit, additivity/non-overlap rule, and boundary under `A.14`. | A percentage, share, or smaller numeral does not make a structural component. |
 | Collection belonging | Name the collection, its identity rule, the entity said to belong, and the collection's own rule for when belonging begins and ends. | Belonging alone is not transitive parthood and does not make an acting collective system; neither does it prohibit a separately grounded part relation. |
-| Proper temporal restriction of an enduring individual | Apply the subject's direct identity rule, then use `PhaseOf(x,y)` only when `x` is the same `y` restricted to a proper interval. Ordinary restrictions may nest or overlap. Coverage and non-overlap apply only to a separately selected exhaustive partition under A.14. | A timestamp, state label, or changed property alone does not create a phase object. |
+| Proper temporal restriction of an enduring individual | Check that A.14 §5.2 admits the subject and apply its identity rule. Then use `PhaseOf(x,y)` only when `x` is the same `y` restricted to a proper interval. Ordinary restrictions may nest or overlap. Coverage and non-overlap apply only to a separately selected exhaustive partition under A.14. | A timestamp, state label, or changed property alone does not create a phase object. |
 | Distinct episteme history | Compare C.2.1 claim content, EntityOfConcern, and effective ReferenceScheme. When a discriminator changes, identify another episteme; assert `EpistemeEditionRelation` only when its independent historical-continuation predicate obtains. | `v2`, a filename, shared title or publication order does not by itself establish identity or continuity. Revision or source-use facts matter only through the relevant identity or continuation rule. |
 | Performed Work interval, episode, part, retry, resumption, or later occurrence | After the Work basis in §4.2, use A.15.1 `TemporalPartOf_work`, `EpisodeOf_work`, `OperationalPartOf_work`, another admitted Work-part relation, or a separately identified Work occurrence according to its predicate. | A shift, phase, step, log row, or MethodDescription section never routes Work through generic `PhaseOf`. |
 | Method factor, order, branch, or join | Identify Methods and method-composition claims under `A.3.1`/`B.1.5`; use B.1.4 only for a bounded aggregation of already recovered order relations. | A box, sequence position, description constituent, plan item, or Work part is not a Method part by appearance. |
 
 #### A.6.H:4.5 - Unpack `complete`, `turnkey`, and `end-to-end`
 
-Ask what the claim of completeness lets the recipient do. For the promise alone establish its scope, conditions and any relevant undertaking. To judge completion or fulfilment derive the required coverage from the applicable promise or completion criterion independently of the items found. Compare what is covered with what is needed, including the connections that make the parts work together. Which gaps are established? Which remain uncertain? Claim completion only to the extent the criterion warrants.
+Ask what the claim of completeness lets the recipient do. For the promise alone establish its scope, conditions and any relevant undertaking. To judge completion or fulfilment derive the required coverage from the applicable promise or completion criterion independently of the items found. For a promised outcome, trace whether the recipient can obtain it with the means the terms allow. At a gap check for another permitted way to finish. For fulfilment, check what the provider actually did or supplied against the terms. Establish receipt, use or acceptance where the terms call for it. Separate any unmet practical need from what the agreement requires. Compare what is covered with what is needed, including the connections that make the parts work together. Which gaps are established? Which remain uncertain? Claim completion only to the extent the criterion warrants.
 
 | Candidate reading | What must be named | Direct return |
 | --- | --- | --- |

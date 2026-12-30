@@ -6,12 +6,12 @@ section_id: "C.40.NP:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NP/C.40.NP__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.40.NP — Continue from a Result to New Attainable Problems"
   - "C.40.NP:5 — Archetypal Grounding"
-line_start: 108233
-line_end: 108260
+line_start: 108593
+line_end: 108620
 dependencies:
   - "C.18"
   - "C.19"
@@ -30,9 +30,9 @@ keywords:
 
 #### C.40.NP:5.1 - Continue from success into a harder, attainable problem
 
-In [the integration leads’ work with a specialist](https://fpf.tools/C.40.JD:5.1), a lead has learned to check whether source revisions could change a total. A newcomer proposes a week of replay on a source whose relevant properties are already established. Asked what result could change his commitment, he can identify none. No other obligation requires a replay.
+After [the integration leads’ work with a specialist](https://fpf.tools/C.40.JD:5.1), suppose one lead can now recognise for herself when a revision could change a total. To establish that she learnt this, compare her earlier and later choices under comparable access and help ([C.40.JD §4.3](https://fpf.tools/C.40.JD:4.3)). A newcomer proposes a week of replay on a source whose relevant properties are already established. Asked what result could change his commitment, he can identify none. No other obligation requires a replay.
 
-The lead sees what the adviser supplied for her. How can someone else decide when an inquiry is worthwhile and challenge her judgement? She keeps the contrasting material and access to the specialist. She leaves the choice of what to investigate to the newcomer. He tries to justify each total from what is known already (§4.2). Suppose he can explain why one replay would add nothing. In the leads’ earlier case (C.40.JD §5.1), he shows how the total could depend on which records replace earlier ones. Could the specialist settle that question? What, if anything, would still call for a replay? On the next job, who will notice the occasion to ask? A training exercise that names the doubtful premise, poses the question, specifies the comparison and supplies the verdict would leave none of those decisions to the newcomer ([§4.3](https://fpf.tools/C.40.NP:4.3)).
+The lead sees what the adviser supplied for her. How can someone else decide when an inquiry is worthwhile and challenge her judgement? She keeps the contrasting material and access to the specialist. She leaves the choice of what to investigate to the newcomer. He tries to justify each total from what is known already (§4.2). Suppose he can explain why one replay would add nothing. In the leads’ earlier case (C.40.JD §5.1), he shows how the total could depend on which records replace earlier ones. Compare the specialist’s answer with what the lead needs to promise. The approved total alone can settle the sum for delivery. With the rule and both editions the newcomer can work it out. If the commitment also covers the program, look for an execution record for the disputed run. For a new trial choose a correction on which plausible replacement rules give different totals. The trial tests this version on that input. On the next job observe who asks before anyone suggests a replay. A training exercise that names the doubtful premise, poses the question, specifies the comparison and supplies the verdict would leave none of those decisions to the newcomer ([§4.3](https://fpf.tools/C.40.NP:4.3)).
 
 Suppose the newcomer and the lead need two hours together with the adviser. The adviser spent two hours on a joint comparison for the earlier job. Those hours can cover the new work in the next week if the comparison would have recurred, it can now cease and everyone can meet in that time. Otherwise find another arrangement.
 
@@ -46,7 +46,7 @@ Both versions of another instruction say “approve the order”. Who may do so?
 
 The editor asks someone at another firm to try the check. That editor cannot share the purchasing rules or the orders. She may report that the role allowed to approve changes with the amount, and she may test proposed wording locally. She finds a failure just above a spending limit. What changed there? She holds the order type and wording fixed and checks two amounts on opposite sides of the limit. The rule assigns different approvers. The permission to act changes although the words being compared do not.
 
-Her report lets the first editor add a question. Which condition outside the instruction could change who may act? Colleagues who choose their own review practices can try it on refund limits. The person who sets the firm’s editing procedure can decide whether to require it. If the other firm had reported only that the check failed, the first editor would still have to distinguish a missing rule from missing access to it. A useful next question is which differences the second editor could reveal without exposing the orders ([§4.3](https://fpf.tools/C.40.NP:4.3)).
+Her report lets the first editor add a check. Follow the instruction to the rule that grants authority. Keep the wording fixed and compare permitted orders that differ in a condition the rule uses, such as the amount. Hold the other conditions fixed where possible. If some must vary together, check the authorised person for each combination. If the authorised person changes, check that a reader can find and apply the condition before acting. Colleagues who choose their own review practices can try it on refund limits. The person who sets the firm’s editing procedure can decide whether to require it. If the other firm had reported only that the check failed, the first editor would still have to distinguish a missing rule from missing access to it. A useful next question is which differences the second editor could reveal without exposing the orders ([§4.3](https://fpf.tools/C.40.NP:4.3)).
 
 #### C.40.NP:5.3 - A proved bound makes a new mathematical problem attainable
 

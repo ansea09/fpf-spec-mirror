@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.1.RI.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.1.RI — Reidentifying an Object across Observations"
-line_start: 3472
-line_end: 3679
+line_start: 3566
+line_end: 3775
 dependencies:
   - "A.1"
   - "A.3.3.PI"
@@ -86,11 +86,13 @@ Keep an assumed rule available as an assumption. A conclusion derived under it c
 
 #### A.1.RI:4.3 - Construct the materially different connections
 
-Construct the associations still possible under the available account. A connection states which observations concern the continuing object and how the subject rules permit the intervening change. In a small finite case, listing the alternatives can be enough. Larger cases can use the domain's assignment, constraint or probabilistic Methods.
+Construct the associations still possible under the available account. A connection states which observations concern the continuing object and how the subject rules permit the intervening change. In a small finite case, start with one observation and try each permitted continuation, including an end where possible. For each choice, extend the remaining connections in turn, respecting the rules for detection. If one connection leaves no way to complete the rest, go back and try another (§5.2). Listing these alternatives can suffice. Larger cases can use the domain's assignment, constraint or probabilistic Methods.
 
 Include a missed observation, new object, ended object or reused identifier when the observed situation and subject rules make that alternative live. For example, a process can terminate between reports and its number can later be reused. A fixed two-object motion exercise can instead supply persistence and complete detection as premises.
 
 When several objects share observations, construct complete associations for the relevant group. Retain the conditions linking their choices. For independent point motions a pair of admissible paths may suffice; interacting bodies can require a joint evolution satisfying their interactions.
+
+With one distinct observation per object in each of two finite rounds, no extras, the same objects throughout and only pairwise eligibility constraints, treat earlier observations as jobs and later ones as slots. Starting from a complete matching, forbid one of its pairs and try to complete the matching again ([C.32.MWA.PP §4.7.1](https://fpf.tools/C.32.MWA.PP:4.7.1)). Restore that pair before trying the next. Every alternative must omit at least one original pair. A second matching disproves uniqueness under those premises. Additional joint constraints require a separate compatibility check.
 
 #### A.1.RI:4.4 - Test compatibility and the strength of the conclusion
 
@@ -113,7 +115,7 @@ Try the receiving calculation on the surviving alternatives. If they give the sa
 
 For example, inspectors A and B checked in at terminals 1 and 2 respectively. Only A still owes a report. You must deliver a reminder to A alone. If they stayed put, send the reminder to terminal 1. If they swapped places, use terminal 2. You cannot tell which happened. Can you reply to A’s earlier message? Check whether the service delivers to A alone in time at either terminal. If so, you can act without locating A. If the service sends replies to the original terminal, the same button leaves the problem unsolved. To establish who supplied the eventual report, trace that contribution separately (A.15 §4).
 
-If the choice still depends on the association, determine which available fact, observation or subject constraint would distinguish the alternatives. Prefer an already available discriminator. Obtain more information when its likely contribution warrants its cost and delay; C.11.DUA supplies that choice.
+If a required answer, its grounds or the choice still depends on the association, follow two rival histories to where they diverge. Check which subject rule might exclude one history. Look for a witness, a record from the time or a difference still observable now. Use the rules for the object and the observation to exclude only histories that conflict with what you establish. Repeat for remaining alternatives that matter. Use an available distinction first. Carry out any observation required in its own right or report what prevents it. Weigh the likely contribution of further inquiries against their cost and delay (C.11.DUA).
 
 Some work permits a provisional action with the unresolved risk. State what that action assumes and what observation would call for correction. Work that requires the identity to be settled must return to the missing identifying contribution. An unresolved identification need not stop other work whose result is unaffected.
 
@@ -154,7 +156,7 @@ The admissible pairs are A-R, B-R and B-S. B's nearest detection is R. Assigning
 
 Now increase the displacement limit to 3 cm. This admits A-S. Changing the proposed match for A from R to S frees R for B, so B-R can now occur in a complete association. Nothing about the distance from B to R has changed. If you had saved every former complete association, you would still have to recover whether B-R was individually possible.
 
-**Back to the Method.** When each list has one distinct detection per object in the same population and no extras and all further restrictions concern individual pairs, you can use the reassignment argument in C.32.MWA.PP §4.7.1. Treat each earlier observation as a job and each later one as a slot. A successful reassignment shows that another identification fits. To establish what happened, you still need grounds to exclude the competing accounts. If objects interact or detections can be missed or repeated, include those conditions when reconstructing the alternatives.
+**Back to the Method.** At 3 cm the reassignment in §4.3 lets B take R because A can now take S. Both complete associations fit. To establish what happened, you still need grounds to exclude the competing accounts. If detections can be missed or repeated, allow for gaps or several detections of one object when reconstructing the possible histories (§§4.2–4.3).
 
 #### A.1.RI:5.3 - Separate a process run from a reused number
 

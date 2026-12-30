@@ -6,12 +6,12 @@ section_id: "C.31:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31/C.31__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.31 — Modularity and Reusable Structure Characteristics"
   - "C.31:1 — Problem frame"
-line_start: 85658
-line_end: 85692
+line_start: 85850
+line_end: 85884
 dependencies:
   - "A.10"
   - "A.17"
@@ -48,9 +48,9 @@ keywords:
 
 Use this pattern when modularity or reusable-structure language is doing work in an architecture discussion and the practitioner needs to know which few characteristics matter, what they explain, which changes might help, and whether any measurement or comparison is admissible.
 
-**Which decisions can I leave to separate designers?** Which design decision is likely to change? Who could propose a new boundary? Start with the freedom each needs and the function they must preserve together. A [combination that defeats that function](https://fpf.tools/C.31:4.1.1) can reveal a missing interface or force a common decision. Section 4.1 gives the optional `ModularityVectorLite` form.
+**Which decisions can I leave to separate designers?** Start with a change that one designer might want to make. Follow its effect to what others will have to supply. Find which choices they each need to make for themselves and what the parts must do together. Look especially at decisions that are still open or have already changed. Trace who can propose a different division of the work (§4.1.1). A [combination that defeats that function](https://fpf.tools/C.31:4.1.1) can reveal a missing interface or force a common decision. Section 4.1 gives the optional `ModularityVectorLite` form.
 
-Which characteristics could explain the problem? If you also need a repair, which differences would affect the choice? A bounded report-only proxy can be a sufficient result.
+For a problem in service, locate a step where work stops, waits or has to be repeated. Compare what that step needs with what each supplier provides. If a dependence on another part could explain the problem, try changing that dependence (§4.1). A difference in what you would need to check, change or do again suggests a characteristic worth investigating. A local indicator with its limits can suffice for a report.
 
 Claim-use boundary: before relying on a characteristic for comparison, causal explanation, assurance, selection or another further use, establish the grounds required by that claim. Making a qualified local account available to an audience preserves its limits; publication alone does not turn it into a measurement or a selection result. Add only the information on which the receiving use depends.
 

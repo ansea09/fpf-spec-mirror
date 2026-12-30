@@ -6,12 +6,12 @@ section_id: "C.36.RP:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.RP/C.36.RP__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.36.RP — Sustain and Renew Shared Ways of Working"
   - "C.36.RP:5 — Archetypal Grounding"
-line_start: 112696
-line_end: 112753
+line_start: 113072
+line_end: 113129
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"
@@ -62,7 +62,7 @@ In [Brinkmann et al., Figs. 2b and 3](https://www.nature.com/articles/s41467-026
 
 In this task, scoring above 2,000 required accepting early losses for larger gains. Compare the best player’s **average** score in each generation. In nine of the fifteen populations that started with machines among the players, the best human player’s average exceeded 2,000 in every subsequent human generation. In the other six, it did so only temporarily. An average above the limit requires at least one performance above it. A lower average can conceal one.
 
-The strategy thus appeared in every successor group in the nine populations. Was it passed along the entire way? In one human-only population a player also discovered it. To investigate descent, use the recorded links as well as the scores. Do the moves or scores establish that the learner already used the strategy in either initial trial? If so, the demonstration could have refined it but not introduced it. Otherwise, independent discovery remains possible. Did a player who used that strategy also demonstrate it to the next learner? When a different player taught it, how did that player obtain it ([§4.5](https://fpf.tools/C.36.RP:4.5))?
+At least one player in every successor group in the nine populations thus took early losses on a high-scoring run. To investigate deliberate use, compare the player’s choices where accepting a loss could and could not open a later gain, if those cases are available. Look for that player’s own explanation too. Figure 4c gives the proportion of human players whose written strategies after social learning mentioned deliberately accepting losses. The researchers kept those statements for analysis. Players in the next generation could see the moves their chosen demonstrator had made. A group share cannot identify the reason for a particular move. Was the way of playing passed along the entire chain? The authors report an independent discovery in a human-only population. To investigate descent, use the recorded links as well as the scores. Do the moves or scores establish that the learner already used the strategy in either initial trial? If so, the demonstration could have refined it but not introduced it. Otherwise, independent discovery remains possible. Did a player who used that strategy also demonstrate it to the next learner? When a different player taught it, how did that player obtain it ([§4.5](https://fpf.tools/C.36.RP:4.5))?
 
 #### C.36.RP:5.4 - Who can start and who will keep the drawings usable?
 

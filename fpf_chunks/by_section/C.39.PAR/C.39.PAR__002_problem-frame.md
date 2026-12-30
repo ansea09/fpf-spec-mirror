@@ -6,12 +6,12 @@ section_id: "C.39.PAR:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.PAR/C.39.PAR__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.PAR — Change How You Devise Methods"
   - "C.39.PAR:1 — Problem frame"
-line_start: 97867
-line_end: 97874
+line_start: 98127
+line_end: 98134
 dependencies:
   - "B.5.QD"
   - "C.39"
@@ -29,9 +29,9 @@ keywords:
 
 ### C.39.PAR:1 - Problem frame
 
-**Use this when** you keep inventing the same kinds of solutions. Perhaps each calls for the same repair. Perhaps everything works, and you want to change which problems you can set yourself.
+**Use this when** you keep inventing the same kinds of solutions. A repeated correction can be a clue. You make the same change every time, yet on the next job you start with a method that will need it again. You can also start from a success if you want to discover other problems you could tackle.
 
-**In a design that works, which part could I replace?** Try it in thought. Where something else would have to change, you have found material for a new operation. Where the rest can stand, could you leave that choice open longer?
+**If you know what you want to achieve, have a change in mind or notice that the old way no longer helps, start in §4.2.** For a recurring correction, try §4.1. If you have a design that works, imagine replacing one part. If you have no substitute in mind, leave the part out and follow the work to the point where someone needs what it supplied. [Try another way to supply that contribution](https://fpf.tools/C.39.INV:4.1). Follow the change through the work that depends on it. Where the replacement forces a further change, try making both changes together (§4.2). Where the rest of the work can go ahead either way, you may be able to put off choosing the part.
 
 Use this on your own, including while working with your hands, notes or a model. Aim to find a different way of generating and justifying methods across tasks, and grounds for choosing it. For a single missing operation [start from the effect you need](https://fpf.tools/C.39.INV:4). If an available method does the job and you need only the result, use it.
 

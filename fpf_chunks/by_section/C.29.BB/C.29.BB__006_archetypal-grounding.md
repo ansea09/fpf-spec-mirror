@@ -6,12 +6,12 @@ section_id: "C.29.BB:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.BB/C.29.BB__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.29.BB — Construct a Balance across a Boundary"
   - "C.29.BB:5 — Archetypal Grounding"
-line_start: 81142
-line_end: 81207
+line_start: 81320
+line_end: 81385
 dependencies:
   - "A.3.3.TR"
   - "C.11.DUA"
@@ -51,7 +51,7 @@ If the line's increase is known only to lie between 0 and 2 L, the final tank to
 
 Reverse the question. Suppose the tank measurements show 43 L at the end and the net recorded external inflow was 5 L. Starting from 40 L leaves 2 L to account for outside the tanks. If the line began empty and could have retained 0 to 2 L, unrecorded net outflow from tanks and line together could be anywhere from 0 to 2 L, assuming exact amounts and no production or removal inside. These data rule out unrecorded net outflow above 2 L. They still permit all 2 L to be in the line. To diagnose leakage, distinguish storage and other unrecorded exchanges.
 
-#### C.29.BB:5.2 - Moving and reworking a job preserve one count but change its distribution
+#### C.29.BB:5.2 - Sending a job back changes the stage counts without adding a job
 
 Count accepted jobs that have not yet been completed. Each job occupies one of two stages, including any processing position in that stage. Initially A contains 6 jobs and B contains 4. Counting a completion as an internal removal means we record no second exit for it (§4.2). A different rule is needed in a vessel where a reaction consumes one substance. Its amount can drop without an outlet, even when total mass stays fixed.
 
@@ -71,7 +71,7 @@ If 2 of B's remaining jobs return to A for rework before the endpoint, the stage
 
 If the question instead counts separately created work orders, specify that new population and its creation rule. A parent job and two newly opened orders cannot be mixed into the earlier job count without changing its meaning. The next operations-management question may need workload or completion-time modeling in addition to this balance.
 
-#### C.29.BB:5.3 - One shared transfer preserves the computational total
+#### C.29.BB:5.3 - Two wrong local amounts can give the right total
 
 Two computational cells store amounts 10 and 20. One step adds 5 from outside to cell A, removes 2 from cell B, and transfers 3 from A to B. Using one transfer amount gives
 
@@ -81,7 +81,7 @@ Two computational cells store amounts 10 and 20. One step adds 5 from outside to
 
 Suppose A subtracts 3 but B adds 2.9. The resulting total is 32.9; the inconsistent interface updates lose 0.1 in that step. Repairing the shared amount restores the aggregate balance. Whether the transfer approximates the intended transport well remains a separate question.
 
-Now let both sides use 2.9. The result is A'=12.1, B'=20.9 and total 33. The aggregate balance holds, but the supplied transfer of 3 requires the local values 12 and 21. Agreement between the two interface amounts preserves the total; their accuracy must be established for the requested local result.
+Now let both sides use 2.9. The result is A'=12.1, B'=20.9 and total 33. The aggregate balance holds, but the supplied transfer of 3 requires the local values 12 and 21. The two entries for the internal transfer cancel in the sum even when both are wrong. To check the local results, compare each entry with the specified transfer.
 
 If the cells store average densities, first multiply by their volumes to obtain the amounts. Summing unequal-volume cells' densities would test another quantity.
 

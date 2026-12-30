@@ -6,12 +6,12 @@ section_id: "C.30.ILC:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.ILC/C.30.ILC__003_problem.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.30.ILC — Cross-Scope Architecture Residual Triage"
   - "C.30.ILC:2 — Problem"
-line_start: 84879
-line_end: 84894
+line_start: 85065
+line_end: 85080
 dependencies:
   - "A.10"
   - "A.22"
@@ -48,13 +48,13 @@ A local comparison answers which variant improves the chosen property of a part.
 
 A loss can arise because the parts no longer work together, because one use precludes another, or because a model hides a combination that would work. Locate the dependence before choosing what to change.
 
-For a multilevel, scale or coarse-graining treatment, retain its mapping and assumptions. Use `C.29` to establish or check a mapping or other unresolved mathematical step. For an architecture preference across a stated scale window use `C.31.ASAP`.
+When relating scales in a calculation, match the variables and operations at each scale to the parts, uses or intervals under study and to what happens there. If the calculation groups contributions, trace how each group was formed. Record the rule and the assumptions that let you draw the intended conclusion about them. Use `C.29` to establish or check a mapping or other unresolved mathematical step. For an architecture preference across a stated scale window use `C.31.ASAP`.
 
 Use `C.32.MLAO` and `C.32` for residual-reducing candidate work, and use `G.5` only to declare a selected-set result. If that result is made available to an audience, use `E.17` for a source-backed publication face and return to source and `E.24.PUB` for the publication occurrence, form, carrier, audience, bounded use, and availability.
 
-An ordinary conflict between structures is not enough for the RG lens or frustration mathematical lens, but a conflict between structures assigned to different declared composition scales or scale windows may be enough when the mapping, preserved-structure line, and lost-structure line are recoverable. The first C.30.ILC output is the grounded residual account and first warranted move.
+A conflict across composition scales or ranges of scales may suggest a renormalization group (RG) or frustration model. To use one, identify how its variables and operations represent the arrangements and their interaction, what you can still infer from them and which differences they hide (§4). Check the assumptions of the chosen treatment. A conflict alone supplies none of these grounds. The first C.30.ILC output is the grounded residual account and first warranted move.
 
 Without a pattern, teams either discuss the residual as vague `complexity`, treat it as an ordinary negotiation problem, jump into measurement, use mathematical frustration language as proof, or jump to candidate generation too early. `C.30.ILC` keeps the first move small: identify whether the residual is architecture-shaping and name the first admissible architecture move or subject-pattern application.
 
-The practical work is often not to draw another view. It is to assign the residual to the locus named by value that can bear it: declared composition scale, declared scope, structure connecting the affected parts or uses, structure kind, constraint, characteristic or Q-bundle, evidence-reuse boundary, source-return condition, or non-architecture claim kind.
+Trace the loss to the first point where meeting one demand could interfere with the other. Locate that connection in the parts and wholes or the uses it affects. Identify the kind of structure, constraint, characteristic or bundle of qualities that matters there. If only the evidence for a claim is missing, work back to what the original source can establish before proposing a change to the arrangement.
 

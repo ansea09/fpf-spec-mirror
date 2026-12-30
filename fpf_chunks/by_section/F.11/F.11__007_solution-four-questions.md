@@ -6,12 +6,12 @@ section_id: "F.11:6"
 section_title: "Solution — four questions"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.11/F.11__007_solution-four-questions.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.11 — Distinguish Method, MethodDescription, Work and Outputs"
   - "F.11:6 — Solution — four questions"
-line_start: 148997
-line_end: 149024
+line_start: 149425
+line_end: 149452
 dependencies:
   - "A.13"
   - "A.15"
@@ -47,7 +47,7 @@ keywords:
 
 #### F.11:6.1 - Which way of doing?
 
-Work back from the result the way of doing is meant to obtain. If a submethod can be replaced, ask which condition its replacement must still meet for the whole method to work. An external supplier can provide a result that the method uses. Identify the supplier’s own method as a constituent only when the construction of the whole includes it. Use B.1.5.CM when the boundary is in question. Do not identify it merely by a file name, notation, or local expression. If a stable method kind or composition is claimed, use A.3, B.1.5, and any required kind pattern.
+Work back from the intended result or the condition the method should maintain. If you have only a trace of what happened, pick an action and recover what the performer could tell before acting. Use A.3.1.MR §4.2 to propose and test a possible rule. To consider replacing a submethod, follow what it supplies to the operations that need it. Vary that contribution and trace the consequences for the whole, including any required way of obtaining it. Retain the conditions a replacement must meet. An external supplier can provide a result that the method uses. Identify the supplier’s own method as a constituent only when the construction of the whole includes it. Use B.1.5.CM when the boundary is in question. Do not identify it merely by a file name, notation, or local expression. If a stable method kind or composition is claimed, use A.3, B.1.5, and any required kind pattern.
 
 #### F.11:6.2 - Which description?
 
@@ -65,7 +65,7 @@ For a claim about how several performances made up a job, identify the contribut
 
 #### F.11:6.4 - Which output matters, if any?
 
-Name the signal, command, setpoint, transformation output, or resulting value the Work produced. State how it relates to the Work under the direct control or transformation pattern. Some Work has no control output; the fourth question does not require a universal output kind.
+Start at the result the question concerns. For each operation trace what it receives and what it supplies. The same value may be the output of one operation and an input to another (§11.2). Trace what the performer supplied and, if relevant, whether it reached the recipient. For a command, check the point of issue. To check the response, trace the command to the affected system and inspect what happened there (§12, step 8). To attribute the change to this command, check what else could have produced it and what would distinguish the explanations (C.28). Name the signal, command, setpoint, transformation output or resulting value that the evidence links to this Work. State how it relates to the Work under the direct control or transformation pattern. Some Work has no control output; the fourth question does not require a universal output kind.
 
 #### F.11:6.5 - Which evidence and status claim?
 

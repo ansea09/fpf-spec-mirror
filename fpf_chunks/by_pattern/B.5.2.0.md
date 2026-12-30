@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.2.0.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.2.0 — Question Form for Entering Abduction (U.AbductivePrompt)"
-line_start: 56722
-line_end: 56960
+line_start: 56808
+line_end: 57046
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -75,7 +75,7 @@ If anomaly is the only admissible input, pre-anomaly opportunity cues and route-
 #### B.5.2.0:4.1 - Starter canonical species and conditional extension species
 - starter canonical species:
   - `AnomalyStatement` asks how a failure, contradiction or surprising departure from the current model arose.
-  - `ProblemCuePrompt` asks what sustains a difficulty in obtaining an intended result.
+  - `ProblemCuePrompt` can ask what sustains a difficulty in obtaining an intended result. The difficulty may instead be a gap in our account of an ordinary success. Start with the success to be explained. Trace the work back to an effect you cannot account for and ask how it arose. Explain how that effect contributes to the success if the original question calls for the connection (§17).
   - `OpportunityCuePrompt` asks what explains an indicated advantage.
   - `ProbeCuePrompt` asks for explanations of an observation or predicted contrast associated with a stated probe.
 - conditional extension species:
@@ -108,7 +108,7 @@ Resolve the terms against their intended referents and interpretation. These thr
 
 For a forecast, recover the proposal and conditions it concerned. Did reporting it change the plan ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1))? A difference between forecast and outcome can arise even if the forecast was sound for the original proposal. Decide whether to explain the predicted consequence, the revision or what actually followed. Keep their connection when that is what the inquiry asks about.
 
-When you may choose the scope, vary a condition the initiating observation held fixed. Would an explanation adequate for one occurrence still answer the commissioned question? Use C.39.SA:4 when the relevant composition scales or model distinctions are unclear.
+When you may choose the scope, trace how the work and the report came about. Try changing a feature the first observation left fixed, such as who could take part or which events were counted. Would an explanation adequate for one occurrence still answer the commissioned question? Use C.39.SA:4 when the relevant composition scales or model distinctions are unclear.
 
 Distinguish making an existing condition explicit from changing that condition. Use the earlier expression and its recoverable context to establish which happened. If a table drops an essential condition, first restore the damaged expression. When the earlier question cannot be recovered, leave its continuity unresolved; do not carry an earlier answer across the gap as an answer to the new formulation.
 
@@ -147,7 +147,7 @@ A reason to seek an explanation can be a surprise, a possible improvement or an 
 
 A control observation may raise competing explanations of an apparent response improvement without being framed as an anomaly. The abductive result qualifies those explanations; choosing a discriminating probe is a separate C.11 decision.
 
-Suppose a revised theory appears to account for two previously separate results. An opportunity-style prompt asks what could explain this apparent gain in explanatory reach.
+A revised theory appears to explain two earlier findings by one argument. The apparent gain suggests an `OpportunityCuePrompt`: what could explain this increase in reach? Trace each derivation to the premises and the step the findings now seem to share. If the step is common, what lets it account for both findings under their respective conditions? If only the wording is common, the gain in explanatory reach is still open. Compare the change of question in §13.5.
 
 ### B.5.2.0:6 - Bias-Annotation
 The pattern admits several prompt species while keeping the explanatory question and its motivating grounds explicit.
@@ -193,7 +193,7 @@ In a constructed service case, latency rises from 8 ms to 40 ms under the same d
 An opportunity cue may raise an explanatory question about an indicated advantage without a failure. For example, an unexpectedly stable response in one operating range invites rival explanations of that stability. Whether to exploit the opportunity is a separate action choice.
 
 #### B.5.2.0:13.3 - Probe-style prompt
-A probe-related observation may prompt an explanatory question: which rival explanations predict the measured contrast under the stated perturbation? A comparison of costs or discriminating power can stand on its own. For a decision among available probes use C.11. Neither question requires an abductive prompt.
+A probe-related observation may prompt an explanatory question: which rival explanations predict the measured contrast under the stated perturbation? Comparing the costs or discriminating power of given probes and deciding which to run are separate tasks. Use C.11 for the decision. Neither task by itself requires an abductive prompt.
 
 #### B.5.2.0:13.4 - Specialization-sensitive prompt set
 Use a specialization-sensitive species for its explanatory question in §4.1.1. For example, a measured performance contrast can prompt rival explanations tied to a declared task family and budget. Acquiring a specialist Method or competence bundle instead requires the applicable option or alternative-development decision. Retain task family, threshold, budget and cue provenance in whichever receiving use needs them; prompt publication does not select the acquisition.

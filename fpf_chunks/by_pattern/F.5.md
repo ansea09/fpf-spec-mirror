@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.5.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.5 — Name U-kinds, Local System-Role Kinds and SystemRoleKindDescriptions"
-line_start: 146315
-line_end: 146617
+line_start: 146747
+line_end: 147045
 dependencies:
   - "A.10"
   - "A.15"
@@ -157,7 +157,7 @@ Make these facts recoverable in the prose, direct admission, F.4 description, Co
 | `SystemRoleKindDescription` designation | F.4 description episteme whose exact EntityOfConcern is one local system-role kind | Name the description separately, for example `PumpInspectorSystemRoleKindDescription`; never use the description name as the kind or assignment name. |
 | Relation among system-role kinds or a system-role–Method expression | Exact relation under A.2.7 and, when current, a separately recovered Method, MethodDescription, or Work | Name the recovered relation or neighboring object. Ordinary phrasing may stay compact but must not hide independent classifications or assignments. |
 | Method, Method family, Method relation structure, WorkPlan, or Work name | A.3, A.15, G.5, and the exact composition or Work pattern | Name that object directly. Shared words with a system-role-kind label create no relation or identity. |
-| Mathematical or representation lens name | Description of a selected system-role-kind relation structure, Method relation structure, transformation-flow structure, or another governed structure | Name the lens only when the representation is itself the governed value. Otherwise name the underlying structure or relation. |
+| Mathematical or representation lens name | Description of a selected system-role-kind relation structure, Method relation structure, transformation-flow structure, or another governed structure | Try a change to the representation alone. To move a node on a chart, name the node. To change who sends a report to whom, name the handover and its participants. Name the underlying structure or relation unless the representation itself is the subject (F.18 §4.3.1). |
 | Status, evidence, clause, source, standard, publication, assurance, gate, or decision name | Exact direct relation or value | Do not treat it as a `SystemRoleKindDescription` branch. Use F.18 only after the direct object is recovered. |
 | Relation slot or argument-position name | A.6.RSIR, A.6.5, and the exact relation or signature declaration | Name the participant meaning, slot, or argument position. Do not use `SystemRole` morphology unless the value is independently a local system-role kind. |
 
@@ -189,7 +189,7 @@ If a later naming use needs the identity of a dated Work occurrence, the Work mu
 
 If the naming record or its user needs precise attribution, identify that assignment, confirm that its holder is the performer and establish the link to this Work under F.6. Failure to establish attribution alone leaves independently admitted Work intact. If the same finding invalidates a premise consumed by its A.13/A.15.1 admission, recheck that premise and its dependent conclusions under F.6:4.2. When the naming use does not consume a dated Work identity, keep the activity in ordinary wording.
 
-For a U-kind choose a Tech designation neutral across contributing sources. If they offer `Observation`, `Reading` and `MeasurementResult`, compare the candidates first. What subject and invariants would each name preserve? Use a Concept-Set row if prose scatters the distinctions. Use the accepted E.24.UK result for a public U-kind, the direct defining rule for another value.
+For a U-kind choose a Tech designation neutral across contributing sources. If they offer `Observation`, `Reading` and `MeasurementResult`, compare the candidates first. Try each name in the instruction the reader will use. Vary what the definition leaves open and check which names still let the reader identify that subject and recognise the properties the work depends on. Then try a change that would put the subject outside the definition. See §5.1 for a name that could send the reader to the wrong object. Use changes the work allows. If none of the names fits, form one from the distinction in the definition (F.18 §4.3). Use a Concept-Set row if prose scatters the distinctions. Use the accepted E.24.UK result for a public U-kind, the direct defining rule for another value.
 
 #### F.5:4.3 - Positive Naming Rules
 
@@ -210,7 +210,7 @@ When a candidate contains a tempting word, recover the current claim instead of 
 | Source wording | First ontological question | Direct next locus |
 | --- | --- | --- |
 | `EvidenceRole`, `ModelFitEvidenceRole`, or “evidence role” | Is an episteme used as evidence for a target claim with the needed scope, polarity and provenance, including a relevance window when the use depends on it? | A.2.4, A.10, B.3 for a named assurance claim, or the exact evidence-use relation |
-| `RequirementRole` or “standard role” | Is the entry evidence of a request, a proposed design condition, a term the parties accepted or a provision of a standard? How is the standard being used? If it serves as a specification, what gives it effect here? | E.10.D2:4.1.3 for how the source is used, E.10:0.2b.1 to identify the claim, A.6.B for its force, F.10 for a status, E.17 for a separate publication question |
+| `RequirementRole` or “standard role” | Identify what each statement records. Trace a request to its maker, a need to the work that would benefit, proposed behaviour to the use it could serve and an agreed term to the parties’ undertaking. For a provision of a standard, check how it is used and what gives it effect here if used as a specification. | E.10.D2:4.1.3 for how the source is used, E.10:0.2b.1 to identify the claim, A.6.B for its force, F.10 for a status, E.17 for a separate publication question |
 | `Access Role` in RBAC | Is this a policy or permission grouping rather than a work-facing kind? | Exact access, policy, permission, or status relation; F.18 only if durable naming is needed |
 | “role of subject, provider, or input” | Is this participant meaning, a declaration slot, or a representation position? | E.10.ROLE, A.6.RSIR, and A.6.5 |
 | `ReviewerSystemRole` | Is one exact local C.3 kind with a direct criterion current? | A.2 with C.3; F.4 for its description; A.2.1 to check an assignment |
@@ -232,23 +232,19 @@ C.16 constitutes the measurement result: a value attributed to the measurand tog
 
 The result and its episteme are distinct from raw output, indication, Pump 14's actual state, a later diagnosis, a criterion verdict, evidence, or a dashboard display. `Pump14CalibrationTrace_2026-07-14` is a provenance record. G.6 and A.10 make its calibration and source path recoverable by representing independently established direct relations. A dashboard publication may cite the reading, and the Concept-Set row may cite the reading and trace; neither is the result, its episteme, provenance, or a generic relation that establishes them.
 
-To name a value attributed to the pump, keep the Characteristic, Scale, applicable unit, uncertainty and time available for comparison. Do the candidates name that result, the act of measuring, or what a display shows? Choose a head such as `Reading` or `Result` for the shared subject only where the governing rule warrants it. A broader public U-kind needs its own accepted E.24.UK result.
+To name a value attributed to the pump, keep the Characteristic, Scale, applicable unit, uncertainty and time available for comparison. Try ‘Compare the reading with the limit.’ Reformat the display without changing the result. Then change the uncertainty while keeping the displayed number fixed. If the comparison needs the uncertainty, a name that sends the reader to the displayed number alone will not do. Distinguish the result from the act of measuring it. Choose a head such as `Reading` or `Result` for the shared subject only where the governing rule warrants it. A broader public U-kind needs its own accepted E.24.UK result.
 
 #### F.5:5.2 - Local System-Role Kind and Its Description
 
-Under `Plant-A-Maintenance-Scheme`, `PumpInspectorSystemRole` designates one exact local kind; it is not that kind. `PumpInspectorSystemRoleKindDescription-v3` is a separate C.2.1 episteme whose EntityOfConcern is the kind. Its ClaimGraph states which systems are candidates, the reading-and-judgment condition that distinguishes members, useful member and non-member probes, the continuity rule, current `KindSignature`, and effective scheme. Plant-A maintenance provenance locates that definition; it does not identify the kind. Introduce the name as “**Pump inspector (system role)** \[`PumpInspectorSystemRole`] — a system eligible under the plant’s reading and judgement criterion.”
+Under `Plant-A-Maintenance-Scheme`, `PumpInspectorSystemRole` designates one exact local kind; it is not that kind. `PumpInspectorSystemRoleKindDescription-v3` is a separate C.2.1 episteme whose EntityOfConcern is the kind. Its ClaimGraph states which systems are candidates, the reading-and-judgment condition that distinguishes members, useful member and non-member probes, the continuity rule, current `KindSignature`, and effective scheme. Plant-A maintenance provenance locates that definition; it does not identify the kind. Introduce the name as “**Pump inspector (system role)** \[`PumpInspectorSystemRole`] — a system that obtains the required readings for the pump and uses them to return the plant’s pre-maintenance judgement in that inspection (F.4 §7.1).”
 
-The foreman also asks which appointment the July work list means by “Robot-7 as pump inspector”. The two names above already answer the naming question. Resolve the July entry against appointments effective for the listed inspection. Check their intervals and interruptions. If several fit, leave the reference open. Suppose this identifies `Robot7-PumpInspector-Assignment-2026Q3`, one occurrence of the directly declared `PlantAPumpInspectionAssignment` species under `U.SystemRoleAssignment`. The species' holder slot admits a `U.System`; its declaration-local assigned-kind slot uses the exact `PlantAMaintenanceSystemRoleKindDomain`; and its predicate applies within the Plant A maintenance scheme and obtains while the fixed holder is assigned under `PumpInspectorSystemRole` to supply the pump-inspection contribution.
-
-The occurrence identifies Robot-7 as holder and `PumpInspectorSystemRole` as assigned kind, and spans the maximal uninterrupted interval over which that predicate obtains for those values. This species declares no additional identity-bearing participant; a commission, position, or installation locus would become one only in a species whose predicate and identity require it.
-
-This naming example does not identify Robot-7's inspection of Pump 14 as a dated Work occurrence. `Pump14InspectionFinding_2026-07-14T11-18Z` is a separate claim-bearing result episteme, and `Pump14InspectionTrace_2026-07-14` is the provenance record; G.6 and A.10 represent its independently established source and provenance relations in a descriptive path.
+The foreman also asks which appointment the July work list means by “Robot-7 as pump inspector”. The two names above already answer the naming question. Use the appointment rule to match the holder, kind and any further participant it uses to distinguish appointments, such as a commission. Check the interval covering the listed inspection, allowing for interruptions (A.2.1). If the entry still fails to identify one appointment, leave that reference open. Naming the kind and its description requires no dated inspection or provenance record.
 
 The kind label helps readers recover the kind; the description episteme describes it. Neither says Robot-7 satisfies the kind, has an assignment, performed the inspection, produced the finding, or supplied its provenance. A NameCard, row, pattern section or citation can identify a separately established object or relation. Its mention, or the suffix on its name, does not establish that the relation holds or that the Work occurred.
 
 #### F.5:5.3 - Evidence Use Is Not a System-Role Name
 
-Suppose a report says `ModelFitEvidenceRole`. What needs a name here: the result, the claim it bears on, the evidence use linking them, or the history of that result? Follow the report from the result it cites to the conclusion the reader must assess. In this example the relevant source information identifies three objects: `ModelFitResult_2026-07-15T09-22Z` is a separately constituted domain-local result episteme; `ModelFitTargetClaim-v5` is the target claim; and `ModelFitRunTrace_2026-07-15` is the provenance record. G.6 and A.10 represent its independently established source and provenance relations in a descriptive path.
+Suppose a report says `ModelFitEvidenceRole`. What needs a name here: the result, the claim it bears on, the evidence use linking them, or the history of that result? Follow the report from the result it cites to the conclusion the reader must assess. The result, target claim and provenance record can each have a name. To name the use of the result as evidence we still need the relation between that result and that claim. For its source and provenance see G.6 and A.10.
 
 Keep any operation-result binding, result-episteme inception claim, evidence use, provenance, and current assurance claim separate, and apply the rule that defines or tests each relation.
 

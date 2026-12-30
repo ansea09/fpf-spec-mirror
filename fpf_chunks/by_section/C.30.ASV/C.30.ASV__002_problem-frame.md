@@ -6,12 +6,12 @@ section_id: "C.30.ASV:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.ASV/C.30.ASV__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.30.ASV — Architecture Structural View Adequacy (ASV)"
   - "C.30.ASV:1 — Problem frame"
-line_start: 83495
-line_end: 83514
+line_start: 83681
+line_end: 83700
 dependencies:
   - "A.1"
   - "A.10"
@@ -67,7 +67,7 @@ keywords:
 
 Use this pattern to decide what a structural description must distinguish for an architecture decision, or to establish whether a description of one selected architecture-relevant `U.Structure` is a `U.View` under a particular viewpoint.
 
-Name the described holon or `ArchitectureRelation` when known and the structures whose relations matter to the audience. A question about information lost in a diagram can end with the consequential omission. A grounded dependency map can answer an architecture question even if its author is unknown. To assess a designer’s own work, recover which relations were supplied by the brief or the extraction tool and which the designer selected, discovered or justified. To establish that the description conforms to a particular viewpoint, apply its coverage and omission rules under §4.1 and report the outcome.
+Try the work the audience would do with the description. Follow a result they need back to an operation and to the connections it uses. Match these to what the description shows. This gives you structures to examine (§4.2). Name the described holon or `ArchitectureRelation` when known. A question about information lost in a diagram can end with the consequential omission. A grounded dependency map can answer an architecture question even if its author is unknown. To assess a designer’s own work, recover which relations were supplied by the brief or the extraction tool and which the designer selected, discovered or justified. To establish that the description conforms to a particular viewpoint, apply its coverage and omission rules under §4.1 and report the outcome.
 
 An adequate sentence can identify the missing relation and the inquiry that could settle it ([§5.3](https://fpf.tools/C.30.ASV:5.3)). Retain, compare or pass on that sentence. Use `ArchitectureStructureKindTriage@Project` when its fields help that work.
 

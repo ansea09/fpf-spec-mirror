@@ -6,12 +6,12 @@ section_id: "A.6.3.RT:5"
 section_title: "Archetypal grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT/A.6.3.RT__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.3.RT — Representation Transition: Change Representation of the Same EntityOfConcern"
   - "A.6.3.RT:5 — Archetypal grounding"
-line_start: 22579
-line_end: 22698
+line_start: 22701
+line_end: 22820
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -113,7 +113,7 @@ Its transition-description episteme cites the Work, construction, source relatio
 | --- | --- | --- | --- |
 | Safety | CL-2 | maintains required temperature condition during standard operating demand | CM-12 |
 
-`CM-12` is an additional illustrative correspondence reference, not content recovered from the source quotation. Until its relation kind, endpoints and obtaining basis are supplied, this row does not establish a correspondence-mediated exact construction.
+The row preserves the source’s wording about temperature. To judge compliance, find the applicable rule and identify the object or medium, the measuring point and the criterion it specifies for that operating situation. The quotation alone leaves these open. `CM-12` is an additional illustrative correspondence reference, not content recovered from the source quotation. Until its relation kind, endpoints and obtaining basis are supplied, this row does not establish a correspondence-mediated exact construction.
 
 When the receiving use needs an exact construction, identify `X`, `Y` and `v : X -> Y`, establish the same EntityOfConcern and recover the grounds for each relied-on correspondence. A row or record can state or support such a claim; it is distinct from the correspondence occurrence.
 
@@ -123,7 +123,7 @@ When the receiving use needs an exact construction, identify `X`, `Y` and `v : X
 
 **Target notation.** `dependsOn(CoolingLoop, SensorA)` and `dependsOn(CoolingLoop, ValveB)`
 
-This remains RT when the notation carries the same two source connection claims and adds no dependency theory. If `dependsOn` has stronger semantics than the source arrows, that added claim must be removed or separately established.
+Did the author draw an arrow for a sensor reading, a command or a required connection? Look up the drawing convention and follow how each arrow was entered. For a claim about possible control, find what could issue the valve command. Follow Sensor A’s signal through the control rule. Could a change in the signal alter the command? To explain an actual command, trace the signals, the rule in force and the command on that occasion. If several inputs could have produced it, establish only what the history supports about its cause. The change of notation remains RT when the notation carries the same two source connection claims and adds no dependency theory. If `dependsOn` has stronger semantics than the source arrows, that added claim must be removed or separately established.
 
 #### A.6.3.RT:5.2.c - Functional-description diagram, table, or screen shift
 
@@ -133,7 +133,7 @@ Explanatory diagram order is not physical time or Work order unless the source s
 
 #### A.6.3.RT:5.3 - Boundary to textual rewrite
 
-A prose note is shortened, reordered, or translated but remains in the same textual regime. Use A.6.3.CR.
+Use A.6.3.CR for restatement alone. If regrouping the same words makes a comparison practical, check that change under §4.1 as well.
 
 #### A.6.3.RT:5.4 - Boundary to explanation-facing rendering
 

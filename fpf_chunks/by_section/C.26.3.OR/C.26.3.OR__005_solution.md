@@ -6,12 +6,12 @@ section_id: "C.26.3.OR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.3.OR/C.26.3.OR__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.26.3.OR — Choose Observations and Responses within a Shared Reserve"
   - "C.26.3.OR:4 — Solution"
-line_start: 75520
-line_end: 75629
+line_start: 75674
+line_end: 75783
 dependencies:
   - "C.26.3"
   - "C.27.RTA"
@@ -87,7 +87,7 @@ If a warning service holds a constant amount of capacity throughout, first omit 
 
 Combine §4.3 with §4.4. Each selected source now supplies a specified history of readings and times on each course. Retain the assumptions that selection is made in advance and affects only evidence and the fixed charge. Allow absence of a reading to distinguish courses only when recognisable by the decision time.
 
-For one proposed charge, subtract it from the reserve. List on each course every pair of time and response that works on that course with what remains. Take one such pair. **Which other courses would defeat this response at this time and still look the same on the operator's ordinary evidence so far?** For each of them list the sources that could distinguish it from the course in hand by then. Use the history up to the decision, including anything the operator can still remember.
+For one proposed charge, subtract it from the reserve. List on each course every pair of time and response that works on that course with what remains. Take one such pair. **Try that response at the same time on each other course. Set aside the courses on which it still meets the deadline, reserve and other requirements. Of the rest, keep those that match the operator’s ordinary evidence up to that time.** For each of them list the sources that could distinguish it from the course in hand by then. Use the history up to the decision, including anything the operator can still remember.
 
 * To make this pair usable we must select a source from every one of its lists. If there are no rivals to exclude, no extra source is needed for that pair.
 * We need one usable pair per course. Try the other pairs before abandoning a course. The **same set of sources** must do the job on all courses and have the proposed total charge.

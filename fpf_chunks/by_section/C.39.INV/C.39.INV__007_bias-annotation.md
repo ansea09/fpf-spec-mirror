@@ -6,12 +6,12 @@ section_id: "C.39.INV:6"
 section_title: "Bias‑Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.INV/C.39.INV__007_bias-annotation.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.39.INV — Invent a Method"
   - "C.39.INV:6 — Bias‑Annotation"
-line_start: 97794
-line_end: 97799
+line_start: 98052
+line_end: 98059
 dependencies:
   - "B.5.2"
   - "B.5.2.1"
@@ -35,5 +35,7 @@ keywords:
 
 The question “What do successful cases have in common?” favours effects that survived to be recorded. Go back to a point where work could have stopped before anyone recorded it. How would you have known it was there? Use what the people doing the work could know at that point. A later observer may already have the missing connection.
 
-A solution supplied as an example can suggest both a principle and an arrangement. To find a different principle, set it aside and recover the original obstacle. Who noticed the effect, who thought of a use and who [made it work](https://fpf.tools/C.40.CU:4.6)? For each choice recover what that person could already see, including earlier suggestions. To learn what someone can devise without a hint, preserve their first proposal before disclosing the connection. Give urgent help when it is due.
+A solution supplied as an example can suggest both a principle and an arrangement. To look for a different principle, set the solution aside and recover the original obstacle. Suppose you cannot get the effect the example relies on. Trace the first loss to a choice you could change earlier, or look for a different effect that could serve the same purpose (§§4.1–4.3). What would now make success possible?
+
+For a particular invention, who noticed the effect, who thought of a use and who [made it work](https://fpf.tools/C.40.CU:4.6)? Distinguish what the performer could see at each choice from what the evidence shows they used. An earlier suggestion may have identified the occasion, the response or both. If you need a fresh attempt to find out what the performer can devise unaided, observe what they try and keep any proposal they make before the first hint. Give urgent help when it is due.
 

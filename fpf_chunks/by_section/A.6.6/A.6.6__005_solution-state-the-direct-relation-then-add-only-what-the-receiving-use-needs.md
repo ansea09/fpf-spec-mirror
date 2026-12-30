@@ -6,12 +6,12 @@ section_id: "A.6.6:4"
 section_title: "Solution - State the direct relation, then add only what the receiving use needs"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.6/A.6.6__005_solution-state-the-direct-relation-then-add-only-what-the-receiving-use-needs.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.6 — Base Declaration Discipline: Say What Something Depends On"
   - "A.6.6:4 — Solution - State the direct relation, then add only what the receiving use needs"
-line_start: 28166
-line_end: 28339
+line_start: 28303
+line_end: 28476
 dependencies:
   - "A.10"
   - "A.14"
@@ -110,7 +110,7 @@ Different local kinds, F.17 senses, scopes, or ReferencePlanes are handled by th
 
 #### A.6.6:4.4a - Claim-scoped non-kind predicate-base branch
 
-When one identified derivation or criterion-selection claim uses claim content as its base, reuse A.6.6's endpoint, scope, time, witness, Bridge/loss, change, and overread discipline without claiming that a new relation kind or special base-declaration occurrence has been admitted. Identify the dependent ClaimGraph and selected nonempty base subgraph as by-value `NonemptyClaimContent` values under C.2.1:4.1.2. State the `derive` or `evaluate` mode, derivation or evaluation-and-selection claim identity, bounded receiving use, and effective reference scheme. Add an A.2.6 ClaimScope, temporal policy/domain, source or witness qualification, or cross-scheme Bridge and loss account only when that independently varying fact changes the assertion.
+When one identified derivation or criterion-selection claim uses claim content as its base, reuse A.6.6's endpoint, scope, time, witness, Bridge/loss, change, and overread discipline without claiming that a new relation kind or special base-declaration occurrence has been admitted. Work back from a conclusion to the premises that warrant each inference, or from the judgement to the criterion against which it was made. Check the derivation or evaluation with just those rules and the case facts. A reconstruction that works shows a possible basis. To attribute that choice to the source, check its argument, selection or records. Identify the dependent ClaimGraph and selected nonempty base subgraph as by-value `NonemptyClaimContent` values under C.2.1:4.1.2. State the `derive` or `evaluate` mode, derivation or evaluation-and-selection claim identity, bounded receiving use, and effective reference scheme. Add an A.2.6 ClaimScope, temporal policy/domain, source or witness qualification, or cross-scheme Bridge and loss account only when that independently varying fact changes the assertion.
 
 The assertion is ordinary C.2.1 claim content under `derivedUsingRuleContent` or `evaluatedAgainstRuleContent`. The dependent and base are predicate parameters, not automatically A.6.5 SlotSpecs, participants of a reusable relation occurrence, or an intrinsic `rule-bearing` classification. Same-scheme use adds no Bridge. A source edition, designation, acceptance/currentness fact, trace, or witness qualifies the assertion but does not enter semantic-base identity. Equal graphs under the same scheme count as one semantic base with multiple qualifications; a changed graph is another base.
 
@@ -162,7 +162,7 @@ Operation classes (conceptual):
 
 #### A.6.6:4.7 - Disambiguation guide for selecting the direct relation
 
-When umbrella wording leaves the relation unclear, start with the action, property or conclusion described. What is it about? What does the source use to specify, obtain or justify it? Try replacing the broad word with each plausible reading below or one used in the field. Where the readings would require different facts, check the source for those facts or ask the author which connection was meant. Keep unresolved readings open.
+When umbrella wording leaves the relation unclear, start with the action, property or conclusion described. What is it about? What does the source use to specify, obtain or justify it? Try replacing the broad word with each plausible reading below or one used in the field. If the bases can vary independently, try changing one while keeping another fixed. Otherwise trace where each enters the rule or argument. Which step would have to change or lose its grounds? Where the readings differ, check what the passage actually asserts or ask the author. Several connections may hold, even if only one was meant. Keep unresolved readings open.
 
 | Colloquial intent | Direct relation or reading (illustrative) | Participants and conditions | Typical supporting material, when needed |
 | --- | --- | --- | --- |
@@ -204,8 +204,8 @@ If the sentence is not basedness, use the matching ontology:
 | an episteme bears on a claim | the A.2.4 evidence-use relation; use A.10 when provenance, currentness, rival explanations, or bounded reliance must be replayed |
 | a claim is acceptable for material reliance | A.10 for the bounded-reliance basis; B.3 only for a separately identified assurance claim, with the evidence-use relations kept separate |
 | a causal or counterfactual conclusion is warranted, including one drawn from a simulation | C.28. For the output of a simulation alone, establish what the run produced. |
-| a mathematical lens exposes preserved or lost structure | C.29 for that lens; C.26 only for its quantum-like/contextual-model case; F.9 only for a separately obtaining correspondence between local sense cells; the direct mathematical pattern for the mathematical object or rule |
-| a condition enables work | identify the condition and the action it makes possible |
+| a mathematical representation supports an inference | Match the mathematical objects and operations to the work. Trace the conclusion back to a relation it depends on. Check that the corresponding relation holds in the direction needed. Try changing the situation while keeping the representation fixed. Check which conclusions still follow. Use C.29 for that comparison, C.26 only for its quantum-like/contextual-model case; F.9 only for a separately obtaining correspondence between local sense cells; the direct mathematical pattern for the mathematical object or rule |
+| something enables work | Trace the action back to what the performer could use at the time. Show how it made the action possible. To claim it was indispensable, rule out other ways of performing the action in that situation. |
 | a participant offers or provides help | say whose intended result the offer or contribution serves, what the participant proposes or provides, and what remains with the recipient if they have a choice or work to do. Ordinary wording can convey the whole relation. |
 | a file, section, packet or companion helps a reader | Name the step the reader needs to understand and what the passage shows. An observation or argument in it needs its own grounds (E.7 §4.1). Use E.11 for publication design or E.17 for views. |
 | a source, model, diagram, or view describes something | A.7, C.2.1, E.17, and the direct describing or source-use relation |

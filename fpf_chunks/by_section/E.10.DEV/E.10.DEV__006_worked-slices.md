@@ -6,12 +6,12 @@ section_id: "E.10.DEV:5"
 section_title: "Worked Slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.DEV/E.10.DEV__006_worked-slices.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.10.DEV — Recovering What Development or Evolution Means in the Current Claim"
   - "E.10.DEV:5 — Worked Slices"
-line_start: 125080
-line_end: 125126
+line_start: 125509
+line_end: 125555
 dependencies:
   - "A.15"
   - "A.2.2"
@@ -59,7 +59,7 @@ Source wording: `The organization evolved after the platform rollout.`
 
 If the claim asserts actual rollout Work, recover its performer and occurrence independently under A.13 and A.15.1.
 
-For the separate organization-change claim, identify the organization and the changed working relations. Use the applicable organizational DPF or domain Method to establish which working relations changed and under what conditions, with `A.3.4` for the actual change and the direct patterns for the other claimed relations. Recover the roles, assignments, interfaces, routines, capabilities, observed organization Work and effects, period, evidence, or cultural relations on which that claim depends. State any benefit under its declared basis and supporting evidence.
+For the separate organization-change claim, identify the organization and find out which working relations changed. For a change in how requests are handled, compare similar requests before and after rollout. Who could see each one, who decided and whose response was needed to proceed? For work that could only begin after rollout, compare what made it possible with the earlier constraints. Check how far the difference extended. Use the applicable organizational DPF or domain Method to establish which working relations changed and under what conditions, with `A.3.4` for the actual change and the direct patterns for the other claimed relations. Recover the roles, assignments, interfaces, routines, capabilities, observed organization Work and effects, period, evidence, or cultural relations on which that claim depends. State any benefit under its declared basis and supporting evidence.
 
 #### E.10.DEV:5.4 - Population and archive
 
@@ -71,7 +71,7 @@ Archive or front improvement uses the relevant `C.17`–`C.19` contribution. Est
 
 #### E.10.DEV:5.5 - Model and plan postures
 
-For `The model predicts rapid development`, use the model branch in :4.2 to identify the model edition and predicted state transition. For `The programme proposes rapid development`, identify the proposed claim and use its question-specific return in :4.2. For “rapid”, specify the change, interval and comparison in each account. Any claim that actual development occurred needs the applicable direct owner's evidence.
+For `The model predicts rapid development`, use the model branch in :4.2 to identify the model edition and predicted state transition. For `The programme proposes rapid development`, identify the proposed claim and use its question-specific return in :4.2. For “rapid”, specify the change, interval and comparison in each account. To compare a prediction with the work, identify what marks the start and finish in the model and how to tell when each occurred in practice. Suppose approval precedes first use. The plan counts from approval and the model from first use to the same finish. If all intervals use the same clock, add the time from approval to first use to the modelled duration to compare with the plan. Bounds may suffice to settle a deadline. If the finish differs too, account for both differences or limit the comparison. Any claim that actual development occurred needs the applicable direct owner's evidence.
 
 #### E.10.DEV:5.6 - Development trajectory
 

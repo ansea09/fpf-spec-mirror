@@ -6,12 +6,12 @@ section_id: "E.11.DSG:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.DSG/E.11.DSG__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.11.DSG — Architectural Reference"
   - "E.11.DSG:4 — Solution"
-line_start: 129520
-line_end: 129698
+line_start: 129941
+line_end: 130119
 dependencies:
   - "C.2.1"
   - "C.2.P"
@@ -83,7 +83,7 @@ Give such a decision a recognizable title and section address. Connect related d
 
 For a decision needed to understand, combine or revise the language, make these answers recoverable:
 
-1. **Question and conditions.** What difficulty or requirement does the choice address, and which competing forces shape it?
+1. **Question and conditions.** What would the choice let the reader achieve or overcome? Which competing forces shape it?
 2. **Selected arrangement.** What is constituted or separated, which relations hold, and where are they realized in the language? Distinguish the selected architecture from a proposed alternative or an illustrative case.
 3. **Grounds and alternatives.** Why is this arrangement useful under those conditions? Compare the serious alternatives that could change the choice, with their sources and limits. An unexplained preference or reference to an inaccessible DRR supplies no rationale.
 4. **Consequences and revision.** What can readers obtain with this arrangement, what does it cost or leave unresolved, and which Methods or connections depend on it? Explain what changed condition would justify reconsideration and what related claims would then need examination.
@@ -138,7 +138,7 @@ Add a DPF product series' or edition's state, field promise, detailed locator, a
 
 State a boundary shared by the entries once at Reference or section level. Do not repeat empty fields or turn ordinary architectural decisions into pattern-index entries. Use section addresses for the account. If the publication also carries declared E.8 patterns, retain their distinct entries and full bodies under E.11.PFP.
 
-**Will readers have to take a lesson to get the answer?** Start with the question a practitioner brings to the Reference. Which choice must they make first? Can they tell how and why from that entry? If the entry gives a decision without its grounds, restore the reasoning. Try to make the choice without the worked cases. Give direct access to any shared explanation and show how to use it here. Keep the assumptions that could change the choice in view. Follow the branches and shared steps until the reader has a sufficient answer.
+**Will readers have to take a lesson to get the answer?** Start with the question a practitioner brings to the Reference. What must they establish, do or decide first? Can they tell how and why from that entry? If the entry gives a conclusion without its grounds, restore the reasoning. Try the work without the worked cases. Give direct access to any shared explanation and show how to use it here. Keep the assumptions that could change the choice in view. Follow the branches and shared steps until the reader has a sufficient answer.
 
 At Reference level, state whose information need is served, how the publication is presented and made available, how readers return to its sources, and where later review or retirement is decided. Future revision or continued availability requires a separate commitment.
 
@@ -182,7 +182,7 @@ Recommendation, alternative, dependency, compatibility, and co-listing remain se
 
 #### E.11.DSG:4.4 - Test sufficiency and each item's necessity
 
-What must the reader be able to establish or decide from this entry? Identify the result, preparation and range in the commission. For a request to find one usable combination, check the selected resources against that result and the sufficiency rule. If asked for the smallest combination or for all eligible alternatives, establish what makes a resource eligible. Track which eligible resources the search or a general bound covers. When the entry exposes only part of that range, a sufficient set found there can still be used. State the range within which any stronger conclusion follows.
+What must the reader be able to establish or decide from this entry? Identify the result, preparation and range in the commission. For a request to find one usable combination, try the work with what readers already have. Where they would have to guess, describe what is available and what the next operation requires. Use those words to look for a resource that supplies the missing step or its grounds (E.11.FIND §§4.1–4.4). Follow it to the point of use. Can they obtain and use the contributions together, with the time, help and access they can count on? Check the resulting combination against the requested result and the sufficiency rule (E.11.PUR §4.3). If asked for the smallest combination or for all eligible alternatives, establish what makes a resource eligible. Track which eligible resources the search or a general bound covers. When the entry exposes only part of that range, a sufficient set found there can still be used. State the range within which any stronger conclusion follows.
 
 To test one deletion, remove the item, keep the other resources and conditions fixed, and judge whether the promised result is still available. Report which deletions defeat this particular combination. Before shortening an entry, work back from each finding and decision the practitioner owes, including a change of course. Which difference would alter the conclusion, its grounds or the choice? Locate where the reader could notice it, including cues in ordinary work. Remove the proposed material together. Can the reader still find the right contributions, connect them and justify the result? Restore a missing connection in the answer. Where learning is also promised, keep practice and feedback separately accessible (E.11.PFP:4.4).
 

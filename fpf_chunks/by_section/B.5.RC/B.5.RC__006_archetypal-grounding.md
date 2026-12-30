@@ -6,12 +6,12 @@ section_id: "B.5.RC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RC/B.5.RC__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.RC — Recover a Construction from Its Description"
   - "B.5.RC:5 — Archetypal Grounding"
-line_start: 54179
-line_end: 54218
+line_start: 54239
+line_end: 54278
 dependencies:
   - "A.6.3.RT"
   - "B.5"
@@ -54,11 +54,11 @@ One additional yes or no suffices, even if recorded before calling. With shared 
 
 A team receives a drawing of a display stand and a base, upright and panel. The organizer wants a stand made to the drawing and asks whether its complete packed kit meets a 10 kg carrying limit. The drawing shows how to join the upright to the base and attach the panel to the mounted upright. Each operation requires matching fittings.
 
-Work back from the mounted panel. It requires a compatible panel and an upright already connected to the base. Work forward on the supplied parts. The base and upright fit, but the supplied panel has a different fitting. That prevents assembly with this set. If the drawing specifies a particular panel, obtain the matching specified part. If the organizer permits alternatives, a compatible panel or an adapter may also be considered. Two panels can fit the same upright yet put different loads on its base. An adapter adds a part and a joint. Check each changed connection and any load requirement it affects under the proposed arrangement.
+Work back from the mounted panel. It requires a compatible panel and an upright already connected to the base. Work forward on the supplied parts. The base and upright fit, but the supplied panel has a different fitting. That prevents assembly with this set. If the drawing specifies a particular panel, obtain the matching specified part. If the organizer permits alternatives, a compatible panel or an adapter may also be considered. Two panels can fit the same upright yet put different loads on its base. An adapter adds a part and a joint. Check each changed connection. Trace the load from the panel through the proposed joints to the base. Compare the load at each with what it can carry in that arrangement. Check any separate limits in the drawing as well.
 
-Suppose the specified panel arrives and its fittings match. The team can now give the assembly sequence. For the carrying decision, identify everything that must travel together. Suppose the verified upper bounds for the base, upright, replacement panel, fittings and case sum to 9.5 kg and cover the complete kit. This establishes the mass requirement before packing, even if the exact packed mass is unknown. A request confined to how the parts connect can end with the sequence. Delivery of an assembled stand still requires someone to assemble and deliver it.
+Suppose the specified panel arrives and its fittings match. The team can now give the assembly sequence. For the carrying decision, identify everything that must travel together. Suppose the verified upper bounds for the base, upright, replacement panel, fittings and case sum to 9.5 kg and cover the complete kit. This shows before packing that the kit is within the 10 kg limit, even if the exact packed mass is unknown. A request confined to how the parts connect can end with the sequence. Delivery of an assembled stand still requires someone to assemble and deliver it.
 
-**Change the supply agreement.** The organizer now accepts either of two panels. The supplier sends one. The crew must pack the adapters before learning which panel will arrive. Either panel fits with a universal adapter. Each also fits with its own dedicated adapter. These are the only ways to fit the parts. Assume all three adapter designs meet the load requirement, all kits under consideration meet the carrying limit, and the crew can recognize the panel before fitting.
+**Change the supply agreement.** The organizer now accepts either of two panels. The supplier sends one. The crew must pack the adapters before learning which panel will arrive. Either panel fits with a universal adapter. Each also fits with its own dedicated adapter. These are the only ways to fit the parts. Assume every fitting combination of panel and adapter keeps the loads within the limits at the joints and base, all kits under consideration meet the carrying limit, and the crew can recognize the panel before fitting.
 
 For each panel, either the universal adapter or its own adapter suffices. Combining the lists for both panels gives two ways to pack with nothing to spare. Take the universal adapter alone or both dedicated adapters (§§4.3, 4.4.1). Now suppose the crew must permanently fit exactly one adapter before seeing the panel. Packing both dedicated adapters no longer solves the problem. Only the universal one can be fitted in advance with a guarantee of success.
 

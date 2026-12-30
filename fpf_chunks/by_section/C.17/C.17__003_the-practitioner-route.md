@@ -6,12 +6,12 @@ section_id: "C.17:1"
 section_title: "The practitioner route"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.17/C.17__003_the-practitioner-route.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.17 — Characterising Generative Novelty and Value"
   - "C.17:1 — The practitioner route"
-line_start: 68131
-line_end: 68160
+line_start: 68290
+line_end: 68315
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -53,11 +53,7 @@ keywords:
 
 #### C.17:1.1 - Qualitative first move
 
-Name the bearer and the judgement the reader needs. For novelty, identify a reference set and the supported difference. When you can choose the comparison basis, ask where an earlier instance would count against the novelty claim. Follow the feature or operation in question to people who could have used it and records that would show it, even under another name. Compare the nearest matches you can find (§4.1). Try using one in place of the proposal. What could the recipient still do, and what would become possible or be lost? An inventory can answer a question about its entries. A claim extending beyond it needs grounds that an omitted comparator or a distinction lost by the representation cannot overturn the conclusion. For usefulness, name the objective and the evidence for the practical effect. For eligibility, check the applicable must-criteria. What remains unknown? State the limits of each conclusion. The following discussion needs all three judgements.
-
-> Compared with the admitted five-year pump-design set, P-22's inspected split-clamp arrangement is a supported difference. The cited assembly evidence supports shorter assembly than the current shop design P-11, but we have yet to establish that P-22 satisfies the condition of needing no new tooling. The inspection does not support claims about other pump families.
-
-This is a C.17 result for an ordinary design discussion. It does not imply a numerical Novelty value or an overall assessment occurrence.
+Name the bearer and the judgement the reader needs. For novelty, identify a reference set and the supported difference. When you can choose the comparison basis, ask where an earlier instance would count against the novelty claim. Follow the feature or operation in question to people who could have used it and records that would show it, even under another name. Compare the nearest matches you can find (§4.1). Try using one in place of the proposal. What could the recipient still do, and what would become possible or be lost? An inventory can answer a question about its entries. A claim extending beyond it needs grounds that an omitted comparator or a distinction lost by the representation cannot overturn the conclusion. For usefulness, name the objective and the evidence for the practical effect. For eligibility, check the applicable must-criteria. What remains unknown? State the limits of each conclusion. When several judgements are due, give each on its own grounds. A supported difference and a useful effect can stand while eligibility remains open. See §9.1 for the three comparisons and the further grounds for a numerical Novelty value or a dated assessment.
 
 #### C.17:1.2 - Obtain a coordinate or compare profiles
 
@@ -75,7 +71,7 @@ Return only the missing premise that blocks the current coordinate or conclusion
 
 #### C.17:1.3 - Dated overall-assessment branch
 
-Use this branch when the claim concerns the work of making an overall assessment. Establish which systems performed the relevant work and how their contributions produced the assessment under the admitted Method. A service can supply a coordinate measurement, two assessors can apply different criteria, and a board can adopt their combined judgment. Each attribution requires grounds for that contribution. For a particular dated `U.Work`, use A.13 and A.15.1 at the claimed scale, with the Method under A.3.1. Apply F.6 where attribution to a particular assignment matters. A requirement for independent assessments remains in force. A receiving question about the value alone may be settled by a reliable existing result.
+Use this branch when the claim concerns the work of making an overall assessment. Establish which systems performed the relevant work and how their contributions produced the assessment under the admitted Method. A service can supply a coordinate measurement, two assessors can apply different criteria, and a board can adopt their combined judgment. Each attribution requires grounds for that contribution. For a particular dated `U.Work`, use A.13 and A.15.1 at the claimed scale, with the Method under A.3.1. Apply F.6 where attribution to a particular assignment matters. Where independent assessments are prescribed, check what the provision means by independence and how each assessment was made. A combined judgement alone cannot establish that the assessments were independent. A receiving question about the value alone may be settled by a reliable existing result.
 
 Do not infer an A.6.1 operation application from the Method, Work, configuration, or result. If a receiving claim separately asserts an exact operation application or binding, satisfy the current A.6.1 application account and cite that application. Otherwise retain only the evaluator contributions, assignments, Method enactments, dated assessment Work and results that the claim needs.
 

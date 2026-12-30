@@ -6,12 +6,12 @@ section_id: "E.4.PFR:4"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.PFR/E.4.PFR__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.4.PFR — Pattern-Framework Relation and Edition Discipline"
   - "E.4.PFR:4 — Archetypal Grounding"
-line_start: 119081
-line_end: 119175
+line_start: 119467
+line_end: 119561
 dependencies:
   - "A.10"
   - "A.6.0"
@@ -122,7 +122,7 @@ A hydroponic framework may separately carry a dependency on Core content in an F
 
 #### E.4.PFR:4.4 - Genuine overlap conflict
 
-A named automated replay receiver whose contract requires acceptance and witness has two exact, accepted, witnessed, independently sufficient bases for the same subject, use, scope, and time cell, and their consequences conflict. Lane 1 can state the conflict but cannot give that receiver a stable closed family-plus-pairwise result.
+For the same assessment and value 70, one rule gives a pass from 70 upwards, another only from 80. The automated recipient requires the two bases to be checked for compatibility. Each is exact, accepted, witnessed and independently sufficient for a verdict under its own rule. If the rules apply to different periods there may be no conflict. Where both govern the same verdict within the same scope at the same instant, they yield opposite answers. Lane 1 can state the conflict but cannot give that receiver a stable closed family-plus-pairwise result.
 
 The basis analysis retains both alternatives, records the exact pairwise conflict, returns `established-conflict`, and leaves unrelated work available. It selects no winner, grants no permission, and changes no actual-use fact.
 

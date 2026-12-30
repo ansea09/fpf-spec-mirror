@@ -6,12 +6,12 @@ section_id: "B.4.1:15"
 section_title: "Migration and worked continuation boundaries"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.4.1/B.4.1__016_migration-and-worked-continuation-boundaries.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.4.1 — Publish Candidate Routes for a Stabilized Cue (RoutedCueSet)"
   - "B.4.1:15 — Migration and worked continuation boundaries"
-line_start: 52062
-line_end: 52091
+line_start: 52116
+line_end: 52145
 dependencies:
   - "A.15"
   - "A.16"
@@ -49,7 +49,7 @@ An operator-facing disturbance may support both:
 When the publication must cover both needs, give both continuations with their grounds and selection conditions. An authorized operator can act on sufficient grounds while the explanation remains open.
 
 #### B.4.1:15.3 - From a request to a question about commitment
-A request for a faster response can prompt several inquiries. What would earlier notice let the recipient do? Investigate that use to establish the need. What causes the delay? Investigate the work. Has anyone promised a faster response? Take `CommitmentInquiryRoute` to check the terms and parties. The inquiry can establish that the parties have yet to agree on a deadline.
+A request for a faster response can prompt several inquiries. To establish the need, ask what an earlier reply would let the recipient do or learn. Work back from when they need it, allowing time to act where necessary. To investigate delay, trace the same request from submission through any handovers to the reply or the last event you can establish (§13.2). Compare explanations of the wait and of how it was recorded (§4). Has anyone promised a faster response? Take `CommitmentInquiryRoute` to check the terms and parties. The inquiry can establish that the parties have yet to agree on a deadline.
 
 #### B.4.1:15.4 - Continue under the subject pattern
 For a selected further question or task, continue under the subject pattern when its entry conditions are met. Typical questions and entry conditions are:

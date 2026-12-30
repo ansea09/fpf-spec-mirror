@@ -6,12 +6,12 @@ section_id: "F.9.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9.1/F.9.1__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.9.1 — Bridge Stance Note — Clarify a Bounded Use"
   - "F.9.1:4 — Solution"
-line_start: 148418
-line_end: 148476
+line_start: 148846
+line_end: 148904
 dependencies:
   - "A.10"
   - "A.6.3.CSC"
@@ -38,7 +38,7 @@ keywords:
 
 #### F.9.1:4.1 - Recover the claim before writing the gloss
 
-Start with the reader’s difficulty. What could they infer from the wording that would change their use of the claim? If the existing explanation already serves them, finish there. When a separate interpretive note would help, confirm the following.
+Start with the reader’s difficulty. Read the phrase where the reader would use it, for instance in an explanation or instruction. Try a reading suggested by the wording, the reader’s question or their practice. Compare the resulting action or inference with what the bounded claim warrants. If the existing explanation already serves them, finish there. When a separate interpretive note would help, confirm the following.
 
 1. the two exact F.17 local senses are known;
 2. an F.9 Bridge between them obtains;

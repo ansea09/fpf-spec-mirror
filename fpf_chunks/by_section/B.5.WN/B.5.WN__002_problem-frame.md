@@ -6,12 +6,12 @@ section_id: "B.5.WN:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.WN/B.5.WN__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.5.WN — Develop Lines of Thought with Notes"
   - "B.5.WN:1 — Problem frame"
-line_start: 52774
-line_end: 52785
+line_start: 52832
+line_end: 52843
 dependencies:
   - "A.15.10"
   - "A.15.11"
@@ -28,7 +28,7 @@ keywords:
 
 **Use this when** you want to develop an idea from a passage, observation or note. What could I still recover if I kept only the conclusion?
 
-**What makes a working note useful?** Take an observation, passage or rough idea. Say what it lets me claim or ask. Compare it with an earlier thought. Record the connection that matters, even an unresolved difference.
+**What makes a working note useful?** Take an observation, passage or rough idea. Say what it lets me claim or ask. If an earlier thought comes to mind, compare the two. Otherwise try using the claim in your own work or trace the question to a step you could investigate (§4.3). Record the connection that matters, even an unresolved difference.
 
 Give the thought an address so I can reason from it again, on paper, in a block of text or in a separate file. If I cannot store or retrieve what I need, I also have an engineering problem.
 

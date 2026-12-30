@@ -6,12 +6,12 @@ section_id: "C.2.3:13"
 section_title: "Distinctions for describing expression"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.3/C.2.3__014_distinctions-for-describing-expression.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2.3 — Formality of an Episteme"
   - "C.2.3:13 — Distinctions for describing expression"
-line_start: 60266
-line_end: 60313
+line_start: 60388
+line_end: 60435
 dependencies:
   - "A.16"
   - "A.18"
@@ -57,11 +57,11 @@ Constrained prose can stabilize interpretation and state acceptance or refusal c
 
 #### C.2.3:13.5 - Explicit predicates and constraints
 
-Typed entities, bound variables, units where applicable, domains and an interpretation make a predicate recoverable. The claim's consistency or consequence can then be examined under the declared semantics. A written formula with undefined symbols does not supply this contribution; an explicit predicate need not be executable or proved.
+To express a predicate, give its arguments and their domains, including types and units where they matter. State what has to be true of the participants for the claim about them to hold. For one value that must serve every instance, look for a member of the intersection of the admissible sets. With a finite nonempty family of finite lists, start with one list and cross out any entry missing from another, matching by identity. When the value can vary by instance, check each set for a member. For finitely many independent choices that suffices to construct a selection. If choices constrain one another, check that a permitted combination exists (§16.2). In a formula show where each variable is bound and how the terms are interpreted. With that meaning you can investigate consistency and consequences. The truth conditions alone may leave you without a procedure to decide the question or a proof of the claim.
 
 #### C.2.3:13.6 - Executable semantics
 
-State how the interpreter proceeds and what its inputs and outputs mean. For a promised result establish that the recipient can supply the inputs, complete the computation and use its output (§16.4). A run alone supplies no general invariant. A proof may need no execution.
+Give the rules by which the interpreter proceeds and say what the inputs and outputs mean. Distinguish these rules from a **denotational semantics**, which assigns mathematical meanings to the expressions and shows how the meanings of the parts determine that of the whole. For a deterministic program the meaning may be a partial function from inputs to outputs, with no value for an input on which it runs forever. Other tasks may require modelling failures, possible traces or several permitted results. For a promised computation, establish that the recipient can supply the inputs, complete the computation and use the output (§16.4). A run alone supplies no general invariant. A proof may need no execution.
 
 #### C.2.3:13.7 - Coupled formalisms
 
@@ -81,5 +81,5 @@ When a question needs relationships among equalities or a particular treatment o
 
 #### C.2.3:13.11 - Keeping the distinctions together
 
-A useful assessment explains which of these contributions cooperate. A controlled requirement can be related to a formal invariant and an executable model, with a derivation connecting the model to the invariant. The links carry claims of their own. Check the required link when its meaning or assumptions change; do not infer the whole connection from the presence of all three documents.
+A useful assessment explains which of these contributions cooperate. A limit stated in controlled language can be related to a formal invariant and an executable model, with a derivation connecting the model to the invariant. The links carry claims of their own. Check the required link when its meaning or assumptions change; do not infer the whole connection from the presence of all three documents.
 

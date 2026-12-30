@@ -6,12 +6,12 @@ section_id: "B.4:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.4/B.4__001_intro.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.4 — Coordinate Repeated Adaptation (Canonical Evolution Loop)"
   - "B.4:intro — Intro"
-line_start: 51642
-line_end: 51653
+line_start: 51694
+line_end: 51705
 dependencies:
   - "A.12"
   - "A.15.1"
@@ -34,5 +34,5 @@ keywords:
 
 **What this buys.** The recipient can tell whether to keep the current arrangement, what would warrant a different response, or what changed in use. A proposed way to make those decisions can be assessed before anyone operates it. Subject-specific identity, evidence, authority and publication have their own grounds.
 
-**Not this pattern when.** Use the subject pattern directly when one subject-pattern claim answers the change question without a repeated adaptation cycle. Use the relation pattern for relation grounding, adding `B.3.5` when its working-model assurance profile is required. Use `B.4.1` to publish candidate routes from a stabilized cue, `B.5.2` for abductive hypothesis work, `C.27.TA` for temporal status and `C.27` for the adequacy of the temporal claim, or `A.15` for method/work alignment without an adaptation-loop claim.
+**Not this pattern when.** Use the subject pattern directly when one subject-pattern claim answers the change question without a repeated adaptation cycle. Use the relation pattern for relation grounding, adding `B.3.5` where its working-model assurance profile is prescribed for the claim or someone entitled to choose it has done so. Use `B.4.1` to publish candidate routes from a stabilized cue, `B.5.2` for abductive hypothesis work, `C.27.TA` for temporal status and `C.27` for the adequacy of the temporal claim, or `A.15` for method/work alignment without an adaptation-loop claim.
 

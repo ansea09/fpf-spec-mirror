@@ -6,12 +6,12 @@ section_id: "G.4:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.4/G.4__001_intro.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.4 — CAL Authoring for a CG-Frame: Operators, Acceptance Clauses, Evidence Wiring"
   - "G.4:intro — Intro"
-line_start: 156109
-line_end: 156122
+line_start: 156615
+line_end: 156628
 dependencies:
   - "A.10"
   - "A.13"
@@ -63,7 +63,7 @@ keywords:
 
 **Use this when.** Typed characteristics are available, and you need to publish reusable operators, acceptance clauses, and legal compositions before applying them to candidates. The working object is one design-time `CAL Pack@CG-Frame`, not an evaluation run, verdict, selector outcome, assurance case, or decision.
 
-**First move.** Ask which requirements apply to a single result, which to each of several results and which to what they deliver together. For each, declare the applicable subjects, scope, timing, operator and admissible inputs. Does the rule call for a measured property or a class assigned by a particular authority (§4.2)? Bind the actual results at use. The clause gives `pass | fail | unknown` under the stated rule and currentness conditions.
+**First move.** Start with what the recipient needs to accomplish and any agreed terms of acceptance. When several results contribute, trace what has to pass between them and what they draw on together. Consider what one result must supply, apart from its use with the others. Try a replacement that still supplies that much and passes any checks on that result alone. Can the recipient still use it with the others? Distinguish a test on one named result, a test each result must pass and a test of what they deliver together (§4.0 C1). For each, declare the applicable subjects, scope, timing, operator and admissible inputs. Does the rule call for a measured property or a class assigned by a particular authority (§4.2)? Bind the actual results at use. The clause gives `pass | fail | unknown` under the stated rule and currentness conditions.
 
 **Smallest viable CAL pack.** For the exact CG frame publish a charter, typed operator, acceptance clause with scope, applicable windows and behavior on failure or missing grounds, legal flow, evidence and currentness profile and proof or explicit gap. Include a worked declaration and the tests in C8. Add an editioned `TaskMap` when selection uses these gates (C9). Stop when the pack answers the task. Add extensions and policy pins as needed.
 

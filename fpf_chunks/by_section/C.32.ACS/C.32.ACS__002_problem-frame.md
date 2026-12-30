@@ -6,12 +6,12 @@ section_id: "C.32.ACS:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ACS/C.32.ACS__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.32.ACS — Architecture Characteristic Criteria Set"
   - "C.32.ACS:1 — Problem frame"
-line_start: 89110
-line_end: 89196
+line_start: 89298
+line_end: 89384
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -49,7 +49,7 @@ keywords:
 
 ### C.32.ACS:1 - Problem frame
 
-Use this pattern to decide which characteristics can rule out a proposed architecture, which distinguish the qualifying designs and what an improvement must preserve. An architect can start with a broad quality name or a specific difficulty in use.
+Use this pattern to decide which characteristics can rule out a proposed architecture, which distinguish the qualifying designs and which other uses or properties an improvement could put at risk. Identify the limits the work must still meet. An architect can start with a broad quality name or a specific difficulty in use.
 
 * “Can we replace each unit on its own and still lose the service?” ([§5](https://fpf.tools/C.32.ACS:5))
 * “Maintainability matters. Whose work would change if we moved this interface?”

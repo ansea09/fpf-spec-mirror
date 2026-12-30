@@ -6,12 +6,12 @@ section_id: "A.16.0:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16.0/A.16.0__005_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.16.0 — Keep an Episteme's Language-State and Publication History Recoverable"
   - "A.16.0:4 — Solution"
-line_start: 39250
-line_end: 39376
+line_start: 39289
+line_end: 39415
 dependencies:
   - "A.16"
   - "A.16.1"
@@ -47,7 +47,7 @@ keywords:
 
 It does not define position semantics, move admissibility, publication forms, or transformation-flow structure. Use `C.2.2a` and `A.19` for positions, `A.16` for moves, `E.24.PUB` for publication availability, and `E.17` for publication faces. `E.18` applies only when the current subject is an independently selected TransformationFlowStructure; `E.18.2` describes that structure mathematically.
 
-Start with the later question. Which edition supplied the claim? Where did the grounds, available alternatives or responsibility change? What can the recipient still do?
+Start with the later question. Find the sentence or decision that now needs support. Establish which edition supplied each claim, as far as the evidence allows (§4.3). Compare what each contributor received with what they used and passed on. Locate where a condition, alternative or reason appeared, changed or disappeared, or which stretch of the history leaves that open. Try the next user’s task with what remains. Check any change of responsibility against its own rule (§4.6).
 
 #### A.16.0:4.0a - Identify the account and its expression
 
@@ -57,7 +57,7 @@ Start with the later question. Which edition supplied the claim? Where did the g
 4. **Choose an adequate expression.** The `LanguageStateMoveTrajectory` form can express that account. Under E.24.PUB, publication form is a relation-defined participant meaning over an independently identified entity; using the form admits no subtype or second account individual. Recover its expression relation, carrier and any availability occurrence only when the receiving claim needs those distinctions.
 5. **Return the history needed by the next use.** Make the relevant branch, loss, limit or responsibility fact recoverable. Stop when that use is supported; a further account of the account's own history is needed only if another receiving question requires it.
 
-The filled account has its own C.2.1 identity. Described source editions, position claims, loss notes and relation facts contribute to its content; they are not additional identity fields. A source-history event and the account acquiring knowledge of that event are different changes. Changed account content identifies another episteme, with edition continuity asserted only when its own relation obtains.
+The filled account has its own C.2.1 identity. Described source editions, position claims, loss notes and relation facts contribute to its content; they are not additional identity fields. Distinguish the event in the source’s history, the author learning of it and any change the author makes to the account. Changed account content identifies another episteme, with edition continuity asserted only when its own relation obtains.
 
 Several unrelated sources displayed in one table do not become one history individual. A common carrier or form can support separately grounded accounts and expression claims. Each claimed E.24.PUB publication occurrence still concerns one selected episteme edition and one bounded use. Publishing a history account is also distinct from publishing each source edition that it describes.
 
@@ -140,7 +140,7 @@ Name the next pattern and what its content defines, constrains, or tests. The ac
 After docking to a next use, monitoring, maintenance, revisit, or later re-entry may continue through new lineage entries or later trajectories. Keep lineage continuity separate from the current endpoint use and from any separately established responsibility or authority relation.
 
 #### A.16.0:4.7 - Re-expression and additional world-facing Work
-Some `formalize` and `operationalize` steps re-express already available grounds through rewriting, slot-explicit articulation, route-bounded partialization, view retargeting, or normal-form repair. Performing those activities can itself be dated Work under A.15.1; the distinction here is whether new world-side measurements or interventions are needed.
+Trace where each new restriction entered and where any earlier one disappeared. Compare what a reader could derive before and after the change, including any conditions removed or replaced together (A.16 §4.5). If an editor supplied a missing assumption, identify it and check whether the original work supports it. Some `formalize` and `operationalize` steps re-express already available grounds through rewriting, slot-explicit articulation, route-bounded partialization, view retargeting, or normal-form repair. Performing those activities can itself be dated Work under A.15.1; the distinction here is whether new world-side measurements or interventions are needed.
 
 Some steps additionally require new measurements, experiments, installation or use of instrumentation, or execution. Make that needed action and its reason visible; use the relevant measurement, experiment, gate, or endpoint pattern to describe or test it. A distinct Work identity is needed only when the receiving claim or reliance depends on that occurrence: establish the A.13 basis and independent A.15.1 admission, then apply F.6 if precise assignment-bound attribution is needed. An assertion or `ClaimGraph` identity is likewise conditional on its use.
 

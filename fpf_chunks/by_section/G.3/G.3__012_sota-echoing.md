@@ -6,12 +6,12 @@ section_id: "G.3:11"
 section_title: "SoTA‑Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.3/G.3__012_sota-echoing.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.3 — CHR Authoring for a CG‑Frame: Characteristics, Scales, Levels, Coordinates"
   - "G.3:11 — SoTA‑Echoing"
-line_start: 156091
-line_end: 156099
+line_start: 156595
+line_end: 156605
 dependencies:
   - "A.10"
   - "A.15.2"
@@ -59,6 +59,8 @@ keywords:
 ---
 
 ### G.3:11 - SoTA‑Echoing
+
+[Larroulet Philippi, §2](https://doi.org/10.1086/714873) gives the dominance criterion for comparing means under every increasing recoding. S5 derives it for a finite scale. A narrower family of conversions can support other comparisons. Establish the additional restriction from the measurement before relying on it.
 
 The pattern connects these evaluation practices to measurement authoring:
 

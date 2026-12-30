@@ -6,12 +6,12 @@ section_id: "A.6.A:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.A/A.6.A__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.A — Affordance and Action-Invitation Precision Restoration (ACT-INV)"
   - "A.6.A:5 — Archetypal Grounding"
-line_start: 26657
-line_end: 26708
+line_start: 26791
+line_end: 26842
 dependencies:
   - "A.15"
   - "A.16"
@@ -59,9 +59,9 @@ Read an affordance-like sentence as a question about its intended meaning. The r
 
 **Repair A — control and incident line**
 
-Recover the proposed use: OpsTeam_Phoenix is considering RollbackMethod_R41 on Release_R41 in ProdCluster_EU_1 during RunWindow_RW. RollbackRunbook_R41 describes that Method. AlarmBundle_AB9 exposes the cue about ServiceState_S7; AnomalyPolicy_AP7 specifies the detection criteria. AlertTrace_91 and ErrorBudgetSeries_4 are candidate evidence for applying IncidentPolicy_IP2 over Horizon_H15m.
+The operations team is considering a rollback of release R41 on this cluster during the current window. Its runbook describes the proposed method. The alarm signals a service condition under a detection rule. What intervention, if any, does the incident policy permit here? Check whether the alert record and error budget series supply the evidence it calls for over the relevant period.
 
-Can this team use `RollbackMethod_R41` on `Release_R41` in this window? Check the incident policy and authority. Report any established permission, prohibition, duty and admission decision separately. State what the alarm leaves open. Nothing here establishes performed rollback.
+Can the team complete that rollback in this window? Check the incident policy and authority. For feasibility trace the runbook from the current release. Work back from the required finish through operation times, allowing for any earlier deadlines. Fit the operations together with the people, access and equipment actually available. For a guarantee, check that the team can choose each step in time even when an earlier result is still unknown (A.3.2.DE §4.1.1). Report any established permission, prohibition, duty and admission decision separately. State what the alarm leaves open. Nothing here establishes performed rollback.
 
 If the receiving operational review uses `VP.OperationsControl`, resolve its `U.ViewpointRef` under `OperationsControlScheme_2026`. `OperationsRollbackView_9` remains an independently identified C.2.1 episteme and a `U.View` only if its E.17.0 conformance obtains. These are optional, separately established references, not additional requirements to understand the alarm sentence.
 
@@ -97,5 +97,5 @@ This question is the first useful result. If further question construction is ne
 
 Recover the proposed clarification: `AuthorCollective_C1` would express `DraftHypothesis_H7` using `TypedInvariantSet_V1` within `ClaimScope_G1`. `ReviewPanel_R4` points to `AmbiguityMemo_8` and `ReviewCommentSet_5` as grounds for that move.
 
-Return the question: “Which unresolved claims in H7 can V1 express under G1, and which ambiguities would remain?” If the receiving rule establishes readiness, state its qualified result and the proposed action. The named memo and comments alone establish neither readiness, Formality F, acceptance nor performed formalization. A sufficient question can remain open without becoming a generic invitation record.
+Return the question: “Which unresolved claims in H7 can V1 express under G1, and which ambiguities would remain?” Try a step the claim is meant to support. Use the one that prompted the comment if known. Try expressing each reading still allowed by H7 in V1. Read each back under G1 and compare the choices left to the reader (A.6.3.RT.OE.LR §4.4.1). If the receiving rule establishes readiness, state its qualified result and the proposed action. The named memo and comments alone establish neither readiness, Formality F, acceptance nor performed formalization. A sufficient question can remain open without becoming a generic invitation record.
 

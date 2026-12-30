@@ -6,12 +6,12 @@ section_id: "A.7:14"
 section_title: "Practitioner one-page review (copy-paste)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.7/A.7__016_practitioner-one-page-review-copy-paste.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.7 — Distinction: Repair Conflations of FPF Objects (Clarity Lattice)"
   - "A.7:14 — Practitioner one-page review (copy-paste)"
-line_start: 30342
-line_end: 30368
+line_start: 30477
+line_end: 30503
 dependencies:
   - "A.1"
   - "A.10"
@@ -59,16 +59,16 @@ Keep the sentence this short when the receiving use needs no stronger distinctio
 
 **Six checks**
 
-1. **Acting subject:** Is the acting System recoverable? If assignment identity is not used, do not invent it.
+1. **Acting subject:** For a reported action, check whether it took place. Establish which System or Systems acted and what each contributed (§5.4). The author of the report may only have observed it. If assignment identity is not used, do not invent it.
 2. **Current distinctions:** Are Method, Capability, Work, assignment, local kind, and MethodDescription named only for claims that use them?
 3. **Description boundary:** Is each Description episteme independently identified by claim content, EntityOfConcern, and effective scheme, with any authoring, measurement, source-use, representation, or refinement relation stated separately?
 4. **Method and Work:** Use B.1.5 to identify the constituent ways of doing. For a performed job use B.1.5.EW and A.15.1 to identify the performances that constituted it. B.1.4 combines their temporal relations where required and B.1.6 accounts for resource use.
 5. **Episteme and carrier:** Does the episteme remain non-acting and distinct from its publication form and carrier?
-6. **Grouping:** If a group acts, is it recoverable as a collective System rather than merely a set?
+6. **Grouping:** For a claim that the group acted, trace how the members combined their work. Check the group against A.1 (§5.6). A roster can tell you who belonged without showing how the team worked.
 
 **Diagram legend stub**
 
-* `process` in source language may mean Method, Work, transformation, mechanism, or another direct object; recover the live claim.
+* `process` in source language may mean Method, Work, transformation, mechanism, or another direct object; find the mark that represents it in the diagram and check how it was assigned. An author may have prescribed an operation or a program may have drawn a box for each recorded event. Use the source to settle which claim is being made.
 * A system-role-kind column lists local classifications, not behaviour.
 * A behaviour column states the behaviour claim under its direct rule; it need not display a full assignment chain.
 

@@ -6,12 +6,12 @@ section_id: "B.2.5:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.5/B.2.5__002_use-this-when.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "B.2.5 — Supervisor-Subholon Feedback Relation"
   - "B.2.5:0 — Use This When"
-line_start: 50385
-line_end: 50406
+line_start: 50438
+line_end: 50459
 dependencies:
   - "A.1"
   - "A.10"
@@ -45,7 +45,7 @@ keywords:
 
 Use this pattern to describe two-sided feedback between one supervising acting system and one or more supervised holons, or to specify that coupling in a proposed control arrangement. If the supervision is conditioned by a local system-role kind or assignment, recover that classification and assignment separately.
 
-What do you need to establish about a specified exchange, supervision of each member, control of an organized whole or a policy to be designed? Select the participants, scope and interval that matter for that question. For a proposed arrangement, work back from the last useful response (§4.4).
+What do you need to establish about a specified exchange, supervision of each member, control of an organized whole or a policy to be designed? Select the participants, scope and interval that matter for that question. For a proposed arrangement, work back from the times when a response could still help (§4.4).
 
 **Where did the report first make a difference?** Begin with the proposed work. A forecast of its consequences can already change the plan ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1)). For that return inside the planner alone use C.43. For supervision, follow an observation into the choice and the response back. Whose state was reported? Did the response reach that same holon? Which rule connected them on that occasion? For a claim about every member, apply §4 to each.
 

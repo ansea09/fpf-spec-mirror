@@ -6,12 +6,12 @@ section_id: "E.18.3:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.3/E.18.3__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.18.3 — Constraint-Governed Transformation-Flow Unfolding Structure"
   - "E.18.3:4 — Solution"
-line_start: 137365
-line_end: 137611
+line_start: 137781
+line_end: 138027
 dependencies:
   - "A.10"
   - "A.15"
@@ -109,7 +109,7 @@ If independently identified TFS or nested-network members cross, use E.18.NET to
 
 A result, tool, context, constraint, shared label or displayed arrow neither merges network members nor supplies their relation. Each member keeps its own boundary. Work, actual transformations, valuations and position state stay with their respective leaf TFSs. Nested pattern-selection content is present only while its exact source or selection-provenance relation is current for the declared demonstration use. When present, it contributes its own candidate, fit finding or recommendation rather than borrowing a later application result.
 
-Identify preserved transformation structure by its `U.Structure` references. State captured, expected-but-uncaptured, lost and hidden structure for the declared use. Use exact C.33 epistemes for this account when carrier loss affects a declared architecture use.
+Identify the transformation flow by its `U.Structure` references. Show which participants, connections and constraints the description keeps, citing the corresponding `U.Structure` references. Trace what each proposed continuation requires in the flow itself and then in the description. For example, a line to the next operation can hide a second input required at the same time. State which dependencies or alternatives the reader can recover, which were expected but never recorded, which disappeared in making the extract and which remain in the record but hidden from that reader. Use exact C.33 epistemes for this account when carrier loss affects a declared architecture use.
 
 A stop or reconsideration condition is an ordinary use boundary unless a relation occurrence is independently defined and shown to obtain by its applicability conditions and current facts. G.11 supplies the source-currentness and decay tests; E.18 supplies one-TFS slice-local refresh.
 
@@ -121,9 +121,9 @@ Each Method, qualifying MethodDescription, WorkPlan, work-entry result, dated Wo
 
 #### E.18.3:4.0 - Ordinary start and conditional formal recovery
 
-Begin with the alternatives the recipient is considering. Which part of the transformation, other participant or enclosing arrangement could enable one of them or exclude it? Trace the necessary conditions to where they hold, and ask which differences among possible cases change the answer. For two stages that must join, both may be individually enabled yet their outputs may belong to incompatible configurations. Check the configuration when the recipient needs the joint continuation. When one established condition already excludes that continuation, that fact can settle the question. An ordinary explanation can also identify what remains unknown. Use it directly when sufficient.
+Begin with the alternatives the recipient is considering. If the recipient needs to find a way forward, work back from the required result. Try changing who supplies a missing contribution or when it becomes available (A.22.CGUS §4.1). For each candidate, follow the operation to the inputs it needs and the restrictions the larger undertaking imposes. Trace the necessary conditions to where they hold, and ask which differences among possible cases change the answer. For two stages that must join, both may be individually enabled yet their outputs may belong to incompatible configurations. Check the configuration when the recipient needs the joint continuation. When one established condition already excludes that continuation, that fact can settle the question. An ordinary explanation can also identify what remains unknown. Use it directly when sufficient.
 
-[Find when the conditions must hold together](https://fpf.tools/A.22.CGUS:4.1.1). For a choice depending on a test, determine what the decision maker can know by then. A test that returns an inconclusive result can activate a specified alternative. When no message arrives, establish what the rule permits in silence. If these histories look alike at the decision, find one authorised continuation for both or restore the distinction in time.
+[Find when the conditions must hold together](https://fpf.tools/A.22.CGUS:4.1.1). For a choice depending on a test, determine what the decision maker can know by then. A test that returns an inconclusive result can activate a specified alternative. When no message arrives, establish what the rule permits in silence. For a guaranteed choice, take all the cases the decision maker still cannot distinguish. Rule out each action that would be unauthorised or block completion in any of them. Check the remaining choices with the information available at each later decision, including whether they ensure completion in time (A.22.CGUS §4.1). If every permitted choice fails in at least one of those cases, the proposed arrangement cannot guarantee completion. If the evidence leaves a choice open, state what remains to be established. To find a remedy, try making the difference visible earlier or changing the preparation so that one response works across the cases (§4.0). Take any proposed change of commitment to those entitled to decide.
 
 Use the numbered recovery branch below only when a named use depends on the identity and qualification of the unfolding organization as an E.18.3 structure. Comparison, publication and stronger reliance retain their own requirements for the claims made. That recovery preserves the membership and current-result distinctions; it is not a prerequisite for understanding or correcting an ordinary route-like card.
 
@@ -135,7 +135,7 @@ Use the numbered recovery branch below only when a named use depends on the iden
 6. Name the ordinary stop and reconsideration conditions. For a post-qualification description or demonstration, state preserved or omitted structure and add C.33 only when carrier loss affects a declared architecture use. Choose exactly one complete locator family for a one-TFS or network demonstration, or neither for a generic slice.
 7. If an A.22 discriminator, CGUS locus binding or potential-continuation row, E.18 flow binding, or direct relation is missing, do not claim E.18.3 membership.
 
-   If only a fact or test result for the current case is missing, retain the structure and apply the candidate's condition logic. Return unknown when the gap prevents determination; retain an independently established disabled result and distinguish evaluation error. For a required conjunction P ∧ Q, known P=false establishes disabled even while Q remains unknown; known P=true with Q unknown leaves the outcome unknown. Preserve the unresolved Q in the basis in either case.
+   If only a fact or test result for the current case is missing, retain the structure and apply the candidate's condition logic. If the rule responds to a test outcome, distinguish a reported `unknown` from a gap in what you know about the test (A.20 §4.1). Establish separately what the rule allows in the absence of a report. Return `unknown` for the continuation when the gap prevents determination; retain an independently established disabled result and distinguish evaluation error. For a required conjunction P ∧ Q, known P=false establishes disabled even while Q remains unknown; known P=true with Q unknown leaves the outcome unknown. Preserve the unresolved Q in the basis in either case.
 
    If only a description-loss or stronger-use value is missing, narrow that use rather than demoting the structure.
 
@@ -256,7 +256,7 @@ Every selected cross-flow relation remains the occurrence whose predicate-defini
 
 A source phrase or graph enters only through an exact source-to-use claim or relation. A separately identified `BoundedModelUseStructure` participates only when the current assertion or use selects it and its organization changes interpretation of that claim; shared wording, adjacency, or a crossing display is evidence of neither model-use qualification nor crossing.
 
-**Positive case.** In the build-the-builder example in E.18.NET:5.2, follow four direct membership links from `DeliveryOperationNetwork` through `ReleaseAssuranceNetwork`, `ApplicationCompilerUseNetwork` and `CompilerRealizationNetwork` to `BootstrapCompilerBuildTFS`. Use the exposed `ExecutableCompilerResult` to locate a position in the leaf. Map it to the corresponding CGUS locus binding. Keep any slice and tag there. For an outer crossing use the row for `ReleasedApplicationUsedByDeployment-1` in `DeliveryOperationNetwork` and its matching relation reference. To establish the compiler’s use in the application build, resolve the row in `ApplicationCompilerUseNetwork` instead. Neither claim follows from locating the compiler.
+**Positive case.** In the build-the-builder example in E.18.NET:5.2, follow four direct membership links from `DeliveryOperationNetwork` through `ReleaseAssuranceNetwork`, `ApplicationCompilerUseNetwork` and `CompilerRealizationNetwork` to `BootstrapCompilerBuildTFS`. Use the exposed `ExecutableCompilerResult` to locate a position in the leaf. Map it to the corresponding CGUS locus binding. Keep any slice and tag there. For an outer crossing use the row for `ReleasedApplicationUsedByDeployment-1` in `DeliveryOperationNetwork` and its matching relation reference. To check the compiler’s use in the application build, follow the record of `ApplicationCompilerUseNetwork` to `BootstrapCompilerUsedByApplicationBuild-1` and verify its endpoints. That crossing is internal to one member of the outer network. To map it in a demonstration, apply this section to a slice qualified for `ApplicationCompilerUseNetwork` itself. Neither claim follows from locating the compiler.
 
 **Near miss.** A graph supplies raw positions or an edge label, mixes locator families, duplicates bindings, assigns one tag to the network, or cites a row without endpoint bindings; keep that demonstration provisional or return the missing member, relation, position, or binding.
 

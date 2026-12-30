@@ -6,12 +6,12 @@ section_id: "C.2.2:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.2/C.2.2__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.2.2 — Reliability R in the F–G–R triad"
   - "C.2.2:5 — Archetypal Grounding"
-line_start: 59735
-line_end: 59777
+line_start: 59828
+line_end: 59883
 dependencies:
   - "A.2.6"
   - "A.21"
@@ -63,7 +63,7 @@ Informative; non-binding.
 
   * VA: model-checking of a simplified plant/controller model (strong, but only for the simplified plant).
   * LA: HIL simulation + track tests under sampled conditions, with the observation windows and any currentness qualification required by the receiving claim.
-  * TA: typed alignment between “μ” in simulations, “μ” in the estimation pipeline, and “μ” inferred from real-world sensors.
+  * TA: check how the simulation uses μ, what the estimator predicts and which measurements feed it. Do these refer to the same tire, surface conditions and moment? Establish the typed correspondence. To rely on the estimates, check the errors and delays against independent measurements in the intended conditions.
 
 If track telemetry is used as evidence for the road claim, establish the grounds for that reuse, including the road claim, telemetry edition, operating scope, intended use, and any validity window on which that use depends. Apply only the fit or loss declared for that evidence reuse; `G(c1)` changes only through a separate A.2.6 scope revision.
 
@@ -86,7 +86,20 @@ Apply §4.3 at threshold *t* in [0,1]. Start with `s = 2x₀ − t(a+b₀)`. Eac
 
 Pass if the lower bound reaches zero. Fail if the upper bound falls short. Otherwise the verdict remains open. To resolve it, check which changes the shared normalization allows or obtain new predictions (§4.3).
 
-Who chose P and the scoring rule? Who implemented them, who ran the comparison and who used the score? Can the recipient change P and rerun the classifier, or only ask for the old score? To develop a better version, find where the earlier search stopped. Can the recipient vary a rejected proposal and test the result (C.40 §4.2, C.39.MC §4.4.1)?
+Who chose P and the scoring rule? Who implemented them, who ran the comparison and who used the score? Can the recipient change P and rerun the classifier, or only ask for the old score? To develop a better version, find where earlier work stopped, if known. Trace a misclassification or costly step back through the data and operations. Even after a successful run, try a new input or condition the intended use includes. Which step would it put to the test? Vary a choice you can still change and compare the results under the same scoring rule. If earlier proposals survive, can you also vary a rejected proposal and test the result (C.40 §4.2, C.39.MC §4.4.1)?
 
 For production, check dataset and preprocessing applicability, assess loss on reuse for R and revise G separately if the claim changes. Apply B.3.4 to material shifts and required review or validity windows. An unchanged use with current support needs no new freshness rule.
+
+#### C.2.2:5.3 - Check the exposure throughout the interval (§4.4.A)
+
+A materials-lab claim says:
+
+> `c_lab:` "Adhesive X on Al6061 retains at least 85% of its initial tensile strength throughout exposure at 120–150 °C for up to two hours."
+
+The lab accepts tests from rig `Calib-v3` for one year after testing. How can an engineer use the claim at Plant B?
+
+1. **Restrict the scope** `G_lab` under A.2.6. Assume `|T_actual − T_reported| ≤ 2 °C` throughout operation (C.16). With Al6061 and the same exposure limit, a reported temperature confined to [122,148] °C throughout exposure keeps actual temperatures in range. With readings only at intervals, account for possible excursions between them. For instance, suppose that over any `t` minutes the temperature can rise or fall by at most `vt` °C. If each moment is within `d` minutes of a reading, allow `2 + vd` °C either way from that reading. It then suffices for every reading used for coverage to lie in `[122 + vd, 148 − vd]` °C. Include both ends of the exposure when finding `d`. Without coverage between readings, limit the temperature inference to the times observed. The claim about strength throughout exposure would still lack that premise. A reading of 149 °C could mean 151 °C. Two copies of that reading leave the same possibility. To infer from a reading of 149 °C that the temperature did not exceed 150 °C at that instant, establish that the instrument read low by at most 1 °C (C.16.IR §4.3). For the upper limit at nearby times, upper bounds on the underreading and on the rise from the time of the reading suffice if they sum to at most 1 °C. If they sum to more, check which errors and changes can occur together before concluding that the temperature could exceed 150 °C. Restricting [122,148] °C to [125,145] °C for safety would be a separate ΔG− decision. For intermittent readings keep the coverage check as well.
+2. **Judge support.** Which tests used that rig? Are they current and applicable to the material, load and measurement conditions at the plant? The temperature argument establishes coverage. Strength still needs evidence. A fit of `CL=2` describes the reuse relation. State its actual limitation. A numerical change to `R_eff` needs a model for that quantity and loss. Otherwise keep the separate grounds and qualified conclusion.
+
+If reuse depends on a correspondence between local senses of a material term in different semantic contexts, establish the F.9 Bridge between the exact F.17 cells and check its suitability for the proposed use. Keep its semantic loss separate from calibration and from the judgement about the tests. In general, revise each assessment only on its own grounds.
 

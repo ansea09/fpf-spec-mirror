@@ -6,12 +6,12 @@ section_id: "E.17.AUD.LHR:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.AUD.LHR/E.17.AUD.LHR__001_intro.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.17.AUD.LHR — Restore the Local Meaning of an Overloaded Word or Phrase (Local Head Restoration)"
   - "E.17.AUD.LHR:intro — Intro"
-line_start: 134871
-line_end: 134914
+line_start: 135289
+line_end: 135332
 dependencies:
   - "A.10"
   - "A.15"
@@ -53,7 +53,7 @@ keywords:
 
 **Use this when.** A familiar word has an unclear FPF kind or locally declared meaning in a note, memo, review unit or table, or in a paragraph chiefly about episteme publication. Start here when that word is the source of the ambiguity and the need to stabilize the primary subject of the whole unit has yet to be established.
 
-**First example.** A draft says `this review`, `this text`, `this document`, `this publication`, or `this interpretation`. People in the room read different FPF kinds or locally declared meanings into the same word. Repair the word before relying on the rest of the unit. At this point the example calls for no whole-unit rule check.
+**First check.** Try each plausible reading where the reader first needs the phrase. What would the reader infer or do, and on what grounds? If the difference matters, follow §3.4. If the same warranted conclusion suffices, keep it.
 
 **What goes wrong.** The next three sentences inherit the ambiguity of one word. Reviewers argue about taste because the unit leaves them to guess whether it names a description, a carrier, a publication unit, a carried move, a governing pattern, or wider work.
 

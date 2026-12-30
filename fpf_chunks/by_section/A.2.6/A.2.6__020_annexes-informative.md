@@ -6,12 +6,12 @@ section_id: "A.2.6:19"
 section_title: "Annexes (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.6/A.2.6__020_annexes-informative.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.6 — Unified Scope Mechanism (USM): Test Scope Membership and Combine Scopes"
   - "A.2.6:19 — Annexes (informative)"
-line_start: 8578
-line_end: 8627
+line_start: 8676
+line_end: 8725
 dependencies:
   - "A.1.1"
   - "A.15.1"
@@ -38,11 +38,11 @@ keywords:
 | Source wording                      | USM term                                                 |
 | ----------------------------------- | -------------------------------------------------------- |
 | applicability (of a claim)          | **Claim scope (G)**                                      |
-| envelope (of a requirement/spec)    | **Claim scope**                                          |
+| envelope (of a requirement/spec) | **Claim scope** where it delimits the cases to which a particular assertion applies. For a holder’s qualified ability, use **Work scope** for the jobs covered. Keep the performance target separate (§6). |
 | generality G                        | **Claim scope (G)**                                      |
 | capability envelope                 | **Work scope**                                           |
 | validity (when it denotes a scope condition) | **Claim scope** or **Work scope**, according to the receiving use |
-| operational applicability           | **Work scope**                                           |
+| operational applicability | **Work scope** for the jobs covered by a qualified ability claim. For the operating situations to which a statement applies, use **Claim scope**. |
 | publication or view applicability      | **Publication scope**                                    |
 
 Interpret these source terms in their own use. In a guard or conformance claim, identify the exact FPF scope kind and membership predicate.

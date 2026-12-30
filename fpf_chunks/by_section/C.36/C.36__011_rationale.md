@@ -6,12 +6,12 @@ section_id: "C.36:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36/C.36__011_rationale.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.36 — Cultural Evolution and Cultural-Evolution Engineering"
   - "C.36:10 — Rationale"
-line_start: 94526
-line_end: 94529
+line_start: 94739
+line_end: 94742
 dependencies:
   - "A.1"
   - "A.10"
@@ -61,5 +61,5 @@ keywords:
 
 ### C.36:10 - Rationale
 
-C.36 keeps a complex practical situation usable by naming a small bundle of existing FPF objects and relations instead of minting a root kind for every source word. This preserves the gain from cultural-evolution and open-ended-engineering sources while leaving Method, Work, system-role kind and assignment, discipline, episteme, selection, architecture, publication, and refresh claims with the patterns that define or test them.
+Knowing how often a practice occurs can leave us unsure what anyone had the chance to learn. By following the work from one participant to the next we can find where to intervene, what to pass on and where the evidence runs out. Familiar terms can stand when they serve that inquiry (§4.1). Where their meanings matter, use the existing distinctions in FPF. The patterns for Method, Work, system-role kind and assignment, discipline, episteme, selection, architecture, publication and refresh supply the tests for claims about each.
 

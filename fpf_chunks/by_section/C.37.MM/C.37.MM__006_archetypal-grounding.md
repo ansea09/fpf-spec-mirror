@@ -6,12 +6,12 @@ section_id: "C.37.MM:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MM/C.37.MM__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.37.MM — Coordinate Related Models for Use and Handover"
   - "C.37.MM:5 — Archetypal Grounding"
-line_start: 95486
-line_end: 95519
+line_start: 95726
+line_end: 95759
 dependencies:
   - "B.5.MR"
   - "C.2.1"
@@ -34,7 +34,7 @@ If differences lie elsewhere and the accepted test of equivalence establishes th
 
 If either translation can be revised, each review may accept its own stop clause because a matching clause is possible at the other desk. Pairing the reports still allows a stop before the operation in one language and after it in the other. If the rule requires both texts to match one authorized edition, check that each comparison uses that very edition. If the rule requires agreement alone, fixing the clause in advance could exclude an equally acceptable pair of revisions. Keep the link between the two choices instead (§4.2).
 
-Return to [§4.1.1](https://fpf.tools/C.37.MM:4.1.1). Across disciplines, establish agreement on the claim the joint action needs. Editorial practice identifies applicable clauses. Local rules can restrict editions. One issue supplies evidence about particular texts and reviews. A larger service can still be examined on one occasion. Its size leaves the level of model abstraction open. Preserve the types and ranges when transferring the argument.
+Return to [§4.1.1](https://fpf.tools/C.37.MM:4.1.1). Across disciplines, establish agreement on the claim the joint action needs. Editorial practice identifies applicable clauses. Local rules can restrict editions. One issue supplies evidence about particular texts and reviews. A larger service can still be examined on one occasion. Its size leaves the level of model abstraction open. To transfer this reasoning, identify the participants, the work they rely on and the range of cases for which their results must fit together. For a new publication service find what each desk needs and what, if anything, the joint issue has to cover. Check again which reviews form part of that work, which supply earlier evidence and what would change if the comparison omitted one of them.
 
 #### C.37.MM:5.3 - Is a blank a tie?
 
@@ -50,7 +50,7 @@ Three marks A, B and C have integer coordinates on a line with A fixed at zero. 
 
 Suppose one view computes C’s coordinate and a second uses it to draw the end mark. After increasing the first dimension, recompute the coordinate before redrawing the mark. In the reverse order the dimension can be right while the old mark remains.
 
-Suppose the locations of A and C must now stay fixed even though the drafter can edit either in the drawing system. Increasing B by one increases the first dimension by one and decreases the second by one. Preserving the second would instead have to move C. Release that requirement, agree to reopen the location of C or reject the change (§4.4).
+Suppose the locations of A and C must now stay fixed even though the drafter can edit either in the drawing system. Increasing B by one increases the first dimension by one and decreases the second by one. For the difference C − B to stay the same, C would have to move by one too. Agree to let the second dimension change, obtain permission to move C or reject the change (§4.4).
 
 With only A fixed again, move B alone by increasing B − A by one and decreasing C − B by one. Two commands move C out and back. A joint update can spare that movement. If B often moves alone, try B − A and C − A as controls. One command now suffices and C − B is recalculated. To retain C − B while moving B, both controls must change. Separate commands can restore the difference at the end. To keep it throughout, change both together or retain the original controls.
 

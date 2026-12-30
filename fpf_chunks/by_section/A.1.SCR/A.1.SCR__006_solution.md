@@ -6,12 +6,12 @@ section_id: "A.1.SCR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.SCR/A.1.SCR__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.1.SCR — Finding the Acting or Changed System"
   - "A.1.SCR:4 — Solution"
-line_start: 4270
-line_end: 4379
+line_start: 4363
+line_end: 4472
 dependencies:
   - "A.1"
   - "A.1.CSD"
@@ -28,7 +28,7 @@ keywords:
 
 #### A.1.SCR:4.1 - State the system-dependent decision
 
-If you cannot yet name a candidate, start from what you can observe, the records or the design. Trace an action to its source or identify what undergoes the observed or intended change. When considering a source as part of a proposed whole, ask whether it could supply the same result from outside. Check for a connection that would be required to include the source (A.1 §4.2.1).
+If you cannot yet name a candidate, start from what you can observe, the records or the design. For a record, look at the form, logging rule or an observed entry. Follow any copied value back to where someone or something first supplied it. Could that entry appear without the action? If several sources fit, look for a trace that would distinguish them. Keep open all the possibilities you cannot rule out. Trace an action to its source or identify what undergoes the observed or intended change. When considering a source as part of a proposed whole, ask whether it could supply the same result from outside. Check for a connection that would be required to include the source (A.1 §4.2.1).
 
 State the following in plain language:
 
@@ -71,7 +71,7 @@ When the decision still depends on systemhood, apply [A.1 §4.2](https://fpf.too
 | Constructive part relations and assembly | Which obtaining part relations and assembly make these constituents this whole? |
 | Reidentification rule | Which changes preserve it, and which replacement, disassembly, completion, or termination ends it? |
 | Composition-grounded characteristic of the whole | Which characteristic follows from the actual assembly rather than from a label, plan, measurement, or one constituent? |
-| Possible participation in a larger constructive assembly | Can the candidate meet at least one governed construction rule while retaining identity? Check the boundary, interfaces and relevant characteristics. One failed installation leaves other assemblies open (A.1 §5.1). |
+| Possible participation in a larger constructive assembly | Can the candidate meet at least one governed construction rule while retaining identity? Check the boundary, relevant characteristics and the connections the construction requires, including any required interfaces. One failed installation leaves other assemblies open (A.1 §5.1). |
 
 Then apply the already admitted `U.System` condition: the whole is physically embodied and has an organization of constituents and interactions through which it can causally participate in Work or transformation while preserving identity.
 

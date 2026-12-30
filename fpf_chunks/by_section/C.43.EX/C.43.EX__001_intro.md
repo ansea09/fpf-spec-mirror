@@ -6,12 +6,12 @@ section_id: "C.43.EX:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43.EX/C.43.EX__001_intro.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.43.EX — Explain a Control Response"
   - "C.43.EX:intro — Intro"
-line_start: 110744
-line_end: 110749
+line_start: 111114
+line_end: 111119
 dependencies:
   - "C.28.CM"
   - "C.28.MR"
@@ -25,6 +25,6 @@ keywords:
 ## C.43.EX - Explain a Control Response
 
 > **Type:** Method pattern
-> **Status:** Draft
+> **Status:** Stable
 > **Normativity:** Guidance within the stated applicability
 

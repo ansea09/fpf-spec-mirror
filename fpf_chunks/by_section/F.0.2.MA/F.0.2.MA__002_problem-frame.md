@@ -6,12 +6,12 @@ section_id: "F.0.2.MA:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2.MA/F.0.2.MA__002_problem-frame.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.0.2.MA — Synthesize and Allocate Method Contributions"
   - "F.0.2.MA:1 — Problem frame"
-line_start: 144680
-line_end: 144689
+line_start: 145112
+line_end: 145121
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"
@@ -27,9 +27,9 @@ keywords:
 
 **Use this when.** You have recovered guidance about a Method and need to decide where it belongs or which contributions to use together. Documentary sources and accounts recovered from practice may use the same words for different actions, or different words for the same useful move.
 
-Begin with the work the intended reader must be able to do. Which part of their explanation or way of working depends on the contribution? This identifies the description or pattern in which the reader needs to find it. If the commission asks only where one known contribution belongs, settle that allocation directly.
+Begin with the work the intended reader must be able to do. Try explaining or doing that work with the material already available. Set the proposed contribution aside. Find where a required inference or action would lose its grounds or where the reader would have to invent a step. For an improvement to work that already succeeds, locate the effort or limitation it would change. This identifies the description or pattern in which the reader needs to find it. If the commission asks only where one known contribution belongs, settle that allocation directly.
 
-The first useful result is one justified allocation. For example: “Use the existing coherence-checking Method; keep this source's narrower qualification window with the affected description claim; leave the observed shortcut as a candidate account.” Stop there if it settles the receiving decision.
+The first useful result is one justified allocation (§5.1). Stop there if it settles the receiving decision.
 
 Use an already sufficient F.0.2 synthesis or existing pattern result directly when no Method-content allocation remains. A.3.1.DR recovers documentary contributions; A.3.1.MR, and conditionally RMP.10, recover accounts from Work evidence. F.0.2.MA starts from their results.
 

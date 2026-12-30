@@ -6,12 +6,12 @@ section_id: "A.2.8:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.8/A.2.8__007_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.8 — U.Commitment — Individual Duties to Act or Refrain"
   - "A.2.8:4 — Solution"
-line_start: 9333
-line_end: 9478
+line_start: 9431
+line_end: 9576
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -142,7 +142,7 @@ Before a commitment occurrence has been independently identified, express whethe
 
 Use the record to describe the relation. `evidenceClaimRefs` and carriers support reliance; they are not participants or instituting facts unless the identified constitutive rule requires the particular item in that role and the pattern for that subject supplies its test. If adjudication is intended, cite the exact evidence claims, criteria, and carriers. If no adjudication is claimed, do not invent an audit apparatus.
 
-When a later use must compare incompatible commitments, keep the commitments unchanged and carry the needed conflict inputs in one local claim:
+If two duties seem to conflict, compare what each requires or forbids, of whom and when. Try to meet both sets of terms, including any time during which a bearer must refrain from acting. If one performance could serve both, check that each duty allows this. Otherwise work back from the required times. Try allowed overlaps as well as different orders, checking what the bearers can do together with the means available then. To establish infeasibility, rule out every permitted arrangement. When a later use must compare incompatible commitments, keep the commitments unchanged and carry the needed conflict inputs in one local claim:
 
 ```text
 CommitmentConflictInputClaim:

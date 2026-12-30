@@ -6,12 +6,12 @@ section_id: "C.3:7"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3/C.3__009_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.3 — Kinds, Intent and Extent, and Typed Reasoning"
   - "C.3:7 — Archetypal Grounding"
-line_start: 62263
-line_end: 62279
+line_start: 62413
+line_end: 62429
 dependencies:
   - "A.1"
   - "A.11"
@@ -54,7 +54,7 @@ To order fittings for **all** compatible seats, the buyer needs a way to find co
 
 | Situation | C.3 typed-reasoning move | Boundary |
 | --- | --- | --- |
-| Pump #14 is evaluated as a cooling pump. | Use one local kind, one declared criterion, one exact plant slice, and one `true`/`false`/`unknown` judgment. | The pump and its cooling, flow, and measured-state facts remain under direct physical and measurement governors. |
+| An operating report counts a pump if it circulated coolant through the exchanger during the interval. | The meter established that flow during the interval. It required a pump, and only pump #14 could have driven it. This qualifies #14 for the report (§0). | The pump and its cooling, flow, and measured-state facts remain under direct physical and measurement governors. |
 | A maintenance episteme is classified by its instruction content while PDF and HTML forms circulate. | Judge the exact episteme against the local kind criterion. | Changing only publication form or carrier leaves this content-based judgment unchanged. |
 | A temperature value is classified into an interval. | Keep the value under its unit and measurement interpretation and judge the value directly. | Do not fabricate a value-shaped entity merely to classify it. |
 | A schema labels a row `Customer`. | Treat the label as a cue to recover the candidate and criterion. | Schema spelling alone yields neither `true` nor a public U-kind. |

@@ -6,12 +6,12 @@ section_id: "A.19.USCM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.USCM/A.19.USCM__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.19.USCM — Scoring Mechanism"
   - "A.19.USCM:4 — Solution"
-line_start: 43732
-line_end: 43846
+line_start: 43785
+line_end: 43899
 dependencies:
 keywords:
   - "CG-Spec.MinimalEvidence"
@@ -27,7 +27,7 @@ keywords:
 
 For the evaluated bearer and intended comparison, recover the input profile, criteria, evidence and applicable editions (§4.1, Audit). Check `ScoreEligibility` against `CG-Spec.SCP`, CSLC and the effective evidence policy. Apply the declared `Score` rule on the admitted branch. Keep normalization explicit. Gate decisions, publication and telemetry remain separate.
 
-Scoring-method semantics remain outside the suite core. The selected `ScoringMethodDescription` supplies them; `G.2` packs can provide method choices, while wiring-only `GPatternExtension` modules cite the corresponding governing content and required pins.
+Scoring-method semantics remain outside the suite core. To propose a rule, compare outcomes the recipient could get under the stated conditions. Apply any agreed rules for judging them. Where those rules leave the order open, trace what each outcome would enable or cost. If the use needs a trade-off, find whose preferences govern it. Show them the consequences and ask which they prefer and why if their priorities are unclear. Where no trade-off is justified, retain the separate dimensions. For a target on a scale with meaningful differences, try equal misses on opposite sides. If equal misses always cause the same loss and loss increases strictly with the size of the miss, try the absolute deviation from target, preferring smaller values. This represents the order of losses. To estimate their amounts or allow for different costs in the two directions, find the loss rule or leave those costs open and keep the direction explicit. Test the order even on changes that must occur together (A.17, A17-R7). The selected `ScoringMethodDescription` supplies the rule; `G.2` packs can provide method choices, while wiring-only `GPatternExtension` modules cite the corresponding governing content and required pins.
 
 #### A.19.USCM:4.1 - Operation declaration
 
@@ -87,7 +87,7 @@ The ScoreProfileSlot **bindingPredicate** holds when that Score application retu
 
 **ApplicationExtentRule.** Score extends from use of the input profile under the selected method to the return of its score profile or termination; ScoreEligibility extends from proposal assessment to judgment or termination. An unfinished invocation has an open extent and no unreturned result binding. The qualification point or input window identifies what is scored, not when the scoring occurs. Ordinary use of a scoring function does not by itself assert dated U.Work.
 
-For the Celsius example in §4.2, two separate calculations of (20−0)/(40−0) each return 0.5 under the same declared method. Their operand-to-return episodes and result bindings differ. A saved 0.5 can refer to the earlier result when that return is established; numerical agreement and the same method pins cannot establish a second return. The example retains its specified Celsius input and interval endpoints.
+
 
 * **LawSet** (minimum; admissibility‑first, no hidden scalarization):
 
@@ -129,9 +129,9 @@ For the Celsius example in §4.2, two separate calculations of (20−0)/(40−0)
 
 #### A.19.USCM:4.2 - Interpretation notes — informative
 
-* **Selected-input basis.** Consume the UINDM S and space declaration when an indicator profile is used. Before reusing scores, identify the comparison or choice now required and the evidence it calls for. Hold the scores fixed. Work back through the scoring rule and any earlier selection or conversion. Which sets of original observations could have produced those scores? If none fit, recheck the inputs and rules. If the required comparison can differ or no single choice meets the requirement in every case, [look for the missing distinction](https://fpf.tools/A.19.CN:4.1). Obtain any missing evidence the use requires even when the result is unchanged. For CS7 in A.19.UINDM §5.4, the Celsius policy selects i1 and the declared Celsius scoring rule reads 20, giving 0.5. It cannot read the kelvin position's 293.15 under that rule. After a basis change, resolve the selected positions and the scoring method's input requirements again; keep any projection in the original basis order.
+* **Selected-input basis.** Consume the UINDM S and space declaration when an indicator profile is used. Before reusing scores, identify the comparison or choice now required and the evidence it calls for. Hold the scores fixed. Work back through the scoring rule and any earlier selection or conversion. Which sets of original observations could have produced those scores? If none fit, recheck the inputs and rules. For a choice, first check which options would work in each case. A possible case with no feasible option defeats a guarantee over that range. Check whether the case can arise here. If it occurs, the available options cannot meet the task. If one workable option now suffices, look for one that works in every case the chooser still cannot distinguish. If the recipient needs all eligible options, compare the full sets instead (A.19.SelectorMechanism §5.3). If the required comparison or set can differ, or each case permits a choice but none works in all cases, [look for the missing distinction](https://fpf.tools/A.19.CN:4.1). Obtain any missing evidence the use requires even when the result is unchanged. See A.19.UINDM §5.4 for the Celsius scoring rule and its input basis. After a basis change, resolve the selected positions and find out again which inputs the scoring method uses. Keep any projection in the original basis order.
 
-* **A score profile retains its component meanings.** `ScoreProfileSlot` is a declared profile of `ReadingContent` components, with each component's score Characteristic and Scale recoverable. An ordered vector rendering retains the correspondence between positions and those components. Several score dimensions are different from uncertainty expressed by an interval or set for one component. A scalar score, or an interval-valued result, requires its own declared meaning and admissible operations.
+* **A score profile retains its component meanings.** `ScoreProfileSlot` is a declared profile of `ReadingContent` components, with each component's score Characteristic and Scale recoverable. An ordered vector rendering retains the correspondence between positions and those components. Several score dimensions are different from uncertainty expressed by an interval or set for one component. A scalar score, or an interval-valued result, requires its own declared meaning and admissible operations. For an input known only to lie in `[L,U]`, a nondecreasing score `g` defined throughout that interval lies in `[g(L),g(U)]`. Returning that bound requires a method that accepts the available input and permits such a result. Check its use in the receiving comparison separately (§5.2).
 
 * **Who orders the results?** Use CPM and SelectorMechanism for comparison and selection. Make any fold explicit in ULSAM. A score alone supplies no decision.
 * **ScoringMethod is explicit (no hidden defaults).** USCM requires `ScoringMethodDescriptionSlot` with its selected edition. A formal A.3.2 U.MethodDescription claim requires an independently admitted A.3.1 Method as EntityOfConcern and substantive content about that Method as a way of doing. This keeps “how we score” evolvable (wired via method packs) without making it implicit or accidental.

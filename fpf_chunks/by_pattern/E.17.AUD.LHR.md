@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.17.AUD.LHR.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "E.17.AUD.LHR — Restore the Local Meaning of an Overloaded Word or Phrase (Local Head Restoration)"
-line_start: 134871
-line_end: 135210
+line_start: 135289
+line_end: 135623
 dependencies:
   - "A.10"
   - "A.15"
@@ -52,7 +52,7 @@ keywords:
 
 **Use this when.** A familiar word has an unclear FPF kind or locally declared meaning in a note, memo, review unit or table, or in a paragraph chiefly about episteme publication. Start here when that word is the source of the ambiguity and the need to stabilize the primary subject of the whole unit has yet to be established.
 
-**First example.** A draft says `this review`, `this text`, `this document`, `this publication`, or `this interpretation`. People in the room read different FPF kinds or locally declared meanings into the same word. Repair the word before relying on the rest of the unit. At this point the example calls for no whole-unit rule check.
+**First check.** Try each plausible reading where the reader first needs the phrase. What would the reader infer or do, and on what grounds? If the difference matters, follow §3.4. If the same warranted conclusion suffices, keep it.
 
 **What goes wrong.** The next three sentences inherit the ambiguity of one word. Reviewers argue about taste because the unit leaves them to guess whether it names a description, a carrier, a publication unit, a carried move, a governing pattern, or wider work.
 
@@ -179,11 +179,11 @@ Do not use it to rescue a unit whose publication-unit reading still shifts, and 
 #### E.17.AUD.LHR:3.4 - Ordinary repair order
 
 Use this order when one local lexical head is carrying too much:
-1. name the overloaded word;
-2. restore the lexical-head kind;
+1. find where the reader would have to guess what to inspect, accept or do next. Trace the uncertainty back to a word or phrase that could refer to different things. Name it.
+2. use the action or relation in the sentence to find what the word could name. If that too is unclear, follow the use of the passage in the surrounding work. Which item could the reader inspect or change? Keep the possible kinds open until step 3.
 3. [recover the supported readings](https://fpf.tools/F.0.1:4.1). For each, [state what is related to what](https://fpf.tools/A.6.P:4.1) and who or what can take each place. If several readings remain, state what still holds and check a distinguishing fact only when the difference matters to the reader’s work.
 4. restore the active entity or relation, including the relevant whole or part when the same word can name either. For instance, both an entire review Method and one constituent can be called `the method`. Read the sentence in light of the question the reader needs it to answer.
-5. restore the carried action or question under repair, if any;
+5. restore any action or question the phrase carries. Read the claim with the clarified name in place. If the sentence still attributes a different action or relation from the one its grounds support, correct what it says about the named subject too (§5.2).
 6. restore any family, governing pattern, primary entity, active relation, and nearest outside-work boundary the sentence is relying on;
 7. Read through the decision. Settle the interpretation separately from the claim it expresses.
 
@@ -230,7 +230,7 @@ If the request was to report the release boundary for the service, the note can 
 A paragraph says:
 `This text is the policy.`
 
-The intended claim is that this published text describes the policy.
+Suppose the issuing record identifies a separately adopted policy and calls this passage an account of it. That gives us grounds for the intended reading. If issuing the passage itself adopts the policy under the governing rule, preserve that different claim (E.17.AUD §5.5).
 
 The intended subject is the policy. `Text` names the expression through which readers learn about it. Approving the policy, giving it effect and arranging rollout each require their own grounds.
 
@@ -245,16 +245,11 @@ The repair changes the predicate too. Calling the text ‘published’ alone wou
 A semio note says:
 `This interpretation clarifies the package.`
 
-But the same paragraph is about one bounded comparison over one review unit, not about `InterpretationDiscipline` as a whole and not about the whole package.
+The paragraph compares two parts of the package in one review unit. That narrows the subject but still leaves open whether `interpretation` names the unit, the comparison it presents or a conclusion drawn from it.
 
-Local repair:
-- overloaded local lexical head = `interpretation`;
-- restored lexical-head kind = bounded comparative review unit inside one episteme-publication-heavy paragraph;
-- active local comparison = bounded comparison, not wider-family package explanation;
-- primary entity/relation = comparative review unit;
-- restored relation set = family `InterpretationDiscipline`, governing pattern `ComparativeReviewUnit`;
-- move = bounded comparison;
-- outside work = wider architecture strategy.
+If the local definition identifies the unit, write “This review unit compares the two parts” and identify them. If it names the comparison, say which parts are compared and by what criterion. If it identifies the conclusion, state what the comparison establishes about those parts. Without that distinction the reader can still recover the comparison where the paragraph supplies it. Retain only what the source supports.
+
+Here `ComparativeReviewUnit` governs the comparison. Neither the family name `InterpretationDiscipline` nor the comparison settles the wider architecture strategy.
 
 The repaired paragraph can answer a request for that comparison. If the reader asked how the whole package works, retain the comparison as a contribution and supply the connection between the compared parts and the organization of the package (C.39.GA:4).
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.22.1.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.22.1 — Task-family adaptation signature"
-line_start: 71362
-line_end: 71588
+line_start: 71516
+line_end: 71742
 dependencies:
   - "A.15"
   - "C.19.1"
@@ -107,7 +107,7 @@ If the successor must be able to choose a previously excluded way, **keep an old
 
 **Who recognized the need to change?** Give the successor the new commission with the help promised for the job. If the successor must spot the restriction, keep their first attempt before pointing it out or suggesting a replacement. Follow a newly possible proposal from its construction through evaluation to use. Who located the exclusion? What had to change in generation, evaluation or both? Who made and justified each change? If the supplier did a necessary part, check access and authority before prescribing training. After teaching, try a different change without the temporary cue. If the filter hides future reasons to revise it, arrange another way for the successor to find out ([B.4:4.4](https://fpf.tools/B.4:4.4)).
 
-**What should the supplier still provide after training?** Take two changes that require different revisions. Where could the successor first tell them apart? If only the supplier can obtain the evidence in time, try supplying that evidence. If only the successor knows which change matters, try supplying a way to investigate either one. When the successor must recognise the occasion, would the [timing of the help](https://fpf.tools/HCD.9:4.4) give it away? Try keeping the means available across occasions and letting the successor decide when to use them.
+**What should the supplier still provide after training?** Take a job within the agreed scope. Vary what the customer asks for or how they will use the result, staying within that scope. For each revision that could meet one changed order, look for an allowed order that would rule it out. Which of these orders, taken together, leave no common revision? What could distinguish them before the first choice that has to differ? Trace the needed evidence to whoever could obtain it in time. If only the supplier can, try making it available to the successor. If only the successor knows which change matters, try supplying a way to investigate each one. When the successor must recognise the occasion, would the [timing of the help](https://fpf.tools/HCD.9:4.4) give it away? Try keeping the means available across occasions and letting the successor decide when to use them.
 
 Follow the work through with that support. What must the successor still learn to notice, choose or construct? Try the work with each contribution alone, with both and with neither. Allow replacements and start [before either could affect the work](https://fpf.tools/C.46:4.2). If the trained group can revise the model only with the instrument or service in place, keep it available. Check whether the same provision works for [all the groups that rely on it](https://fpf.tools/C.39.SMS.MP:4.2).
 
@@ -129,7 +129,7 @@ Start with the permitted alternatives for each request. Take a finite family of 
 
 **Why does this give the maximum?** Placing a permitted answer can only help the others. The answers we count as unused must lose to someone higher on every request offering them. In any admissible ranking, moving a ready winner down to the next place preserves its win and can only help the rest. So we need to branch only when the next answer must go unused. The maximum is the number of alternatives offered now less the smallest number left unused.
 
-[Search from an empty start](https://fpf.tools/B.1.1:4.4). Stop exploring a branch once it leaves as many unused as the best completed ranking. Search can take exponential work. If interrupted, count distinct winners in a completed ranking for a lower bound. Any [cover by rows and columns](https://fpf.tools/C.39.SMS.MP:4.5) bounds the count above. Take a smallest cover for the tightest such bound. To check actual choices, even below that maximum, [test them together](https://fpf.tools/C.40:4.8.4). An incompatible history leaves open what changed and who learnt to make the change (§9).
+[Search from an empty start](https://fpf.tools/B.1.1:4.4). Stop exploring a branch once it leaves as many unused as the best completed ranking. Search can take exponential work. If interrupted, count distinct winners in a completed ranking for a lower bound. Put requests in rows and alternatives in columns. Mark each offer in the column of each alternative it admits. For every distinct winner choose one request it wins. The selected marks occupy distinct rows and distinct columns, since each request has only one winner. A row or column can cover at most one selected mark. Thus the size of any [cover by rows and columns](https://fpf.tools/C.39.SMS.MP:4.5) of all the marks bounds the count above. Attaining the bound may still be impossible under a single ranking. Take a smallest cover for the tightest such bound. To check actual choices, even below that maximum, [test them together](https://fpf.tools/C.40:4.8.4). An incompatible history leaves open what changed and who learnt to make the change (§9).
 
 **How could I find a combination the old rule cannot produce?** Suppose the team must be free to choose separately on each request. Could it realise every such plan by setting one strict ranking for the whole plan? Allow a fresh ranking for each plan, with no earlier commitments.
 
@@ -149,7 +149,7 @@ A shortest loop therefore uses the fewest requests that can expose the loss. If 
 ### C.22.1:8 - Corridor, transfer, and durability discipline
 
 - If the adaptation claim depends on entering a new solution corridor, publish the `corridorEntryBaseline` first: the prior repertoire, baseline set, or comparison family relative to which corridor entry is being claimed.
-- State `corridorEntryEvidence` that supports the claimed difference from that baseline, such as a reproducible solution class, a stable descriptor shift or a supported stepping-stone sequence. Name what distinguishes the corridor; an unfamiliar sample alone does not establish entry.
+- State `corridorEntryEvidence` that supports the claimed difference from that baseline, such as a reproducible solution class, a stable descriptor shift or a supported stepping-stone sequence. Name what distinguishes the corridor. Trace the claimed advance back through the operations the holder performed. What can they construct or test now? If the claim is that a solution first became possible, check whether the earlier repertoire could do that under the same conditions (C.18 §4.3a). For a first use of an existing possibility, compare the attempts and their results. A change in encoding alone can move the descriptors of a familiar solution. One unfamiliar sample leaves entry open.
 - If a stepping stone mattered, publish the stepping-stone evidence as part of the adaptation signature.
 - Corridor or stepping-stone notes do not replace the work-measure threshold account; they explain why the adaptation path matters, not whether the threshold was reached.
 - A fast threshold result is not yet enough to claim durable specialization.

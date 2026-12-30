@@ -6,12 +6,12 @@ section_id: "F.17:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.17/F.17__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "F.17 — Make a Settled Naming Decision Recoverable for Reuse (Unified Term Sheet)"
   - "F.17:4 — Solution"
-line_start: 151076
-line_end: 151092
+line_start: 151503
+line_end: 151519
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -55,10 +55,10 @@ When a choice of words also changed what practitioners follow, preserve the reas
 
 Recover the naming objects needed for the declared reuse, then constitute a row only when its separate gate is met:
 
-1. **Recover the value.** Start with what the reader will identify by citing this name. Trace it to the governed value or relation, its kind, the pattern that defines or constrains it, and what makes it the same value or establishes that the relation holds. Separate values that need independent naming decisions. A whole with several constituents, or a relation with several participants, can itself be the one value to name. Which change would affect what the reader is naming while leaving the names of its constituents intact?
-2. **Apply the anti-explosion gate.** Use F.14 to establish what the receiving use needs before minting a card, cell, row or family. Reuse an adequate local expression, existing designation, alias or admitted row directly. A stronger object needs a contribution that those adequate treatments do not supply.
+1. **Recover the value.** Start with what the reader will identify by citing this name. Trace it to the governed value or relation, its kind, the pattern that defines or constrains it, and what makes it the same value or establishes that the relation holds. Separate values that need independent naming decisions. A whole with several constituents, or a relation with several participants, can itself be the one value to name. Try changing how the constituents connect or which participant supplies what. Check the governing rule for a change in the whole or relation even when all the names still fit.
+2. **Apply the anti-explosion gate.** Use F.14 to establish what the receiving use needs before minting a card, cell, row or family. Reuse adequate local wording, a designation, an alias or an admitted row when it costs no more over the intended uses. Check whether the stronger treatment would save repeated work (F.8 §4) or supply a required citation that the lighter one cannot (§6).
 3. **Settle only the durable name that is needed.** If one expression remains unresolved, use F.8. If a durable naming settlement is justified, F.18 constitutes one C.2.1 NameCard and selects the Tech designation and any Plain designation needed for a stated didactic use. The card creates neither the value nor its kind and does not require a cell or row.
-4. **Address a local sense only when useful.** Resolve `SchemeSenseCell` under the effective by-value `ReferenceScheme` for exact local meaning, including both ends of an F.9 test. Create a separate address where needed. Cite a selected bounded-model-use Structure only when its organization changes this naming use. The cell does not require a NameCard or row.
+4. **Address a local sense only when useful.** For each meaning needed, including both ends of an F.9 test, take the expression in its source rule or claim (F.2 §6). Try the proposed reading in the other relevant uses under the same assumptions (F.3 §6). Resolve `SchemeSenseCell` under the effective by-value `ReferenceScheme` for the exact local meaning. Create a separate address where needed. Cite a selected bounded-model-use Structure only when its organization changes this naming use. The cell does not require a NameCard or row.
 5. **Open the public-row gate independently.** Apply F.14 again when public, Core-facing, durable, or cross-local reuse needs a row. The current F.18 public-row interface supplies the exact NameCard, selected designations, governed value and kind, the locator for its defining or constraining pattern, effective scheme, and exact cell. None of those inputs alone requires the row.
 6. **Add a Bridge only for an actual cross-local relation.** Compare the exact `<ReferenceScheme, LocalSenseClaim>` projections. For direct correspondence between different projections, cite the obtaining F.9 Bridge between the exact cells. For a use through several correspondences, cite each Bridge and test their combined effect against the receiving tolerance (F.9 §14.7). In either case cite the affirmative C.2.1 claim for the intended use and its current A.10 or B.3 reliance. Same spelling, scheme difference, or cell presence proves no Bridge.
 7. **Constitute one row episteme.** Its C.2.1 EntityOfConcern is the exact independently governed value. Its claim graph cites the separate naming-settlement episteme, selected designations, admitted citation use, any grounded blocked-use claim, rationale, and reopen condition. Hold the name and the value fixed. Could two readers still need different rules for using the name, or could one citation need revision while the other remains valid? Recover which conditions govern each. Split unlike governed values or independently different uses into separate rows.

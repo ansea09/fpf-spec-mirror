@@ -6,12 +6,12 @@ section_id: "A.6.4:12"
 section_title: "Mini-checklist (for use)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.4/A.6.4__013_mini-checklist-for-use.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.4 — EntityOfConcern Retargeting: Judge a Bounded Use Across Different Entities"
   - "A.6.4:12 — Mini-checklist (for use)"
-line_start: 24310
-line_end: 24321
+line_start: 24442
+line_end: 24453
 dependencies:
   - "A.10"
   - "A.15"
@@ -42,7 +42,7 @@ Use 1–2 to classify the arrow. Add 3–4 for a claimed use and 5 for a judgeme
 
 1. **Does the EntityOfConcern change?** If no, use A.6.3 or another preserving pattern.
 2. **Which arrow, endpoint epistemes and EntitiesOfConcern are involved?** Recover the arrow rule or designator and the equivalence criterion. Check support for all receiving claims, including those outside the proposed use (ER-1, A.6.2 P2).
-3. **Which invariant does q state?** Name its proposition and case assumptions.
+3. **Which invariant does q state?** Trace a required answer or action to a relation the recipient relies on (§4.1). Work out what could go wrong if that relation changed. Specify what must agree between the two accounts, for which use and under which assumptions. Does q affirm or deny that they agree in this respect and that the remaining differences are tolerable?
 4. **What is lost, and which receiving use tolerates that loss?** A broad "same meaning" answer is insufficient.
 5. **What do current facts establish?** Which would defeat q? For `cannot decide`, what fact would reopen the case?
 6. **Is a relation between two local senses also claimed?** Only then test F.9 separately; no Bridge follows merely from retargeting.

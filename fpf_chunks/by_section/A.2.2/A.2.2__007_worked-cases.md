@@ -6,12 +6,12 @@ section_id: "A.2.2:6"
 section_title: "Worked Cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.2/A.2.2__007_worked-cases.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.2.2 — System Capability: Conditions, Measures and Fit"
   - "A.2.2:6 — Worked Cases"
-line_start: 6311
-line_end: 6406
+line_start: 6403
+line_end: 6498
 dependencies:
   - "A.1"
   - "A.15"
@@ -55,7 +55,7 @@ SupportAndUseBasis:
 
 The assertion has exact claim content, EntityOfConcern, and effective ReferenceScheme; a ClaimScope, selected slice, interval, or qualification window is stated separately when it changes interpretation or validity. None of those values is another assignment participant. A separate Work or system-locus relation may place intended or performed welding at `AssemblyLine_2026` when that relation obtains.
 
-If a Method step requires an obtaining `WeldingShiftAssignment` whose local kind is `WelderSystemRole` and bead-width tolerance below 0.2 mm, the assignment and capability are both checked. The declared ±0.2 mm bound does not establish the stricter tolerance, so this capability statement alone cannot support admission of the step.
+If a Method step requires an obtaining `WeldingShiftAssignment` whose local kind is `WelderSystemRole` and bead-width tolerance below 0.2 mm, the assignment and capability are both checked. If the job also specifies a production rate, match the output and inspection records for the same runs. Check how long they support the required rate and quality together. An upper limit of 12 seams per minute alone leaves the sustainable rate open. The declared ±0.2 mm bound does not establish the stricter tolerance, so this capability statement alone cannot support admission of the step.
 
 **Example of distinguishing possession from performance.** Here `InspectionReleaseAssignment` is a declared species under `U.SystemRoleAssignment`. Under A.2.1 its signature defines the holder and assigned-kind participant meanings and uses `InspectorSystemRoleKindDomain` as the local assigned-kind domain. Occurrence `TurbineAssignment-7` has `Robot-7` as holder and `InspectorSystemRole` as the assigned-kind value admitted by that domain. This simple species declares no taxonomy, reference-scheme, generic-context, or interval participant. An assertion about the occurrence may cite `MaintenanceRoles-2026`, `Maintenance-Scheme-A`, and the candidate inspection interval as interpretation and description content.
 
@@ -116,7 +116,7 @@ To cover two simultaneous requests for eight distinct closes each, test the prop
 
 #### A.2.2:6.4 - Episteme Anti-Case
 
-"ISO 26262 has safety capability" is not an ability claim about a holder System. The standard is an episteme used as source, requirement, or assurance input. A safety engineering team or toolchain may have a capability to perform safety-case work using that standard within a declared envelope.
+"ISO 26262 has safety capability" is not an ability claim about a holder System. The standard is an episteme that can supply technical guidance, a clause to apply or grounds for assurance. A safety engineering team or toolchain may have a capability to perform safety-case work using that standard within a declared envelope.
 
 #### A.2.2:6.5 - A recovered rule and a usable transition
 

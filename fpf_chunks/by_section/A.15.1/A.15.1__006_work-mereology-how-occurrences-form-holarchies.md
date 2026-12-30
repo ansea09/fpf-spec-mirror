@@ -6,12 +6,12 @@ section_id: "A.15.1:5"
 section_title: "Work mereology (how occurrences form holarchies)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.1/A.15.1__006_work-mereology-how-occurrences-form-holarchies.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.15.1 — U.Work: Dated Performed Work Occurrence"
   - "A.15.1:5 — Work mereology (how occurrences form holarchies)"
-line_start: 34266
-line_end: 34349
+line_start: 34393
+line_end: 34476
 dependencies:
   - "A.1"
   - "A.10"
@@ -76,7 +76,7 @@ Work identity is occurrence-grounded and 4D. Start from the actual performance h
 
 - Ask **"do I need only an interval or aspect, or an independently admitted Work sub-occurrence?"** Use C.27.TA or the direct temporal object for the first. Use `TemporalPartOf_work` only for the second, after its proper-sub-occurrence predicate passes.
 - Ask **"does this named use need an event-bounded fragment of the parent?"** If yes, recover the candidate boundary events. Cite `workContinuityPolicyRef` only when interruption, resumption, switch, replacement, or pause leaves the grouping ambiguous for that use; then use `EpisodeOf_work` only when its direct predicate is satisfied.
-- For two independently admitted Work occurrences, ask **"is the performed content of the proposed part a constitutive part of the whole occurrence at the stated operational grain?"** Assert `OperationalPartOf_work` when the §4.1a predicate holds. Use another Work-part relation only when its own predicate holds. When precise assignment-bound attribution is also current, check the separate F.6 relation only after admitting the sub-occurrence.
+- For two independently admitted Work occurrences, trace how the proposed part helped carry out the larger operation at the scale in question (B.1.5.EW). To distinguish a constituent operation from the use of an earlier result, check where the operation itself was performed in the larger job. Assert `OperationalPartOf_work` when the §4.1a predicate holds. Use another Work-part relation only when its own predicate holds. When precise assignment-bound attribution is also current, check the separate F.6 relation only after admitting the sub-occurrence.
 - Ask **"which way-of-doing part is being composed?"** If the answer needs preconditions, effects, interface, and whole-method relation, recover a `U.Method` submethod under `A.3.1` and `B.1.5`; do not make the work part itself carry the method identity.
 
 #### A.15.1:5.2 - Key relations among Work
@@ -108,7 +108,7 @@ Two activities with similar names or one planned time window can still be distin
 
 #### A.15.1:5.4 - Identity and reidentification of Work
 
-Two descriptions, assertions, records, or traces resolve to the same Work occurrence only when they designate the same actual world-side performance history, not merely the same name, policy label, similar policy content, or later date. First compare the direct facts at the selected grain:
+Two descriptions, assertions, records, or traces resolve to the same Work occurrence only when they designate the same actual world-side performance history, not merely the same name, policy label, similar policy content, or later date. For example, follow each inspection report to the request and then to the instrument runs. An inspection can require several runs and a single request can cover separate inspections. Use the rule for starting and ending each inspection to check which groupings fit the established facts together. If reports conflict, trace the disagreement back to the runs and how each report was made. First compare the direct facts at the selected grain:
 
 * the same actual work-entry or start and compatible occupied spatiotemporal extent;
 * the same performance history, with the §4.0 basis for the participants credited in that history, enacted Method, and the locally declared containing-system relations used by the identity claim, plus every obtaining work-to-referent, binding, and resource-use fact used by that claim, placed at the interval where it obtains; any separately asserted F.6 relation remains an attribution fact rather than a Work-identity discriminator;

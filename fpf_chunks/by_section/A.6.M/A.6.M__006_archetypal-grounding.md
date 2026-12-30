@@ -6,12 +6,12 @@ section_id: "A.6.M:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.M/A.6.M__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "A.6.M — Module and Interface Claim Repair"
   - "A.6.M:5 — Archetypal Grounding"
-line_start: 27598
-line_end: 27609
+line_start: 27733
+line_end: 27744
 dependencies:
   - "A.10"
   - "A.20"
@@ -48,7 +48,7 @@ keywords:
 
 A module claim concerns a holon as a structural unit of a larger whole under a boundary, interface specification and applicable conditions. Replacement needs a substitution policy; separate change needs a change policy.
 
-A software package, neural-network block, chiplet, power converter, document template or organizational unit may be a module candidate. Identify the whole, boundary and interface specification, and the policies required by the replacement or separate-change claim. The claim remains distinct from an independently obtaining direct relation.
+A software package, neural-network block, chiplet, power converter, document template or organizational unit may be a module candidate. In the explanation in [A.6.P.WMR §5.7](https://fpf.tools/A.6.P.WMR:5.7), suppose we propose a change to the technical argument. Which use relies on the revised argument and which has independent support? Check each limit and recover the policy before judging the proposed substitution. For each candidate identify the whole, boundary and interface specification, and the policies required by the replacement or separate-change claim. The claim remains distinct from an independently obtaining direct relation.
 
 A port or endpoint label, flow edge or function name may help locate relevant content. Evaluate that content under the applicable interface, correspondence or evidence rule; presence of the label alone establishes no compatibility.
 

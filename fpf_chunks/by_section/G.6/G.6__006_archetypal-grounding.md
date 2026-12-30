@@ -6,12 +6,12 @@ section_id: "G.6:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.6/G.6__006_archetypal-grounding.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "G.6 — Evidence Graph and Provenance Ledger: Citable Evidence-Provenance Paths"
   - "G.6:5 — Archetypal Grounding"
-line_start: 157604
-line_end: 157641
+line_start: 158088
+line_end: 158125
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -62,7 +62,7 @@ keywords:
 
 ### G.6:5 - Archetypal Grounding
 
-**Which edition did the indexer check?** Suppose an archive needs to establish that an index takes readers to the intended passages of a translated catalogue. The translator approved the text of edition 2 and the indexer checked the references against edition 1. Both approvals can be traced. For joint use, recover what connects the indexed references to the passages the reader will see. An established correspondence covering those references may suffice across editions. If it covers only some of them, carry that scope into the citation. To answer the narrower question of which text the translator approved, the translator's record alone may suffice.
+**Which edition did the indexer check?** Suppose an archive needs to establish that an index takes readers to the intended passages of a translated catalogue. The translator approved the text of edition 2 and the indexer checked the references against edition 1. Both actions can be traced. For joint use, recover what connects the indexed references to the passages the reader will see. Start with the passage an entry pointed to in edition 1. Compare its subject and wording with the passage reached by following that entry in edition 2. A page can keep its number while the relevant discussion moves. Check every reference in scope directly or establish a correspondence covering them all. If it covers only some of them, carry that scope into the citation. To answer the narrower question of which text the translator approved, the translator's record alone may suffice.
 
 #### G.6:5.1 - Measurement, acceptance, and decision
 
@@ -76,13 +76,13 @@ G.6 may give this chain one `PathId` only after the measurement, work, binding, 
 
 #### G.6:5.2 - Resource aggregation
 
-To trace a total, find out which contributions the aggregation actually used and how its rule treated overlaps. For example, an engine programme has several C.16 resource measurements, dated test-run Work occurrences, exact phase and overlap relations, and a shared warm-up allocation rule. An aggregation team performs dated B.1.6 aggregation Work, applies `ProgrammeResourcePolicy-v3` and obtains a typed resource vector with propagated uncertainty; a distinct C.2.1 episteme states it. The path uses the independently established performer and Work refs.
+To trace a total, establish which contributions it uses and how it treats overlaps. Suppose two run totals include the same warm-up. Follow both to the warm-up measurement. If they used the same occurrence, trace how the aggregation counted it once under the applicable allocation rule. Identify the inputs and their uncertainty, the work and overlap, the policy edition, the aggregation Work, its result and the statement reporting it, with their sources and references (§4.1). Time labels alone leave that overlap open. An emissions verdict remains separate.
 
-Here two run totals include the same warm-up. The policy assigns each run its own subsequent consumption and adds the measured warm-up once. The G.6 path cites the component measurement results and the epistemes stating them, the work-set and overlap relations, the edition-pinned policy, aggregation work, aggregation result, sources, and representation refs. Epoch labels alone do not establish work-part relations. An emissions verdict remains separate.
+For alternative sufficient sets (§4.3), suppose the rule requires at least two of three signatures. Check both signatures within each pair and accept any complete pair. Losing one signature leaves the other pair. Losing two leaves no complete pair.
 
 #### G.6:5.3 - Produced model and benchmark use
 
-When a published benchmark cites a trained model, what establishes how the model was produced and what the later test measured? In this case a training team performs dated training Work with identified application bindings. When the account asserts inception or completion, it also cites one local A.15.PROD claim. The test log identifies the model actually loaded. Match it to the training output or establish the transformation between them and which version the claim concerns. Recover the metric, test conditions and limitations. An evaluation team performs benchmark-evaluation Work using the declared method and dataset edition, with the result governed by the benchmark. A C.2.1 episteme states that result. The path cites independently established performer refs for both Work occurrences. E.17 governs the model card's source-backed face and return to the selected claims, E.24.PUB their actual audience availability, and C.29 any consumed representation correspondence. When later use depends on edition or freshness, check currentness under B.3.4 and use G.11 for refresh.
+When a published benchmark cites a trained model, what establishes how the model was produced and what the later test measured? In this case a training team performs dated training Work with identified application bindings. When the account asserts inception or completion, it also cites one local A.15.PROD claim. For software used in the benchmark, read any [in-toto statement](https://github.com/in-toto/attestation/blob/v1.2.0/spec/v1/statement.md) by matching the artifact to a `subject` entry by digest and reading the [kind of assertion](https://github.com/in-toto/attestation/blob/v1.2.0/spec/v1/predicate.md) (`predicateType`). The optional `predicate` object supplies further parameters for that type. A [build provenance](https://slsa.dev/spec/v1.2/build-provenance) assertion concerns how the artifacts were built. To establish what the evaluator ran, inspect the run itself. Here the test log identifies the model actually loaded. Match it to the training output or establish the transformation between them and which version the claim concerns. Recover the metric, test conditions and limitations. An evaluation team performs benchmark-evaluation Work using the declared method and dataset edition, with the result governed by the benchmark. A C.2.1 episteme states that result. The path cites independently established performer refs for both Work occurrences. E.17 governs the model card's source-backed face and return to the selected claims, E.24.PUB their actual audience availability, and C.29 any consumed representation correspondence. When later use depends on edition or freshness, check currentness under B.3.4 and use G.11 for refresh.
 
 A G.6 `PathSliceId` may cite that dependency chain for replication. The graph does not infer training from the model's presence, participation from a roster, evaluation from the protocol, superiority from the score, or deployment permission from the model card.
 

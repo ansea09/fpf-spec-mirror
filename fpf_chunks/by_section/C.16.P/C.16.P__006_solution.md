@@ -6,12 +6,12 @@ section_id: "C.16.P:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.P/C.16.P__006_solution.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.16.P — Restore Precision to Characteristic and Scale Wording"
   - "C.16.P:4 — Solution"
-line_start: 67126
-line_end: 67173
+line_start: 67286
+line_end: 67333
 dependencies:
   - "A.17"
   - "A.18"
@@ -37,13 +37,13 @@ Rewrite the claim so the reader can recover its subject, the relevant characteri
 
 1. **Read the trigger in context.** Recover what the expression asserts and who needs to understand or use it. If a decision depends on its interpretation, identify that decision. Distinguish the question asked from a comparison the available data happen to support. Retain the source wording when the repair needs an inspectable comparison.
 2. **Recover the bearer.** Name the subject being characterized. For a relational Characteristic, retain the tuple required by its definition.
-3. **Recover the construction.** Use §5 to identify what the wording means. If several readings remain, apply each to the same material. Which difference would change the recipient’s conclusion? Look for the rule or undertaking that settles it. When the evidence supports several readings, report the corresponding answers. A familiar word alone need not denote an FPF kind.
+3. **Recover the construction.** Use §5 to find out what to ask. Trace the characterization or comparison to what the author observed, calculated or required and the terms used for it. What does the sentence let the recipient recover without supplying a missing premise? If several readings remain, apply each to the same material. Which difference would change the recipient’s conclusion? Look for the rule or undertaking that settles it. When the evidence supports several readings, report the corresponding answers. A familiar word alone need not denote an FPF kind.
 4. **Use a recovered subject rule directly.** Once the construction is clear, apply its subject pattern from §6 or the relevant domain practice.
 5. **Repair what remains hidden.** Recover the contributions needed by this claim: for a proposed measurement, its Characteristic, Scale and method; for an observed value, its observation and interpretation; for a computed or assigned value, the model or rule and the inputs it uses; for a calculation, the operations that the Scale admits; for a comparison, its reference or comparator set; for a threshold, its predicate and applicability; for an indicator, the indicated property or claim and the direct relation, including distortion risk for a proxy. For a proposed decision, which condition does this result settle? For an actual one, which rule, if any, did the participants use? Keep necessary use and stop conditions. If an indicator relation is required but no governing rule can state or test it, return `missing-governor` rather than storing an `indicatorRole` label. Use A.6.RCD:0.1 to distinguish that absent rule from missing case facts or a failed positive test. Add explanatory non-use guards only under the F.19:4 test.
 6. **Separate further claims.** A measurement or score may contribute to evidence, a decision or another use. Apply the governing conditions for that additional claim; repairing the characterization alone does not establish it.
 7. **Return a useful statement.** Say what the reader can now recognize, compare or conclude, or which missing contribution leaves the claim unresolved. Type-correct wording with no useful interpretation is insufficient.
 
-**What improved, and what now meets the requirement?** Recover where the comparison applies. For change on each case, match cases on the conditions held fixed and compare within each pair. For change in a summary, apply the same summary rule to each body of observations on the intended basis. If the mix changed, use [C.16.IR §4.4](https://fpf.tools/C.16.IR:4.4) to establish what can be compared at a common mix.
+**What improved, and which values now meet the applicable limit?** Recover where the comparison applies. For change on each case, match cases on the conditions held fixed and compare within each pair. For change in a summary, apply the same summary rule to each body of observations on the intended basis. If the mix changed, use [C.16.IR §4.4](https://fpf.tools/C.16.IR:4.4) to establish what can be compared at a common mix.
 
 For a common upper limit on **each** of a finite nonempty set of readings on one ordered scale, use the greatest reading if it exists. Under a partial order several readings can be maximal. Check each one. Every reading is at or below some maximal reading, and each maximal reading itself has to pass. If the condition is “at or below the limit”, a reading known to be incomparable with the limit fails it. An unknown comparison leaves that test open. For a limit on a summary, compare the summary instead. Could the same reported summary come from a set where all pass and one where at least one fails? If so, it leaves the first question open. Even improvement on every case can leave a reading above the limit.
 

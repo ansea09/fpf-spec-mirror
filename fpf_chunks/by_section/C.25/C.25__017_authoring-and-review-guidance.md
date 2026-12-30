@@ -6,12 +6,12 @@ section_id: "C.25:16"
 section_title: "Authoring and Review Guidance"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__017_authoring-and-review-guidance.md"
-commit_sha: "471664ac441f48c38a36064dddaed493e9ed5740"
+commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:16 — Authoring and Review Guidance"
-line_start: 73706
-line_end: 73720
+line_start: 73858
+line_end: 73872
 dependencies:
   - "A.15"
   - "A.18"
@@ -39,7 +39,7 @@ keywords:
 
 #### C.25:16.1 - For authors
 
-Start from the failure the reader must distinguish. Identify the bearer, claim and ReferenceScheme (§4.2). Use §13 to choose the smallest sufficient account. Add a gate, evidence relation, proxy, publication or assurance result only for a use that needs it.
+Start with what the recipient needs to decide. Identify what is to have the quality, the claim and the ReferenceScheme (§4.2). For the content of a promise, compare the conditions and scope of its clauses. Where must they hold together? For an account, trace what its statements let the reader establish and on what grounds. To judge what a system could deliver, trace how it would produce the required result. For each claim, ask how it could fail under the stated conditions. If a measure is proposed, could the failure occur even at its target value? For a service, follow one request and vary a step the figure leaves out. Include any failure the reader already needs to distinguish. Use §13 to omit contributors while the remaining account still supplies the answer and its required grounds. To claim a minimum size, specify what counts towards size and rule out smaller admissible accounts. Add a gate, evidence relation, proxy, publication or assurance result only for a use that needs it.
 
 #### C.25:16.2 - For assessors
 
@@ -48,5 +48,5 @@ Hold the supplied claim true. Can the recipient still fail? Look for different c
 
 #### C.25:16.3 - For gate designers and assurance leads
 
-Translate *resilience must be high* into the acceptance conditions of this decision (§19.2). Leave unused slots out.
+For *resilience must be high*, trace whose work might fail under a disturbance and what they must still be able to do (§16.1). Use that to propose limits and check which limits govern acceptance here (§19.2). Leave unused slots out.
 
