@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/G.8.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "G.8 — Package Method-Family Admissibility Rules and Evidence (SoS-LOG)"
-line_start: 158625
-line_end: 159133
+line_start: 159088
+line_end: 159596
 dependencies:
   - "A.10"
   - "A.21"
@@ -523,7 +523,7 @@ A general readiness label can hide which claim was tested and for which work. Ke
 
 ### G.8:12 - SoTA-Echoing
 
-What should accompany a decision so that another buyer can reconsider it? Separate passes on dimensions and load can concern one handle or two (§6). When admission or its required grounds depend on testing the same item, keep both findings and the evidence linking them to that item (§§4.4–4.5). A reference to an accessible record can supply these details. Compare any cheaper means of retaining what the recipient will need. The argument establishes the information needed here. It leaves open which storage method best supports this comparison across purchases.
+What must a selector be able to recover to reconsider admission? Start with the rule for the proposed work. Identify the findings it needs and what would establish that they apply together (§§4.4–4.5). When the rule calls for several properties of one member, preserve the grounds for attributing them to the same member. In §6, separate passes on dimensions and load could concern different handles. Evidence that every member of the lot passed one test can also connect the findings if the item that passed the other belongs to that lot. Compare ways of retaining the necessary grounds, including a reference to an accessible record. The argument establishes what the recipient needs to recover. It leaves open which storage method meets that need at least cost.
 
 
 

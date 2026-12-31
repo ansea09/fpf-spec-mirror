@@ -6,12 +6,12 @@ section_id: "C.35:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.35/C.35__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.35 — Assess Generated or Discovered Results for Architecture Use"
   - "C.35:4 — Solution"
-line_start: 94086
-line_end: 94131
+line_start: 94388
+line_end: 94433
 dependencies:
   - "A.22"
   - "A.6.M"
@@ -70,7 +70,7 @@ Use the smallest sufficient path:
    - **Proposal.** Trace the proposed arrangement from what its users need to what its parts would have to supply. Compare their joint demands with the available means. State the constraints, known omissions and checks still needed. Identify the source of each input the commissioning decision depends on. If the proposal promises that a feature will still work, start from the existing arrangement. For example, trace how a user can obtain a service or connect two components. Repeat with the proposed arrangement under every condition the promise covers (C.34 §4). Check any requirements on the parts themselves, such as the location of mounting holes.
 4. When reliance depends on how the result arose, establish the operation and the history facts material to that use. Add the Method, independently admitted dated `U.Work`, and production, discovery-use or Work-to-change relation only when those claims are being made; retain the premises and evidence each requires. A rule can allow several results. To identify what a run returned, recover its output or establish the inputs and all conditions that determined it, including tie resolution and any random draws that mattered. If different outputs remain possible, a successful rerun can establish admissibility while leaving the original result open.
 5. Add bearer feasibility, realized structure, publication, archive or front policy, evaluation, measurement, decision, reusable-generator, or next-claim references only when the intended use relies on that claim. Use the pattern for that claim rather than copying its dossier into C.35.
-6. Stop when the receiver knows the supported next move and any unresolved condition, material limit or return. Materialize the optional full note only when those facts or their relied-on branch details need an independently reidentifiable result.
+6. Stop when the intended user can derive from the available grounds which next move the result supports, with any unresolved condition, material limit or required return (§1, Adoption test). Materialize the optional full note only when those facts or their relied-on branch details need an independently reidentifiable result.
 
 Use these patterns when their questions arise:
 

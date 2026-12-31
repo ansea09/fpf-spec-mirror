@@ -6,12 +6,12 @@ section_id: "A.2.8.RT:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.8.RT/A.2.8.RT__008_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.2.8.RT — Establish Who Can Require or Change What"
   - "A.2.8.RT:7 — Conformance Checklist"
-line_start: 10110
-line_end: 10113
+line_start: 10273
+line_end: 10276
 dependencies:
   - "A.2.8"
   - "A.2.8.PER"

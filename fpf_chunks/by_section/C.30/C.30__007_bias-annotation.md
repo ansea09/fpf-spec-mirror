@@ -6,12 +6,12 @@ section_id: "C.30:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30/C.30__007_bias-annotation.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.30 — Architecture and Selected-Structure Adequacy"
   - "C.30:6 — Bias-Annotation"
-line_start: 82320
-line_end: 82333
+line_start: 82618
+line_end: 82631
 dependencies:
   - "A.1"
   - "A.10"
@@ -76,15 +76,15 @@ keywords:
 
 ### C.30:6 - Bias-Annotation
 
-Lenses: **Arch**, **Onto**, **Epist**, **Prag**, **Did**, **Gov**. Scope: FPF architecture-description use over holons.
+Lenses: **Arch**, **Onto**, **Epist**, **Prag**, **Did**, **Gov**. Scope: the organization of a holon, proposed changes and the descriptions used to examine them.
 
 | Bias risk | Mitigation |
 | --- | --- |
 | Module-diagram bias | Keep module structure and interface relation as one structure family among several; use `C.30.ASV` and the module-and-interface repair pattern when a module or interface claim is being made. |
 | Tool-model bias | Treat notation, tool model, generated relation graph, diagram, and dashboard as description, specification-use, or publication forms unless a direct relation gives the source material a more specific use. |
-| Check-only bias | Return an architecture action with its needed basis; a clear ordinary account can supply it. |
+| Check-only bias | Use the findings to explain the organization, trace a proposed change or identify the next useful action and its grounds, as the question requires (§4.10). Ordinary prose can suffice. |
 | Assurance or gate bias | Architecture descriptions do not certify safety, evidence sufficiency, release, or gate passage; use the applicable pattern for each such claim. |
-| Didactic-thinning risk | The practitioner situation, payoff, stop condition, and first architecture move explain why the distinctions matter. |
+| Didactic-thinning risk | Follow the dependency to the result the practitioner needs (§4.5). Could arrangements that look alike require different findings, grounds or choices? If any suitable action will do, [find one the practitioner can justify across all arrangements still possible when choosing](https://fpf.tools/A.22:1) or show where each action fails. Stop when the explanation supports that use. |
 
 Use the following checklist for the architecture claim or action being considered. Its conditions may already be established in the working account; completing a separate form adds no missing relation or argument.
 

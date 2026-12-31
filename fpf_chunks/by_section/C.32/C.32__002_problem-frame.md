@@ -6,12 +6,12 @@ section_id: "C.32:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32/C.32__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32 — Architecture Candidate Synthesis"
   - "C.32:1 — Problem frame"
-line_start: 87369
-line_end: 87491
+line_start: 87671
+line_end: 87793
 dependencies:
   - "A.10"
   - "A.15"
@@ -109,11 +109,11 @@ Common exits by claim kind:
 - Use `A.19.CPM` for comparison, `A.19.SelectorMechanism` for set-returning selection, `C.18` and `C.19` for archive, front, and current-pool treatment, `G.5` for selected-set result declaration, `C.11` for local choice, and `C.32.PAD` for a project architecture decision. For audience availability, use `E.24.PUB` for the publication occurrence, form, carrier and bounded use, with `E.17` when a source-backed face and return are needed.
 - `C.30.AD`, `E.17`, `E.24.PUB`, `A.10`, and `B.3` govern architecture-description, publication-face, publication-occurrence, evidence, and assurance claims, respectively.
 
-The first useful output is the small candidate palette. An adequate ordinary account can carry it; `CandidateArchitecturePalette@Project` is an optional working record. Its name introduces no new `U.*` kind, and the record does not establish selection, publication, evidence, assurance or decision authority.
+If the current arrangement settles the question, explain why it suffices. When the recipient needs alternatives, give them a small candidate palette. An adequate ordinary account can carry it; `CandidateArchitecturePalette@Project` is an optional working record. Its name introduces no new `U.*` kind, and the record does not establish selection, publication, evidence, assurance or decision authority.
 
 When several wholes are eligible, use one description per whole and group them by the question, the result sought in use and any limits that apply to all of them (§4, step 1). If you use the form below, fill it once for each described holon. Keep its configurations, current relations and proposed changes together under its `describedHolonRef`. Refer to the linked descriptions as one palette. In an ordinary table you can instead name the whole in each row.
 
-For a first pass, identify:
+If you still need a design, work back from the effect in use to what could produce it. To obtain an alternative, try changing how a contribution reaches the next operation or what that operation needs (§4, step 4). For a first pass, identify:
 
 - one synthesis question, the intended use of the palette and the described holon for each configuration;
 - relevant actual and proposed structures and what they contribute;

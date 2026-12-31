@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.11.CRC.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.11.CRC — Configuration-Relative Contribution Comparison"
-line_start: 64697
-line_end: 64920
+line_start: 64970
+line_end: 65193
 dependencies:
   - "A.1.CSD"
   - "A.10"
@@ -57,7 +57,7 @@ keywords:
 
 Use this pattern when a proposed finite change is being justified by “what it adds,” but its contribution has not been compared with the current configuration under the conditions that matter for a choice, design or control question. The change may add, replace or remove something; it may also acquire information before a later commitment.
 
-**First useful result.** Tell the recipient what would change with the proposal over the period they care about, compared with continuing without it. Include who gains or loses, the resources needed and any later choice it opens or closes. State which findings are estimates and what would change the comparison. This account is a `C.2.1` episteme. It supplies a premise for a choice (C.11), for planning later actions (C.43), or for the receiving design Method.
+**First useful result.** Tell the recipient what would change with the proposal over the period they care about, compared with continuing without it. To value a purchase, also compare the offer with the best result attainable without buying, or use bounds (§4.2). Include who gains or loses, the resources needed and any later choice it opens or closes. State which findings are estimates and what would change the comparison. This account is a `C.2.1` episteme. It supplies a premise for a choice (C.11), for planning later actions (C.43), or for the receiving design Method.
 
 **Cheap exit.** If an existing domain calculation or `A.19`/`C.11` account already states the same finite baseline and change with the material comparison conditions and reopen condition, use it directly.
 
@@ -224,13 +224,13 @@ Compare the portfolio over the decision horizon with and without the proposed pr
 
 | Anti-pattern | Repair |
 | --- | --- |
-| Candidate value is constant across configurations | Name `S0`, interactions, horizon, and affected Systems. |
-| Average benefit chooses the next element | Preserve result and resource coordinates and return the comparison to the governing choice Method. |
+| Candidate value is constant across configurations | In each starting configuration, trace what the change would add or displace for those affected over the same period. Check which other contributions must be available together (§4, steps 2–7). |
+| Average benefit chooses the next element | Compare feasible plans with and without the next addition, including other uses of the same resources (§4.2). Return the differences in results and costs to whoever must choose. |
 | Derivative times step equals finite contribution | State smoothness region and remainder or perform the finite comparison. |
 | A solver multiplier is taken as the value of an asset | Establish which change in the optimum the multiplier measures or bounds, then compare feasible configurations for the proposed intervention. |
 | Functional stationarity proves physical optimality | Establish the physical/domain claim and its required sufficiency and validation grounds. Use `C.29` when the mathematical correspondence or its transfer limits remain unresolved. |
 | Variational inference is calculus of variations or “learning” | Recover the target distribution, approximation family, objective, returned approximation, and diagnostics. |
-| More information is already more capability or value | Treat information as a decision input and test the target result separately. |
+| More information is already more capability or value | Compare what the recipient could still do after each report with what they could do without the inquiry (§4, step 8). Establish any actual gain separately. |
 
 ### C.11.CRC:9 - Consequences and Reopen Condition
 

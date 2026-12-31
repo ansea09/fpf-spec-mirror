@@ -6,12 +6,12 @@ section_id: "C.41.QC:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.QC/C.41.QC__012_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.41.QC — Qualify Checklist Criteria and Checking Means"
   - "C.41.QC:11 — SoTA-Echoing"
-line_start: 109767
-line_end: 109792
+line_start: 110110
+line_end: 110135
 dependencies:
   - "A.10"
   - "C.41"
@@ -24,7 +24,7 @@ keywords:
 
 Which checking means and qualification effort fit the intended reliance? **Adopt** a direct comparison of the observable property; **adapt** selective rubric or pairwise judging for an interpretive or relative question, with discriminating cases when its adequacy is uncertain.
 
-These are alternatives, not successive compulsory stages. In §§4.2 and 5, inspecting identifier or catalogue equality supplies the relevant grounds. Asking a model for a persuasive overall score adds cost without settling those properties. Pairwise judging can instead help choose between two explanations, but the preferred one needs a separate answer to an absolute suitability question.
+These are alternatives, not successive compulsory stages. Use a direct comparison when the observations establish the very property at issue (§4.2). In §5 a match in the agreed field settles storage for that item. To establish retrieval, check which item the earlier order now finds. An overall score from a model settles neither question. Pairwise judging can instead help choose between two explanations, but the preferred one needs a separate answer to an absolute suitability question.
 
 [Selective Checklist Evaluation](https://aclanthology.org/2025.emnlp-main.538/) supplies a current rival to full-rubric/direct scoring, with effects that differ by setting and comparison mode. It warrants choosing and qualifying the mode for the receiving question, not declaring one universally superior. The study by [Hong and colleagues](https://arxiv.org/html/2607.12835v1) supplies counterevidence about detail and uneven emphasis in generated criteria. Section 4.2 therefore examines consequential errors, missing answers and induced weighting alongside judgement cost. The extra qualification is worthwhile when it can defeat misplaced reliance or select better means; an applicable prior qualification remains sufficient for its unchanged scope.
 

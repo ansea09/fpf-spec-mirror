@@ -6,12 +6,12 @@ section_id: "C.42:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.42/C.42__004_forces.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.42 — Reduce Work While Preserving the Needed Result"
   - "C.42:3 — Forces"
-line_start: 109829
-line_end: 109840
+line_start: 110172
+line_end: 110183
 dependencies:
   - "A.11.OP"
   - "A.3.1.MI"

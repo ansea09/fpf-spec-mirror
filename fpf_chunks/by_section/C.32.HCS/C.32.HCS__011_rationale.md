@@ -6,12 +6,12 @@ section_id: "C.32.HCS:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.HCS/C.32.HCS__011_rationale.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.HCS — Architecture-Bearing Family Characteristic Starter Packs"
   - "C.32.HCS:10 — Rationale"
-line_start: 89265
-line_end: 89268
+line_start: 89567
+line_end: 89570
 dependencies:
   - "A.19"
   - "C.11"
@@ -38,5 +38,5 @@ keywords:
 
 ### C.32.HCS:10 - Rationale
 
-The 300-to-3 problem needs a middle step. A project cannot optimize from a catalogue, but it also should not invent criteria from scratch. Architecture-bearing starter packs give a small, recognizable entry.
+A familiar quality name can suggest where to look. What makes a characteristic worth examining is how the arrangement could affect the work or what the project must establish. Use that connection to narrow a long list or to propose a question the list omits (§4.1).
 

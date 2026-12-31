@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.INV.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.INV — Invent a Method"
-line_start: 97817
-line_end: 98120
+line_start: 98129
+line_end: 98432
 dependencies:
   - "B.5.2"
   - "B.5.2.1"
@@ -72,7 +72,7 @@ Two searches can meet even when neither has a complete solution. If you know whi
 
 **What did the substitute supply?** If you have only the failure, consider a specimen, a temporary service or a hand calculation. [Which comparison could you lose by preparing it](https://fpf.tools/C.39.INV:4.5)? If the recipient needs to make an unaided proposal, leave them a chance to do so before the first hint. Give urgent help when due. Establish what the recipient already knew or had proposed. Work out what the substitute would let you do at the blocked step. In thought, withhold one contribution, keeping the others. Where work stops, restore just what the next action used and try again. If several contributions could replace one another, try withholding them together. This tells you what the proposed method depends on under your assumptions. Which effects still need observing? Another method may do without that contribution.
 
-[Follow the substitution through the work](https://fpf.tools/C.39:4.3). Supplying an input can also select it, grant access to it or tell the recipient what to do with it. Withdraw the help you want to replace, keeping the proposed substitute. If the substitute gave away the answer, try a fresh task. Which choice must the recipient still make, even with what they learnt? That attempt can show what they can devise now. It cannot recover the choice they would have made before the hint.
+[Follow the substitution through the work](https://fpf.tools/C.39:4.3). Supplying an input can also select it, grant access to it or tell the recipient what to do with it. Withdraw the help you want to replace, keeping the proposed substitute. Trace which choices the substitute settles and which the recipient must still make with the means available (§4.5). If you need to know what they actually devise, look at comparable attempts and establish what was available before each choice. If that leaves a consequential question open and the substitute gave away the answer, try a fresh task that still leaves the relevant choice to them. This can show what they devise now. It cannot recover the choice they would have made before the hint.
 
 **Do you know what you want to achieve?** If you start with a property, establish what must have it, where and when. Use any prescribed check. To devise one, imagine how the result could lack that property. For a relation among several things, hold one in place and vary another. Try changing them together too. Find what you could observe or derive to detect the violation. Use what the task already tells you. If an order leaves success unclear, ask whoever specified the property what would count. State what you can settle if the answer is unavailable. Try the check on what you have, even if only on paper. If you find a violation, try changing just one of the things involved to put it right, on a sketch or in a copy. Trace what else would change. If a part is missing, put in a stand-in and try again. Keep what must stay unchanged. If you need only this one result, a repair can suffice.
 
@@ -118,7 +118,7 @@ If a familiar purpose keeps getting in the way, compare two things normally used
 
 **What could safely release the reservation?** When could the reserved work still be needed (§4.5)? At each proposed release, take a possible report together with what the person authorised to release the reservation would already know. Find every use that could still require the response on that evidence. Keep protection for all of them. Could the same report come from a different piece of work? If so, find the point where someone can still tell the two apart (§4.3.1). Have that distinction travel with the report or let whoever sees it make the decision. If a later failure can still matter, protect that step too.
 
-If one response protects several uses, release it only when for each use you can establish that it can proceed without the response or that the obligation has ended. [Check what can fall due together](https://fpf.tools/C.43:4.2) if reports go missing, then allow for the cost of [simultaneous calls](https://fpf.tools/C.32.MWA.PP:4.7.3). If the initial obligation itself can go unnoticed, [establish what brings it into force](https://fpf.tools/A.2.8:4.2). If no one has yet undertaken the work, [return to the intended use](https://fpf.tools/C.40.NU:4.2). Could a successor [spot the opportunity without being asked](https://fpf.tools/C.36.RP:4.6.1)? See §5 for the choice of what to watch.
+If one response protects several uses, release it only when for each use you can establish that it can proceed without the response or that the obligation has ended. [Check what can fall due together](https://fpf.tools/C.43:4.2) if reports go missing, then allow for the cost of [simultaneous calls](https://fpf.tools/C.32.MWA.PP:4.7.3). If the initial obligation itself can go unnoticed, [establish what brings it into force](https://fpf.tools/A.2.8:4.2). If no one has yet undertaken the work, [return to the intended use](https://fpf.tools/C.40.NU:4.2). Could a successor [spot the opportunity without being asked](https://fpf.tools/C.36.RP:4.6.1)? To choose what to watch, trace the obligation from what brings it into force. Look for evidence that would still be available if the expected signal never came (§5).
 
 **Two solutions but no principle?** Work back from the step that succeeds in each. What earlier change enables it? Withhold that contribution and follow the consequences to the first loss. Match the losses by what they prevent. Try exchanging the means that prevented them. Where the exchange fails, what difference in material, access, timing or authority matters? Restore just that condition or change the proposed means.
 
@@ -142,7 +142,7 @@ A response can also disappear at a later step. Work back from what the observer 
 * Rule out a setting for that reply when **every action** has such an objection. The objections can come from different situations. Whatever you decide on that reply, you could fail.
 * For an agreed chance of success, [test a rule across replies](https://fpf.tools/C.11:4.2.2). For a guarantee, drop the settings ruled out by any possible reply. With a remaining setting, choose for each possible reply an action with no objection. This suffices for a guarantee if the possibilities cover the work and you can implement the rule. [For successive choices, work back through them first](https://fpf.tools/C.43:4.3).
 
-**Can I avoid listing all the objections?** For a guarantee, discard a setting once you have shown it cannot work. If one possible reply defeats it, keep one objection per action for that reply. Rule out another setting on the same grounds only if the objections remain possible with a common reply and still cover every available action there. For each remaining setting you try, check the trial from every start as above. Look for one rule you can carry out that answers each possible reply with an action that meets every applicable limit and commitment and secures the result in all cases giving that reply. Check any restrictions linking choices across replies. Keep the exclusions from previous failures. With finitely many settings and decisive tests, each failure removes at least one setting, so you can find a workable design or rule out the list. You can also stop with a sufficient design or an open search.
+**Can I avoid listing all the objections?** For a guarantee, discard a setting once you have shown it cannot work. If one possible reply defeats it, keep one objection per action for that reply. Rule out another setting on the same grounds only if the objections remain possible with a common reply and still cover every available action there. For each remaining setting you try, check the trial from every start as above. Look for one rule you can carry out that answers each possible reply with an action that meets every applicable limit and commitment and secures the result in all cases giving that reply. Check any restrictions linking choices across replies. Keep the exclusions from previous failures. A failed rule eliminates a setting only if you can exclude every other rule there too. For finitely many replies and actions with decidable checks, try combinations of the surviving actions, one per reply, against the restrictions and what the performer can implement. With finitely many settings and a way to find a working rule or establish that none exists at each, you can settle the list. You can also stop with a sufficient design or an open search.
 
 **What action could rescue a trial?** Suppose the trial is feasible and permitted and adding an action leaves the trial, the replies and the old actions unchanged. Keep every reply on which all present actions fail the test above. For each such reply take *all* the situations still possible, including what the trial has changed. One objection per action was enough to reject the trial. Designing a replacement requires those other situations too.
 
@@ -225,10 +225,10 @@ Read **action → effect → use** in either direction. A means can change while
 | --- | --- | --- |
 | Explanatory abduction | An observed result | [Trace what could have produced the result and how you learnt of it, including any selection or reporting](https://fpf.tools/B.5.2:4). Imagine varying one contribution or how the result reached you. Compare what each account predicts for that same change. If you need to tell them apart and the answers agree, combine changes to several factors cited in the explanations or look for another observation (§4.3.1). |
 | Design abduction | A property to achieve or an intended use, possibly unprecedented | Find what would have to change to give the result that property or for its use to have the intended effects (§4.1). Look for an effect you can produce and propose how to use it (§§4.2–4.3). Derive what that arrangement would do and, if a test is needed or due, how to test it (§4.5). |
-| Analogy | A dependence | Change the setting. Carry back a way to establish or break the dependence. |
-| Functional fixedness | The means at hand | Set aside their usual purpose. What do you undo here that another job needs? |
+| Analogy | A dependence | Change a participant, material or process while keeping the obstacle. Carry back a way to establish or break the dependence. Test what would make that possible here (§4.3). |
+| Functional fixedness | The means at hand | Set aside their usual purpose. Try describing the parts by what they change, reveal or prevent (§4.2). What do you undo here that another job needs? |
 | Effects that seem incompatible | The effects you want to produce and anything you must keep working or leave unchanged | Find what calls for each effect and where, when and in which circumstances it must hold (§4.1). For effects on people or their work, trace who would be affected and what the work depends on, including consequences a test might miss. Try separating the effects in space or time or switching between them as the work permits. Check any switch and any point where both effects must hold together (§4.4). |
-| Planning | A contribution to a later step | Protect it until use or bring the use forward. |
+| Planning | A contribution to a later step | Locate a step that could undo it. Try moving that step outside the interval, protecting the contribution or bringing use forward. If neither order works, try splitting the interfering step (§4.4). |
 | Open-ended search | A difference worth pursuing | Vary the task to distinguish methods or a method to distinguish tasks. |
 
 **Could I use the failure itself?** Suppose two explanations attribute a success to different contributions. Withhold one contribution, keep the other and work out what each explanation predicts for that same change. If the predictions differ, you have a proposed test. What would let you see the difference despite the other changes the test brings about (§4.3.1)?
@@ -284,9 +284,9 @@ For a particular invention, who noticed the effect, who thought of a use and who
 
 **Invent by renaming the wish.** “Add early detection.” Take a later operation that already responds to the difference. Could you bring forward just the part that does so (§4.3.1)?
 
-**Copy the visible step.** A copied meeting can leave out the person who used to select cases for discussion. Start from a case with no invitation. Follow what could put it before the participants.
+**Copy the visible step.** Withhold the help that used to accompany the step. Where would the recipient first get stuck (§4.1)? For instance, copying a meeting can omit the person who selected cases for discussion. Start from a case with no invitation. Follow what could put it before the participants.
 
-**Test on the cases the new method selected.** Every team offered help finished on time. Use a source independent of the offers to check which teams the method could have missed.
+**Test on the cases the new method selected.** Find where the need could arise without triggering the method. Seek evidence of those occasions independent of the trigger (§4.3). For example, even if every team offered help finished on time, look for teams that might have needed help but received no offer. Try the original commitments if they were recorded independently (§5).
 
 ### C.39.INV:9 - Consequences
 
@@ -328,7 +328,7 @@ Many actions can produce a given effect. Many effects can come from one action. 
 
 ### C.39.INV:12 - Relations
 
-* [C.39](https://fpf.tools/C.39:4) locates invention in finding, developing and explaining a method. [C.39.SMS](https://fpf.tools/C.39.SMS:4) is useful when the missing result is a common explanation across practices.
+* [C.39](https://fpf.tools/C.39:4) locates invention in finding, developing and explaining a method. [C.39.SMS](https://fpf.tools/C.39.SMS:4) helps you find what practitioners can learn once across schools and derive with their own premises, including ways of working they can now combine or revise.
 * [B.5.2](https://fpf.tools/B.5.2:4) develops explanations. [B.5.2.1](https://fpf.tools/B.5.2.1:4) helps you generate and keep consequentially different ones. [B.5.QD.CF](https://fpf.tools/B.5.QD.CF:4) starts with a conflict. [C.40](https://fpf.tools/C.40:4) develops the continuing search itself.
 * [C.43](https://fpf.tools/C.43:4.3) puts the proposed action back among possible courses of action. [C.45](https://fpf.tools/C.45:4.4) helps when a sign could change what someone will notice next. [C.36.RP](https://fpf.tools/C.36.RP:4.6.1) asks how the next inventor will get a chance to try.
 

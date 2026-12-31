@@ -6,12 +6,12 @@ section_id: "A.2.9:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.9/A.2.9__003_use-this-when.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.2.9 — U.SpeechAct — Communicative Work and Its Intended Use"
   - "A.2.9:0 — Use This When"
-line_start: 10146
-line_end: 10175
+line_start: 10309
+line_end: 10338
 dependencies:
   - "A.10"
   - "A.13"
@@ -67,7 +67,7 @@ Typical moments:
 
 When exact occurrence identity, institutional force, audit, or reliance is current, follow §4.1 and SA-C0/SA-C1: recover the A.13 performer core, independently admit the Work through A.15.1, and use F.6 afterward only for a needed precise assignment-bound claim through the same obtaining assignment. Also recover the recognition-taxonomy episteme, effective reference scheme, and any applicable policy or procedure. A `SpeechActRecord`, MethodDescription, utterance-description episteme, channel, and file, message, ticket, or log carrier remain separate objects.
 
-**First useful move.** What did the recipient need to understand, do or receive? Establish what would satisfy that use. For an agreed acceptance, identify who could accept, what response or other event would count, and whether it occurred for this delivery. A claim that the recipient understood the work, used it later or changed because of the message has its own grounds. If the use remains unmet, locate what prevented it.
+**First useful move.** What did the recipient need to understand, do or receive? Establish what would satisfy that use. For an agreed acceptance, identify who could accept, what response or other event would count, and whether it occurred for this delivery. A claim that the recipient understood the work, used it later or changed because of the message has its own grounds. If the recipient must adapt a rule, look for a change of circumstances under which two readings of the same instruction would call for different actions or grounds. The opening of §4 shows how to find such a difference, establish what the recipient could use and locate obstacles to that use.
 
 Only when the named modeling, audit, institutional, or reliance use needs exact occurrence detail, follow the admission and conditional attribution route in §4.1 and SA-C0/SA-C1. Recover taxonomy, scheme, policy, optional channel, and any separate effect only when the use needs them. Create a `SpeechActRecord` only when a receiving use needs a persistent claim about the already admitted occurrence. Apply SA-C1 when a guard, gate, or claim needs exact assignment-bound attribution; otherwise the record may omit that attribution.
 

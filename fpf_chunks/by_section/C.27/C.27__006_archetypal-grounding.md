@@ -6,12 +6,12 @@ section_id: "C.27:4"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27/C.27__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.27 — Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change"
   - "C.27:4 — Archetypal Grounding"
-line_start: 76030
-line_end: 76116
+line_start: 76307
+line_end: 76393
 dependencies:
   - "A.10"
   - "A.3.3"
@@ -112,12 +112,12 @@ Comparable records before and during the scheduled period can establish a change
 | Question or claim | Where the inference turns | Use |
 | --- | --- | --- |
 | “120 items today.” “Down 20 a week.” | Dyn0 state or Dyn1 rate. Stop if sufficient. | C.16 for measurement |
-| Two reviews take at most two days each. Will the applicant hear back within two days? | Successive reviews can take four days plus handover. For overlap check starts and when both results can be used. | C.27.TA §5.4 |
+| Two reviews take at most two days each. Will the applicant hear back within two days? | Successive reviews can take four days plus handover. For overlap check starts and when both results can be used. | C.27.TA §4.4 for the whole interval and §5.4 for the reviews |
 | Will more calls speed debugging? | Who uses which answer, with what resistance? What improves, when do we replan and what would show better reasoning? | C.24 for planning calls after a choice, A.13 and A.15.1 for performed Work, F.6 for attribution to an assignment, C.28 for causal effects and the applicable evaluation for reasoning quality |
 | Does A improve faster than B? | Separate trend and intervention, match baselines, effort and windows. Check hidden costs before generalizing. | G.9, C.16, C.28 for cause |
 | Equal final scores | How long to adapt, at what cost in effort, rework, recovery and validity? | G.9 |
 | Velocity rose after becoming the target | Separate changed work, gaming, selection and proxy divergence. | C.16, E.13, C.28 for cause |
-| Does higher team throughput imply organizational agility? | Take a change the organisation needs to handle, such as switching products. Trace an actual or proposed request through the teams. Who can change course, what else must move with them and when can the organisation deliver? Check which work and teams entered each total and how it was formed (§5). Every team can raise output yet be unable to switch products. | C.18.1 for a scale variable |
+| Does higher team throughput imply organizational agility? | Take a change the organisation needs to handle, such as switching products. Trace an actual or proposed request through the teams. Who can change course, what else must move with them and when can the organisation deliver? Check which work and teams entered each total and how it was formed (§5). Every team can raise output yet be unable to switch products. | §5 on cross-scale transfer. Use C.18.1 if varying a resource or capacity. |
 | Adoption after incentives stop | Identify what sustains it, how long and what would defeat it. | §3.3 |
 | Transfer a recovery policy | Where do the old and proposed policies overlap? Which responses remain untried? | Evaluation or control |
 | Faster processing of orders, invoices, shipments and tickets | Trace interactions and queues before combining rates. | Object-centric evidence |
@@ -128,7 +128,7 @@ Comparable records before and during the scheduled period can establish a change
 | More releases but worse recovery and higher demand | Check hidden cost and whether to brake. | C.26.3, C.25, harm and safety |
 | Can we halve review time for a regulated release? | Check whether the shorter review can still establish each ground for release in time. | Applicable legal provisions, quality and safety criteria, and the release rule |
 | “The process is agile.” | Recover the local meaning before asking about braking or redirection. | A.6.P |
-| “This chapter accelerates orientation.” | Stop at ordinary prose unless used to explain a change, decide, compare, promise or intervene. | §0 |
+| “This chapter accelerates orientation.” | If the claim matters, fix what the reader must locate and the starting knowledge and access. Compare the routes the two texts provide. Fewer necessary steps alone leave actual time open. For a speed claim use comparable timings where available and justify any attribution to the chapter. Otherwise ordinary prose may suffice. | §§0, 3 |
 | Dashboards, probes, tokens or active sensing | Start with measurement, planning, evidence and control. | C.26 for a residual QL question |
 
 #### C.27:4.5 - Did the alignment hold between checks?

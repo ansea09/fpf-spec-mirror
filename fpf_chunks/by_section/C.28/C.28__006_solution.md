@@ -6,12 +6,12 @@ section_id: "C.28:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28/C.28__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.28 — CausalUse-CAL: Causal-Use Questions, Identification, and Realizability"
   - "C.28:4 — Solution"
-line_start: 76895
-line_end: 77472
+line_start: 77172
+line_end: 77749
 dependencies:
   - "A.10"
   - "A.15"
@@ -566,7 +566,7 @@ To design **one** rule we can evaluate, use its actual chances again. When d is 
 
 **Bound the gain of one rule g over another h.** Keep the single-choice conditions above. Use one way of obtaining the proposal throughout. Take the ordinary choice N or the reply R under one specified request, available before the choice of rule can influence it. Use that same procedure for the proposal shares, the means n and mₐ and the gains Δ below. Equal frequencies of N and R can conceal different outcomes from following them ([C.28.CM §5.3](https://fpf.tools/C.28.CM:5.3)). For binary success, let pᵢ be the share proposing i and dᵢ the share proposing i **and** succeeding when that proposal is followed, both out of all jobs. Picture one row per proposal i and one column per action a. For equal weights, count jobs in row i that would succeed under a and divide by the number of jobs in the whole population. Enter that fraction in the cell. For unequal weights use the corresponding joint share. Its capacity is pᵢ. Each column totals mₐ and its diagonal cell is dₐ.
 
-Use shares throughout. For B equally weighted jobs, multiply all margins and capacities by B, including B(1 − pₐ) outside the diagonal. Require integer counts with row counts summing to B. Keep the coefficients below unchanged, allocate whole jobs and divide the final difference by B. For probabilities only the stated margins constrain allocations. For fixed unequal job weights use the whole-job calculation below.
+Use shares throughout. For B equally weighted jobs, convert the shares to whole-job counts. The proposal groups have sizes Bpᵢ summing to B. In column a the capacity outside the diagonal is B(1 − pₐ). A job can succeed under several actions or none, so the cells of a row need not sum to its group size. Keep the coefficients below unchanged, allocate whole jobs and divide the final difference by B. For probabilities only the stated margins constrain allocations. For fixed unequal job weights use the whole-job calculation below.
 
 1. In column a subtract the chance of choosing a under h from the chance under g for each proposal row. Use that signed difference as the row coefficient. Under deterministic rules the coefficient is +1 if only g sends the row to a, −1 if only h does and 0 otherwise. For draws, keep the independence condition above. Multiplying each cell by its coefficient and summing over rows and columns gives the difference in expected success rates.
 2. Count the diagonal with its coefficient. The remaining success share `mₐ − dₐ` must lie between 0 and `1 − pₐ`. Also check `0 ≤ dₐ ≤ pₐ` and that the pᵢ form a distribution. If n is given, check that the dᵢ sum to n. Resolve inconsistent inputs before using the bounds.

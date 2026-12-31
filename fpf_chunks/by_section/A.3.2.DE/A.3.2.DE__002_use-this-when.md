@@ -6,12 +6,12 @@ section_id: "A.3.2.DE:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.2.DE/A.3.2.DE__002_use-this-when.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.2.DE — Describe a Method for Its Intended Use"
   - "A.3.2.DE:0 — Use This When"
-line_start: 13621
-line_end: 13639
+line_start: 13784
+line_end: 13802
 dependencies:
   - "A.3.2"
   - "C.37"
@@ -26,7 +26,7 @@ Use this pattern when a reader or a system that uses the description needs usabl
 
 A short use-coverage account names the Method or candidate account, the receiving use, the claims needed now, any deliberate omissions and the stop. That can answer a request to plan the description. When the description itself is due, develop the claims and connections its recipient needs to act or decide. A dispatch service can use the stated conditions to select an operation. An operator learning the same Method may also need an explanation of how to recognize those conditions.
 
-Do not use this pattern merely to publish, diagram, approve, schedule, or record Work. A `U.MethodDescription` is the claim-bearing episteme whose `EntityOfConcern` is one Method already admitted under `A.3.1`; its representations, carriers, and dated enactments remain separate objects. Planning and approval have their own claim conditions; the same episteme may also meet A.15.2 as a `U.WorkPlan`. If the proposed whole is still a candidate account, improve that account without classifying it as a `U.MethodDescription` for the whole.
+Do not use this pattern merely to publish, diagram, approve, schedule, or record Work. A `U.MethodDescription` is an episteme whose `EntityOfConcern` is one Method already admitted under `A.3.1` and which makes at least one substantive claim about that way of doing; its representations, carriers, and dated enactments remain separate objects. Planning and approval have their own claim conditions; the same episteme may also meet A.15.2 as a `U.WorkPlan`. If the proposed whole is still a candidate account, improve that account without classifying it as a `U.MethodDescription` for the whole.
 
 #### A.3.2.DE:0.1 - Working Distinctions
 

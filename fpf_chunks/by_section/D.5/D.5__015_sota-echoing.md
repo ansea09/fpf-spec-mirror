@@ -6,12 +6,12 @@ section_id: "D.5:10"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.5/D.5__015_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "D.5 — Bias Audit and Ethical Assurance"
   - "D.5:10 — SoTA-Echoing"
-line_start: 114836
-line_end: 114845
+line_start: 115289
+line_end: 115298
 dependencies:
   - "A.10"
   - "B.3"
@@ -30,7 +30,7 @@ keywords:
 
 ### D.5:10 - SoTA-Echoing
 
-For deciding what a fairness result supports, **adapt** C.16’s measurement interpretation and C.28:4.6’s claim-specific identification and estimation conditions. Against the aggregate-accuracy inference in :6, :2–4 retain the qualified metric result and obtain the additional causal basis only for a conclusion that needs it. Section :3.1 reuses an adequate audit account and selects further work from the reliance, while a missing required basis leaves the stronger conclusion unsupported. B.3 supplies any assurance relation and D.4 its ethical decision use. Reopen the affected basis when the population, intended use, claimed effect, evidence conditions or binding requirement changes.
+For deciding what a fairness result supports, **adapt** C.16’s measurement interpretation and C.28:4.6’s claim-specific identification and estimation conditions. An overall accuracy figure can leave outcomes in a group open (§§2.1, 6). Establish what the comparison supports for the people concerned. For a claim that changing a rule would alter their outcomes, also establish the causal basis (§4). Section :3.1 reuses an adequate audit account and selects further work from the reliance, while a missing required basis leaves the stronger conclusion unsupported. B.3 supplies any assurance relation and D.4 its ethical decision use. Reopen the affected basis when the population, intended use, claimed effect, evidence conditions or binding requirement changes.
 
 For **deciding whose outcomes to compare**, **adapt** Kearns, Neel, Roth and Wu, [*Preventing Fairness Gerrymandering* (2018)](https://proceedings.mlr.press/v80/kearns18a.html), Example 1.1. Passing separate tests on each attribute can conceal a failure on their combination. In §§2–2.1 recover the possible intersection counts before accepting the claim. The criterion and the groups to cover come from the intended use. Reopen when a newly relevant combination was outside the audit. Exhaustive allocation can be expensive. The paper also considers searching for violations over a structured class of groups.
 

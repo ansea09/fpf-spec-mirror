@@ -6,12 +6,12 @@ section_id: "E.4.DPF.DA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.DPF.DA/E.4.DPF.DA__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.4.DPF.DA — Evaluate a DPF or LPF Package for Its Declared Use (Package-Adequacy CharacteristicSpace)"
   - "E.4.DPF.DA:5 — Archetypal Grounding"
-line_start: 119007
-line_end: 119075
+line_start: 119460
+line_end: 119528
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -79,7 +79,7 @@ The named first use must include every required pattern from this DPF. For each 
 
 A hydroponic-cucumber DPF has excellent crop-control sources but no relation records and no first-entry carrier. `E.21` may find that individual crop patterns are good, while `D2DidacticEntryAndAdoptionAdequacy` stays below floor until a usable first-entry route exists. `D5PackageFormLayeringAndRelationAdequacy` falls only when the needed relations cannot be recovered or a named maintenance use needs the missing records; direct assertions can otherwise supply those relations.
 
-Near miss: A DPF all-in-one publication carrier puts a large lookup map before the pattern bodies. The map is correct but cold readers do not know when to open it. Place the lookup material after the bodies. Link to it from pattern relations, low-value repair actions or first-entry text at the point where readers need it.
+Near miss: A DPF all-in-one publication carrier puts a large lookup map before the pattern bodies. The map is correct. Trace the first task that needs it. Suppose a reader new to the framework gets no indication there of when to consult it or how to reach it. Place the lookup material after the bodies. Link to it from pattern relations, low-value repair actions or first-entry text at the point where readers need it.
 
 A full architectural reference explaining the Methods, shared conditions, sources and worked connections has a different job: it remains in the front matter and may include the figures needed for that explanation. `PFM2` distinguishes those functions rather than rejecting the account for its length.
 
@@ -99,13 +99,13 @@ Three accounts present the same substantive headings and direct source returns. 
 
 | Account condition | Supported first result | What the evaluator learns |
 | --- | --- | --- |
-| A or C: the common limit is absent | All three require 21 hours, but the reader must obtain the missing common condition before promising them. Individual or narrower uses remain available on their own qualified basis. | The account lets the reader identify the missing condition and use direct entries. Until the reader obtains the common limit, the account alone cannot establish whether all three fit. Requesting the absent fact is a correct reader response. More prose has not supplied it. |
+| A or C: the common limit is absent | All three require 21 hours. Before promising them, establish that at least 21 are available together. Individual or narrower uses retain their own qualified basis. | Both 18 and 21 available hours allow every pair. Only the latter allows all three. A and C leave both possibilities open. Ask for enough information to settle whether 21 hours are available. The direct entries remain usable. |
 | B: eighteen hours and the joint consequence are supplied | A task-relevant pair requires 14 hours and leaves four; all three require three additional hours. No preferred pair follows without the receiving evidence question. | A concise account can supply the complete relation needed here. Its precise public returns are useful inherited support, not automatically missing explanation. |
-| Changed condition: thirteen hours, with no sharing | At most one seven-hour activity fits, leaving six. A pair needs one more hour; all three need eight more. Earlier meanings and compatible performance evidence remain, but earlier pair feasibility does not establish current feasibility. | A meaningful change tests whether the reader can revise the whole-set consequence while preserving unaffected contributions and evidence. |
+| Changed condition: thirteen hours, with no sharing | At most one seven-hour activity fits, leaving six. A pair needs one more hour; all three need eight more. Earlier meanings and compatible performance evidence remain, but earlier pair feasibility does not establish current feasibility. | Reapply the same sum to the revised limit. Only conclusions that relied on the previous allowance need revision. |
 
 Separate prepared-agent readers of A, B, and C, without the authors' private context, returned these first and changed-condition results without an intervening corrective hint. They contributed arithmetic and ordinary logic from their preparation and found the public source returns.
 
-A/C readers did not fail to understand a supplied relation: the decisive common fact was absent. The bounded result therefore supports the omission diagnosis, useful direct entries, and changed-condition planning. It supplies no human learning, reading-time, or cognitive-load comparison.
+The missing fact in A and C already explains why the combined plan could not be justified from either account. The reported comparison shows how those agents used the direct entries and revised the plan under the changed conditions. It supplies no human learning, reading-time, or cognitive-load comparison.
 
 A separate contrast holds the facts fixed: eighteen available hours, seven non-shareable hours per activity, and individual and pair feasibility. Two defective accounts now state that feasible pairs suffice to promise all three. The facts are available here. The claim about combining the three activities is false. The adequate B account stays unchanged.
 
@@ -113,9 +113,9 @@ Fresh prepared readers rejected the false conclusion and returned 21 > 18 and 14
 
 Their numerical answers match the adequate-account reader's answer, but the material contributions differ: B supplies the valid whole-set relation; the defective accounts supply a relation their readers must correct. Inspecting the answer alone would hide that defect.
 
-The reader's source-use explanation, checked against the actual account, makes it visible. This is expert recovery despite a false explanation, not evidence that the explanation is adequate for a less-prepared audience.
+Comparing the sums with the stated limit exposes the false rule directly. The readers’ explanations of their source use show how they recovered despite it. This leaves open what a less prepared audience would do.
 
-Use the reader’s answer, source use and the premises available in each account to judge the existing coordinates.
+Judge each coordinate from what the premises in the account, its accessible sources and the stated preparation support. Use evidence of readers’ answers and source use for claims about their performance.
 
 - D2 asks whether the reader can reach the promised first result from the public account and its usable returns.
 - D7 asks whether the account changes the actual planning decision or yields the precise missing input or repair.

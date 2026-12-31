@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.16.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.16 — Measurement & Metrics Characterization (MM‑CHR)"
-line_start: 66074
-line_end: 66449
+line_start: 66347
+line_end: 66722
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -312,7 +312,7 @@ For the question “which temperatures are compatible with this account at W?”
 | Bias | Symptom | Correction |
 | --- | --- | --- |
 | Number-as-fact | A displayed value lacks measurand, Characteristic, Scale, model, calibration, uncertainty, or time stance. | Recover what the intended inference requires (§5). Establish any separately required performance too. |
-| Instrument realism | Raw output or indication is asserted as the actual subject state. | Separate output, indication, attributed result, and subject state. |
+| Instrument realism | Raw output or indication is asserted as the actual subject state. | Decode the output and use the measurement model to find which subject states could give that indication. If the procedure changes the subject, check what still follows about the state of interest (§5.3.1). |
 | Uncertainty laundering | A point estimate is carried forward while model and calibration uncertainty disappear. | Recover input uncertainties, correlations, propagation, and interpretation. |
 | Dashboard authority | A tile or score is reused as diagnosis, assurance, acceptance, or decision authority. | Route the later use to the patterns for its Work, result, provenance, currentness, and reliance claims. |
 | Common-scale pressure | Distinct scales are normalized merely because comparison is desired. | Require a specified transformation and receiving comparison pattern; otherwise preserve incomparability. |
@@ -335,10 +335,10 @@ For a proposed model, apply the subject, scale, model and applicable calibration
 ### C.16:11 - Common Anti-Patterns and How to Avoid Them
 
 - **Template as occurrence.** A reusable measurement specification, model, signature, or calibration procedure is treated as proof that work occurred. Ground dated work and actual bindings.
-- **Generic result field.** A record has `result=...` without saying whether it is output, indication, measurement result, diagnosis, verdict, or decision. Name the direct result kind and governor.
+- **Generic result field.** A record has `result=...` without saying whether it is output, indication, measurement result, diagnosis, verdict, or decision. Trace the entry to the operation that produced it. What did that operation establish? Use §8 to name the result and find what else a later claim would need.
 - **Evidence algebra.** Evidence locators are unioned as though idempotence or count determined uncertainty or warrant. Use measurement-model uncertainty propagation and A.10/B.3 reliance separately.
 - **Scale drift.** A template id is reused as though changed Scale, model, unit, or calibration requirements preserved the same specification. Publish a successor and state the relation; do not mutate historical readings.
-- **Arithmetic on ordinal.** Encoded levels are averaged or ratio-compared. Stay with order-preserving operations or introduce a separately governed scoring method and Scale.
+- **Arithmetic on ordinal.** Encoded levels are averaged or ratio-compared. Would the conclusion survive every recoding that preserves the order and ties? Try changing the origin or the gaps between adjacent codes. To use a result that depends on those choices, justify the extra structure under a separate model or scoring method and Scale (A.18).
 - **Multi-Characteristic stuffing.** A vector combines independent attributions as one reading. Keep a profile of the readings (§5.5.1) and declare any later aggregation.
 - **From a reading to acceptance.** Compare the result and its uncertainty with the applicable criterion. If the rule gives a passing result binding effect, establish that the rule covers this item and occasion and that the result passes by that rule. If an authorized party must also accept the item, establish that party’s decision before reporting acceptance.
 
@@ -391,7 +391,7 @@ These sources contribute different parts of measurement interpretation. Their qu
 - C.27 may flag: a rate/rate-change reading whose admissible use depends on admissible measurement construction, evidence, sampling window, or finite-difference method.
 - This pattern keeps: measurand and measurement-subject identity, method, model, calibration, input/output quantities, uncertainty, dated work, measurement result, result episteme, comparability basis, units, sampling window, and provenance routing.
 - Non-admissible use: a rate-change label is not a measurement template, and temporal words such as velocity, acceleration, throughput, cadence, or recovery speed are not admissible measures by themselves.
-- Neighboring-pattern use: when load-bearing, the claim cites `baseCharacteristicRef`, the relevant measure reference, sampling window, construction method such as `DHCMethodRef`, and `C16RouteRef`; C.27 keeps only the temporal-claim adequacy question.
+- Neighboring-pattern use: when load-bearing, the claim cites `baseCharacteristicRef`, the relevant measure reference, sampling window, the method used to derive the rate or its change, and `C16RouteRef`. For a discipline-health reading, `DHCMethodRef` identifies its measurement specification (§5.2, C.21); C.27 keeps only the temporal-claim adequacy question.
 
 **C.28 causal-use relation.** C.16 governs measurement construction, result interpretation, uncertainty, and direct comparability. C.28 governs the causal-use relation when the same result episteme is used to claim effect, intervention success, causal fairness, policy optimality, counterfactual comparison, off-policy causal evaluation, causal-RL evaluation, or causal method superiority. A C.16-admissible measurement result is therefore not by itself admissible for causal use under C.28.
 

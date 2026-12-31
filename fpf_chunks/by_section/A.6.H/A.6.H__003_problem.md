@@ -6,12 +6,12 @@ section_id: "A.6.H:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.H/A.6.H__003_problem.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.H — Wholeness Language Unpacking — RPR-WHOLE"
   - "A.6.H:2 — Problem"
-line_start: 29852
-line_end: 29867
+line_start: 30115
+line_end: 30130
 dependencies:
   - "A.1"
   - "A.10"
@@ -74,5 +74,5 @@ Without identifying the objects, the following failures recur:
 8. **Integrity collapse.** A measured characteristic, security or data-integrity term, evidence report, assurance claim, and structural-whole claim are all forced through mereology.
 9. **Change-by-vocabulary.** Generic verbs such as *recompose*, *rephase*, or *recomplete* replace the changed object and direct changed relation.
 
-The practical failure is non-decidability: another reader cannot tell which object is at issue, what relation is claimed, what evidence would bear on it, or which stronger use is blocked.
+Trace the statement through the use in question. If different objects or relations fit the wording and the available conventions, compare what would count as evidence and what each reading warrants (§§4.2–4.5). A conclusion that changes with the reading needs further grounds.
 

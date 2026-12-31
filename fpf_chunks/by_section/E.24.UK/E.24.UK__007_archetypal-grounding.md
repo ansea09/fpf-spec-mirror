@@ -6,12 +6,12 @@ section_id: "E.24.UK:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.24.UK/E.24.UK__007_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.24.UK — U-kind Admission and Ontic Settlement"
   - "E.24.UK:5 — Archetypal Grounding"
-line_start: 144398
-line_end: 144483
+line_start: 144854
+line_end: 144939
 dependencies:
   - "A.1.1"
   - "A.11"
@@ -49,7 +49,7 @@ Use the same five steps in every replay.
 
 1. Identify the decision’s EntityOfConcern and named use.
 2. Test an existing durable kind, direct relation, and bounded C.3 classification.
-3. For a classificatory distinction, state the governed individuals, membership or identity, intended extent, and nearest non-member. If the use needs no classification, identify what carries its claim.
+3. For a classificatory distinction, state the governed individuals, membership or identity, intended extent, and non-member boundary, giving a close non-member where available. If the use needs no classification, identify what carries its claim.
 4. Test a proposed positive admission against all eight conditions. Use the shared E.24-family settlement and apply A.11/A.8 when the kernel question arises. A non-admission exit needs the grounds for that exit.
 5. For a closed replay, record its result reference, naming outcome, non-use boundary, and reopen condition. For a stopped replay, identify the missing grounds and leave the admission result open.
 
@@ -79,7 +79,7 @@ In each closed replay, the `E24UK-*` reference identifies the admission-result e
 2. **Coverage.** `U.Structure` supplies the one base identity. The two specialization conditions add stable action-facing membership to that same individual; neither needs an independent root or an identity-dependence relation to a context-like bearer.
 3. **Membership and near-misses.** A.22 first identifies `PressControlUse_S` from exact constituents `PressControlModel-5`, `Press-3`, and `PressControllerCode-17`; selected obtaining `ModelApplicabilityRelation`, `ModelUseRelation`, and `ModelExpressionCoherenceRelation` occurrences; an exact applied safety-control constraint claim whose proposition refers to the claim scope used by that selection; and the named use “decide whether operating use and controller-code maintenance belong to one bounded model-use organization.” That claim may state a proposition about the scope or its A.2.6 membership predicate; neither the bare scope nor the membership outcome is the constraint claim. Only then may the same `PressControlUse_S` satisfy `BoundedModelUseStructure`.
 
-   The supplier-to-billing proposal sets out `SupplierUse_S`, `BillingUse_S`, direction, required fit, permitted loss and claim scope. It supplies neither an applicable predicate and facts establishing the crossing `SupplierToBillingTranslation_R` nor a selection establishing `SupplierBillingCrossing_S` as the structure for this analysis. Withhold those two assertions in this case. To investigate an actual bill, trace an item to the supplier entry or entries that could have supplied it. With only the proposal, use the billing rule to find what distinguishes charges. Try mapping supplier entries that should give different charges. If the proposed translation makes them look alike to billing, find out whether the billing clerk has another way to obtain the missing information. This tests the proposal. Compare the rules used on both sides and look for evidence of the actual translation under those rules (A.1.1 §4.6). A manually entered item might give the same bill.
+   The supplier-to-billing proposal sets out `SupplierUse_S`, `BillingUse_S`, direction, required fit, permitted loss and claim scope. It supplies neither an applicable predicate and facts establishing the crossing `SupplierToBillingTranslation_R` nor a selection establishing `SupplierBillingCrossing_S` as the structure for this analysis. Withhold those two assertions in this case. To investigate an actual bill, trace an item to the supplier entry or entries that could have supplied it. To assess the proposal before use, obtain the billing rule and the proposed mapping. If either is missing, state which comparison it prevents. Where both are specified, find what distinguishes charges and compare the mapped entries for suppliers’ records that call for different charges. If the translation erases that distinction, identify any other information the clerk can use in time. Without such information the proposed method cannot guarantee the right charge. To warrant the guarantee, show how to obtain it throughout the proposed range. Compare the rules used on both sides and look for evidence of the actual translation under those rules (A.1.1 §4.6). A manually entered item might give the same bill.
 
    If a crossing obtains, it can serve as a selected relation. To establish positive membership, identify the structure itself by all four A.22 discriminators and show that it meets §4.2a, including the several bounded model-use constituents. `PressControlTeam`, a `BillingContext` label, `ContextMap_v3` as a `U.View`, its diagram and its publication supply no such grounds on their own.
 4. **Eight tests and settlement.** Governed base-structure and bounded-model-use individuals, A.22 identity and positive bounded-model-use membership witnesses, action-facing model-use needs, non-duplication, A.22 as direct locus, the relevant settlements, and by-value reliance are present.
@@ -115,7 +115,7 @@ In each closed replay, the `E24UK-*` reference identifies the admission-result e
 
 A proposal groups phrases such as "this pattern defines or constrains the result", "the framework supports the claim", and "service provision" under one public kind. The phrases do not identify common individuals: one locates defining claim content, another may describe evidence or source use, and the third may designate dated Work, a Method, promise content, or an operational bearer. They share neither an identity or membership rule nor a receiver that needs the proposed instances as one kind.
 
-Recover each material occurrence first under C.2.1 and its exact subject relation. Then return `reject` for the broad candidate. Each result cites the corresponding assertion through `RejectedCandidateRecoveryRef`; it does not cite the shared word list or migration table.
+Recover each material occurrence first under C.2.1 and its exact subject relation. If the direct claims supply all the uses in question and none needs a further classification, return `reject` for the broad candidate. Leave a use whose subject or need is still unknown open (§4.6). Each result cites the corresponding assertion through `RejectedCandidateRecoveryRef`; it does not cite the shared word list or migration table.
 
 Work, source, evidence, publication, authority, access, and direct-relation claims survive unchanged in their own meanings. An unrecovered occurrence stays unchanged. This rejection admits no `U.Provision`, `U.Support`, generic `SupportRelation`, governance occurrence, or rule-locus description kind.
 

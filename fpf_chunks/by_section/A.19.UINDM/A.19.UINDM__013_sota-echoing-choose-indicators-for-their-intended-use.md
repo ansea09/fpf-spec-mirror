@@ -6,12 +6,12 @@ section_id: "A.19.UINDM:11"
 section_title: "SoTA-Echoing — choose indicators for their intended use"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.UINDM/A.19.UINDM__013_sota-echoing-choose-indicators-for-their-intended-use.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19.UINDM — Indicatorization: Select Indicators Under a Declared Policy"
   - "A.19.UINDM:11 — SoTA-Echoing — choose indicators for their intended use"
-line_start: 43708
-line_end: 43719
+line_start: 43977
+line_end: 43988
 dependencies:
 keywords:
   - "CHR suite stage indicatorize"
@@ -30,7 +30,7 @@ The European Commission JRC's [10 Step Guide, steps 1–2](https://knowledge4pol
 
 The [scikit-learn SelectKBest documentation](https://scikit-learn.org/stable/modules/generated/sklearn.feature_selection.SelectKBest.html) supplies the statistical alternative: choose k features using a declared scoring function; equal scores can be resolved in an unspecified way. **Adopt** statistical selection when the intended use chooses that criterion, with the data, scoring rule and treatment of ties declared in the policy. **Reject** substituting a top-k result for an undeclared semantic choice. The documentation establishes the selector's behavior, not the meaning or fitness of the selected indicators.
 
-The two Temperature positions in §5.4 expose the distinction. Suppose the Celsius and kelvin columns receive equal statistical scores and k=1. Either could be retained under an unspecified tie rule, while the downstream Celsius scoring method accepts only the Celsius position. At comparable effort, the Celsius policy resolves the required input; when prediction is the objective, the statistical policy can instead choose a position and bind its Scale to an appropriate receiving method. This changes checklist items 3–4 in §7: retain the selected position, and resolve any tie that changes the returned set by the policy or return its unresolved result. A promise that both columns concern Temperature is insufficient.
+The two Temperature positions in §5.4 expose the distinction. Suppose the Celsius and kelvin columns receive equal statistical scores and k=1. Either could be retained under an unspecified tie rule, while the downstream Celsius scoring method accepts only the Celsius position. At comparable effort, the Celsius policy resolves the required input; when prediction is the objective, the statistical policy can instead choose a position and bind its Scale to an appropriate receiving method. Retain the selected position (§7, items 3–4). If a tie can change the returned set, use the policy to resolve it or return its unresolved result (§4.1, Law 4). A promise that both columns concern Temperature is insufficient.
 
 The trade-off: a purpose-led policy makes the required indicator meaning inspectable, but it does not by itself optimize prediction. A statistical policy needs data and a justified score, and its selected subset can vary with them. Neither approach permits UINDM to rescale values. Reopen the comparison when the receiving question changes, evidence shows that the selected indicators fail that question, or a rival policy preserves the needed meaning with better usefulness at comparable effort.
 

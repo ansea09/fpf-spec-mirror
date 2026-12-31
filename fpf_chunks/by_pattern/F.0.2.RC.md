@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.0.2.RC.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.0.2.RC — Test Constructive Coverage and Refresh Dependent Explanations"
-line_start: 145267
-line_end: 145446
+line_start: 145723
+line_end: 145902
 dependencies:
   - "A.10.1"
   - "A.3.1.CC"
@@ -55,7 +55,7 @@ When a source changes, follow its dependencies to determine which claims need re
 
 F.0.1/F.0.2 recover and reconcile source meaning, while A.10.1 revalidates an affected reliance after a source change. Test whether the reader can recover the promised action, condition, join and return from the receiving explanation. A source citation or unchanged bytes alone cannot establish that the reader can make that recovery.
 
-Attempt the promised reconstruction, state what was lost or recovered in the tested scope, and follow changed premises to the claims and uses that depend on them.
+Starting with the promised use and the knowledge it presupposes, show how to recover the contribution (§4.2). State what follows, what has been lost and what remains open. Follow changed premises to the claims and uses that depend on them.
 
 #### F.0.2.RC:4.1 - Make the coverage claim testable
 
@@ -67,7 +67,7 @@ Keep the candidate's allocation and source returns available. An absent or stale
 
 #### F.0.2.RC:4.2 - Reconstruct in the direction the question needs
 
-From a source contribution, try to recover its usable meaning through the language. Follow the actual reader entry and full bodies. Try to carry out the action, obtain the result, recognise when it applies or stops and recover any source basis or instructions needed elsewhere. At the first question or direction on which continuation depends, and again at each later choice, obtain the answer or means to act from what the reader knows, can observe or can reach in time. If the source taught that step, check where the receiving explanation teaches it. A question can recall an earlier lesson. In an exercise intended to elicit an attempt before instruction, check what the learner can try and where they can learn the step afterwards.
+For a source contribution, start at the entry the reader can find before knowing the answer. Follow its directions to the relevant passages. From the conventions and operations available there or already known, derive the grounds for starting and stopping and show how to obtain the result. Include how to find any source material needed along the way. At the first question or direction on which continuation depends, and again at each later choice, obtain the answer or means to act from what the reader knows, can observe or can reach in time. If the source taught that step, check where the receiving explanation teaches it. A question can recall an earlier lesson. In an exercise intended to elicit an attempt before instruction, check what the learner can try and where they can learn the step afterwards.
 
 From a promised language answer, return to its supporting sources and allocations. Does the cited material support that action and status, or only a similar topic? A pattern that combines sources must retain the reason for the combination and the differences that affect use.
 
@@ -77,7 +77,7 @@ For a promise about performing a composite Method, also recover a constituent ac
 
 Practitioners may know how to perform each constituent action and how the whole procedure runs, yet still need to learn how to coordinate those actions. A promised actionable account must explain the coordination or give a usable return to it. If a gap remains, limit the promise (§4.3). Retain genuine earlier-result dependencies; a list of simultaneous activities alone does not explain constitution.
 
-If the promise includes choosing or constructing the way of working, start the reconstruction with the material that reader would have before the choice. What choices about the way of working did the commission leave to that reader? When several results must work together, try to choose and connect the parts with the information the reader can obtain at the point of choice. Vary how they fit while keeping the separate results intact. If the choice now matters, look for what the reader can use to make it in time or for one arrangement that works in the remaining cases. Check whether the account gives grounds for the choice and its bearing on the outcome. A task that supplies the pieces, their connections and the model can test the reader’s use of that arrangement. For a promise confined to its use, that can suffice.
+If the promise includes choosing or constructing the way of working, start the reconstruction with the material that reader would have before the choice. What choices about the way of working did the commission leave to that reader? When several results must work together, try to choose and connect the parts with the information the reader can obtain at the point of choice. Vary how they fit while keeping the separate results intact. If the choice now matters, look for what the reader can use to make it in time or for one arrangement that works in the remaining cases. Check whether the account gives grounds for the choice and its bearing on the outcome. If the promise covers only use of a given arrangement, take its parts, connections and model as given and show how to proceed from them. Observing someone using it can bear on their performance with that help.
 
 #### F.0.2.RC:4.3 - State the reconstruction result
 
@@ -110,7 +110,7 @@ If the dependency boundary cannot be recovered, widen the affected inquiry. Loca
 
 For one contribution, a short answer can name the failed promise, supporting or missing passage, affected destination, retained results and next action. Retain a more detailed account only when another user must repeat, compare or rely on it. Its C.2.1 identity follows its claims, named coverage question and effective reference scheme, not a map identifier alone.
 
-Use a fresh reader when familiarity could supply a missing choice or inference. Give the reader the original commission and the information normally available at the point of choice. Obtain their answer before supplying a choice the commission entrusted to them. A desk reconstruction remains useful evidence, but it is not a fresh-reader or actual-enactment result.
+If familiarity suggests an unstated step, remove that help. Show which premise or accessible instruction still warrants the step, or find another way the explanation supports. To establish a loss, show where the remaining directions allow a wrong conclusion or leave no justified way to act with the stated preparation. If the answer depends on an unknown skill, state that dependence. For a claim about what readers actually do unaided, use existing evidence of comparable work first. Seek a fresh response only when the commission requires one or when it could resolve a material question the available evidence leaves open. Give the reader the original commission and ordinary resources. Obtain the answer before suggesting a choice entrusted to them.
 
 ### F.0.2.RC:5 - Archetypal Grounding
 

@@ -6,12 +6,12 @@ section_id: "A.11.OP:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.11.OP/A.11.OP__011_rationale.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.11.OP — Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory"
   - "A.11.OP:10 — Rationale"
-line_start: 32659
-line_end: 32668
+line_start: 32924
+line_end: 32933
 dependencies:
   - "A.10"
   - "A.11"
@@ -40,7 +40,7 @@ A shorter method can cost the team a later choice, the very result it set out to
 
 The three branches distinguish contributions that a step-count screen would confuse. Decision-changing result recognizes exploration and discrimination. Selected realization recognizes deterministic work. Assurance or recoverability preservation recognizes a named relied-on condition. None alone establishes obtainability, net value or an obligation. Existing selection or reliance can settle the need; otherwise the direct choice or demand method completes it. This preserves useful work while allowing a probe that could matter to lose against an available continuation.
 
-The horizon must be substantive and bounded. A next-event horizon hides delayed information value; an indefinite horizon lets hypothetical future usefulness justify everything. The nearest named receiver is the smallest horizon that can carry the reason and the smallest reopen boundary when the use changes.
+Judging only the next event can hide the value of information for a later choice. An unlimited horizon lets hypothetical uses justify any step. One identified use can establish a contribution. To judge the rule, include other uses that could change whether or when to insist on the step. Reconsider conclusions that depend on a changed use. Other grounds can still hold.
 
 The rule coordinates existing decisions, transformations, results, evidence, assurance, and recovery uses. Keeping these objects under their direct patterns preserves FPF layering while giving practitioners one discoverable admission question.
 

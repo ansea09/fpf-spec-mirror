@@ -6,12 +6,12 @@ section_id: "C.45:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.45/C.45__001_intro.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.45 — Design How Signs Guide Thought and Action"
   - "C.45:intro — Intro"
-line_start: 112125
-line_end: 112130
+line_start: 112468
+line_end: 112473
 dependencies:
   - "A.15.11"
   - "A.16.1"

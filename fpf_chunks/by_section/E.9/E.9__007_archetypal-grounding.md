@@ -6,12 +6,12 @@ section_id: "E.9:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.9/E.9__007_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.9 — Design-Rationale Record (DRR) for FPF Content Decisions"
   - "E.9:5 — Archetypal Grounding"
-line_start: 122613
-line_end: 122649
+line_start: 123068
+line_end: 123104
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -46,7 +46,7 @@ An author uses E.8:4.2.1.1 to revise a date-conversion instruction. The practiti
 
 A first working note says: “Choose a standard date card; include source, raw value, order and converted value.” It proposes a form before establishing whether all four entries are independent user inputs or what their arrangement must let the reader do. Turning those words into a completed Decision would hide the open question.
 
-The author starts with the two columns in [E.8 §5.3](https://fpf.tools/E.8:5.3). The cell for the result still admits two readings. Trying to select an output from the raw text alone fails. The supplier difference leads to the source-qualified comparison. This yields a more useful decision question: **which source-to-interpretation connection must the pattern explain, and which expression makes that connection usable without requiring unnecessary repeated entry?** The comparison shows which information must be available and which the user must enter. Removing repeated entry still requires access to the source information.
+The author starts with the two columns in [E.8 §5.3](https://fpf.tools/E.8:5.3). The cell for the result still admits two readings. Trying to select an output from the raw text alone fails. The supplier difference leads to the source-qualified comparison. This yields a more useful decision question: **which source-to-interpretation connection must the pattern explain, and which expression makes that connection usable without requiring unnecessary repeated entry?** The comparison shows what must be available to select the order. Trace what the file, session and converter already supply. Only a missing input that the user has to provide calls for an entry. Removing repeated entry still requires access to the source information.
 
 The author now compares three alternatives for practitioners with the same preparation:
 
@@ -63,7 +63,7 @@ A short decision account can now carry the useful result:
 - **Problem frame:** the existing conversion method is available, but authors lack the worked choice between explanatory comparison and a mandatory record for each conversion.
 - **Decision:** explain how to choose the expression in E.8:4.2.1.2. Show the source-qualified comparison and the conditional reduced view in [E.8 §5.3](https://fpf.tools/E.8:5.3). Choose the date order for each row from the guarantee that covers its source and edition. Use a verified date when it answers the request. If the remaining interpretations yield different dates and no independent evidence settles the date, stop that conversion. Keep any separate request for the order open until it too is settled. Do not prescribe a card for every row or change the converter's subject method.
 - **Rationale:** the different outputs for identical raw text require an interpretation supplied by the applicable source. A juxtaposed comparison teaches this relation. Re-entering a value already supplied by the session is a separate burden with no additional contribution to that local operation. Detached reuse changes that judgement.
-- **Consequences:** keep the guarantee's scope and source return beside the operation; restore row-level context for mixed or separated use. First draft the explanation and the expressions being compared at the named locus. Examine whether the intended reader can recover and apply the selection under the stated preparation. Do not claim observed learning, speed or universal usability from this construction.
+- **Consequences:** keep the guarantee's scope and source return beside the operation; restore row-level context for mixed or separated use. First draft the explanation and the expressions being compared at the named locus. Using only the stated preparation and the information available at each step, show which orders remain possible for each row and whether they or independent evidence settle the date. Repeat for a detached row with only what travels with it and what its recipient can retrieve in time. Do not claim observed learning, speed or universal usability from this construction.
 
 These paragraphs supply the bounded content decision; they are not answers copied into every inspection row. Its exact grounds are the existing E.8 explanation, the stipulated supplier guarantees and the performed comparison. The related conversion operation remains unchanged. No new date kind, source-independent interpretation or general record schema is selected. A changed supplier guarantee reopens the affected interpretation; an actual reader failure would reopen the explanation or its support.
 

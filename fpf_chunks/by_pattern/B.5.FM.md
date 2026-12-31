@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.FM.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.FM — Construct a Model for the Question"
-line_start: 54985
-line_end: 55260
+line_start: 55254
+line_end: 55529
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -41,7 +41,7 @@ Start from what you hope to learn or do. Work back to the people, things and int
 
 A request to “model the system” leaves important work unstated. Which things may change separately? Which interactions matter? What may be treated as fixed? What operation on the proposed description could answer the question?
 
-An early description can hide the decisive relation. A device described by one temperature conceals a heat-transfer restriction inside it. A draining vessel described only by liquid height conceals the effect of trapped air. Counting all possible binary strings ignores a rule that forbids some continuations.
+Two situations can agree on everything an early description records yet require different answers. One temperature can hide a limit on heat transfer inside a device. The same liquid height can accompany different pressures in a vessel. Strings of the same length can admit different continuations (§§5.1–5.3).
 
 A model becomes useful when its selected distinctions and relations permit an inference whose meaning can be returned to the question. Constructing that possibility is part of the reasoning.
 
@@ -149,7 +149,7 @@ When a discrepancy has several possible explanations, retain those possibilities
 
 #### B.5.FM:4.6 - Apply the result and choose the continuation
 
-Return to the choice while it is still open. Which assumption in the calculation could the proposal itself invalidate? Follow its consequences back to the planner (C.43 §4.1.1). For a stock, compare cumulative withdrawals and losses by each time with initial stock and usable arrivals by then, including returns that can be used again. Check the order when events share a recorded time. A final balance can hide an earlier shortfall.
+Return to the choice while it is still open. Trace the proposed change through the interactions in the model. Which assumption could it invalidate, and when would that change the conclusion? Follow its consequences back to the planner (C.43 §4.1.1). For a stock, compare cumulative withdrawals and losses by each time with initial stock and usable arrivals by then, including returns that can be used again. Check the order when events share a recorded time. A final balance can hide an earlier shortfall.
 
 If an inference remains open, tell the specialist which conclusion, explanation or decision needs the missing contribution (A.15.9). Keep the assumptions and reasons for the model choice when others will revise it (C.39, C.36.RP).
 
@@ -257,7 +257,7 @@ Its cost is the work of selecting and connecting distinctions. Keep an adequate 
 
 Model construction and model use often develop together. Trying an operation reveals which distinctions are missing, while the revised distinctions permit another inference. The method therefore keeps selection, relation construction, expression and consequence in one connected reasoning move.
 
-The heat case depends on separating temperatures and locating an intervention along a path. The vessel case requires coupling two interacting media. The counting case creates classes from permitted operations. Their shared method is the construction of an inferentially useful account; their subject premises remain different.
+Keep the first description fixed and try a change that it misses. Would the answer or a permitted next operation change? If so, represent the distinction and derive its consequences under the rules of the subject. This can require separating temperatures along a heat path (§5.1), coupling the changes in two media (§5.2) or splitting a group of prefixes by their legal continuations (§5.3).
 
 B.5 coordinates the overall inquiry. This method develops its model-building contribution. B.5.4 gives a narrower entry when an available concept needs a situational interpretation. C.29 supplies mathematical representation choice. A.3.3, C.16 and A.6.3.RT supply state, measurement and expression construction when those questions occur within model building.
 

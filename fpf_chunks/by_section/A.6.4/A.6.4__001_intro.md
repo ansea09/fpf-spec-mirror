@@ -6,12 +6,12 @@ section_id: "A.6.4:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.4/A.6.4__001_intro.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.4 — EntityOfConcern Retargeting: Judge a Bounded Use Across Different Entities"
   - "A.6.4:intro — Intro"
-line_start: 24187
-line_end: 24204
+line_start: 24450
+line_end: 24467
 dependencies:
   - "A.10"
   - "A.15"
@@ -42,7 +42,7 @@ keywords:
 
 **One-line summary.** A result about one entity can guide a decision about another. Which property must carry over, what may be lost and what do the facts establish here?
 
-**Retargeting in plain terms.** For example, a cabinet’s test results agree with a routing specification on two inputs. Can I use the specification to prepare those checks? Can I certify every route? Each question needs its own grounds (§5).
+**Retargeting in plain terms.** What can I infer about a different subject from the result I have? Start with the use I have in mind. What difference between the subjects could make that inference fail? Agreement on selected tests may suffice to prepare those checks while leaving certification of the whole open (§5).
 
 **Use this when** C.2.1 identifies two epistemes about different entities. A change of model kind, ontology frame, predicates, coordinates or notation gives a reason to check which entity each concerns.
 

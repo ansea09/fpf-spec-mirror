@@ -3,15 +3,15 @@ chunk_kind: "child"
 pattern_id: "C.39.MF"
 pattern_title: "Choose and Reopen a Method Development Focus"
 section_id: "C.39.MF:5"
-section_title: "Archetypal Grounding — EC-417 Release Focus"
+section_title: "Archetypal Grounding — What has to change for a release to go ahead?"
 source_path: "FPF-Spec.md"
-output_path: "by_section/C.39.MF/C.39.MF__007_archetypal-grounding-ec-417-release-focus.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+output_path: "by_section/C.39.MF/C.39.MF__007_archetypal-grounding-what-has-to-change-for-a-release-to-go-ahead.md"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.MF — Choose and Reopen a Method Development Focus"
-  - "C.39.MF:5 — Archetypal Grounding — EC-417 Release Focus"
-line_start: 101183
-line_end: 101217
+  - "C.39.MF:5 — Archetypal Grounding — What has to change for a release to go ahead?"
+line_start: 101526
+line_end: 101560
 dependencies:
   - "A.15.6"
   - "A.3.1"
@@ -21,7 +21,7 @@ dependencies:
 keywords:
 ---
 
-### C.39.MF:5 - Archetypal Grounding — EC-417 Release Focus
+### C.39.MF:5 - Archetypal Grounding — What has to change for a release to go ahead?
 
 In the EC-417 release scenario, eight of twenty releases reopened. The package is commonly called the “release methodology”, so the first proposal is to replace it as one Method.
 

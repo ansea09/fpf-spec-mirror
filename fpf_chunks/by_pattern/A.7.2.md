@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.7.2.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.7.2 — FPF Ontology-Premise Reconciliation"
-line_start: 30690
-line_end: 30928
+line_start: 30955
+line_end: 31193
 dependencies:
   - "A.10"
   - "A.7.1"
@@ -41,7 +41,7 @@ keywords:
 
 Use this pattern when FPF clauses appear to give incompatible answers to the same ontology question or practical decision. A designer can compare a proposed rule with another rule before either has been used. A practitioner investigating disagreement between actual applications can trace the result of each to the clauses, premises and sources used. One material contradiction can warrant reconciliation.
 
-First name the disputed claim and the use it must support. To test the rules, find conditions admitted by both and work out what each would conclude there. For a report of disagreement in practice, recover the actual conclusions in their respective circumstances. A difference of scope resolves the apparent conflict only where it removes the incompatible consequences.
+First name the disputed claim and the use it must support. To test the rules, find conditions admitted by both and work out what each would conclude there. If one procedure must honor both rules, can the performer choose in time across all situations still indistinguishable at each step (§4.1, step 4)? For a report of disagreement in practice, recover the actual conclusions in their respective circumstances. A difference of scope resolves the apparent conflict only where it removes the incompatible consequences.
 
 **Not this pattern when.** A vocabulary difference, unlike source function, or different subject with no shared practical consequence is not a premise conflict. Use `A.7.1` for one engineering ontology defect, `F.19` for wording repair with `C.2.P`/`E.10` for a remaining semantic question, direct evidence-use or formal patterns for missing warrant, and source-currentness patterns for stale editions.
 
@@ -82,8 +82,8 @@ Reconciliation follows each disputed conclusion to its grounds. When the dispute
 3. When the question concerns actual applications, recover the result claim or decision, the facts, the clause or premise applied and the practical consequence for each. Recover dated Work and source-use occurrences to the extent the historical claim needs them. Use A.7.CP reasoning-basis occurrences for claims actually used.
 4. Compare the consequences for the same receiving use. One clause can leave a choice open that the other settles. Check whether both can be honored, including any right each would grant. Where differing scopes remove the conflict, explain the split. A decision that both clauses support in one case can be returned for that case even if their consequences differ elsewhere. A conclusion about compatibility across their shared domain needs grounds covering that domain. If the commission asks whether a procedure can honor both rules in operation, consider what the performer can know when each commitment falls due. Work out what each clause requires at that point. For each situation as it appears to the performer, try one move both clauses permit in all cases that could look that way. Can the work still finish as required in every one of those cases (A.3.2.DE §4.1.1)? Follow every outcome and every choice promised to others. At each later choice regroup the remaining histories by what the person or system choosing then can tell apart. Each group needs a common response, even if an earlier participant knew more. Test the responses together for compatibility and timely completion. If that fails, try other permitted earlier moves, including ones that change what the next performer can learn. To rule out a procedure, account for all the alternatives it could use. If no move works before an irreversible deadline, identify the incompatible demands on that decision and what earlier information, available action or changed timing could resolve them. The two rules can still be in force.
 5. Compare source content through direct evidence, formal-semantics, domain, scope, and currentness patterns. Do not rank source labels.
-6. To propose a distinction, trace each conclusion to the facts that would warrant it. Could the same word refer to different things, such as a part and an item on a list? For a disputed action, find the step each rule would enable or prevent and what must hold for someone to take it. Distinguish how one identifies whom to approach from what makes that party’s decision effective (§5). Use the applicable FPF relations to explain what each act creates or changes. Test them against subject evidence and only the `A7CP-*` claims used by the reconciliation work.
-7. When the comparison establishes a defective clause or subject-pattern decision, repair the smallest affected decision set. Follow the changed rule through the disputed case and check its consequences over the range for which compatible use is claimed. Re-evaluate the affected recorded conclusions under the repaired clauses when the receiving decision relies on them. Where the grounds warrant neither correction, use the appropriate `doNotCompose` or `unresolvedEscalation` result under §4.2.
+6. To propose a distinction, trace each conclusion to the facts that would warrant it. Could the same word refer to different things, such as a part and an item on a list? For a disputed action, find the step each rule would enable or prevent and what must hold for someone to take it. Use the applicable FPF relations to distinguish what an act creates or changes from what its record establishes. For the assignment in §5, compare the grounds for approaching someone with those for treating that party’s decision as effective. Test them against subject evidence and only the `A7CP-*` claims used by the reconciliation work.
+7. When the comparison establishes a defective clause or subject-pattern decision, trace which decisions depend on the faulty step. Try correcting that step alone. Keep each decision whose grounds still hold and repair those left unsupported. Where several repairs work, try leaving out each change in turn and retain it only if the remaining repairs no longer suffice. Follow the changed rule through the disputed case and check its consequences over the range for which compatible use is claimed. Re-evaluate the affected recorded conclusions under the repaired clauses when the receiving decision relies on them. Where the grounds warrant neither correction, use the appropriate `doNotCompose` or `unresolvedEscalation` result under §4.2.
 8. Return one declared result with affected use, stop, and reopen condition.
 
 #### A.7.2:4.2 - Use one closed reconciliation result set
@@ -164,7 +164,7 @@ The source participant is the source episteme and edition consumed. The receivin
 
 For actual ontology-decision `U.Work`, use A.13 for each performer and admit the Work independently under A.15.1. A single jointly performed decision and the use of earlier results from others have different performance histories. For an assignment-bound claim use F.6, matching the holder of the relevant assignment to the participant who actually performed that contribution.
 
-The minimal occurrence needs only those three participants, `useFunction`, `sourceUseScope`, and the maximal continuous interval during which the named Work consumes content from that source episteme for that receiving claim. Look in the decision record or ask the participants which passage they used for this conclusion, how they used it and when. Check the sequence against dated drafts or other evidence of that work. Two mentions a week apart can leave it open whether use continued between them. Citation, access, bibliography membership, prestige, publication status, or co-location alone is insufficient.
+The minimal occurrence needs only those three participants, `useFunction`, `sourceUseScope`, and the maximal continuous interval during which the named Work consumes content from that source episteme for that receiving claim. Look for the passage used, its function and the time of use in the decision record, dated drafts or other evidence of that work. If a gap matters to the finding, ask participants about that step and compare their account with the record. Two mentions a week apart can leave it open whether use continued between them. Citation, access, bibliography membership, prestige, publication status, or co-location alone is insufficient.
 
 If the Work consumes a separately identified claim or content episteme within the source, `sourceContentSliceRef` names that slice.
 
@@ -223,7 +223,7 @@ The dominant biases are prestige hierarchy, forced convergence, and formal-shape
 | `CC-A7.2-4` | Cite the common claim from `A.7.CP` on which the comparison depends. Establish a reasoning-basis occurrence when the conclusion concerns the use of that claim by particular Work. |
 | `CC-A7.2-5` | Every source-use occurrence has the three participants, source and receiving-claim editions, function, claim scope and maximal continuous actual-use interval. Corrected knowledge of that interval does not itself change occurrence identity. Include only qualifiers used or asserted in this reconciliation, with blocked-overread references satisfying §4.3's F.19 conditions. |
 | `CC-A7.2-6` | Evidence, publication, formal semantics, and currentness remain with subject patterns. |
-| `CC-A7.2-7` | The repair reopens the smallest decision set and preserves unrelated FPF decisions. |
+| `CC-A7.2-7` | The repair reopens only decisions whose grounds the defect calls into question (§4.1, step 7) and preserves unrelated FPF decisions. |
 | `CC-A7.2-8` | The result is one of the five declared dispositions with affected use and stop/reopen condition. |
 | `CC-A7.2-9` | Compatibility is demonstrated rather than assumed; context split and non-composition remain valid outcomes. |
 
@@ -233,14 +233,14 @@ The dominant biases are prestige hierarchy, forced convergence, and formal-shape
 |---|---|
 | Rank sources or traditions before naming the receiving claim. | Recover source content, use function, scope, currentness, and consequence. |
 | Rewrite a premise list while dated applications keep yielding conflicting results. | Repair an established defect in the smallest affected method clause or subject-pattern decision, then check the application result. When the grounds warrant neither correction, use the non-convergence result under §4.2. |
-| Force one ontology because shared terminology looks desirable. | Permit `contextSplit` or `doNotCompose` when constructions or uses differ. |
+| Force one ontology because shared terminology looks desirable. | Use `contextSplit` when the claims hold separately and the recipient needs the distinction between scopes. Use `doNotCompose` for a combination the rules exclude for that use (§4.5). |
 | Treat citation, publication, or a completed review dossier as an obtaining source-use relation. | Require consumption by dated decision work for one receiving claim; keep optional content-slice, model-use, currentness, evidence, and disposition records only when this reconciliation uses them. |
 | Let a pattern, source, reader label, system-role kind, or assignment perform reconciliation. | Name the capable practitioner or System performing the reconciliation. For an asserted dated Work occurrence, use A.13 and independent A.15.1 admission, retaining the assignment species and obtaining occurrence required by A.13; add F.6 only if the result needs precise assignment-bound attribution. Neither the kind nor the assignment acts. |
 | Copy the common compact into this method. | Cite `A7CP-*` claims; keep `A.7.CP` as the authoritative source for the claim content and relation definition. |
 
 ### A.7.2:9 - Consequences
 
-The Method can establish compatible co-use, retain scoped alternatives, block composition for a named use, or return an unresolved decision with its reopen condition. Its cost is recovering the source, receiving claim and application facts, including currentness where it affects the comparison. That work is justified by a material conflict and stops at the sufficient scoped result.
+The Method can establish compatible co-use, retain scoped alternatives, block composition for a named use, or return an unresolved decision with its reopen condition. Its cost is recovering the relevant clauses, their grounds and the receiving claim, plus the facts of any actual use at issue, including currentness where it affects the comparison. That work is justified by a material conflict and stops at the sufficient scoped result.
 
 ### A.7.2:10 - Rationale
 

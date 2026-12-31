@@ -6,12 +6,12 @@ section_id: "A.19.USCM:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.USCM/A.19.USCM__004_problem.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19.USCM — Scoring Mechanism"
   - "A.19.USCM:2 — Problem"
-line_start: 43759
-line_end: 43768
+line_start: 44028
+line_end: 44037
 dependencies:
 keywords:
   - "CG-Spec.MinimalEvidence"

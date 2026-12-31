@@ -6,12 +6,12 @@ section_id: "A.19.SelectorMechanism:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SelectorMechanism/A.19.SelectorMechanism__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19.SelectorMechanism — Selection Kernel"
   - "A.19.SelectorMechanism:4 — Solution"
-line_start: 44658
-line_end: 44828
+line_start: 44927
+line_end: 45097
 dependencies:
   - "A.19.CHR"
   - "A.19.CN"
@@ -188,7 +188,7 @@ Two selections may use the same comparison return (A.19.CPM §5.1). For each sel
 
    **Are we choosing one member or a combination?** When the result depends on several members, derive eligible combinations before selection. Trace each required use to the contributions it needs. Try a member or group that supplies one and add partners to cover what remains. Check shared resources, compatibility and the means to recognise the occasion and call on the members in time. If you must reserve a resource before you can tell which use will arise, look for one reservation that permits completion in every case still possible. At each later choice check again with what the person or system deciding then can know. Failure of one combination leaves the others open. A better member in isolation can duplicate a contribution already available. To discard a member from every combination on grounds of substitution, show how to replace it in every relevant combination while preserving eligibility and the required comparison. Must we preserve the best value, a way to attain it or [every winning combination by identity](https://fpf.tools/C.18:4.4.3)? [Compare the resulting alternatives](https://fpf.tools/C.18:4.4.1) on that basis.
 
-   **Do the results settle the selection?** For the full nondominated set among eligible candidates, first apply the independent eligibility rules. A survivor needs every possible dominator ruled out. Each candidate excluded for dominance must have a dominator. With uncertainty, establish the same front throughout the jointly possible outcomes supported by the comparisons. Require at least one such outcome. The dominator of an excluded candidate can vary (C.18 §4.4). Use the relations that the policy and comparison results warrant. If a remaining uncertainty could change the selection, restrict the use as §4.1 permits or abstain.
+   **Do the results settle the selection?** If any one eligible nondominated candidate will do, look for one whose eligibility and freedom from dominance you can establish in every jointly possible outcome. The set of such outcomes must be nonempty. To return just one through `Select`, the declared criteria must also determine which one (§4.1, Law 1). For the full nondominated set among eligible candidates, first apply the independent eligibility rules. A survivor needs every possible dominator ruled out. Each candidate excluded for dominance must have a dominator. With uncertainty, establish the same front throughout the jointly possible outcomes supported by the comparisons. Require at least one such outcome. The dominator of an excluded candidate can vary (C.18 §4.4). Use the relations that the policy and comparison results warrant. If a remaining uncertainty could change the selection, restrict the use as §4.1 permits or abstain.
 
 2. **Threshold discipline (acceptance is not selection).** Acceptance and admission thresholds are not selection criteria: they remain in their governing declarations and are applied only through `SelectEligibility`. Selection-level tie-breakers, `PortfolioMode`, and selected-set constraints may exist, but they MUST be explicit in current criteria or policy refs and bound by the selection application, never hidden as unnamed constants.
 

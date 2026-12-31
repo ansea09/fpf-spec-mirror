@@ -6,12 +6,12 @@ section_id: "C.37.MP:5"
 section_title: "Archetypal Grounding - EC-417 Method Material for Four Uses"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MP/C.37.MP__007_archetypal-grounding-ec-417-method-material-for-four-uses.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.37.MP — Maintain a Method Representation Profile"
   - "C.37.MP:5 — Archetypal Grounding - EC-417 Method Material for Four Uses"
-line_start: 95207
-line_end: 95274
+line_start: 95509
+line_end: 95576
 dependencies:
   - "A.10"
   - "A.3.1"
@@ -56,7 +56,7 @@ The fourth row asks about one completed trial, so its three proposed readings co
 
 In a constructed unchanged-use case, a method engineer relates an existing action-and-stop description for preparation to an evidence-and-limit description for assessment. Their results, source claims, receiving uses and earlier matching observations remain adequate. Inspection establishes the needed shared-source correspondence and shows that each omission is irrelevant to the other action's permitted contribution. The profile and choice are complete without scheduling a user study. Retain the basis only if the receiving use needs later reconstruction.
 
-Now a proposed shorter preparation representation omits an uncommon stop. First check whether another available instruction supplies that stop in time. Suppose it does not and a fresh user’s wrong action would materially change the choice. Suppose a capable receiver, permitted material and a protected preparation window make the discriminating task worth its whole burden: select that task and obtain the receiver's answer before claiming observed usability. If the receiving use requires that stop in this text, the omission alone calls for repair. Observing behavior is a separate question.
+Now a shorter preparation account omits an uncommon stop. If it must state that stop, restore it. Otherwise trace the stop to any applicable rule the preparer can use in time. If the instructions and job facts available at that point fit both a case that requires stopping and one that requires continuing, the preparer needs a way to distinguish them. A successful attempt in one case cannot repair that gap. Suppose instead that another timely instruction settles the choice, but whether a new user notices it in time matters and earlier work cannot tell us. A protected preparation task with the permitted material can then be worth its cost (§4.1, step 8).
 
 #### C.37.MP:5.2 - One decision with accounts of different subjects
 

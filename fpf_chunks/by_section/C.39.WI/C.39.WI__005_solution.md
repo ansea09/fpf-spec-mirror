@@ -6,12 +6,12 @@ section_id: "C.39.WI:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WI/C.39.WI__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
   - "C.39.WI:4 — Solution"
-line_start: 101314
-line_end: 101503
+line_start: 101657
+line_end: 101846
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"
@@ -107,7 +107,7 @@ Conversely, a newly available agent can make a professional result obtainable wi
 
 For a source or framework adequacy question, recover the problems the source addresses, how it teaches people to solve them, when the ways work and how they fit together. Do this before dividing the work among the familiar topics or specialists. Compare those contributions with the available explanations and intended reader preparation. Which conclusions and choices can the reader recover from the common explanation? Set the illustrations aside. If the reader still has to invent a connection, work out how the contributions fit. When practitioners choose the combination as a method in its own right, [give the whole its own pattern](https://fpf.tools/E.4.CM:4.5).
 
-**What would reveal a lost contribution?** In the original practice, trace an achievement back to a choice or inference the practitioner must make. At the first step that needs the source’s contribution, set its answer aside. Try changing a fact that step relies on. Use the difference it makes to what the practitioner can derive, devise or justify to design the test ([C.39.SMS §4.1](https://fpf.tools/C.39.SMS:4.1)). Construct situations in the assigned range that look alike under the proposed explanation. Vary what the source relied on at that step. Include whatever else has to change with it. If you change only the way the situation is described, check separately what the practitioner could still recognise. Can the practitioner still choose or explain what is needed in each? Include a use outside a proposed restriction if the source still covers it. When several responses are allowed, test for a common acceptable one across all situations the practitioner cannot distinguish. Check separately any promise to preserve every option or explain the difference. Restore the missing distinction where the choice is made. [Repeat the comparison](https://fpf.tools/C.39.SQ:4.5) with the old and new accounts (§5.2).
+**What would reveal a lost contribution?** In the original practice, trace an achievement back to a choice or inference the practitioner must make. At the first step that needs the source’s contribution, set its answer aside. Try changing a fact that step relies on. Use the difference it makes to what the practitioner can derive, devise or justify to design the test ([C.39.SMS §4.1](https://fpf.tools/C.39.SMS:4.1)). Construct situations in the assigned range that look alike under the proposed explanation. Vary what the source relied on at that step. Include whatever else has to change with it. If only the description changes, reconstruct the choice and its grounds from each version with the same preparation and access. Can you replace each step the old account supplied, without assuming the reader has already learnt it? To establish a loss, find a permitted starting point from which the old explanation works but every available route in the new one lacks a necessary input or operation. Check also whether the new wording admits a choice the old rule excluded. Can the practitioner still choose or explain what is needed in each? Include a use outside a proposed restriction if the source still covers it. When several responses are allowed, test for a common acceptable one across all situations the practitioner cannot distinguish. Check separately any promise to preserve every option or explain the difference. Restore the missing distinction where the choice is made. [Repeat the comparison](https://fpf.tools/C.39.SQ:4.5) with the old and new accounts (§5.2).
 
 A few successful cases support those cases; they cannot establish that an assigned field or source repertoire is covered. Known constituent Methods also do not settle whether a new domain framework or a better organized explanation would improve use.
 

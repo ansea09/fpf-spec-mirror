@@ -6,12 +6,12 @@ section_id: "C.41.TF:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.TF/C.41.TF__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.41.TF — Construct a Checklist Template That Preserves Its Questions"
   - "C.41.TF:5 — Archetypal Grounding"
-line_start: 108986
-line_end: 109022
+line_start: 109329
+line_end: 109365
 dependencies:
   - "C.37"
   - "C.41"
@@ -50,7 +50,7 @@ If entries are recorded at 10:12, that time describes the recording. A split vie
 
 **Did assembly finish in time (§4.2)?** It was planned for 10:06. A courier needs to know if the set was assembled by 10:08, inclusive. The packer saw it still loose at 10:05 and assembled at 10:10. Assume it started loose and stayed assembled once packed. The packer enters both observations at 10:12. Assembly at 10:07 and assembly at 10:09 fit the same entries and call for different answers. Keep “assembled at inspection” and “assembled by the deadline” separate. If a dated seal record establishes that packing finished at 10:07, it settles the second question too. Now allow reopening. The seal record can still settle whether the set was ever assembled by the deadline. Check separately whether it was ready at collection.
 
-An assembly row copied from the wording row could still show all three positive verdicts. For a fresh test, leave the set unpacked while the wording still matches. A truthful view now shows a positive wording comparison and a negative assembly observation. The packer assembles the set if assembly is due. A request for its current state may require only the report. This contrast tests one copying error. Apply §4.3 to the rest of the permitted entries.
+An assembly row copied from the wording row could still show all three positive verdicts. Consider a permitted entry for a set still unpacked although the wording matches. A truthful view now shows a positive wording comparison and a negative assembly observation. The packer assembles the set if assembly is due. A request for its current state may require only the report. This contrast tests one copying error. Apply §4.3 to the rest of the permitted entries.
 
 Suppose a mark in the app also notifies the printer and releases the file. A truthful “matches v3” answer does not, by its meaning alone, select distribution of v3. Give the authorised person a separate release control when the decision remains theirs (§4.3).
 

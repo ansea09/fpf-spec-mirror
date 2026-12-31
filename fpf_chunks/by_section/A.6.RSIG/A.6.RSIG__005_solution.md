@@ -6,12 +6,12 @@ section_id: "A.6.RSIG:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RSIG/A.6.RSIG__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.RSIG — Recognition Signatures: Find the Defining Episteme for a Description"
   - "A.6.RSIG:4 — Solution"
-line_start: 16597
-line_end: 16731
+line_start: 16768
+line_end: 16902
 dependencies:
   - "A.6"
   - "A.6.P"
@@ -100,7 +100,7 @@ Use this sequence when authoring or reviewing one recognition-signature repair:
    lexical repair, or cross-pattern comparison, apply the appropriate neighboring pattern instead of
    stretching `A.6.RSIG`.
 
-Try the short cue in the intended setting. Which passage would the reader inspect first, and what support would they find there for each condition the cue asserts? Check both directions. The cue may accurately quote the passage yet leave out a restriction the reader needs to choose. A cue can name all the right restrictions and cite a passage that establishes only some of them. Correct the cue or the reference and try again. To learn what readers actually recognize without help, observe their first choice before revealing the passage.
+From the short cue, its available surroundings and the conventions the reader knows, derive which passages fit the question. If different first inspections remain possible, check what would justify choosing among them (§4.2.2). Which conditions in the cue does the cited passage establish? Check both directions. The cue may accurately quote the passage yet leave out a restriction the reader needs to choose. A cue can name all the right restrictions and cite a passage that establishes only some of them. Correct the cue or the reference and try again. For a question about actual unaided recognition, look first for records of the initial choice and help available then. Observe a new choice before revealing the passage only if that evidence is needed and the new occasion can answer the question.
 
 ##### A.6.RSIG:4.2.2 - Which account does a fragment point to?
 
@@ -112,7 +112,7 @@ A phrase can fit several descriptions, even in notes you wrote yourself. If you 
 
 #### A.6.RSIG:4.3 - Common uses
 
-Compare the recognition needed for a [boundary condition](https://fpf.tools/A.6.RSIG:5.1), an [interface](https://fpf.tools/A.6.RSIG:5.2) and a [method](https://fpf.tools/A.6.RSIG:5.3). In each setting, recover the question before turning to the description.
+Compare the recognition needed for a [boundary condition](https://fpf.tools/A.6.RSIG:5.1), an [interface](https://fpf.tools/A.6.RSIG:5.2) and a [method](https://fpf.tools/A.6.RSIG:5.3). In each setting, recover the question before turning to the description. For each use below, follow §4.1 with just the words, conventions and references available at first contact. Derive what they identify and which alternatives they leave open.
 
 - **boundary-description recognition**: can one reader recover what one
   boundary-presented description is for before the reader needs to classify its

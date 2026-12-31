@@ -6,12 +6,12 @@ section_id: "C.37.MP:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MP/C.37.MP__002_use-this-when.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.37.MP — Maintain a Method Representation Profile"
   - "C.37.MP:0 — Use This When"
-line_start: 95095
-line_end: 95115
+line_start: 95397
+line_end: 95417
 dependencies:
   - "A.10"
   - "A.3.1"
@@ -26,7 +26,7 @@ keywords:
 
 Use this pattern when a person, team or other system needs to work out whether one or more accounts of a Method or proposed method can serve several uses. One person may need a reminder while doing the work and a full explanation when learning to vary it. What must each be able to do with the material available at the time? Follow one step in their work back to the instruction, example or observation they would need (§4.1).
 
-The first useful result is one complete use selection in a Method representation profile. Name the Method or candidate status and source edition, receiver, action, needed Method claims, direct basis, applicable reliance and receiving conditions, material loss, disposition and return. Retain the complete C.37 group in its owning profile row when a later use needs it; an immediate sufficient selection needs no new record or standalone duplicate.
+Start with one complete use selection. To see what carries over, take a claim it uses and trace what another user, or the same user at a different step, needs from that claim (§4.4). Name the Method or candidate status and source edition, receiver, action, needed Method claims, direct basis, applicable reliance and receiving conditions, material loss, disposition and return. Retain the complete C.37 group in its owning profile row when a later use needs it; an immediate sufficient selection needs no new record or standalone duplicate.
 
 Use `C.37` or the applicable direct pattern and stop when only one action is current and no Method-specific cross-use profile is needed. Do not use C.37.MP to select representations for an arbitrary entity, format unchanged content, establish publication or access, or create a collection or selected structure. C.37.MP begins only when the missing result is the Method-specific organization of independently governed, use-bounded selections around one MethodDescription or candidate account.
 

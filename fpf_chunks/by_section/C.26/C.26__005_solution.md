@@ -6,12 +6,12 @@ section_id: "C.26:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26/C.26__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.26 — Quantum-Like Modeling Lens"
   - "C.26:4 — Solution"
-line_start: 74054
-line_end: 74297
+line_start: 74331
+line_end: 74574
 dependencies:
   - "A.10"
   - "A.15"
@@ -186,7 +186,7 @@ Math reveal sequence:
 
 | Mathematical-formality class | Use | Form |
 | --- | --- | --- |
-| M0 - no math | Everyday FPF use. | Give the QL-lite note in ordinary language. What was observed? Would treating this as a passive reading change the inference? State the supported use and where to stop. Retain a QL-lite conclusion only on the grounds in §4. |
+| M0 - no math | Everyday FPF use. | State which inference is at issue, what it assumes about the observations and what the ordinary account settles. In a QL-lite note explain which construction fails under those assumptions and what follows for the intended use. Retain a QL-lite conclusion only on the grounds in §4. |
 | M1 - structural sketch | A reader needs to see why ordinary comparison or export fails. | Diagram or table: probes, frames, carriers, export loss, unsupported comparison. |
 | M2 - small formal construction | Work a conditional consequence or examine a disputed step on a small model. | A finite-state, matrix or instrument-like construction, with the conclusion and assumptions it establishes. |
 | M3 - decision-bearing formal model | A decision relies on a model's adequacy beyond the small conditional construction. | The assumptions, alternatives and validation needed by that decision, with their failure conditions. |
@@ -279,7 +279,7 @@ Interchanging P and Q leaves it unchanged. Averaging over the same mixture prese
 
 For a proposed common disagreement probability `s`, the missing probability of no then yes in BA must be `s − (b − v)`. Among those answering no to B first, the predicted share answering yes to A is therefore `(s − b + v)/(1 − b)` if `b < 1`. Apply the formula at both ends of the overlap to retain the entire range. When B always receives yes first, BA already supplies its disagreement probability and there is no such group to question.
 
-**Would a respondent give the same answer again?** Two accounts can agree on every pair and on the QQ equality. Keep the same initial preparation, questions and projective update for a third question. Ask ABA and BAB, recording **all** answers even after a no. Let eₐ and eᵦ be the probabilities, over all starts in the respective orders, of changing the answer to the repeated question. For any particular pair of answers let x and y be their probabilities in AB and BA. Match answers **by question** when reversing the order. Under these assumptions,
+**Would a respondent give the same answer again?** Two accounts can agree on every pair and on the QQ equality. Keep the same initial preparation, questions and projective update for a third question. Consider ABA and BAB with **all** answers retained, even after a no. Derive the restrictions on both sequences before deciding whether to ask again. Let eₐ and eᵦ be the probabilities, over all starts in the respective orders, of changing the answer to the repeated question. For any particular pair of answers let x and y be their probabilities in AB and BA. Match answers **by question** when reversing the order. Under these assumptions,
 
     2(√x − √y)² ≤ eₐ = eᵦ ≤ 2s(1 − s) ≤ 1/2.
 
@@ -293,5 +293,5 @@ If only an interval for s is available, use its point closest to 1/2 for the lar
 
 **Choose the next observation.** A bound from a single pair can suffice, even when the other pairs were screened out. A pair whose probability changes on reversal requires some failures to repeat under this projective update. An ordinary rule can use the same tables for the first two answers and simply recall the first when asked again. Decide whether to recover an omitted second answer or to observe a third by comparing what these procedures would distinguish (§5.2). If the third question changes expectations from the outset, first establish which earlier probabilities still apply.
 
-Arrange comparable fresh starts, assign order independently of preparation and complete the chosen sequences when feasible. Check the effects of the announced procedure, nonresponse and sampling uncertainty before comparing the predicted rates with observations. If continuation would itself change the earlier answers, test the new procedure on its own terms. Agreement leaves other mechanisms possible, including classical instruments (§11.1). Use §12b for reliance on the model and C.28 for a claim about the effect of changing the procedure.
+For an empirical comparison, first check existing records for comparable starts, order assigned independently of preparation and the answers the test needs. If a further observation can still change the conclusion, arrange comparable fresh starts, assign order independently of preparation and complete the chosen sequences when feasible. Check the effects of the announced procedure, nonresponse and sampling uncertainty before comparing the predicted rates with observations. If continuation would itself change the earlier answers, test the new procedure on its own terms. Agreement leaves other mechanisms possible, including classical instruments (§11.1). Use §12b for reliance on the model and C.28 for a claim about the effect of changing the procedure.
 

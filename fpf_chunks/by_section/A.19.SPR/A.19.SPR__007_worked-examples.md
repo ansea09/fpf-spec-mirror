@@ -6,12 +6,12 @@ section_id: "A.19.SPR:5"
 section_title: "Worked examples"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SPR/A.19.SPR__007_worked-examples.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19.SPR — Repair State and Status Wording"
   - "A.19.SPR:5 — Worked examples"
-line_start: 41129
-line_end: 41164
+line_start: 41398
+line_end: 41433
 dependencies:
   - "A.10"
   - "A.16"
@@ -67,7 +67,7 @@ For replay, make the plan, item, intended performance, criterion, input facts, r
 
 **Before:** “The source posture is good.”
 
-**After:** “We need to qualify a TS-2 cold start at −15 °C. Edition E2 supported a sensor error bound of 0.8 °C at that temperature. Under E3 the range for that bound starts at −10 °C. For this release, check whether the particular unit has evidence from the new calibration method at −15 °C.” A.10.1:5.1 shows which units already have that evidence.
+**After:** “We need to qualify a TS-2 cold start at −15 °C. Edition E2 supported a sensor error bound of 0.8 °C at that temperature. Under E3 the range for that bound starts at −10 °C. For this release, check whether the particular unit has evidence from the new calibration method at −15 °C.” When a source changes, trace the altered claim to the uses that relied on it and check their present grounds (A.10.1 §4.1). In §5.1 of that pattern, even a unit with the same numerical bound can now depend on different evidence.
 
 When the decision relies on the earlier claim from E2, assess that claim’s currentness under B.3.4 using the premises and time limits that matter to this use. Preserve source and result identities when the receiving operation depends on them.
 

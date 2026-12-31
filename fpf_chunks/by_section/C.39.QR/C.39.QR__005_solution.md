@@ -6,12 +6,12 @@ section_id: "C.39.QR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.QR/C.39.QR__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.QR — Return Results to the Original Question"
   - "C.39.QR:4 — Solution"
-line_start: 99839
-line_end: 100025
+line_start: 100182
+line_end: 100368
 dependencies:
   - "C.11.DUA"
   - "C.39"
@@ -123,7 +123,7 @@ Carry a conclusion to the original subject only through the applicable relation 
 
 Ask what could have produced the same result. To accept a model for use, check its assertions against the intended use. To credit an agent with developing it, compare the choices that agent made with what the assignment, available models and help already supplied. An adequate result can leave authorship and even who applied the rule open. Recover who first noticed a reason to look, who framed the question, who devised or selected the operation and who performed it. Use evidence available from each occasion. Which alternatives remained when the participant acted? What did earlier instructions, exchanges or the form of the task already settle? Credit the choices the evidence identifies ([§5.4](https://fpf.tools/C.39.QR:5.4)).
 
-**Can the performer do it again?** Decide which choice you need them to make on changed work. Give them the means they will have then. Leave that choice open and observe the first attempt before supplying a suggestion. For a claim about how they devise methods, vary the work so the candidate approaches would lead to different first moves or different reasons for accepting one ([C.39 §4.3.4.10](https://fpf.tools/C.39:4.3.4.10)). A successful repetition on the earlier task can still depend on remembering the earlier choice. A fresh performance can establish a present ability while leaving the origin of the earlier result open.
+**Can the performer do it again?** Decide which choice you need them to make on changed work. Look for comparable work in which that choice remained open and they had the means they will have then. If the evidence leaves a consequential question about performance open, observe a first attempt under those conditions before supplying a suggestion. For a claim about how they devise methods, vary the work so the candidate approaches would lead to different first moves or different reasons for accepting one ([C.39 §4.3.4.10](https://fpf.tools/C.39:4.3.4.10)). A successful repetition on the earlier task can still depend on remembering the earlier choice. A fresh performance can establish a present ability while leaving the origin of the earlier result open.
 
 **What can one case settle?** A feasible design can establish that the specified performance is possible in the model. One verified occurrence can establish that it was achieved in the stated circumstances. To refute a claim about every permitted design, find a design that lacks the property and show that the relevant rule permits it. Showing that a prohibited design would fail leaves the claim about permitted designs open. A simulated failure can expose a defect in a design argument. Reporting an actual failure calls for evidence from the installation concerned.
 
@@ -143,7 +143,7 @@ Try using the result for each purpose the request covers. Work back from what ea
 
 **Could separate approvals settle this?** Suppose the whole passes exactly when all reviewers approve. For each reviewer find the local reports possible in satisfactory work, including any other evidence they can use. Could a failure give every reviewer such a report, perhaps from a different satisfactory whole each time? Apply [the test for separate approvals](https://fpf.tools/C.39.RQ:4.1.1). If so, no such separate checks can refuse that failure and pass every satisfactory whole. Include all the ways the parts can occur together and any differences in the instructions reviewers receive.
 
-Now have one reviewer compare all the reports together. For each failure ask whether any satisfactory whole could produce that same combination of reports. If none could, the comparison exposes that failure. If one could, seek evidence beyond those reports ([C.39.RQ §5.2](https://fpf.tools/C.39.RQ:5.2)).
+Now suppose one reviewer can use all the reports together. For each failure ask whether any satisfactory whole could produce that same combination of reports. If none could, the reports together distinguish that failure. To detect it in practice, establish how the reviewer can recognise such combinations in time. If a satisfactory whole could produce those reports, seek evidence beyond those reports ([C.39.RQ §5.2](https://fpf.tools/C.39.RQ:5.2)).
 
 **What must hold throughout?** Find out what has to be available for the work to continue. Include what a rule or agreement says must be available even when nobody uses it. Locate the times when the promised coverage, the needs of the work or the available contributions can change. With finitely many changes, check each interval of constant conditions and the instants of change themselves. Count only contributions that can be supplied together at that time. Where commitments continue, resources serve several uses or transfers take time, find one feasible arrangement across the intervals (§5.2). For varying conditions within an interval, establish coverage throughout it. Use C.39:4.2–4.5 for a missing way of obtaining a contribution and C.39.WA for an explanation of the whole.
 

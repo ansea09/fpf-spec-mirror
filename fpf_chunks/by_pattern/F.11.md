@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.11.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.11 — Distinguish Method, MethodDescription, Work and Outputs"
-line_start: 149351
-line_end: 149593
+line_start: 149807
+line_end: 150049
 dependencies:
   - "A.13"
   - "A.15"
@@ -128,7 +128,7 @@ Name the episteme, the one admitted Method that is its exact `EntityOfConcern` a
 
 Several epistemes may each concern the same Method. One episteme may concern one admitted composite Method, while a document or publication may present several separately identified epistemes; one MethodDescription episteme never has several Methods as its `EntityOfConcern`.
 
-Saying that the episteme *describes* the Method is A.3.2's plain shorthand for this membership judgement. Approval remains a separate claim and is not evidence that Work occurred or succeeded.
+Saying that the episteme *describes* the Method is A.3.2's plain shorthand for this membership judgement. Approval is a separate claim. To use it as evidence of performance or success, establish what had to be shown for approval and whether those grounds held for the Work in question (F.10 §4.7).
 
 #### F.11:6.3 - Which Work occurred?
 
@@ -247,7 +247,7 @@ The Method is triage-first incident handling; the MethodDescription is the playb
 **Constrains:**
 
 - **F.4 and F.6:** a local system-role kind, its description, an assignment, and performed-Work attribution remain distinct from Method, MethodDescription, Work, and output.
-- **F.5:** use distinct designations when one source expression hides different subjects. Add a Plain counterpart only when it helps the intended reader and retains the same subject.
+- **F.5:** use distinct designations when one source expression hides different subjects. Add a Plain counterpart when the intended readers need it to recognise the same subject in terms they already know. Check which cases each name includes and excludes (F.5).
 - **F.7 and F.9:** compare exact local claims or F.17 cells and cite F.9 only when a semantic relation obtains. A shared heading creates no identity, relation, or use licence.
 
 **Used by.** Part C examples and the A.3, A.15, and B.1.5 method-and-work stack. Every MethodDescription membership judgement, enactment, performed-Work attribution, description use, observation, output, evidence use, or publication claim still uses the pattern that defines or tests it.
@@ -274,7 +274,7 @@ The Method is triage-first incident handling; the MethodDescription is the playb
 
 #### F.11:15.2 - Regression
 
-* **RSCR-F11-E01 (description update).** A later edition leaves past Work unchanged. Can the reader still tell what grounds any claim about the edition actually used?
+* **RSCR-F11-E01 (description update).** A later edition leaves past Work unchanged. Trace each claim of actual use to the instructions that reached the performer and guided that Work (§6.5). Agreement with an instruction shared by both editions leaves the choice of edition open.
 * **RSCR-F11-E02 (source drift).** When wording changes, recheck the affected citations, F.9 relations and conclusions that relied on the earlier meaning.
 * **RSCR-F11-E03 (status drift).** New statuses do not migrate between description and Work outcome without a new direct claim.
 * **RSCR-F11-E04 (output growth).** Added output detail does not erase or replace Work.

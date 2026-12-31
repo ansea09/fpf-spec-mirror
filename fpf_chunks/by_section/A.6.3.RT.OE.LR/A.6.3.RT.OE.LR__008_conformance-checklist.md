@@ -6,12 +6,12 @@ section_id: "A.6.3.RT.OE.LR:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT.OE.LR/A.6.3.RT.OE.LR__008_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.3.RT.OE.LR — Express and Reconstruct a Line of Reasoning"
   - "A.6.3.RT.OE.LR:7 — Conformance Checklist"
-line_start: 23661
-line_end: 23668
+line_start: 23910
+line_end: 23918
 dependencies:
   - "A.6.3.NAR"
   - "A.6.3.RT.OE"
@@ -24,8 +24,9 @@ keywords:
 ### A.6.3.RT.OE.LR:7 - Conformance Checklist
 
 * Which differences between lines of reasoning through the same material matter here? For what use?
-* After formalizing a method and explaining it again, could someone still learn how to obtain a proposed answer? Can they still make each choice at the point where it was needed?
-* Can the recipient recognise the turn in time, with the grounds and alternatives the work allows?
+* When putting mathematics into words, what does the practitioner have to recognise, assume, find or invent? How do you know which of these the reader can recover?
+* If the reader must devise a proposal, show how to obtain one from the explanation and the assumed skills before the answer is known (§4.4.1). Where the practitioner has a choice, how can they still make it at the point required?
+* At the first move that depends on the turn, what identifies it in time? Which grounds and alternatives can the recipient recover then (§4.4)?
 * What did the expression settle, what did the interpreter contribute, and what remains unknown?
 * Which change would disclose a different reading? Could all the steps you attribute to the author have belonged to one attempt? What evidence places them there?
 

@@ -6,12 +6,12 @@ section_id: "C.32.ADA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ADA/C.32.ADA__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.ADA — Architecture Decision Adequacy Scales"
   - "C.32.ADA:4 — Solution"
-line_start: 93279
-line_end: 93346
+line_start: 93581
+line_end: 93648
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -120,5 +120,5 @@ Use these as ordinary defaults. A project can declare stricter stop conditions. 
 
 #### C.32.ADA:4.4 - Locate the repair
 
-For each unsupported use, find the first point where the reader lacks a necessary fact, permission or instruction. Compare what the decision settles with what its publication makes available in time. If the decision supplies what is missing, restore the reader’s authorised access to it or identify who could do so. Otherwise identify who can supply it or settle the open question. Recheck the findings that depended on the change (§§4.2–4.3). See the complete OrderFlow evaluation in §5.
+For each unsupported use, find the first point where the reader lacks a necessary fact, permission or instruction. Compare what the decision settles with what its publication makes available in time. If the decision supplies what is missing, check whether the reader could find and apply it at that point. Restore authorised access or revise how the record leads the reader to the instruction (C.32.ADR §4). Where the decision itself leaves a gap, identify who can supply the missing contribution or settle the open question. If the required provisions cannot be used together, identify which ones conflict and who could reconcile them. Recheck the findings that depended on the change (§§4.2–4.3). See the complete OrderFlow evaluation in §5.
 

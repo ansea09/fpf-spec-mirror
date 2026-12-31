@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.3.5.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.3.5 — KindAT — Intentional Abstraction Facet for Kinds (K0…K3)"
-line_start: 63371
-line_end: 63524
+line_start: 63644
+line_end: 63797
 dependencies:
   - "A.2.6"
   - "C.2.2"
@@ -110,7 +110,7 @@ Teams need a quick answer to a planning question: is this local kind intended as
 | Decision area | K0 | K1 | K2 | K3 |
 | --- | --- | --- | --- | --- |
 | declaration work | identity/cohort criterion when reuse needs it | behavioral acceptance criterion | explicit invariant-bearing signature | equivalence-invariant signature |
-| assurance work | candidates and slices | behavioral diversity | subkind and boundary coverage | equivalence witnesses |
+| assurance work | candidates and slices | behavioral diversity | subkind and boundary coverage | equivalence for the intended use, including any freedom to make further changes (§3.4) |
 | bridge expectation | instance correspondence | pattern correspondence | kind/order correspondence | equivalence-preserving correspondence |
 | refactoring cue | identify a stable kind only when a reusable criterion appears | crystallize a stable criterion when warranted | maintain order and signature continuity explicitly | keep the equivalence notion explicit |
 
@@ -141,7 +141,7 @@ These are planning cues, not default F values, R values, classification results,
 
 #### C.3.5:7.1 - Fast rubric
 
-- Concrete exemplars or a bounded cohort suggest K0.
+- K0 fits when the planned work depends on the identities of named instances or on a curated roster (§3.1). A few examples can also illustrate a kind defined by an invariant.
 - Behavioral obligations with few stable global invariants suggest K1.
 - Explicit invariant-bearing criteria and a reviewed local order suggest K2.
 - An explicit, load-bearing equivalence notion suggests K3.

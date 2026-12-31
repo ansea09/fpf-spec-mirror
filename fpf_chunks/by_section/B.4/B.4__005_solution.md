@@ -6,12 +6,12 @@ section_id: "B.4:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.4/B.4__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.4 — Coordinate Repeated Adaptation (Canonical Evolution Loop)"
   - "B.4:4 — Solution"
-line_start: 51726
-line_end: 51810
+line_start: 51995
+line_end: 52079
 dependencies:
   - "A.12"
   - "A.15.1"
@@ -26,7 +26,7 @@ keywords:
 
 ### B.4:4 - **Solution**
 
-Begin with what the recipient needs to establish, decide or change. Do they need a recommendation, a rule for later decisions, evidence of what happened or a change put into use? An existing result can settle a question about what is known. Keep any promised observation, trial, publication or deployment. When designing feedback, start from the commission before consulting examples. Identify the decisions already supplied. Make the remaining choices entrusted to you. To assess unaided choice, obtain the first attempt before showing examples.
+Begin with what the recipient needs to establish, decide or change. Do they need a recommendation, a rule for later decisions, evidence of what happened or a change put into use? An existing result can settle a question about what is known. Keep any promised observation, trial, publication or deployment. When designing feedback, start from the commission before consulting examples. Identify the decisions already supplied. Make the remaining choices entrusted to you. To assess the design, derive what its participants can decide in time from what they will know (§4.3). For a claim about a designer’s own unaided choices, look first for work done before a hint or example supplied them. If their ability still matters and remains open, obtain an attempt before offering that help.
 
 Work back from what the recipient will do with the answer. When the scope or model is yours to choose, ask what difference in the subject could change the action or the ground the recipient needs. Whose use is affected? Hold one component’s behavior fixed and vary where, when or alongside what else it is used. Would the decision about the whole change? Hold an overall reading fixed and vary how it arises across parts or occasions. Would a different participant have to act, or would the stated reason cease to hold? Follow the relevant links in each direction until the decision and its grounds are preserved. A rule about each part, dependence of one use on another and an outcome of their combination can require different evidence. A direct ground about the whole can settle the question without reconstructing its parts.
 

@@ -6,12 +6,12 @@ section_id: "C.25:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 73703
-line_end: 73711
+line_start: 73980
+line_end: 73988
 dependencies:
   - "A.15"
   - "A.18"
@@ -39,8 +39,8 @@ keywords:
 
 | Anti-pattern | What it looks like | How FPF prevents it |
 |---|---|---|
-| **One-number `-ility`** | `Resilience = 82` with no declaration of what is being measured and what scope/scenario is intended. | `CC-C.25-2` requires a Q-Bundle when the family is composite. |
+| **One-number `-ility`** | `Resilience = 82` with no declaration of what is being measured and what scope/scenario is intended. | Fix the subject and ask what could still fail at that value (§13). If one Characteristic suffices, give its meaning, Scale and scope. Otherwise state how the necessary contributors combine (`CC-C.25-2`). |
 | **Scope as metric** | The claim treats wider applicability as a higher quality value rather than as a larger USM set. | `CC-C.25-3` keeps scope set-valued and non-CHR. |
 | **Mechanism equals quality** | Presence of a mechanism or certificate is reported as if it were the measurement itself. | `CC-C.25-4` keeps mechanism/status slots distinct from measures. |
-| **Ambiguous guard** | The reader cannot tell which coverage, thresholds, windows or mechanisms make the claim true. | Make those conditions and their kinds recoverable, in ordinary prose or explicit slots. |
+| **Ambiguous guard** | Readings allowed by the claim and its stated conventions differ over coverage, thresholds, windows or mechanisms. | Apply each reading to the same admissible arrangements (§13). State the conditions and their kinds in prose or explicit slots wherever the claim or its required grounds differ. |
 

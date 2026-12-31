@@ -6,12 +6,12 @@ section_id: "A.15.2:10"
 section_title: "Lowering, repair, and refresh conditions"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.2/A.15.2__016_lowering-repair-and-refresh-conditions.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.2 — U.WorkPlan: Plan Content for Coordinating Future Work"
   - "A.15.2:10 — Lowering, repair, and refresh conditions"
-line_start: 35140
-line_end: 35149
+line_start: 35407
+line_end: 35416
 dependencies:
   - "A.10"
   - "A.15"
@@ -60,7 +60,7 @@ keywords:
 
 ### A.15.2:10 - Lowering, repair, and refresh conditions
 
-Lower a candidate `U.WorkPlan` claim when the reader cannot identify one present EntityOfConcern, the effective `ReferenceScheme`, the horizon, one substantive `PlanItem`, or its intended-performance designator well enough to coordinate the intended work. Keep other participants in the ClaimGraph. Split only when combining independent subjects makes the selected EntityOfConcern untruthful or breaks the intended identity or comparison use under C.2.1. Retain independently usable content and any other established claims; do not claim a conforming WorkPlan without its membership basis.
+From the plan’s claims and their effective interpretation, identify the present EntityOfConcern, `ReferenceScheme`, horizon and at least one `PlanItem` meeting §4.1. Match that item’s intended performance and constraints to the allocation, order or other choice they settle. Limit the `U.WorkPlan` claim if a membership premise lacks support. If the plan supports it but the recipient lacks a needed reference or instruction, restore that access for the intended use. Keep other participants in the ClaimGraph. Split only when combining independent subjects makes the selected EntityOfConcern untruthful or breaks the intended identity or comparison use under C.2.1. Retain independently usable content and any other established claims; do not claim a conforming WorkPlan without its membership basis.
 
 When intended-work content changes, revise the affected claims and reconsider dependent coordination or comparison uses. A change to ClaimGraph, present EntityOfConcern or effective reference scheme identifies another C.2.1 episteme. Test `EpistemeEditionRelation` separately: established continuity supports an edition claim, an established negative result excludes it, and absent evidence leaves it unresolved. A replacement use can be selected without settling historical continuity. A file, layout, ticket key or revision label alone establishes neither reidentification nor continuity.
 

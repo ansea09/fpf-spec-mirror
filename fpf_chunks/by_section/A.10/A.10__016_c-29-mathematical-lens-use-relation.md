@@ -6,12 +6,12 @@ section_id: "A.10:10b"
 section_title: "C.29 mathematical-lens use relation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.10/A.10__016_c-29-mathematical-lens-use-relation.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.10 — Evidence Graph Referring: Claim-Bound Evidence and Provenance Graph"
   - "A.10:10b — C.29 mathematical-lens use relation"
-line_start: 31886
-line_end: 31889
+line_start: 32151
+line_end: 32154
 dependencies:
   - "A.10"
   - "A.13"
@@ -52,5 +52,5 @@ keywords:
 
 ### A.10:10b - C.29 mathematical-lens use relation
 
-Trace the mathematical argument back to the subject facts and rules it uses. For a count, establish what counts as one item. To count eligible items exactly from entries, check that each eligible item contributes once and only eligible items contribute. Allow for several entries describing one item and for a single entry covering several items. Recover the mathematical correspondence and application conditions on which the evidence use depends. Use an adequate domain result directly; use C.29 only when a separate representation, transfer or reliance question remains. A.10 may cite the resulting episteme and record its provenance, currentness, bounded reliance, and later use; an A.10 graph edge does not establish the correspondence. Use C.16 when measurement construction is the question and B.3 only when a named assurance claim is current.
+Trace the mathematical argument back to the subject facts and rules it uses. For a count, establish what counts as one item. To justify counting entries, a one-to-one match between all counted entries and all eligible items suffices. If entries split or combine items, use the recording rule to work out which collections of items could give rise to these entries. To establish an exact total, show that at least one account fits the entries and the other established facts and that every fitting account gives that total. An exact total can be known while membership is still uncertain. Recover the mathematical correspondence and application conditions on which the evidence use depends. Use an adequate domain result directly; use C.29 only when a separate representation, transfer or reliance question remains. A.10 may cite the resulting episteme and record its provenance, currentness, bounded reliance, and later use; an A.10 graph edge does not establish the correspondence. Use C.16 when measurement construction is the question and B.3 only when a named assurance claim is current.
 

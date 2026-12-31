@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.QR.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.QR — Return Results to the Original Question"
-line_start: 99807
-line_end: 100174
+line_start: 100150
+line_end: 100517
 dependencies:
   - "C.11.DUA"
   - "C.39"
@@ -154,7 +154,7 @@ Carry a conclusion to the original subject only through the applicable relation 
 
 Ask what could have produced the same result. To accept a model for use, check its assertions against the intended use. To credit an agent with developing it, compare the choices that agent made with what the assignment, available models and help already supplied. An adequate result can leave authorship and even who applied the rule open. Recover who first noticed a reason to look, who framed the question, who devised or selected the operation and who performed it. Use evidence available from each occasion. Which alternatives remained when the participant acted? What did earlier instructions, exchanges or the form of the task already settle? Credit the choices the evidence identifies ([§5.4](https://fpf.tools/C.39.QR:5.4)).
 
-**Can the performer do it again?** Decide which choice you need them to make on changed work. Give them the means they will have then. Leave that choice open and observe the first attempt before supplying a suggestion. For a claim about how they devise methods, vary the work so the candidate approaches would lead to different first moves or different reasons for accepting one ([C.39 §4.3.4.10](https://fpf.tools/C.39:4.3.4.10)). A successful repetition on the earlier task can still depend on remembering the earlier choice. A fresh performance can establish a present ability while leaving the origin of the earlier result open.
+**Can the performer do it again?** Decide which choice you need them to make on changed work. Look for comparable work in which that choice remained open and they had the means they will have then. If the evidence leaves a consequential question about performance open, observe a first attempt under those conditions before supplying a suggestion. For a claim about how they devise methods, vary the work so the candidate approaches would lead to different first moves or different reasons for accepting one ([C.39 §4.3.4.10](https://fpf.tools/C.39:4.3.4.10)). A successful repetition on the earlier task can still depend on remembering the earlier choice. A fresh performance can establish a present ability while leaving the origin of the earlier result open.
 
 **What can one case settle?** A feasible design can establish that the specified performance is possible in the model. One verified occurrence can establish that it was achieved in the stated circumstances. To refute a claim about every permitted design, find a design that lacks the property and show that the relevant rule permits it. Showing that a prohibited design would fail leaves the claim about permitted designs open. A simulated failure can expose a defect in a design argument. Reporting an actual failure calls for evidence from the installation concerned.
 
@@ -174,7 +174,7 @@ Try using the result for each purpose the request covers. Work back from what ea
 
 **Could separate approvals settle this?** Suppose the whole passes exactly when all reviewers approve. For each reviewer find the local reports possible in satisfactory work, including any other evidence they can use. Could a failure give every reviewer such a report, perhaps from a different satisfactory whole each time? Apply [the test for separate approvals](https://fpf.tools/C.39.RQ:4.1.1). If so, no such separate checks can refuse that failure and pass every satisfactory whole. Include all the ways the parts can occur together and any differences in the instructions reviewers receive.
 
-Now have one reviewer compare all the reports together. For each failure ask whether any satisfactory whole could produce that same combination of reports. If none could, the comparison exposes that failure. If one could, seek evidence beyond those reports ([C.39.RQ §5.2](https://fpf.tools/C.39.RQ:5.2)).
+Now suppose one reviewer can use all the reports together. For each failure ask whether any satisfactory whole could produce that same combination of reports. If none could, the reports together distinguish that failure. To detect it in practice, establish how the reviewer can recognise such combinations in time. If a satisfactory whole could produce those reports, seek evidence beyond those reports ([C.39.RQ §5.2](https://fpf.tools/C.39.RQ:5.2)).
 
 **What must hold throughout?** Find out what has to be available for the work to continue. Include what a rule or agreement says must be available even when nobody uses it. Locate the times when the promised coverage, the needs of the work or the available contributions can change. With finitely many changes, check each interval of constant conditions and the instants of change themselves. Count only contributions that can be supplied together at that time. Where commitments continue, resources serve several uses or transfers take time, find one feasible arrangement across the intervals (§5.2). For varying conditions within an interval, establish coverage throughout it. Use C.39:4.2–4.5 for a missing way of obtaining a contribution and C.39.WA for an explanation of the whole.
 
@@ -291,19 +291,19 @@ Apply [§4.2](https://fpf.tools/C.39.QR:4.2). An editor has two candidate argume
 
 Now change the list so it tells the learner only where to record the answer. Check whether that advice, its timing or the occasion could still reveal the omission. If none of them could, the shared reason for withholding the list and questioning the evidence falls away. Other reasons may remain. The editor has shown what a common premise can explain and what changing it reopens. To attribute that explanation to the author, the editor still needs evidence from the author’s work. For the choice of tests see [C.39.RQ §5.2](https://fpf.tools/C.39.RQ:5.2).
 
-**What must the next editor work out?** If finding the pair is part of the job, observe the editor’s first attempt with the available material still unpaired. To test what the editor does with a given pair, supply both versions of the list, the aims of the lesson and the records the assessor will receive. Presenting this pair can itself suggest a comparison. Before giving a further hint, see whether the editor revisits both the lesson and the assessment. Then keep the original lesson and change only the assessor’s access to the time of the prompt. A rule that calls for changing both practices whenever anything changes would now send the teacher back to work unnecessarily. If you asked the editor to compare the two versions, that leaves open whether they would have thought of making the comparison (§4.3).
+**What must the next editor work out?** Compare the two versions of the list against the aims of the lesson and the records the assessor will receive. Revealing the omission early can affect both the lesson and the appraisal. Now keep the original lesson and change only the assessor’s access to the time of the prompt. A rule that calls for changing both practices whenever anything changes would now send the teacher back to work unnecessarily. If you need to know what an editor actually does, look first at earlier work (§4.3). If you still need an observation, leave the material unpaired to assess finding the pair. To assess the use of a given pair, supply both versions, aims and records and see which practices the editor revisits before a further hint. Presenting the pair can itself suggest a comparison. Asking for that comparison leaves open whether the editor would have thought of making it.
 
 **Who found the connection?** The editor reads the author’s dated instructions. The publisher had already specified when to show the checklist. The instructions follow that timing. They could have been written without seeing why it matters for assessment. Suppose the author’s earlier draft, written before that request, explains how the checklist could reveal the omission and derives both the teaching order and the limit on the assessor’s conclusion. The draft contains the reasoning before the publisher asked for that timing. To credit the author with finding it, which choices can we trace to the author before any suggestion? A record of applying someone else’s reasoning can establish application alone. To see whether the author could discover the issue again, leave the occasion for noticing it open on unfamiliar work ([§4.3](https://fpf.tools/C.39.QR:4.3)).
 
 #### C.39.QR:5.5 - Which choices can change across the range?
 
-Apply [§4.1.1](https://fpf.tools/C.39.QR:4.1.1). A trainer says, “Everyone knows this.” A listener asks about the new starters. “I meant the people who took yesterday’s course” narrows the group. “Well, I’m keen to get on with the exercise” could explain the emphasis while leaving open who knows the procedure. Before omitting a demonstration, find out what those about to do the exercise can already do.
+Apply [§4.1.1](https://fpf.tools/C.39.QR:4.1.1). A trainer says, “Everyone knows this.” A listener asks about the new starters. “I meant the people who took yesterday’s course” narrows the group. “Well, I’m keen to get on with the exercise” could explain the emphasis while leaving open who knows the procedure. Before omitting a demonstration, work through the exercise with the remaining instructions and the skills assumed at entry. Which step, if any, would now require an additional skill? If omission depends on the group already having it, look first at their earlier work.
 
 **“There’s nobody to cover the duty.”** Lea can work only the day shift, Kim only the night shift. They are the only qualified workers. They can hand over at the change of shift. Nobody can stay throughout, yet every shift has cover if a change of worker is allowed. To show that even separate cover is impossible on grounds of availability, the manager would need to find a shift with nobody available. In §5.2 it takes two equipped people at once.
 
 **“Test both services on both shifts.”** The complete log of tests performed shows just two entries, dispatch by day and returns at night. Both services appear. Both shifts appear. If each service runs on both shifts and every pairing is required, we still owe tests of dispatch at night and returns by day. If each service runs only on the shift where it was tested and the order covers only operating hours, the two entries cover all required pairings.
 
-A dispatcher who reliably routes each job can spare specialists the choice between methods. Suppose the specialists now receive either kind of job without warning. Try a permitted procedure on both. Include any later choice and check what they could tell by then. One procedure that works for both without an initial choice between them shows that the specialists can do this work without advance routing. To rule out a common procedure, account for all permitted alternatives. If one kind of job cannot be done even when identified in advance, find what prevents it. Develop another way if that is your task. If the kinds can be handled separately but no common procedure works, find out who could distinguish them and who may decide in time. Could a decision reach the specialists before they have to commit? Could they obtain the information, authority and skill to choose for themselves ([§4.4](https://fpf.tools/C.39.QR:4.4))?
+A dispatcher who reliably routes each job can spare specialists the choice between methods. Suppose the specialists now receive either kind of job without warning. Try a permitted procedure on both. Include any later choice and check what they could tell by then. One procedure that works for both without an initial choice between them removes the need for advance routing, provided the specialists have the skills, authority and means to carry it out. To rule out a common procedure, account for all permitted alternatives. If one kind of job cannot be done even when identified in advance, find what prevents it. Develop another way if that is your task. If the kinds can be handled separately but no common procedure works, find out who could distinguish them and who may decide in time. Could a decision reach the specialists before they have to commit? Could they obtain the information, authority and skill to choose for themselves ([§4.4](https://fpf.tools/C.39.QR:4.4))?
 
 **Does one exception defeat the claim?** One confirmed failure in the group refutes “Every participant succeeded.” If the criterion is success for at least 95%, one failure in nineteen rules it out and one in twenty still permits it. With twenty participants, the other nineteen must all succeed. This is a count of the group itself. Section 5.3 uses a sample to make a different judgement.
 
@@ -325,7 +325,7 @@ The observed substitution identifies a failure in the reasoning. Its psychologic
 
 At the relevant occasion in section 4.6, answer from the work and its grounds:
 
-1. What material came with the request, and what must the answer establish or leave to the recipient? If it says “every”, every member of which domain, and what is asked about them?
+1. What material came with the request, and what must the answer establish or leave to the recipient? If it says “every”, every member of which domain, and what is asked about them? Which choices may vary by member and which must hold for all of them (§4.1.1)?
 2. What relation connects the working construction to that subject?
 3. What does the partial result warrant, and what grounds permit the returned inference? If the finding stands, what could change the recommendation?
 4. Does that warranted result supply the original use, including what the participants must supply to each other or use together?
@@ -340,7 +340,7 @@ A maintained aid uses these questions with the needed subject criteria. C.41.QC 
 | Failure | Useful return |
 | --- | --- |
 | The candidate's outline becomes the original assignment. | Recover the initiating question and subject-grounded expectation, then compare the outline with them. |
-| Correctness of a fragment becomes adequacy of the requested whole. | Retain the local judgement and establish the missing adequacy relation. |
+| Correctness of a fragment becomes adequacy of the requested whole. | Keep the local finding. Try each use the recipient needs, including the ones that must work together. Where one step relies on another, check whether its performer can get what they need in time (§4.4). |
 | A model-to-subject inference is treated as complete task fulfilment. | Assess its warranted subject claim and its contribution to the required work separately. |
 | A detected gap repeatedly generates another inspection. | Try to proceed from what you have. What does the first blocked step need (§4.4)? If you must devise a way to supply it, look for work that already produces the needed effect (C.39 §§4.2–4.3). Supply the missing contribution or put the need to whoever can provide it or authorise a change (§4.5). |
 
@@ -354,7 +354,7 @@ Its burden is recovery of the question, examination of the consequential relatio
 
 The Method separates two relations: the warranted use of a result to make a claim about a subject, and the adequacy of a work result for a question and intended use. Each can hold without settling the other. This separation permits retaining valid contributions while exposing the work still needed.
 
-The encompassing question constrains decomposition and the choice of representations. Their results can in turn revise the proposed understanding and obtaining way. Making that exchange explicit gives the procedure its constructive part: a failed return shows which content, inference or support needs work.
+The encompassing question constrains decomposition and the choice of representations. What the parts and models reveal can change how we understand the question or how we propose to answer it. Making that exchange explicit gives the procedure its constructive part: a failed return shows which content, inference or support needs work.
 
 ### C.39.QR:11 - SoTA-Echoing
 
@@ -378,12 +378,12 @@ Reopen the arrangement when a simpler available composition supplies the same ne
 
 ### C.39.QR:12 - Relations
 
-- C.39 develops a missing obtaining way and its explanation; C.39.WA develops an account of a whole subject.
+- Use C.39 to devise and explain how to get a result when you lack a way to do so; C.39.WA develops an account of a whole subject.
 - C.3/C.3.1, A.14, B.1.5, C.2.1 and C.20 govern the distinct membership, generality and composition questions.
 - C.37, C.29 and A.6.3.CSC support representation choice, mathematical model use and scoped compression; E.13 returns a proxy to the value it serves.
 - F.0.2.RC tests promised source recovery through a receiving explanation.
 - C.41 and its use profiles support the attention questions and reconciliation of returns.
-- A.15.10 supplies recovery of interrupted work; C.11.DUA appraises demanded inquiry and change.
+- A.15.10 supplies recovery of interrupted work; C.11.DUA helps weigh the benefit of further inquiry or change against the burden on those involved.
 
 ### C.39.QR:End
 

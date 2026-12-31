@@ -6,12 +6,12 @@ section_id: "A.6.6:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.6/A.6.6__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.6 — Base Declaration Discipline: Say What Something Depends On"
   - "A.6.6:5 — Archetypal Grounding"
-line_start: 28477
-line_end: 28526
+line_start: 28740
+line_end: 28789
 dependencies:
   - "A.10"
   - "A.14"
@@ -72,7 +72,7 @@ Stop with the short evidence-use statement when it answers the question. No `val
 
 #### A.6.6:5.3 - Structural archetype: constructive grounding of a model edge
 
-Suppose the publication agreement applies B.3.5 to the assertion “A componentOf B”. A diagram shows this structural edge as obvious. No reader can recover the construction trace from it. A direct assertion of parthood can suffice for another use. Here the agreement also calls for the trace.
+Suppose the publication agreement applies B.3.5 to the assertion “A componentOf B”. The diagram records just the part, the whole and the edge. Different constructions can give that same edge. Without a rule or a link selecting the actual trace, the diagram alone leaves it open. A direct assertion of parthood can suffice for another use. Here the agreement also calls for the trace.
 
 Follow the assertion about the edge to its `tv:groundedBy` link or search the assembly records for the stated part and whole. Check that the current trace describes their construction in the form required for this assertion (B.3.5 §4, S‑3). If the trace remains unavailable, retain that gap and stop the dependent assurance claim. For illustration, suppose `ComposeCAL#c17` is recovered and the case facts satisfy the grounding predicate for `Edge:componentOf#17`. Here `Edge:componentOf#17` names the assertion. Under B.3.5 link this assertion through `tv:groundedBy` to the current C.2.1 construction account (`sum` or `slice` as applicable) and declare `tv:validationMode=axiomatic`. A short statement can record the link. For a stable edition of the grounding assertion with its qualifiers, a publisher can use the following form.
 

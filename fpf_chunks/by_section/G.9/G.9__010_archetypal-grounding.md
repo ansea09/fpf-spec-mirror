@@ -6,12 +6,12 @@ section_id: "G.9:8"
 section_title: "Archetypal grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.9/G.9__010_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "G.9 — Parity and Benchmark Harness"
   - "G.9:8 — Archetypal grounding"
-line_start: 159626
-line_end: 159689
+line_start: 160089
+line_end: 160152
 dependencies:
   - "A.19"
   - "A.2.6"
@@ -92,7 +92,7 @@ For a new selection, use G.5 S3 with the current task and evidence. If the addit
 **Conditional specialization case.** Loop-engineering parity may add further pins after the ordinary comparison boundary above is complete. An evaluation program, benchmark script, or dashboard is part of the evaluation or comparison procedure; it is not the Characteristic being improved.
 
 - Two agentic search setups both claim bounded specialization on the same declared task family.
-- Hold the target, checking schedule, budget, available assistance, relevant exposure and entry conditions fixed. Setup A passes at the first check. B passes only at a later check. This establishes the order of observed passes. At the retention check only B passes, and only B succeeds on the specified unpractised tasks. Establish any attribution of transfer to training separately. Suppose the new task names the method to use. To credit B with applying that method, look for the steps it used. A different method might also succeed. To test independent selection, observe a fresh attempt before naming the method or giving feedback. Check the clues in earlier tasks and in the choice of materials (C.2.8 §§4.3, 4.5). If earlier help could settle the choice, try a case in which a different method is needed. [NIST’s January 2026 draft on benchmark evaluations](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.800-2.ipd.pdf#page=21) discusses how instructions can change which ability an evaluation measures.
+- Hold the target, checking schedule, budget, available assistance, relevant exposure and entry conditions fixed. Setup A passes at the first check. B passes only at a later check. This establishes the order of observed passes. At the retention check only B passes, and only B succeeds on the specified unpractised tasks. Establish any attribution of transfer to training separately. Suppose the new task names the method to use. To credit B with applying that method, look for the steps it used. A different method might also succeed. For independent selection, look for a record of B choosing before anyone named the method or gave feedback. Check the clues in earlier tasks and in the choice of materials (C.2.8 §§4.3, 4.5). If earlier help could settle the choice, look for an occasion within scope where it leaves the choice open. Where possible, keep the earlier clues and vary a fact of the task that calls for a different method. If a new observation matters, allow for prior exposure and withhold any prompt that would supply the choice. The attempt can show what B selects then. If no such opportunity exists, leave independent selection unresolved. [NIST’s January 2026 draft on benchmark evaluations](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.800-2.ipd.pdf#page=21) discusses how instructions can change which ability an evaluation measures.
 - Their `ParityReport` names the controls, evidence and telemetry. With A and B the only eligible alternatives, a Pareto frontier on earlier observed success and better later performance retains both. The comparison still needs its subject, scope, windows, baseline binding and comparator editions.
 
 **Show-A — Multi-tradition parity for decision systems.**

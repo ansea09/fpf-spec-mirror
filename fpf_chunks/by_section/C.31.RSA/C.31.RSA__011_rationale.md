@@ -6,12 +6,12 @@ section_id: "C.31.RSA:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31.RSA/C.31.RSA__011_rationale.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.31.RSA — Reusable Structure Accounting"
   - "C.31.RSA:10 — Rationale"
-line_start: 86716
-line_end: 86723
+line_start: 87018
+line_end: 87025
 dependencies:
   - "A.10"
   - "A.19"
@@ -44,5 +44,5 @@ C.31.RSA is separate from C.31 because accounting over reusable structure answer
 
 C.30 distinguishes an architecture relation from its selected structure. RSA does not define `StructureAmount`. An accounting description can still report shares, but only under declared structure refs, structural aspects, and an accounting basis.
 
-The pattern also keeps residue ethically and practically neutral until interpreted. Bespoke residue can be a defect, a local necessity, a safety boundary, a regulatory constraint, or a deliberately accepted exception. The repair is to name which one.
+The pattern also keeps residue ethically and practically neutral until interpreted. Bespoke residue can be a defect, a local necessity, a safety boundary, a regulatory constraint, or a deliberately accepted exception. Trace that work to the local need or obligation it serves. Test what would be lost if the shared arrangement replaced it and what work would move elsewhere (§4.5).
 

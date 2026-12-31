@@ -6,12 +6,12 @@ section_id: "C.40.LG:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.LG/C.40.LG__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.40.LG — Establish What Learning Would Add"
   - "C.40.LG:4 — Solution"
-line_start: 108164
-line_end: 108256
+line_start: 108507
+line_end: 108599
 dependencies:
   - "C.40"
   - "C.40.JD"
@@ -24,7 +24,7 @@ keywords:
 
 #### C.40.LG:4.1 - Name what would change for whom
 
-Work back from the next use. To [repeat a transformation](https://fpf.tools/PHY.3:4.1), what must the equipment still be able to do afterwards? Can you restore what the operation consumes or alters? You may only need the ability to repeat it. To reproduce the equipment itself, find who can still make and qualify another unit. To change its design, include the choice of what to make and how to check it. To keep developing the way of designing, ask who could change that choice again.
+Work back from the next use. Must the performer repeat the operation, reproduce the means, change their design or improve how designs are made? At each step, identify what will remain available and what someone must be able to obtain again. For equipment, what must it still be able to do after use to [repeat a transformation](https://fpf.tools/PHY.3:4.1)? Can you restore what the operation consumes or alters? You may only need the ability to repeat it. To reproduce the equipment itself, find who can still make and qualify another unit. To change its design, include the choice of what to make and how to check it. To keep developing the way of designing, ask who could change that choice again.
 
 Identify the performer whose learning is at issue and the work they would be able to do as a result. Include when they must do it and with what support. What could they do at the start? What experience could change how they do it? Look for a resulting change they can use on a later decision. The interval may be as short as the time between two choices in one job. When the claim concerns learning a relation, name what would count as using it under a change of conditions.
 
@@ -51,24 +51,24 @@ For a large class derive a common construction or a limitation shared by all its
 Take the conflicting demands back to the choice of design. Relax one restriction at a time to locate the difficulty. Restore the actual conditions before concluding that a repair works.
 
 - **Could any design do the job?** Give the designer exact knowledge of the conditions in time. If no design in reach can work even then, better recognition alone will not help. Find what rules out each design. Try changing the construction or how it could be made. If a different result might still help, trace what the recipient could do with it. Where the change would affect an agreement, take the proposed revision to those who can make it. Distinguish the limits of the proposed designs from a [physical limit on an entire class](https://fpf.tools/PHY.3:4.2).
-- **Could the performer obtain that design?** Hand over a suitable design. Can the recipient build, check and use it? If so, take back the answer but supply the way of deriving it. Where would the derivation run out of time, skill or resources? Could an earlier calculation, a prepared tool or practice on that operation close the gap?
+- **Could the performer obtain that design?** Suppose the recipient has a suitable design. Trace how they could build, check and use it with the means available. If that works, start again with only the way of deriving the design. Where would the derivation run out of time, skill or resources? Could an earlier calculation, a prepared tool or practice on that operation close the gap?
 - **Which design should they use?** Restore the actual information. For each set of conditions the performer cannot distinguish, look for one design that works throughout. If every set admits a choice, check that the choices can be made together. If a set admits none, try [making one design serve it](https://fpf.tools/C.39.INV:4.4), splitting it by an accessible observation or preparing the missing step while the difference can still be seen.
 
 A performer may learn to recognise when a familiar design will do, or to generate a design they could not obtain before. To separate their contributions, make the condition known and compare the ways of designing. Then supply the way of designing and compare ways of recognising the condition. If recognition and generation must change together, test their combination. A design tolerant of a wider range can eliminate the need to recognise the condition at all.
 
-**Did the performer recognise a familiar task or learn a new correspondence?** Keep the presentation, inputs and available answers alike, but change which answers go with which inputs in the demonstrations. Choose a further use on which the possible correspondences require different decisions. Make sure the demonstrations distinguish them without supplying the answer to that use. Then keep the correspondence and change the cues to familiarity. Compare the combinations too. A familiar cue can help use the demonstrations or lead the performer to disregard them. Check which correspondences prior experience could already supply.
+**Did the performer recognise a familiar task or learn a new correspondence?** List the correspondences in question and the answers each implies for the demonstrations and a further use. If two agree on all the evidence available yet disagree on that use, the evidence alone cannot settle it. To assess the performer, look for records that separate the predictions. If a further comparison matters, keep the presentation, inputs and available answers alike but vary the pairings in the demonstrations so that they distinguish the correspondences without giving away the further answer. Choose a use where the required decision changes. Then keep the correspondence and vary the cues to familiarity. Compare the combinations too. A familiar cue can help use the demonstrations or lead the performer to disregard them. Check which correspondences prior experience could already supply.
 
 What changed between decisions? A recurrent network can adapt through its changing state with the same trained weights. Where possible compare retaining the intervening experience with returning to the same prepared start, keeping other information and opportunities alike. A difference can reveal reliance on that experience. It need not identify how the answer was obtained (§5.2).
 
 Follow the proposed change back to §4.2. Did it make one preparation possible for the whole promise, or only remove the conflict you started with? Check whether the trial that promises the missing fact leaves the means to use it (§5.1).
 
-#### C.40.LG:4.4 - Could one workshop learn for all?
+#### C.40.LG:4.4 - Can others use what one performer learnt without learning it again?
 
-Start with a capability that a workshop has already acquired. What can that workshop now do again without further learning? Whose learning would we save by passing the capability on? Can the recipients obtain every required result under all the intended conditions without having to acquire that ability themselves? If the acquisition in question is the operator’s, the supplied tool may still learn locally. Include what that takes. Can you supply the capability, with [what it still needs to work](https://fpf.tools/C.22.1:7.1), to all the recipients within the allowance? If so, compare this ready alternative with local learning by the recipients (§4.6), including who will be able to revise the rule.
+Identify what a performer can now do again without further learning. Try supplying the result, the rule for producing it or access to the trained performer. What would recipients still have to find out, practise or change locally? Can the recipients obtain every required result under all the intended conditions without having to acquire that ability themselves? If the acquisition in question is the operator’s, the supplied tool may still learn locally. Include what that takes. Can you supply the proposed help, with [what it still needs to work](https://fpf.tools/C.22.1:7.1), to all the recipients within the allowance? If so, compare this ready alternative with local learning by the recipients (§4.6), including who will be able to revise the rule.
 
-If the first workshop has yet to learn, a single possible successful outcome gives only a conditional alternative. For a guarantee from the start, include every possible outcome of training. What could you supply or do instead in each case, with what you would then know and have left?
+If the first performer has yet to learn, a single possible successful outcome gives only a conditional alternative. For a guarantee from the start, include every possible outcome of training. What could you supply or do instead in each case, with what you would then know and have left?
 
-That each site can learn locally does not establish that one site can supply the others. Locate the failed condition.
+Even if each recipient can learn locally, one performer may be unable to serve them all. Where several sites are involved, locate the failed condition.
 
 - If different sites require different settings, could you supply a range of settings and a way of choosing? Can someone tell which one to send before dispatch? If only the site can tell, would a measurement and the supplied rule suffice?
 - If the trial itself adjusts the local equipment, sending the reading leaves that adjustment to be made. Could a prepared part or a local operation do it?
@@ -93,7 +93,7 @@ Repeat the comparison with the proposed operation. An optional operation leaves 
 
 #### C.40.LG:4.6 - Decide whether to invest in learning
 
-**Show how experience could close the gap.** Take a decision the performer cannot yet make or one they could make faster, more cheaply or with less help. Compare the present steps with what the improvement would require. Find or devise a practice job on which they could try the missing or costly operation and compare the result with an independent check. Identify what the feedback would let them change. To test transfer, vary the surface cues on a later job while keeping the reason for that change in force. Check whether the performer can apply it with the help that will remain. Follow the performer from the opportunity to learn through to a result they can obtain with the remaining means. If all their evidence still fits situations requiring incompatible responses, processing the same evidence differently cannot by itself guarantee success. Look for an indirect observation, a different construction or another occasion to learn.
+**Show how experience could close the gap.** Take a decision the performer cannot yet make or one they could make faster, more cheaply or with less help. Compare the present steps with what the improvement would require. Find or devise a practice job on which they could try the missing or costly operation and compare the result with an independent check. Identify what the feedback would let them change. For transfer, derive what should change on a later job with different surface cues but the same reason to act. Look for evidence that the performer made that change with the help that will remain. If further evidence matters, vary those cues and check the response under that support. Follow the performer from the opportunity to learn through to a result they can obtain with the remaining means. If all their evidence still fits situations requiring incompatible responses, processing the same evidence differently cannot by itself guarantee success. Look for an indirect observation, a different construction or another occasion to learn.
 
 **Which contribution earns the gain?** Allow the same initial equipment, records, trials, rights, time and help on both sides. Charge each side for the means it actually uses. In particular, give neither side the result of a costly trial just because it appears in the other side's history. Compare the best ways within the declared limits.
 

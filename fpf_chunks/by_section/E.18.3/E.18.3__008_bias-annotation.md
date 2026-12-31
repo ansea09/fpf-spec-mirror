@@ -6,12 +6,12 @@ section_id: "E.18.3:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.3/E.18.3__008_bias-annotation.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.18.3 — Constraint-Governed Transformation-Flow Unfolding Structure"
   - "E.18.3:6 — Bias-Annotation"
-line_start: 138221
-line_end: 138231
+line_start: 138684
+line_end: 138694
 dependencies:
   - "A.10"
   - "A.15"
@@ -43,7 +43,7 @@ keywords:
 
 | Bias risk | Mitigation |
 | --- | --- |
-| Path-as-workflow | Restore the selected structure, the E.18 positions and bindings it uses, already-obtaining relations, applied claims or obtaining relations and relevant event facts, preserved/lost structure, concrete neighboring contributions and reconsideration conditions. |
+| Path-as-workflow | Take the transition that matters. Check what must hold for it to be available (§4.0). Establish any required order from the procedure or plan and actual order from the events or an enforced dependency (§4.2). For a claim about the unfolding structure, also recover its mapped positions, obtaining relations, conditions and relevant events, what the description omits, any contributions from other claims and when to reconsider. |
 | Graph-as-structure-in-every-sense | Keep a pre-admission graph or flow card as an ordinary provisional explanation; constitute a C.2.1 episteme only when persistence or replay of its narrower claim is current. Keep a post-admission demonstrative episteme separate from the selected structure. |
 | Profile-as-second-structure | Keep the four A.22 discriminators as the one structure identity. E.18.3 qualification, records, descriptions, locators and reciprocal-looking references create no second structure. |
 | One TFS as universal parent | Before using a demonstration, distinguish a single TFS (which may have several valuations), a parent-relative internal `SubflowRef`, and a network of independently selected E.18.NET members. |

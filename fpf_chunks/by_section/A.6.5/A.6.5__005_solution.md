@@ -6,12 +6,12 @@ section_id: "A.6.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.5/A.6.5__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.5 — Relation-Declaration Slot Discipline - SlotKind, ValueKind, RefKind, and participant-designation discipline"
   - "A.6.5:4 — Solution"
-line_start: 27903
-line_end: 28070
+line_start: 28166
+line_end: 28333
 dependencies:
   - "A.15.3"
   - "A.6.0"
@@ -58,7 +58,7 @@ SlotSpec := <SlotKind, ValueKind, refMode>
 refMode := ByValue | RefKind
 ```
 
-**SlotKind** is the declaration-local kind by which one `RelationSignature` distinguishes one relation-participant meaning. `HolderSystemSlot` and `AssignedSystemRoleKindSlot` are different SlotKinds inside the `InspectionShiftAssignment` declaration even when a receiving assertion designates the holder by reference and the assigned system-role kind by value. A receiving semantic field is covered by an explicit declaration against one SlotSpec. An external or independently named representation field keeps its source name and requires an explicit correspondence to the declared SlotSpec; use C.29 when that correspondence is part of a declared mathematical-lens use. To work out a correspondence, follow how the field is filled and what its reader takes it to designate. Try changing one designation, or exchanging two when both are eligible in either place. Which participant meaning would each field then convey? Check against the declared rule even if no variation is allowed. Neither route makes the field a SlotSpec or the designation an actual participant. A mathematical operand or numbered argument belongs to its mathematical representation, not to the relation declaration.
+**SlotKind** is the declaration-local kind by which one `RelationSignature` distinguishes one relation-participant meaning. `HolderSystemSlot` and `AssignedSystemRoleKindSlot` are different SlotKinds inside the `InspectionShiftAssignment` declaration even when a receiving assertion designates the holder by reference and the assigned system-role kind by value. A receiving semantic field is covered by an explicit declaration against one SlotSpec. An external or independently named representation field keeps its source name and requires an explicit correspondence to the declared SlotSpec; use C.29 when that correspondence is part of a declared mathematical-lens use. To work out a correspondence, follow the rule for filling the field and derive what each reading permitted by the receiving convention designates. If the question concerns an actual use, check how the field was filled and used (A.6.REL §4.1.5). Try changing one designation, or exchanging two when both are eligible in either place. Which participant meaning would each field then convey? Check against the declared rule even if no variation is allowed. Neither route makes the field a SlotSpec or the designation an actual participant. A mathematical operand or numbered argument belongs to its mathematical representation, not to the relation declaration.
 
 **ValueKind** is the world-side kind admitted for an entity designated under the declared participant meaning. Recover it from the accepted declaration that defines that kind. The declaration may settle a durable U-kind, a current C.3 kind, a Concept-Set entry, or an imported sort whose bridge states the corresponding FPF kind. Within one SlotSpec use a common ValueKind only where the participant meaning and predicate stay the same. Separate different predicates. Two slots can admit the same kind for different participants. A shared supertype alone cannot settle that choice.
 
@@ -130,7 +130,7 @@ A C.2.1 assertion of `derivedUsingRuleContent` or `evaluatedAgainstRuleContent` 
 
 #### A.6.5:4.5 - Use progressive elaboration
 
-Start with the lightest object that supports the named engineering use. The branch diagram maps three independent receiving-use thresholds that share one recovered direct relation; none is a prerequisite for either of the others:
+Start with the lightest object that supports the named engineering use. Typed reuse, occurrence identification and local classification serve different needs (§7, item 14). To describe or refer to a particular occurrence, first establish which one it is (A.6.REL §4.2).
 
 ```text
 readable statement of the relation, its participant meanings and its obtaining condition
@@ -141,7 +141,7 @@ readable statement of the relation, its participant meanings and its obtaining c
   +-- local C.3 kind under C.3.2, when membership, substitution, quantification, or subkind use is current
 ```
 
-The branches are independent thresholds; explicit occurrence individuation does not require a `RelationSignature`. The direct-relation definition supplies the obtaining predicate and direct occurrence-identity rule, while current case facts or constituting history must satisfy the predicate before that rule distinguishes an occurrence.
+Explicit occurrence individuation does not require a `RelationSignature`. The direct-relation definition supplies the obtaining predicate and direct occurrence-identity rule, while current case facts or constituting history must satisfy the predicate before that rule distinguishes an occurrence.
 
 The local-kind branch does not turn every participant qualification into a kind. It is justified only when membership, substitution, quantification, or `U.SubkindOf` reasoning will be performed. C.3.2 supplies the KindSignature, pre-judgment admissibility, membership judgment, and any separately needed extension; a local-kind judgment does not require a RelationSignature or a materialized extension.
 
@@ -175,7 +175,7 @@ Every assignment species declares its own participant meanings, predicate, appli
 Keep recognizable source words such as **interface**, **port**, **endpoint**, **API**, and **signature** in the recognition sentence; do not erase them and do not promote them into a generic `U.Interface`. Then use this sequence:
 
 1. Repeat the source sentence so the practitioner can still recognize the situation.
-2. Say in ordinary language what connects, crosses, or is transferred between which entities.
+2. State what the source says about the interface. If it names only a representation or specification, use the rule for that object and stop here. For a claimed connection or transfer, say what connects, crosses, or is transferred between which entities.
 3. Recover the direct relation and its definition. If no current definition supplies the needed participant meanings, predicate, applicability, and identity rule, require `A.6.RSIR` or record one missing-relation result naming the proposed participants, required predicate, and receiving use.
 4. Only after the direct relation's definition is recovered, let its `RelationSignature` declare the SlotSpecs for participant meanings reused by the receiving typed claim.
 

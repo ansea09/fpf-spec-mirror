@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.3.A.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.3.A — Typed Guard Macros for Kinds + USM (Annex)"
-line_start: 63525
-line_end: 64045
+line_start: 63798
+line_end: 64318
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -130,7 +130,7 @@ When both roles use the same kind and declaration, evaluate once. A record can s
 
 **Could the join lose a result?** A filter can make every forwarded output acceptable by [forwarding nothing](https://fpf.tools/C.3.A:9) (E3). Start with what is due for each required input. Work back from that result through B to what A must supply and by when. Include rejection, delay and rework. For feasibility exhibit a permitted execution that gets there. For a guarantee, consider each possible outcome at each choice. Which responses can still secure delivery? Where the participant making that choice cannot yet distinguish the outcomes, retain a response available to them that works across those cases. Include the time, authority and means to use it. For several decision makers, check their rules together on the information each will have in time. For simultaneous results, check the joint use of resources ([C.43 §4.3](https://fpf.tools/C.43:4.3)). At the first unmet condition return to the choice that could still change it. For acceptance match what was due to what was actually produced (Annex C §C.2).
 
-#### C.3.A:4.4 - “Guard_MaskedUse” — exact “RoleMask” use?
+#### C.3.A:4.4 - Guard_KindUseAdaptation — check a local use of a kind
 
 Use `Guard_KindUseAdaptation` to check a local use of a kind. Earlier accounts called this check `Guard_MaskedUse` and its declaration a `RoleMask`. Check `candidate` under the stated `KindUseAdaptationDeclaration` in `TargetSlice` (C.3.4 §8.4).
 
@@ -245,8 +245,8 @@ A missing report may call for recovering an existing result, arranging a check t
 | Anti-pattern | Why it is wrong | Remedy |
 | --- | --- | --- |
 | Widening G to repair kind mismatch | applicability is not typed compatibility | repair the order/bridge/adapter or refuse |
-| Asking whether an unnamed candidate “counts” | hides candidate identity and signature edition | stay at declaration level or name the exact candidate and four inputs |
-| Treating unavailable support as `false` | loss of one reading need not settle the result | Keep a result established on other grounds. Use `unknown` only if unsettled (EA-3). Decide admission separately. |
+| Asking whether an unnamed candidate “counts” | hides candidate identity and signature edition | stay at declaration level or pin the candidate, kind, signature edition and slice. For a tailored use pin the local declaration edition too (§4.4) |
+| Treating unavailable support as `false` | loss of one reading need not settle the result | Keep a result established on other grounds. Use `unknown` only for an admissible candidate whose classification is unsettled (EA-3). If applicability is uncertain, withhold judgement (§3). Decide admission separately. |
 | Treating a local use label as a kind | hides the declaration and constraints | identify the exact declaration edition and check applicability before evaluating `J_kindUse` (§4.4) |
 | Copying source classification through a bridge | bridge evidence is not target truth | establish what the source result warrants under the target declaration for this candidate and slice |
 | Gating on KindAT | the facet is not a guard Characteristic | use the declaration, judgment, scope, evidence, and policy predicates |
@@ -334,7 +334,7 @@ Use §4.2 from the authority claim to the named local candidate, substituting §
 
 **Product classification and shipping.** Evaluate the product against its category in the target signature edition. The shipping policy uses that judgement together with the particular shipment, destination, intended use and date. Establish the kind correspondence or scope translation where each is needed. If the shipment exceeds the policy’s residual-risk threshold for automatic release, the policy may call for manual review even when the product classification is settled.
 
-**Lease exceptions.** Suppose a local register records leases but omits the term needed to check a short-term exception. Could two leases with the same entry on the fields used for classification fall on opposite sides of that exception? Check the applicable definitions. If the term changes membership in the target category, record the lost distinction in the correspondence and check the candidate under the applicable target definition once you have the missing evidence. If it changes only the obligation, preserve the lease classification and obtain the term before applying that rule.
+**Lease exceptions.** A local register omits the lease term. Check the short-term exception against the definitions in force. Can two leases agreeing on the available fields fall on opposite sides of the exception? If so, record that loss for the affected use. If the term affects membership, apply the target definition. If it affects only the obligation, retain the lease classification and check the obligation separately. A bound that puts every possible term on the same side of the cutoff can settle that test. Obtain the term itself if required, or seek further grounds where the answer is still open.
 
 
 
@@ -448,7 +448,7 @@ Both checks can use direct inputs or accessible exact references.
 
 | Anti-pattern | Remedy |
 | --- | --- |
-| one golden case stands for a kind | state the declaration-level claim and plan explicit subkind/boundary coverage |
+| one golden case stands for a kind | state the claim and plan coverage of subkinds and boundaries. Could a failure escape selection, observation or reporting? Establish what carries over to untested cases or limit the claim (§B.3) |
 | a matrix row is treated as classification | name exact candidates and judgments in candidate-bearing cells |
 | “latest data” | pin freshness and time policy |
 | trusted tool substitutes for content support | recover the proof and premises or other support for the claim, including candidate facts when the claim concerns an individual candidate |
@@ -544,7 +544,7 @@ After execution, actual `W = RiskScoreRun-2026-07-22T10:03Z-884 : U.Work` is ind
 | --- | --- |
 | widening Work scope to hide an input mismatch | repair declaration compatibility, adapter, local use declaration, or bridge; otherwise refuse |
 | calling JobSlice or WorkPlan the work | before execution keep W absent; after execution identify the independently grounded dated W |
-| treating a log or result row as W | keep it distinct from W; when it is a claim-bearing episteme, its content designates W |
+| treating a log or result row as W | check which occurrence, if any, the record identifies. Establish W on its own grounds (§C.2). A row can report a result without identifying the work that produced it |
 | omitting the exact candidate or signature edition | pin all four classification inputs and, for a tailored use, the local use declaration edition (§4.4) |
 | converting unavailable support to `false` | preserve any independently settled result (EA-3). Decide admission separately. |
 | treating bridge or adapter records as target truth | use the target declarations and establish any required candidate judgments on their applicable grounds |

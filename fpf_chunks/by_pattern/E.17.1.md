@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.17.1.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.17.1 — Viewpoint Bundle Library - Reusable Viewpoint Reference Bundles"
-line_start: 132227
-line_end: 132689
+line_start: 132688
+line_end: 133150
 dependencies:
   - "A.16.0"
   - "A.22"
@@ -177,12 +177,12 @@ When you name a family designator for a describing use, resolve catalogue editio
 
 - `Sigma` is a subset of that declaration's `viewpointRefs` in L;
 - every member is a `U.ViewpointRef` resolving to one admitted viewpoint episteme edition P;
-- every candidate episteme E used under a member is independently identified under C.2.1 and is a `U.View` only when `EpistemeViewpointConformanceRelation(E,P)` obtains; and
+- every candidate episteme E used under a member is independently identified under C.2.1 and qualifies as a `U.View` **under that member’s viewpoint P** exactly when `EpistemeViewpointConformanceRelation(E,P)` obtains. Conformance to another viewpoint can establish `U.View` membership independently (E.17.0 §4.5); and
 - every one-viewpoint selection for one describing use carries a single `viewpointRef`; importing the family neither selects P for that use nor establishes conformance.
 
 A local subset identifies its source catalogue edition L, family designator, members used and omissions. When the project also asks you to choose a subset for a practical question, use §14.1.
 
-When importing from several libraries, identify each source catalogue edition, its family and the members imported. Qualify local designators that could name different catalogues or editions. For a joint reading, resolve the viewpoints separately and establish the connection the question needs. Apply C.13 when claiming membership in a particular collection or identifying its edition. Adjacent entries alone establish no family.
+When importing from several libraries, identify each source catalogue edition, its family and the members imported. Qualify local designators that could name different catalogues or editions. For a joint reading, resolve the viewpoints separately and follow each needed conclusion back to the objects and conditions its account describes. Match them across the accounts and test the connection the question needs (E.17.0 §§4.8, 4.10). Apply C.13 when claiming membership in a particular collection or identifying its edition. Adjacent entries alone establish no family.
 
 Construction, identity viewing, transformation, declaration membership, selection, naming, rendering, or publication grants neither `U.Viewpoint` nor `U.View` membership.
 
@@ -392,7 +392,7 @@ A project may author a governance-oriented declaration with local reference vari
 - `r_compliance -> P_compliance`,
 - `r_operations -> P_operations`.
 
-This is an example of a possible declaration shape, not a current family. Each left-hand variable must be bound to a local `U.ViewpointRef`; each right-hand variable must be bound to one P independently admitted under E.17.0. L, `R_L`, and the family designator must exist before reusable import is claimed. The four positions recur together but remain non-interchangeable.
+This is an example of a possible declaration shape, not a current family. Each left-hand variable must be bound to a local `U.ViewpointRef`; each right-hand variable must be bound to one P independently admitted under E.17.0. L, `R_L`, and the family designator must exist before reusable import is claimed. Here the project proposes to keep these concerns distinct. Check which combinations the recurring review questions actually call for (§13.2).
 
 #### E.17.1:15.3 - Hypothetical research-method shape
 
@@ -411,7 +411,7 @@ Suppose the pump project publishes two views labelled ‘operations’. The desi
 Bundle authors should ask:
 
 - what recurring family is being named,
-- which viewpoints belong together in that family,
+- which questions recur across uses, which viewpoints they call for together and where alternatives suffice (§§13.2, 17.2),
 - what local didactic publications or examples belong in annexes instead of the bundle core,
 - and whether the bundle is stable enough to deserve a reusable family designator.
 
@@ -462,7 +462,7 @@ Annex references are useful, but a declaration should not become a thin shell hi
 ### E.17.1:18 - Import Collision and Alias Discipline
 
 #### E.17.1:18.1 - A family designator is not a synonym bag
-An ordinary family designator does not mean that all member viewpoints are interchangeable labels for one concern. One declaration states that this reviewed family of viewpoints is intended to recur together. Authors should keep the family designator distinct from each member.
+An ordinary family designator does not mean that all member viewpoints are interchangeable labels for one concern. A declaration groups viewpoints for a recurring purpose. Some questions may call for alternatives and others for several members together (§4.3). Authors should keep the family designator distinct from each member.
 
 #### E.17.1:18.2 - Import collision rule
 When two imported bundles contribute viewpoints with overlapping lexical names, preserve the originating viewpoint designators and catalogue provenance rather than silently merging the members. That lets readers trace each member, provided its source edition resolves. It does not show that the local senses correspond or that either member may substitute for the other.

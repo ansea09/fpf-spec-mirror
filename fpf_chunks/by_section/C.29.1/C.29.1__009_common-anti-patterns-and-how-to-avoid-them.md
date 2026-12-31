@@ -6,12 +6,12 @@ section_id: "C.29.1:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.1/C.29.1__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.29.1 — Mathematical Result Transfer"
   - "C.29.1:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 80341
-line_end: 80353
+line_start: 80639
+line_end: 80651
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -26,11 +26,11 @@ keywords:
 | Anti-pattern | How it changes the answer | Repair |
 |---|---|---|
 | “The numbers match in both formulas.” | Matching sampled values can conceal different domains or operations. | Derive the comparison for the claimed domain, or limit the conclusion to the cases established. |
-| Naming an on-hand total “available” | The name conceals reserved stock; the same display permits and forbids a reservation. | Construct n − r and compare the update and its condition. |
+| Treating a reported total as the amount open to a new commitment | The same total can cover different prior commitments, leaving different amounts available. | Derive what remains available from the rule for commitments. Compare when a new commitment is possible and how it changes that amount (§§4.3–4.4, 5.1). |
 | Choosing a convenient representative | The chosen route's cost is assigned to a summary that also represents other costs. | Establish independence or define the intended class operation, such as minimum over compatible routes. |
-| Transferring arithmetic while dropping availability | The cost 1 + 2 is correct for a route composition that is unavailable. | Restore the permission or history needed for composition; otherwise use the relaxed minimum only as a bound. |
+| Transferring arithmetic while dropping availability | The calculation allows a continuation the earlier step has ruled out (§5.2). | Restore the permission or history needed for composition. If dropping the restriction preserves every feasible option and its cost, the relaxed minimum still gives a lower bound (§4.5). |
 | Reversing a many-to-one map without justification | Equal receiving values are treated as identical source states or as a unique source action. | Retain a distinguishing quantity or construct an allowed source witness for the result. |
-| Treating one preserved quantity as a complete state | Correct mean evolution is used to infer an unresolved maximum. | Express the query in retained variables and bound or restore the missing contrast. |
+| Treating one preserved quantity as a complete state | The retained quantity updates correctly even though the required answer can still differ. | Express the query in retained variables and bound or recover what the query still needs (§§4.4–4.5). In §5.3 the maximum also depends on the temperature contrast. |
 | Rejecting every inexact transfer | A sufficient threshold bound is discarded because it is not a reconstructed value. | Compare the justified bound with the decision. |
 | Treating physical interpretation as another algebraic equality | A correct thermal derivation is taken to validate its exchange law for bodies. | State the model's physical premises and establish their application through physical and measurement work. |
 

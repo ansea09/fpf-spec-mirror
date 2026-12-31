@@ -6,12 +6,12 @@ section_id: "E.6:4"
 section_title: "Solution — Order the explanation and keep practical entry separate"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.6/E.6__005_solution-order-the-explanation-and-keep-practical-entry-separate.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.6 — Didactic Architecture of the FPF Specification"
   - "E.6:4 — Solution — Order the explanation and keep practical entry separate"
-line_start: 120549
-line_end: 120573
+line_start: 121002
+line_end: 121026
 dependencies:
   - "E.2"
 keywords:
@@ -29,7 +29,7 @@ Choose the opening from the reader’s question. If you have only a topic, look 
 
 Keep the main explanatory sequence recoverable:
 
-1. **Readme and Architectural Reference.** The Readme helps the reader find a first useful result. The Architectural Reference shows how to connect contributions when the reader needs a conclusion about a whole arrangement. In FPF.Reference:16.1, a promising result for one review activity leads to a question about the feasibility of the complete review.
+1. **Readme and Architectural Reference.** The Readme helps the reader find a first useful result. The Architectural Reference shows how to connect contributions when the reader needs a conclusion about a whole arrangement. In FPF.Reference:16.1, readers follow a gain in one operation through the work still required. They can then ask whether the whole job is feasible, which omissions might escape detection and what else must change before they can take on more work.
 2. **Part A — Kernel Architecture.** Introduce the holonic ontology and acting-side externalization in A.12.
 3. **Part B — Trans-disciplinary Reasoning.** Explain the reasoning moves and their grounds for the kinds of things each question concerns. Use E.7 to show how the reasoning applies.
 4. **Part C — Kernel Extension Specifications.** Develop the calculi and extension patterns whose questions use those foundations.

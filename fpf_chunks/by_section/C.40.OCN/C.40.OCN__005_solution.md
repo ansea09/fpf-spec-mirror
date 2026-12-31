@@ -6,12 +6,12 @@ section_id: "C.40.OCN:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OCN/C.40.OCN__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.40.OCN — Construct a Bounded Opportunity"
   - "C.40.OCN:4 — Solution"
-line_start: 105364
-line_end: 105519
+line_start: 105707
+line_end: 105862
 dependencies:
   - "A.15.9"
   - "C.11"
@@ -116,7 +116,7 @@ Use [A.15.9](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a159---use-or-re
 
 Follow each direction from its actual start. At every transition check the enabling conditions and the result needed by the next. Charge concurrent demands to the same available supply and count a shared operation once if one performance serves all ([C.40.JF §4.3](https://fpf.tools/C.40.JF:4.3)). Include ongoing work. With freely interchangeable units in one window, a finite choice of fixed demands and no further scheduling constraints, how much must we keep available? If any one alternative could be required and we will know which before allocating those units, reserve the largest remaining demand. Anything less could rule out that alternative, and that amount covers any one. Add the separate demands if they must all be met (§5.1).
 
-**Can we leave the choice open?** Find the first action that differs between the directions. When will the holder know which contribution is needed? If that will be too late, work back from each use to the preparations from which the holder can still deliver. Can we make one preparation, possibly a plan that adapts to earlier reports, that leaves a route for every use we must cover? If so, check whether the later choices can be made on what the holder will then know ([C.43 §4.3](https://fpf.tools/C.43:4.3)). For each feasible preparation, try to find a situation in which every way of proceeding would fail either there or in at least one situation the holder could not distinguish from it at that decision. Compare everything the holder could tell by then, including prior knowledge, their own actions and observations and the arrival or absence of a report. Such a group rules out that preparation. If no preparation works, identify which uses or later choices conflict. Seek a way to distinguish those uses earlier, supply the missing means or narrow the offer.
+**Can we leave the choice open?** Find the first action that differs between the directions. When will the holder know which contribution is needed? If that will be too late, work back from each use to the preparations from which the holder can still deliver. Can we make one preparation, possibly a plan that adapts to earlier reports, that leaves a route for every use we must cover? If so, check whether the later choices can be made on what the holder will then know ([C.43 §4.3](https://fpf.tools/C.43:4.3)). For each feasible preparation, try to find a situation in which every way of proceeding would fail either there or in at least one situation the holder could not distinguish from it at that decision. Compare everything the holder could tell by then, including prior knowledge, their own actions and observations and the arrival or absence of a report. Include only histories still possible under the earlier choices you are checking. Such a group rules out that way of proceeding. Before rejecting the preparation, rule out any other earlier choices it still allows. Changing one can change which situations can occur together in a group. If no preparation works, identify which uses or later choices conflict. Seek a way to distinguish those uses earlier, supply the missing means or narrow the offer.
 
 Use the strongest supported wording:
 

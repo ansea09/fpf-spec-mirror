@@ -6,12 +6,12 @@ section_id: "E.6:5"
 section_title: "Archetypal Grounding (System / Episteme)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.6/E.6__006_archetypal-grounding-system-episteme.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.6 — Didactic Architecture of the FPF Specification"
   - "E.6:5 — Archetypal Grounding (System / Episteme)"
-line_start: 120574
-line_end: 120586
+line_start: 121027
+line_end: 121039
 dependencies:
   - "E.2"
 keywords:
@@ -19,7 +19,7 @@ keywords:
 
 ### E.6:5 - Archetypal Grounding (System / Episteme)
 
-An author preparing a reading route first needs to know what the reader will use the conclusion for. In FPF.Reference:16.1 a team wants to know whether it can rely on a proposed report-review arrangement. The early trial found that engineers selected passages sooner with the local assistant. What work would remain even if selection took no time? The proposal allows three hours a week for selection, eight for source checks and four for final review. No hour serves twice. Of the fifteen hours, twelve would still be needed. The engineer has ten. If the checker must be independent of the extractor, another five hours for the extractor cannot supply that checker. Those relations explain why improving extraction alone cannot settle the team's question.
+An author preparing a reading route first needs to know what the reader will use the conclusion for. In FPF.Reference:16.1 a team wants to know whether it can rely on a proposed report-review arrangement. The early trial found that engineers selected passages sooner with the local assistant. What work would remain even if selection took no time? Under this proposal one engineer needs three hours a week for selection, eight for source checks and four for final review. No hour serves twice. Of the fifteen hours, twelve would still be needed. The engineer has ten. If the checker must be independent of the extractor, another five hours for the extractor cannot supply that checker. Those relations explain why improving extraction alone cannot settle the team's question.
 
 For a question about constituents, choose the definition and application that let the reader reach the needed conclusion.
 

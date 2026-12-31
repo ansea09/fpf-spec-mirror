@@ -6,12 +6,12 @@ section_id: "A.19.USCM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.USCM/A.19.USCM__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19.USCM — Scoring Mechanism"
   - "A.19.USCM:4 — Solution"
-line_start: 43785
-line_end: 43899
+line_start: 44054
+line_end: 44168
 dependencies:
 keywords:
   - "CG-Spec.MinimalEvidence"
@@ -129,7 +129,7 @@ The ScoreProfileSlot **bindingPredicate** holds when that Score application retu
 
 #### A.19.USCM:4.2 - Interpretation notes — informative
 
-* **Selected-input basis.** Consume the UINDM S and space declaration when an indicator profile is used. Before reusing scores, identify the comparison or choice now required and the evidence it calls for. Hold the scores fixed. Work back through the scoring rule and any earlier selection or conversion. Which sets of original observations could have produced those scores? If none fit, recheck the inputs and rules. For a choice, first check which options would work in each case. A possible case with no feasible option defeats a guarantee over that range. Check whether the case can arise here. If it occurs, the available options cannot meet the task. If one workable option now suffices, look for one that works in every case the chooser still cannot distinguish. If the recipient needs all eligible options, compare the full sets instead (A.19.SelectorMechanism §5.3). If the required comparison or set can differ, or each case permits a choice but none works in all cases, [look for the missing distinction](https://fpf.tools/A.19.CN:4.1). Obtain any missing evidence the use requires even when the result is unchanged. See A.19.UINDM §5.4 for the Celsius scoring rule and its input basis. After a basis change, resolve the selected positions and find out again which inputs the scoring method uses. Keep any projection in the original basis order.
+* **Selected-input basis.** Consume the UINDM S and space declaration when an indicator profile is used. Before reusing scores, identify the comparison or choice now required and the evidence it calls for. Hold the scores fixed. Work back through the scoring rule and any earlier selection or conversion. Which sets of original observations could have produced those scores? If none fit, recheck the inputs and rules. For a choice, first check which options would work in each case. A possible case with no feasible option defeats a guarantee over that range. Check whether the case can arise here. If it occurs, the available options cannot meet the task. If one workable option now suffices, look for one that works in every case the chooser still cannot distinguish. If the recipient needs all eligible options, compare the full sets instead (A.19.SelectorMechanism §5.3). If the required comparison or set can differ, or each case permits a choice but none works in all cases, [look for the missing distinction](https://fpf.tools/A.19.CN:4.1). Obtain any missing evidence the use requires even when the result is unchanged. Check which position and Scale the rule accepts. The same Characteristic may occur at several positions (A.19.UINDM §5.4). After a basis change, resolve the selected positions and find out again which inputs the scoring method uses. Keep any projection in the original basis order.
 
 * **A score profile retains its component meanings.** `ScoreProfileSlot` is a declared profile of `ReadingContent` components, with each component's score Characteristic and Scale recoverable. An ordered vector rendering retains the correspondence between positions and those components. Several score dimensions are different from uncertainty expressed by an interval or set for one component. A scalar score, or an interval-valued result, requires its own declared meaning and admissible operations. For an input known only to lie in `[L,U]`, a nondecreasing score `g` defined throughout that interval lies in `[g(L),g(U)]`. Returning that bound requires a method that accepts the available input and permits such a result. Check its use in the receiving comparison separately (§5.2).
 

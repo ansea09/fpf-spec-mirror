@@ -6,12 +6,12 @@ section_id: "E.10.DEV:9"
 section_title: "Consequences and Reopen Condition"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.DEV/E.10.DEV__010_consequences-and-reopen-condition.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.10.DEV — Recovering What Development or Evolution Means in the Current Claim"
   - "E.10.DEV:9 — Consequences and Reopen Condition"
-line_start: 125590
-line_end: 125597
+line_start: 126047
+line_end: 126054
 dependencies:
   - "A.15"
   - "A.2.2"
@@ -40,5 +40,5 @@ keywords:
 
 **Costs.** Some sentences need to split, and a load-bearing direction or continuity claim needs its own basis. Domain mechanisms and evidence still require their direct sources.
 
-Reopen this pattern when a recurring branch cannot reach a direct owner or exact gap at task-sized effort; when cold readers still transfer evidence between holders, populations, models, plans, or archives; when an applicable population account changes the boundary; or when a direct pattern absorbs the same entry, action, first result, and stop without losing discoverability.
+Reopen this pattern when a recurring branch cannot reach a direct owner or exact gap at task-sized effort; when the wording lets evidence about a holder, population, model, plan or archive settle a claim about another subject that could still be false, or first-use records reveal such a transfer in practice; when an applicable population account changes the boundary; or when a direct pattern absorbs the same entry, action, first result, and stop without losing discoverability.
 

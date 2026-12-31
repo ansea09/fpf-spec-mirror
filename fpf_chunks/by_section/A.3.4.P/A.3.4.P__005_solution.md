@@ -6,12 +6,12 @@ section_id: "A.3.4.P:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.4.P/A.3.4.P__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.4.P — Transformation Wording Repair: Recover Objects and Claims"
   - "A.3.4.P:4 — Solution"
-line_start: 15443
-line_end: 15541
+line_start: 15614
+line_end: 15712
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -66,7 +66,7 @@ Restore the change situation in this order.
 4. **Recover the neighboring claims the passage needs.** A way of doing, performed Work, a flow structure and evidence for a result require different objects and relations. Use the selection table in 4.2 for those questions.
 5. **Use the governing relation for each neighboring value.** A neighboring object keeps its own kind and governor; state its relation to the transformation, changed referent, work, architecture candidate, or receiving use instead of placing it inside a transformation record.
 6. **Rewrite after kind and relation recovery.** Keep ordinary domain wording when it conveys the recovered kind and relation unambiguously. Keep quoted source wording within its supported source use. Use F.19 to preserve the complete claim while removing unnecessary apparatus; an unresolved meaning leaves the dependent wording unresolved.
-7. **Make the next use recoverable.** Try the rewritten sentence in the reader’s job. What could they trace, calculate or decide from it? Compare their grounds with what the source actually offers. For an account of a change, follow the report back to how it was produced. If the report sums changes over an interval, distinguish the net result from whether a change occurred at any point. Check what could have offset it and whether the record would reveal that sequence. Could a different event, or no change at all, have produced it (§4.4.1, A.3.4 §4.1.1)? Can the reader tell which event occurred, or see why that question is still open? Keep the route back to the applicable rule, original use or missing evidence.
+7. **Make the next use recoverable.** For each reading that fits the revised sentence and the conventions of the job, derive what follows using the reader’s stated preparation. Compare the claims, choices and grounds with the source. Did the rewrite permit an unsupported conclusion or leave a needed step without grounds? For an account of a change, follow the report back to how it was produced. If the report sums changes over an interval, distinguish the net result from whether a change occurred at any point. Check what could have offset it and whether the record would reveal that sequence. Could a different event, or no change at all, have produced it (§4.4.1, A.3.4 §4.1.1)? Show what the available evidence establishes across the remaining histories and where their answers differ. Keep the route back to the applicable rule, original use or missing evidence.
 
 #### A.3.4.P:4.1 - TransformationWordingRepair note
 
@@ -105,7 +105,7 @@ If an episteme asserts possible, intended, planned, modelled, predicted, or actu
 | selected structure over transformation loci and adjacent governed values | `E.18` | `TransformationFlowStructure` positions, relates, or locates those loci and values. Selection or common structure membership establishes neither an actual transformation occurrence nor transformation composition, parthood, or partlessness. |
 | mathematical expression over a selected structure or formal object | `C.29`, `E.18.2` for the flow structure or network of such structures, `A.6.0` or the direct formal pattern | Recover project-world work separately under `A.15.1` when the current use also claims it. |
 | semantic way of doing | `A.3.1` | Recover the semantic way of doing under `A.3.1`; identify dated work, mechanism, evidence, or transformation claims separately when current. |
-| episteme describing a way of doing | `A.3.2` | For example, code, a protocol, a solver model, a proof script, a process model, or a diagram may describe a method. |
+| episteme describing a way of doing | `A.3.2` | Identify the admitted Method the episteme is about and a substantive claim it makes about that way of doing. Code, a diagram or a proof script may express the claim. Its form alone leaves the question open. |
 | mechanism, its operation algebra, laws or admission conditions | `A.6.1` | Use `E.20` for introducing or revising the declaration or assigning its defining source. Transport and audit have separate rules. |
 | planned or dated work | `A.15.2` or `A.15.1` | Identify the plan or dated occurrence under its governing pattern; recover any Method, MethodDescription, transformation-flow structure, or evidence claim separately. |
 | pattern-use recommendation, work-entry readiness, language-state move, architecture candidate use, or call-planning next action | The applicable subject pattern; use `E.10.MOVE` when the move-like meaning remains unresolved | Move-like wording is not transformation wording unless the passage also concerns a bounded `U.Transformation` or a selected `TransformationFlowStructure`. |
@@ -143,7 +143,7 @@ After recovering the claim, apply `A.6.F` if the function-like kind or relation 
 
 A sentence can credit a system with a change even when a different system supplied the command. **Could another source have supplied the same command?** What would still be true of the recommendation, the command that reached the equipment and the change itself? Write those claims separately wherever the evidence for them differs.
 
-Work back from the action. Which command did the equipment accept on that occasion? Follow it back through any override, retry or substitution. Then follow the recommendation forward. Which system received it in time? How did that system use it? Use evidence from that run to find out whether the request based on the recommendation reached the equipment and took effect (C.43 §§4.1.1 and 4.6). For a causal conclusion specify what would have operated in its absence and justify the comparison under C.28. For an attribution based on a score, see FPF.Reference §16.10.
+Work back from the action. Which instruction, if any, did the performer follow on that occasion? Trace it through any override, retry or substitution. Then follow the proposed source forward. Who or what received the recommendation or command in time? What did the recipient do with it? Use evidence from that occasion to see whether the two paths meet at the same action (C.43 §§4.1.1 and 4.6). For a claim about the difference the instruction made, specify what would have happened without it and justify the comparison under C.28. For an attribution based on a score, see FPF.Reference §16.10.
 
 **Example of a command with two possible sources.** A report says “The forecast switched the sorting gate to B.” Suppose the earlier movement in A.3.4 §4.1.1 has been established. The controller’s trace shows it used a forecast to calculate a request for B. A separate timer also requested B. A selector passed just one request to the gate, which moved in response. The gate log shows only the destination.
 

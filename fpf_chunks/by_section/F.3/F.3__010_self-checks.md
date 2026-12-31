@@ -6,12 +6,12 @@ section_id: "F.3:9"
 section_title: "Self-checks"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.3/F.3__010_self-checks.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.3 — Source-Local Sense Clustering"
   - "F.3:9 — Self-checks"
-line_start: 146258
-line_end: 146266
+line_start: 146714
+line_end: 146722
 dependencies:
   - "A.11"
   - "A.7"
@@ -37,7 +37,7 @@ keywords:
 * **Same-conclusion test.** Do the source uses establish the same relevant meaning and preserve the conclusions needed here? If so, merge. If the available passages cannot settle the comparison, retain the unresolved difference and identify the missing basis.
 * **Argument probe.** Match roles and try a participant of the required kind from one use in the other. Split when this exposes incompatible source-required participant kinds or semantic roles. A false instance alone does not establish another sense: “Alice is licensed” and “Bob is licensed” can differ in truth while using `licensed` with the same meaning.
 * **Entailment probe.** Keep the facts fixed. Split when the expression itself requires an occurrence in one use and a description, kind or status in the other (§13).
-* **Label inversion.** When a Plain label is used, read it alone. Check for lost as well as added conditions and uses.
+* **Label inversion.** When a Plain label is used, take only the definitions and conventions available where it occurs. Substitute it for the Tech expression and back again in the source rule and its exceptions. Show which conditions and uses survive each direction.
 * **Test a counterexample.** Use a source-grounded excluded use when it matters to the receiving question. If that use falls inside the claim, refine the boundary.
 * **Memory rule.** Poor recall is a cue to inspect the partition for needless splits. Retain every source-grounded distinction that changes the receiving use.
 

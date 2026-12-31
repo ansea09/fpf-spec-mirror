@@ -6,12 +6,12 @@ section_id: "C.17:11"
 section_title: "Conformance checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.17/C.17__013_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.17 — Characterising Generative Novelty and Value"
   - "C.17:11 — Conformance checklist"
-line_start: 68592
-line_end: 68611
+line_start: 68865
+line_end: 68884
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -67,5 +67,5 @@ keywords:
 | `CC-C17-12` | Admit dated overall-assessment Work under A.15.1:4.1 with its Method enactment, extent, containing System and the A.13 basis for each claimed actual performer. Use F.6 when attributing the Work to an exact assignment. Do not infer an A.6.1 operation application from those facts. When an exact application or binding is separately claimed, satisfy the current A.6.1 application account and cite that application. Coordinate-measurement Work remains separate. |
 | `CC-C17-13` | Use C.17 for characteristics and comparisons. Identify the Method that produces candidates when new ones are needed. Use C.18 for the generation account, Archive and Front, C.19 for pool policy, G.5 for selector-facing declarations and C.11 for choices. |
 | `CC-C17-14` | Earlier results retain their original editions and evaluation bases; an edition relation requires recoverable results and a recoverable continuity claim. |
-| `CC-C17-15` | A cold reader can tell what to inspect first, when to stop, and what additional evidence is required for the stronger branch. |
+| `CC-C17-15` | Start with the recipient’s question, prior knowledge and available material, without the proposed answer. Trace which comparison to make first (§1.1), what conclusion its grounds warrant and where that suffices. For any stronger claim, show which additional evidence its rule calls for and why. |
 

@@ -6,12 +6,12 @@ section_id: "C.41.UA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.UA/C.41.UA__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.41.UA — Use a Checklist to Answer Questions and Act on the Results"
   - "C.41.UA:4 — Solution"
-line_start: 109284
-line_end: 109336
+line_start: 109627
+line_end: 109679
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -36,7 +36,7 @@ Recover prior answers or competent results that might already settle the questio
 
 **After an interruption**, recover what the checks were to support and whether that work is still due. What did you last establish? What remained open, including any earlier question left for later? Reconsider changed premises before relying on the answers. Resume the first unfinished operation that could affect the remaining work.
 
-**What must the cue restore?** Try the same position with a different prior action or finding. Could the next check or its basis differ? When the performer can already recover both and identify every outstanding question, a position alone may suffice. Otherwise keep the distinction with the cue or provide a way to recover it. When the cue might be missing, try resuming without it. Check what the performer actually does next and which questions they skip or repeat, as well as the time they take (§5).
+**What must the cue restore?** Try the same position with a different prior action or finding. Could the next check or its basis differ? When the performer can already recover both and identify every outstanding question, a position alone may suffice. Otherwise keep the distinction with the cue or provide a way to recover it. If the cue could be missing, derive the next step and the outstanding questions from the remaining records and the performer’s knowledge. Could a different stopping point fit the same evidence and require a different next step? If performance matters, use records of comparable returns or, where needed, observe what the performer actually does next, which questions they skip or repeat and how long they take (§5).
 
 For a present condition, compare the effort of recovering adequate grounds with the cost and consequences of another observation. Observe again if the earlier basis has lapsed and nothing else settles the question, or if fresh evidence is easier to obtain on the required terms. For a past event, seek evidence of that occasion (A.15.8 §4.2.1). Carry out any fresh check required in its own right. If all that was asked for is the answer and you have established it, give it.
 

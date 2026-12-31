@@ -6,12 +6,12 @@ section_id: "C.41.SR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.SR/C.41.SR__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.41.SR — Reconcile Checklist Results Across Shared Work"
   - "C.41.SR:5 — Archetypal Grounding"
-line_start: 109514
-line_end: 109553
+line_start: 109857
+line_end: 109896
 dependencies:
   - "A.10"
   - "B.1.5"
@@ -46,7 +46,7 @@ A rented-room workshop combines projection, card exercises and participant coord
 
 [C.41.SR](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c41sr---reconcile-checklist-results-across-shared-work) brings the team back to what participants must be able to read. The technician’s answer concerns a different viewing position.
 
-**Qualification and selection.** C.41.QC challenges the criterion under the intended viewing conditions. A representative participant examines the projected example from relevant seats. If desk readability fails to distinguish a difficulty, the team changes that criterion or its checking means. C.41 then retains questions about the room setup, content and exercise use; it leaves unrelated venue questions in the venue's own practice.
+**Qualification and selection.** C.41.QC challenges the criterion under the intended viewing conditions. If a required part of the projection can be hidden from a seat while the desk view stays clear, the desk check alone cannot warrant readability there. The team checks the sight lines and changes the criterion or the check where needed. For readability still in doubt it uses relevant observations or asks a representative participant to read the example from the seats in question. C.41 then retains questions about the room setup, content and exercise use; it leaves unrelated venue questions in the venue's own practice.
 
 **Local representation and occasion.** C.41.TF preserves the session, room and materials references in the relevant local views. C.41.OF arranges the observation while the room and content are available. A missing capable interpreter returns to capability support; an unavailable room returns to scheduling.
 

@@ -6,12 +6,12 @@ section_id: "C.22:5"
 section_title: "Solution — Problem CHR, TaskSignature, and assignment relation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22/C.22__007_solution-problem-chr-tasksignature-and-assignment-relation.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.22 — Task Typing and TaskSignature Assignment (Problem-CHR)"
   - "C.22:5 — Solution — Problem CHR, TaskSignature, and assignment relation"
-line_start: 71143
-line_end: 71356
+line_start: 71416
+line_end: 71629
 dependencies:
   - "A.6.0"
   - "C.16"
@@ -55,7 +55,7 @@ Stop here when the problem still needs framing (C.22.2), there is no current sel
 
 Return to the smallest affected TaskSignature position when its receiving question, exact target, effective ReferenceScheme, ClaimScope, `TaskKind`, task-family reference, characteristic meaning, scale, unit, polarity, reference plane, unknown status, evidence-use relation, freshness condition, or edition changes. Recheck the F.9 endpoint senses, Bridge predicate, bounded-use claim, or reliance result only when that exact dependency changed. Keep the upstream `ProblemCard` and downstream selection history unchanged unless that exact change invalidates them under their own subject patterns.
 
-**Changing the finish criterion.** Machining eligibility now turns on the required roughness `Ra` on a ratio scale in micrometres. Replace the ordinal visual grade and revise the scale, unit, comparisons and required evidence. For achievable finish use measurements under relevant conditions or a conversion justified at the required accuracy. A grade alone can span both sides of a roughness limit. Keep the `TaskKind`, unaffected constraints and Work history. Reassess results for this use where the new criterion could matter, under the downstream predicate. Preserve the earlier judgements for their original use.
+**Changing a criterion.** Trace the revised criterion to the property it tests. Check whether the earlier evidence or a justified conversion establishes that property accurately enough. If one earlier reading is compatible with values on both sides of the new limit, seek better evidence or leave that judgement open (§6E). Revise the affected bindings and reassess only results that depend on the change. Keep earlier judgements for their original use.
 
 #### C.22:5.0b - Apparatus proportionality
 
@@ -75,7 +75,7 @@ If no selector-facing receiving use needs a TaskSignature, finish without creati
 * **`DataShape`** — data regime and admissible transforms (e.g., tabular, sequence, graph; density; stationarity claims).
 * **`NoiseModel`** — uncertainty class and robustness envelope (e.g., iid Gaussian; heavy‑tailed; adversarial budget).
 * **`ObjectiveProfile`** — objective heads (Scale, applicable Unit and polarity, and ReferencePlane when interpretation or the receiving contract requires it), **admissible order relations** (lexicographic, Pareto), and medoid or median operations where admissible. **Weighted sums across mixed scale types are inadmissible**; ordinal heads use order-only guards. For QD tasks, enumerate quality heads, diversity or descriptor-space heads, and any policy-authorized QD contribution heads; see **DominanceRegime** below. Do not introduce a default QD score. If a scalar or set-scalarization policy is live, cite the governing CAL policy and keep the uses of dominance and telemetry explicit.
-* `RegularityTraits` — method-relevant structure (**convexity, differentiability, separability, monotonicity**) as CHR-typed predicates with guard macros (for example, `ORD_COMPARE_ONLY`, `UNIT_CHECK`, `POLARITY_CHECK`). Point to the function, domain or constraints in the problem formulation and check the property there. A continuous relaxation can admit intermediate staffing levels the job forbids (§6B). For a cost comparison, check that the relaxed model includes every feasible schedule at the same cost. If so, its minimum cannot exceed the original minimum. Its cheapest schedule can still call for fractions of a person. Check any proposed roster against the original staffing rules. Include `ConditionClass` such as stiffness or kappa proxies where applicable.
+* `RegularityTraits` — method-relevant structure (**convexity, differentiability, separability, monotonicity**) as CHR-typed predicates with guard macros (for example, `ORD_COMPARE_ONLY`, `UNIT_CHECK`, `POLARITY_CHECK`). Point to the function, domain or constraints in the problem formulation and check the property there. When a property holds for a relaxation, establish what carries back to the original problem. If every feasible solution remains feasible at the same cost, the relaxed minimum, when both minima exist, cannot exceed the original minimum. A proposed solution must also satisfy the original constraints (§6B). Include `ConditionClass` such as stiffness or kappa proxies where applicable.
 * **`Constraints`** — explicit hard and soft constraint classes (feasibility predicates; **ResourceEnvelope** and **RiskEnvelope**). **Declare acceptance-gate thresholds in G.4 AcceptanceClauses.** A signature or implementation may reference those clauses for its use; it does not redefine them as Characteristic properties or hidden constants.
 * `ShiftClass` and stationarity — CHR‑typed claims about regime stability (iid | covariate‑shift | concept‑drift | adversarial). When this field is live but unrecovered, apply §5.5. The cited acceptance or selector policy governs the consequence; omit the field when the receiving use does not need it.
 * **Evidence and assurance (conditional).** Cite the direct evidence-use, provenance or subject relation that supports the receiving claim. Use **A.2.4** when an episteme's evidence-use or status-use relation needs classification, and **A.10** when evidence, provenance or bounded reliance needs a replayable account. State source edition, currentness, or freshness only to the degree that reliance requires.

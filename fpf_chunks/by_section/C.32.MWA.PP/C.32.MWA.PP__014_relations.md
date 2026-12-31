@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__014_relations.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:12 — Relations"
-line_start: 92048
-line_end: 92077
+line_start: 92350
+line_end: 92379
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -39,7 +39,7 @@ The Core contributions below support the general construction. The domain entrie
 | Systems Engineering Methods for needs and provider concepts | Connect concrete receiving use with a provider concept, including partner contributions, continuing Work and authority. Their engineering result does not prove demand, affordability or supplier commitment. |
 | Human learning and capability-assessment Methods | Construct the human learning portion and qualify personal performance, transfer or retention under actual support conditions. These contributions do not substitute for the subject Method or an organization's joined capability. |
 | B.5.PI; C.40.CD; the selected development practice | Supply problem formation before a settled task and new questions after an achieved result. This Method arranges their performance and continuation; it does not reduce development to acquiring a known Method. |
-| C.11.CRC:4, C.11 and C.11.DUA:4 | Supply finite contribution comparison, choice and proportionate inquiry/change. Return one warranted commitment or precise missing condition, not an ungrounded scalar ranking. |
+| C.11.CRC:4, C.11 and C.11.DUA:4 | Supply finite contribution comparison, choice and proportionate inquiry/change. Show what each feasible arrangement would provide and cost. Keep gains and burdens separate where no trade-off is justified. Make a commitment only when authorized. If the choice remains open, identify what it depends on. |
 | Corporate assurance arrangement Methods | Obtain and receive the independent assurance contribution when a corporate decision needs it. Preserve professional scope, access, conflicts and reporting conditions; do not substitute learning assessment or ordinary monitoring. |
 | The applicable community, cultural, governance, operating and subject Methods | Supply participation, transmission, direct rights, continued service and professional adequacy where needed. Their results retain their own bearers, scope and evidence; an architecture proposal does not create them. |
 

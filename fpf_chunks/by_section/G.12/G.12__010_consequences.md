@@ -6,12 +6,12 @@ section_id: "G.12:8"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.12/G.12__010_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "G.12 — DHC Dashboards (Discipline-Health Time Series and Views)"
   - "G.12:8 — Consequences"
-line_start: 160888
-line_end: 160895
+line_start: 161351
+line_end: 161358
 dependencies:
   - "A.19"
   - "A.2.6"
@@ -51,7 +51,7 @@ keywords:
 
 ### G.12:8 — Consequences
 
-**Benefits.** Dashboard claims can be read quickly and replayed from exact result and definition refs. Historical results remain distinct from changed definitions, and refresh can be local when needed.
+**Benefits.** A view can put the requested result within direct reach and link it to the exact results and definitions needed for replay. To judge reading speed, use evidence of readers doing that work. Historical results remain distinct from changed definitions, and refresh can be local when needed.
 
 **Costs.** A relied-on trend needs exact result, scope, window, and replay identities. Publication and refresh add their own conditional work.
 

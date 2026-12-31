@@ -6,12 +6,12 @@ section_id: "C.16.RM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.RM/C.16.RM__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.16.RM — Repair a Measurement Model or Arrangement"
   - "C.16.RM:4 — Solution"
-line_start: 66979
-line_end: 67089
+line_start: 67252
+line_end: 67362
 dependencies:
   - "B.5.MPC.R"
   - "B.5.RR"
@@ -92,7 +92,7 @@ The needed conclusion sets the reach of diagnosis. Replacing a defective assembl
 
 **Can any estimate meet the tolerance?** Even when the ideal readings determine the answer, check the [values compatible with each possible report](https://fpf.tools/C.16.IR:4.2), including errors and joint restrictions. An actual report with no compatible case calls the report or assumptions into question. If the quantity is a scalar and any real estimate is allowed, take the midpoint of finite lower and upper bounds. If the span is at most twice the allowed absolute error, every compatible value lies within tolerance of that midpoint. If only the outer bounds are too far apart, try tightening them. If the actual span is larger or unbounded, two compatible values differ by more than twice the tolerance. No one estimate can serve both. For a guarantee, choose a feasible setting with a usable estimate for every report it can yield.
 
-**What must we keep now?** Can the earlier and later observations together give the required answer? Suppose they determine one exact answer, all combinations are possible and the message is the only early evidence retained. Assume the message cannot affect the later observation. Group early readings requiring the same answer for every later reading. One message per group suffices. Different groups need distinct messages because some later reading requires different answers. If only certain combinations are possible, separate two earlier readings whenever some later reading can accompany either and would change the answer. For an estimate within tolerance, look instead for one acceptable estimate across the possibilities the recipient cannot distinguish (C.29.1 §4.4). Can the first observer tell which message to send? Can the recipient obtain and use it in time?
+**What must we keep now?** Can the earlier and later observations together give the required answer? Suppose they determine one exact answer, all combinations are possible and the message is the only early evidence retained. Assume the message cannot affect the later observation. Hold a possible later reading fixed and compare the answers for different early readings. Group early readings together exactly when their answers agree for each possible later reading considered in this way. The answer may change with the later reading. One message per group suffices. Different groups need distinct messages because some later reading requires different answers. If only certain combinations are possible, separate two earlier readings whenever some later reading can accompany either and would change the answer. For an estimate within tolerance, look instead for one acceptable estimate across the possibilities the recipient cannot distinguish (C.29.1 §4.4). Can the first observer tell which message to send? Can the recipient obtain and use it in time?
 
 **When may inspection stop?** We must decide whether at least an agreed number of items passed originally. Some original results will be available to the recipient only later. The others can be inspected now and only our message about them will survive. Suppose all combinations are possible. Each inspection reveals one original result without affecting the work. The recipient will learn just the message and the later results. Neither the time we stop nor any other trace conveys information.
 

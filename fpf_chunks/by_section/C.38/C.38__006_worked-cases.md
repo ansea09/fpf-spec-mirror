@@ -6,12 +6,12 @@ section_id: "C.38:5"
 section_title: "Worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.38/C.38__006_worked-cases.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.38 — Construct Comparable Ways to Obtain One Result"
   - "C.38:5 — Worked cases"
-line_start: 96095
-line_end: 96120
+line_start: 96403
+line_end: 96428
 dependencies:
   - "A.10"
   - "A.15.9"
@@ -43,11 +43,11 @@ The same parity questions expose plant interfaces, commissioning evidence, respo
 
 A music project commissions a particular performance and a recording from which a later learner can recover the order and interval between two groups’ entries and where they stood relative to one another. Before the performance it compares local capture, a specialist mobile team and the venue’s service for that same use. An earlier rehearsal can help test a proposed recording method. The commissioned performance still lies ahead.
 
-For each way the team follows both the sound and the placement information from the performers to the material the learner would be allowed to inspect. Check whether the learner could identify both entries on a common time scale, allowing for any difference in recording delays. Try exchanging the groups’ positions in thought. If the received material could be identical, seek a record of placement for that performance. Check what could be tried at rehearsal and what still needs testing at the performance. The team can send the alternatives to `C.11` before the performance.
+For each way the team follows both the sound and the placement information from the performers to the material the learner would be allowed to inspect. Using only cues the learner will have and know how to read, show how to locate both entries on a common time scale or say what prevents it. Allow for any difference in recording delays. Try exchanging the groups’ positions in thought. If the received material could be identical, seek a record of placement for that performance. Check what could be tried at rehearsal and what still needs testing at the performance. The team can send the alternatives to `C.11` before the performance.
 
 After the performance the learner can retrieve two time-aligned tracks identified with that run and labelled by group. Both start before either group enters, and the first musical entry of each group can be identified on its track. Call the groups A and B. Subtract A’s recorded entry time from B’s. Do the same for their channel delays, again taking B minus A. Subtract the delay difference from the recorded time difference. A negative result means B entered earlier. Equal delays cancel here. To date each entry on an external clock, also establish its clock and delay corrections or sufficiently tight bounds. If the delay difference is uncertain, check whether the resulting interval bounds still settle the required order and timing. The recorder took the two groups’ feeds directly and saved no positions. The same pair of tracks is compatible with either group on the left. A cue sheet recording the actual placements for that performance may settle the remaining question if the learner can match it to the tracks and access it on the agreed terms. If a single annotated recording was ordered, use the sheet to complete that recording. If the existing material already meets the agreed terms, the order needs no further production. If placement cannot be recovered, record that limit.
 
-The production Method governs capture, use rights and acceptance of the recording. If the commission also calls for a learner who can interpret a later recording independently, examine that learner’s work. When a tutor identifies both entries, the learner may still measure the interval. The measurement leaves open whether the learner could identify the entries unaided. If devising a rule for future recordings is also commissioned, ask the learner to propose and justify a rule for identifying entries. If the task includes noticing what could be mistaken for an entry, wait for that attempt before asking how the rule handles a tuning sound. To teach this after their attempt, compare passages whose roles are known from the performance plan and confirmation by the performers. Look for a cue also available on future recordings. Where the same audible cue can mark either event, try a cue from the conductor’s record or state where the evidence runs out.
+The production Method governs capture, use rights and acceptance of the recording. If the commission also calls for a learner who can interpret a later recording independently, examine that learner’s work. When a tutor identifies both entries, the learner may still measure the interval. The measurement leaves open whether the learner could identify the entries unaided. If the learner must also be able to devise a rule for future recordings, look for a rule they proposed and justified on their own. Ask for such a proposal if that ability still needs to be established. If the task includes noticing what could be mistaken for an entry, wait for that attempt before asking how the rule handles a tuning sound. To teach this after their attempt, compare passages whose roles are known from the performance plan and confirmation by the performers. Look for a cue also available on future recordings. Where the same audible cue can mark either event, try a cue from the conductor’s record or state where the evidence runs out.
 
 #### C.38:5.3 - Direct Method-base stop
 

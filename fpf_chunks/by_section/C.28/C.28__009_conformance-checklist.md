@@ -6,12 +6,12 @@ section_id: "C.28:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28/C.28__009_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.28 — CausalUse-CAL: Causal-Use Questions, Identification, and Realizability"
   - "C.28:7 — Conformance Checklist"
-line_start: 77595
-line_end: 77615
+line_start: 77872
+line_end: 77892
 dependencies:
   - "A.10"
   - "A.15"
@@ -69,5 +69,5 @@ keywords:
 15. Every specialist field changes support, a downstream decision basis, evidence work, or a reopen condition.
 16. A target-trial mapping result identifies the observational source and every protocol-to-data mapping, gap, residual-confounding assessment, and sensitivity mapping needed for its bounded use.
 17. Every retained specialist result that can independently change support can enter `CausalSupportComponentRefs`; when it shapes further evidence, the evidence-design record can cite the same result without copying it.
-18. The whole pattern remains understandable to a practitioner without requiring the formal graph vocabulary on the ordinary path.
+18. From the reported comparison, trace the cases included, how they reached each alternative and what was recorded (§§0.4, 4.3). Derive the ordinary finding and its limits from those facts and stated assumptions in the terms of the work. Identify any stronger step that needs a graph or another specialist result (§§4.4, 4.7).
 

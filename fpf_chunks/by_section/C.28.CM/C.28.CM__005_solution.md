@@ -6,12 +6,12 @@ section_id: "C.28.CM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.CM/C.28.CM__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.28.CM — Construct and Challenge a Causal Model"
   - "C.28.CM:4 — Solution"
-line_start: 77711
-line_end: 77879
+line_start: 77989
+line_end: 78157
 dependencies:
   - "A.15.9"
   - "B.5.2"
@@ -193,5 +193,5 @@ State the question and the alternative explanations. Include the mechanisms the 
 
 Recognition can stop at “these two accounts imply different responses”. To rely on a conclusion, [check what supports it](https://fpf.tools/C.28:4.3). A causal estimate needs its identification or design basis. A bound needs its derivation, with estimation only where it uses estimated quantities. A controlled direct effect is a different query from a total effect. For a wider claim about causation or responsibility, state and justify the standard you use. A population effect cannot settle what caused this event.
 
-Which uncertainty could still change the answer? What observation, fact about the mechanism or comparison would resolve it (§§5.1–3)? Temporary mitigation can remain available under its own evidence, costs and authority while the causal question is open.
+Which uncertainty could still change the answer? At the disputed link, compare the responses to the same input and what an observer could distinguish (§§4.5–4.6, illustrated in §§5.1–3). Temporary mitigation can remain available under its own evidence, costs and authority while the causal question is open.
 

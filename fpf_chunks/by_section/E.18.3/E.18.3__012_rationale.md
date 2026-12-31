@@ -6,12 +6,12 @@ section_id: "E.18.3:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.3/E.18.3__012_rationale.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.18.3 — Constraint-Governed Transformation-Flow Unfolding Structure"
   - "E.18.3:10 — Rationale"
-line_start: 138276
-line_end: 138281
+line_start: 138739
+line_end: 138744
 dependencies:
   - "A.10"
   - "A.15"
@@ -41,7 +41,7 @@ keywords:
 
 ### E.18.3:10 - Rationale
 
-E.18 distinguishes transformation-flow structure from the whole work process. E.18.3 uses the same distinction. Constraint-governed unfolding adds a next-use concern—how one selected structure exposes admissible continuations while protecting the differences among structure, description, Method, MethodDescription, plan, Work, transformation, production, evidence, gate, decision, architecture, publication, E.18 slice-local refresh and G.11 currentness.
+E.18 identifies which contributions and relations a flow uses. E.18.3 connects them to the alternatives that its constraints allow now. One enabled alternative establishes possibility. For a guarantee, find choices that work together using only what each participant can know in time (A.22.CGUS §4.1). For a complete account, cover all alternatives, including those still undecided. A display of one path leaves the other branches open. Check separately what was planned, authorised or performed and what supports each further claim (§§4.1–4.4).
 
 E.18.3 does not create a reciprocal specialization object or universal connection relation. It recognizes one A.22-selected `U.Structure` when that CGUS uses positions, bindings, and already-obtaining occurrences from one independently identified E.18 substrate branch and its current transformation-flow constraints support the unfolding use. It uses ordinary C.2.1 epistemes only to make that qualification and its demonstrations replayable.
 

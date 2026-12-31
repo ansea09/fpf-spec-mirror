@@ -6,12 +6,12 @@ section_id: "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW/A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW__013_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW — Interpretive Views of Declared Source Sets and Search/Outcome Spaces"
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:9 — Consequences"
-line_start: 41955
-line_end: 41968
+line_start: 42224
+line_end: 42237
 dependencies:
   - "A.0"
   - "A.19"
@@ -44,7 +44,7 @@ keywords:
 
 - Readers can inspect the source sets, spaces and relations while keeping their declarations recoverable.
 - FPF keeps one common interpretive-view family without forcing `G.2` or another local specialization to carry the whole interpretive requirement.
-- Atlas-form interpretation remains available where it helps, but thinner interpretive views stay lawful.
+- A direct explanation can answer a question about one relation. An atlas can show which entries in several views concern the same candidates and what the reader can infer from them together.
 
 **Trade-offs**
 

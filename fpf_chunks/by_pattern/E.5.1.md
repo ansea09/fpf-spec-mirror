@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.5.1.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.5.1 — DevOps Lexical Firewall"
-line_start: 120062
-line_end: 120143
+line_start: 120515
+line_end: 120596
 dependencies:
   - "E.5"
 keywords:
@@ -44,7 +44,7 @@ Apply the **Lexical Firewall** to the subject the text governs:
 2. **Retain the syntax needed to test conformance of a concrete subject.**
    When a rule governs a publication form, protocol or grammar, it **MAY** state the exact syntax needed to apply that subject's conformance condition. Name the subject and its edition or use boundary. The exception applies only where replacing the syntax with a conceptual alias would remove an operative condition.
 
-   E.8 H-2 specifies the characters that separate a heading identifier from its title. An editor can explain the separator in prose. To decide whether a submitted heading conforms, inspect the characters in that heading. A correct explanation of the rule can accompany a heading that fails it. An unrelated build command belongs with the tool that uses it.
+   E.8 H-2 specifies the characters that separate a heading identifier from its title. An editor can explain the separator in prose. Inspect the characters to decide whether a titled heading uses the canonical separator. For a Unicode dash, check whether H-2’s allowance for previously authored headings applies. A correct explanation of the rule can accompany a heading that fails it. An unrelated build command belongs with the tool that uses it.
 
 3. **Keep executable teaching in its teaching or Tooling source.**
    A Core concept needing a runnable illustration cites the teaching or Tooling artifact by conceptual name. Runnable teaching programs, concrete execution paths and commands remain there. A subject-defining syntax fragment under item 2 is not a runnable illustration merely because it appears in a code span or block.
@@ -54,7 +54,7 @@ Apply the **Lexical Firewall** to the subject the text governs:
 4. **Use aliases where they preserve the rule.**
    An incidental technical term can be defined in a Tooling Glossary and cited by conceptual alias. Preserve necessary spelling under item 2 when the concrete subject's condition would otherwise become untestable.
 
-*Checking an instance.* A Tooling check that reads the exact characters of a submitted heading can establish whether its separator satisfies H-2. Finding a technical word can locate a possible dependency. To decide whether the definition actually depends on that tool, examine its meaning under the Core rule. Acceptance follows the authority and conditions of the governing practice. The executable check **MUST** remain outside Core.
+*Checking an instance.* A Tooling check of the characters can establish whether the separator is canonical. To apply H-2’s migration provision, the check also needs the heading’s history. Finding a technical word can locate a possible dependency. To decide whether the definition actually depends on that tool, examine its meaning under the Core rule. Acceptance follows the authority and conditions of the governing practice. The executable check **MUST** remain outside Core.
 
 ### E.5.1:5 - Archetypal Grounding (System / Episteme)
 

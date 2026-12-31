@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.2.1.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.2.1 — U.SystemRoleAssignment - Contextual System-Role Assignment"
-line_start: 5849
-line_end: 6218
+line_start: 6012
+line_end: 6381
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -58,7 +58,7 @@ Typical moments:
 
 **Working reader.** A practitioner who must identify an assignment and any needed Work attribution while keeping their neighboring claims separate.
 
-**First useful move.** Start with a claim a colleague could check, such as “Robot-7 is assigned as inspector for Shift-17.” Look up how inspectors are appointed here. Identify who or what was selected, for which role and by which act or arrangement. Check whether that selection was in force during the shift. If another appointment could run alongside this one, find what could end one while leaving the other in force (§4.2). Use these facts to pick the declared assignment species and identify its participants. Check the rule it gives for when the assignment holds, its *predicate*, against the facts. Cite a particular occurrence when another claim needs to distinguish it.
+**First useful move.** Start with the claimed assignment and the time it matters. Find the rule that governs selection for this contribution. Identify who or what was selected, for which role and by which act or arrangement. Check whether that selection was in force at the time in question (§4.3). If another appointment could run alongside this one, find what could end one while leaving the other in force (§4.2). Use these facts to pick the declared assignment species and identify its participants. Check the rule it gives for when the assignment holds, its *predicate*, against the facts. Cite a particular occurrence when another claim needs to distinguish it.
 
 **What goes wrong if missed.** A kind name is mistaken for an assignment, a permissive generic signature accepts arbitrary kinds, two real commissions collapse into one record, or a taxonomy and scheme become world-side participants. Work can then be attributed to the wrong occurrence while capability, authorization, and evidence hide as assignment fields.
 
@@ -147,7 +147,7 @@ Taxonomy, scheme, `KindSignature`, assertion, interval description, and selected
 
 #### A.2.1:4.4 - One Strong Occurrence, Not a Generic Duplicate
 
-For one species, different values of a required participant distinguish assignments even under one predicate, with the same holder, kind and period. A statement about the holder and kind alone can report that at least one such assignment obtains. It cannot tell us which one or how many. To find out, recover the distinguishing participants and check continuity under §4.3. Keep precise Work attribution to the actual assignment ([§5.5](https://fpf.tools/A.2.1:5.5)).
+For one species, different values of a required participant distinguish assignments even under one predicate, with the same holder, kind and period. A statement about the holder and kind alone can report that at least one such assignment obtains. If several assignments could give that same pair, the pair alone cannot identify one or tell us how many obtain. Use the species rule to check whether the other participants are determined. Recover any missing distinction and check continuity under §4.3. Keep precise Work attribution to the actual assignment ([§5.5](https://fpf.tools/A.2.1:5.5)).
 
 Every admitted species supplies the common projection:
 
@@ -371,7 +371,7 @@ In a separate example, a commission appoints `ReviewService-4` to review a submi
 
 ### A.2.1:11 - Rationale
 
-The family is needed because system classification and assignment occurrence answer different questions. Direct species are needed because the participant law for a simple shift assignment differs from the law for an appointment tied to a real commission, position, or locus.
+Classification determines whether the system qualifies. Assignment identifies a selection in force. Each species needs its own participant rule because even with the holder, kind and time fixed, some practices allow distinct assignments to coexist (§4.2).
 
 One root signature would either reject legitimate stronger assignments or hide them behind optional slots. A generic occurrence beside a stronger one would duplicate the world-side episode and make F.6 choose between competing identities. Subtyping the direct species under `U.SystemRoleAssignment` preserves one assignment identity and one common holder projection.
 

@@ -6,12 +6,12 @@ section_id: "C.32.LCA:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.LCA/C.32.LCA__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
   - "C.32.LCA:1 — Problem frame"
-line_start: 87881
-line_end: 87904
+line_start: 88183
+line_end: 88206
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"
@@ -25,7 +25,7 @@ keywords:
 
 Use this pattern when a result depends on decisions and actions that use different information, take different amounts of time, or belong to participants with different authority, and you need to construct or change how those contributions work together.
 
-Trace each proposed command to the means and authority needed to carry it out (§§5.1–5.2).
+For a proposed command, trace what the sender can know, who or what can act and what means, authority and time the action needs (§§4.3–4.8). Sections 5.1–5.2 show how to do this.
 
 **First useful move.** Start with a result someone relies on. Pick a demand on the system, or a disturbance that could make it miss that result. If you have no controller yet, work out what would happen without a new action. Trace a possible loss back to what could still alter it, such as an input to the process or the time when it reaches the process. Try changing that input or timing. Use §§4.1–4.4 to work out which action to take and what the decision would need. Follow the response from the information available at the time, through the decision and permitted action, to the receiving result. Check whether the arrangement supplies the conditions along that path. A missing condition directs construction of an alternative; an adequate path can be retained while examining another consequential case or a justified improvement. Follow each proposed change through the same whole.
 

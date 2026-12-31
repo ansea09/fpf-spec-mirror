@@ -6,12 +6,12 @@ section_id: "F.0.2.MA:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2.MA/F.0.2.MA__013_relations.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.0.2.MA — Synthesize and Allocate Method Contributions"
   - "F.0.2.MA:12 — Relations"
-line_start: 145256
-line_end: 145264
+line_start: 145712
+line_end: 145720
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"

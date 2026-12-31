@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.11.PUR.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.11.PUR — Pattern-Use Applicability, Recommendation, and Coordination"
-line_start: 128995
-line_end: 129440
+line_start: 129456
+line_end: 129901
 dependencies:
   - "A.10"
   - "A.15"
@@ -281,7 +281,7 @@ A changed closure can change readiness without changing the prospective dependen
    State the aggregate separately when the current question needs it. If step 5 supports a recommendation, include it there; when a reliance-bearing applicability finding exists, the two result values agree.
 5. Compare continuing with the available results, a sufficient single use and any feasible combination that could make a difference to the required finding or decision. For advice about the whole undertaking, compare the value and burden of each complete way. Use C.11.DUA when the comparison is unclear. If continuing as at present serves best, finish without a positive recommendation. An expected result still has to be obtained.
 6. Check whether each contribution is available or still to be obtained.
-7. Establish the ordering the receiving work needs under §4.4. When the commission concerns a combined result, use the rationale to explain how the contributions fit that result, including any joint condition the ordering leaves open. Retain the rationale and ordering relations in addressable form where needed.
+7. Establish the ordering the receiving work needs under §4.4. For a combined result, check that the contributions can be obtained and used together (§4.3). Explain how they fit that result, including any joint condition the ordering leaves open. Retain the rationale and ordering relations in addressable form where needed.
 
    For prerequisiteResult, name exact required content, the selected supplier-use basis and its expectation.
 
@@ -441,7 +441,7 @@ The score rose while the time to a useful result worsened. Keep the historical s
 
 ### E.11.PUR:10 - Rationale
 
-Applicability, recommendation, and coordination answer different questions. Applicability asks whether a candidate's conditions hold. Recommendation asks which applicable use best serves the current concern. Coordination asks how several candidate uses belong together. Keeping the questions separate prevents a familiar label or score from becoming an unexamined decision.
+Applicability, recommendation, and coordination answer different questions. Applicability asks whether a candidate can do its part under the conditions of the work (§4.1). Recommendation compares the gains and burdens of applying one pattern, combining uses or continuing without a new use (§4.2). Coordination asks how several candidate uses belong together. Keeping the questions separate prevents a familiar label or score from becoming an unexamined decision.
 
 A set of candidate pattern uses can be unordered, partially ordered, or totally ordered. Only an applicable directed constraint justifies an edge.
 

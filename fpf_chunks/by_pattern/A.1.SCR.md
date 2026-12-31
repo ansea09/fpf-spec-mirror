@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.1.SCR.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.1.SCR — Finding the Acting or Changed System"
-line_start: 4308
-line_end: 4587
+line_start: 4469
+line_end: 4750
 dependencies:
   - "A.1"
   - "A.1.CSD"
@@ -37,15 +37,15 @@ keywords:
 
 **First useful move.** Start with the claim you need to establish or use. Follow the proposed action or conclusion back to what must act, carry the capability, undergo the change or persist (§4.1). Could the facts about the parts or the activity alone establish the claim? Identify any step that requires the proposed entity itself to be a system. If the phrase already names Work, a Method, capability, transformation, episteme, structure, or a direct relation and your decision does not depend on systemhood, name that object and leave through its subject pattern. If systemhood matters, test the A.1 conditions together. A decisive failure settles a negative answer (§4.3).
 
-**Recognized case.** A maintenance decision asks whether `Pump #37` or the larger pumping assembly must be isolated before repair. A.1:5.1 supplies the pump's complete construction basis: constituents, part relations and assembly, reidentification through seal replacement, a composition-grounded pumping characteristic, compatibility with a governed larger assembly, and acting eligibility. The first result is: **`Pump #37` is the recognized `U.System` to which the repair is addressed.** Use the applicable isolation rule with its boundary and connections to decide which assembly must be isolated.
+**If you have only a name,** find where someone used it. What did they observe, intend to change or rely on? Trace a recorded observation to its possible sources (§4.1). A source can supply the same result from outside the proposed system. Look for the connection that would make it a part. Keep the alternatives open where the available evidence fits several.
 
-**Subject-pattern and proposed-system readings.** “We develop the surgeon's mastery” ordinarily concerns the person and their actual ability, training Work or evaluation. Use A.2.2 for the ability under stated conditions; an account of it has that independently identified person as its subject. Training can change the ability while the report stays unchanged; editing the report alone changes no ability. Select the assertion episteme as subject only when the question concerns that assertion.
+**What could change separately?** For a capability, distinguish what the holder can do under the relevant conditions (A.2.2), the work of developing that ability and the assertion about it. The assertion can stay the same when the ability changes. Editing it alone can change what others learn without changing the ability.
 
-If the question concerns a proposed control system, trace the control action to its possible sources (§4.1). What would connect them as constituents of one acting system? Where the decision depends on that system, identify and test the proposed whole under §4.3. Evidence about the surgeon’s ability alone leaves its construction open.
+If the decision also depends on an assembly that performs the action, trace the action to its possible sources. Test what joins them and which changes preserve that whole. Evidence of an ability alone leaves the construction open.
 
-**Near-identical non-system case.** `PumpKit-37` contains parts of the same types and carries the same product label, but its constituents are not assembled by the required part relations, it has no composition-grounded pumping characteristic, and it cannot participate in the plant installation while preserving pump identity. The first result is: **the kit is not the pump system; the current subjects are the material collection and its description.**
+**What would settle recognition?** A common name or a matching list of parts can survive loss of the very connections that let the whole act. An established failure of a necessary condition rules out the proposed system reading.
 
-**Unknown case.** `WorkshopController-9` is a boxed device, but the team cannot recover its internal assembly, reidentification rule, or operating boundary. The evaluation is **unknown** and names those missing inputs; the decision that assumes an acting controller remains blocked. The entity itself satisfies or fails the criterion independently of current knowledge.
+If the evidence permits both answers, name the missing fact and the conclusion that needs it. The entity satisfies or fails the criterion independently of what we know. Even a positive result leaves a separate question about what else an intervention must cover ([§5.1](https://fpf.tools/A.1.SCR:5.1)).
 
 **What this buys.** A real actor, change bearer, lifecycle subject, capability holder, or proposed project system of interest gets a tested identity and boundary. A direct Work, Method, capability, structure, episteme, or relation question leaves immediately without an unnecessary A.1 evaluation. Continue through A.1.STM when the shared project SoI and intended-use basis, or this result's connection to it, remains unresolved. Recognition alone does not require traversing the long map.
 
@@ -140,7 +140,7 @@ Then apply the already admitted `U.System` condition: the whole is physically em
 
 `SubjectPatternLocator` locates the cited pattern; in ordinary prose, cite its PatternID. Add exact predicate or defining-content references, including a defining episteme edition or `ClaimGraph`, only when the governing claim or a named receiving use requires them (C.2.1 §4.2.4).
 
-After one candidate bearer is recognized, rejected, or left unresolved, use `A.1.CSD` only when the current question is which other Systems may undergo relevant changes and that discovery can change a named decision or investigation. A.1.SCR does not generate the bearer set or qualify consequence paths; it supplies only the load-bearing recognition result or blocker.
+When the investigation or decision turns on which Systems could be affected, use `A.1.CSD` to follow the possible consequences. You can start from a proposal or observation even before you have identified a bearer. Return here for each candidate whose systemhood matters and remains in doubt.
 
 
  Persist a classification assertion or evaluation-result episteme only when another use must inspect or cite it; C.2.1 is then the pattern for that episteme. `true | false | unknown` describes an evaluation and changes no kind extent.
@@ -157,7 +157,7 @@ Which failure would each reading imply? Follow the work through the change of pr
 
 **Which system must now perform the operation?** Locate the choice or change on which the result depends. If a provider changes, compare what reaches the recipient before and after the change. Which choices will the provider already have made? Which will the recipient have to make from what arrives? To find out who actually made a choice, trace that work (A.15 §4). To decide whether someone else can take over, [check what they can do with the information and time they will have](https://fpf.tools/A.2.2:2.1).
 
-Group the situations the new decision maker cannot distinguish in time. Does each group admit a choice that works throughout it? If even one situation admits no choice, first address that failure. If each allows a choice but the group has none in common, arrange for the missing distinction to reach it in time, keep that choice with a participant who can make it or change the terms of service. Recheck the whole service after the change ([§5.1](https://fpf.tools/A.1.SCR:5.1)).
+For a guaranteed response, group situations by what the new decision maker can tell in time. In each group, can that participant carry out one response that works throughout? If the recipient is entitled to choose among responses, check that each promised choice is still available when needed. If even one situation admits no choice, first address that failure. If each allows a choice but the group has none in common, arrange for enough information to reach the decision maker in time, keep that choice with a participant who can make it or change the terms of service. Recheck the whole service after the change ([§5.1](https://fpf.tools/A.1.SCR:5.1)).
 
 #### A.1.SCR:4.7 - Connect recognition to the project SoI
 
@@ -210,7 +210,9 @@ Use the six A.1 components and acting eligibility (§4.3). `true` indicates join
 
 | `U.Entity` evaluated under `U.System` | Result under the case inputs | Case-specific fact or next use |
 | --- | --- | --- |
-| `Pump #37` | `true` by reference to A.1:5.1: constituents, assembly, reidentification, pumping characteristics of the assembly, larger-system compatibility, and acting eligibility pass. |  |
+| `Pump #37` | `true` by reference to A.1:5.1: constituents, assembly, reidentification, pumping characteristics of the assembly, larger-system compatibility, and acting eligibility pass. | The pump remains the subject of the repair through seal replacement. Use the isolation rule and the actual connections to decide whether the larger assembly must be isolated too. |
+| `PumpKit-37` as a pump | `false`. The parts match those of the pump but lack the connections needed for pumping and installation as that pump. | The collection and its description remain available for inspection. |
+| `WorkshopController-9` | `unknown`. The box is visible. Its internal assembly, identity through changes and operating boundary remain unknown. | Obtain those facts before relying on this device as an acting controller. |
 | `Raven-17` | `true`: its skeletal, muscular, respiratory, nervous, wing, and feather constituents stand in obtaining biological part and organization relations; continuity of the same living raven through ordinary material turnover reidentifies it; flight and homeostasis are characteristics of the whole. Here `Aviary-3` is the stocked bird-care installation, whose enclosure, perches and resident birds are constituents. Its stocking rule admits a living raven if it can pass the gate, use the perch within its 5 kg load limit and remain the same individual through entry and exit. The keeper observed this 1.1 kg raven entering and leaving through the gate and perching there. Those observations identify a permitted assembly with this bird in it. Its physical organization is acting-eligible. |  |
 | `Engineer-4` | `true`: the embodied person has nervous, sensorimotor, metabolic, and musculoskeletal constituents under obtaining organism relations; continuity of the same living person through ordinary cellular turnover and changes of job, clothing, or tools reidentifies `Engineer-4`, while replacement by another person does not; coordinated perception, movement, and self-regulation are characteristics of the whole. `BridgeInspectionTeam-2026` requires use of `Channel-BR4` for speech and `Harness-H2` without loss of personal identity. This person can use both and remains the same through clothing and equipment changes. Their physical organization permits action. |  |
 | runtime whole `DispatchAgent-12` | `true` for this runtime whole: one runtime process, authoritative state carrier, control loop, and tool adapters stand in obtaining control, data, and tool-link relations; continuity of the declared process boundary and authoritative-state lineage reidentifies the same running instance, while a separately initialized lineage does not; dispatch behaviour belongs to the whole. `DispatchPlatform-DP4` requires `DispatchInput-v3`, `ToolPort-v2` and a reconnect that preserves authoritative-state lineage. The process input and adapters match, and the instance reconnects with that lineage intact. Its running organization permits action. Code or a model file is another object. | To decide what this instance can still do after reconnecting, use §4.6. |
@@ -261,7 +263,7 @@ For example, “My service stopped” might report that work ceased, equipment f
 | Anti-pattern | Why it fails | Repair |
 | --- | --- | --- |
 | Complete A.1 test before the decision is known | Classification work may change nothing. | State what depends on systemhood; take the subject-pattern exit when it does not. |
-| Pattern list without an actor/change bearer | The reader still cannot act. | Name the subject and concrete decision. |
+| Pattern list without an actor/change bearer | The list alone leaves open which entity must act or undergo the change. | Trace the action to its source or the change to its bearer (§4.1). Name the subject and the decision that depends on it. |
 | Temporary reading treated as a kind | Evaluation position becomes ontology. | Keep one `U.Entity` under an admitted kind test. |
 | Unknown as a third ontic state | Missing information becomes world-side indeterminacy. | Name the missing input and blocked decision. |
 | Neighbor bundle | Different identity laws disappear. | Return the subject first, then separately governed claims needed now. |

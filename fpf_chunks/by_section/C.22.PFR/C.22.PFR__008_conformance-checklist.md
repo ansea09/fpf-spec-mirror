@@ -6,12 +6,12 @@ section_id: "C.22.PFR:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.PFR/C.22.PFR__008_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.22.PFR — Problematic-For Relation"
   - "C.22.PFR:7 — Conformance Checklist"
-line_start: 72064
-line_end: 72080
+line_start: 72341
+line_end: 72357
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -43,5 +43,5 @@ keywords:
 11. Method availability and solvability claims remain separate from PFR actuality and identity.
 12. Possible conditions remain forecast, scenario, counterfactual, or anticipated-condition claims under their direct governors until both participant relations and adverse predicate truth obtain; assertion polarity and reliance posture do not substitute for those obtaining conditions.
 13. Ordinary readable use can stop before explicit PFR materialization when no receiving claim needs Problem identity.
-14. Installed-component, battery-voltage, proof-gap, clinical-condition, missed-transfer and hot-surface cases remain non-conforming until their named direct condition and, where applicable, problem-for/applicability governors exist; a phrase, measurement, diagnosis, record, card, or position in a flow structure does not supply those relations.
+14. To identify a particular Problem, find the rules that establish the actual condition and criterion applicability, including how to distinguish their occurrences (§§4.1–4.4). If either rule is missing, use A.6.RCD and leave the identification open. The six cases in §5 show why naming an item or citing a measurement, diagnosis, record, card or position in a flow cannot supply the missing relation.
 

@@ -6,12 +6,12 @@ section_id: "C.40.PC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.PC/C.40.PC__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.40.PC — Construct a Worthwhile Problem and Proposed Contribution"
   - "C.40.PC:4 — Solution"
-line_start: 106422
-line_end: 106490
+line_start: 106765
+line_end: 106833
 dependencies:
   - "A.15.9"
   - "A.2.3"
@@ -26,7 +26,7 @@ keywords:
 
 ### C.40.PC:4 - Solution
 
-*What would happen without the offer? → Whose work could change, and at which step? → Who would have to learn to do what? → What would have to reach the user by then? → What could they establish on receipt? → What else would it take to obtain the benefit? → Has the offer shown us a different problem?*
+*How far could the recipient get with what they have now, and at what cost? → Whose work could change, and at which step? → Would obtaining the result suffice, or must someone develop an ability? → What would have to reach the user by then? → What could they establish on receipt? → What else would it take to obtain the benefit? → Has the offer shown us a different problem?*
 
 #### C.40.PC:4.1 - Recover the receiver's situation
 

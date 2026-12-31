@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.6.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.2.6 — Sources, Evidence and Conditions for Using an Episteme"
-line_start: 61251
-line_end: 61451
+line_start: 61524
+line_end: 61724
 dependencies:
   - "A.10"
   - "A.16"
@@ -188,7 +188,7 @@ The acknowledgement and selected check remain facts about the operator's work. W
 Start from the receiving judgement or action. Identify the particular claim, source or observation it needs and the conditions of access or interaction that can change its use. What could those preparing the account observe, obtain or do? What can the recipient do or check when using it (§4.1.1)? State several relations separately when each contributes; leave a consequential missing fact unresolved.
 
 #### C.2.6:14.2 - Review prompt
-Check that each relation attributed to a published account has the needed participants and grounds. Then change one condition in the case and determine which claim or continuation changes. If the wording cannot distinguish the changed relation from the retained ones, recover the objects through C.2.P and the relation through A.6.6 or A.6.P as applicable.
+Start with what the recipient must establish or do. Check that the account supplies the relations needed together and gives the participants and grounds for each claim it makes. Try varying one condition and anything that must change with it. What could the recipient still establish or do with the same words and the evidence and access now available (§4.1.1)? If the wording cannot distinguish the changed relation from the retained ones, recover the objects through C.2.P and the relation through A.6.6 or A.6.P as applicable.
 
 #### C.2.6:14.3 - Bridge note
 If a changed source, access or interaction raises a semantic-correspondence question between local senses from different contexts, test the proposed Bridge under F.9. For an established Bridge, assess the proposed use separately (§4.4). Use F.9.1 only when a separate stance note helps explain that claim.

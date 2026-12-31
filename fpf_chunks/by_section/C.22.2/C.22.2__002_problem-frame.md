@@ -6,12 +6,12 @@ section_id: "C.22.2:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.2/C.22.2__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.22.2 — ProblemCard"
   - "C.22.2:1 — Problem Frame"
-line_start: 72172
-line_end: 72177
+line_start: 72449
+line_end: 72454
 dependencies:
   - "A.10"
   - "A.15"
@@ -58,7 +58,7 @@ keywords:
 
 ### C.22.2:1 - Problem Frame
 
-A team may ask for a rewrite because a hand-off keeps failing. Or a customer may ask how to keep a service that has always worked. Start with what prompted the question. What has to happen, for whom, under which conditions? Which conclusion does the next user need and what would settle it? An agreed rewrite still has to be delivered (§20.1a).
+Trace what prompted the question to a result someone needs to obtain or keep. Establish whose work depends on it, under what circumstances and what would settle the question for them. Distinguish a proposed way to obtain that result from work already agreed (§18). In §20.1a, clarifying a rule can settle the inquiry while an agreed rewrite is still due.
 
 Separate the signal, who detected it, what it may indicate, the affected entity and the subject you need to examine. Make an opportunity concrete in the same way. Which use would it open up, what observation or need warrants pursuing it, and how could a practitioner tell whether it helped?
 

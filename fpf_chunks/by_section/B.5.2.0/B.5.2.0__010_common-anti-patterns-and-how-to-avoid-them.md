@@ -6,12 +6,12 @@ section_id: "B.5.2.0:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2.0/B.5.2.0__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.2.0 — Question Form for Entering Abduction (U.AbductivePrompt)"
   - "B.5.2.0:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 56933
-line_end: 56937
+line_start: 57202
+line_end: 57206
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -38,7 +38,7 @@ keywords:
 ---
 
 ### B.5.2.0:8 - Common Anti-Patterns and How to Avoid Them
-- **Prompt equals hypothesis.** Keep the prompt distinct from the abductive output.
+- **Prompt equals hypothesis.** Set aside the proposed explanation. What still needs explaining, for which subjects and under what conditions? Check whether the wording has ruled out a rival without grounds (§§4.2.1, 17).
 - **A choice disguised as abduction.** Recover the explanatory question, if one exists; send the probe, action or acquisition choice to its Method.
-- **Route amnesia.** A cue-derived prompt loses the early route provenance that explains why it entered here.
+- **Route amnesia.** Trace the question back to what prompted it. Which observation, inference or opportunity made it worth asking? Preserve the grounds actually used and what investigators can obtain through a permitted channel (§14.3).
 

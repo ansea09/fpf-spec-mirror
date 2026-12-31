@@ -6,12 +6,12 @@ section_id: "C.39.MC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MC/C.39.MC__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.MC — Continue Method Development from Changed Conditions"
   - "C.39.MC:4 — Solution"
-line_start: 102308
-line_end: 102459
+line_start: 102651
+line_end: 102802
 dependencies:
   - "A.15.7"
   - "A.22.CGUS"
@@ -38,14 +38,14 @@ Find who will use the result and what they need it for. If you have a way of pro
 | The relevant alternatives or source editions are unknown. | C.39.RP; A.3.1.DR for documentary recovery, A.3.1.MR and, when needed, an applicable research Method for occurrence-evidence recovery. | A bounded repertoire, dossier, candidate account, or gap, with its source and status. |
 | One Method or individually scoped candidate needs qualification. | A.3.1.QM and the applicable A.3.1 identity question. | The individual qualification or unresolved identity condition; not a verdict on a whole. |
 | Several possible arrangements differ in relations, combined demand, or burden. | C.32.MWA.PP. | The compared arrangements and architecture decision, preserving proposed versus obtaining relations. |
-| A proposed Method whole lacks supported identity or composition. | B.1.5.CM with A.3.1 and B.1.5. | An obtaining composition result, prospective account, or lower return. |
+| A proposed Method whole lacks supported identity or composition. | B.1.5.CM with A.3.1 and B.1.5. | Establish how the identified Methods actually compose, show how the proposed parts could work together or give the narrower conclusion the evidence supports. |
 | The way is understood but its description cannot support the named use. | A.3.2.DE; C.37.MP only when several unlike Method uses need a cross-use representation profile. | The description/account or representation result with its omitted claims and use boundary. |
 | A description, support arrangement, or earlier result is contradicted. | A.3.1.CC for the correction question; A.15.8.MS for a support configuration; A.3.1.MV when reusable variation changes. | The corrected, narrowed, or unresolved result and its affected consumers. |
 | The content question is settled and the question is publication or release. | The applicable E.11.PFP, E.4.PFIP, publication, and release Methods. | Their result or blocker; content review does not supply publication authority. |
 
 Retrieve the selected pattern through E.11.PUA/PUR and read its Solution and boundary. Use a sufficient current result in the receiving work. Stop when it settles the commissioned continuation. When it settles the supplier’s question alone, carry it forward and develop the contribution still owed. A title match or search result is not a substitute for that check.
 
-**Does the practitioner know enough to take the next step?** Start with what the instructions give them. Try applying the step from those instructions. Find what the practitioner has to recognise and what they need to know to interpret the result. If the same words fit different situations, look for a permitted move that works across the situations the practitioner still cannot tell apart. Try justifying it by cases, allowing different reasons in different cases. If every move fails somewhere or the job requires establishing which case occurred, trace the difference back to what the practitioner could observe or whom they could ask in time. Supply the missing instruction or explain what remains open. Keep the part of the Method that still works.
+**What must the practitioner know to take the next step?** Start with what the instructions give them and the skills they may assume. Trace how to find and apply the step, leaving any further knowledge it needs as a condition. Find what the practitioner has to recognise and what they need to know to interpret the result. If the same words fit different situations, look for a permitted move that works across the situations the practitioner still cannot tell apart. Try justifying it by cases, allowing different reasons in different cases. If every move fails somewhere or the job requires establishing which case occurred, trace the difference back to what the practitioner could observe or whom they could ask in time. Supply the missing instruction or explain what remains open. Keep the part of the Method that still works. If the choice depends on what a particular practitioner already knows, look for evidence from their own work (§11).
 
 #### C.39.MC:4.2 - Make the Present Continuation Usable
 
@@ -58,7 +58,7 @@ Retrieve the selected pattern through E.11.PUA/PUR and read its Solution and bou
 
    Before Work, use the architecture, planning, readiness, or fixed-option decision instead.
 5. **Observe a result before updating its consequences.** An expectation remains an expectation until the result is obtained or independently supported. Use the patterns governing result and Work/evidence claims when those claims matter. Choosing an action, changing a plan, performing Work, and learning a fact remain separate.
-6. **Reconsider the choice.** After obtaining a result, or before using one that may have gone stale, follow §4.3. Reopen the smallest affected question. Retain results whose grounds still hold. Stop when the receiving use has its result or you have established what prevents it and what would let you resume.
+6. **Reconsider the choice.** After obtaining a result, or before using one that may have gone stale, follow §4.3. Start where the change first matters. Revisit each choice that depended on it, including earlier exclusions. Retain results whose grounds still hold. Stop when the receiving use has its result or you have established what prevents it and what would let you resume.
 
 **Did the order itself change what we can now find out?** Work back from each required finding or decision to the first step that could close access to its evidence. Can you move the observation forward, or decide the next step after the observation? Compare the new demands on the participants, including the time for the answer to reach the next chooser (§4.4.1 and [§5.4](https://fpf.tools/C.39.MC:5.4)). If the existing result still serves within its stated conditions, use it. Record that conclusion when required or when a later use depends on it.
 
@@ -68,7 +68,7 @@ Start with a claim or action that relied on what changed. Work out where the old
 
 | What changed | What to reopen | What is not changed merely by this observation |
 | --- | --- | --- |
-| A fact, evidence item, test outcome, or qualification window. | The affected result's reliance/currentness and the current continuation judgement; obtain the first missing basis or stop. | The Method, completed Work, and an independently unchanged potential structure. |
+| A fact, evidence item, test outcome, or qualification window. | Check what you can still rely on and which ways forward remain open. If a way depends on missing evidence, recover it or leave that way undecided. | The Method, completed Work, and an independently unchanged potential structure. |
 | A claim supporting a proposed whole or a participant relation. | The B.1.5.CM identity/composition question; C.32.MWA.PP if the architecture alternatives or chosen arrangement are affected. Preserve individual A.3.1.QM results whose basis holds. | All participant identities or all source recovery merely because one relation is unresolved. |
 | Reusable action, applicability, required contribution, permitted variation, or reidentification rule of a Method. | A.3.1/B.1.5 and the affected Method-development result, including A.3.1.MV when variant identity is current. | Earlier performed Work or an automatic new description/publication edition. |
 | A formal CGUS constituent, selected obtaining relation occurrence, applied constraint, or named use frame. | A.22 structure identity. A changed locus binding or potential-continuation row separately reopens CGUS membership. | A case judgement cannot stand in for the changed structure or membership test. |
@@ -81,7 +81,7 @@ An absent piece of evidence can leave a relation undecided. Before widening the 
 
 An ordinary continuation answer states the current difficulty, selected knowledge, available/blocked/unknown action, any missing fact that matters, and the applicable stop or return. Retain an existing result by reference when it already carries the needed claims.
 
-Only when another turn must cite, compare, audit, or rely on the connected answer, keep a Situated Method-Architecture Result as an ordinary C.2.1 episteme. Its content includes the architecture claims and statuses in use, their source/result returns, the current continuations and conditions, the affected-delta answer, and the next return. This is a descriptive result name, not a new root kind or mandatory register.
+When the assignment calls for a lasting account or another turn must cite, compare, audit or rely on the connected answer, keep a Situated Method-Architecture Result as an ordinary C.2.1 episteme. Its content includes the architecture claims and statuses in use, their source/result returns, the current continuations and conditions, the affected-delta answer, and the next return. This is a descriptive result name, not a new root kind or mandatory register.
 
 Its EntityOfConcern is the architecture question or proposed set being considered, or an independently qualified selected structure when that is the subject. Do not use a fictitious CGUS as the concern of an ordinary proposal.
 
@@ -138,7 +138,7 @@ Even with feedback, fewer runs cannot guarantee every answer. Take a candidate o
 
 To see why the bound is necessary, choose any d + 1 checks. Each must precede the rest of that group in some run. With only d + 1 runs, two runs cannot start with the same check, since a group containing that check would then miss a leader. If two checks never start a run, two of the runs must put those two in the same relative order, since there are at least three runs. Drop the earlier of those two checks. Also drop the first check of each of the other d − 1 runs. The later check never precedes all the dropped checks. In the two chosen runs the earlier check comes before the later one, and each other run starts with a dropped check. If every dropped check fails, all runs stop before the later one. The missing mark defeats the guarantee ([§5.4](https://fpf.tools/C.39.MC:5.4)).
 
-**For your own test service**, compare the cost and feasibility of more runs with those of changing the stopping rule or obtaining independent evidence. Supplying the orders lets you test execution. To assess the operator's ability to devise the orders, leave that choice open. To find out who made it, trace the choice to its source (A.15 §4, A.2.2 §2.1).
+**For your own test service**, compare the cost and feasibility of more runs with those of changing the stopping rule or obtaining independent evidence. The coverage test above settles whether the supplied orders suffice. Following them can show execution. To assess the operator’s ability to devise the orders, look for work that left that choice open and shows how they made it. To find out who made it, trace the choice to its source (A.15 §4, A.2.2 §2.1).
 
 **Back to development.** Decide what the next developer needs to recover. A verdict on a fixed proposal can leave out the very fault a designer would need to repair it. If revisions can follow one another, try the whole sequence. Two failures that no single revision could remove might disappear in successive revisions. When the developer has to produce new candidates, recover how the earlier search excluded them and what it would take to try them now (C.40 §4.2). Compare the cost of a longer examination now with the value of the later choice. Who can run the additional tests in time, who can retrieve the findings and who can act on them?
 

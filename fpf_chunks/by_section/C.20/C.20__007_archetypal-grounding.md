@@ -6,12 +6,12 @@ section_id: "C.20:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.20/C.20__007_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.20 — Composition of U.Discipline (Discipline-CAL)"
   - "C.20:5 — Archetypal Grounding"
-line_start: 70578
-line_end: 70641
+line_start: 70851
+line_end: 70914
 dependencies:
   - "A.1"
   - "A.14"
@@ -75,7 +75,7 @@ The reidentification rule permits a compatible canon revision or replacement Met
 
 For A.1's larger-assembly test, suppose `EngineeringFieldAssemblyRule-v3` describes a possible engineering assembly with a place for a safety discipline. Its design and verification practices can use stable hazard constraints and analysis results and return their findings for incident review. Suppose the rule admits any safety discipline that sustains those exchanges with the agreed meanings while retaining its identity. `SafetyEngineering-SE` supplies the constraints and results, accepts the findings through its incident-learning practice and can maintain those connections under its reidentification rule. This establishes a possible fit. The rule episteme alone supplies no such facts and we have not established an actual `disciplinePartOf(SafetyEngineering-SE, Engineering-E)` occurrence.
 
-Consider a verification team that uses the incident reports. Its safety argument now depends on whether an intervention preceded an incident. Sites that transmit reports in batches have been recording when each report arrived. Trace when the source creates each time stamp, using its recording procedure or asking an investigator. For receipt times, check whether known bounds on the delays already fix the order of events. If event times are comparable and only one order fits their resolution and uncertainty, the verification team can recover the order without changing the investigation Method. If only receipt times survive and either order is possible, the earlier case remains unresolved. For subsequent cases, the two practices can agree which events must be distinguishable, arrange observations with sufficient timing resolution and test whether investigators can recover the order. The hazard guidance must say which comparisons the results support, and verification teams must be able to apply that guidance to the next case. If the timing is still too coarse, the field now has grounds to limit its inference. A verification team can make use of this improvement as an external customer.
+Consider a verification team that uses incident reports. Its safety argument depends on whether an intervention preceded an incident. Sites that transmit reports in batches have been recording when each report arrived. Trace when the source creates each time stamp through its recording procedure and records. Ask an investigator if that fact remains in doubt and matters. From a receipt time subtract the possible delays to find when the event could have occurred. Allow for clock differences and resolution. Keep pairs of times possible together. If no pair fits, recheck the records, clock offsets and delay bounds before inferring an order. Otherwise the answer is yes if every pair puts the intervention first and no if none does, even if simultaneity remains possible. When the available evidence settles the question, use it directly. If both answers fit the evidence, the earlier case remains unresolved. For future reports, agree which comparisons the two practices need. Could the proposed procedure give investigators the same records for events requiring opposite answers? If so, arrange observations that resolve the difference where possible, or limit the inference. The hazard guidance must tell verification teams which comparisons the records support and how to make them. Use evidence of their work if actual performance is at issue. A verification team can make use of this improvement as an external customer.
 
 A stronger conclusion is possible if a verification discipline actually incorporates the safety field. Suppose its operative assembly requires the safety field to maintain the hazard assumptions used across design comparisons, and its verification findings feed the safety field's incident-learning practice. Establish that the assembly admits the identified safety discipline in that role, that both connections operate in the interval being examined and that the field's continuity rule retains this contribution. Those facts can warrant the particular inclusion under §4.2. A contract for individual reports establishes only the contribution the contract specifies.
 

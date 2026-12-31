@@ -6,12 +6,12 @@ section_id: "C.32.MWA.RL:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.RL/C.32.MWA.RL__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.MWA.RL — Choose Which Changes to Release Together"
   - "C.32.MWA.RL:5 — Archetypal Grounding"
-line_start: 90980
-line_end: 91014
+line_start: 91282
+line_end: 91316
 dependencies:
   - "A.3.1.MI"
   - "C.31.IA"
@@ -33,7 +33,7 @@ Two offices check terms for a shared glossary. An editor has recovered a distinc
 
 **Who decides about Tuesday?** Now let the experienced office choose on Tuesday whether to use the revised test. The editor could supply it Monday and close the old procedure, or keep both available at extra cost. If the office may insist on the old test, closing it violates the offer. A Monday dispatch only for offices that will switch would save work, but the editor learns their decision on Tuesday. Budget for the whole offer or agree on an earlier choice (§4.3).
 
-**What could a trial replace?** Go back to before Monday. The editor still wants to know whether the test alone suffices for all reviewers. An experienced reviewer succeeds on a borderline case. That leaves the newcomers’ use open. A newcomer using the usual aids misses the distinction without an explanation. On learning this before dispatch, the editor withholds the test alone from newcomers and tries including the missing comparison. Check the revised combination on fresh material. If the only reason for sending the test early was to find that difficulty, the trial has done it. It has not supplied Tuesday’s review. A result arriving on Tuesday can still change the teaching but not Monday’s dispatch.
+**What could a trial replace?** Go back to before Monday. Does the test alone give all reviewers a way to distinguish the two kinds? Follow it to the first comparison that depends on the kind. Suppose it tells reviewers what to do for each kind but leaves them to recognize it. If the newcomers’ usual aids and prior training also leave both kinds possible for the same description, they cannot justify choosing between them on that description. An experienced reviewer's success adds no means for the newcomers. Include how to obtain and use the distinguishing evidence or arrange help. Trace the revised comparison through Tuesday's work. Will newcomers actually notice and use the distinction? If earlier reviews leave that in doubt and the answer could change Monday’s dispatch, a trial on fresh material with the usual aids may reveal a difficulty in time. Such a finding can replace an early dispatch made solely to discover that difficulty. It cannot supply Tuesday's review. A result arriving on Tuesday can still change the teaching.
 
 #### C.32.MWA.RL:5.2 - Can we just merge two of the releases?
 

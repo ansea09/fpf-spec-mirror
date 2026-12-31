@@ -6,12 +6,12 @@ section_id: "A.19.CPM:5"
 section_title: "Archetypal Grounding — informative"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CPM/A.19.CPM__007_archetypal-grounding-informative.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19.CPM — Compare Admitted Profiles under a Declared Comparator"
   - "A.19.CPM:5 — Archetypal Grounding — informative"
-line_start: 44491
-line_end: 44526
+line_start: 44760
+line_end: 44795
 dependencies:
 keywords:
   - "ComparatorSet"
@@ -35,7 +35,7 @@ Return to the rule the recipient needs. If evidence is missing, ask whether the 
 
 The `Compare` result is a set of relation tokens. It can express a tie, an ordering, incomparability or the partial result allowed by the rule under uncertainty. Preserve its connection to the application so another team can repeat the comparison. To decide which options to retain, use the selection rule. To act on that choice, establish the applicable authority.
 
-**Which invocation returned the result ([§4.1](https://fpf.tools/A.19.CPM:4.1))?** Two invocations on the same workloads can return the same comparison. To attribute the result, establish what each invocation returned. A copy of one return does not establish a second invocation. For what a return can tell us about the rule used on the workloads above, see [A.15.3 §5.4](https://fpf.tools/A.15.3:5.4).
+**Which invocation returned the result ([§4.1](https://fpf.tools/A.19.CPM:4.1))?** Two invocations on the same workloads can return the same comparison. Trace the record to the invocation that supplied it. If two invocations agree, the tokens alone leave that origin open. A copy of one return does not establish a second invocation. To identify the rule, keep all comparators consistent with the return and other known facts, including possible departures from the plan. See [A.15.3 §5.4](https://fpf.tools/A.15.3:5.4).
 
 #### A.19.CPM:5.2 - Show (U.System) — comparing two supplier options without faking a total order
 

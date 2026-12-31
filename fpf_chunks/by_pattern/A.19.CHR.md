@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.CHR.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19.CHR — Shared Rules for Characterization and Selection"
-line_start: 42401
-line_end: 42980
+line_start: 42670
+line_end: 43249
 dependencies:
   - "A.15.2"
   - "A.15.3"
@@ -53,7 +53,7 @@ keywords:
 
 **Use this when.** A characterization or selection task combines normalization, indicator choice, scoring and comparison, and the stages must agree on admissibility, uncertainty and the meaning of their results. A locally reasonable calculation can still be unusable downstream if it changes a scale, hides a default or discards a distinction needed for comparison.
 
-**Start here.** Work back from the requested result. For example, to retain every unbeaten offer, identify the comparisons that can rule an offer out and the readings needed on both sides of each comparison (§4.8.1). Select the declaration edition for each of the six CHR roles in §4.2. For the intended protocol, resolve each stage to its operation and governing specifications before choosing input values. The first useful result is a chain whose arguments, results and stop conditions agree. Use §4.5.1 to find a distinction lost on the way. §4.8.1 works through the protocol from a baseline to a selected set.
+**Start here.** Work back from the requested result. Identify what could change it under the chosen rule. Trace each distinction the rule needs to the inputs of the operation that supplies it, then check that the preceding operations preserve it (§§4.3, 4.5.1). For a set of unbeaten offers, this means finding the comparisons that can rule an offer out and the readings needed on both sides (§4.8.1). Select the declaration edition for each of the six CHR roles in §4.2. For the intended protocol, resolve each stage to its operation and governing specifications before choosing input values. The first useful result is a chain whose arguments, results and stop conditions agree. Use §4.5.1 to find a distinction lost on the way. §4.8.1 works through the protocol from a baseline to a selected set.
 
 **Ordinary boundary.** For one operation, use its A.19 member pattern. For a different set of jointly used contracts, use A.6.7. For an edition/reference plan without shared CHR conditions, use A.15.2. A CHR suite describes the shared contract; applications, gate decisions and publication retain their own rules.
 
@@ -447,7 +447,7 @@ For an Archive-mode use, retain the selected set under the selected selector pol
 
 A decision about a system must select a declared set of options when measurable evidence comes from multiple slices (test rigs, simulations, field trials). Measurements are multi-scale and not always comparable without explicit normalization, and some evidence is missing or stale. The team needs lawful comparison and selection without forcing a single scalar “fitness”.
 
-Use the filled reference selection in §4.8.1 as the baseline: contracts, scales, methods, time rule and policies yield a retained set of two offers. For each input identify the configuration and conditions it describes. For a simulated result establish which comparison of the systems the model supports under those conditions. When the inputs instead come from tests or field trials, replace the stipulated case evidence with the evidence required by the CN-Spec/CG-Spec; incomplete evidence follows the declared failure rule. A claimed dated Work and any launch witness require their independent enactment basis. Any semantic/kind/plane relation or flow/gate crossing retains its own required anchors.
+Build the comparison for the systems in question. Use §4.8.1 to see how the contracts, scales, methods, time rule and policies work together. Select the versions and evidence rules that apply to these systems (§§4.3–4.5). For each input identify the configuration and conditions it describes. For a simulated result establish which comparison of the systems the model supports under those conditions. Check the evidence for each input against the applicable CN-Spec and CG-Spec, including data from tests or field trials. Apply the declared failure rule where evidence is incomplete. A claimed dated Work and any launch witness require their independent enactment basis. Any semantic/kind/plane relation or flow/gate crossing retains its own required anchors.
 
 If a required UNM operation is hidden inside scoring, or an undeclared weighted sum replaces the selected partial-order comparison, the protocol no longer identifies the operations and comparison rule used. Make each required operation explicit and select a lawful scoring or comparison rule. Keep `Fold_Γ` optional unless the chosen method uses it.
 
@@ -597,7 +597,7 @@ That pipeline's executable composition alone, however, does not state the case's
 
 **Adopt** method/specification resolution and **reject** a stage-name-only chain as sufficient justification. The suite accepts the extra reference cost to expose these conditions before choosing implementations. This is a trade-off in explanation and reuse, not a claimed runtime benefit or measured authoring saving. If a single existing pipeline already exposes every condition needed by the receiving use, reuse its account; creating another suite copy adds no gain.
 
-The effect is in §§4.0, 4.5 and 4.8.1: choose each contract before using a stage, retain every transformation's basis through the comparison, and stop the normalization-based path when its selected validity window fails. The final {A,B} remains a set even though the five stages could be packaged behind one callable interface. That packaging cannot add a singleton preference or purchase approval.
+**What carries through the chain?** Choose the contract for each stage before using it. Check that each transformation preserves what the comparison needs (§§4.0, 4.5, 4.5.1). If a required normalization expires, stop that path. Other evidence may still settle the comparison without discharging a separate commission to run the protocol (§4.3.2). In §4.8.1 the original comparison finds the offers incomparable. The rule to keep every unbeaten offer retains both. Packaging the stages behind one call supplies neither a preference between them nor permission to buy.
 
 The two primary specifications are source models and a comparator; the choice for CHR is a local architectural inference. They establish no empirical superiority of this pattern. Reopen the comparison if the receiving task becomes one fully self-contained executable pipeline, if its account already makes the same conditions cheaper to recover, or if a changed member contract makes the common baseline insufficient.
 

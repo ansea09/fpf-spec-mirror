@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.10.D2.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.10.D2 — EntityOfConcern, Description Episteme, and Specification-Use Discipline"
-line_start: 126878
-line_end: 127296
+line_start: 127335
+line_end: 127757
 dependencies:
   - "A.7"
   - "C.2.1"
@@ -111,7 +111,11 @@ A ClaimGraph may designate several other entities as participants in relational,
 
 In “revise the description,” the word description can designate the same `U.Episteme` E identified under C.2.1: its claim content G states claims about its EntityOfConcern T under its effective ReferenceScheme R. The word description supplies no additional kind or identity criterion. When the instruction concerns selected claims, wording, layout or describing work, identify the object of that action. C.2.1:4.0.5 and :6 explain these readings and the specification-use boundary.
 
-Descriptive claims may assign designations, characterize the entity, state criteria, or describe structure or behavior. A diagram may express those claims under the effective scheme and separately serve a representation use under §8.4. Their expression does not by itself establish parts or properties of the EntityOfConcern; recover those subject-side facts under their direct patterns.
+Descriptive claims may assign designations, characterize the entity, state criteria, or describe structure or behavior.
+
+For a description meant to teach a method, identify the step or choice the reader must learn. Try to perform the step or make and justify the choice using what the reader knows then and what the description supplies. An account of when to use a method can qualify as a method description while leaving how to do the work open (A.3.2, §11.2).
+
+A diagram may express descriptive claims under the effective scheme and separately serve a representation use under §8.4. Their expression does not by itself establish parts or properties of the EntityOfConcern; recover those subject-side facts under their direct patterns.
 
 For one named describing use, state the exact viewpoint P it selects when that selection changes interpretation or action. Keep the episteme, its EntityOfConcern, the use, and P distinct. The selection is not an episteme identity discriminator and establishes neither viewpoint conformance nor `U.View` membership.
 
@@ -395,8 +399,8 @@ Reopen this source-use synthesis when a cited standard changes the practical dis
 
 Use these repairs on live prose; retain old spellings only as quoted source-side trigger wording:
 
-1. Start with the exact receiving work, decision, comparison, inquiry, preservation, teaching, or publication use and its next unresolved question or action.
-2. Replace `DescribedEntity*`, `EntityOfInterest`, `EoI`, `EoIClass`, and generic “object under description” wording with the exact EntityOfConcern and its independently governed identity.
+1. Start with the exact receiving work, decision, comparison, inquiry, preservation, teaching, or publication use and any question or action still open in that use.
+2. For `DescribedEntity*`, `EntityOfInterest`, `EoI`, `EoIClass`, and generic “object under description” wording, establish what the passage designates (E.10.ARCH §2.1). For a claim-bearing whole, identify the exact EntityOfConcern independently. Name a reference, class or publication subject as such when that is what the expression denotes.
 3. Replace local episteme-slot, subject-field, tuple, card, or context-record constitution with the exact C.2.1 ClaimGraph, EntityOfConcern, and effective ReferenceScheme test.
 4. Replace peer-layer I-D-S wording with EntityOfConcern, description episteme, and admitted specification use; specification is not a third peer kind.
 5. Replace a positive source-side `DescriptionContext` with the named describing use and the exact viewpoint it selects when that selection changes the reading. Keep selection outside episteme identity, conformance, and view membership; do not recreate the rejected tuple under another name.
@@ -412,7 +416,7 @@ Use these repairs on live prose; retain old spellings only as quoted source-side
 
 | ID | Check |
 |---|---|
-| **CC-D2-1** | Is the exact receiving use and its next question or action named before optional qualification machinery is opened? |
+| **CC-D2-1** | Before adding qualifications, did you name the exact receiving use and any question or action still open? |
 | **CC-D2-2** | Does every description episteme recover the exact C.2.1 ClaimGraph, EntityOfConcern, and effective ReferenceScheme, without a local slot relation or record-shaped constitution? |
 | **CC-D2-3** | Are the EntityOfConcern and claim-bearing episteme independently recoverable under C.2.1, with different triples kept distinct and the permitted self-description case preserved? |
 | **CC-D2-4** | When one describing use selects a viewpoint, are the use and exact viewpoint named separately from episteme identity, conformance, and `U.View` membership? |

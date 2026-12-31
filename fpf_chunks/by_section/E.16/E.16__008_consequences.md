@@ -6,12 +6,12 @@ section_id: "E.16:7"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.16/E.16__008_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.16 — RoC‑Autonomy Budget & Enforcement"
   - "E.16:7 — Consequences"
-line_start: 131604
-line_end: 131636
+line_start: 132065
+line_end: 132097
 dependencies:
   - "A.10"
   - "A.13"
@@ -63,7 +63,7 @@ A lighter alternative gates releases solely by the existing service-level error-
 
 The [Google SRE Workbook's Example Error Budget Policy, 2018](https://sre.google/workbook/error-budget-policy/) provides a comparison. Its four-week budget can freeze changes, explicitly excepts P0/security fixes and supplies an escalation route. **Adopt** policy-bound depletion and explicit exception handling in S2, S4 and S5. **Adapt** the budget to the exact autonomous action and current authority in S1–S2, rather than inferring those facts from the remaining service budget. The example supplies a bounded release policy. It neither sets a general autonomy standard nor establishes that a given gate is complete.
 
-In Show-B a release can be within its error budget while the required allocation overlap remains unknown. Budget-only permission would miss that unresolved premise; ReleaseEntryProfile-E1 blocks until it is established. A changed window reopens the affected permission, while S3 records consumption only after actual performance. Show-A adds two controls: an authority for pause and resume, and a stop when the budget runs out.
+Check the proposed allocation even when the budget suffices. In Show-B a release can be within its error budget while the overlap between assignments remains unknown. Budget-only permission would miss that unresolved premise; ReleaseEntryProfile-E1 blocks until it is established. A changed window reopens the affected permission, while S3 records consumption only after actual performance. S4 and S5 also apply to releases. Show-A illustrates how to identify who may pause and resume autonomous work and to check whether the affected steps actually stopped on depletion.
 
 The same existing policy, ledger and allocation records can supply these inputs; a second accounting system adds no value when their meanings and exact references are already present. The extra work is resolving a current action/allocation question, not copying the budget into another form.
 

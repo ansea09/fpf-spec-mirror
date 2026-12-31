@@ -6,12 +6,12 @@ section_id: "A.15.6:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.6/A.15.6__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.6 — Recover What Project, Process, or Case Wording Refers To"
   - "A.15.6:5 — Archetypal Grounding"
-line_start: 36468
-line_end: 36519
+line_start: 36735
+line_end: 36786
 dependencies:
   - "A.1"
   - "A.1.STM"
@@ -69,7 +69,7 @@ Suppose the operator starts `PumpingRunWork-8` after `PumpUpgradeWork-7` has end
 
 **Try the same questions in four other settings.** Which finite undertaking did the participants carry out? Which way of working could they use again? What must they follow to close this case?
 
-In each example assume the finite effort qualifies as project Work under §4.1, with independently admitted parts and established Work parthood. To identify a way of working the participants could use again, start with the Method. For questions about organization, identify the relations and use §4.2 to decide whether to select a structure. For a question about the observations themselves, follow the events to the subjects they concern. For a claim that someone followed a Method, establish enactment under A.15.1. For a result of applying an operation, recover the declaration and actual bindings under A.6.1.
+In each example assume the finite effort qualifies as project Work under §4.1, with independently admitted parts and established Work parthood. To recover a reusable way of working, start with the operations and their connections in the work or the instructions (§4.7). If a candidate way is already known, check its identity as a Method and when the participants could use it again. For questions about organization, identify the relations and use §4.2 to decide whether to select a structure. For a question about the observations themselves, follow the events to the subjects they concern. For a claim that someone followed a Method, establish enactment under A.15.1. For a result of applying an operation, recover the declaration and actual bindings under A.6.1.
 
 * **Construction.** Vasya builds a wall by laying bricks. The plan, resources and completion criterion guide the job. To account for a defect, ask whether an existing brick changed, something went wrong in production or the wall changed later. Use A.3.4 for a change to a continuing object. Establish when the wall first existed before attributing changes to it. Completion needs its own grounds.
 * **Medicine.** A hospital introduces and evaluates a care arrangement. The clinical pathway describes a way to deliver care across many episodes. To close one case, follow the patient's condition if that is what the question concerns. A diagnosis, the treatment performed and the decision made on the evidence answer different questions. The improvement plan, care team and patient record have their own identities.

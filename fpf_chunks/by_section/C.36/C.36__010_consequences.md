@@ -6,12 +6,12 @@ section_id: "C.36:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36/C.36__010_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.36 — Cultural Evolution and Cultural-Evolution Engineering"
   - "C.36:9 — Consequences"
-line_start: 94724
-line_end: 94738
+line_start: 95026
+line_end: 95040
 dependencies:
   - "A.1"
   - "A.10"
@@ -66,7 +66,7 @@ Positive consequences:
 - practitioners can identify the cultural-evolution question and finish a qualified current account or warranted continuation, selecting an optional inquiry only when it contributes enough to the receiving use;
 - style, tradition, practice, platform, regime, and technique labels remain usable without becoming root kinds;
 - engineering development loops, cultural-evolution cases, archive and front relations, selected-set result declaration, publication, and refresh stay distinct; practitioners apply the definition and test for each claim they make;
-- music, dance, science, medicine, pedagogy, organization, product-family, and AI-agent cases can share one FPF modeling line.
+- music, dance, science, medicine, pedagogy, organization, product-family, and AI-agent cases can use the same comparison. Trace what reached successors and what they could do with it. Check what changed when they learnt from different material or worked with different partners (§§4, 4.2).
 
 Costs:
 

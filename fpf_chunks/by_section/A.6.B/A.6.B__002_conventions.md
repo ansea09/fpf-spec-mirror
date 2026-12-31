@@ -6,12 +6,12 @@ section_id: "A.6.B:0"
 section_title: "Conventions"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.B/A.6.B__002_conventions.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.B — Boundary Norm Square (Laws / Admissibility / Deontics / Work‑Effects)"
   - "A.6.B:0 — Conventions"
-line_start: 16930
-line_end: 16954
+line_start: 17101
+line_end: 17125
 dependencies:
   - "A.10"
   - "A.2.3"
@@ -58,6 +58,7 @@ keywords:
   - "conflict claims"
   - "direct obtaining conditions"
   - "entry predicates"
+  - "establish the separate relation under §5.3"
   - "evaluated findings"
   - "finding"
   - "individual institution"
@@ -66,7 +67,7 @@ keywords:
   - "observable effects and evidence"
   - "observed condition or support relation it reports"
   - "or (iii) assert evidence existence or measurement outcomes (those are E-*)"
-  - "or (iii) assign responsibility or enforcement (that is D-*)"
+  - "or (iii) impose a duty to enforce the gate (that is D-*). For responsibility"
   - "or MAY) as operators inside the law or definition itself"
   - "responsibility"
   - "then establish the E result under its own predicate"
@@ -90,7 +91,7 @@ These labels are **claim-classification labels for statements**, not MVPK face d
 
 **Statement identifiers (recommended).** Classifiable statements **SHOULD** be given stable IDs with a quadrant prefix: `L-*`, `A-*`, `D-*`, `E-*`. Other sections and views **SHOULD** reference these IDs or the canonical claim locations. A faithful explanation may accompany the reference under §6.1.
 
-**Non-collision note (informative).** The `A-*` prefix here is “Admissibility”, not Part-A numbering and not MVPK’s `AssuranceLane` face designator. If this is a readability hazard in your program, prefer an explicit `G-*` (“Gate”) local convention while keeping the quadrant name “Admissibility”. Also avoid introducing single-letter mnemonics for MVPK face designators inside this cluster; spell face designators in full to reduce collisions.
+**Non-collision note (informative).** The `A-*` prefix here is “Admissibility”, not Part-A numbering and not MVPK’s `AssuranceLane` face designator. If the local notation and context leave more than one of these readings open, prefer an explicit `G-*` (“Gate”) local convention while keeping the quadrant name “Admissibility”. Also avoid introducing single-letter mnemonics for MVPK face designators inside this cluster; spell face designators in full to reduce collisions.
 
 **Atomic claim.** An **atomic claim** is a sentence (or bullet) that performs exactly one logical role and is classifiable under exactly one quadrant. If a sentence mixes roles, it is **not atomic** and **MUST** be split before it can be classified.
 

@@ -6,12 +6,12 @@ section_id: "E.17.AUD:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.AUD/E.17.AUD__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.17.AUD — Keep a Publication Unit Stable (PublicationUnit Stability Discipline)"
   - "E.17.AUD:1 — Problem frame"
-line_start: 135024
-line_end: 135041
+line_start: 135487
+line_end: 135504
 dependencies:
   - "A.16.0"
   - "A.7"
@@ -47,5 +47,5 @@ The check helps the team choose one response early: keep the unit as it is, repa
 
 Use `E.17.AUD.LHR` when an overloaded local head is the only defect. A stable unit presenting a bounded comparison calls for `E.17.ID.CR`; an explanation-use problem calls for `E.17.EFP`. If the text is already being used to approve, direct, assign, adjudicate, or support reliance, use the applicable decision, gate, work, evidence, or reliance pattern. In those cases the narrower or neighboring pattern governs the work.
 
-Try the reading in the inference or action the reader needs. Return `stable for current use` when it suffices. Stop the interpretation check there. If a comparison, verification or decision remains due, follow that question. Consult the checks and examples in any useful order.
+Identify the readings supported by the passage and the conventions available to its intended reader. Follow each to the inference or action at issue. Return `stable for current use` when the needed interpretation follows and no supported alternative changes it. Stop the interpretation check there. If a comparison, verification or decision remains due, follow that question. Consult the checks and examples in any useful order.
 

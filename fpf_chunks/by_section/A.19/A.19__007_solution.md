@@ -6,12 +6,12 @@ section_id: "A.19:5"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19/A.19__007_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19 — CharacteristicSpace: Coordinates, State Predicates and Dynamics Hook (A.CHR‑SPACE)"
   - "A.19:5 — Solution"
-line_start: 40339
-line_end: 40577
+line_start: 40608
+line_end: 40846
 dependencies:
   - "A.10"
   - "A.15"
@@ -226,7 +226,7 @@ If a normalization use also spans different reference schemes or planes, keep th
 
 **Inspectability.** Each normalization instance used for comparison is recoverable through its A.19.UNM declaration. C.16 governs measurement and calibration backing. When values differ in scale, reference scheme, or plane, keep the normalization, any independently obtaining semantic Bridge with its separate use claim, any applicable plane relation, and their limitations explicit.
 
-> **Mnemonic:** Never compare before both values are carried into the same well-typed space; never claim the same predicate, scope, plane, or window merely from matching labels.
+> **Mnemonic:** Compare in one space. If you mapped the values, could the same images hide a different answer about the originals (§5.2.1.2)? Check the predicate, scope, plane and window separately, even when the labels match.
 
 ##### A.19:5.2.3 - Predicate-use and state-assertion boundary
 
@@ -281,7 +281,7 @@ For Pump #37, the available tuple of Coordinates is `(72 °C, 315 kPa)`. The reu
 
 Both limits on temperature hold and 315 exceeds 300, so the predicate is true in the declared space. The verdict alone leaves the exact readings open. Before using a display marked `ready` to infer the inequalities, trace the label to the tests it actually runs and the signals they read. Use the instrument assignments for that run to check the pump, the measuring points and the period each signal covers. A sensor on the casing can read 72 °C even when the coolant at the outlet is outside the band. Separate readings taken on either side of a restart may never have held together. Suppose the operating decision also requires a minimum flow and two allowed configurations at those temperatures and pressures give flows on opposite sides of that minimum. The tuple cannot settle whether the flow is sufficient. If every other prerequisite is met and the operating rule says to run the pump exactly when `ready` is true and the flow meets the minimum, the two configurations call for different actions. The team can retain a flow coordinate or supply a relation that settles the flow condition for this use. The original temperature and pressure test stays usable for the question it answers. With partial readings, try the same test on the states that could have produced them. A confirmed pressure of 295 kPa rules out `ready` even if the temperature is unknown. At 315 kPa a temperature of 72 °C would qualify and 81 °C would not. If both are possible, the pressure alone cannot settle the claim. If no state could give the readings together, check the readings and the model before reporting a verdict.
 
-**More coordinates.** A pump condition may add vibration or calibration Coordinates to the two-slot example. Add each slot only with its Characteristic, subject/input signature, Scale, and value domain; then extend the predicate explicitly.
+**More coordinates.** For each additional slot declare its Characteristic, subject/input signature, Scale and value domain. To keep testing the original condition on a richer description, project onto the original slots (§§5.2.1.1, 5.3). If the condition itself now depends on vibration or calibration, state the additional test and how it changes which pump states qualify.
 
 **Episteme evaluation.** A method-description review uses clarity, evidence recoverability, source currentness, and relation precision coordinates. A.19 supplies the declared characteristic space; the evaluation pattern contains the defining content for the stop condition, rating interpretation, and improvement decision. If a reviewer needs to check a particular claim, hold the ratings fixed and try changing which claim the cited evidence supports. If that changes what the reviewer can establish, retain the claim-to-evidence link or limit the rating to the question it answers.
 

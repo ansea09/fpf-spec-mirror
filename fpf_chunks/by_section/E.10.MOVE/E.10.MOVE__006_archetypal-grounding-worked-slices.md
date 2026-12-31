@@ -6,12 +6,12 @@ section_id: "E.10.MOVE:5"
 section_title: "Archetypal Grounding - Worked Slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.MOVE/E.10.MOVE__006_archetypal-grounding-worked-slices.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.10.MOVE — Clarify Wording About Moves, Readiness and Trajectories"
   - "E.10.MOVE:5 — Archetypal Grounding - Worked Slices"
-line_start: 125827
-line_end: 125933
+line_start: 126284
+line_end: 126390
 dependencies:
   - "A.1.STM"
   - "A.10"
@@ -102,7 +102,7 @@ Once those are known, the recommendation may say "next useful pattern use" and n
 
 Source sentence: "The MOVE is full-kitted and ready."
 
-Preserve `MOVE` as imported source wording. What outcome or value is sought? How much work would suffice? What did the team arrange to keep the work going through delivery? If the record covers only the next operation, say so. For a claim about a planned start, restore the exact WorkPlan and PlanItem for the intended performance, [full-kit criterion](https://fpf.tools/A.15.5:4.2), A.15.5 work-entry readiness result, and any actual gate decision under their direct patterns. Do not claim target Work occurred unless a dated A.15.1 occurrence is current.
+Preserve `MOVE` as imported source wording. What outcome or value is sought? How much work would suffice? What did the team arrange to keep the work going through delivery? If the record covers only the next operation, say so. For a claim about a planned start, restore the exact WorkPlan and PlanItem for the intended performance. If the claim is that the work is ready to start, recover the applicable [full-kit criterion](https://fpf.tools/A.15.5:4.2) and the A.15.5 work-entry readiness result. Establish any claimed gate decision separately. Do not claim target Work occurred unless a dated A.15.1 occurrence is current.
 
 #### E.10.MOVE:5.5 - Workflow diagram
 

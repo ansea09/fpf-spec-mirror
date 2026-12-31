@@ -6,12 +6,12 @@ section_id: "A.19.CN:4"
 section_title: "Solution — Specify the comparison basis and maintain it when reused"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CN/A.19.CN__005_solution-specify-the-comparison-basis-and-maintain-it-when-reused.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19.CN — CN-frame: Specify and Maintain Comparability and Normalization"
   - "A.19.CN:4 — Solution — Specify the comparison basis and maintain it when reused"
-line_start: 42039
-line_end: 42134
+line_start: 42308
+line_end: 42403
 dependencies:
   - "A.10"
   - "A.19"
@@ -42,7 +42,7 @@ keywords:
 
 #### A.19.CN:4.1 - The **CN‑Spec** (comparability and normalization specification)
 
-Start with the two results to compare or the comparison you want to make. Work back to the objects, events and conditions each value must describe. For latency, place both pairs of start and finish events on a request’s path (§8.2). If only one of the two intervals includes the return trip, obtain comparable endpoints or keep the durations separate. Check which requests enter each summary and how it treats missing replies. For an evaluation use the corresponding assessment rules. A **CN‑frame** is described by a notation-free specification. The specification names the bearer and the boundary within which its readings may be compared:
+Start with the two results to compare or the comparison you want to make. Work back to the objects, events and conditions each value must describe. Trace how each value was obtained or would be assigned. For summaries, check which observations enter each one and how missing observations are treated. Where the bases differ, establish a common basis that preserves the distinction you need or keep the results separate. For latency, place both pairs of start and finish events on a request’s path (§8.2). If only one of the two intervals includes the return trip, obtain comparable endpoints or keep the durations separate. Include requests without a reply in this check. For an evaluation use the corresponding assessment rules. A **CN‑frame** is described by a notation-free specification. The specification names the bearer and the boundary within which its readings may be compared:
 
 ```
 CN‑Spec {

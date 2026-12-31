@@ -6,12 +6,12 @@ section_id: "C.39.WI:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WI/C.39.WI__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
   - "C.39.WI:1 — Problem frame"
-line_start: 101284
-line_end: 101293
+line_start: 101627
+line_end: 101636
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"
@@ -27,7 +27,7 @@ Use this Method when work consumes substantial resources, causes avoidable error
 
 The practitioner may maintain a professional repertoire, an organization's practice, or a framework used by many others. Start from the result the recipients need to obtain and the work that makes it usable. The size of a document, popularity of a topic and number of complaints are clues rather than measures of the value of its improvement.
 
-This is the discovery and selection branch of Method development. It connects evidence of costly work to a useful change and later returns from its effects. C.39.MF resolves an ambiguous Method or non-Method focus; C.39 develops a missing obtaining way; C.11.MV compares the worth of complete-enough Method options. An already understood, worthwhile and authorized remedy can be performed. Do not require another improvement survey before correcting a clear error, satisfying a binding requirement or protecting someone from harm.
+This is the discovery and selection branch of Method development. It connects evidence of costly work to a useful change and later returns from its effects. Use C.39.MF to decide whether to change the Method, how it works with others or what supports it. Use C.39 to develop a missing way to get the result and C.11.MV to compare the worth of alternatives including what it takes to put them to use. An already understood, worthwhile and authorized remedy can be performed. Do not require another improvement survey before correcting a clear error, satisfying a binding requirement or protecting someone from harm.
 
-The first useful action is to follow one consequential work result far enough to identify what consumes resources or prevents its use. Compare a plausible improvement with continuing the current way and with addressing a more consequential limitation. A full inventory of the organization or framework is unnecessary.
+The first useful action is to follow one consequential work result far enough to identify what consumes resources or prevents its use. Where work stalled, try supplying what the next step lacked or removing the need for it (§§4.1, 4.4). Compare a proposed improvement with continuing as before where allowed and with using the same means on another difficulty that could matter more. A full inventory of the organization or framework is unnecessary.
 

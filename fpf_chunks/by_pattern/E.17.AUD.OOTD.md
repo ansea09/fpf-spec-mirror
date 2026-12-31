@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.17.AUD.OOTD.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.17.AUD.OOTD — Clarify the Primary Subject of a Publication Unit (PublicationUnit Primary-Subject Discipline)"
-line_start: 135624
-line_end: 135998
+line_start: 136087
+line_end: 136461
 dependencies:
   - "A.10"
   - "A.15"
@@ -62,7 +62,7 @@ keywords:
 
 **What goes wrong.** A publication unit changes its subject, concern, claim, communicative move, or downstream use without marking the change. Reviewers argue over sentences while the reading of the unit as a whole shifts. Readers then give it decision weight or scope it never claimed.
 
-**Practical gain.** A team can prevent an unmarked change of reading before a memo, note, or review unit comes to stand for rollout, approval, wider architecture strategy, or another concern beyond the unit without saying so. Reviewers can identify what needs to be stabilized sooner, keep downstream work outside the unit, and decide more quickly whether its interpretation is stable enough for continued use.
+**Practical gain.** A team can prevent an unmarked change of reading before a memo, note, or review unit comes to stand for rollout, approval, wider architecture strategy, or another concern beyond the unit without saying so. Reviewers can trace the first shift to the claim it changes and decide whether to mark a transition, keep related sections together or issue them separately (§4.2.a).
 
 **When to use another approach.** Use another approach when:
 - the problem is still local lexical-head kind or qualifier repair and `E.17.AUD.LHR` (`Local Head Restoration`) is enough;
@@ -71,7 +71,7 @@ keywords:
 - the question under repair is view, face, carrier, or publication architecture rather than publication-unit interpretation instability;
 - the unit is already being used to approve, assign, adjudicate, or direct work and should use the downstream decision, work, or reliance publication appropriate to that use.
 
-**Quick recovery.** State the scope in ordinary language (§4.3). One or two sentences can suffice. If readers need an assessment, give the criterion, relevant facts and resulting judgement. Use the diagnostic or consult a worked passage (§5) where a difficulty remains.
+**Quick recovery.** State the scope in ordinary language (§4.3). One or two sentences can suffice. If readers need an assessment, give the criterion, relevant facts and resulting judgement. If the subject is still in doubt, follow the reader’s question to where the property or relation could arise (§4.1). To decide what must stay together, try the proposed extract on its own (§4.2.a). Use the diagnostic or a worked passage (§5) to clarify a remaining difficulty.
 
 **What this pattern does.** `PublicationUnit Stability Discipline` names the broader family. `PublicationUnit Primary-Subject Discipline` is the local writing-and-review pattern for making one unit's primary subject, carried move, downstream-use boundary, and outside-work boundary clear together.
 
@@ -318,7 +318,7 @@ A release-readiness group needs one packet for one meeting. The packet contains 
 
 The local one-subject heuristic does not force three documents. The packet has one umbrella subject that fits all three sections—`the evidence and constraints needed to review the interface-boundary choice`—and one bounded use: inform the review, not approve rollout. The headings distinguish the three moves. Compare the work of locating and keeping separate accounts in step with the work of finding and updating the relevant sections in one packet.
 
-An unsectioned version is rejected because readers cannot see the subject and move changes. A short narrative with only one small shift may instead declare that transition. Reconsider separate publication when the rollout section starts assigning responsibility, serves another audience, needs independent reuse, or becomes an approval input with its own reliance boundary. Split if a section in the packet cannot meet those needs or the split saves enough work or risk to justify maintaining the connection.
+Suppose removing the headings also removes the only indication of whether a constraint governs the options or records a decision. Restore that distinction in the wording or keep the headings. A short narrative with only one small shift may instead declare that transition. Reconsider separate publication when the rollout section starts assigning responsibility, serves another audience, needs independent reuse, or becomes an approval input with its own reliance boundary. Split if a section in the packet cannot meet those needs or the split saves enough work or risk to justify maintaining the connection.
 
 ### E.17.AUD.OOTD:6 - Bias-Annotation
 This pattern favors making the unit’s reading stable and visible. It discourages letting the unit take on wider work or decision pressure without marking that change.
@@ -383,7 +383,7 @@ Heavier declaration comes only after the ordinary declaration already holds and 
 | Publication-unit obligation | Exact source and current contribution | Local repair of the source limit | Working implication here |
 | --- | --- | --- | --- |
 | Keep the current unit focused and expose its scope and non-scope. | [Google Technical Writing One — Documents](https://developers.google.com/tech-writing/one/documents) (updated 2025-07-07) tells authors to state scope and non-scope, then refocus or revise the scope when content veers; [Paragraphs](https://developers.google.com/tech-writing/one/paragraphs) (updated 2025-03-28) treats a paragraph as one independent unit of logic focused on one topic. | Paragraph focus does not imply one subject for every memo, packet, or document. OOTD scales the move by naming the bounded unit and comparing retention, explicit transition, sectioning, and splitting. | `E.17.AUD.OOTD:4.2.a`, `E.17.AUD.OOTD:4.3`, `E.17.AUD.OOTD:5.1`, `E.17.AUD.OOTD:5.6` |
-| Organize documentation around the user's need and keep different action/cognition modes visible. | [Diátaxis](https://diataxis.fr/) organizes content, architecture, and form around four distinct user needs; its [compass](https://diataxis.fr/compass/) tests whether material informs action or cognition and supports acquisition or application, at sentence or whole-document scale. | The four modes diagnose a use shift but are not an FPF ontology or a formula for document count. OOTD names the carried move and downstream use, then keeps one structured unit only when a shared reader goal makes that cheaper and still clear. | `E.17.AUD.OOTD:4.1.a`, `E.17.AUD.OOTD:4.2.a`, `E.17.AUD.OOTD:5.2`, `E.17.AUD.OOTD:5.6` |
+| Organize documentation around the user's need and keep different action/cognition modes visible. | [Diátaxis](https://diataxis.fr/) organizes content, architecture, and form around four distinct user needs; its [compass](https://diataxis.fr/compass/) tests whether material informs action or cognition and supports acquisition or application, at sentence or whole-document scale. | The four modes help diagnose a shift in use. They leave the ontology and document count open. OOTD identifies what the reader must do next and which connections must survive even when a section travels alone. Compare cost and risk among arrangements that preserve those connections and meet the requirements for access, reuse and approval (§4.2.a). | `E.17.AUD.OOTD:4.1.a`, `E.17.AUD.OOTD:4.2.a`, `E.17.AUD.OOTD:5.2`, `E.17.AUD.OOTD:5.6` |
 | Use a single-subject reusable topic when modular reuse is the main need. | [OASIS DITA 1.3 `<topic>`](https://docs.oasis-open.org/dita/dita/v1.3/os/part1-base/langRef/base/topic.html) defines the top-level topic as a single-subject topic or article. This is established structured-authoring lineage (2015), not the current source of OOTD's whole-document rule. | A DITA topic is one valid reusable unit architecture, not evidence that a deliberately sectioned review packet is defective. OOTD selects it when independent reuse or retrieval dominates and otherwise permits the coherent multi-section unit. | `E.17.AUD.OOTD:4.2.a`, `E.17.AUD.OOTD:5.6` |
 | Keep object words and local designations precise without importing another concept system. | ISO 704:2022 and ISO 1087:2019 terminology practice distinguishes objects, concepts, definitions, designations, and terms. | Terminology discipline repairs overloaded heads but does not choose the publication architecture. OOTD uses `E.17.AUD.LHR` for a local-head defect and its own architecture choice when the instability extends beyond that repair. | `E.17.AUD.OOTD:4.1.a`, `E.17.AUD.OOTD:4.2`, `E.17.AUD.OOTD:5.3` |
 

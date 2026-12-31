@@ -6,12 +6,12 @@ section_id: "C.39.MC:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MC/C.39.MC__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.MC — Continue Method Development from Changed Conditions"
   - "C.39.MC:1 — Problem Frame"
-line_start: 102273
-line_end: 102290
+line_start: 102616
+line_end: 102633
 dependencies:
   - "A.15.7"
   - "A.22.CGUS"
@@ -34,7 +34,7 @@ The practical gain is continuity across Method-development questions. Each new f
 
 **Ordinary non-use.** If one current MethodDescription already states the applicable action, conditions, result, and stop, use it. If one existing pattern or result answers the whole current question, use that answer and stop.
 
-A single action does not need a continuation account, alternative set, CGUS, or durable result.
+A single prescribed action by itself calls for no continuation account, alternative set, CGUS, or durable result.
 
 Before Work begins, use the architecture, planning, or work-entry question; A.15.7 governs only an ongoing-Work choice.
 

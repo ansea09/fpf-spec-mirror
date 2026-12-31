@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.0.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.0 — U.Signature - Reusable Law-Governed Declaration Episteme"
-line_start: 19744
-line_end: 20314
+line_start: 19915
+line_end: 20485
 dependencies:
   - "A.15.1"
   - "A.17"
@@ -181,7 +181,7 @@ A `RelationSignature` declares:
 
 The direct relation pattern remains authoritative for when the relation obtains and how an individuated occurrence keeps identity. The signature declares those rules for reuse.
 
-To make an assertion, identify the actual participants and apply the direct pattern’s predicate. The relation can hold before anyone writes a signature. To decide whether two assertions concern the same occurrence, apply the direct occurrence-identity rule. If another claim needs to refer to that occurrence, [identify it explicitly](https://fpf.tools/A.6.REL:4). §4.8 distinguishes these uses from sharing the declaration itself. [Compare the uses of one assignment](https://fpf.tools/A.6.0:5.6).
+To judge whether the relation holds, identify the entities meant in each position and apply the direct pattern’s predicate within its scope. They are actual participants if it holds. You can designate them even in a negative assertion or while the answer remains open (A.6.REL §4). The relation can hold before anyone writes a signature. To decide whether two assertions concern the same occurrence, apply the direct occurrence-identity rule. If another claim needs to refer to that occurrence, [identify it explicitly](https://fpf.tools/A.6.REL:4). §4.8 distinguishes these uses from sharing the declaration itself. [Compare the uses of one assignment](https://fpf.tools/A.6.0:5.6).
 
 #### A.6.0:4.4 - Declare participant meanings and operation parameters under different specializations
 
@@ -198,7 +198,7 @@ refMode := ByValue | RefKind
 | `ValueKind` | The world-side kind admitted for the relation participant. |
 | `refMode` | How a receiving episteme, such as an assertion, description, or occurrence record, carries a participant designation: by value or through one governed RefKind. The designation identifies the entity meant under that participant meaning. The occurrence record and the relation occurrence are distinct. |
 
-Under A.6.5, ask which participant meaning the declaration fixes, which kind of value can fill that position and how the assertion designates the actual participant. [Which of these can another assertion reuse?](https://fpf.tools/A.6.0:5.6)
+Under A.6.5, ask which participant meaning the declaration fixes, which kind of value can fill that position and how the assertion designates the entity meant in that position. [Which of these can another assertion reuse?](https://fpf.tools/A.6.0:5.6)
 
 For a [more specific kind of system-role assignment](https://fpf.tools/A.2.1:4.2), declare all and only those additional participants whose values can change whether the predicate holds or which assignment it is. A taxonomy, reference scheme, interval description or general context can help interpret an assertion without being a participant. A one-off assertion needs no SlotSpecs unless someone needs to use the typed declaration.
 
@@ -389,13 +389,13 @@ When a once-current signature becomes stale while its identity remains recoverab
 
 Reopen declaration authoring when a proposed change affects the signature's claim content, EntityOfConcern, effective reference scheme, declared dependency, Vocabulary, Laws, Applicability, or the boundary of a FormalSubstrate, PrincipleFrame, or other admitted profile. If the change alters any of the three identity conditions above, judge the new episteme’s signature membership again. Check any edition, refinement or supersession relation separately under its direct governor. Also reopen the affected declaration element when current problem-owning-domain or formal-method SoTA changes the term, inference form, law shape, applicability condition, or realization boundary being declared.
 
-When a governed kind name, `SubjectKind`, `RangedValueKind`, SlotKind, RefKind, or exported term is renamed, apply F.19 to the changed wording; use E.10 for unresolved lexical questions and F.18 for durable naming. Accept the rename only when a cold reader can still recover the same FPF kind, declaration use, and practical action; otherwise keep the old name or return the naming defect.
+When a governed kind name, `SubjectKind`, `RangedValueKind`, SlotKind, RefKind, or exported term is renamed, apply F.19 to the changed wording; use E.10 for unresolved lexical questions and F.18 for durable naming. Resolve each use of the old and new names from the declarations, references and conventions available at first use. Carry each supported reading through the inference that calls for the name. Accept the rename only if the same FPF kind, declaration use and practical action remain recoverable without a private explanation and no new reading changes them. Otherwise keep the old name or return the naming defect.
 
 Do not revise the signature merely because a realization, work occurrence, measurement, Bridge use, evidence-use relation, publication, provider currentness, or G.11 selection changed. Update that neighboring object under its subject pattern, and reopen the signature only if its own claim or dependency content must change.
 
 ##### A.6.0:4.10.1 - Which earlier findings still settle a question under a revised rule?
 
-The test rig is gone. Can a verdict under the old declaration settle the revised question? Sometimes only a failure carries over.
+Can an earlier finding settle a question under a changed rule, even if you cannot repeat the work? A change can preserve failures and invalidate passes, or the reverse.
 
 **Read the original declaration.** Recover what was tested, the conditions, the [criterion selected](https://fpf.tools/A.6.0:4.6a) and what each entry meant. Which checks [actually took place](https://fpf.tools/A.6.RCD:4.5a)? Keep plausible alternatives. A blank can mean no trial. Rejection for lack of evidence cannot establish a failed trial.
 
@@ -403,8 +403,8 @@ The test rig is gone. Can a verdict under the old declaration settle the revised
 
 **Take one earlier finding.** Compare terms, laws and scope (§4.6). Justify any correspondence. Keep the earlier finding within its scope. Could it cover a performance outside the revised scope? If so, establish that the case at hand falls within the revised scope or give a conditional answer for cases in scope. Among those, could two performances consistent with the earlier finding and its conditions yield different revised answers?
 
-* If so, look for a distinguishing observation, condition or correction. What would each possible entry settle across the remaining performances?
-* If at least one performance fits and all that fit give the same answer, the finding suffices. Before choosing a record, test every possible entry, including missing observations (C.29.1 §4.4).
+* If so, look for a distinguishing observation, condition or correction. Before choosing a record, work out what each possible entry, including a missing observation, would settle across the remaining performances (C.29.1 §4.4).
+* If at least one performance fits and all that fit give the same answer, the finding suffices.
 * If nothing fits, revisit the premises. If you sampled possibilities, establish why unexamined ones cannot reverse the answer.
 
 **Pass or fail.** On the shared domain, if every new pass would have passed before, an earlier failure excludes a new pass. To retain every earlier pass prove the reverse inclusion. Apply these tests to established outcomes. If a rule can also leave the case open, excluding a pass need not establish a failure. Compare the same performances. A change of population, load or first versus final attempts may break the argument.
@@ -527,7 +527,7 @@ Each worked declaration has its own C.2.1 identity, which remains independent of
 13. **CGUS boundary.** Use the ordinary branch to clarify continuation conditions; continue to formal qualification only when a named later use needs structure identity or replayable results, using the structure and continuation conditions stated in §4.
 14. **Profile boundary.** FormalSubstrate and PrincipleFrame remain profiles of `U.Signature` rather than new root kinds. A PrincipleFrame names its postulates and the observable distinctions needed to check them, leaves operation and gate admission with their subject patterns, and uses F.9 for a relation between two F.17 local senses, citing a Bridge only when its direct predicate obtains.
 15. **Changed object.** Changed claim content carried by the ClaimGraph, EntityOfConcern, or effective reference scheme identifies another episteme. Judge A.6.0 membership for that episteme independently, and assert edition, refinement, supersession, or another relation only when its own predicate obtains. A changed use, identifier, publication form, carrier, provider currentness, or G.11 refresh state does none of those things by itself. When reusing an earlier finding, establish what the earlier outcome entails under the revised declaration for the case in question (§4.10.1).
-16. **F.19 self-application and reader use.** Apply F.19 by value to every materially changed technical declaration, mantra, checklist instruction, and worked case; revalidate the changed span with its meaning-dependent neighbours. The cold intended reader must be able to recover the same governed object, subject pattern, admissible use, and practical claim or action, including any result that changes that use. Keep ordinary technical wording when it already carries the needed distinctions; unpack terms or add an explanation only when recovery needs it. Use E.10:11 item 16 when the value-substitution question is selected. State a nearby non-use or contrasting case only when F.19:4's full guard test warrants it. A `Plain` label without that reader-visible recovery does not pass.
+16. **F.19 self-application and reader use.** Apply F.19 by value to every materially changed technical declaration, mantra, checklist instruction, and worked case; revalidate the changed span with its meaning-dependent neighbours. Using only the assumed preparation and the material available on first reading, trace each decisive term to its subject and derive the permitted use and the practical claim or action. Compare with the original under every reading the context allows. Preserve the governed object, subject pattern and any result that affects that use (§4.10). Keep ordinary technical wording when it already carries the needed distinctions; unpack terms or add an explanation only when recovery needs it. Use E.10:11 item 16 when the value-substitution question is selected. State a nearby non-use or contrasting case only when F.19:4's full guard test warrants it. A `Plain` label without that reader-visible recovery does not pass.
 17. **Case-level witness.** Each worked case names its EntityOfConcern, the direct pattern that defines or constrains the claim being made, and what the practitioner can now write, decide, or inspect. State the nearest category error it rejects only when F.19:4's full guard test warrants that contrast. A domain label or the presence of several case headings is not evidence of cross-domain fit.
 
 ### A.6.0:8 - Common Anti-Patterns and How to Avoid Them
@@ -558,7 +558,7 @@ Each worked declaration has its own C.2.1 identity, which remains independent of
 
 - Before choosing a form, determine which result the receiving use needs: a direct assertion, a shared declaration, a count or identification of a particular occurrence. One consumer may need a reusable declaration. A single occurrence may already need to be identified.
 - Authors must recover the declared subject and effective reference scheme; a familiar label is not enough.
-- A `RelationSignature` case also requires an already admitted relation kind, direct governor and predicate, participant meanings, Applicability, occurrence-identity rule, and an ordinary assertion. Without that settlement, the author keeps a local claim, predicate definition, or missing-governor blocker instead of inventing SlotSpecs.
+- A `RelationSignature` requires an already admitted relation kind, direct governor and predicate, participant meanings, Applicability and an occurrence-identity rule. Include an ordinary assertion when illustrating its use (§7, item 6). Without that settlement, the author keeps a local claim, predicate definition, or missing-governor blocker instead of inventing SlotSpecs.
 - Typed reuse adds authoring effort for A.6.5 relation SlotSpecs or A.6.1 operation declarations, plus A.6.0 dependency declarations only when another signature relies on named terms or laws.
 - A change to claim content, EntityOfConcern, or effective reference scheme identifies another episteme even when the publication looks identical; authors must separately judge `U.Signature` membership and any claimed edition, refinement, or supersession relation.
 
@@ -603,7 +603,7 @@ FPF's constructive ontology, C.2.1 episteme identity, A.6.5 relation-slot discip
 
 - **Builds on:** A.7, C.2.1, C.3, A.2.6, and A.6.5.
 - **Governs:** reusable `U.Signature` declaration epistemes, including `RelationSignature` use and the FormalSubstrate and PrincipleFrame profiles.
-- **Constrained by:** F.19 for the register and usability of materially changed technical declaration blocks, the mantra, checklist instructions, and worked cases. The local result must let the cold intended reader recover the claim or action, decisive governed terms, and practical use; add an ordinary explanation only when needed for that recovery. Use E.10's compact route and rules for unresolved lexical questions.
+- **Constrained by:** F.19 for the register and usability of materially changed technical declaration blocks, the mantra, checklist instructions, and worked cases. Check what follows from the decisive terms and the preparation assumed on first use (§7, item 16). Add an ordinary explanation only if needed to recover the claim or action and its practical use. Use E.10's compact route and rules for unresolved lexical questions.
 - **Coordinates with:** A.6.REL for relation occurrence, A.6.RCD for needed-claim derivation and relation-kind settlement before declaration, A.6.1 for mechanism declaration and realization, A.3.1 for methods, A.15.1 for work, F.9 for explicit bridge use, A.17, A.18, C.16, A.19.CPM, and A.19.UNM for characteristic, scale, comparison, and normalization questions, C.29 for mathematical-lens use, and E.24.UK for durable U-kind admission.
 - **Described and published through:** C.2.1, E.17, and E.24.PUB.
 - **Evolves with:** G.11 for currentness and explicit direct relations between signature editions.

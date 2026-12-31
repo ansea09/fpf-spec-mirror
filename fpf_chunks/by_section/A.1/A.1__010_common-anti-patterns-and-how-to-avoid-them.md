@@ -6,12 +6,12 @@ section_id: "A.1:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1/A.1__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.1 — Recognize a Whole with Parts (U.Holon and Admitted Holon Kinds)"
   - "A.1:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 3501
-line_end: 3512
+line_start: 3662
+line_end: 3673
 dependencies:
   - "A.1.1"
   - "A.1.STM"
@@ -52,5 +52,5 @@ keywords:
 | Interaction as one umbrella | Signal, source use, publication use, transformation, measurement, and control are all called interaction. | Recover the direct relation; use F.9 for a needed semantic correspondence or difference between two local senses from different semantic contexts, and `A.3.4` when bounded change is current. |
 | Omnibus participation relation | References to system-role-kind classification or assignment, capability, method, work, transformation, evidence, and time are packed into one additional relation-shaped record. | Keep the direct relation occurrences separate; select their organization as `U.Structure` only when that organization changes the receiving use. |
 | Boundary by drawing | A box, folder, section, dashboard view, or diagram is treated as the holon boundary. | Use the key, grouping rule or view settings to find out why the items appear together. Test membership against the candidate’s construction (§4.6). Recover the delimitation relation, criterion, or selected structure from its direct pattern; keep the drawing as a description or view. |
-| Architecture without holon | A selected structure is discussed without the holon whose structure is selected. | Use A.1 to name the holon, then `A.22` and `C.30` for selected structure and architecture. |
+| Architecture without holon | A selected structure is discussed without the holon whose structure is selected. | Identify the whole in question. For a claim about its actual architecture, establish how its parts form that whole (§§4.2–4.3). Use `A.22` to select the structure and `C.30` to distinguish a proposed arrangement from one that holds. |
 

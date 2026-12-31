@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.WI.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
-line_start: 101279
-line_end: 101719
+line_start: 101622
+line_end: 102062
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"
@@ -31,9 +31,9 @@ Use this Method when work consumes substantial resources, causes avoidable error
 
 The practitioner may maintain a professional repertoire, an organization's practice, or a framework used by many others. Start from the result the recipients need to obtain and the work that makes it usable. The size of a document, popularity of a topic and number of complaints are clues rather than measures of the value of its improvement.
 
-This is the discovery and selection branch of Method development. It connects evidence of costly work to a useful change and later returns from its effects. C.39.MF resolves an ambiguous Method or non-Method focus; C.39 develops a missing obtaining way; C.11.MV compares the worth of complete-enough Method options. An already understood, worthwhile and authorized remedy can be performed. Do not require another improvement survey before correcting a clear error, satisfying a binding requirement or protecting someone from harm.
+This is the discovery and selection branch of Method development. It connects evidence of costly work to a useful change and later returns from its effects. Use C.39.MF to decide whether to change the Method, how it works with others or what supports it. Use C.39 to develop a missing way to get the result and C.11.MV to compare the worth of alternatives including what it takes to put them to use. An already understood, worthwhile and authorized remedy can be performed. Do not require another improvement survey before correcting a clear error, satisfying a binding requirement or protecting someone from harm.
 
-The first useful action is to follow one consequential work result far enough to identify what consumes resources or prevents its use. Compare a plausible improvement with continuing the current way and with addressing a more consequential limitation. A full inventory of the organization or framework is unnecessary.
+The first useful action is to follow one consequential work result far enough to identify what consumes resources or prevents its use. Where work stalled, try supplying what the next step lacked or removing the need for it (§§4.1, 4.4). Compare a proposed improvement with continuing as before where allowed and with using the same means on another difficulty that could matter more. A full inventory of the organization or framework is unnecessary.
 
 ### C.39.WI:2 - Problem
 
@@ -141,7 +141,7 @@ Conversely, a newly available agent can make a professional result obtainable wi
 
 For a source or framework adequacy question, recover the problems the source addresses, how it teaches people to solve them, when the ways work and how they fit together. Do this before dividing the work among the familiar topics or specialists. Compare those contributions with the available explanations and intended reader preparation. Which conclusions and choices can the reader recover from the common explanation? Set the illustrations aside. If the reader still has to invent a connection, work out how the contributions fit. When practitioners choose the combination as a method in its own right, [give the whole its own pattern](https://fpf.tools/E.4.CM:4.5).
 
-**What would reveal a lost contribution?** In the original practice, trace an achievement back to a choice or inference the practitioner must make. At the first step that needs the source’s contribution, set its answer aside. Try changing a fact that step relies on. Use the difference it makes to what the practitioner can derive, devise or justify to design the test ([C.39.SMS §4.1](https://fpf.tools/C.39.SMS:4.1)). Construct situations in the assigned range that look alike under the proposed explanation. Vary what the source relied on at that step. Include whatever else has to change with it. If you change only the way the situation is described, check separately what the practitioner could still recognise. Can the practitioner still choose or explain what is needed in each? Include a use outside a proposed restriction if the source still covers it. When several responses are allowed, test for a common acceptable one across all situations the practitioner cannot distinguish. Check separately any promise to preserve every option or explain the difference. Restore the missing distinction where the choice is made. [Repeat the comparison](https://fpf.tools/C.39.SQ:4.5) with the old and new accounts (§5.2).
+**What would reveal a lost contribution?** In the original practice, trace an achievement back to a choice or inference the practitioner must make. At the first step that needs the source’s contribution, set its answer aside. Try changing a fact that step relies on. Use the difference it makes to what the practitioner can derive, devise or justify to design the test ([C.39.SMS §4.1](https://fpf.tools/C.39.SMS:4.1)). Construct situations in the assigned range that look alike under the proposed explanation. Vary what the source relied on at that step. Include whatever else has to change with it. If only the description changes, reconstruct the choice and its grounds from each version with the same preparation and access. Can you replace each step the old account supplied, without assuming the reader has already learnt it? To establish a loss, find a permitted starting point from which the old explanation works but every available route in the new one lacks a necessary input or operation. Check also whether the new wording admits a choice the old rule excluded. Can the practitioner still choose or explain what is needed in each? Include a use outside a proposed restriction if the source still covers it. When several responses are allowed, test for a common acceptable one across all situations the practitioner cannot distinguish. Check separately any promise to preserve every option or explain the difference. Restore the missing distinction where the choice is made. [Repeat the comparison](https://fpf.tools/C.39.SQ:4.5) with the old and new accounts (§5.2).
 
 A few successful cases support those cases; they cannot establish that an assigned field or source repertoire is covered. Known constituent Methods also do not settle whether a new domain framework or a better organized explanation would improve use.
 
@@ -287,7 +287,7 @@ The earlier saving supplies resources and a changed starting position; it does n
 
 **Could we make the decision sooner (§4.3)?** One package needs an answer within seven hours. From notice of a discrepancy the analysis takes six hours, then the decision takes two. An independent check starts at the notice and takes eight hours. Both results are required and can be used immediately. Saving two hours on the analysis still leaves an eight-hour wait. Even bringing the decision down to zero would leave that wait. Saving an hour on each path suffices if the two changes can be made together. If policy allows the answer without the independent check for this class of package, saving an hour on the analysis now suffices on its own.
 
-#### C.39.WI:5.2 - A costly goal cycle exposes a methodology question
+#### C.39.WI:5.2 - How much work can the change reach and what could we lose by cutting it?
 
 A framework maintainer receives repeated reports that goal preparation and review occupy substantial time. An hour spent reviewing goals, coordinating work and coaching the team counts once in the total. Model a workforce of 100 over 40 weeks. Assume that the following activities take separate time. The two columns describe alternative schedules, with person-hours calculated from the number of participants, the number of occasions and the hours per participant on each occasion, except where a total is supplied directly.
 
@@ -322,13 +322,13 @@ If only an improvement in goal choice could warrant the effort, trace a disputed
 
 The same burden can warrant developing an operation, explaining one already known or making time to use it. That depends on where the practitioners lose the choice.
 
-#### C.39.WI:5.3 - Less agent activity, better development work
+#### C.39.WI:5.3 - When to stop an optional search and what still needs investigation
 
 An AI-assisted author repeatedly starts new source searches after it already has a supported answer to a bounded question. The search and subsequent reconciliation consume time and context, delaying an assigned explanation. A proposed remedy shortens the instruction to “do less research.”
 
-The decision trace instead shows that each returned source was treated as opening an unbounded obligation to inspect every related topic. The needed change preserves the original source scope while linking each optional additional inquiry to an attainable result that could change the receiving conclusion. A binding source-recovery assignment remains binding. An unsupported field-wide conclusion needs its missing basis. If the agent recovered the right stop rule but was also instructed to keep looking on every return, repairing retrieval alone would leave that instruction intact (§4.4).
+Suppose the agent’s written plan adds every related topic to the required search whenever a source arrives, and the subsequent searches follow that plan. The needed change preserves the original source scope while linking each optional additional inquiry to an attainable result that could change the receiving conclusion. A binding source-recovery assignment remains binding. An unsupported field-wide conclusion needs its missing basis. If the agent recovered the right stop rule but was also instructed to keep looking on every return, repairing retrieval alone would leave that instruction intact (§4.4).
 
-On the next ordinary task, observe what the agent does. Does it cover the assigned scope, use adequate existing evidence and stop optional inquiry when no attainable answer could improve the required finding, decision or grounds enough to justify its cost? Saying “I applied DUA” establishes none of this. Check what a shorter turn left out.
+First follow the revised instruction under the circumstances in §5.3. If a new source adds no obligation and no worthwhile inquiry, does any instruction still direct the agent to keep searching? For evidence of actual use, examine comparable work under the revised instructions. If a consequential question remains, observe what the agent does on the next ordinary task. Does it cover the assigned scope, use adequate existing evidence and stop optional inquiry when no attainable answer could improve the required finding, decision or grounds enough to justify its cost? Saying “I applied DUA” establishes none of this. Check what a shorter turn left out.
 
 This is a proposed mechanism and observation design. Actual traces and receiving results are needed before claiming reduced recurrence or a measured saving. If the failure instead arises because the agent cannot recover its instruction after a context change, retention and re-entry are different necessary remedies.
 
@@ -387,17 +387,17 @@ The examples simplify demand, cost and effects to expose consequential distincti
 
 | Failure | Repair |
 | --- | --- |
-| Improve whatever is easiest to edit. | Follow consequential work and compare complete changes, including a more valuable alternative. |
+| Improve whatever is easiest to edit. | Find where work stalls, consumes scarce effort or has yet to start (§4.1). Compare what the same means could achieve there and elsewhere, allowing for what each change would displace (§4.5). |
 | Reject every saving away from the bottleneck. | Examine the expense, capacity, protection or future-use consequence and the change's displaced contribution. |
 | Monetize every saved salaried hour. | Name the avoided payment or actual receiving use; retain nonmonetary burden separately. |
 | Call every expensive activity waste or toil. | Recover its contribution and the means needed to preserve it under a better arrangement. |
-| Find a familiar operation and close a whole field question. | Recover the source's difficulties and constructive organization, then compare the supplied whole use. |
-| Repair the wording after every recurrence. | Trace the cause that selects or defeats the action, change it and examine the next ordinary use. |
-| Make a goal for permanent investigation. | Bound the present contribution and continue from a decision-changing result or signal. |
+| Find a familiar operation and close a whole field question. | Take a choice in the source back to the problem it solves. Can the reader still make it from the explanation, including where several methods have to work together (§4.4)? |
+| Repair the wording after every recurrence. | Trace what guided the work, checks and earlier repair. If several causes fit, seek a remedy that covers them or evidence to tell them apart. Change what allows recurrence, check what the revision permits and restore affected results (§4.4.1). Judge the effect from evidence of ordinary use (§4.6). |
+| Make a goal for permanent investigation. | Finish the inquiry owed. Stop optional work that can no longer improve the finding, its grounds or its use enough to repay the effort. Identify what could justify returning (§§4.5–4.6). |
 
 ### C.39.WI:9 - Consequences
 
-Method improvement becomes answerable to work that matters and to the cost of obtaining the improvement. Adequate Methods and useful source contributions survive, while missing explanations and provision are less likely to be mistaken for each other. A saving outside the output constraint can be selected on its merits.
+Method improvement becomes answerable to work that matters and to the cost of obtaining the improvement. You can keep adequate Methods and useful source contributions while distinguishing what still needs explaining from what performers lack to use an adequate explanation. A saving outside the output constraint can be selected on its merits.
 
 The work needs professional judgement and enough evidence to discriminate its serious alternatives. Discovery and measurement consume resources. A useful result can be a justified stop, a better provision arrangement or a retained possibility rather than a new Method or publication.
 

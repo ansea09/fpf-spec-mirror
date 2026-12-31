@@ -6,12 +6,12 @@ section_id: "E.23.CDI:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23.CDI/E.23.CDI__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.23.CDI — Developing Capability for a Named Work Family"
   - "E.23.CDI:5 — Archetypal Grounding"
-line_start: 142022
-line_end: 142069
+line_start: 142476
+line_end: 142525
 dependencies:
   - "A.15.1"
   - "A.2.2"
@@ -26,7 +26,9 @@ keywords:
 
 ### E.23.CDI:5 - Archetypal Grounding
 
-**Working rule.** Start from what the holder can do and the desired result. At a tempo change, a cue may come late or the players may respond on different beats. Where the ensemble controls both, rehearse the transition together. Give a preparatory cue earlier while keeping the agreed beat for the change. Either cause can remain open while the ensemble tries this response. Assess coordination in the target performance with the intended support.
+**Working rule.** Compare what the holder can do with what the work calls for. Trace the gap to the contributions the work depends on. If the same intervention fits the remaining explanations, show why. Where the choice differs, first distinguish the explanations that matter. Check what the holder can then do in representative work under the intended conditions (§4.2).
+
+**Coordinating an ensemble.** At a tempo change, a cue may come late or the players may respond on different beats. Where the ensemble controls both, rehearse the transition together. Give a preparatory cue earlier while keeping the agreed beat for the change. Either cause can remain open while the ensemble tries this response. Assess coordination in the target performance with the intended support.
 
 The compact range table below is a recognition aid: it shows where the Method can be filled differently.
 
@@ -46,7 +48,7 @@ The next five comparable staffed incidents each meet the three-minute handover c
 
 **Robotic inspection cell.** One calibrated robotic vision cell is the holder System for inspecting machined impellers under the declared lighting, temperature, part-finish, and software-configuration envelope. On 200 representative parts, the current configuration detects 89 percent of the seeded reportable cracks, raises 9 percent false alerts, and takes 40 seconds per part; the account remains current through the named calibration window.
 
-The target is at least 97 percent detection, at most 5 percent false alerts, and at most 45 seconds per part while traceability and safety interlocks remain unchanged. The intervention changes optical calibration and the inspection Method with support from the sensor provider.
+The target is to detect at least 97 percent of the reportable cracks, flag at most 5 percent of the crack-free parts and finish each inspection within 45 seconds while traceability and safety interlocks remain unchanged. The intervention changes optical calibration and the inspection Method with support from the sensor provider.
 
 The follow-up covers 300 identified parts over three shifts. Independent reference labels give 160 parts with one reportable crack each and 140 crack-free parts. The cell detects 157 cracks (98.125%) and wrongly flags six distinct parts among the 140 crack-free parts (about 4.29%). A 43-second mean is compatible with half the inspections taking 41 seconds and half 45, or with half taking 40 and half 46. Only the first timing record meets the 45-second limit on every part. With the first record, complete part coverage and qualified traceability and interlock operation, the records establish conformity of this finite series to the stated criteria. An engineer empowered to accept it can act on that finding. To report acceptance, establish how the governing terms give effect to the finding or to an authorized act.
 
@@ -70,5 +72,5 @@ For example, with attacks at 0, 2 and 3 the two rules give left–left–right a
 
 The count distinguishes the predictions of these three rules under the stated conditions. The controller could compute the hand from the pulse number at each attack. It could also replay a stored answer for that exercise. If we want to learn whether the test designer can choose the pulse positions, we need to leave that choice open.
 
-**Which source of variation?** To compare two judges of a generated answer, give both the same answer and evidence. To study variation in the generator, run it afresh on the same question. Regenerating for the second judge could change both the answer and the judge.
+**Which source of variation?** For two specified grading rules, derive the verdicts on the same answer and evidence. For actual judges compare their judgements on that fixed material. For variation in generation compare outputs for the same question under the intended conditions. Use comparable records first and obtain new observations where needed. Regenerating for the second judge could change both the answer and the judge.
 

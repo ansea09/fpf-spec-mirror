@@ -6,12 +6,12 @@ section_id: "C.32.ADA:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ADA/C.32.ADA__007_bias-annotation.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.ADA — Architecture Decision Adequacy Scales"
   - "C.32.ADA:6 — Bias-Annotation"
-line_start: 93413
-line_end: 93423
+line_start: 93715
+line_end: 93725
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -60,8 +60,8 @@ keywords:
 |---|---|
 | Record completeness as adequacy | ADR projection is one coordinate, not the whole evaluation. |
 | Average-score drift | Coordinate values are not averaged; weak coordinates drive repair. |
-| Generic review prose | Each weak coordinate names a governing repair pattern. |
+| Generic review prose | Identify the first step the reader cannot take or justify. Explain what that step needs and name the applicable repair pattern (§4.4). |
 | Gate confusion | ADA does not approve, certify, assure, or pass a gate. |
-| Hidden method failure | Method and work docking has its own coordinate. |
+| Hidden method failure | Use MethodAndWorkDockingAdequacy to check whether the team can carry out the required procedure or exercise the choice left to it (§4.2). |
 | Evolution blindness | Reopen, supersession, and source-return have explicit coordinates. |
 

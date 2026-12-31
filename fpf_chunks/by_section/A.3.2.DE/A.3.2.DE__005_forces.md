@@ -6,12 +6,12 @@ section_id: "A.3.2.DE:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.2.DE/A.3.2.DE__005_forces.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.2.DE — Describe a Method for Its Intended Use"
   - "A.3.2.DE:3 — Forces"
-line_start: 13652
-line_end: 13662
+line_start: 13815
+line_end: 13825
 dependencies:
   - "A.3.2"
   - "C.37"

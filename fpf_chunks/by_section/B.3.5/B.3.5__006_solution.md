@@ -6,12 +6,12 @@ section_id: "B.3.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.3.5/B.3.5__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.3.5 — Assurance Grounding for Working-Model Relation Claims (CT2R-LOG)"
   - "B.3.5:4 — Solution"
-line_start: 51344
-line_end: 51420
+line_start: 51613
+line_end: 51689
 dependencies:
   - "B.3"
   - "C.13"
@@ -25,7 +25,7 @@ The Working-Model and Assurance layers name E.14's presentation order: the claim
 
 To propose a relation, take a fact the recipient would have to establish. Trace it to the people or objects involved and what must hold between them, when and under which rule. State that much. What could leave this statement true while changing the answer or its grounds? An item can move from a warehouse into an assembly without a change of registration. Responsibility for maintaining an unchanged assembly can pass to another operator. Follow the part relations of the system, the constituent operations of a Method or the parts of performed Work as far as their arrangement affects the requested answer. Establish links between these accounts by the facts they assert, such as who performed the installation and which installed equipment the record describes. A direct fact about one relation can already settle a request confined to that relation.
 
-Choose the distinctions to publish from the same question. Can the reader reach the required decision, with its grounds, in all the arrangements the model describes alike? Keep a missing distinction in the statement or in a grounding account accessible when it is needed. If the commissioned conclusion uses several assertions together, establish their compatibility for the items, times and uses it covers. Supply the grounds the recipient needs in any case. For each assertion, check whether the commission, an agreement or an applicable rule prescribes a profile. Where a choice remains, establish who may make it and what they have chosen. If you are to choose, try tracing the assertion back to its grounds as the reader would. Try the same check with the link to the grounds and the declared mode. Would they let the reader locate or check something they could otherwise miss? Apply CT2R-LOG wherever prescribed or actually selected by those entitled to choose (§9.2).
+Choose the distinctions to publish from the same question. Can the reader reach the required decision, with its grounds, in all the arrangements the model describes alike? Keep a missing distinction in the statement or in a grounding account accessible when it is needed. If the commissioned conclusion uses several assertions together, establish their compatibility for the items, times and uses it covers. Supply the grounds the recipient needs in any case. For each assertion, check whether the commission, an agreement or an applicable rule prescribes a profile. Where a choice remains, establish who may make it and what they have chosen. If you are to choose, start with the names, rules and sources available to the reader. Trace each assertion to the grounds the reader can reach and derive what these establish about that relation or rule. Repeat with the proposed link and declared mode. Which step can the reader now perform or check, and what would still be missing? Apply CT2R-LOG wherever prescribed or actually selected by those entitled to choose (§9.2).
 
 **Which occurrence does the claim concern?** Start from the rule that makes the relation obtain. Recover the participants and what begins, changes or ends the relation. A later occurrence with the same participants may establish that the relation holds now while leaving continuity open. To reconstruct a complete collection from events, account for every entry and exit that could change its membership during the interval in question. For continuity of one membership, check that occurrence for possible endings. For a claim about one date, a source covering that date and participant may already suffice.
 

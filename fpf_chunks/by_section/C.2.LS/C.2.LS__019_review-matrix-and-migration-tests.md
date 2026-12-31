@@ -6,12 +6,12 @@ section_id: "C.2.LS:18"
 section_title: "Review Matrix and Migration Tests"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.LS/C.2.LS__019_review-matrix-and-migration-tests.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.2.LS — Language-State Facet Profile: Publish Readings and Use Conditions Together"
   - "C.2.LS:18 — Review Matrix and Migration Tests"
-line_start: 60793
-line_end: 60810
+line_start: 61064
+line_end: 61083
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -45,6 +45,8 @@ keywords:
 ### C.2.LS:18 - Review Matrix and Migration Tests
 
 #### C.2.LS:18.1 - Review matrix
+
+First try the recipient’s judgement with the information available at the time of use. Could the same report permit cases that differ on the verdict or its required grounds? If a choice is due, does any permitted action work in all those cases? Include cases the reporting rule could have left out (§4.3).
 An assurance reader should ask:
 
 - does each published facet keep the definition and test supplied by its own pattern rather than by surrogate prose;

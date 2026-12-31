@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.26.1.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.26.1 — Probe-Coupled Boundary Interaction"
-line_start: 74532
-line_end: 74872
+line_start: 74809
+line_end: 75149
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -89,7 +89,7 @@ Examine how the interaction produced the output and whether its effects matter t
 
 A probe-coupled interaction may be useful and intentionally state-shaping. Its output may still report a pre-probe quantity accurately. The relevant question is which quantity was read, at what point in the interaction, and how the result is used.
 
-*What did I need to know, about which subject and at what time? → How did this interaction produce the answer? → What could it have changed by the time of each reading? → Which other histories could leave this same record? → What can I still conclude, what should I change and what would I have to recover first?*
+*Identify the subject and the time the claim concerns. Reconstruct the interaction from its first possible effect through sampling to delivery. Keep the histories that could produce the observed record. Use what holds across them and seek a distinguishing trace for any further conclusion (§4.4).*
 
 Start from the ordinary boundary, bridge, work, measurement or viability account. Identify the boundary or interface and any direct relation crossed or queried under its own pattern. Use §4.6 for the observable, procedure, instrument, channel, output and evidence carrier.
 
@@ -122,7 +122,7 @@ Give the supported interpretation or the gap. A change of procedure or further i
 | Apply `A.15` | The question concerns work enactment rather than probe-coupled reading. |
 | Apply `C.26.3` | Viability-envelope regulation is primary. |
 
-#### C.26.1:4.3 - Probe-coupled context-cut worked use slice
+#### C.26.1:4.3 - What did the inquiry change about the division of work?
 
 Use the [workshop in §5](https://fpf.tools/C.26.1:5) to see why an accurate final map can leave a question about earlier practice open.
 
@@ -228,7 +228,7 @@ Use this guide when a draft says that a boundary, system, team, or service is "c
 
 Use the direct relation pattern when the relation and participants are known, `A.6.P` when their meaning remains unclear, and `F.18` when the settled relation needs a reusable name.
 
-#### C.26.1:4.8 - Positive examples and near misses
+#### C.26.1:4.8 - How using an output can change later observations and the choice of predictor
 
 **Did using the output change what we next observe?** To decide whether a probe changed the reported state, look for changes in the work, starting when the probe could first be anticipated (§4.4). Locate any change relative to the probe and receipt of its output. Trace possible responses to what the participants could know then, and check whether the operation itself changed the subject. Compare this account with changes in reporting alone and with independent causes of a change in the work. Recover the evidence that would tell them apart. Compare the interventions and near misses in §5.1.
 
@@ -316,7 +316,7 @@ The pattern also biases authors against overusing QL. When no probe-coupled read
 | CC-C26.1.1 | The boundary, role relation, authority relation, bridge, split, or queried system edge is named. |
 | CC-C26.1.2 | Identify the probe operation or interaction separately from its Method, instrument/channel and output carrier when those distinctions carry the claim. Quantum-instrument wording remains a modeling analogy unless supported by a formal account. |
 | CC-C26.1.3 | Observable, probe method, measurement scheme or interaction scheme, emitted output or result record, update class, and evidence carrier are separated when they carry the claim. |
-| CC-C26.1.4 | The QL cue or formal cue is named, or the case is handled without QL wording. |
+| CC-C26.1.4 | An ordinary reading can stand alone. A retained QL conclusion identifies a contextual-model obstruction, its assumptions and what changes for the inference or action (C.26 §4). |
 | CC-C26.1.5 | The state, timing and output interpretation needed by the receiving use are stated. |
 | CC-C26.1.6 | The relevant output-producing sequence is recovered; pre-probe, read-time and post-probe states are distinguished where needed, with missing information preserved. |
 | CC-C26.1.7 | A claimed probe effect has support, and material uncertainty is retained. |
@@ -342,7 +342,7 @@ The pattern also biases authors against overusing QL. When no probe-coupled read
 
 ### C.26.1:9 - Consequences
 
-The team can now tell which boundary decision the evidence supports. An agreement reached in a workshop may settle tomorrow’s rule even while earlier practice remains open. A dashboard can support a readiness judgement at sampling while its publication changes the next response.
+Reconstructing when an interaction affected the subject lets the reader distinguish evidence about an earlier state from evidence of a change. A conclusion holds across the histories that fit the record, or needs a fact that separates them (§4.4). An agreement reached in a workshop may settle tomorrow’s rule even while earlier practice remains open. A dashboard can support a readiness judgement at sampling while its publication changes the next response.
 
 Dashboards, workshops, surveys, API reads and messages remain useful. A supported probe effect changes only the readings it affects; an unresolved effect limits the dependent conclusion.
 
@@ -375,7 +375,7 @@ Apply these source contributions:
 
 - Builds on: `C.26`, `A.6`, `A.6.B`, `A.6.P`, `F.9`, `A.15`, `C.16`, `A.10`, `B.3`, `C.25`, `A.1.1`.
 - Coordinates with: `C.26.2` when the interpreted output contributes evidence about how parts of a collective acted together; `C.26.3` when the boundary interaction changes a viability envelope.
-- Use §4.3 to recover the earlier division of work. In §5 the workshop changes how incidents are handled and §5.1 compares the resulting evidence with reports that record existing practice.
+- Use §4.3 to recover the earlier division of work. For the interpretation of a reading use §4.4. Check whether selection alone can explain different results in different orders (§4.4.1). When a prediction guides action, distinguish stability on the resulting data from performance under another deployment (§4.8). See §5 for the limits of a new agreement as evidence of prior practice, and §§5.1–5.2 for applications of these comparisons.
 
 ### C.26.1:End
 

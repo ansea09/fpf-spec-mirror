@@ -6,12 +6,12 @@ section_id: "C.26.1:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.1/C.26.1__008_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.26.1 — Probe-Coupled Boundary Interaction"
   - "C.26.1:7 — Conformance Checklist"
-line_start: 74803
-line_end: 74823
+line_start: 75080
+line_end: 75100
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -46,7 +46,7 @@ keywords:
 | CC-C26.1.1 | The boundary, role relation, authority relation, bridge, split, or queried system edge is named. |
 | CC-C26.1.2 | Identify the probe operation or interaction separately from its Method, instrument/channel and output carrier when those distinctions carry the claim. Quantum-instrument wording remains a modeling analogy unless supported by a formal account. |
 | CC-C26.1.3 | Observable, probe method, measurement scheme or interaction scheme, emitted output or result record, update class, and evidence carrier are separated when they carry the claim. |
-| CC-C26.1.4 | The QL cue or formal cue is named, or the case is handled without QL wording. |
+| CC-C26.1.4 | An ordinary reading can stand alone. A retained QL conclusion identifies a contextual-model obstruction, its assumptions and what changes for the inference or action (C.26 §4). |
 | CC-C26.1.5 | The state, timing and output interpretation needed by the receiving use are stated. |
 | CC-C26.1.6 | The relevant output-producing sequence is recovered; pre-probe, read-time and post-probe states are distinguished where needed, with missing information preserved. |
 | CC-C26.1.7 | A claimed probe effect has support, and material uncertainty is retained. |

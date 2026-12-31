@@ -6,12 +6,12 @@ section_id: "C.40.DC:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.DC/C.40.DC__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.40.DC — Construct Directions with Support Configurations"
   - "C.40.DC:1 — Problem Frame"
-line_start: 106598
-line_end: 106605
+line_start: 106941
+line_end: 106948
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -25,7 +25,7 @@ keywords:
 
 ### C.40.DC:1 - Problem Frame
 
-**Use this when** you know what someone needs to be able to do but the proposal so far is to train, buy, automate, hire or learn a pattern. Which part of the work would change? How would the rest get done?
+**Use this when** you know what someone needs to be able to do and still need a way to make it possible or an alternative to the one you have. If the proposal so far is to train, buy, automate, hire or learn a pattern, which part of the work would change? How would the rest get done?
 
 A *direction* here is a proposed change to what someone can contribute, how it is used or what makes it possible, over a stated period. You can develop one for yourself. Return a way to obtain the contribution, alternatives if needed, or a proposal conditional on a specific missing result.
 

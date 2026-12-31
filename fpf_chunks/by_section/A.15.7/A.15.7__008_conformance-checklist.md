@@ -6,12 +6,12 @@ section_id: "A.15.7:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.7/A.15.7__008_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.7 — Situation-Responsive Work Steering and Next-Action Selection"
   - "A.15.7:7 — Conformance Checklist"
-line_start: 36848
-line_end: 36859
+line_start: 37115
+line_end: 37126
 dependencies:
   - "A.10"
   - "A.13"
@@ -35,11 +35,11 @@ keywords:
 
 - **CC-A15.7-1 — Current Work.** Is ongoing Work identified, or did the user stop and take the remaining question to the appropriate method in §4.2, step 1?
 - **CC-A15.7-2 — Method limits.** Is the applicable domain Method and the relevant allowance or stop explicit?
-- **CC-A15.7-3 — Action-guiding information.** Does every stated fact matter to the action, and is the observation, report, recommendation, or other information current enough when that matters?
+- **CC-A15.7-3 — Action-guiding information.** Does every stated fact matter to the action, its grounds or a required report, and is the observation, report, recommendation, or other information current enough when that matters?
 - **CC-A15.7-4 — Method relation.** Are domain and steering Methods distinct, with co-enactment or composition asserted only from its own basis?
 - **CC-A15.7-5 — Available actions.** Are mandatory action, recognition, comparison, generation, and tool-planning branches kept separate? If the list of actions changes, what can the chooser still infer? How will the rule in use respond?
 - **CC-A15.7-6 — Chooser and performer.** Does the account identify the deciding System and distinguish a named performer, a jointly allocated action or an authorized later choice according to what was decided? Do any claimed authority and capability have their own grounds?
 - **CC-A15.7-7 — First result.** Does the answer state the supported continuation or blocker and its grounds, with any stop or feedback condition needed for its use?
 - **CC-A15.7-8 — History and corrected claims.** Are later observations, plan changes, performed actions and Method changes kept at their actual times, with any refuted earlier claim corrected and its dependents rechecked?
-- **CC-A15.7-9 — Plain use.** Can a cold practitioner understand what to do before meeting the formal distinctions?
+- **CC-A15.7-9 — Plain use.** From the plain answer and the practitioner’s knowledge of the work, derive what to do or why to stop. Can you tell who may act or how to assign the work, and when to reconsider, without using later definitions?
 

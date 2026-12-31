@@ -6,12 +6,12 @@ section_id: "E.4.CM:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.CM/E.4.CM__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.4.CM — Develop Connected Methods as Framework Contributions"
   - "E.4.CM:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 116889
-line_end: 116901
+line_start: 117342
+line_end: 117354
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -41,6 +41,6 @@ keywords:
 | One new pattern for every row or action | Select independently recognizable recurring difficulties; combine inseparable contributions. |
 | A mandatory tour through all suppliers | State branch conditions and stop when the useful result is supplied. |
 | A card as the only explanation | Give the independently selectable Method a full pattern, then derive the card. |
-| A successful expert trial silently completes the text | Identify the rule the expert added and either supply it or delimit the required preparation. |
+| A successful expert trial silently completes the text | Trace the expert’s inference back to the text and the stated preparation. Supply any missing rule you promise to teach. For other rules, give the rule or say what readers must already know. |
 | A source summary placed directly in a pattern | Reconstruct practitioner actions, conditions and results; retain provenance and theoretical limits. |
 

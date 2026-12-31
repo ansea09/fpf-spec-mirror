@@ -6,19 +6,23 @@ section_id: "B.1:5"
 section_title: "Archetypal Grounding (Worked Cases)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1/B.1__007_archetypal-grounding-worked-cases.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.1 — Holon Aggregation and Part-Whole Construction"
   - "B.1:5 — Archetypal Grounding (Worked Cases)"
-line_start: 46647
-line_end: 46672
+line_start: 46916
+line_end: 46941
 dependencies:
   - "A.1"
   - "A.14"
   - "A.15"
   - "A.15.1"
+  - "A.15.2"
   - "A.2.7"
   - "A.22"
+  - "B.1.3"
+  - "B.1.5"
+  - "B.1.5.CM"
   - "B.2"
   - "B.3.5"
   - "C.13"
@@ -49,7 +53,7 @@ If it says that the System performed admitted `U.Work`, recover that performer's
 
 A short B.1 sentence may omit an unused assignment identifier only when every relation it consumes remains recoverable. A local kind and a separate System-classification judgment remain independently optional. The corpus may be an episteme or publication-side object under its subject patterns.
 
-**For example, can the team test the next version?** A supplier chose boundary cases and supplied the expected answers. The team ran the tests. Now suppose the rule changes to include the boundary value it used to exclude. Find out who learns of the revision and who changes the expected answer. To examine how the team revises the tests, supply the revised rule while leaving the team to choose the tests and expected answers. If finding the applicable rule matters too, start before that choice. A run with the updated tests already supplied can show execution while leaving the team's ability to revise them open.
+**For example, can the team test the next version?** A supplier chose boundary cases and supplied the expected answers. The team ran the tests. Now suppose the rule changes to include the boundary value it used to exclude. Find out who learns of the revision and who changes the expected answer. For revision, the changed rule yields the new answer at the boundary. The team's choice of tests is a separate question. Look for an earlier revision with the same scope for independent choice. Only if its evidence leaves that question open and the answer matters now, give the team the revised rule and leave it to choose the tests and expected answers. If finding the applicable rule matters too, start before that choice. A run with the updated tests already supplied can show execution while leaving the team's ability to revise them open.
 
 #### B.1:5.3 - Method With Steps
 

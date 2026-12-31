@@ -6,12 +6,12 @@ section_id: "B.1.5.RS:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.RS/B.1.5.RS__012_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.1.5.RS — Evaluate a Method Replacement in Its Encompassing Uses"
   - "B.1.5.RS:11 — SoTA-Echoing"
-line_start: 48683
-line_end: 48694
+line_start: 48952
+line_end: 48963
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -26,7 +26,7 @@ keywords:
 
 [Mazo, Compton, Cohen and Ames](https://arxiv.org/html/2409.14902v1) formulate compositional contracts for layered control systems. Their contribution supports checking what adjacent functions assume and supply, including their different signal and timing models. This pattern uses that conditional-composition idea beyond the paper's system class; its formal guarantees are not generalized.
 
-The stable-sort case illustrates contextual preservation by an elementary algorithmic counterexample. The bounded-estimate case applies ordinary interval reasoning. These are constructed cases of the common Method, not evidence that every constituent requires a formal contract or a numerical error bound.
+Keep the change fixed and vary the receiving use. Which differences in the result could alter what the recipient can do? One allowed reversal can defeat an ordering guarantee and leave a count intact (§5.1). The same error bound can settle one comparison and leave another open (§5.2). These constructed contrasts require neither a formal contract for every constituent nor a numerical error bound for every comparison.
 
 [D’Amour and colleagues](https://jmlr.org/papers/v23/20-1335.html) show how predictors with comparable test performance can behave differently in deployment. [El-Yaniv and Wiener, §2.3](https://jmlr.org/papers/volume13/el-yaniv12a/el-yaniv12a.pdf#page=5) describe disagreement among classifiers consistent with the observations. Section 4.3 uses that idea to choose a trial when several rules fit the record. For replacement the question is whether the actions that could follow each prediction still work for the recipient. Disagreement alone need cause no loss. The print example assumes a fixed controller with the stated inputs.
 

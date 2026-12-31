@@ -6,12 +6,12 @@ section_id: "C.32.PAD:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.PAD/C.32.PAD__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.PAD — Project Architecture Decision After Candidate Synthesis"
   - "C.32.PAD:1 — Problem frame"
-line_start: 92564
-line_end: 92691
+line_start: 92866
+line_end: 92993
 dependencies:
   - "A.1.STM"
   - "A.10"
@@ -80,7 +80,7 @@ Typical entry phrases:
 
 **How far should the decision go?** Ask which choices by one team can prevent another from doing what the project has promised. For each dependency, identify what has to stay compatible, who can coordinate a change and when. Check which decisions a rule or agreement already settles. Leave the remaining choices to the teams wherever they can make them independently and still keep the agreement.
 
-**What binds the project?** Record the governing act, scope, remaining choices and condition for reconsideration. If the architect was commissioned to recommend, return the preferred configuration and its grounds to the recipient of the recommendation. To establish what the project has undertaken, identify the act that binds it and the authority for that act. An ADR can describe either status. See the choice of a service architecture in §5.
+**What binds the project?** Record the governing act, scope, remaining choices and condition for reconsideration. If the architect was commissioned to recommend, give the intended recipient the recommendation and its grounds. If no choice is warranted yet, identify what still needs to be established or agreed. To establish what the project has undertaken, identify the act that binds it and the authority for that act. An ADR can describe either status. See the choice of a service architecture in §5.
 
 The primary `EntityOfConcern` is `ArchitectureDecisionRelation@Project`: an architecture decision relation over one bounded architecture question with one exact composite project `U.Work` as a participant. It links that work, the decision subject, candidate basis or binding condition, selected architecture option, affected structures, architecture characteristics, rationale, accepted losses, consequences, method and work expectations, publication projection, evidence or eval exits, and reopen conditions.
 
@@ -102,7 +102,7 @@ Another practitioner can recover why the project will pursue this design, the st
 
 Not this pattern when the current work is candidate synthesis, architecture-description adequacy, ADR publication projection, adequacy evaluation, evidence, assurance, gate passage, local choice, or performed work. Use the pattern for the next question named in `Relations` for those claims.
 
-The first useful output is a recoverable project architecture decision. The following form can describe `ArchitectureDecisionRelation@Project`; ordinary prose can carry the same required values, and optional or inapplicable branches need not be filled:
+Show which choice is proposed or has been made, what would follow from it and what remains open. To report a binding decision, establish who made it and on what authority (§4). The following form can describe `ArchitectureDecisionRelation@Project`; ordinary prose can carry the same required values, and optional or inapplicable branches need not be filled:
 
 ```text
 ArchitectureDecisionRelation@Project:

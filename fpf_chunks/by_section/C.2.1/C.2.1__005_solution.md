@@ -6,12 +6,12 @@ section_id: "C.2.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.1/C.2.1__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.2.1 — U.Episteme: Constitution, Empirical Grounding, and Edition Relations"
   - "C.2.1:4 — Solution"
-line_start: 58169
-line_end: 58778
+line_start: 58438
+line_end: 59047
 dependencies:
   - "A.1"
   - "A.10"
@@ -205,7 +205,7 @@ For an ordinary correction, stop once the meaning is clear and you have reconsid
 
 ##### C.2.1:4.0.11 - What a further check must establish
 
-Apply §§4.0.4 and 4.0.7 to the same evidence. For one feasible solution, show that it meets the conditions. For an optimum, also rule out any better feasible solution. Where that is open, vary the doubtful inputs together within the evidence. Look for two possibilities calling for different answers. Which available check could tell them apart in time? For each possible finding, including an inconclusive one, could the remaining uncertainty still reverse the comparison? Distinguish a shared source of uncertainty from a constraint on how the inputs can vary together. See §9.10 for the comparison.
+Apply §§4.0.4 and 4.0.7 to the same evidence. For one feasible solution, show that it meets the conditions. To identify an unbeaten solution, also rule out every better feasible one. If the recipient needs a greatest solution, show that it is at least as good as every feasible alternative, including any whose relation to it is uncertain (§4.0.4). Where that is open, vary the doubtful inputs together within the evidence. Look for two possibilities calling for different answers. Which available check could tell them apart in time? For each possible finding, including an inconclusive one, could the remaining uncertainty still reverse the comparison? Distinguish a shared source of uncertainty from a constraint on how the inputs can vary together. See §9.10 for the comparison.
 
 ##### C.2.1:4.0.12 - Read the relationships
 
@@ -603,7 +603,7 @@ An episteme used as a description is admitted for specification use only when th
 | one named describing use selects one already identified `U.Viewpoint` episteme P | update only that use's exact viewpoint selection; the selection creates no context object, selects no view, and establishes neither conformance, `U.View` membership, nor episteme identity |
 | claim scope changes | update the exact `U.ClaimScope` and its A.2.6 membership semantics. If the account itself asserts a different condition, identify the changed content under §4.1.1. A separate revision to where a reader may rely on it can leave the account intact |
 | selected bounded model-use or multi-view structure changes | update the exact collection or structure relation and re-evaluate affected interpretation claims; do not infer another episteme or view family automatically |
-| publication form, carrier, rendering, audience, bounded use, or publication occurrence changes | establish the exact E.24.PUB change only; publication is not view membership or episteme succession |
+| publication form, carrier, rendering, audience, bounded use, or publication occurrence changes | identify the exact E.24.PUB change. Check what the intended recipient can now recover and do (§4.0.10). A publication change alone establishes neither view membership nor episteme succession |
 | mathematical or tool representation changes | use `A.6.3.RT` for a same-EntityOfConcern representation transition, or the applicable direct transition pattern for another transition; use `C.29` only for an unresolved mathematical-lens choice, transfer or reliance question |
 
 #### C.2.1:4.9 - Hand episteme transformations to their subject patterns

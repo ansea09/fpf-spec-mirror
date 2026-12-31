@@ -6,12 +6,12 @@ section_id: "A.19.UNM:6"
 section_title: "Bias‑Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.UNM/A.19.UNM__008_bias-annotation.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19.UNM — Normalize Coordinate Values under Declared Invariants"
   - "A.19.UNM:6 — Bias‑Annotation"
-line_start: 43338
-line_end: 43347
+line_start: 43607
+line_end: 43616
 dependencies:
 keywords:
   - "CV→NCV"
@@ -33,5 +33,5 @@ Common cognitive traps around normalization:
 - **Unit-blindness:** treating numeric sameness as semantic sameness.
 - **Proxy legitimacy:** assuming a popular method is legitimate without evidence pins or validity region.
 
-Mitigation: enforce `NormalizationMethodInstance` + validity window + evidence pins; and distinguish the directed output, optional classes and any separately justified operation or query on them.
+Mitigation: check the `NormalizationMethodInstance`, its validity window and any evidence pins required for the use (§4.1). Distinguish the directed output, optional classes and any separately justified operation or query on them.
 

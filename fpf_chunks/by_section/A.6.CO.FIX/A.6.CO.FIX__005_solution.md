@@ -6,12 +6,12 @@ section_id: "A.6.CO.FIX:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO.FIX/A.6.CO.FIX__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.CO.FIX — Make Local Corrections Work Together"
   - "A.6.CO.FIX:4 — Solution"
-line_start: 18823
-line_end: 18863
+line_start: 18994
+line_end: 19034
 dependencies:
   - "A.3.3.TR"
   - "A.6.CO"
@@ -34,7 +34,7 @@ Find out **what each agent would set right** and what would prompt it to act. Wo
 
 Consider each use of the shared result. Trace what would happen if it were delayed, changed or interrupted. Find who could still proceed, for how long and with what help. Use that comparison to identify what must hold together for their work, what must never be interrupted and what may wait. Check separately what continuity anyone has promised. Must the agents make the result usable at least once, stay within a usable range, stop making changes or agree on a particular outcome? Check each requested property. Stable service can require continuing changes.
 
-For each agent find what it examines, when it reads it, what would satisfy it, and what it can actually change. Get the effect from the procedure, permissions and observed work. A rule may merely report a deviation. Include any effect on service during a change. Keep pending changes and the readings that prompted them whenever they affect what can happen next. Include any new disturbance that must be tolerated during recovery. State when you may assume the disturbance has ceased.
+For each agent find what it examines, when it reads it, what would satisfy it, and what it can actually change. Derive the possible effects from the procedure, permissions and conditions of execution. For a claim about actual effects, check the relevant work and its records. A rule may merely report a deviation. Include any effect on service during a change. Keep pending changes and the readings that prompted them whenever they affect what can happen next. Include any new disturbance that must be tolerated during recovery. State when you may assume the disturbance has ceased.
 
 If all local conditions have to hold together, try to meet them together with the conditions of use. If the permitted states are known and finite, cross out those that fail each condition in turn. An empty remainder rules out satisfying them all. Otherwise start where the rules permit and try to reach one of the remaining states (§4.2). For an infinite range take one local target and work out what meeting it would force. Look for a conflict with another target or with what the others imply together. To isolate a conflict, drop one condition at a time whenever the rest still conflict. Keep the conditions of use fixed if only the local targets may change. Check who can revise each target and what the users would lose. Propose changing the targets, separating what each agent may alter or renegotiating the result, then check which changes can take effect. Merely changing turn order cannot make incompatible conditions hold together.
 

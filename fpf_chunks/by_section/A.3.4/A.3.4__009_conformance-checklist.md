@@ -6,12 +6,12 @@ section_id: "A.3.4:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.4/A.3.4__009_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.4 — U.Transformation: Actual Bounded Change Under Conditions"
   - "A.3.4:7 — Conformance Checklist"
-line_start: 15321
-line_end: 15339
+line_start: 15492
+line_end: 15510
 dependencies:
   - "A.1"
   - "A.10"
@@ -61,7 +61,7 @@ keywords:
 | `CC-A34-3` | Every subject fact uses the pattern that defines its relation or characteristic; no union-valued `transformationRelation` field is used. |
 | `CC-A34-4` | Any additional method, operation, work, flow, representation, evidence, evaluation or publication claim retains its own objects and relations. |
 | `CC-A34-5` | A transformation assertion is a C.2.1 episteme about the actual transformation or base facts. |
-| `CC-A34-6` | Use `C.27.TA` for temporal aspects and `C.27` when an unresolved adequacy question changes the receiving action; neither replaces transformation identity. |
+| `CC-A34-6` | Use `C.27.TA` for temporal aspects and `C.27` when the adequacy of a temporal claim matters to an explanation or a choice; neither replaces transformation identity. |
 | `CC-A34-7` | Use E.18 for the selected flow structure and C.29 for mathematical representation; ground actual transformation and work claims separately through A.3.4 and A.15.1. |
 | `CC-A34-8` | Evidence, assurance, gate, acceptance, and decision authority are not inferred from the transformation or its description. |
 | `CC-A34-9` | `input`, `output`, `result`, `outcome`, `deliverable`, and `handoff` remain wording cues until the reader names the participant and relation being asserted. |

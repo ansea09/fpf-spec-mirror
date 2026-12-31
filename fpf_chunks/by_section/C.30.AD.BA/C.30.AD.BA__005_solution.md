@@ -6,12 +6,12 @@ section_id: "C.30.AD.BA:2"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.AD.BA/C.30.AD.BA__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.30.AD.BA — Built-Asset Architecture Description and Reference Designation"
   - "C.30.AD.BA:2 — Solution"
-line_start: 82918
-line_end: 83089
+line_start: 83216
+line_end: 83387
 dependencies:
   - "A.1"
   - "A.10"
@@ -62,7 +62,7 @@ Name the asset and the selected A.22 structures. Recover subject-relation occurr
 
 Constitute each architecture description under C.2.1 about exactly one EntityOfConcern: the built asset, one obtaining `ArchitectureRelation` occurrence, or one selected structure. Keep its ClaimGraph and effective reference scheme recoverable. The same episteme is a `U.View` only while a separately identified E.17.0 conformance relation to one viewpoint episteme obtains. Then recover reference designation, model exchange, source use, representation, publication, and currentness through their own objects and relations.
 
-For a first use, make the relevant descriptions, structures, reference designations, sources and allowed use recoverable. Ordinary wording is sufficient when it answers the question; stop there. The following record can organize the references when that helps the receiving work:
+For a first use, follow a connection the work depends on through the relevant descriptions. Match what each identifies by aspect and time (§2.2, C.30.AD §4.3). Show what the descriptions together let you establish. Keep the structures, reference designations, sources and limits on use recoverable. Ordinary wording is sufficient when it answers the question; stop there. The following record can organize the references when that helps the receiving work:
 
 ```text
 BuiltAssetArchitectureDescriptionUse@Project:
@@ -156,7 +156,7 @@ The designation use permits retrieval and cross-description coordination. Part-w
 
 #### C.30.AD.BA:2.3 - Keep exchange checking distinct from architecture evaluation
 
-An IFC exchange or another machine-readable model is a representation and publication of one or more epistemes. For a relation you need, identify what the source states about the participants. Look up how that relation is written in the exchange schema. For a claim about an actual exchange, follow an entry through export and import. For a proposed exchange, derive the result from the mapping rules or try a representative entry and keep the claim within what that test shows. Verify which participants the receiver can identify, what the receiving application says about them and which distinctions it omits. For spatial references and part–whole relations see §3.1. Apply the following checks when using the exchange to describe architecture.
+An IFC exchange or another machine-readable model is a representation and publication of one or more epistemes. For a relation you need, identify what the source states about the participants. Look up how that relation is written in the exchange schema. For a claim about an actual exchange, follow an entry through export and import. For a proposed exchange, follow an arbitrary permitted source relation through both mapping rules. From the fields available at the receiving end derive which participants and relation the receiver can recover. If two inputs calling for different conclusions can give the same complete record there, identify the lost distinction. To establish what an application actually imported, use existing exchange records where sufficient. Try an entry if its result could settle a remaining question about the application, and keep the claim within what the test shows. For a spatial link, check whether it places an item, refers to it from another location or identifies a part of a whole. Follow the links relevant to the work, counting each item once when the question asks for distinct items (§3.1). Apply the following checks when using the exchange to describe architecture.
 
 1. identify every source episteme used, its representation, and the publication occurrence, form, and carrier;
 2. recover the A.22 selected structures and the status of the relation content being used; identify subject-relation occurrences only when asserting that those relations obtain;
@@ -216,7 +216,7 @@ Recover the release-looking claim before routing it. An actual release action is
 **Currentness and smallest reopen.** When a decisive input changes, reopen only the built-asset description-use locus and conclusion that depend on it:
 
 - A changed asset or selected structure reopens the dependent description identity, built-asset trace, or structural-view use.
-- Changed view conformance reopens that one view admission.
+- Changed view conformance reopens that view’s admission and each conclusion that depended on it.
 - A changed designation scheme, referent, or qualification window reopens its `BuiltAssetReferenceDesignationUse` and uses that depend on it.
 - A changed source, model, publication, or telemetry edition or freshness/fidelity boundary reopens its source-to-use or currentness locus.
 - Changed design/run classification, cited Work, source/currentness ref, correspondence, coupling, or transformation reopens only the affected `BuiltAssetDesignRunSeparationUse` and dependent admissible cross-lifecycle use.

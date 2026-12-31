@@ -6,12 +6,12 @@ section_id: "G.13:12"
 section_title: "SoTA-Echoing (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.13/G.13__013_sota-echoing-informative.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "G.13 — External Interop Hooks for SoTA Discipline Packs (conceptual)"
   - "G.13:12 — SoTA-Echoing (informative)"
-line_start: 161280
-line_end: 161291
+line_start: 161743
+line_end: 161754
 dependencies:
   - "A.18"
   - "A.19"
@@ -49,7 +49,7 @@ keywords:
 
 * **Scholarly claim graphs & open indexes.** Research knowledge graphs and scholarly indexes can supply claim representations and concept taxonomies as mapping inputs. Treat these as *sources* registered via `ExternalIndexCard`, not as governing patterns.
 
-* **Neural representations for scientific text.** Scientific encoders, such as SciBERT-class and citation-aware SPECTER-class representations, are candidates for alignment heuristics whose suitability must be established for the receiving question. [Singh et al., SciRepEval](https://aclanthology.org/2023.emnlp-main.338/) compared scientific document representations across task formats. Qualify a match for the task it must support. For an inference from a paper, inspect the relevant evidence. [Ho et al., SciClaimEval, §3.3](https://aclanthology.org/2026.lrec-1.864.pdf#page=4) varied the evidence associated with a fixed claim. To test whether a procedure checks the evidence, keep the claim fixed. As a separate exercise, make a copy of a table in which the claim depends on one comparison. Exchange the two values under the same headings and units. Check that the claim now calls for a different judgement. Compare the procedure’s answers and the evidence it uses in each case. To test extraction as well, give the entire paper without marking the sentence or table and examine which claim and evidence the procedure finds. To learn how often it finds relevant papers, test retrieval separately. In FPF terms, the encoders belong behind `ScaleEmbeddingSpec` + pinned editions/policies (see `G.13:Ext.EmbeddingBasedAlignment`).
+* **Neural representations for scientific text.** Scientific encoders, such as SciBERT-class and citation-aware SPECTER-class representations, are candidates for alignment heuristics whose suitability must be established for the receiving question. [Singh et al., SciRepEval](https://aclanthology.org/2023.emnlp-main.338/) compared scientific document representations across task formats. Qualify a match for the task it must support. For an inference from a paper, inspect the relevant evidence. [Ho et al., SciClaimEval, §3.3](https://aclanthology.org/2026.lrec-1.864.pdf#page=4) varied the evidence associated with a fixed claim. For a specified procedure, follow the comparison into its decision rule (§5.2). For a claim about actual behaviour, look first for comparable runs. As a separate exercise, make a copy of a table in which the claim depends on one comparison. Exchange the two values under the same headings and units. Check that the claim now calls for a different judgement. Derive both verdicts. If observed sensitivity is still at issue, compare the procedure’s answers and the evidence it used. A change alone need not follow the right comparison. For unaided extraction, use runs with the whole paper and the task, without marking either passage. Check which claim and evidence the procedure finds. To learn how often it finds relevant papers, examine retrieval separately. In FPF terms, the encoders belong behind `ScaleEmbeddingSpec` + pinned editions/policies (see `G.13:Ext.EmbeddingBasedAlignment`).
 
 * **Schema matching and entity resolution.** Candidate approaches include deep entity matching, contrastive representation alignment and graph alignment. Select a mapping procedure for the stated relation and evidence, then record its use and limitations through the applicable extension.
 

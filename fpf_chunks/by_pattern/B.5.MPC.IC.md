@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.MPC.IC.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.MPC.IC — Choose Indications and Commands for a Required Physical Effect"
-line_start: 53892
-line_end: 54108
+line_start: 54161
+line_end: 54377
 dependencies:
   - "B.5.MPC"
   - "B.5.MPC.R"
@@ -192,7 +192,7 @@ Now suppose the gallery adds a rule for admission during setup. At most 29 visit
 
 ### B.5.MPC.IC:6 - Bias-Annotation
 
-The instrument designer can see both the test setup and the raw reading. The operator may know the job and see only a lamp. Try issuing the instruction with only what reaches the operator. Then try choosing the lamp with only what the instrument can sense. A reconstruction after the run can silently give both parties the benefit of hindsight.
+The instrument designer can see both the test setup and the raw reading. The operator may know the job and see only a lamp. For each indication and job known to the operator, derive the commands that work in every situation still possible. Can the instrument select a signal on what it senses alone? Each signal must leave the promised choices open across the readings compatible with that signal and what else the operator knows (§§4.2–4.3). A reconstruction after the run can silently give both parties the benefit of hindsight.
 
 ### B.5.MPC.IC:7 - Conformance Checklist
 
@@ -232,7 +232,7 @@ The same comparison works for the stage and the gallery because the admitted mov
 
 ### B.5.MPC.IC:12 - Relations
 
-* [B.5.MPC §4.3](https://fpf.tools/B.5.MPC:4.3) connects the settings to an interpreted mathematical relation. Its [calibration example](https://fpf.tools/B.5.MPC:5.1) works out where to put five switches for two different moves. [B.5.MPC.R §5.4](https://fpf.tools/B.5.MPC.R:5.4) shows how a change of zero can conceal motion.
+* [B.5.MPC §4.3](https://fpf.tools/B.5.MPC:4.3) connects the settings to an interpreted mathematical relation. When the sender must report before learning the target, use §4.5 above to place each switch where the rules on both sides still work despite reading error. The [calibration example](https://fpf.tools/B.5.MPC:5.1) tests whether the display can make those switches. [B.5.MPC.R §5.4](https://fpf.tools/B.5.MPC.R:5.4) compares what to hold fixed to use a target or an increment when a change of zero could conceal motion.
 * With the required distinction known, [C.16.IR §4.5](https://fpf.tools/C.16.IR:4.5) takes it back to what the instrument can resolve. [C.29.3 §4.3.1](https://fpf.tools/C.29.3:4.3.1) works back through execution to what can be sent before learning the target.
 * If the report changes who can act, [C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4) revisits the division of decisions. [C.28.IE §4.3](https://fpf.tools/C.28.IE:4.3) helps arrange the intervention so that someone else can establish what happened.
 

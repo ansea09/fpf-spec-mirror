@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.PROD.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.PROD — Production Work, Entity-Identity Inception, and Production Completion Recovery"
-line_start: 38389
-line_end: 38996
+line_start: 38656
+line_end: 39263
 dependencies:
   - "A.1"
   - "A.10"
@@ -42,7 +42,7 @@ keywords:
 
 **Name.** Separate production work, when this entity first exists, and when production was completed.
 
-**At a glance.** A build may produce an identifiable binary before the runner finishes. A store history can show when it appeared even if the record of who wrote it is lost. Decide which of these claims you need before rejecting a history as incomplete.
+**At a glance.** Establish which work constituted production or formed part of it. To date first existence, find when the applicable identity rule was first met. To say which work brought that about, trace its effects. To date completion, check when the product met the completion criterion and what else, if anything, the rule for closing the work required. Ask only the questions you need. A history can establish a date or bound even when attribution remains open (§§4.3–4.6, §5.9).
 
 Call one specification or criterion an edition of another only when their C.2.1 `EpistemeEditionRelation` obtains.
 
@@ -70,7 +70,7 @@ The practitioner **MUST NOT** substitute one branch's conclusion for another bra
 
 **What goes wrong if missed.** The first observation becomes the date of creation. A timestamp alone is taken to prove which Work made the change. A later rejection appears to undo earlier completion.
 
-**What this buys.** Identify the contribution of a finishing operation on a product that already existed. Keep the date of completion when deciding whether damage calls for rework.
+**What this buys.** You can establish what a finishing operation contributed even if the product already existed. A later change can call for rework while leaving the earlier completion finding intact under the criterion that applied then.
 
 **Cross-domain recognition test.** Try the questions on these reports.
 
@@ -198,7 +198,7 @@ Plain: **when this entity first exists**. `inceptionBoundary` is a case-local bo
 
 **When did it first exist?** Read the identity rule for this candidate. Trace each required condition to what could establish or end it, including a change in the rule’s applicability. Look for the relevant events in the production history. Where the list may be incomplete, test whether an earlier qualifying state could have come and gone between observations. A first boundary must itself qualify and precede every other qualifying boundary under the declared order. In a partial order several minimal boundaries may be incomparable. If the order gives no first member, report what it does establish. If the earliest evidence only shows existence at a particular time, say “by then”. A complete state history can settle the time even if the worker is unknown.
 
-**When must several conditions hold together?** Match the candidate, the applicable rule and the versions to which the conditions refer. Within each admissible history intersect the times when all required conditions hold, including renewals and the rule’s own applicability. A time possible for each condition in different histories need never be possible for all of them together. For instance, if each condition holds on a single interval `[sᵢ, eᵢ)` on the same timeline, take `s = max sᵢ` and `e = min eᵢ` over the finite, nonempty list. The joint times are exactly those at least `s` and below `e`. The first is `s` if `s < e`. Otherwise there is no common time. If alternatives qualify, take the union of the results for the compatible combinations before finding the first time. Check coverage of every possible earlier boundary (§4.7).
+**When must several conditions hold together?** Match the candidate, the applicable rule and the versions to which the conditions refer. Within each admissible history intersect the times when all required conditions hold, including renewals and the rule’s own applicability. A time possible for each condition in different histories need never be possible for all of them together. For instance, if each condition holds on a single interval `[sᵢ, eᵢ)` on the same timeline, take `s = max sᵢ` and `e = min eᵢ` over the finite, nonempty list. The joint times are exactly those at least `s` and below `e`. The first is `s` if `s < e`. Otherwise there is no common time. If the rule allows alternatives, take the union of the qualifying times for compatible alternatives **within that history** before finding its first time. Check coverage of every possible earlier boundary (§4.7). Compare the findings across histories consistent with the evidence. Give a definite first boundary only if every such history has that same first boundary. Otherwise report what holds across them, such as a supported bound, and what remains open.
 
 **Which Work brought it about?**
 
@@ -599,7 +599,7 @@ For the joint timing calculation in §4.5, [Abo Khamis et al., *The Complexity o
 | Borgo and Righetti, ["Towards Applied Constructional Ontology"](https://doi.org/10.3233/FAIA250480), 2025. **Ontology-design analogy about givens, constructors, dependence, mereology, and identity choices.** | The Rationale and the construction-label and composition anti-patterns retain only the caution that a chosen ontology construction or label does not settle a product-construction fact. The paper supplies no production-work, project-world inception, or production-completion practice answer. | **Retain as a limited design analogy, not SoTA-bearing product-construction evidence.** Lexical proximity between constructional ontology and constructing products supplies no support for sections 4.3-4.6 or case 5.5. |
 | The historical [W3C PROV-DM Recommendation](https://www.w3.org/TR/prov-dm/), 2013. **Historical lineage for provenance generation and availability.** | Sections 4.1, 4.5, and 4.6 separate production-work participation, entity-identity inception, production completion, and later availability so each can have its own work, rule, boundary, and evidence. | **Reject wholesale; retain as lineage.** PROV remains useful for provenance interchange, but its generation bundle is not imported as FPF's universal production ontology. |
 
-Use Scrum to test a product state, NASA guidance to distinguish realization from transition and IMO regulation to check designation. Each answers a different question about production.
+For each claim, check what the applicable practice source can settle. In the uses above, Scrum supplies an Increment criterion, NASA guidance distinguishes realization from transition and the IMO scheme governs ship identification numbers. To establish when the work ended, find the rule that closed that work (§4.6).
 
 ### A.15.PROD:12 - Relations
 

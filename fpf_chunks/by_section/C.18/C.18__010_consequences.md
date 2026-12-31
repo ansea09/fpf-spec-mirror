@@ -6,12 +6,12 @@ section_id: "C.18:8"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.18/C.18__010_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.18 — Open-Ended Search Archive and Front Stewardship"
   - "C.18:8 — Consequences"
-line_start: 69239
-line_end: 69253
+line_start: 69512
+line_end: 69526
 dependencies:
   - "A.15"
   - "A.19"
@@ -45,8 +45,8 @@ keywords:
 
 Positive consequences:
 
-- archives keep exploration value while local choice remains separately governed;
-- fronts preserve partial-order and comparator semantics;
+- you can check whether the proposed archive still lets you build the results you may need, given when you learn the request (§4.4.3). The choice of what to use remains separate.
+- you can recover which candidates are undominated, which values they attain and when the choice of representatives matters (§4.4). A change of eligibility can leave the values intact while changing the candidates.
 - architecture and cultural-variant generation become usable without creating parallel root kinds;
 - refresh and source-currentness have clear loci.
 

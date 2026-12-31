@@ -6,12 +6,12 @@ section_id: "A.3.3.TR:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.TR/A.3.3.TR__007_bias-annotation.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.3.TR — Construct a Rule for State Change"
   - "A.3.3.TR:6 — Bias-Annotation"
-line_start: 14657
-line_end: 14662
+line_start: 14826
+line_end: 14831
 dependencies:
   - "A.22.CGUS"
   - "A.3.3"
@@ -27,7 +27,7 @@ keywords:
 
 ### A.3.3.TR:6 - Bias-Annotation
 
-The continuous example uses an ideal Newtonian model with supplied masses, forces and constraints. Its simplicity makes the common construction visible; another phenomenon needs its own interaction account. The concurrent example assumes atomic reads and writes and makes interleaving observable at that scale. Choose the granularity from the interactions and intermediate effects that can change the answer.
+The continuous example uses an ideal Newtonian model with supplied masses, forces and constraints. Another phenomenon needs its own account of the interactions. The concurrent example distinguishes possible orders of atomic reads and writes. To infer their actual order, find a history compatible with the readings and when they were taken. Check which ordering relations hold in every compatible history (§§4.4 and 5.1). Choose the granularity from the interactions and intermediate effects that can change the answer.
 
 Finite examples can make complete exploration look inexpensive. Large state sets and continuous systems may require abstraction, symbolic reasoning, approximation or a less detailed conclusion. The Method permits a useful conditional result before that larger work.
 

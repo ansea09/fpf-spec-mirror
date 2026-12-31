@@ -6,12 +6,12 @@ section_id: "C.39.SC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SC/C.39.SC__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.SC — Track Structural Coordinates in Reasoning"
   - "C.39.SC:5 — Archetypal Grounding"
-line_start: 98408
-line_end: 98435
+line_start: 98743
+line_end: 98774
 dependencies:
   - "A.17"
   - "A.18"
@@ -28,11 +28,15 @@ keywords:
 
 A registrar sees a collection notice, confirmation of transfer to a depot and an overnight delivery service to the gallery. Could the three describe one journey? The collection covers a large crate for the east depot or a small one for the west. The depot network handles both sizes at both sites. That night the east depot could send only a small crate to the gallery, the west only a large one. No repacking or transfer between depots was possible before departure.
 
-From collection to storage we can get to **east large** or **west small**. From storage to delivery we can start from **east small** or **west large**. Listing the two depots and the two sizes separately on each side gives identical answers. Yet we cannot make the journey (§4.3). Among those two distinctions we need both: the first reachable position shares its depot with the first departure and its size with the second. A single earlier check of whether the collected crate fits its own depot’s departure would also expose the impossibility (§4.1).
+To follow one crate, match the depot where collection ends to the place where onward delivery starts. Matching the two destinations would compare a depot with the gallery. From collection to storage we can get to **east large** or **west small**. From storage to delivery we can start from **east small** or **west large**. Listing the two depots and the two sizes separately on each side gives identical answers. Yet we cannot make the journey (§4.3). Among those two distinctions we need both: the first reachable position shares its depot with the first departure and its size with the second. A single earlier check of whether the collected crate fits its own depot’s departure would also expose the impossibility (§4.1).
 
 What did “large” mean? If the carriers use different size limits, use their rules to find the dimensions each description allows. Could the same crate meet both descriptions? Disjoint ranges rule this out. If the descriptions refer to the same unchanged crate and their ranges overlap, retain the dimensions compatible with both. A common grade can hide a width that matters at the loading door. If the answer still depends on the width of this crate, look for a measurement or a bound that settles it. If the carrier grades only closed crates and this exhibit travels on an open frame, check the carrier’s rules for that load on that journey and whether the frame with the exhibit could pass through the loading door. We may have to withdraw our verdict without any change in the journey (§4.2).
 
 For a different use of the same comparison, suppose both crates have left for their depots. The first carrier writes “large crate for east, small crate for west” and the second keeps sizes and destinations on different pages. To copy the first carrier’s description into this two-page format without losing the pairs, give each reported pair a distinct number while they are still together. If you know which crate each pair describes and the crates have numbers that identify them throughout this journey, you can use those numbers. Put each number beside the size on one page and the destination on the other. Matching the numbers recovers the pairs the carrier reported. Identifying a particular crate also takes evidence linking the pair to that crate on this journey. Now suppose you have only the second carrier’s pages, with no shared numbers and the entries in unrelated orders. Both lists can be copied without error and still leave the pairing open. Numbering the rows now would only record a guess. To recover what the first carrier reported, look for the original message or another source that preserves its pairings. To establish where each crate was sent, look for a loading record or someone who saw it being dispatched. To establish arrival, look for evidence at the destination.
+
+**Can we omit who made each entry (§4.3.1)?** Suppose any number of entries can share a reference. The registrar wants every size and depot pair recorded under a common reference. Try `size(r,s,p)` and `depot(r,d,q)`, with the recorder last. Reports omitting the recorder give `(r,s)` and `(r,d)`. Match on `r` and return `(s,d)`. Expanding the rows supplies both entries regardless of who made them.
+
+Now require the same recorder. Use `p` twice in the trial. The reports stay the same. Expanding them allows different recorders. With just these entries, one person could make both or two people could make one each. Only the first case qualifies the pair. A rule ensuring one recorder per reference would restore the inference.
 
 #### C.39.SC:5.2 - Can I take the same conclusion out of both branches?
 

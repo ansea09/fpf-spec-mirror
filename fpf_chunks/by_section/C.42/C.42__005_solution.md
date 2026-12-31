@@ -6,12 +6,12 @@ section_id: "C.42:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.42/C.42__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.42 — Reduce Work While Preserving the Needed Result"
   - "C.42:4 — Solution"
-line_start: 109841
-line_end: 110031
+line_start: 110184
+line_end: 110374
 dependencies:
   - "A.11.OP"
   - "A.3.1.MI"
@@ -91,9 +91,9 @@ To prevent recurrence, identify where the performer could obtain a suitable, per
 
 **Did the work fail?** For an inquiry, judge success by the knowledge it had to yield. Which possibilities did a negative result rule out and what remains open? Before repeating the inquiry, ask which remaining uncertainty could change the conclusion, whether a further observation could resolve it and whether independent confirmation is itself owed. If confirmation is owed, check what had to be independent and trace each answer to the observations and judgements that produced it. Agreement can count as independent confirmation only when that independence holds.
 
-For repeated practice, [find out who performed the operation](https://fpf.tools/C.40.JD:4.3) that the learner will have to perform. Who selected the material and interpreted the result? If noticing the occasion is part of the task, observe before anyone draws attention to it, including through that selection. What opportunity to [acquire or retain the ability](https://fpf.tools/C.40.LG:4.6) would the proposed cut remove?
+For repeated practice, [find out who performed the operation](https://fpf.tools/C.40.JD:4.3) that the learner will have to perform. Who selected the material and interpreted the result? If noticing the occasion is part of the task, look for evidence from before anyone drew attention to it, including through that selection. What opportunity to [acquire or retain the ability](https://fpf.tools/C.40.LG:4.6) would the proposed cut remove?
 
-To test the revision, leave out the disputed work where permissible. Compare what the performer can do before and after on fresh, comparable tasks with the same help that will remain available. Changing the help tests a different arrangement. To attribute a difference to the cut itself, compare with what would have happened with that practice retained (§4.7).
+Set the disputed work aside in the proposed arrangement. Trace where the learner can still make the judgement and obtain feedback. For the effect on ability, look for comparable performance before and after the change with the help that will remain available. If that effect still matters and is unresolved, try the cut where permissible and compare performance on fresh, comparable tasks under that support. Changing the help tests a different arrangement. To attribute a difference to the cut itself, compare with what would have happened with that practice retained (§4.7).
 
 Separate the work of obtaining a usable result from the work of explaining why an attempt failed. Which of those contributions is still needed ([§5.3](https://fpf.tools/C.42:5.3))?
 
@@ -113,7 +113,7 @@ For processing, trace what information or transformation the recipient actually 
 
 Start with the effort you would like to reduce. Find what someone uses the result for or why it is due. Follow the work back to where it first becomes necessary. Try changing what happens there. Take the proposed change forward again. Allow for what the other participants would do and check whether the result is still obtainable. Compare the explanation of the saving with what this attempt would actually change.
 
-If independent discovery matters, observe the first attempt before suggesting any kind of change. Check whether the brief, earlier reading or the choice of material has already suggested removing something. Where it has, identify what was still left to discover. If all the proposals add work, ask separately what the participants could stop doing. Give them time to reconsider and a way to report an unwelcome option. Compare early proposals made independently with what reached the group and what it considered and rejected. Ask about unreported proposals where appropriate. Silence alone cannot tell you whether anyone thought of removal.
+If independent discovery matters, check whether the brief, earlier reading or the choice of material has already suggested removing something. Identify what was still left to discover. Look for the first proposals made before any suggestion. If further observation matters, preserve that unaided opportunity. If all the proposals add work, ask separately what the participants could stop doing. Give them time to reconsider and a way to report an unwelcome option. Compare early proposals made independently with what reached the group and what it considered and rejected. Ask about unreported proposals where appropriate. Silence alone cannot tell you whether anyone thought of removal.
 
 **Try removing the need for the operation.** Start with what makes someone do the work. A later step may need only part of what it supplies. Try supplying that part where the input first becomes available.
 

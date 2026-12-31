@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.7.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.7 — Display Source-Local Comparisons in a Concept-Set Table"
-line_start: 147437
-line_end: 147682
+line_start: 147893
+line_end: 148138
 dependencies:
   - "A.6.9"
   - "B.3"
@@ -251,7 +251,7 @@ Use the permission-grouping meaning of **role** in [NISTIR 7316, glossary](https
 
 ### F.7:14 - Migration notes
 
-1. **Relation changes.** Update the exact relation cell and re-evaluate only the receiving-use conclusions that depended on it.
+1. **Relation changes.** Update the exact relation cell. Reconsider the uses that relied on the old relation and those for which the change could supply or defeat a premise. Include questions left open for lack of that premise (§7).
 2. **New source.** Check its contribution to the comparison, including with other new material.
 3. **Local claim splits.** Replace the old entry with the relevant child claim or split the comparison.
 4. **Use widens.** Re-evaluate the new use directly; a former row label grants no promotion.

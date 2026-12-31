@@ -6,12 +6,12 @@ section_id: "C.29.3:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.3/C.29.3__003_problem.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.29.3 — Computational Realization"
   - "C.29.3:2 — Problem"
-line_start: 80861
-line_end: 80868
+line_start: 81159
+line_end: 81166
 dependencies:
   - "A.3.3"
   - "A.6.1"
@@ -23,7 +23,7 @@ keywords:
 
 ### C.29.3:2 - Problem
 
-An abstract operation can be well defined while its proposed execution changes the question. Check which input distinctions reach the system (§5.1). Derive the operation it performs and interpret its output (§5.2). For simultaneous uses, trace what is shared and what each user can still do (§5.3).
+An abstract operation can be well defined while its proposed execution changes the question. Check which input distinctions reach the system (§4.2, illustrated in §5.1). Derive the operation it performs and interpret its output (§§4.3–4.5, illustrated in §5.2). For simultaneous uses, trace what is shared and what each user can still do (§§4.3, 4.5, illustrated in §5.3).
 
 The failure can occur before execution, during intermediate actions or when the result is interpreted. More arithmetic at the middle of the calculation leaves those failures in place. A successful trace of one input can also leave another required input outside the representable range, or omit an interleaving that breaks a shared-state assumption.
 

@@ -6,12 +6,12 @@ section_id: "A.6:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6/A.6__007_bias-annotation.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6 — Signature Stack: Classify and Place Boundary Claims"
   - "A.6:6 — Bias-Annotation"
-line_start: 16430
-line_end: 16435
+line_start: 16601
+line_end: 16606
 dependencies:
   - "A.10"
   - "A.15"
@@ -58,6 +58,6 @@ keywords:
 ### A.6:6 - Bias-Annotation
 
 * Explicit classification can make a small repair needlessly elaborate. Use a register or additional publication face only when the receiving work needs it.
-* Software examples can suggest that all effects are Work. The seedling case keeps non-Work change available, while each actual Work claim retains its own admission conditions.
+* For an effect, establish what changed. To attribute the change to Work, establish the performance and its contribution separately (§4.1). The seedling in A.3.4 §5.2 illustrates how to identify a change without attributing it to a performer.
 * An audit-oriented description can emphasize carriers over what happened. Establish the occurrence or finding and then the evidence relation needed for reliance.
 

@@ -6,12 +6,12 @@ section_id: "C.29:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29/C.29__001_intro.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.29 — Mathematical Lens Use"
   - "C.29:intro — Intro"
-line_start: 78511
-line_end: 78530
+line_start: 78789
+line_end: 78808
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -71,7 +71,7 @@ keywords:
 
 **Primary EntityOfConcern.** The use of a mathematical representation to answer a stated working question, with an explicit correspondence to the phenomenon and limits on the resulting inference.
 
-A table can show the total allocated to each team. If a user changes a total, the table alone gives no rule for reallocating that change among individual assignments. In bidirectional programming a *lens* can specify both how to read a view and how to update the source through it (C.37.MM.IE §§4.1–4.2, §11).
+Here a lens is a way of representing a subject mathematically for a particular inference or operation. What you can read from a representation may still leave open how to act on the subject. A table can show the total allocated to each team. If a user changes a total, the table alone gives no rule for reallocating that change among individual assignments. In bidirectional programming a *lens* can specify both how to read a view and how to update the source through it (C.37.MM.IE §§4.1–4.2, §11).
 
 **Use this when.** Use C.29 when choosing or transferring a mathematical representation could expose a needed relation, invariant, obstruction, approximation or resource limit, or when an existing representation is being relied on beyond what its correspondence supports. The related Methods in C.29.1, C.29.2 and C.29.3 respectively construct a result transfer, a computation and its realization. Use C.29.BB to construct a balance across a boundary and C.29.PO to check what follows from an order. Enter the Method whose contribution is missing; B.5.MPC connects these contributions to a physical question.
 

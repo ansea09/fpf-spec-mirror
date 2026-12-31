@@ -6,12 +6,12 @@ section_id: "A.15.1:9"
 section_title: "Work-to-aggregation interface"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.1/A.15.1__011_work-to-aggregation-interface.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.1 — U.Work: Dated Performed Work Occurrence"
   - "A.15.1:9 — Work-to-aggregation interface"
-line_start: 34687
-line_end: 34720
+line_start: 34954
+line_end: 34987
 dependencies:
   - "A.1"
   - "A.10"
@@ -81,7 +81,7 @@ B.1.6 result `BuildResourceAggregation_12 : WorkResourceAggregation@Context` nam
 When a `B.1.6` aggregation must allocate shared or overlapping resource use, retain these non-default policy examples:
 
 * **Parent attribution:** book a declared shared fixed value once at the parent and independently measured variable values at children.
-* **Pro rata by wall time:** divide a declared shared value by relative durations only when that driver is admissible for the resource basis.
+* **Pro rata by wall time:** when duration is an admissible driver, multiply the shared amount by each included duration divided by the sum of those durations. This allocation needs a positive sum. Overlapping durations can make it larger than the elapsed span.
 * **Driver based:** allocate by a measured driver such as CPU share, weight, or priority and state the allocation rule that uses it.
 
 Whichever policy is selected, add only disjoint or explicitly deduplicated values and keep every aggregate figure traceable to its contributing Work refs and evidence. A policy label alone establishes neither allocation nor ledger value.

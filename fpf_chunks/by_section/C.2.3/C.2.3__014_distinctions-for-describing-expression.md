@@ -6,12 +6,12 @@ section_id: "C.2.3:13"
 section_title: "Distinctions for describing expression"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.3/C.2.3__014_distinctions-for-describing-expression.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.2.3 — Formality of an Episteme"
   - "C.2.3:13 — Distinctions for describing expression"
-line_start: 60388
-line_end: 60435
+line_start: 60659
+line_end: 60706
 dependencies:
   - "A.16"
   - "A.18"
@@ -57,7 +57,7 @@ Constrained prose can stabilize interpretation and state acceptance or refusal c
 
 #### C.2.3:13.5 - Explicit predicates and constraints
 
-To express a predicate, give its arguments and their domains, including types and units where they matter. State what has to be true of the participants for the claim about them to hold. For one value that must serve every instance, look for a member of the intersection of the admissible sets. With a finite nonempty family of finite lists, start with one list and cross out any entry missing from another, matching by identity. When the value can vary by instance, check each set for a member. For finitely many independent choices that suffices to construct a selection. If choices constrain one another, check that a permitted combination exists (§16.2). In a formula show where each variable is bound and how the terms are interpreted. With that meaning you can investigate consistency and consequences. The truth conditions alone may leave you without a procedure to decide the question or a proof of the claim.
+To express a predicate, give its arguments and their domains, including types and units where they matter. State what has to be true of the participants for the claim about them to hold. For one value that must serve every instance, look for a member of the intersection of the admissible sets. With a finite nonempty family of finite lists, start with one list and cross out any entry missing from another, matching by identity. When the value can vary by instance and the choices are independent, nonemptiness of each set settles existence for finitely many instances. To give a selection, obtain a member of each set. On the finite lists above you can take the first entry on each nonempty list once you have ruled out empty lists. If choices constrain one another, check that a permitted combination exists (§16.2). To guarantee a workable choice in practice, also check what the chooser can tell in time. Across instances still indistinguishable at that choice, seek one permitted response that works throughout. Where several participants choose, check their rules together (C.32.LCA §4.4). In a formula show where each variable is bound and how the terms are interpreted. With that meaning you can investigate consistency and consequences. The truth conditions alone may leave you without a procedure to decide the question or a proof of the claim.
 
 #### C.2.3:13.6 - Executable semantics
 

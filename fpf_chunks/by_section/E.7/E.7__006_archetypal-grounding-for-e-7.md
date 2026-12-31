@@ -6,12 +6,12 @@ section_id: "E.7:5"
 section_title: "Archetypal Grounding for E.7"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.7/E.7__006_archetypal-grounding-for-e-7.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.7 — Archetypal Grounding: Show How a Practitioner Can Apply an Architectural Rule"
   - "E.7:5 — Archetypal Grounding for E.7"
-line_start: 120690
-line_end: 120725
+line_start: 121145
+line_end: 121180
 dependencies:
   - "E.6"
 keywords:
@@ -29,7 +29,7 @@ For a claim of **at least 60 percent**, try to get below it. That would require 
 
 **Example of using a type to choose a test.** To show a learner the assignment, write `aircraft :: transport system`. In the test discussion an engineer asks “We’re testing this aircraft as a transport system. What does the operator want us to carry, and where?” The type directs attention to the promised service. For a payload and range specification, ask whether the aircraft can carry that load that far. Suppose the operator also specifies the route. To check the plan for today’s test, the engineer asks the pilot, “What load are we carrying and which route will we fly?” To judge the test, compare the actual payload and route flown with the promise. An empty ferry flight over that route leaves the loaded service untested. The record of payload and distance leaves open which of two equally long routes the aircraft flew.
 
-Take the question about service to a different field. Suppose a library promises a class that students can read handwritten annotations on school tablets. Which annotations have to be legible on those displays? Successful file delivery leaves that question open. A trial on the tablets under the promised conditions can establish legibility for the material tried. For an order confined to file delivery, a receipt from the agreed destination may already settle it.
+Take the question about service to a different field. Suppose a library promises a class that students can read handwritten annotations on school tablets. Which annotations have to be legible on those displays? Successful file delivery leaves that question open. If the delivered images omit the annotations and the students have no other way to retrieve them, delivery alone cannot provide that service. To establish what students can read on the tablets, use available evidence from their work under the promised conditions. Where needed, a trial can supply evidence for the students and material tried. For an order confined to file delivery, a receipt from the agreed destination may already settle it.
 
 When you explain a rule, show which question the general type helps the practitioner pose and which facts they still have to obtain in the field.
 

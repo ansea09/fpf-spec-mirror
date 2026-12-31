@@ -6,12 +6,12 @@ section_id: "C.32.ACE:5"
 section_title: "Worked slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ACE/C.32.ACE__006_worked-slices.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.ACE — Architecture Characteristic Eval Programs"
   - "C.32.ACE:5 — Worked slices"
-line_start: 89729
-line_end: 89754
+line_start: 90031
+line_end: 90056
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -71,7 +71,7 @@ Return to the single lookup without the extra step. If the request instead takes
 
 If the comparison asks whether a learner can design a review, determine which criteria, alternatives and checks the teaching material already supplied. For independent design, check what an earlier attempt and the record of help already establish. For a new assessment, give the learner the work and the commission, leaving the design choices under assessment open. Obtain the learner’s proposal before suggesting what to look for or showing others’ designs. Establish which choices the learner made and on what grounds. Choosing correctly among supplied alternatives can demonstrate their use. A design the learner developed and justified, with its available help recorded, provides evidence for that part of the design claim. The three Method variants in the evaluation alone establish no learning effect.
 
-**Can the workflow refresh its evidence?** Two AI workflows with different tool access answer the same tasks correctly from the same records. Both could be using old copies. For a task whose answer depends on a record, give each workflow the same permitted revision that changes the warranted answer. Compare what each can retrieve and use in the time allowed (§4, step 6). If the result changes, check which source it actually used before crediting the update. This comparison leaves latency across the workload, control over tool use and rollback to their own checks.
+**Can the workflow refresh its evidence?** Two AI workflows with different tool access answer the same tasks correctly from the same records. Both could be using old copies. Trace each workflow’s access, retrieval rule and use of a record through to the answer due. Could a permitted revision change the warranted answer while everything available to the workflow by then stayed the same? That would defeat a guarantee. To establish actual use, check existing retrieval and decision records. If that question still matters and remains open, compare responses to the same consequential revision made available through each workflow’s usual source under comparable conditions (§4, step 6). Trace which version each actually used before crediting the update. This comparison leaves latency across the workload, control over tool use and rollback to their own checks.
 
 **Hospital escalation.** A hospital escalation team has ACS rows for decision latency, accountability clarity, and evidence custody. Any source “role continuity” or “role-boundary” criterion first goes through `E.10.ROLE` and `C.32.ACS`, which binds the exact subject and predicate—such as continuity of assignment occurrences and their holder Systems, or a boundary among exact participant relations. ACE evaluates two recovered architecture variants under the same incident scenarios and handoff evidence window. Test the required staffing coverage and safety constraints in both, including any shift change that could leave an escalation unattended. The result can feed comparison or the next synthesis pass; staffing choice remains with the receiving decision pattern.
 

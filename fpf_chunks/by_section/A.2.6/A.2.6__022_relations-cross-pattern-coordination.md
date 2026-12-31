@@ -6,12 +6,12 @@ section_id: "A.2.6:21"
 section_title: "Relations - Cross-Pattern Coordination"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.6/A.2.6__022_relations-cross-pattern-coordination.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.2.6 — Unified Scope Mechanism (USM): Test Scope Membership and Combine Scopes"
   - "A.2.6:21 — Relations - Cross-Pattern Coordination"
-line_start: 8824
-line_end: 8851
+line_start: 8987
+line_end: 9014
 dependencies:
   - "A.1.1"
   - "A.15.1"
@@ -35,7 +35,7 @@ keywords:
 
 #### A.2.6:21.1 - With F–G–R (C.2.2)
 
-* **G is Claim scope.** Use set algebra (∩ / SpanUnion).
+* **G is Claim scope.** Intersect conditions on the same original slices (§7.2). Take the union for coverage by cases, retaining shared premises. Reserve `SpanUnion` for independently supported areas (§7.3).
 * **F** remains the expression rigor (C.2.3); **R** describes warrant strength under the declared scope, evidence and use conditions (C.2.2). Observed loss may bear on the translation-use claim; its permitted-loss tolerance remains in that claim rather than in G or the Bridge profile.
 * **Composition.** F follows C.2.3:15.1: the essential content and connecting inferences must provide the expression properties claimed for the whole. R follows the justified support-composition model or non-aggregate synthesis under C.2.2. G follows §7.2–§7.3 (set rules).
 

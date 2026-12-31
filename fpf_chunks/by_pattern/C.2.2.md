@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.2.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.2.2 — Reliability R in the F–G–R triad"
-line_start: 59636
-line_end: 59986
+line_start: 59905
+line_end: 60257
 dependencies:
   - "A.2.6"
   - "A.21"
@@ -48,7 +48,7 @@ keywords:
 
 ## C.2.2 - Reliability R in the F–G–R triad
 
-> Use this pattern to decide how strongly the evidence supports one claim in its stated scope (G). For example, two reports each give a 90% pass rate on the same lot. How many units passed both tests? Section 4.3 shows what the separate reports settle and which comparison to request while the records can still be matched. A numerical R needs a model for the receiving use. Apply any justified loss on reuse to R. Changes in expression (F) and scope have their own rules.
+> Use this pattern to decide how strongly the evidence supports one claim in its stated scope (G). Identify what must hold together, what supplies an alternative argument and which sources depend on the same observation or assumption. Find what still follows across the possibilities the evidence leaves open (§4.3). For two tests on one lot, this gives bounds on how many units passed both and can tell you which comparison to request while the records can still be matched. A numerical R needs a model for the receiving use. Apply any justified loss on reuse to R. Changes in expression (F) and scope have their own rules.
 
 > **Type:** Architectural (A)
 > **Status:** Stable
@@ -135,7 +135,7 @@ If all failures lie in a known subset, every unit outside it passed both tests. 
 
 **Before access ends**, find who can still make the comparison and what they can return. To apply that one threshold, a warranted verdict suffices. To answer for any threshold chosen later, retain *x* or a way to recover it. Two possible counts separated by a later threshold require different answers. For separate decisions by batch retain that information per batch. To identify a failed unit retain the relevant links. Credit the choice of comparison, the match and the use of the result separately (C.2.P §4.1.3).
 
-**Must we recalculate everything after a revision?** Start with the verdict. For a ratio `N/D` with `D > 0`, reaching threshold `t` means `N − tD ≥ 0`. Treat a possible zero denominator separately. If the difference is additive, keep the unchanged subtotal `s`. For every remaining term bound its revised contribution `cᵢ` between `lᵢ` and `uᵢ`, accounting for its effects on numerator and denominator together. Include every use of a changed input and count each term once. Adding the inequalities gives `s + Σ lᵢ ≤ N − tD ≤ s + Σ uᵢ` even when the extremes cannot occur together. A nonnegative lower bound establishes a pass. A negative upper bound establishes failure. Otherwise the bounds leave the verdict open. To settle it, try joint constraints or obtain the additional information needed. You can settle the verdict while the revised score remains unknown (§5.2).
+**Must we recalculate everything after a revision?** Trace the verdict to the inputs it depends on. Carry each change through every use of that input (B.5.RR §4.3). If every revision still possible on the evidence gives the same verdict, that can settle the comparison. A request for the revised value still needs that value. For a ratio `N/D` with `D > 0`, reaching threshold `t` means `N − tD ≥ 0`. Treat a possible zero denominator separately. If the difference is additive, keep the unchanged subtotal `s`. For every remaining term bound its revised contribution `cᵢ` between `lᵢ` and `uᵢ`, accounting for its effects on numerator and denominator together. Include every use of a changed input and count each term once. Adding the inequalities gives `s + Σ lᵢ ≤ N − tD ≤ s + Σ uᵢ` even when the extremes cannot occur together. A nonnegative lower bound establishes a pass. A negative upper bound establishes failure. Otherwise the bounds leave the verdict open. To settle it, try joint constraints or obtain the additional information needed. You can settle the verdict while the revised score remains unknown (§5.2).
 
 **Other support.** A maximum can select the strongest sufficient argument on a common scale. Corroboration requires checking what the sources add. Different methods may exclude different rivals or share a bias. Neither a universal minimum nor a ceiling at the strongest source follows. Keep the `G_path` slices distinct (A.2.6). Where `p` and `¬p` conflict, separate cases only on established grounds. Preserve contrary evidence. Narrow, qualify or withhold a conclusion where needed. A study that tells us little, insufficient support overall and evidence against the claim have different consequences.
 
@@ -165,7 +165,7 @@ A reused claim may traverse more than one independently governed relation. Befor
 
 **Invariant INV-C2.2-1 (R-only penalty routing).** For each traversed relation `r` whose rule declares a congruence loss:
 
-- `F_out = F_in`.
+- `F_out = F_in` for the penalty alone. If reuse also changes the expression or the properties required of it, assess the resulting F separately (C.2.3).
 - `G_out = translate(r, G_in)` only when `r` is an applicable A.2.6 scope translation; otherwise `G_out = G_in`.
 - `R_out ≤ R_in` on the named ordered warrant scale for a loss-only transformation, with any numerical penalty justified by that relation's receiving model.
 
@@ -174,6 +174,8 @@ Translate scope explicitly (A.2.6). Any widening needs grounds of its own. A sem
 Record the relations on each path. Stop the affected reuse if a required relation or operation is missing, unresolved or inapplicable.
 
 #### C.2.2:4.4.A - Scope revision and evidence reuse
+
+Compare the conditions of the revised claim with those under which the evidence was obtained. For each part of the new scope, find what the evidence establishes directly and justify any extension. Qualify or withhold conclusions where the connection is missing (§4.5).
 
 Does the scope cover a whole interval? A claim at the observation times may leave intermediate values open. Cover each instant, including the endpoints, by a reading within time `d`. If the reading error is at most `e` and the quantity can change by at most `v` times the elapsed time in either direction, its deviation from that reading is at most `e + vd` by addition of the two bounds. Allow that margin inside each applicable limit. For a one-sided limit, bound only the deviations towards it. If this test fails, check which deviations can occur together before inferring a possible breach (C.16.IR §4.3). Establish the evidence for the claim within that scope separately (§5.3).
 

@@ -6,12 +6,12 @@ section_id: "A.2.2:6"
 section_title: "Worked Cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.2/A.2.2__007_worked-cases.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.2.2 — System Capability: Conditions, Measures and Fit"
   - "A.2.2:6 — Worked Cases"
-line_start: 6403
-line_end: 6498
+line_start: 6566
+line_end: 6661
 dependencies:
   - "A.1"
   - "A.15"
@@ -92,7 +92,7 @@ The deployed System is the holder; the algorithm paper and MethodDescription are
 
 Suppose the protocol admits assignments AB and BA of identifiers to the first and second commands. Either identifier may return first. Show the outgoing commands with their identifiers and the echoed identifier. Withhold the match. On AB, changing reply A to B reverses the answer. Keeping A and switching to BA reverses it too. No fixed rule using only one record can pass those three cases. A program that answers “second” on either reply to BA and uses the echoed identifier correctly on AB could still pass all three and fail on BA with reply B.
 
-Try all four combinations, keeping their order unpredictable. Allow repeats and check the first answer before any correction. If the protocol encodes position in the identifier, the swap is inadmissible and the reply alone identifies the command. Failure on the swap says nothing about that job. To test who arranges for identifiers to be sent and echoed, start before the first command leaves (A.1.1 §5.1).
+For a fixed rule on these records, derive or check the answer for all four combinations. BA with reply B must give “first”. If the agent’s actual responses still need testing, keep the order unpredictable, allow repeats and check the first answer before any correction. If the protocol encodes position in the identifier, the swap is inadmissible and the reply alone identifies the command. Failure on the swap says nothing about that job. To test who arranges for identifiers to be sent and echoed, start before the first command leaves (A.1.1 §5.1).
 
 #### A.2.2:6.3 - Organization or Team
 

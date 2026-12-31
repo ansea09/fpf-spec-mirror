@@ -6,12 +6,12 @@ section_id: "C.26.3.OR:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.3.OR/C.26.3.OR__007_bias-annotation.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.26.3.OR — Choose Observations and Responses within a Shared Reserve"
   - "C.26.3.OR:6 — Bias-Annotation"
-line_start: 75827
-line_end: 75830
+line_start: 76104
+line_end: 76107
 dependencies:
   - "C.26.3"
   - "C.27.RTA"
@@ -23,5 +23,5 @@ keywords:
 
 ### C.26.3.OR:6 - Bias-Annotation
 
-The designer sees future readings and combines the records of several people. Try issuing each instruction with just the recipient's evidence at that moment. Then stand in for the observer. Can they produce the right message without the information they are trying to elicit? Check ordinary work as well as exceptional demands. A reserve available during rehearsal may already be committed in use.
+The designer sees future readings and combines the records of several people. For each participant group the courses still alike on that participant’s evidence at the time of choice. Derive one instruction they can follow throughout each group (§§4.5–7). Trace the observer’s message back to what the observer already knows before sending it. A reply that the message is meant to elicit cannot supply that premise. Check ordinary work as well as exceptional demands. A reserve available during rehearsal may already be committed in use.
 

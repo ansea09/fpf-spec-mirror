@@ -6,12 +6,12 @@ section_id: "F.10:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.10/F.10__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.10 — Apply and Interpret Evidence, Standard and Clause Statuses"
   - "F.10:4 — Solution"
-line_start: 149057
-line_end: 149229
+line_start: 149513
+line_end: 149685
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -46,7 +46,7 @@ keywords:
 
 **What must the recipient establish or decide?** Look for the rule that would give the status its effect here, for example in the accepted terms or the procedure for the decision. Check whether it specifies the subject, the cases to include, the period and the result to use. What could change the answer or its grounds while the displayed value stayed the same? Follow the displayed entry to its source and the procedure for assigning it. Compare that procedure with the rule the recipient must use. If you start with the rule, trace its required inputs to the results for this subject.
 
-**What would the proposed feature enable?** To establish the proposal’s status, find the rule for assigning that status and check what the relevant source or authority has actually proposed or decided (§4.1). For a claim about its usefulness, identify who would use the feature and what they are trying to achieve (E.10 §0.2b.1). Trace or sketch their work up to the point where the feature could help. Try the step on paper without it. Look for what would fail or cost more. Even if the user succeeds, trace who else would gain or lose from the change. Compare what the step needs with what other means could supply. Check this account with those affected or against evidence of the intended use. If someone requested the feature, compare their request with that account. When designing behaviour, [express the intended use in a test programme](https://fpf.tools/SYSE.2:4). The test says how the system should respond in the situation you specify. Whether it captures the use is a hypothesis. Revisit the hypothesis when the users’ aims or the circumstances of use change (E.10:0.2b.1).
+**What would the proposed feature enable?** To establish the proposal’s status, find the rule for assigning that status and check what the relevant source or authority has actually proposed or decided (§4.1). For a claim about its usefulness, identify who would use the feature and what they are trying to achieve (E.10 §0.2b.1). Trace or sketch their work up to the point where the feature could help. Try the step on paper without it. Look for what would fail or cost more. Even if the user succeeds, trace who else would gain or lose from the change. Compare what the step needs with what other means could supply. Use the known steps and constraints to show what changes with the feature. For a claim about actual needs or effects, use available evidence first. Consult those affected where their answers could settle an outstanding question. If someone requested the feature, compare their request with that account. When designing behaviour, [express the intended use in a test programme](https://fpf.tools/SYSE.2:4). The test says how the system should respond in the situation you specify. Compare the situations and responses the test covers with those the use calls for. Could the system pass while failing the user, or fail despite meeting the stated need? Where the intended use is still conjectural, keep the conclusion conditional. Revisit the comparison when the users’ aims or the circumstances of use change (E.10:0.2b.1).
 
 **What follows if the result falls short of what was specified?** Find the rule for the decision at hand. A selection rule can exclude an option. An agreement can use the same test to judge fulfilment. For a claim about a particular duty, establish who owes what, under which agreement or norm and for which cases (A.6.B, A.2.8). If a better design becomes available, check whether the parties agreed on an outcome, a particular way of obtaining it or both. Compare the new design with what they agreed. If adopting it would change the promise, take the proposal to those who can agree to the change.
 

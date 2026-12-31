@@ -6,12 +6,12 @@ section_id: "C.40.NP:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NP/C.40.NP__012_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.40.NP — Continue from a Result to New Attainable Problems"
   - "C.40.NP:11 — SoTA-Echoing"
-line_start: 108654
-line_end: 108661
+line_start: 108997
+line_end: 109004
 dependencies:
   - "C.18"
   - "C.19"
@@ -32,5 +32,5 @@ C.40.CD already permits a useful construction to change the next problem. C.18/C
 
 **Adapt** the distinction in Anatoly Levenchuk’s 2024 essays on role communities [inside a company](https://ailev.ru/1741032.html) and [around a company](https://ailev.ru/1741983.html). The same people can act through an organisation and participate in communities where different people influence what they try. Following assignments alone can miss someone able and willing to develop a variant. In §4.3 find who could arrange a first use and who could put the result to work. The extra inquiry earns its cost when a useful trial, objection or revision would otherwise be lost (§5.2). Revisit it when a participant withdraws or can no longer report the decisive difference. These essays suggest where to look. Establish actual commitments, uptake and [the means of renewal](https://fpf.tools/C.36.RP:4.6) in the practice concerned. They supply no general prediction of which people or offices will be replaced.
 
-The applications in §5 illustrate the reasoning. Growth, transfer, independence and comparative burden require evidence from use. For a scientific explanation or a computational mechanism of open-endedness, establish what produces continued variation and selection in the subject under study. The return to an attainable question here leaves that mechanism to be explained.
+The applications in §5 illustrate the reasoning. The schedule in §5.3 establishes a new freedom of choice from the conflict and timing rules alone. Compare burdens directly where the work and costs are given. For actual uptake, changes in performance, independent initiative or costs incurred, seek evidence from use. For a scientific explanation or a computational mechanism of open-endedness, establish what produces continued variation and selection in the subject under study. The return to an attainable question here leaves that mechanism to be explained.
 

@@ -6,12 +6,12 @@ section_id: "E.17.ID.CR:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.ID.CR/E.17.ID.CR__001_intro.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.17.ID.CR — Compare Sources Within a Shared Review Frame (ComparativeReviewUnit)"
   - "E.17.ID.CR:intro — Intro"
-line_start: 134295
-line_end: 134331
+line_start: 134758
+line_end: 134794
 dependencies:
   - "A.15"
   - "A.15.2"
@@ -47,7 +47,7 @@ keywords:
 
 **Use this when.** You need a small note, comparison sheet, or guided aid to compare available source epistemes or source publications. The unit should make one bounded contrast or a small set of contrast rows available for inspection, keep their shared review frame visible, and leave downstream claims and effects to the work that establishes them.
 
-**First-minute working moment.** A team has two or more source-pinned notes, sheets, views, or review aids on the table. They need one comparison unit for their review: two design options for one release, two methods for one task family, two vendor bulletins for one control scope, two research syntheses for one uncertainty question, or two programme strategies for one initiative. The note compares the sources. Action selection, approval, ontology repair and wider control of the work remain separate. A comparison can settle which option meets an agreed criterion. Use the governing decision rule for a commissioned choice, and establish who is entitled to make or approve it when that matters.
+**First-minute working moment.** Start with what the review must establish. Compare what the accounts say or what their claims establish about the alternatives. One source may already cover both. If the criterion is yours to devise, trace what the work must achieve or avoid and put the same question to each alternative (§4.1.1). Action selection, approval, ontology repair and wider control of the work remain separate. A comparison can settle which option meets an agreed criterion. Use the governing decision rule for a commissioned choice, and establish who is entitled to make or approve it when that matters.
 
 **First output.** One bounded comparison whose minimum content for ordinary use can be recovered in the unit or its immediate review context. A source-linked paragraph or small comparison table may suffice. The card below helps recover that content. The card can stay in the review context unless a receiving contract requires its separate publication. Include a blocked-use or boundary field only when it changes this comparison’s interpretation or use:
 
@@ -74,5 +74,5 @@ ComparativeReviewUnit:
 3. Is one bounded contrast or small row set being made visible?
 4. Is the downstream claim or effect still outside?
 
-If yes, stay here and keep the ordinary minimum recoverable. If no, use the neighboring-work boundary in `E.17.ID.CR:4.5`.
+To develop the contrast or its criterion, use §4.1.1. If the comparison fits, keep the ordinary minimum recoverable (§4.3.b). For a claim outside that comparison, use the neighboring-work boundary in `E.17.ID.CR:4.5`.
 

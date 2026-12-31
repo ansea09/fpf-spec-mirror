@@ -6,12 +6,12 @@ section_id: "A.3.2.DE:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.2.DE/A.3.2.DE__007_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.2.DE — Describe a Method for Its Intended Use"
   - "A.3.2.DE:5 — Archetypal Grounding"
-line_start: 13711
-line_end: 13766
+line_start: 13878
+line_end: 13933
 dependencies:
   - "A.3.2"
   - "C.37"
@@ -47,7 +47,7 @@ The author recovers the rule's inputs and dependencies. For one item, unit and i
 
 With opening stock 48, receipts 12, issues 17 and a closing physical count of 41, the expected count is 43 and the discrepancy is -2. If an unrecorded issue of two units would account for the difference, so would counting two units twice at opening. Check the dispatch and the opening count separately. The description now supplies an operation, its operands, their origins, the reason for their combination and a useful return. Its authoring result is the instruction, not evidence that a storekeeper performed it.
 
-The receiving-use check asks the reader to recover that calculation and return from the description. If the opening figure is in boxes while movements are in individual units and the conversion is unknown, a numerical balance remains unavailable. A comparison-only description could legitimately omit this enactment detail; this edition promises the storekeeper a way to perform the reconciliation. For a reader asked to design a reconciliation, give the stock decision and available records before supplying a formula. Let the reader decide what discrepancy matters, what to compare and why the comparison answers the storekeeper's question. Equal counts can conceal the replacement of one item by another. If the decision concerns which individual items are present, comparing their identities can settle it. If the commission specifies a movement balance, the design choices left open may concern the unit, interval and movements to include.
+For any such interval, steps 1–3 supply the scope, operands, signs and meaning of the difference. With the stated arithmetic and comparable counts the storekeeper can therefore compute and report it. If two possible conversions from opening boxes to individual units would give different balances, the unit counts of receipts and issues alone cannot settle which balance to report. A comparison-only description could legitimately omit this enactment detail; this edition promises the storekeeper a way to perform the reconciliation. For design, start with the stock decision and available records. Find a change in what is stocked that would warrant a different decision. If the proposed comparison misses it, seek records that reveal it. In a design exercise leave that choice to the learner. Equal counts can conceal the replacement of one item by another. If the decision concerns which individual items are present, comparing their identities can settle it. If the commission specifies a movement balance, the design choices left open may concern the unit, interval and movements to include.
 
 #### A.3.2.DE:5.4 - Explain the Basis of a Professional Judgment
 
@@ -62,7 +62,7 @@ The receiving use is a facilitator's preparation of a handover review. Available
 
 For a small worked case, suppose a day lead approves the trial, an IT maintainer supplies the display, and a night operator uses unresolved-item flags to resume work. The approval-contact map may correctly contain the first two roles. The proposed method also includes the night operator because the operator consumes a result needed for the handover. Can the operator infer the next action from the flag? If the handover must supply it and the flag leaves it open, restore that contribution. If a relief operator's information need is unknown, add that unresolved dependency rather than treating a full roster of names as complete coverage.
 
-The explanation now makes the changed judgment recoverable: inclusion follows a working dependency, and completion requires an account of its contribution. The canvas may remain unchanged, but the operation, required evidence and stop differ. This is proposed reusable content, so retain candidate status and use A.3.1.MV:5.2 for its derivation and evidence boundaries. The worked case checks whether the explanation supplies the intended distinctions; it is not a field validation of the proposed method.
+The explanation now makes the changed judgment recoverable: inclusion follows a working dependency, and completion requires an account of its contribution. The canvas may remain unchanged, but the operation, required evidence and stop differ. This is proposed reusable content, so retain candidate status and use A.3.1.MV:5.2 for its derivation and evidence boundaries. For any job examined, step 1 selects roles by their dependencies and steps 2–4 require grounds for coverage or a stated gap. The night operator illustrates why the two selection rules can differ. Whether the routine works on the shifts remains open.
 
 #### A.3.2.DE:5.5 - Example of a choice hidden in an instruction
 

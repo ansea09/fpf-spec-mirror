@@ -6,12 +6,12 @@ section_id: "A.1.CSD:5"
 section_title: "Four First-Screen Situations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.CSD/A.1.CSD__007_four-first-screen-situations.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.1.CSD — Discovering Systems That May Bear Consequences"
   - "A.1.CSD:5 — Four First-Screen Situations"
-line_start: 4754
-line_end: 4801
+line_start: 4917
+line_end: 4964
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -48,9 +48,9 @@ keywords:
 
 The same discovery action changes all four situations. Their domain Methods, quantities, evidence rules, and decisions remain different.
 
-**What could the on-call team miss?** In the second case the platform records failures and sends the night calls. A loss of power can silence both. Even with an empty log, the platform could be down. The coordinator arranges a check from a different site. The site can see the interruption on its own power, but its message still has to pass through the affected platform. The team adds a radio link on independent power. Try the outage during the on-site job and follow the call all the way to someone who can act (§4.1, steps 4, 7 and 8).
+**What could the on-call team miss?** In the second case the platform records failures and sends the night calls. A loss of power can silence both. Even with an empty log, the platform could be down. The coordinator arranges a check from a different site. The site can see the interruption on its own power, but its message still has to pass through the affected platform. The team adds a radio link on independent power. Suppose the outage coincides with the on-site job. Trace the call through the remaining connections to someone who could act in time. Check the duty roster and communication records for the availability you rely on (§4.1, steps 4, 7 and 8).
 
-**Who could be missing when the office reports no waiting?** In the third case the office measures waiting from the moment an applicant takes a ticket. After a change of hours it stops issuing tickets before the first bus arrives. Interviews at the desk can miss everyone who depends on that bus, including people who stopped applying. Residents ask whether everyone entitled to the service can still get confirmation. Try the trip with those who stopped applying. Compare both windows with the same bus timetable and allow for the walk to the desk. Check for other ways to confirm. Anyone entitled to confirm who cannot do so now counts against a promise of access for all. To show a loss for that person, also establish that the old arrangement would have allowed confirmation under the same travel conditions. Who can still change the hours? See §4.1, steps 4, 7 and 9.
+**Who could be missing when the office reports no waiting?** In the third case the office measures waiting from the moment an applicant takes a ticket. After a change of hours it stops issuing tickets before the first bus arrives. Interviews at the desk can miss everyone who depends on that bus, including people who stopped applying. Residents ask whether everyone entitled to the service can still get confirmation. Include those who stopped applying. Compare both windows with the same bus timetable, allowing for the walk and the time to complete confirmation. Check for other ways to confirm. If actual access still turns on an unknown part of the trip, look first for existing accounts from those affected. Seek further evidence with them if it could settle that question. Anyone entitled to confirm who cannot do so now counts against a promise of access for all. To show a loss for that person, also establish that the old arrangement would have allowed confirmation under the same travel conditions. Who can still change the hours? See §4.1, steps 4, 7 and 9.
 
 **Who could lose a choice?** The location review service still recommends the same office. Its replacement drops the reason for excluding a second office. Can the planner tell whether a change in bus times calls for reconsidering that office? Exactly one obstacle ruled it out, either a late bus or lack of space. A new early bus removes only the former. The planner can no longer tell which reason applied unless another source still supplies the distinction. See §4.1, step 4.
 

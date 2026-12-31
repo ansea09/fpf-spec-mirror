@@ -6,12 +6,12 @@ section_id: "A.15.2:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.2/A.15.2__001_intro.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.2 — U.WorkPlan: Plan Content for Coordinating Future Work"
   - "A.15.2:intro — Intro"
-line_start: 34813
-line_end: 34842
+line_start: 35080
+line_end: 35109
 dependencies:
   - "A.10"
   - "A.15"
@@ -74,7 +74,7 @@ keywords:
 
 1. Establish what must be supplied over the horizon, to whom and by when. Identify the existing subject the plan concerns, whether it is an asset to be serviced, a service System or another present entity. Work back from each result to what someone will have to do, including any handoff that makes it usable. Which contributions are already satisfied on the stipulated terms, including any prescribed method or performer? For an existing plan item, [check fulfilment under its rule](https://fpf.tools/A.15.2:4.5). For the work still needed, [establish what to prepare](https://fpf.tools/A.15.5:4.2).
 2. Choose PlanItems at the points where someone needs to allocate a performer, reserve a resource or coordinate a dependency. For each, state the intended performance, Method or Method family, window or entry condition, and intended performer System or local system-role-kind condition.
-3. For each job, try a start and mark the times when it will need each resource. Keep the starts for which the resources are available when needed and the job can finish on time. Try placing a job with few remaining choices first. For example, fit the uninterrupted hour for each job into the times when its tool and the technician are both free (§6.2). After each allocation check what remains possible for the other jobs. If a job can no longer fit under those choices, go back and try another allocation. To conclude that no schedule works, show why every allowed arrangement fails. With finite options you can apply the search in §4.5 to intended assignments and starts instead of matching jobs to past performances. Keep untested arrangements open. Establish that the intended performances fit together under all their common constraints. One feasible allocation can settle an order to make a schedule. If the plan promises service across choices left to others, work out how the performers can respond to all allowed combinations. At each decision they need one feasible, authorised response across the situations they cannot yet distinguish. State the extent of the coordination actually justified.
+3. To schedule jobs with known durations and resource needs, try a start for each job and mark the times when it will need each resource. Keep the starts for which the resources are available when needed and the job can finish on time. Try placing a job with few remaining choices first. For example, fit the uninterrupted hour for each job into the times when its tool and the technician are both free (§6.2). After each allocation check what remains possible for the other jobs. If a job can no longer fit under those choices, go back and try another allocation. To conclude that no schedule works, show why every allowed arrangement fails. With finite options you can apply the search in §4.5 to intended assignments and starts instead of matching jobs to past performances. Keep untested arrangements open. Establish that the intended performances fit together under all their common constraints. One feasible allocation can settle an order to make a schedule. For a service guarantee keep other participants’ permitted choices open. At each decision group the possible histories by what the performer can tell then. Try the same feasible, authorised response throughout a group and carry its consequences into later decisions. Check that the responses work together through every permitted continuation (A.15 §4). If they fail, revisit earlier choices, including those that affect what the performers will know. For a risk limit, evaluate the proposed course under the agreed measure of risk. State the extent of the coordination actually justified.
 
 **When plans change.** What has the earlier plan already set in motion? Check which reservations and actions the change will affect (§4.1). To move an inspection when the machine will be unavailable, see [§6.4](https://fpf.tools/A.15.2:6.4).
 

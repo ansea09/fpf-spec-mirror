@@ -6,12 +6,12 @@ section_id: "A.3.1.QM:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.QM/A.3.1.QM__001_intro.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.1.QM — Qualify a Method for Its Intended Contribution"
   - "A.3.1.QM:intro — Intro"
-line_start: 11811
-line_end: 11815
+line_start: 11974
+line_end: 11978
 dependencies:
   - "A.3.1"
   - "A.3.1.CC"

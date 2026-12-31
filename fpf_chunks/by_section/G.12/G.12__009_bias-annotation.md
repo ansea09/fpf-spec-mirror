@@ -6,12 +6,12 @@ section_id: "G.12:7"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.12/G.12__009_bias-annotation.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "G.12 — DHC Dashboards (Discipline-Health Time Series and Views)"
   - "G.12:7 — Bias-Annotation"
-line_start: 160884
-line_end: 160887
+line_start: 161347
+line_end: 161350
 dependencies:
   - "A.19"
   - "A.2.6"
@@ -51,5 +51,5 @@ keywords:
 
 ### G.12:7 — Bias-Annotation
 
-G.12 counters screen-first, “latest”-by-default, scalar-winner, and publication-as-truth bias. An uncluttered view can hide incompatible definitions, while a dense technical record can make a simple trend unreadable. Try removing a result or qualification. Can the reader still make the intended judgement and reach the grounds for replay and refresh using only what remains? Repeat from that reduced view. The result can be sufficient even if a different arrangement would take less space.
+G.12 counters screen-first, “latest”-by-default, scalar-winner, and publication-as-truth bias. An uncluttered view can hide incompatible definitions, while a dense technical record can make a simple trend unreadable. Try removing a result or qualification. With the reader’s access and preparation, derive the intended judgement from what remains (§4.2). Trace each input needed for replay and refresh. Keep the omission only if both still work. Repeat from the reduced view. The result can be sufficient even if a different arrangement would take less space.
 

@@ -6,12 +6,12 @@ section_id: "F.13:8"
 section_title: "Self‑checks (mental, not procedural)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.13/F.13__009_self-checks-mental-not-procedural.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.13 — Lexical Continuity & Deprecation"
   - "F.13:8 — Self‑checks (mental, not procedural)"
-line_start: 150087
-line_end: 150094
+line_start: 150543
+line_end: 150550
 dependencies:
   - "F.1"
   - "F.17"
@@ -36,7 +36,7 @@ keywords:
 
 * **Same-sense test.** Do the effective scheme, local-sense claim, intended use and any governed value stay the same? Then a rename or alias may be justified, with distinct cells when `LocalExpression` values differ. A display label alone can change without changing the cell. If meaning or the target changes, first recover that change under its subject rule.
 * **Context test.** Are the semantic projections different, and is a current correspondence needed? If both hold, open F.9. Different context names alone establish no relation.
-* **Reader test.** Which legacy strings will readers encounter, and under which meanings and editions? Preserve the read-paths they need while keeping the preferred current designation clear.
+* **Reader test.** Start from the editions, instructions and references still needed for the work. Follow each legacy expression to its meaning there and preserve the path to any current designation for that use.
 * **History test.** Does your “continuity” require editing old claims? If yes, you’re attempting a **retroactive rewrite**—stop.
-* **Didactic test.** Can the intended reader recover what changed and how to interpret the old label? If not, clarify that account or name the unresolved subject decision; sentence length alone diagnoses neither sameness nor change.
+* **Didactic test.** Interpret the old passage by its own rules, then follow the explanation from the old label to the later wording. If the two routes disagree about the earlier meaning, restore the missing distinction or show what remains unresolved (§6).
 

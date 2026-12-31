@@ -6,12 +6,12 @@ section_id: "A.6.0:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.0/A.6.0__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.0 — U.Signature - Reusable Law-Governed Declaration Episteme"
   - "A.6.0:4 — Solution"
-line_start: 19801
-line_end: 20118
+line_start: 19972
+line_end: 20289
 dependencies:
   - "A.15.1"
   - "A.17"
@@ -125,7 +125,7 @@ A `RelationSignature` declares:
 
 The direct relation pattern remains authoritative for when the relation obtains and how an individuated occurrence keeps identity. The signature declares those rules for reuse.
 
-To make an assertion, identify the actual participants and apply the direct pattern’s predicate. The relation can hold before anyone writes a signature. To decide whether two assertions concern the same occurrence, apply the direct occurrence-identity rule. If another claim needs to refer to that occurrence, [identify it explicitly](https://fpf.tools/A.6.REL:4). §4.8 distinguishes these uses from sharing the declaration itself. [Compare the uses of one assignment](https://fpf.tools/A.6.0:5.6).
+To judge whether the relation holds, identify the entities meant in each position and apply the direct pattern’s predicate within its scope. They are actual participants if it holds. You can designate them even in a negative assertion or while the answer remains open (A.6.REL §4). The relation can hold before anyone writes a signature. To decide whether two assertions concern the same occurrence, apply the direct occurrence-identity rule. If another claim needs to refer to that occurrence, [identify it explicitly](https://fpf.tools/A.6.REL:4). §4.8 distinguishes these uses from sharing the declaration itself. [Compare the uses of one assignment](https://fpf.tools/A.6.0:5.6).
 
 #### A.6.0:4.4 - Declare participant meanings and operation parameters under different specializations
 
@@ -142,7 +142,7 @@ refMode := ByValue | RefKind
 | `ValueKind` | The world-side kind admitted for the relation participant. |
 | `refMode` | How a receiving episteme, such as an assertion, description, or occurrence record, carries a participant designation: by value or through one governed RefKind. The designation identifies the entity meant under that participant meaning. The occurrence record and the relation occurrence are distinct. |
 
-Under A.6.5, ask which participant meaning the declaration fixes, which kind of value can fill that position and how the assertion designates the actual participant. [Which of these can another assertion reuse?](https://fpf.tools/A.6.0:5.6)
+Under A.6.5, ask which participant meaning the declaration fixes, which kind of value can fill that position and how the assertion designates the entity meant in that position. [Which of these can another assertion reuse?](https://fpf.tools/A.6.0:5.6)
 
 For a [more specific kind of system-role assignment](https://fpf.tools/A.2.1:4.2), declare all and only those additional participants whose values can change whether the predicate holds or which assignment it is. A taxonomy, reference scheme, interval description or general context can help interpret an assertion without being a participant. A one-off assertion needs no SlotSpecs unless someone needs to use the typed declaration.
 
@@ -333,13 +333,13 @@ When a once-current signature becomes stale while its identity remains recoverab
 
 Reopen declaration authoring when a proposed change affects the signature's claim content, EntityOfConcern, effective reference scheme, declared dependency, Vocabulary, Laws, Applicability, or the boundary of a FormalSubstrate, PrincipleFrame, or other admitted profile. If the change alters any of the three identity conditions above, judge the new episteme’s signature membership again. Check any edition, refinement or supersession relation separately under its direct governor. Also reopen the affected declaration element when current problem-owning-domain or formal-method SoTA changes the term, inference form, law shape, applicability condition, or realization boundary being declared.
 
-When a governed kind name, `SubjectKind`, `RangedValueKind`, SlotKind, RefKind, or exported term is renamed, apply F.19 to the changed wording; use E.10 for unresolved lexical questions and F.18 for durable naming. Accept the rename only when a cold reader can still recover the same FPF kind, declaration use, and practical action; otherwise keep the old name or return the naming defect.
+When a governed kind name, `SubjectKind`, `RangedValueKind`, SlotKind, RefKind, or exported term is renamed, apply F.19 to the changed wording; use E.10 for unresolved lexical questions and F.18 for durable naming. Resolve each use of the old and new names from the declarations, references and conventions available at first use. Carry each supported reading through the inference that calls for the name. Accept the rename only if the same FPF kind, declaration use and practical action remain recoverable without a private explanation and no new reading changes them. Otherwise keep the old name or return the naming defect.
 
 Do not revise the signature merely because a realization, work occurrence, measurement, Bridge use, evidence-use relation, publication, provider currentness, or G.11 selection changed. Update that neighboring object under its subject pattern, and reopen the signature only if its own claim or dependency content must change.
 
 ##### A.6.0:4.10.1 - Which earlier findings still settle a question under a revised rule?
 
-The test rig is gone. Can a verdict under the old declaration settle the revised question? Sometimes only a failure carries over.
+Can an earlier finding settle a question under a changed rule, even if you cannot repeat the work? A change can preserve failures and invalidate passes, or the reverse.
 
 **Read the original declaration.** Recover what was tested, the conditions, the [criterion selected](https://fpf.tools/A.6.0:4.6a) and what each entry meant. Which checks [actually took place](https://fpf.tools/A.6.RCD:4.5a)? Keep plausible alternatives. A blank can mean no trial. Rejection for lack of evidence cannot establish a failed trial.
 
@@ -347,8 +347,8 @@ The test rig is gone. Can a verdict under the old declaration settle the revised
 
 **Take one earlier finding.** Compare terms, laws and scope (§4.6). Justify any correspondence. Keep the earlier finding within its scope. Could it cover a performance outside the revised scope? If so, establish that the case at hand falls within the revised scope or give a conditional answer for cases in scope. Among those, could two performances consistent with the earlier finding and its conditions yield different revised answers?
 
-* If so, look for a distinguishing observation, condition or correction. What would each possible entry settle across the remaining performances?
-* If at least one performance fits and all that fit give the same answer, the finding suffices. Before choosing a record, test every possible entry, including missing observations (C.29.1 §4.4).
+* If so, look for a distinguishing observation, condition or correction. Before choosing a record, work out what each possible entry, including a missing observation, would settle across the remaining performances (C.29.1 §4.4).
+* If at least one performance fits and all that fit give the same answer, the finding suffices.
 * If nothing fits, revisit the premises. If you sampled possibilities, establish why unexamined ones cannot reverse the answer.
 
 **Pass or fail.** On the shared domain, if every new pass would have passed before, an earlier failure excludes a new pass. To retain every earlier pass prove the reverse inclusion. Apply these tests to established outcomes. If a rule can also leave the case open, excluding a pass need not establish a failure. Compare the same performances. A change of population, load or first versus final attempts may break the argument.

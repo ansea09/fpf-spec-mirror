@@ -6,12 +6,12 @@ section_id: "C.41.OF:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.OF/C.41.OF__008_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.41.OF — Fit a Checklist to Its Occasion of Use"
   - "C.41.OF:7 — Conformance Checklist"
-line_start: 109205
-line_end: 109214
+line_start: 109548
+line_end: 109557
 dependencies:
   - "A.15.8"
   - "C.41"
@@ -22,7 +22,7 @@ keywords:
 
 ### C.41.OF:7 - Conformance Checklist
 
-Inspect the arrangement at an actual or representative occasion:
+Apply §§4.1–2 to the arrangement for the occasion in question. For a particular use, check evidence from that occasion. For routine use, look for comparable work (§4.3).
 
 - Do the questions reach the people who can act while the choices are still open? During planning, which consequence could lead them to revise the first proposal? Could a successful local correction invalidate that plan before the next report could help?
 - Which answer can be grounded now and which needs evidence of execution? Will the participants have the means to obtain, interpret and act on each answer in time? Will the evidence still serve when each correction takes effect?

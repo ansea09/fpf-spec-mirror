@@ -6,12 +6,12 @@ section_id: "A.6.RSIG:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RSIG/A.6.RSIG__012_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.RSIG — Recognition Signatures: Find the Defining Episteme for a Description"
   - "A.6.RSIG:11 — SoTA-Echoing"
-line_start: 16891
-line_end: 16903
+line_start: 17062
+line_end: 17074
 dependencies:
   - "A.6"
   - "A.6.P"
@@ -22,7 +22,7 @@ keywords:
 
 ### A.6.RSIG:11 - SoTA-Echoing
 
-How little can we say and still direct a reader to the right account? Try removing a detail. Could the remaining words and surroundings send the reader elsewhere, leave them with no reason to look or conceal a condition they need before relying on what they find? Check proposed omissions together. Among the versions tried, keep the shortest shown to lead the intended reader to the right account in that setting (§4.2.1). Recheck when the task, context, reader's preparation or available editions change.
+How little can we say and still direct a reader to the right account? Try removing a detail. Could the remaining words and surroundings send the reader elsewhere, leave them with no reason to look or conceal a condition they need before relying on what they find? Check proposed omissions together. Among the versions tried, keep the shortest from which the intended reader, with the stated preparation and context, can still identify and justify the first inspection (§4.2.1). Recheck when the task, context, reader's preparation or available editions change.
 
 | Recognition question | Source contribution | Connection to this pattern | Use and limits |
 | --- | --- | --- | --- |
@@ -31,5 +31,5 @@ How little can we say and still direct a reader to the right account? Try removi
 | What can the reader expect? | Amershi et al. (2019), *Guidelines for Human-AI Interaction*, G1 and G2. | **Adapt** in §§4.1–2. State the use the description supports and the consequential limit. | Guidance for human interaction does not establish recognition by an automated reader. |
 | Which edition supplies the operation? | GitHub publishes [descriptions by product and version](https://docs.github.com/en/rest/about-the-rest-api/about-the-openapi-description-for-the-rest-api) and [uses its description in contract tests](https://github.com/github/rest-api-description#contributing). | **Adapt** in §§4.2.2 and 5.2. Recover the edition in force for the call. A change in publication format alone may leave the operation intact. | The extra lookup matters when two editions make different claims. Even an applicable description cannot tell us what happened in a particular run. |
 | Did the reference settle the question? | Lewis et al. (2020), [retrieval for generation](https://arxiv.org/abs/2005.11401), [Liu, Zhang and Liang](https://arxiv.org/abs/2304.09848) (2023) on citation recall and precision, [Gao et al.](https://aclanthology.org/2023.emnlp-main.398/) (2023) on citation quality. | **Adapt** in §4.2.1. Check what each cited passage supports and which assertions still lack grounds. §4.2.2 distinguishes support now from evidence of earlier use. | **Reject** retrieval alone as proof of either. Check also for a condition lost from the cue, which checking only its assertions can miss. |
-| Did readers find the right account? | Alexander on user testing in Lippell, ed., *Taxonomies* (2022), ch. 6, and Riehle, Harutyunyan and Barcomb, [Pattern Discovery and Validation](https://arxiv.org/abs/2107.06065) (2021). | **Adapt** in §§4.2.1 and 5.3. Keep distinguishing terms stable and observe the choice they support. Use §4.4 for a naming change. | A successful reconstruction can justify a wording repair. Claims about ease or frequency need observations of the intended readers. |
+| Did readers find the right account? | Alexander on user testing in Lippell, ed., *Taxonomies* (2022), ch. 6, and Riehle, Harutyunyan and Barcomb, [Pattern Discovery and Validation](https://arxiv.org/abs/2107.06065) (2021). | **Adapt** in §§4.2.1 and 5.3. Keep distinguishing terms stable. Check records of the choice and the cues available at the time before deciding whether a new observation could resolve a remaining question. Use §4.4 for a naming change. | A successful reconstruction can justify a wording repair. Claims about ease or frequency need observations of the intended readers. |
 

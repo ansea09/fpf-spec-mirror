@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.3.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.3 — SlotFillingsPlanItem: Plan a Value for an Existing Declaration Member"
-line_start: 35152
-line_end: 35516
+line_start: 35419
+line_end: 35783
 dependencies:
   - "A.15.1"
   - "A.15.2"
@@ -51,7 +51,7 @@ keywords:
 > **Used by:** planners who need to record a future participant, operation argument, expected result or other value for a declared member
 
 
-**At a glance.** Did my test plan fix the instrument or leave me a choice? What shows which one I used? For ordinary equipment planning use [A.15.2 §4.2](https://fpf.tools/A.15.2:4.2). If the plan specifies a value for an existing declaration member, such as the instrument argument of a measurement operation, use `SlotFillingsPlanItem`. Identify the member, record what you fixed in advance and say how to settle any remaining choice ([§4.2](https://fpf.tools/A.15.3:4.2)). Compare the plan with independent evidence of use ([§4.5](https://fpf.tools/A.15.3:4.5)). A field name, compatible type, Method phrase, form position or plan label alone establishes neither a declaration nor use.
+**At a glance.** Which participant, argument or expected result did the plan specify? What did it leave open? For ordinary planning use [A.15.2 §4.2](https://fpf.tools/A.15.2:4.2). If the plan specifies a value for an existing declaration member, such as the instrument argument of a measurement operation, use `SlotFillingsPlanItem`. Identify the member, record what you fixed in advance and say how to settle any remaining choice ([§4.2](https://fpf.tools/A.15.3:4.2)). When you need to know what happened, compare the plan with independent evidence of use ([§4.5](https://fpf.tools/A.15.3:4.5)). A field name, compatible type, Method phrase, form position or plan label alone establishes neither a declaration nor use.
 
 **Use this when.** Use this pattern only when the choice points to a member already defined in a `RelationSignature`, an A.6.1 `OperationDeclaration`, or another declaration whose own pattern states both the member's meaning and the rule for its later actual use. If the plan merely says *use this method*, *reserve this resource*, or *meet this threshold* without reusing such a member, keep ordinary A.15.2 plan content.
 
@@ -118,7 +118,7 @@ The following five failures motivate this boundary:
 
 C.2.1 and A.15.2 identify the WorkPlan episteme. Changing an identity-bearing row creates different WorkPlan claim content and therefore another WorkPlan episteme. The two are historical editions only if an `EpistemeEditionRelation` predicate obtains between them; a shared file, label, carrier, or revision order does not supply that continuity. A reference may point to the WorkPlan and this content component, but it gives the PlanItem no separate identity or edition rule.
 
-A **planned-filling claim** says: for this intended future performance and under these conditions, use this value or designation for this declared member. A.15.2 and A.15.3 state that intention. The member's own pattern still defines what the participant, argument, or result means and what must hold for its later actual use.
+In a **planned-filling claim** for this intended performance and under these conditions, name the planned participant or input, or state which result you expect the operation to return. A.15.2 and A.15.3 state that intention. The member's own pattern still defines what the participant, argument, or result means and what must hold for its later actual use.
 
 A **planned filling** states the intended designation. Establish later relation participation or an operation binding under the selected member's actual-use predicate. A later claim that the plan was fulfilled, missed, or changed belongs to A.15.2, A.6.RCD, or the applicable comparison pattern.
 
@@ -126,7 +126,7 @@ A planned-filling row states a positive intention. To prohibit or exclude a valu
 
 #### A.15.3:4.1 - Use only members that a declaration already defines
 
-Each row points to one member in one declaration episteme selected for the intended future use. First choose what is being planned; then open the pattern that defines that member and the rule for its actual use:
+Each row points to one member in one declaration episteme selected for the intended future use. Start with what the plan must settle for the later work. Locate the relation that would have to hold or the operation that would use or return the value. Match the intended part of that claim to the participant, argument or result by what it contributes. For any proposed member, open the declaration and check what its pattern counts as actual use.
 
 | Planned choice | Existing declaration member | What remains defined elsewhere |
 | --- | --- | --- |
@@ -137,7 +137,7 @@ Each row points to one member in one declaration episteme selected for the inten
 
 A `U.MethodDescription` is not a target merely because it mentions inputs, effects, parameters, bounds, or acceptance conditions. A table or form exposes an A.6.5 SlotSpec only when a cited `RelationSignature` contains that SlotSpec. Operation arguments and results stay in A.6.1 declarations; planning them does not turn them into A.6.5 SlotSpecs.
 
-One item may contain several rows when they serve the same intended performance, baseline policy, and rule for revising the plan. Each row still resolves to its own declared member. Split the item when those three controls differ. The WorkPlan's present EntityOfConcern remains its C.2.1 identity discriminator; a merely possible future performance does not replace it.
+One item may contain several rows when they serve the same intended performance, baseline policy, and rule for revising the plan. Each row still resolves to its own declared member. Split the item if any of those three differs. The WorkPlan's present EntityOfConcern remains its C.2.1 identity discriminator; a merely possible future performance does not replace it.
 
 #### A.15.3:4.2 - State one planned-filling row
 
@@ -179,7 +179,7 @@ Omitting a row leaves that planned filling unstated by this item. It does not sa
 
 **Could I use a different value under the same plan?** Start with the alternatives and constraints in the [WorkPlan](https://fpf.tools/A.15.2:4.4). Follow the selection rule up to the point when the value is due. For a proposed substitution, hold the plan fixed. Try the substitute with the other choices still available under the plan. Establish who can choose it, by when and under which rule. Work back from its use to the last chance to secure each prerequisite and check what earlier commitments still permit. If both robots qualify but one needed a booking yesterday for use today, permission to choose today can leave only one available. If the rule already determines the value, uncertainty about the facts gives no discretion. For the alternatives that must remain open, [derive the entry conditions](https://fpf.tools/A.15.5:4.2) if necessary. [Apply the criterion to the particular plan item](https://fpf.tools/A.15.5:4.1) to find out which substitutions meet it ([§5.1](https://fpf.tools/A.15.3:5.1)).
 
-Use `planningConditions` only for conditions that can change whether the row applies or which value is selected. Establish each under its own rule. If the choice depends on readiness, state that condition and cite its independently established result.
+Use `planningConditions` only for conditions that can change whether the row applies or which value is selected. If the choice depends on readiness, state that condition. Specify how and when to establish each condition under its own rule. Cite the independently established results when relying on them to make or explain the choice.
 
 When a baseline or comparison policy selects a planned value or judges a match, identify its kind, defining pattern, applicable episteme, conditions and reference scheme. A generic `PolicyRef` or shared label supplies no policy. Pin a declaration or value when another resolution could change the planned meaning, and make the reference and pin agree. Such a pin identifies the selected episteme; it asserts historical continuity only when the C.2.1 `EpistemeEditionRelation` is separately established.
 
@@ -212,7 +212,7 @@ For each difference that matters, identify what would reveal it. [Check which fa
 
 Establish actual participation under the relation’s predicate or the operation binding under [A.6.1 §4.5](https://fpf.tools/A.6.1:4.5). What event does the record describe? Distinguish supplying an input, using it in the declared position and returning a result. An operation can be cancelled before it uses the input.
 
-**Can I recover an argument from the result?** Check what produced the record. Trace it to a completed return from the operation, looking for any default, cached result or later edit. A displayed tie could be the interface’s way of reporting that it cannot rank the alternatives. Check how the operation distinguishes that case from equal scores (§5.4). If there might have been no such application, keep that possibility open. For each possible application, use its declaration to find the bindings consistent with the return and the other facts. Include departures from the plan and, for an optional argument, possible absence.
+**Can I recover an argument from the result?** Check what produced the record. Trace it to a completed return from the operation, looking for any default, cached result or later edit. Check which different returns the display could represent. For example, a displayed tie could be the interface’s way of reporting that it cannot rank the alternatives. Check how the operation and the display distinguish that case from equal scores (§5.4). If there might have been no such application, keep that possibility open. For each possible application, use its declaration to find the bindings consistent with the return and the other facts. Include departures from the plan and, for an optional argument, possible absence.
 
 If nothing fits, resolve the discrepancy. You can recover the value if every remaining possibility requires that argument with the same value. Other inputs and even the identity of the invocation may still be unknown. Where the possibilities differ on this argument, seek evidence of how it was used ([§5.4](https://fpf.tools/A.15.3:5.4)). To attribute a binding to one particular application, identify that application.
 
@@ -327,7 +327,7 @@ Now change (4, 1) to (4, 3). The first method is faster on both workloads and ha
 | CC-A15.3-01 | The item is declaration-local WorkPlan content. | Its designator resolves inside one cited WorkPlan episteme; no independent PlanItem identity or row authority is claimed. |
 | CC-A15.3-02 | The WorkPlan keeps its already identified present EntityOfConcern; the item separately names the future performance being planned. | Use the intended-performance designator as plan content; the EntityOfConcern resolves to the already identified present subject. |
 | CC-A15.3-03 | Every row points to one declaration episteme and member whose pattern defines both member meaning and actual-use predicate. | The declaration reference, local member designator, family, defining pattern, and predicate route all resolve; A.15.3 states only the intention. |
-| CC-A15.3-04 | Relation rows use only conforming A.6.5 SlotSpecs inside cited `RelationSignature` epistemes. | Resolve the selected `SlotSpec` inside the cited `RelationSignature`, including the relation's predicate and participant meanings; the initial `Robot_8` proposal in §5.1 lacks that declaration. Does a declaration supply both participant positions, or does the form merely accept a bearing reference (§5.1)? |
+| CC-A15.3-04 | Relation rows use only conforming A.6.5 SlotSpecs inside cited `RelationSignature` epistemes. | Resolve the selected `SlotSpec` inside the cited `RelationSignature`, including the relation's predicate and participant meanings. Does the declaration supply the positions used in the plan? A form that accepts a reference may leave their meanings unspecified (§5.1). |
 | CC-A15.3-05 | Operation rows use A.6.1 argument or result declarations. | Mechanism episteme, operation designator, member designator, ValueKind, designation rule, binding predicate, and cardinality resolve together. |
 | CC-A15.3-06 | Any other target has a pattern that explicitly defines it. | Missing member meaning, actual-use predicate, or defining pattern yields `missing-governor`, not a generic target. |
 | CC-A15.3-07 | The planned value follows the member's ValueKind, designation rule, and cardinality. | A single-valued target has at most one effective planned value; test all effective rows together. Can the selector resolve the alternatives in time and meet the declaration’s cardinality and ordering rules? Does the plan preserve each choice it must leave open? |
@@ -360,7 +360,7 @@ Now change (4, 1) to (4, 3). The first method is faster on both workloads and ha
 
 | Benefit | Cost and control |
 | --- | --- |
-| Planned choices remain replayable. | Each row must point to a declared member and the pattern that defines it. |
+| The plan shows which choices a repeat must preserve. | Identify each declared member and its defining pattern. Distinguish reusing a value, applying the same selection rule and reproducing the result (§4.6). |
 | Declaration families remain coherent. | Planners must dispatch relation participants and operation values separately. |
 | Actual-use claims have separate grounds. | A matching plan row supplies neither relation participation nor an application binding; add Work admission only when the claim consumes it. |
 | Missing declared semantics becomes visible. | Return the specific missing-governor result when the member or actual-use rule is absent; distinguish missing planning information under §12b. |
@@ -396,9 +396,9 @@ If no reusable member is needed, carry ordinary A.15.2 plan content. If typed pl
 
 Use ordinary A.15.2 plan content when no reusable declaration member is needed. For typed use, name any missing or unresolved planning information, including the intended-performance designator, declaration episteme or member designator; an operation argument or result also requires its operation designator. Recover that information so the row identifies the intended use and resolves to an existing declaration member. For the declaration, return `missing-governor` when the necessary member, defining pattern, meaning, designation rule, cardinality or actual-use predicate is undefined. For a required selection or comparison rule with no applicable definition, return `missing-governor` for that rule (§§4.2, 4.5). Do not replace that blocker with a generic slot-bearing description.
 
-State prohibitions, exclusions, required absence, and completeness under their plan-constraint or negative-claim patterns instead of using omission or an empty filler. A later missing-filler, substitution, or variance result needs a comparison policy whose closure or negative criterion applies to the case facts.
+State prohibitions, exclusions, required absence, and completeness under their plan-constraint or negative-claim patterns instead of using omission or an empty filler. Apply §4.5 to claims of absence or substitution. For variance compare the planned value or permitted set with the established actual value or its bounds (A.15.2 §4.5).
 
-Apply §4.6 to decide whether the selected declaration must change. Revise the WorkPlan ClaimGraph when its selected target member, planned value, intended-performance designator, condition, selection rule or relied-on declaration reference changes. If a C.2.1 identity discriminator changes, identify another WorkPlan episteme and relate it to the earlier one only when `EpistemeEditionRelation` obtains. Preserve the earlier WorkPlan reference already cited by work or another actual use. Refresh only a declaration, reference resolution, policy, or WorkPlan episteme whose changed resolution would alter the later decision; re-evaluate an actual-use change under its relation predicate or A.6.1 application predicate.
+Apply §4.6 to decide whether the selected declaration must change. Revise the WorkPlan ClaimGraph when its selected target member, planned value, intended-performance designator, condition, selection rule or relied-on declaration reference changes. If a C.2.1 identity discriminator changes, identify another WorkPlan episteme and claim that it is an edition of the earlier one only when `EpistemeEditionRelation` obtains. Preserve the earlier WorkPlan reference already cited by work or another actual use. Refresh only a declaration, reference resolution, policy, or WorkPlan episteme whose changed resolution could affect the planned meaning, remaining choices, comparison, conclusion or grounds for the later use. Re-evaluate an actual-use change under its relation predicate or A.6.1 application predicate.
 
 
 ### A.15.3:End

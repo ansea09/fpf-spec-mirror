@@ -6,12 +6,12 @@ section_id: "F.4:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.4/F.4__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.4 — SystemRoleKindDescription — Describing an Exact System-Role Kind"
   - "F.4:4 — Solution"
-line_start: 146479
-line_end: 146554
+line_start: 146935
+line_end: 147010
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -59,7 +59,7 @@ The following is a content checklist, not a relation signature or mandatory reco
 - the candidate domain, operative membership condition, intended member/non-member boundary, and continuity rule;
 - the current `KindSignature` edition and effective reference scheme;
 - a short recognition explanation;
-- the candidate-system range, clarifying the broad A.1 meaning of System when the intended reader could otherwise misread it;
+- the candidate-system range, clarifying the broad A.1 meaning of System where the entry and the assumed vocabulary leave room for a narrower candidate domain;
 - direct criteria or invariants sufficient to distinguish members in the stated domain; and
 - the boundaries needed to distinguish this description from neighboring claims in the current use.
 
@@ -80,7 +80,7 @@ These are claims or references in an episteme. They are not `SlotSpec` declarati
 | --- | --- |
 | Described system-role kind | The exact local `U.Kind` that is the episteme's EntityOfConcern. |
 | Kind recovery basis | The candidate domain, operative membership condition, intended member/non-member boundary, and continuity rule that distinguish this kind. Source or practice provenance may locate the definition but does not decide identity. |
-| Kind criterion | The exact current `KindSignature` edition used to judge candidates directly. |
+| Kind criterion | The operative condition stated by the applicable `KindSignature` edition. Apply it within its declared domain and scope. |
 | Effective scheme | The by-value interpretation scheme used for the description's vocabulary; it is not a kind-identity authority. |
 | Recognition explanation | A first-minute explanation that distinguishes this kind from neighboring kinds and objects. |
 | Candidate-system range | Candidates must first be admitted as `U.System`; people, teams, organizations, and non-human technical objects are possible examples, not four subkinds declared here. |
@@ -115,7 +115,7 @@ Write a description in this order:
 
 1. Name the described local system-role kind and state its candidate domain, operative membership distinction, one useful member/non-member boundary, and continuity rule. Record source or practice provenance only when it helps the reader locate or compare the definition.
 2. Name the current `KindSignature` edition and effective reference scheme.
-3. Give one short recognition paragraph. Start with the work the criterion concerns. Say whether it requires the ability to perform it, actual performance or another condition. To show the boundary in step 1, try a candidate in the domain that meets the criterion. Vary how it contributes and try to make one condition of membership fail while keeping the candidate in the domain. Check whether it still qualifies by another route. Use a near miss if possible, or explain the boundary by the rule itself. Include the broad A.1 system range when a cold reader could narrow it incorrectly.
+3. Give one short recognition paragraph. Start with the work the criterion concerns. Say whether it requires the ability to perform it, actual performance or another condition. To show the boundary in step 1, try a candidate in the domain that meets the criterion. Vary how it contributes and try to make one condition of membership fail while keeping the candidate in the domain. Check whether it still qualifies by another route. Use a near miss if possible, or explain the boundary by the rule itself. Compare the systems the entry admits under the assumed vocabulary with the declared candidates. Clarify A.1’s use of *System* if a plausible reading would exclude eligible systems. Keep restrictions the local rule imposes.
 4. Recover the conditions of membership from the current signature. Which must hold together and which can replace one another? If asked about a particular system, check applicability and apply the conditions to that system (§4.1). When several parts contribute, establish how their contributions together meet the condition on that system. To shorten the description, try omitting one distinction at a time. Restore it if a member could be excluded, a non-member admitted or a required judgement left open. Test each omission against what remains. This can give a sufficient account without establishing that it is the shortest possible.
 5. State an explicit boundary when the current use could otherwise confuse the description with classification, assignment, capability, Method, Work or another neighboring claim.
 6. Add neighboring references only when the receiving use depends on them.

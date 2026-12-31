@@ -6,12 +6,12 @@ section_id: "C.39.INV:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.INV/C.39.INV__011_architectural-rationale.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.INV — Invent a Method"
   - "C.39.INV:10 — Architectural Rationale"
-line_start: 98081
-line_end: 98084
+line_start: 98393
+line_end: 98396
 dependencies:
   - "B.5.2"
   - "B.5.2.1"

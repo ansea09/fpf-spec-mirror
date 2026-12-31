@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.19.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.19 — Pattern Quality Gates: Review and Refresh Profiles"
-line_start: 138811
-line_end: 139622
+line_start: 139274
+line_end: 140076
 dependencies:
   - "A.15.1"
   - "A.6.1"
@@ -200,7 +200,7 @@ prioritize the FPF-governed sections and enforceable requirements in E.19:4.2.1.
 4. **Cross-pattern compatibility & impact radius**
    Relations are consistent with declared dependencies and dependents. Declared scope and impact are compatible or explicitly limited.
 5. **Didactic grounding**
-   Apply E.8:4.2.1.3 to the connected explanation. First set aside every illustration. Can a prepared reader obtain the promised result and justify it across the stated range? Follow the method from what the reader knows before each choice, including choices a heading or instruction silently makes. Where a question directs the reader’s work, try answering it with the knowledge and access available at that point. A reminder can call up a familiar operation. If the reader has yet to learn it, show where to get the inputs and how to reason from them. A question intended to elicit an unaided attempt can precede that explanation. For each choice to be made independently, compare what the reader has to discover with what the question itself discloses. If the question would make the choice, use it after the attempt. Keep a sufficient direct argument. Then compare the examples with it. Distinguish the reusable operation, the depicted performance and its material. If a demonstration supplies a missing inference, return that inference to the explanation and check the choice again.
+   Apply E.8:4.2.1.3 to the connected explanation. First set aside every illustration. State the preparation and access the explanation assumes. Work back from the promised result to what each step needs. Then derive the result or construct a way to obtain and justify it across the stated range using only what is available by each choice. Include choices a heading or instruction silently makes. Where a question directs the work, show how to obtain an answer from those materials. A reminder can call up a familiar operation. If the reader has yet to learn it, show where to get the inputs and how to reason from them. A question intended to elicit an unaided attempt can precede that explanation. For each choice to be made independently, compare what the reader has to discover with what the question itself discloses. If the question would make the choice, use it after the attempt. Keep a sufficient direct argument. Then compare the examples with it. Distinguish the reusable operation, the depicted performance and its material. If a demonstration supplies a missing inference, return that inference to the explanation and check the choice again.
 6. **Reader-fit**
    The pattern body addresses the intended FPF user in the working role governed by that pattern. FPF developers, package architects, reviewers, and evaluators are appropriate readers when they occupy that role. FPF-governed sections explain in user terms admissible use, costs, boundaries, the concrete definitions, constraints, tests, or other contributions used from FPF patterns named by value, and the project-side FPF kinds, references and related relations also named by value. Architecture placement, freeze or merge state, package-boundary rationale, reference boilerplate, quality or projection evidence, corpus-entry evidence, `PatternQualityStatus`, monolith-parity evidence, landing evidence, and broader package-development rationale stay in `DRR`, architecture documents, review handoff, `E.21` result, `E.19` findings, README, ToC, `E.11`, cards, retrieval or projection carriers, release or landing evidence carriers, companions, or ordinary references unless they change the working reader's first admissible move.
 7. **Template & section integrity**
@@ -234,7 +234,7 @@ Focus review effort where it can improve semantic and ontological trust. Keep ro
   * **Relations** that define compatibility and impact radius.
 * Check **mechanical corrections** briefly when their scope is limited to the named mechanical property and their semantic and practical effects are unchanged, for example a micro-typo or heading-format correction. For live recoverability or contribution questions in stylistic or narrative rewriting, including RFC-form deontic cleanup, use the whole-span `F.19` reading below. Automate a check only for a named property the tool tests. A clean result establishes that property alone. Semantics, ontology, practical usefulness and source currentness need their own grounds.
 * **Do not block semantic review on template and RFC compliance defects.** Missing header block fields (E.8 H-5), missing canonical sections, or a missing footer marker are fixable integrity defects. Record them as repair items and continue with the FPF-governed section checks in the same run.
-* **Whole-span precise language.** Reviewers SHOULD apply the complete connected Solution in `F.19` to the selected FPF-governed span: recover meaning, test the contribution of each optional expression, and compare useful content before and after repair. Retain its precision-before-coarsening order, cold intended-reader recovery, evidence-selection and coverage conditions. For a claim spanning kinds of holon, composition scales or levels of model abstraction, use F.19:4.3.1.1. If the text supports only a narrower conclusion, apply C.39.GA when it promises the broader argument. If an FPF meaning remains unresolved, use E.10 or its subject pattern.
+* **Whole-span precise language.** Reviewers SHOULD apply the complete connected Solution in `F.19` to the selected FPF-governed span: recover meaning, test the contribution of each optional expression, and compare useful content before and after repair. Retain its precision-before-coarsening order, recovery from the material available to the intended reader without the author’s private context, evidence-selection and coverage conditions. For a claim spanning kinds of holon, composition scales or levels of model abstraction, use F.19:4.3.1.1. If the text supports only a narrower conclusion, apply C.39.GA when it promises the broader argument. If an FPF meaning remains unresolved, use E.10 or its subject pattern.
 * **Precision-restoration distribution must be preserved.** Apply `CC-E19-21`; keep only review-specific questions here and use the declared language or subject owner for the repair.
 * **Review-specific continuity questions.** Apply these to the changed claim and affected uses:
   1. Can the reader recover the pattern’s own `EntityOfConcern`, first useful move, practical gain and any limit that affects the conclusion or action before encountering auxiliary wording, publication, architecture-placement, package or quality guidance?
@@ -418,7 +418,7 @@ The default review consists of one core check with four questions.
    or `Solution`.
 
 3. **First honest entry-recognition function preserved**
-   The change does not make the first entry-recognition function or case signal misleading.
+   Read the entry on its own. Start with the difficulty and facts available before selection. Follow each cue to the operation it offers and compare that promise with the pattern’s scope and first move. If the same cues fit needs that call for different entries, explain how to find the distinguishing fact, offer the alternatives or say where to stop. If a cue works only for the material in an illustration, state the difficulty and what the method lets the practitioner do about it. An entry for that particular illustration can name it directly.
 
 4. **No duplicate high-detail companion or projection function**
    Does the change create a stale echo or a second high-detail companion or projection outside the pattern body or applicable projection function already named for the claim? It must not.
@@ -454,18 +454,10 @@ public-facing with substantive entry risk, or retrieval-facing.
 
 When needed, the compact note names only the changed companion or projection function, the affected first-entry pattern-comparison set or pattern, the changed first-use recognition function or signature, and the entry or applicable projection function governing the claim or projection. Name the selected check if there is one.
 
-For the ordinary entry-risk judgement, empirical evidence is called for when the change is:
-
-* high-risk;
-* disputed;
-* retrieval-facing;
-* repeatedly misclassified;
-* public-facing with substantive entry-selection change, repeated failure, or one
-  measured-improvement claim;
-* or itself claims measured discoverability improvement.
+For the ordinary entry-risk judgement, apply the four questions to the entry text, the governing patterns and what users can know before choosing. A disputed, high-risk or public change can warrant a closer derivation or independent review. For a retrieval claim follow the query through the stated search rules or examine the returned material. For a repeated failure recover the original conditions. Use evidence of actual behaviour for claims about recognition in practice, observed retrieval or measured improvement. Look first for relevant work already available. Obtain new observations when an unresolved difference in behaviour could change the decision and the proposed observation could distinguish it. Keep any separately commissioned test.
 
 Select `PCP-ENTRY-E4` only for a stated retrieval claim, a machine-consumed projection in scope, or an observed misretrieval being repaired.
-Public-facing changes with substantive entry-selection risk usually select `PCP-ENTRY-E1`.
+For a public entry, use `PCP-ENTRY-E1` when the decision depends on what first-time readers actually select.
 Lexical-hook changes usually select `PCP-ENTRY-E3`.
 Changes across multiple projections or companion functions usually select `PCP-ENTRY-E5`.
 Observed search or query failures usually select `PCP-ENTRY-E6`, optionally
@@ -477,7 +469,7 @@ mode needs no result row. Existing evidence can satisfy a selected mode when it 
 Selected evidence modes may include:
 
 1. **PCP-ENTRY-E1 — cold-reader recognition or pattern-selection task**
-   Given a real case signal, what entry, set of candidate patterns or justified stopping point can the reader identify?
+   First derive the entries, candidate sets or stops justified by the signal and available material. For a question about actual selection, which did the reader choose, and on what grounds?
    One short task can establish the entry, admissible set of candidates or justified stop this reader selected from this signal with the material provided. If the prompt supplies the intended entry, the response shows what the reader can do with that cue. For a claim of improved discovery, compare what readers could find with the old and new entries on comparable tasks under conditions suited to the claim. Identify the readers and signals covered and account for prior exposure when it can affect the choice. For independent recognition, present item 1 alone with the situation and ordinary entry material. Obtain the first response, including any grounds the reader needs to supply unaided, before showing the remaining prompts. Ask about the alternative in item 2 only when an observed choice or independent local cues make it plausible for the intended reader and the distinction changes selection or use. Otherwise omit item 2.
 
    ```text
@@ -489,8 +481,7 @@ Selected evidence modes may include:
    ```
 
 2. **PCP-ENTRY-E2 — wrong-pattern and wrong-entry trap**
-   For an observed or independently plausible misclassification, can the reader
-   distinguish the intended pattern, entry, or family from that alternative?
+   For an observed or independently plausible misclassification, find where the two patterns would first direct the user differently. Trace the distinction back to what the entry and ordinary preparation supply. If that leaves both readings open, restore the missing cue or keep both candidates when both are warranted.
    To test spontaneous recognition, give the problem in the terms of the practice and observe what the reader chooses before introducing either candidate. To test discrimination between supplied candidates, present both and ask for the grounds for choosing between them. State the rejected alternative only when F.19’s grounded-guard test warrants it.
 
 3. **PCP-ENTRY-E3 — lexical query check**
@@ -503,7 +494,7 @@ Selected evidence modes may include:
    projection-vs-governing-entry ambiguity, while keeping retrieved companion material,
    source faithfulness, stale echoes, and post-rationalized citation-like material distinct
    from the applicable direct pattern body?
-   Within the reader’s retrieval budget, can they reach and use the governing entry?
+   From what the query returns, trace a route to the needed step using only cues and operations available within the retrieval budget. A route proves access under those assumptions. To rule access out, account for the other permitted routes.
    Check whether stale material displaces it or overrides its answer. Check the answer against that entry.
    When thin echoes are used, check that they carry a governing-entry reference.
 
@@ -511,11 +502,11 @@ Selected evidence modes may include:
    For each distinct claim and use, locate the governing entry and the intended function of each projection. An ambiguous query can legitimately lead to several entries. Check which question each answers. The changed companion or projection functions must agree on first-use recognition, the wrong-pattern boundary and projection-only status. None may introduce a claim beyond the use admitted in the Core pattern. Wording and examples may differ. Include any stated absence in the comparison; rows may differ too.
 
 6. **PCP-ENTRY-E6 — observed failure or query-log capture**
-   Recover the original cue or query, available material, search settings and practical limits from the reported failure. Repeat the task under comparable conditions with the repair. Check whether the original failure recurs and compare what can be reached and used. If the searcher now knows the answer, replay the recorded query to check retrieval and use an unprompted reader without that exposure for a new test of recognition. If the original conditions are unknown, qualify the result by the conditions actually tested.
+   Recover the original cue or query, available material, search settings and practical limits from the reported failure. Derive what the repaired cues now warrant. For a question about retrieval, compare the outputs for the recorded query under comparable conditions. For a question about recurrence in actual use, look for comparable attempts with the repair. If a new test of unaided recognition is needed, use a reader who has not learnt the answer. Where the original conditions are unknown, limit the conclusion to the conditions examined.
 
 ##### E.19:4.3.1 - Reference cases for regression checks and worked examples
 
-Select a case that exercises the changed entry risk. Cases 1–4 specialize `E.11:5.10`, `E.11:5.8`, `E.11:5.12`, and `E.11:5.9` respectively. `E.11` governs the entry-distribution use, and the direct subject patterns govern the recovered claims. Cases 5–6 add search and retrieval stress under `PCP-ENTRY-E1` and `PCP-ENTRY-E4`. Another relevant E.11 case may be used. Select empirical evidence under `PCP-ENTRY`. Unselected cases need no run or absence note.
+Select a case that exercises the changed entry risk. Cases 1–4 specialize `E.11:5.10`, `E.11:5.8`, `E.11:5.12`, and `E.11:5.9` respectively. `E.11` governs the entry-distribution use, and the direct subject patterns govern the recovered claims. Cases 5–6 add search and retrieval stress under `PCP-ENTRY-E1` and `PCP-ENTRY-E4`. Another relevant E.11 case may be used. Use `PCP-ENTRY` to decide which conclusions follow from the entries and which need observations. Unselected cases need no run or absence note.
 
 The `tempting_wrong_pattern_or_wrong_relation` column is conditional on an observed or independently plausible reader mistake that changes selection or use. Leave it unused when that condition is absent; keep the case's positive recognition and admissible stop.
 
@@ -599,7 +590,7 @@ For each changed wording group:
 2. state in plain language the subject, concrete judgement, action or choice, visible result, and any stop or exit the use needs;
 3. compare the old and candidate head and modifiers, modal force, admitted referents or actions, applicability boundary under its governing rule, and local interpretation burden. Check every widening or narrowing against that rule and the accepted change decision, independently of the reader-plausibility question in the next step;
 4. if independent local evidence makes one rival reading plausible to the intended reader and its treatment can differ, test that case. Use the plausible-reader test to decide whether an explicit guard contributes to the final wording; the extension comparison remains required. Do not invent an alien or excluded case to fill the review form; and
-5. apply the differential disposition. `preserved` requires no unauthorized widening or narrowing and no greater decoding burden: a reader must not need campaign memory or an ontology-development memorandum to recover the judgement or action.
+5. apply the differential disposition. `preserved` requires no unauthorized widening or narrowing and no greater decoding burden. For each earlier way of reaching the required judgement or action, show how to reach it with the same preparation, permitted help and limits. A different available route may suffice where the choice of route is free. To show that the reader can no longer do the work, find an allowed starting point that sufficed before and show why no permitted route now suffices. Check separately for a newly licensed conclusion or action the governing rule excludes. The old route may still work. Private campaign knowledge cannot fill the gap. Where effort matters too, compare the work each route requires. A claim about time actually spent needs evidence of use.
 
 For a new action-guiding paragraph with no predecessor, do not invent history or a foil. Verify that the local wording exposes a recognizable situation, concrete judgement, action or choice, visible first result, and any independently grounded applicability or neighboring-pattern boundary needed for use.
 
@@ -641,11 +632,11 @@ Read the connected treatment from the practitioner's original question. Where th
 
 **When the Solution concerns a Method, work, or world-side change.** First distinguish content that defines, constrains, tests, or guides from an assertion of one actual occurrence. Method guidance alone triggers no fictive performer or Work. When an account asserts dated `U.Work`, verify the §4 actual-Work account; when it asserts a world-side change, identify the change relation, the pattern that defines it, and the things it relates. Keep the intended-reader position, any qualifying A.3.2 method-description episteme, actual performer, Work, and problem-facing result separate. A literal dated-Work claim is defective if an episteme, checklist, plan, prose, or intended-reader or representation position performs Work. Judge ordinary metonymy through `F.19`.
 
-Follow the short first-use rendering's action and result logic against a concrete situation. Finding labels such as `situation`, `move`, `result`, or `stop` does not show that a reader can use the instruction. Repair each failed item or record it as a finding that identifies the failure and how to repair it; do not replace the replay with one prose-quality impression.
+For the short entry, derive the first action and its result from what the situation and the entry supply. Check where the user can obtain any missing premise in time. When a concrete situation exposes a gap, identify which part of the intended range it affects. Finding labels such as `situation`, `move`, `result`, or `stop` does not show that a reader can use the instruction. Repair each failed item or record it as a finding that identifies the failure and how to repair it; do not replace the replay with one prose-quality impression.
 
 **Replay each triggered enumeration or coordination under `F.19`.** Apply its contribution, coordination/list, and foregrounding rules in `F.19:4`, including the return to a defining or testing pattern when an FPF kind, relation, or structure remains hidden. Review a member separately only when its membership or contribution can fail independently or require a different repair. An unchanged series covered by the same rule needs no positive entry. A blanket `all lists are coherent` conclusion cannot replace the reading.
 
-Desk replay is the ordinary way to check whether a changed passage still warrants an earlier use or gives the reader a new, usable choice. Examine the assumptions and the reasoning through the consequential branches. If the uncertainty concerns the words, ask a fresh reader to recover the choice or boundary from the passage with the material available in ordinary use. If it concerns what practitioners do, examine their work under the claimed conditions. A competent reader may also supply a valid proof or counterexample. Check that argument on its own grounds.
+Desk replay is the ordinary way to check whether a changed passage still warrants an earlier use or supplies a new choice. With the stated preparation, definitions and conventions, work out what each supported reading entails at the first disputed step. Check the consequences through the affected branches. If the readings permit different conclusions or actions where the text must settle the matter, restore what distinguishes them. If the question concerns what practitioners actually infer or do, examine their work under the claimed conditions. Seek a fresh response only for a consequential gap that such a response can resolve or when independently required. A competent reader may also supply a proof or counterexample. Check that argument on its own grounds.
 
 For a general rule, first recover the derivation under its stated conditions. What covers each branch? For a claimed minimum, establish that the value can be attained and rule out a lower value on the same terms. Exhibit a feasible choice if the commission requires one. A finite check needs grounds that any admissible failure would be represented and detected (C.39.QR:4.2). Once the reasoning settles the rule, add an optional trial only for a remaining question. Carry out any trial required in its own right. For a proposed application, a valid argument and established conditions at the site can warrant using the rule. To report what actually happened, select observations of the work. To attribute an improvement to the rule, select a comparison suited to the practitioners and conditions claimed. A practitioner survey, case study or action-research cycle can help where those observations answer the question. When the claim concerns the organization of a whole, establish the relevant relations between its parts. For another level of model abstraction, establish which assumptions and answers carry across. The same argument can cover several levels when its conditions hold at each. Select further work according to the consequence of being wrong. E.21 owns ordinal values and `PatternQualityStatus` for a full evaluation.
 

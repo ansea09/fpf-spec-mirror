@@ -6,12 +6,12 @@ section_id: "D.1:2"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.1/D.1__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "D.1 — Clarify an Ethical Claim's Value Basis (Value Plurality)"
   - "D.1:2 — Solution"
-line_start: 113665
-line_end: 113762
+line_start: 114118
+line_end: 114215
 dependencies:
   - "A.1"
   - "A.1.CSD"
@@ -112,7 +112,7 @@ Examine the information and understanding needed for this choice, the person's d
 
 An agreement to contribute gives the recipient only the authorization it supplies. Agreeing to a defined task need not authorize a new purpose, wider disclosure or another person's participation. The applicable basis must also establish the conditions for changing or ending a commitment; permission to begin does not by itself answer every question about withdrawal. Some protections may remain non-waivable under that basis. Consent between two parties cannot by itself dispose of a third party's rights or settle harm imposed on that party.
 
-When consent is absent or insufficient, identify which part of the proposed work the person has not authorised. Where their consent is necessary, do not count on that contribution or disclosure without it. A narrower task, different terms, supported voluntary participation or another provider can sometimes meet the project's purpose. If ethical claims conflict, use `D.3` to describe the tension and `D.4` to compare responses. For a question about which aim or means to support or whether to take part, use `D.6`. Compare the alternatives by following the task under each proposed arrangement. At each choice, check what the participant could know and do in time with the access and help available. Identify the arrangements that could achieve the intended result on those terms. Before any trial, establish which permissions and safeguards apply and obtain the consent the trial calls for.
+When consent is absent or insufficient, identify which part of the proposed work the person has not authorised. Where their consent is necessary, do not count on that contribution or disclosure without it. A narrower task, different terms, supported voluntary participation or another provider can sometimes meet the project's purpose. If ethical claims conflict, use `D.3` to describe the tension and `D.4` to compare responses. For a question about which aim or means to support or whether to take part, use `D.6`. Compare the alternatives by following the task under each proposed arrangement. At each choice, check what the participant could know and do in time with the access and help available. Identify the arrangements that could achieve the intended result on those terms. For a guarantee, check that each participant can choose a course that works across the possibilities they cannot yet distinguish (C.45 §4.2). Before any trial, establish which permissions and safeguards apply and obtain the consent the trial calls for.
 
 ##### D.1:2.2.4 - Keep system structure and rights separate
 

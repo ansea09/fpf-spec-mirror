@@ -6,12 +6,12 @@ section_id: "A.6.3.RT.OE:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT.OE/A.6.3.RT.OE__012_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.3.RT.OE — Construct an Operative Expression"
   - "A.6.3.RT.OE:11 — SoTA-Echoing"
-line_start: 23429
-line_end: 23460
+line_start: 23600
+line_end: 23631
 dependencies:
   - "A.6.3.RT"
   - "B.5.RA"
@@ -44,7 +44,7 @@ Choose those additional cues when locating that relation is the current difficul
 
 **Vocal and gestural construction.** David P. Nelson, *Solkattu Manual: An Introduction to the Rhythmic Language of South Indian Music* (2008), printed pp. 17 and 19, supplies the notation comparison above and exercise 7's duration assignments, continuing hand cycle and six-pulse preparation. **Adapt** their coordination in :5.3; the added boundary cues are derived from those durations. The rhythmic Method and learned conventions supply the subject operation. The source's teaching advice and the constructed alignment give bounded support for this use; performance remains subject to its execution.
 
-**Exploratory expressions.** The two-column duration comparison in :5.4 preserves the reported numbers but leaves their meanings unresolved. The event table adds source-supported endpoints and permits a comparison of the time before first bench occupation with the time occupying the bench. Its fixed row convention then fails for Q43, whose two attempts require a different unit. Retain useful constraints while revising the one that excludes the relevant history.
+**Exploratory expressions.** To find a question, trace a reported difference back to the observations that could give rise to it. If the arrangement excludes a possible history, revise what one entry represents and retain the constraints that still apply (§4.1.1). In §5.4, distinguishing the events that delimit each duration makes the two measures comparable across jobs. Recording attempts separately preserves the link to their common job.
 
 David Kirsh's [analysis of external representations in problem solving](https://link.springer.com/article/10.1007/s00146-010-0272-8) supports making operations possible through external arrangements; Shipman and Marshall's [analysis of premature formality](https://people.engr.tamu.edu/shipman/formality-paper/harmful.html) supports allowing structure to develop with the work. These are conceptual and historical grounds for the construction, not comparative efficacy evidence for the tables.
 
@@ -52,7 +52,7 @@ The sufficient existing log remains the lower-burden alternative when it already
 
 For §4.3.1, the [RDF distinction between a graph and its serializations](https://www.w3.org/TR/rdf11-concepts/#section-rdf-documents) and [Rendel and Ostermann on printing and parsing](https://www.informatik.uni-marburg.de/~rendel/unparse/rendel10invertible.pdf) support comparing what can be reconstructed with what was expressed. [From Graph to Text and Back (2026)](https://aclanthology.org/2026.acl-industry.140/) uses graph recovery as a check on generated accounts. To explain a method, also try different operations on that same graph. The example in §5.7 uses [backward induction](https://ocw.mit.edu/courses/14.126-game-theory-spring-2024/mit14_126_s24_lecture_2_refinements.pdf#page=9) under perfect information.
 
-[Recent Trends in Inverse Rendering (2026)](https://doi.org/10.1111/cgf.70592) discusses different scenes consistent with a single image and the use of additional observations. [eRST](https://aclanthology.org/2025.cl-1.3/) and [DM Doppelgangers (2026)](https://aclanthology.org/2026.codi-1.6/) distinguish discourse relations from explicit or inferred ways to signal them. Across these practices ask which readings a form permits and what would distinguish them. The means of distinguishing them differ. A syntax rule can settle a grouping. To establish what lies behind an occluding surface you may need another observation. For a reader's actual use, check what the reader could recover under the conditions of that use (C.2.8).
+[Recent Trends in Inverse Rendering (2026)](https://doi.org/10.1111/cgf.70592) discusses different scenes consistent with a single image and the use of additional observations. [eRST](https://aclanthology.org/2025.cl-1.3/) and [DM Doppelgangers (2026)](https://aclanthology.org/2026.codi-1.6/) distinguish discourse relations from explicit or inferred ways to signal them. Across these practices ask which readings a form permits and what would distinguish them. The means of distinguishing them differ. A syntax rule can settle a grouping. To establish what lies behind an occluding surface you may need another observation. For what a reader could recover, apply the conventions and operations available in that use (C.2.8). To establish what the reader actually used, look for evidence in their work.
 
 These are conceptual and practice-specific sources for the chosen construction, with the common sequence developed by synthesis. Reopen the choice when an available expression supports the same operation with less preparation, a local repair fails because notation rules are inadequate, or use reveals a consequential relation that the current expression hides.
 

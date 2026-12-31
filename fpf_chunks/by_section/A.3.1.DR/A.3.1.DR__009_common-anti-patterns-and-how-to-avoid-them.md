@@ -6,12 +6,12 @@ section_id: "A.3.1.DR:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.DR/A.3.1.DR__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.1.DR — Recover Method Contributions from Documentary Sources"
   - "A.3.1.DR:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 11767
-line_end: 11776
+line_start: 11930
+line_end: 11939
 dependencies:
   - "A.3.1.MR"
   - "A.3.1.QM"
@@ -24,7 +24,7 @@ keywords:
 
 | Anti-pattern | Repair |
 | --- | --- |
-| Six local sections become six ontology kinds. | Call them open navigation and keep each entry's existing kind. |
+| Treating the sections used to find contributions as kinds of contribution. | Establish each contribution’s kind from what the source says about it. Reorganising the sections need not change any of those claims (§4.1). |
 | Everything actionable becomes a Method candidate. | Require a reusable way-of-doing account; keep support, capability, evidence, and authority under their direct kinds. |
 | The package is reduced to a procedure. | Recover rationale, framing, intended use, inputs/results, support, evidence, and authority where they could change the answer, its grounds or a decision (§4.1.2). |
 | The whole package is copied for provenance. | Attach a bounded dependency slice to each Method/account and retain a source return to the package edition. |

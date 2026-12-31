@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.35.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.35 — Assess Generated or Discovered Results for Architecture Use"
-line_start: 93938
-line_end: 94257
+line_start: 94240
+line_end: 94559
 dependencies:
   - "A.22"
   - "A.6.M"
@@ -85,7 +85,7 @@ Next use: <supported use and any unresolved condition>
 Limit and return, if needed: <material limitation and how to resolve it>
 ```
 
-Stop there when another practitioner can make the intended next move safely. Only when result identity, branch evidence, or a receiving claim must be reidentified independently, extend those four facts into the optional `StructuralSynthesisDiscoveryAdequacyNote@Project` C.2.1 episteme:
+Work back from what a practitioner must establish to take that step safely. Stop here if the account and the sources, rules and skills available in time supply those grounds (§4). Only when result identity, branch evidence, or a receiving claim must be reidentified independently, extend those four facts into the optional `StructuralSynthesisDiscoveryAdequacyNote@Project` C.2.1 episteme:
 ~~~text
 StructuralSynthesisDiscoveryAdequacyNote@Project:
   resultRef:
@@ -163,7 +163,7 @@ An entry in `obtainingStructureRefs` resolves to an A.22 `U.Structure` with inde
 
 A proposal records a possible or intended organization. To say that this organization now obtains, identify the arrangement actually in use and the grounds for the claim. Supply `modalArchitectureClaimRef` when the proposed arrangement must be independently reidentified. A result, representation, publication item, graph, cluster or description supplies only the structural facts it establishes.
 
-**Adoption test.** After using C.35, another practitioner can state the four-line minimum or an equivalent sentence: the result, the organization concerned and whether the claim about it is established, refuted or unestablished, or presents a proposal, the supported next use and any unresolved condition, material limitation or required return. That practitioner can also distinguish claim content, an obtaining A.22 structure, its representation, and a publication-side object when those distinctions affect use. Additional identity, branch, Work, bearer, publication, evaluation, or next-claim detail appears only when the receiving use relies on it.
+**Adoption test.** Using only the account and what the next practitioner can draw on, reconstruct the four points in §1 in any equivalent wording. Recover the result, the organization concerned and whether the claim about it is established, refuted or unestablished, or presents a proposal, the supported next use and any unresolved condition, material limitation or required return. Use those grounds to justify the next step. In a search, distinguish finding one qualifying design from ruling out alternatives (§4). Where necessary, follow the references to distinguish claim content, an obtaining A.22 structure, its representation, and a publication-side object for that use. Additional identity, branch, Work, bearer, publication, evaluation, or next-claim detail appears only when the receiving use relies on it.
 
 **What C.35 buys in practice.** The practitioner can keep a useful generated or discovered result without treating it as authority for architecture claims. Architecture use attaches to the result; changing a rendering or file does not silently change the admitted claim, and admitting a carrier does not silently admit claim content.
 
@@ -217,7 +217,7 @@ Use the smallest sufficient path:
    - **Proposal.** Trace the proposed arrangement from what its users need to what its parts would have to supply. Compare their joint demands with the available means. State the constraints, known omissions and checks still needed. Identify the source of each input the commissioning decision depends on. If the proposal promises that a feature will still work, start from the existing arrangement. For example, trace how a user can obtain a service or connect two components. Repeat with the proposed arrangement under every condition the promise covers (C.34 §4). Check any requirements on the parts themselves, such as the location of mounting holes.
 4. When reliance depends on how the result arose, establish the operation and the history facts material to that use. Add the Method, independently admitted dated `U.Work`, and production, discovery-use or Work-to-change relation only when those claims are being made; retain the premises and evidence each requires. A rule can allow several results. To identify what a run returned, recover its output or establish the inputs and all conditions that determined it, including tie resolution and any random draws that mattered. If different outputs remain possible, a successful rerun can establish admissibility while leaving the original result open.
 5. Add bearer feasibility, realized structure, publication, archive or front policy, evaluation, measurement, decision, reusable-generator, or next-claim references only when the intended use relies on that claim. Use the pattern for that claim rather than copying its dossier into C.35.
-6. Stop when the receiver knows the supported next move and any unresolved condition, material limit or return. Materialize the optional full note only when those facts or their relied-on branch details need an independently reidentifiable result.
+6. Stop when the intended user can derive from the available grounds which next move the result supports, with any unresolved condition, material limit or required return (§1, Adoption test). Materialize the optional full note only when those facts or their relied-on branch details need an independently reidentifiable result.
 
 Use these patterns when their questions arise:
 
@@ -304,7 +304,7 @@ If the use additionally asserts an actual formal or world-side change, it cites 
 | Anti-pattern | Why it fails | Repair move |
 | --- | --- | --- |
 | LLM output as architecture | Plausible prose and a diagram may denote a modal architecture claim and its representation; neither supplies obtaining relation occurrences, an A.22 structure, bearer feasibility, decision, or realization. | Recover the proposal, adding claim identity when its use needs independent reidentification; distinguish the diagram and its correspondence when used. Use C.29 for an unresolved mathematical-representation choice, transfer, or reliance question. State the admission condition and return; C.32 can consume the modal proposal without actualizing it. Use `C.32.PAD` and `C.32.ADR` for decision and ADR claims. |
-| Pareto point as admission | A Pareto result records trade-off position under chosen criteria; its graph, table, or file is a neighboring representation or publication item, not architecture adequacy. | Name the result and the current next-use condition. Add search space, criteria, constraints, bearer boundary, and eval return only when the candidate use relies on them; then handle that use under `C.32`. |
+| Pareto point as admission | A Pareto result records trade-off position under chosen criteria; its graph, table, or file is a neighboring representation or publication item, not architecture adequacy. | Identify what the recipient needs to establish. If it depends on nondominance, check which feasible rivals the comparison rules out and which it leaves open (§4). Add search space, criteria, constraints, bearer boundary, and eval return only when the candidate use relies on them; then handle that use under `C.32`. |
 | One output as reusable-generator governance | A single generated output does not by itself establish claims about the reusable generator's method, mechanism suite, dataset, prompt policy, or refresh process. | Keep the one-case output in C.35 and open `E.20`, `G.1`, `G.10`, `G.11`, or another pattern that defines or constrains the reusable-generator claim. |
 | Cluster as module architecture | A cluster claim can expose co-change or dependency pressure while leaving functional-bearer semantics, interface substitutability, and obtaining relation occurrences unknown; its matrix or file does not settle that gap. | Recover the cluster result, extraction basis, observed and inferred content, unknowns, coverage, uncertainty, validation, and the representation correspondence required by its use. Keep unestablished claims about the existing organization unresolved and any proposed reorganization modal; handle modularity and reuse under `C.31` and candidate use under `C.32`. |
 | Transformation output as feasibility proof | A graph grammar or model-transformation Method can return a useful claim and representation while proving neither an actual `U.Transformation` nor an obtaining A.22 result structure. | Recover the result, source and result objects, transformation trace, preservation and loss, and the bearer boundary needed by the use. Include the Method, Work and attribution when those claims are current. Retain a relied-on representation correspondence and use C.29 for a remaining choice, transfer, or reliance question. Keep a proposed result organization in its architecture claim; cite A.22 only after its four discriminators resolve, and cite A.3.4 plus the Work-to-change or A.15.PROD claim for any actual change. |

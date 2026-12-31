@@ -6,12 +6,12 @@ section_id: "C.30.AD.BA:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.AD.BA/C.30.AD.BA__001_intro.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.30.AD.BA — Built-Asset Architecture Description and Reference Designation"
   - "C.30.AD.BA:intro — Intro"
-line_start: 82873
-line_end: 82896
+line_start: 83171
+line_end: 83194
 dependencies:
   - "A.1"
   - "A.10"
@@ -66,7 +66,7 @@ keywords:
 
 **What goes wrong if missed.** A rich model is treated as the asset or its architecture; a file or multi-view bundle is allowed to select structure or grant `U.View` membership; or a designation and a live data feed are asked to carry identity, occurrence, truth, and currentness claims that their direct relations do not establish.
 
-**What this buys.** An engineer can retrieve the intended asset or component, combine the relevant descriptions, and determine which architecture use their contents and freshness support. Actual asset relations, candidate claims and the descriptions of them remain distinguishable.
+**What this buys.** Work back from what the asset has to do in each mode to the connections that matter (§2). An engineer can then locate the relevant asset or component, combine descriptions for the same configuration and judge which conclusions their contents and freshness support. Actual asset relations, candidate claims and the descriptions of them remain distinguishable.
 
 **Not this pattern when.** Use `C.30` when the object is the direct architecture relation or bounded architecture claim, `C.30.AD` when no built-asset specialization is needed, and `C.30.ASV` when one structural view is under repair. Use the direct designation/reference, evidence, currentness, Work, decision, transformation, or causal-use pattern when that relation rather than built-asset architecture-description use is current.
 

@@ -6,12 +6,12 @@ section_id: "C.37:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37/C.37__011_rationale.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.37 — Select and Use Representations for One Action"
   - "C.37:10 — Rationale"
-line_start: 95060
-line_end: 95065
+line_start: 95362
+line_end: 95367
 dependencies:
   - "A.10"
   - "A.2.4"
@@ -38,7 +38,7 @@ keywords:
 
 ### C.37:10 - Rationale
 
-The receiving use is the smallest stable boundary shared across domains. Representation kinds, correspondence relations, view predicates, plan claims, Work records, mathematical objects, and decision results do not converge on one ontology, but practitioners repeatedly need the same action sequence over them: recover the direct result, state the relied-on claim and loss, establish its warranted use and required entry conditions, and select, decline, or stop. Selected inputs contribute to the receiving operation; obtain its action result through the receiving Method.
+The receiving use is the smallest stable boundary shared across domains. Representation kinds, correspondence relations, view predicates, plan claims, Work records, mathematical objects, and decision results do not converge on one ontology, but practitioners repeatedly need the same action sequence over them: recover the direct result, state the relied-on claim and loss, establish its warranted use and required entry conditions, and select the use, decline it or leave it unresolved (§4.3). An unresolved use need not stop an action with independent grounds. Selected inputs contribute to the receiving operation; obtain its action result through the receiving Method.
 
 `Co-use` is chosen instead of *composition* because the rows need not form a new whole. The same receiver may use them together while every candidate and relation retains its own identity, predicate, and return condition.
 

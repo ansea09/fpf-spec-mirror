@@ -6,12 +6,12 @@ section_id: "A.19:7"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19/A.19__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19 — CharacteristicSpace: Coordinates, State Predicates and Dynamics Hook (A.CHR‑SPACE)"
   - "A.19:7 — Common Anti-Patterns and How to Avoid Them"
-line_start: 40616
-line_end: 40648
+line_start: 40885
+line_end: 40917
 dependencies:
   - "A.10"
   - "A.15"
@@ -54,11 +54,11 @@ _The following are common modeling mistakes (“anti-patterns”) related to mea
 
 -   **“Same label ⇒ comparable.”**
     ✗ Assuming two `Ready` labels or two same-named coordinates are comparable across different reference schemes or planes.
-  ✓ Normalize into one declared target space. Cite an F.9 Bridge only when its predicate obtains between two F.17 local senses, state the bounded-use claim and reliance separately, and cite the applicable plane relation for a ReferencePlane crossing. Let CPM state the comparison scope, comparator, plane, and window.
+  ✓ Recover what each label means and the inputs it uses. For the same test, check the complete predicate (§5.1.8). Compare directly if §5.2.2.1 applies. Otherwise establish a common space by normalization and check which comparisons survive (§5.2.1.2), or state what basis is missing. Cite an F.9 Bridge only when its predicate obtains between two F.17 local senses, state the bounded-use claim and reliance separately, and cite the applicable plane relation for a ReferencePlane crossing. Let CPM state the comparison scope, comparator, plane, and window.
 
 -   **“Compare before common-space mapping.”**
     ✗ Comparing values directly across different scales, e.g. _Drift\_A = 5°C vs Drift\_B = 5°F_ as if they were the same.
-  ✓ **Normalize to common units first:** for drift expressed as a temperature difference, use ΔT_C = ΔT_F × 5/9. For absolute temperature values, apply the Fahrenheit-to-Celsius **NormalizationMethod** _m_(T_F) = (T_F - 32) × 5/9. Then compare the converted values of the same declared Characteristic. Always **normalize into one space** before comparing magnitudes.
+  ✓ **Identify what was measured before converting.** Choose a mapping for that Characteristic and check that it preserves the comparison you need (§5.2.1.2). For drift expressed as a temperature difference, use ΔT_C = ΔT_F × 5/9. For absolute temperature values, apply the Fahrenheit-to-Celsius **NormalizationMethod** _m_(T_F) = (T_F - 32) × 5/9. Then compare the converted values of the same declared Characteristic.
 
 - **“Checklist = method sequence.”**
   - Wrong: `Ready` means “do Step 1, then Step 2.”
@@ -73,7 +73,7 @@ _The following are common modeling mistakes (“anti-patterns”) related to mea
 - C.27 may flag: a rate or rate-change claim that needs base characteristic, scale and unit, time base or sampling window, transformation or finite-difference method, evidence, and admissible use.
 - A.19 governs CharacteristicSpace and Coordinate discipline; C.16 governs measurement construction and backing.
 - Non-admissible use: words such as velocity, acceleration, throughput, cadence, or recovery speed do not by themselves establish a Characteristic, Scale, or measurement method.
-- Use boundary: when the interpretation governs the claim, cite `baseCharacteristicRef`, the relevant measure reference, sampling window, construction method such as `DHCMethodRef`, and the C.16 measurement or construction relation reference; C.27 does not define a parallel measurement system.
+- Use boundary: when the interpretation governs the claim, cite `baseCharacteristicRef`, the relevant measure reference, sampling window, the method used to derive the rate or its change, and the C.16 measurement or construction relation reference. For a discipline-health reading, use `DHCMethodRef` for its measurement specification (C.16 §5.2, C.21); C.27 does not define a parallel measurement system.
 
 **A.19.ECS object-under-improvement evaluation construction relation.**
 

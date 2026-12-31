@@ -6,12 +6,12 @@ section_id: "A.19.SOURCE-SET-SPACE-SUBSTRATE:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SOURCE-SET-SPACE-SUBSTRATE/A.19.SOURCE-SET-SPACE-SUBSTRATE__009_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19.SOURCE-SET-SPACE-SUBSTRATE — Source-Set and Search/Outcome-Space Substrate"
   - "A.19.SOURCE-SET-SPACE-SUBSTRATE:5 — Archetypal Grounding"
-line_start: 41476
-line_end: 41543
+line_start: 41745
+line_end: 41812
 dependencies:
   - "A.0"
   - "A.15.7"
@@ -63,11 +63,11 @@ DistanceDefRef          = ArchiveNeighborhoodDistance@ed=4
 SpaceMetricRef          = ArchiveNeighborhoodMetric@ed=4
 ```
 
-The archive identifies the candidate members, and both space references resolve to the same declared `CharacteristicSpace`. The descriptor map and metric let the reader assess coverage by those members under the specified neighborhood rule. To rule out filling a gap, establish what excludes every candidate that could fill it. Use the allowed edits or transition rule to work back from the missing behaviour to possible preceding candidates (§4.8). Include several edits if the search permits them. If selection determines which parents can undergo those changes, follow the choices that actually enable them (C.40 §4.8.3). Check whether any such route starts from the available material. Include all the parents an edit needs and establish whether they can be available together. If every possible starting candidate has a property that the gap excludes and all available changes preserve it, even repeated use of those changes cannot fill the gap.
+The archive identifies the candidate members, and both space references resolve to the same declared `CharacteristicSpace`. The descriptor map and metric let the reader assess coverage by those members under the specified neighborhood rule. To rule out filling a gap, establish what excludes every candidate that could fill it. Use the allowed edits or transition rule to work back from the missing behaviour to possible preceding candidates (§4.5, step 1). Use §4.8 to identify any transition rule the claim relies on. Include several edits if the search permits them. If selection determines which parents can undergo those changes, follow the choices that actually enable them (C.40 §4.8.3). Check whether any such route starts from the available material. Include all the parents an edit needs and establish whether they can be available together. If every possible starting candidate has a property that the gap excludes and all available changes preserve it, even repeated use of those changes cannot fill the gap.
 
 #### A.19.SOURCE-SET-SPACE-SUBSTRATE:5.2 - Episteme
 
-In `TraditionComparisonSpace@ed=3` keep a profile unless another covers at least the same techniques with at most as many prerequisites and improves at least one of the two.
+When search and use favour different properties, check whether eliminating an alternative during search could discard the best outcome for the user (§4.5). Here the search compares techniques and prerequisites. The team wants to compare the effects of adopting them. In `TraditionComparisonSpace@ed=3` keep a profile unless another covers at least the same techniques with at most as many prerequisites and improves at least one of the two.
 
 
 ```text

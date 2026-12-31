@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.11.DUA.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.11.DUA — Make Advice and Evidence Demands Worth Their Burden"
-line_start: 65116
-line_end: 65492
+line_start: 65389
+line_end: 65765
 dependencies:
   - "A.10"
   - "B.5.2"
@@ -36,7 +36,7 @@ keywords:
 
 > **Tech name:** `DecisionUsefulAdvice`
 >
-> **Plain name:** make advice and evidence demands useful to the recipient's decision
+> **Plain name:** judge what advice or a request for evidence could help the recipient learn, decide or do, and at what cost
 >
 > **Type:** C-pattern
 >
@@ -363,8 +363,8 @@ The following conditions concern the advice being composed or examined. They req
 
 | Misuse | Consequence and repair |
 | --- | --- |
-| Advice restates a desired result | A criterion can help judge a proposal. If the recipient needs to devise one, take a property it must have. Which means at hand could supply it? Show how to begin. Identify any remaining gap ([§4.1](https://fpf.tools/C.11.DUA:4.1)). |
-| Limitation becomes a study order | State what is supported and compare attainable continuations. Check what the applicable rules or undertakings still oblige the recipient to do or establish (§5.3). |
+| Advice restates a desired result | A criterion can help judge a proposal. If the recipient must devise a proposal, trace what it must enable back to a property it needs. Try an available operation that could supply that property. Show how to begin and how to check the attempt. Identify any remaining gap ([§4.1](https://fpf.tools/C.11.DUA:4.1)). |
+| Limitation becomes a study order | State what the evidence supports. Check whether a rule or undertaking requires a finding, a particular procedure or both. Compare the permitted ways forward, including proceeding without a new study when allowed (§4.2, illustrated in §5.3). |
 | Uncertainty alone justifies investigation | Before committing resources, trace the claim or proposed action back to the condition in doubt. If it varied, what would follow? What could the inquiry reveal in time? When the question itself is still open, examine a source, attempt or proposed use ([§4.2](https://fpf.tools/C.11.DUA:4.2)). |
 | Cheapness substitutes for support | A convenient action is presented as validating its premise. Keep the claim boundary and examine whether a check could change the warranted use. |
 | Optional inquiry returns as a mandatory waiver | The reader finishes the choice and must then account for unused fields. Check whether the record is due (§4.4). Where it is optional, omit unused fields as in T0 (§5.2). |

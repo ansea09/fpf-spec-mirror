@@ -6,12 +6,12 @@ section_id: "C.40.JF:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JF/C.40.JF__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.40.JF — Qualify Dependencies and Joint Reachability"
   - "C.40.JF:5 — Archetypal Grounding"
-line_start: 106959
-line_end: 107005
+line_start: 107302
+line_end: 107348
 dependencies:
   - "A.10"
   - "A.15.9"
@@ -50,7 +50,7 @@ The last promise excludes just the joint refusal. It gives the departments a dif
 
 In this constructed case, Mira, an engineer-manager, is exploring better review contributions over four months. A human-development result identifies what she can already do under specified support. A separate access inquiry finds that some representative examples are unavailable. A small recovery test shows improved performance with permitted examples and feedback.
 
-The evidence concerns what Mira can do with the permitted material and help. For independent review, the team needs to establish whether Mira can obtain the necessary material and recognise what matters without the feedback. It can explore continued specialist support separately. Neither result yet selects an intervention. Return to §4.2 to identify which choice Mira must make before anyone selects material for her. If the point is to discover whether she has learned, first arrange a fresh review with the access the job will allow. Who identifies the difficulty and devises a check before any help arrives? Restoring her access alone might restore a performance she could already give.
+The evidence concerns what Mira can do with the permitted material and help. For independent review, the team needs to establish whether Mira can obtain the necessary material and recognise what matters without the feedback. It can explore continued specialist support separately. Neither result yet selects an intervention. Return to §4.2 to identify which choice Mira must make before anyone selects material for her. For a claim of learning, compare earlier and later work with comparable access, difficulty and help. Who identified the difficulty and devised a check before any hint? If present ability still matters and remains unclear, arrange a fresh review with the access the job will allow. Success now alone leaves her earlier ability open. Restoring her access alone might restore a performance she could already give.
 
 #### C.40.JF:5.3 - Data access does not complete an AI reachability claim
 

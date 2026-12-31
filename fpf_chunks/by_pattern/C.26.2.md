@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.26.2.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.26.2 — Enacted Distributed State Evidence"
-line_start: 74873
-line_end: 75231
+line_start: 75150
+line_end: 75508
 dependencies:
   - "A.10"
   - "A.15"
@@ -87,7 +87,7 @@ Recover the enacted pattern before asking how it arose:
 
 This separates two questions: what the collective was doing, and why it did so. The account need not posit an unexplained coordination residue.
 
-*What did the parts actually do? → Which connection made their contributions work together? → Where could parallel responses leave the same traces? → Were we ready together, and who could tell in time? → What could the recipient infer or do if the report lost that connection?*
+*Follow a contribution to the step that used it (§4.3.1). Try to explain the same traces without that connection. For joint readiness check when the conditions overlapped and whether the participants could recognise and use the occasion (§4.7). Before relying on a report, see which of these distinctions the recipient can recover (§4.4).*
 
 Identify the collective bearer, observed coordinated actions, supporting records and window (§§4.5–4.7). Use the shortest account that supports the conclusion. When the finding or decision depends on persistence, add what sustains the state, how support can decay and when to check again. If measurement or publication could affect the state, reconstruct its contribution with C.26.1. Keep the serious rival interpretations (§4.3), any loss and, where needed, its cause or remedy (§4.4), the minimal supported claim and its consequences for action. For a record see §4.8. Retaining a QL interpretation needs the further obstruction under C.26 §4.
 
@@ -139,7 +139,7 @@ If both are to change, follow the **proposed pairing** through to use. The new p
 
 **If the records have lost their links**, first check whether failures, retries and repeated deliveries are visible. Keep only matches allowed by identity, version, time and the handoff rule. Try to break the claimed connection while preserving the records. One feasible connected history and one feasible parallel history leave the distinction open. If both orders stopped on failure, C.26.1 §4.4.1 can settle a lower bound on conflicts even without names. To infer use, follow the actual choice. A conflict count cannot identify its chooser.
 
-For transfer, give the next developer the relation needed for the change. A count can be enough for a load limit. To reconsider a particular exclusion, preserve its input or a way to recover it, the applicable rule and the ground for the exclusion. Check whether the recipient can revise or replace the rule and obtain the missing trial. Distinguish that ability from actually resuming the search.
+For transfer, give the next developer the relation needed for the change. A count can be enough for a load limit. To reconsider a particular exclusion, preserve its input or a way to recover it, the applicable rule and the ground for the exclusion. From the recipient’s authority, access and time, trace a permitted way to revise or replace the rule and obtain the result the change needs. Use the applicable mechanism or existing records where they determine it. For a missing trial, identify how to run it in the required state (C.26.1 §4.4.1). Distinguish that ability from actually resuming the search.
 
 #### C.26.2:4.4 - Export-loss discipline
 
@@ -244,7 +244,7 @@ The pattern keeps four objects separate:
 
 Follow the use of the same object in each role. A record of a rule can guide action and become evidence about what someone saw. Establish separately whether the rule was applied and what effects followed. When the inquiry itself could have changed the answer, [reconstruct the operation](https://fpf.tools/C.26.1:4.4).
 
-#### C.26.2:4.10 - Case bank and near misses
+#### C.26.2:4.10 - Test the connection separately from its explanation
 
 **Which rival account could change the finding or the next action?** Try to reproduce the observations without the proposed connection. Then keep the connection but change the explanation. A reading can survive the second test even when the explanation fails. If your finding or advice depends on a difference that appears only under other conditions, look for an occasion that could reveal it. In [the cases in §5.2](https://fpf.tools/C.26.2:5.2), compare what you could report immediately with what you would need to establish separately.
 
@@ -348,7 +348,7 @@ It also biases authors to keep primary grounding in distributed cognition, team 
 
 ### C.26.2:9 - Consequences
 
-This pattern lets FPF discuss enacted collective states. It gives authors a way to use traces, routines, coordinated work, and export loss in one minimal claim.
+The evidence may establish a connection among the participants’ actions even when its cause remains open. Conversely, apparently coordinated actions can be independent responses. For joint work, distinguish evidence that the participants were ready together from evidence that someone could tell in time to start (§4.7).
 
 The cost is that many claims become narrower. Minimal evidence-bound claims are often more useful than confidently asserted claims that lack support.
 
@@ -362,7 +362,7 @@ Existing FPF patterns can carry parts of the support requirement, but no single 
 | --- | --- | --- | --- |
 | Who used the result, even if its form changed? | [Hutchins, How a Cockpit Remembers Its Speeds](https://pages.ucsd.edu/~ehutchins/documents/CockpitSpeeds.pdf) follows transformations across people and equipment. | In §4.3.1 follow the distinction into the next choice. A copied identifier can connect records without showing use. Reopen when another source could supply the same information. | Adapt the reconstruction. The cockpit study supplies no finding about another team. |
 | Has a routine changed or did someone depart from it once? | [Feldman and Pentland on routine and performance](https://socialecology.uci.edu/sites/socialecology.uci.edu/files/users/feldmanm/Feldman_and_Pentland_2003.pdf#page=14) and [Sailer, Loscher and Kaiser on interdependent routines](https://doi.org/10.1111/joms.12960). | In §§4.3.1 and 5.1 trace what guided the next performance and what became possible in related work. Reopen when the next participant, timing or handoff changes. | Adopt the two directions between understanding and performance. Adapt the comparison across routines. The project study establishes no general direction of effect. |
-| Would two successful substitutions work together? | [NIST/SEMATECH §5.2.1.2 on interactions](https://www.itl.nist.gov/div898/handbook/pri/section2/pri212.htm). | In §4.3.1 compare the two changes of rule and test the proposed pairing through to use. The fourth combination can cost another trial. It can reveal a dependence missed by both separate trials. | Adapt the interaction contrast for a performer and a rule. Recheck comparability if a combination cannot be tried or a previous trial changes the next. |
+| Would two successful substitutions work together? | [NIST/SEMATECH §5.2.1.2 on interactions](https://www.itl.nist.gov/div898/handbook/pri/section2/pri212.htm). | In §4.3.1 compare the two changes of rule and test the proposed pairing through to use. Derive what that pairing supplies from the available rule and the performer's means where possible (§5.1). A further trial can be worth its cost if a dependence still left open by the separate results could change the comparison. | Adapt the interaction contrast for a performer and a rule. Recheck comparability if a combination cannot be tried or a previous trial changes the next. |
 | Probe/export conditions can change or thin the state reading. | [Quantum-like modeling in biology with open quantum systems and instruments](https://www.sciencedirect.com/science/article/pii/S0303264720301994) / [arXiv](https://arxiv.org/abs/2010.15573) and [Open Systems, Quantum Probability, and Logic for Quantum-like Modeling in Biology, Cognition, and Decision-Making](https://www.mdpi.com/1099-4300/25/6/886). | Examine the probe/export effect under its ordinary subject account; retain QL only when C.26's separate obstruction test is met. | Adapt as secondary modeling support. |
 | Contextual judgment and previous judgments can alter the state being reported. | [Quantum Cognition](https://www.annualreviews.org/content/journals/10.1146/annurev-psych-033020-123501). | Treat surveys, interviews, reports, and dashboards as possible probes of enacted state, not faithful copies by default. | Use as probe/export caution with ordinary evidence routes. |
 | Some sequential data can be carried by classical instrument models. | [Quantum-like Cognition in Process Theories: An Analysis](https://arxiv.org/abs/2604.08604). | EDSE is a useful FPF evidence pattern; it does not establish that only QL formalism works. | Use as rival-model discipline. |

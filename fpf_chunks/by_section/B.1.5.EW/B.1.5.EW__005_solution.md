@@ -6,12 +6,12 @@ section_id: "B.1.5.EW:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.EW/B.1.5.EW__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.1.5.EW — Recover How Constituent Actions Enact Encompassing Work"
   - "B.1.5.EW:4 — Solution"
-line_start: 48280
-line_end: 48352
+line_start: 48549
+line_end: 48621
 dependencies:
   - "A.15.1"
   - "A.22.CGUS"
@@ -28,7 +28,7 @@ keywords:
 
 #### B.1.5.EW:4.1 - Choose an action and the work being explained
 
-Identify the action or encompassing work the recipient asks about and the interval relevant to its use. For an actual occurrence, ground the account in the performance. For a proposal, say what would occur under its conditions. When learners are to make an independent choice, leave the choice of action or whole in the assessed situation to them. A worked case from another situation can precede their attempt if it leaves that choice open. To assess unaided recognition, give them the situation before a cue that supplies the choice. For a lesson on analysing given work, the instructor may supply the starting point and assess the reasoning the learner performs.
+Identify the action or encompassing work the recipient asks about and the interval relevant to its use. For an actual occurrence, ground the account in the performance. For a proposal, say what would occur under its conditions. When learners are to make an independent choice, leave the choice of action or whole in the assessed situation to them. A worked case from another situation can precede their attempt if it leaves that choice open. For unaided recognition, look first for work that shows the learner’s choice before any cue supplied it. If that remains open and matters to the assessment, present the situation before giving such a cue. For a lesson on analysing given work, the instructor may supply the starting point and assess the reasoning the learner performs.
 
 Use ordinary verbs first. If the description gives only a name, take a moment when the job required a change, a finding or continued service. Find what each participant was doing, what they acted on or monitored, what the others could notice and how they actually responded (§5.1). Use a recording, an account from the participants or observation of the work. If only a plan survives, say which responses it calls for and leave actual performance open.
 

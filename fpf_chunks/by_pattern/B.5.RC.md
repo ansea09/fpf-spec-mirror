@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.RC.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.RC — Recover a Construction from Its Description"
-line_start: 54109
-line_end: 54351
+line_start: 54378
+line_end: 54620
 dependencies:
   - "A.6.3.RT"
   - "B.5"
@@ -234,7 +234,7 @@ Backward recovery and forward construction answer complementary questions. The b
 
 The method follows the construction's dependency structure. One intermediate object can support several later steps, and several objects can be required jointly. Preserving these relations makes the construction intelligible and helps divide its execution among performers. The receiving operation determines what a collaborator needs to supply.
 
-Construction and reasoning about properties remain connected. In the triangle case, the construction creates a common point and the circle properties establish equal sides. In the stand case, matching fittings permit assembly, while the loads on the joints and base or the carrying limit on the packed kit can lead to design revision. This relation warrants cooperating methods for construction recovery and argument recovery.
+A construction can supply an object whose properties we need to establish. The argument for a property can in turn justify the next operation or show where the construction must change (§§4.2, 4.5). In §5.1 the radii establish equality of the sides. In §5.2 the fit permits assembly, but the loads and the carrying limit can still call for a different design.
 
 B.5 coordinates these contributions within inquiry. C.39.INV develops a missing operation from the effect needed and the means at hand. C.29.2 develops a computational formulation, and A.6.3.RT prepares an operative expression.
 

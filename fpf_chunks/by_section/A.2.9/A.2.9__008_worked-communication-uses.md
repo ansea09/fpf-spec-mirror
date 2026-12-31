@@ -6,12 +6,12 @@ section_id: "A.2.9:5"
 section_title: "Worked Communication Uses"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.9/A.2.9__008_worked-communication-uses.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.2.9 — U.SpeechAct — Communicative Work and Its Intended Use"
   - "A.2.9:5 — Worked Communication Uses"
-line_start: 10388
-line_end: 10489
+line_start: 10551
+line_end: 10652
 dependencies:
   - "A.10"
   - "A.13"
@@ -53,7 +53,7 @@ When governance or gating depends on a particular communicative act, first ident
 
 **An example with two uses for one note.** An engineer sends an operator a change to the review threshold for a queue that holds up to 25 jobs. Reaching the threshold triggers a request for review. The operator needs to identify the new threshold and the next safe action. The engineer also wants to recover the reason for the change later.
 
-**At the console.** The note says to set the review threshold to 20 and leave the dispatch setting alone. The operator replies “Got it” but changes the dispatch setting. The reply establishes a response. Did the operator misunderstand the note or select the wrong control despite understanding it? Ask the operator to identify the intended setting and the next action before suggesting either. That tells you what the operator can identify now. For the earlier choice, look for what the operator saw and selected then. Use A.10 to assess the evidence and C.28 before attributing the change to the note.
+**At the console.** The note says to set the review threshold to 20 and leave the dispatch setting alone. The operator replies “Got it” but changes the dispatch setting. The reply establishes a response. Did the operator misunderstand the note or select the wrong control despite understanding it? The note names the review setting and rules out changing dispatch. For the earlier choice, look for what the operator saw, understood and selected then. If it also matters what the operator can identify now and existing work leaves that open, ask for the setting and the next action before suggesting either. The answer bears on present recognition. Use A.10 to assess the evidence and C.28 before attributing the change to the note.
 
 **When the engineer returns.** Why 20? Requesting review with five places left and requesting it at four fifths of capacity both give 20. For a capacity of 40, the first rule gives 35 and the second 32. Someone who can repeat the old instruction may still have to invent a rule for the new queue.
 

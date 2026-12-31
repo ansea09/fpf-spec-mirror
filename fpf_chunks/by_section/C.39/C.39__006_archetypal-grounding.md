@@ -6,12 +6,12 @@ section_id: "C.39:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:5 — Archetypal Grounding"
-line_start: 97357
-line_end: 97654
+line_start: 97669
+line_end: 97966
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -142,7 +142,7 @@ Apply §4.3.4.16 to the relaxed lengths. Allow for movement of the stop, placeme
 
 For a batch, compare the longest with the shortest. Comparing each with one sample could miss deviations of opposite signs. To rely on the method again, bound the spread over the intended conditions.
 
-**Back to devising methods.** The common cut was both a starting operation and a reason to trust the match. Keeping it in every design would hide the separate cuts. Insisting on the original justification would reject them even if I could make them. Changing the way I generate methods and the way I judge them together opens a family I can build and justify. To predict a habitual approach, try varying the operation and its grounds separately in another task.
+**Back to devising methods.** The common cut was both a starting operation and a reason to trust the match. Keeping it in every design would hide the separate cuts. Insisting on the original justification would reject them even if I could make them. Changing the way I generate methods and the way I judge them together opens a family I can build and justify. For a prediction about a habitual approach, look across tasks where the maker could vary the operation and its grounds separately. If the prediction matters and the evidence is inconclusive, try another such task.
 
 **Turning a distinction into an action (§4.3.4.12).** What could first reveal a difference and then make a correction depend on it?
 
@@ -172,7 +172,7 @@ For odd `k`, repeat B then A a full cycle. For even `k`, omit the last A. We sti
 
 For example, in “find one setting that fits both observations”, each observation restricts a free setting to an interval. Intersect the intervals by taking the larger lower bound and the smaller upper bound. For closed intervals, a common setting exists exactly when those bounds meet or are in order and the interval between them contains a permitted, attainable setting. When every listed trial has failed, did the list exhaust the equipment’s settings or only the trials made so far?
 
-**Back to the ways of thinking.** Choosing, deriving and trying can produce the same first moves. What happens after the familiar choices fail? Check what the writer meant by the list and what the performer did with it (§4.3.4). One may need help noticing the opportunity to devise a method, another practice with the operation itself. Look again on unfamiliar work while the choice is still open.
+**Back to the ways of thinking.** Choosing, deriving and trying can produce the same first moves. What happens after the familiar choices fail? Check what the writer meant by the list and what the performer did with it (§4.3.4). One may need help noticing the opportunity to devise a method, another practice with the operation itself. To distinguish them, look for an unaided attempt followed by work with the question supplied. Use unfamiliar work with the choice still open if earlier evidence cannot settle the training need.
 
 #### C.39:5.6 - What must stay the same when we change a rule?
 
@@ -317,9 +317,9 @@ Now suppose the team never planned a review. A question arises later about the m
 * **What can happen next.** Compare “We need both inputs to start” with “We can start with one and need both for the final check.” “Either order works …” leaves a choice. “While both run …” needs separate grounds for overlap. “On this occasion …” selects a history.
 * **What explains a result.** “What brought this about?”, “On what evidence?” and “To achieve what?” separate three readings of “why?”. “After …” gives temporal order. “Because …” needs grounds for the particular causal or evidential connection.
 
-**Does the size of a shift tell us when to mark it?** A catalogue grades coverage by the set of named tests included in an account, ordered by set inclusion. A table compares the results in rows headed “A alone” and “All ten tests”. The headings show the jump, with no extra connective. Now suppose all labour records are available and each hour is charged once. Read “Nine tests are complete. Report the labour spent so far.” Can the reader tell whether to count work on the tenth? If the account covers only completed tests, say “For the nine completed tests, sum the hours charged to each.” If it covers all ten, say “Across all ten tests, include any hours already spent on the unfinished test.” Even an adjacent shift can go unnoticed. Name the coverage where it first changes what to count. Conversely, “Forecast the labour for all ten tests” already identifies the coverage. If the remaining work is unknown, obtain a basis for estimating it. An extra marker cannot supply the estimate.
+**Does the size of a shift tell us when to mark it?** A catalogue grades coverage by the set of named tests included in an account, ordered by set inclusion. A table compares the results in rows headed “A alone” and “All ten tests”. The headings show the jump, with no extra connective. Now suppose all labour records are available and each hour is charged once. Read “Nine tests are complete. Report the labour spent so far.” If hours have already been spent on the tenth, the sum for completed tests and the sum for all tests differ by those hours. Unless the scope is settled elsewhere, the instruction leaves both readings open. If the account covers only completed tests, say “For the nine completed tests, sum the hours charged to each.” If it covers all ten, say “Across all ten tests, include any hours already spent on the unfinished test.” The two sets can be adjacent in the inclusion order. Name the coverage where it first changes what to count. Conversely, “Forecast the labour for all ten tests” already identifies the coverage. If the remaining work is unknown, obtain a basis for estimating it. An extra marker cannot supply the estimate.
 
-**Which methods can we reconsider?** Start with the set of possible situations and the set of methods we can guarantee. “We have narrowed what might be happening. Because we need a method that works in every remaining case, we can now reconsider methods ruled out only by the cases we excluded.” The words “in every” explain why the set of guaranteed methods can grow or stay the same as the set of situations shrinks. Shorten “works in every remaining situation” to “works”. Can the reader still tell from the rest of the text which situations the method has to cover?
+**Which methods can we reconsider?** Start with the set of possible situations and the set of methods we can guarantee. “We have narrowed what might be happening. Because we need a method that works in every remaining case, we can now reconsider methods ruled out only by the cases we excluded.” The words “in every” explain why the set of guaranteed methods can grow or stay the same as the set of situations shrinks. Shorten “works in every remaining case” to “works”. If the surrounding text still requires a guarantee over the remaining cases, it supplies the missing “every”. On its own, “works” could mean success in at least one case. Removing that case can lose the method (§4.3.5).
 
 **What work can a single word do?** “For example” introduces an illustration. “Suppose” invites a temporary assumption, which could also open a case of a proof. “That is” offers a restatement. “Then” can put events in time or order a discussion. In the press inquiry, “Back to this casing” identifies the question we are resuming. “This also settles …” can point to a second use of the reading.
 

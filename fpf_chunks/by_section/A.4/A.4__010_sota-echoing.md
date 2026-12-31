@@ -6,12 +6,12 @@ section_id: "A.4:9"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.4/A.4__010_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.4 — Compare a System's Intended Design with Its Operating Conditions"
   - "A.4:9 — SoTA-Echoing"
-line_start: 15816
-line_end: 15831
+line_start: 15987
+line_end: 16002
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -32,7 +32,7 @@ keywords:
 
 **Practice question.** How can an operating observation answer a design question while keeping the original criterion or prediction clear, matching the operating conditions and leaving any change for a separate decision?
 
-**Which comparison can settle the question of use?** The NASA *Systems Engineering Handbook*, Rev. 2, NASA/SP-2016-6105, [§2.4](https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/) distinguishes verification against specified requirements from validation in the intended environment. Retain the two questions. Knowing which comparison a test passed still leaves open what that pass predicts for the enclosing System. Adapt the approach in A. Levenchuk, *Systems Engineering*, R8, chs. 3 and 8. In §4, step 1, link the tests across scales from the start. This costs an observation of the whole in use where the inference from the local test is in doubt. It can expose a mistaken expectation even when the supplier has met every commitment.
+**Which comparison can settle the question of use?** The NASA *Systems Engineering Handbook*, Rev. 2, NASA/SP-2016-6105, [§2.4](https://www.nasa.gov/reference/2-0-fundamentals-of-systems-engineering/) distinguishes verification against specified requirements from validation in the intended environment. Retain the two questions. Knowing which comparison a test passed still leaves open what that pass predicts for the enclosing System. Adapt the approach in A. Levenchuk, *Systems Engineering*, R8, chs. 3 and 8. In §4, step 1, link the tests across scales from the start. Follow the part’s contribution to its use in the whole. Could the whole still fail within the stated range even with that contribution and all other assumptions satisfied? One such possibility defeats the guarantee. Evidence from operation can establish what actually happened and expose a mistaken expectation even when the supplier has met every commitment.
 
 For a quantitative requirement near a measurement limit, the competing answers are simple acceptance and guarded acceptance. [JCGM 106:2012, §§8.2–8.3](https://www.bipm.org/en/doi/10.59161/jcgm106-2012) supplies both: simple acceptance compares the measured value directly with the tolerance; guarded acceptance narrows the acceptance region to reduce false acceptance. The former is a suitable choice when the parties accept its risk and the measurement uncertainty is adequate for their purpose. The latter can cost more false rejections. Neither changes the specified tolerance itself.
 

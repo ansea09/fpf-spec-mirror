@@ -6,12 +6,12 @@ section_id: "E.23.CAE:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23.CAE/E.23.CAE__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.23.CAE — Capability Access and Expression Differential Probe"
   - "E.23.CAE:1 — Problem frame"
-line_start: 142164
-line_end: 142195
+line_start: 142620
+line_end: 142651
 dependencies:
   - "A.15.7"
   - "A.15.8"
@@ -39,7 +39,7 @@ keywords:
 
 **First useful move.** State the case in ordinary language:
 
-> This holder has a qualified capability claim or prior result for this Work family under these conditions. Describe what happened under the present demand and what, if anything, fell short. Before choosing more development, compare available observations under a qualified reference condition and under the present demand. Reuse them when the holder, relevant conditions, update state and evidence requirements match the receiving question. A separately commissioned fresh attempt or independent observation is due on its own terms. For the diagnostic conclusion, obtain the missing safe contrast, without further development, and identify what it distinguishes. Report which failure came first when the observations establish an order. If that reference cannot be obtained, return the missing basis or an unresolved disposition.
+> This holder has a qualified capability claim or prior result for this Work family under these conditions. Describe what happened under the present demand and what, if anything, fell short. First compare what the demand requires with the qualified range and the available support (§4.1). For a question about changed performance, compare available observations under a qualified reference condition and under the present demand. Reuse them when the holder, relevant conditions, update state and evidence requirements match the receiving question. A separately commissioned fresh attempt or independent observation is due on its own terms. Derive what each remaining explanation predicts. Obtain a further safe contrast without development only where the difference can help settle the open question. Report which failure came first when the observations establish an order. If a needed reference cannot be obtained, return the missing basis or an unresolved disposition.
 
 **First useful result.** Return the controlled observations, one or more qualified differential dispositions, the competing explanations still relevant to the inquiry, the limits of the result, and candidate routes to the patterns or domain Methods that could receive it. The disposition can inform a later choice. It does not choose or authorize the next Work or establish that the Work was performed. The probe result alone does not establish hidden memory or a causal mechanism. Either claim needs further grounds specific to this holder.
 

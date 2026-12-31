@@ -6,12 +6,12 @@ section_id: "A.15.10:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.10/A.15.10__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.10 — Resume Work"
   - "A.15.10:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 38051
-line_end: 38061
+line_start: 38318
+line_end: 38328
 dependencies:
   - "A.15"
   - "A.15.5"
@@ -36,5 +36,5 @@ keywords:
 | Retain everything in a separate report | Preparation, reading and synchronization displace the work. | Keep only the threatened contributions in existing working material. |
 | Trust the old account as present state | A changed input, tool or physical condition invalidates continuation. | Inspect the dependencies that can change the next use. |
 | Restart all work after any doubt | Valid results and effort are discarded. | Return to the last reliable point and revise the affected part. |
-| Equate delivery with a usable handoff | The receiver lacks a rule, access or capability needed to act. | Restore that contribution and test understanding through useful continuation when needed. |
+| Equate delivery with a usable handoff | The receiver lacks a rule, access or capability needed to act. | Restore what is missing and derive the next step from what the recipient will have (§4.6). Use actual continuation to check understanding when needed. |
 

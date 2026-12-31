@@ -6,12 +6,12 @@ section_id: "A.3.1.CC:5"
 section_title: "Archetypal Grounding - Representation Difficulty in SSFD"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.CC/A.3.1.CC__007_archetypal-grounding-representation-difficulty-in-ssfd.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.1.CC — Check the Coherence of a Method Claim"
   - "A.3.1.CC:5 — Archetypal Grounding - Representation Difficulty in SSFD"
-line_start: 12412
-line_end: 12463
+line_start: 12575
+line_end: 12626
 dependencies:
   - "A.10"
   - "A.15.8.MS"
@@ -51,7 +51,7 @@ A.15.8.MS supplies the current conversion table used in `W-Disc-1`.
 
 The trial evidence records that `Reviewer-17` compared the readings in common units and stopped release. Inspection of `REP-UR-Flow-4`, however, shows identification followed directly by tolerance comparison. It omits normalization. The construction claim, description claim, support edition, and observed Work agree within this slice. The contradicted claim is the `C37-UR-Flow-4` exposure claim for its action. This one use needs no C.37.MP profile.
 
-Return `CORR-C37-UR-1` to the owner of the flow representation and its use row. For the commissioned pre-release review, restore the normalization step before tolerance comparison and show where an unresolved mismatch stops release. Recheck that a reviewer using this representation can recover both decisions. If the owner retains the view for a smaller task, identify that task in the row. The original reviewer still needs a qualifying guide or an agreed change to the commission. Preserve `M-Unit-Review-1`, MethodDescription edition 4, `W-Disc-1`, its task result and the conversion-table support result. The trial establishes what this reviewer did with the help actually available.
+Return `CORR-C37-UR-1` to the owner of the flow representation and its use row. For the commissioned pre-release review, restore the normalization step before tolerance comparison and show where an unresolved mismatch stops release. Follow the permitted paths. Each tolerance comparison must come after normalization, and every unresolved mismatch must lead to a stop before release. If the owner retains the view for a smaller task, identify that task in the row. The original reviewer still needs a qualifying guide or an agreed change to the commission. Preserve `M-Unit-Review-1`, MethodDescription edition 4, `W-Disc-1`, its task result and the conversion-table support result. The trial establishes what this reviewer did with the help actually available.
 
 | If the observed defect were instead... | Owner to reconsider | Result not to change automatically |
 | --- | --- | --- |
@@ -71,5 +71,5 @@ Consider a separate trial. A service receives a pair of readings, one in degrees
 
 Reports 1 and 2 allow the reviewer to have converted a reading. Reports 1 and 3 allow the service to have converted it. Reports 2 and 3 allow a comparison of the original numbers without conversion. By §4.4.1, accepting all three would require the readings at comparison to have both matching and different units.
 
-Each pair admits a common history, so removing any one report restores consistency. Which report needs correction? Recover the values and units at delivery and at comparison for that run. Suppose independent records show the same correctly converted pair in kelvins at both points. Report 2 is wrong. The service supplied the conversion before the reviewer received the readings. The numerical comparison may still be correct. To find out whether the reviewer would notice the need to convert, arrange another trial in which the reviewer receives the original labelled readings without being told to check for a mismatch (A.3.1.WT:4.1.2).
+Each pair admits a common history, so removing any one report restores consistency. Which report needs correction? Recover the values and units at delivery and at comparison for that run. Suppose independent records show the same correctly converted pair in kelvins at both points. Report 2 is wrong. The service supplied the conversion before the reviewer received the readings. The numerical comparison may still be correct. This run leaves open whether the reviewer can spot a mismatch unaided. If that matters, look first for a record of the reviewer’s response to readings in different units, with the original labels and no hint. Observe another such attempt only if needed (A.3.1.WT:4.1.2).
 

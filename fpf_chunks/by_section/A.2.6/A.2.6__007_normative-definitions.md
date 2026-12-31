@@ -6,12 +6,12 @@ section_id: "A.2.6:6"
 section_title: "Normative Definitions"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.6/A.2.6__007_normative-definitions.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.2.6 — Unified Scope Mechanism (USM): Test Scope Membership and Combine Scopes"
   - "A.2.6:6 — Normative Definitions"
-line_start: 7966
-line_end: 8188
+line_start: 8129
+line_end: 8351
 dependencies:
   - "A.1.1"
   - "A.15.1"
@@ -239,7 +239,7 @@ These guard conditions accompany the scope membership test. B.3 applies when an 
 
 **Meaning.** The set of `U.ContextSlice` where a **publication** (a view, card, or lane about some object or morphism) is **admissible for use** within its underlying Claim scope or Work scope.
 
-**Relation to other scopes (normative).**
+**Relation to other scopes (normative).** Compare scopes on common slices (§7.2). An audience restriction can narrow use on those slices. Adding an audience selector to a schema changes the slices themselves (§6.1).
 * For use of **a view relying throughout on claim `c` in episteme `E`**:
   `PublicationScope(view_E) ⊆ ClaimScope(c)`.
 * For use of **a view relying throughout on a qualified holder-ability claim `C`** for work admission:

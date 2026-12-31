@@ -6,12 +6,12 @@ section_id: "C.24:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.24/C.24__009_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.24 — Plan Tool or Service Calls for a Fixed Action (C.Agent-Tools-CAL)"
   - "C.24:7 — Conformance Checklist"
-line_start: 73507
-line_end: 73520
+line_start: 73784
+line_end: 73797
 dependencies:
   - "A.10"
   - "A.15"
@@ -54,5 +54,5 @@ keywords:
 8. A `CheckpointReturn` states tested Methods, evidence, burned and residual budget, next action, and commit trigger.
 9. For claims of execution, receipt or use, are the corresponding grounds available (ATC-5), including those for replay if needed?
 10. A causal action-use branch uses the current C.28 question, support-component, and support-result contract and grants no downstream authority.
-11. The ordinary quick path remains readable without ontology or assurance apparatus.
+11. From the quick card (§4.6) and the stated terms of the job, recover what fixes the action, how the calls can deliver it within the limits and who can act on the replies. Trace any missing step to §4.1. For an ordinary plan this should require no separate ontology or assurance account.
 

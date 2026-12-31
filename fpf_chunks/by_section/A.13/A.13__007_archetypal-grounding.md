@@ -6,12 +6,12 @@ section_id: "A.13:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.13/A.13__007_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.13 — The Agential Role & Agency Spectrum"
   - "A.13:5 — Archetypal Grounding"
-line_start: 33153
-line_end: 33203
+line_start: 33420
+line_end: 33470
 dependencies:
   - "A.10"
   - "A.12"
@@ -67,7 +67,7 @@ The same ontology works for a thermostat, a predictive controller, a learning Sy
 
 To decide whether calibration will meet a deadline, start with the residual error allowed at that time. Which readings, update rule and uncertainty bound could establish it? Identify control and assignment separately when you also need to attribute the actions. Consider one installed `SensorArray-S7`, admitted as a System. This constructed case supplies its local `IndustrialProcessAdaptiveController` criterion and obtaining assignment: S7 detects deviation from a reference signal, selects a permitted offset update or stops calibration on an invalid input, and has the designation and enabled connection for that control. Those premises establish the agency core. The additional question is what its bench profile shows and whether calibration reaches residual error at most 0.1 °C within three minutes.
 
-The measurement definitions and observations below are stipulated case inputs. The raw indication is `z` and the reference value is `r`. Their observed difference `z - r` is a constant 0.6 °C for this test. The controller stores an estimate `b` of that offset and predicts the indication as `z_hat = r + b`. Its current residual is the observed difference minus the stored estimate, `z - r - b`. The admitted `OffsetUpdateMethod-3` reads that reference, checks the allowed update and commits the new offset once per minute. Assume storage without rounding for the three recorded updates and the two further updates we will consider. The rule is
+The measurement definitions and observations below are stipulated case inputs. The raw indication is `z` and the reference value is `r`. Their observed difference `z - r` is a constant 0.6 °C for this test. The controller stores an estimate `b` of that offset and predicts the indication as `z_hat = r + b`. Its current residual is the observed difference minus the stored estimate, `z - r - b`. The admitted `OffsetUpdateMethod-3` reads that reference, checks the allowed update and calls for a commit at the end of each minute from the start of calibration. In this run the first three commits occur on schedule. Assume storage without rounding for the three recorded updates and the two further updates we will consider. The rule is
 
 `b_next = b + 0.5 * (z - r - b)`.
 

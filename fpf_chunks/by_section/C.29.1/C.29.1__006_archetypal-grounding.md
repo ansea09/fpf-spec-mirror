@@ -6,12 +6,12 @@ section_id: "C.29.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.1/C.29.1__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.29.1 — Mathematical Result Transfer"
   - "C.29.1:5 — Archetypal Grounding"
-line_start: 80084
-line_end: 80312
+line_start: 80382
+line_end: 80610
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -151,7 +151,7 @@ A calculation accepts positive rational settings x and needs `|x² − 2| ≤ 0.
 
 The inclusion of the rationals in the reals retains their equality, order, addition and multiplication. The larger domain also contains limits of rational sequences that have no rational limit. This supplies new mathematical objects without merging distinct rational inputs. The needed return is still a rational setting satisfying the original inequality.
 
-Compute rational bounds:
+The root lies between 1 and 2. Over that interval a step of 0.001 changes the square by at most 0.004, since the change is the step times the sum of the endpoints of the step. So a neighbouring grid point meets the tolerance on the square. On this grid look for the last point whose square is below 2. Squaring preserves order here, so compare the square of the middle point with 2 and keep the half containing the change (compare C.29.2 §5.2). Check that point and the next:
 
 ~~~text
 1.414² = 1.999396 < 2

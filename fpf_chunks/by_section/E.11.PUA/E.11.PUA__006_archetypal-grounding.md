@@ -6,12 +6,12 @@ section_id: "E.11.PUA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.PUA/E.11.PUA__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.11.PUA — Apply a Selected Pattern and Use Its Result in the Original Work"
   - "E.11.PUA:5 — Archetypal Grounding"
-line_start: 128841
-line_end: 128924
+line_start: 129302
+line_end: 129385
 dependencies:
   - "A.13"
   - "A.15"
@@ -38,7 +38,7 @@ keywords:
 
 #### E.11.PUA:5.1 - Episteme result: a usable problem card
 
-A team has a vague recurring pump-failure concern and asks whether it can be articulated well enough to guide later method selection. For a first attempt the team can say, "Use C.22.2 to make a usable problem card," then ask who needs the pump to do what. Suppose the crew needs a minimum flow throughout a filling cycle. Look in the filling procedure for the intended flow and when it matters. If the minimum for successful filling is unclear, vary the flow in a model or an authorised trial and check when filling can still proceed as intended. Treat an estimate from those cases as provisional. Compare the readings with the estimated minimum for filling. Allow for uncertainty in both the readings and the estimate. Check any agreed minimum separately over the period it covers. If the team later tests a remedy, compare performance before and after it under comparable conditions. Check which cycles and intervals the readings cover. To claim success throughout a cycle, account for the gaps between readings. A low reading can justify investigating the meter as well as the pump. State the bounded concern, affected entity, obstacle, stakes, criterion, evidence state and next use. Those contents can leave the exact C.22.2 `ProblemCard` episteme and `selectedPatternApplicationFlowResult` position recoverable without stating or recording either one. Name them explicitly only when a nearby kind confusion or named reliance requires replay; C.22.2 and C.2.1 still govern the episteme.
+A team has a vague recurring pump-failure concern and asks whether it can be articulated well enough to guide later method selection. For a first attempt the team can say, "Use C.22.2 to make a usable problem card," then ask who needs the pump to do what. Suppose the crew needs a minimum flow throughout a filling cycle. Look in the filling procedure for the intended flow and when it matters. If the minimum for successful filling is unclear, vary the flow in a model or an authorised trial and check when filling can still proceed as intended. Treat an estimate from those cases as provisional. Compare the readings with the estimated minimum for filling. Allow for uncertainty in both the readings and the estimate. Check any agreed minimum separately over the period it covers. Check which cycles and intervals the readings cover. To claim success throughout a cycle, account for the gaps between readings. A low reading can justify investigating the meter as well as the pump. State the bounded concern, affected entity, obstacle, stakes, criterion, evidence state and next use. The card can direct the team to check the meter before choosing a remedy. A later comparison of performance before and after a remedy under comparable conditions answers a different question. Those card contents can leave the exact C.22.2 `ProblemCard` episteme and `selectedPatternApplicationFlowResult` position recoverable without stating or recording either one. Name them explicitly only when a nearby kind confusion or named reliance requires replay; C.22.2 and C.2.1 still govern the episteme.
 
 If the card did not exist before this exercise and the team claims that the drafting episode first constituted it, identify the dated drafting `U.Work`, the card's C.2.1 identity rule, the actual changes, and the local A.15.PROD entity-identity-inception claim. That claim establishes the card's Work-attributed inception, not by itself that the card is this PUA use's result.
 

@@ -6,12 +6,12 @@ section_id: "A.19.SelectorMechanism:8"
 section_title: "Common Anti-Patterns and How to Avoid Them — informative"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SelectorMechanism/A.19.SelectorMechanism__010_common-anti-patterns-and-how-to-avoid-them-informative.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19.SelectorMechanism — Selection Kernel"
   - "A.19.SelectorMechanism:8 — Common Anti-Patterns and How to Avoid Them — informative"
-line_start: 44919
-line_end: 44932
+line_start: 45188
+line_end: 45201
 dependencies:
   - "A.19.CHR"
   - "A.19.CN"
@@ -45,7 +45,7 @@ keywords:
 | A summary score decides. | Obtain scores upstream. Compare under the declared rule. Use the returned relations for selection. Keep other summaries as reports. |
 | A missing value passes. | Apply the declared restricted use or abstain. |
 | Select computes comparisons, or one binary result stands for a batch. | Recover the upstream pair and producing application for every required result. Check coverage against the criteria. |
-| A token union survives a change to the basis, pair, eligibility, predicate, scope, slices, plane, window or conditions. | Establish a fresh selection. Recompute affected comparisons. |
+| A token union survives a change to the basis, pair, eligibility, predicate, scope, slices, plane, window or conditions. | For a new `Select` application, recheck the required pairs and their coverage. Reuse comparisons that still qualify. Obtain any missing required comparison or abstain (§4.1). |
 | SelectionSlot includes replay data or telemetry. | Bind use conditions on the application. Preserve the selected set alone in the result. Govern publication and telemetry separately. |
 
 ---

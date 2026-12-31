@@ -6,12 +6,12 @@ section_id: "C.39.WA:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WA/C.39.WA__013_relations.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.WA — Develop an Account of the Whole Subject"
   - "C.39.WA:12 — Relations"
-line_start: 100468
-line_end: 100480
+line_start: 100811
+line_end: 100823
 dependencies:
   - "C.20"
   - "C.39.QR"
@@ -27,9 +27,9 @@ keywords:
 - A.14, B.1.5, C.2.1 and C.20 govern different constructions of wholes.
 - C.3/C.3.1 and A.3.1 distinguish kind relations and Method variation from composition.
 - C.29/C.29.1 govern mathematical representation and returned inference.
-- C.39/C.39.RO supply construction and generalization; E.4.CM applies them to framework publication.
+- Use C.39 to develop a way to obtain the result and C.39.RO to work out what can be reused across a wider class of tasks. E.4.CM applies these methods to framework publication.
 - F.0.2.RC supplies source-coverage reconstruction and affected refresh.
-- C.41 with OF/UA/SR/QC supplies selection, fitting, execution, reconciliation and qualification of the attention aid.
+- Use C.41 to choose checklist questions, C.41.OF to fit them to the occasion and C.41.UA to act on the answers. Use C.41.SR to reconcile findings across contributions and C.41.QC to check the criteria and the means of answering.
 - F.19 repairs wording whose meaning or contribution obstructs the account.
 - Library.Reference:6 explains the different structures needed to select the relevant levels and layers.
 

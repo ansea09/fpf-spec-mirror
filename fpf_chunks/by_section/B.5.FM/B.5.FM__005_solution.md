@@ -6,12 +6,12 @@ section_id: "B.5.FM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.FM/B.5.FM__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.FM — Construct a Model for the Question"
   - "B.5.FM:4 — Solution"
-line_start: 55017
-line_end: 55114
+line_start: 55286
+line_end: 55383
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -118,7 +118,7 @@ When a discrepancy has several possible explanations, retain those possibilities
 
 #### B.5.FM:4.6 - Apply the result and choose the continuation
 
-Return to the choice while it is still open. Which assumption in the calculation could the proposal itself invalidate? Follow its consequences back to the planner (C.43 §4.1.1). For a stock, compare cumulative withdrawals and losses by each time with initial stock and usable arrivals by then, including returns that can be used again. Check the order when events share a recorded time. A final balance can hide an earlier shortfall.
+Return to the choice while it is still open. Trace the proposed change through the interactions in the model. Which assumption could it invalidate, and when would that change the conclusion? Follow its consequences back to the planner (C.43 §4.1.1). For a stock, compare cumulative withdrawals and losses by each time with initial stock and usable arrivals by then, including returns that can be used again. Check the order when events share a recorded time. A final balance can hide an earlier shortfall.
 
 If an inference remains open, tell the specialist which conclusion, explanation or decision needs the missing contribution (A.15.9). Keep the assumptions and reasons for the model choice when others will revise it (C.39, C.36.RP).
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.ACS.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.ACS — Architecture Characteristic Criteria Set"
-line_start: 89292
-line_end: 89588
+line_start: 89594
+line_end: 89890
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -122,7 +122,7 @@ What goes wrong if C.32.ACS is missed: the team says that the architecture shoul
 
 The practitioner can narrow catalogue or starter material to criteria that matter to the assessment or choice, with optimization indicators distinguished from binding constraints and safeguards against proxy loss.
 
-Adoption test: after using C.32.ACS, the project can name the few rows that drive optimization, the guardrail rows that protect against loss, and the bearer, scale, proxy risk, receiving use, and reopen condition for each live row.
+**Can the project use the criteria?** Identify what would disqualify a design. Apply the binding limits first. Trace which differences would guide an improvement or affect the preference among qualifying designs (§§4.2–4.3). Identify which rows protect against loss and which only help interpret a result. For each row in use, identify the bearer, scale, proxy risk, receiving use and reason to reopen it.
 
 Not this pattern when the current work is choosing the holon-family starter pack, modeling a Q-Bundle, validating a measurement method, designing an eval program, synthesizing candidates, comparing or selecting candidates, choosing locally, declaring a selected-set result, publishing it to an audience, or deciding the project architecture.
 
@@ -249,7 +249,7 @@ The row prepares improvement work. It does not carry a claim outside its declare
 
 ### C.32.ACS:6 - Kind and Receiving-Claim Boundary
 
-C.32.ACS governs project criteria-set construction for architecture improvement. It does not govern:
+C.32.ACS governs project criteria-set construction for assessing or improving an architecture. It does not govern:
 
 - holon-family starter packs, governed by `C.32.HCS`;
 - architecture-characteristic eval programs, governed by `C.32.ACE`;
@@ -285,10 +285,10 @@ C.32.ACS governs project criteria-set construction for architecture improvement.
 |---|---|---|
 | `CatalogueCopyAsCriteriaSet` | A project imports a long list of ilities and treats the list as architecture guidance. | Use HCS for starter heads, then build ACS rows, mark optimization indicators, and keep guardrails and context-only rows separate. |
 | `TooManyOptimizationIndicators` | Dozens of rows drive optimization at once. | Which rows guide the next change or affect the preference among eligible alternatives (§4.3)? Check each proposed reduction with earlier omissions still in force (§4.2, step 5). Classify the others by their use; preserve every binding constraint and necessary guardrail, regardless of the core size. |
-| `FunctionGoalAsArchitectureCriterion` | A user-visible function is used as the architecture optimization criterion. | Recover the function claim through `A.6.F`; then name the architecture characteristic that makes the function sustainable. |
+| `FunctionGoalAsArchitectureCriterion` | A user-visible function is used as the architecture optimization criterion. | Recover the function claim through `A.6.F`. Hold the function fixed and vary a connection or an allocation. Which property of the arrangement accounts for a difference in what the user can obtain or what it costs (§4.2, C.32.HCS §4.1)? |
 | `QBundleDuplicatedAsScaleSet` | Maintainability, availability, security, teachability, or trustworthiness is treated as one ACS row when the truth depends on several typed slots. | Open `C.25`, construct or reference the Q-Bundle, then select the relevant slots for ACS and preserve any requirement on them jointly. Keep any report-only proxy outside the criteria row unless its bearer, scale, proxy risk, and receiving use are declared. |
 | `EvalProgramAsCriterion` | A test, monitor, source-side fitness function, benchmark, dashboard, or eval result is named as the criterion. | Name the characteristic row first; eval-program construction belongs to `C.32.ACE` and measurement claims belong to `C.16`. |
-| `BearerCarryoverWithoutRebinding` | An engineered-system row is copied to architecture around a Method, local system-role kind, separate System-classification judgment, assignment, or cultural-evolution case without changing the exact bearer, predicate, scale, or admissible use. | Return to HCS only if the described holon family changed. Otherwise stay in ACS and rebind the row to the bearer and selected structure; an admitted Method remains its own holon, while a local kind or assignment retains its separate kind. |
+| `BearerCarryoverWithoutRebinding` | An engineered-system row is copied to architecture around a Method, local system-role kind, separate System-classification judgment, assignment, or cultural-evolution case without changing the exact bearer, predicate, scale, or admissible use. | Use HCS if you need a starting set or a new characteristic, even for the same family. In ACS bind each row to the relevant bearer and selected structure for this use. An admitted Method remains its own holon, while a local kind or assignment retains its separate kind. |
 | `LocalGainHidesCounterLoss` | A candidate improves one row while worsening evidence burden, control burden, source-return cost, or functional adequacy. | Add monitored guardrail rows and open `E.13` when proxy-to-value drift appears before comparison or next synthesis. |
 | `ReadingAsDecision` | A better reading is treated as the selected architecture. | Keep the reading as feedback. Use `A.19.CPM` for explicit comparison, `A.19.SelectorMechanism` for set-returning selection, `C.11` for local choice, `G.5` for selected-set result declaration, and `C.32.PAD` for a project architecture decision. For publication, use `E.24.PUB` for the publication occurrence and audience availability, and E.17 when a source-backed face and source return are needed. |
 | `ContextLabelAsRowScope` | A domain, team, project, or bounded-context label is used as if it delimited every criterion row. | Bind each row's exact `U.ClaimScope`, selected A.2.6 context slices, scheme, applicable plane and any required window, preserving every declared selector; add a selected model-use structure only when it changes interpretation. |
@@ -298,7 +298,7 @@ C.32.ACS governs project criteria-set construction for architecture improvement.
 | Consequence | Benefit | Cost |
 |---|---|---|
 | Architecture optimization gets declared criteria. | C.32 and C.32.MLAO can use multi-criteria language without unnamed criteria. | A synthesis or optimization claim that relies on a criterion needs its admitted binding; candidate exploration can help resolve an incomplete draft. |
-| The 300-to-3 problem is handled by staged admission. | Broad catalogues inform the project without serving as the project criteria set. | Some familiar qualities must be guardrails or context rows. |
+| The project can narrow the indicators while preserving what the comparison must distinguish (§4.2, step 5). | Broad catalogues inform the project without serving as the project criteria set. | Check all omissions together. Keep every constraint and all the information needed to interpret the result. |
 | Anti-Goodhart guardrails are explicit. | Optimization can protect functional adequacy and other architecture concerns. | A single convenient score cannot govern choice by itself. |
 | Measurement and eval remain distinct from criteria. | C.16 and ACE keep readings, eval programs, and eval results separate from criteria. | Some eval programs require additional receiving-pattern work before they can drive action. |
 | Q-Bundle structure is preserved. | Composite quality families keep their C.25 structure. | ACS cannot shortcut a composite family into one scalar row. |

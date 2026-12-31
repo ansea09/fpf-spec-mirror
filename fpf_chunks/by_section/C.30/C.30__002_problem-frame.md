@@ -6,12 +6,12 @@ section_id: "C.30:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30/C.30__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.30 — Architecture and Selected-Structure Adequacy"
   - "C.30:1 — Problem frame"
-line_start: 81699
-line_end: 81754
+line_start: 81997
+line_end: 82052
 dependencies:
   - "A.1"
   - "A.10"
@@ -82,7 +82,7 @@ Begin with the work the architecture account must support. Find the point where 
 
 Trace what one participant uses to another that supplies it. Look for shared limits and instructions too. Check what a proposed change in one place would force you to change elsewhere (§4.5). These dependencies suggest which structures to examine. Follow the constituent relation for each relevant kind of holon far enough to account for the property at issue. Where the result depends on several structures, trace the connections through which they contribute to the result under the same admissible conditions. Some connect constituents of one holon. Others connect independent holons through an exchange, a shared rule or an interaction. Establish composition where the explanation relies on it. Choose the detail of each model by asking what it would treat alike that the requested explanation or design needs to distinguish. A request to identify the next architecture action can end when that action and its grounds are clear.
 
-A choice of what to investigate can settle the first move. An explanation of the existing organization also needs the result of that inquiry and what it establishes about the behavior of the whole ([§5.1](https://fpf.tools/C.30:5.1)). Use the card below when its fields help the recipient keep these facts together.
+A choice of what to investigate can settle the first move. An explanation of the existing organization also needs the result of that inquiry and what it establishes about the behavior of the whole (§§4.5, 4.10, illustrated in [§5.1](https://fpf.tools/C.30:5.1)). Use the card below when its fields help the recipient keep these facts together.
 
 ```text
 ArchitectureQuestionCard@Project:
@@ -122,11 +122,11 @@ Across C.30, `@Project` in a record name is a compatibility and retrieval cue on
 
 Use the `ArchitectureDescription` bridge when the next architecture move depends on a description whose subject, correspondence or use conditions need recovery. Cross-team reuse or a regulated use can create that need; retaining an already sufficient explanation does not. Ordinary prose or a question card can finish the question. Use `C.30.AD` when the description itself needs construction or repair.
 
-What goes wrong if C.30 is missed: the practitioner reasons from a document, module diagram, transformation-flow graph description, mathematical lens, benchmark, maturity score, or decision record instead of recovering the described holon, selected structures, first architecture move, and non-architecture claim kind.
+What goes wrong if the account stops at a document, module diagram, transformation-flow graph description, mathematical lens, benchmark, maturity score or decision record? It can leave open how the holon is organized and what that organization makes possible. Use the material to identify a connection to investigate. Establish what it supports about the selected structures and which other claims need their own grounds (§§4.1, 4.9).
 
-What C.30 buys in practice: the practitioner can determine whether the next work concerns the actual organization, a proposed change, or the description through which it is understood. This selects an architecture action and the basis it still needs.
+**What C.30 buys in practice.** Trace a result to the contributions that have to work together. Establish which links hold, what a proposed change would affect, or what the description leaves open (§§4.5–4.6, 4.10). This can explain a property of the whole or identify the next architecture action and its grounds.
 
 Do not use C.30 when the question does not concern the architecture of one holon, an obtaining `ArchitectureRelation`, a selected architecture-relevant structure, an `ArchitectureClaim`, or the thin architecture-description bridge needed for one architecture move. Use the pattern that defines or tests the source, description, view, publication-use, or other non-architecture relation. If one piece remains an architecture claim, use C.30 only for that piece. Common non-architecture claim boundaries are summarized in `C.30:12`.
 
-Precision-restoration pointer: if the issue under repair is whether *architecture*, *architecture description*, *structural view*, *module diagram*, *model*, *source material*, *functional architecture*, or a source label such as *layer*, *level*, *tier*, *stack*, *block*, *expert*, *cache*, *router*, or *gate* names an architecture claim, description, view, representation, publication form, source relation, structure, or claim defined or tested by another pattern, use `C.30.P` or `C.30.STRAT` as triggered before applying C.30 to the recovered architecture portion. Use `C.29` for an unresolved mathematical formulation, transfer or reliance question that changes the architecture work. An adequate domain calculation or ordinary explanation can finish without a separate lens-use note. Keep trigger tables in those patterns; C.30 is applied only after an `ArchitectureClaim`, selected architecture-relevant structure, conditional `ArchitectureDescription` bridge use, `C.30.AD` application, or other claim named by value is recoverable.
+Precision-restoration pointer: if the issue under repair is whether *architecture*, *architecture description*, *structural view*, *module diagram*, *model*, *source material*, *functional architecture*, or a source label such as *layer*, *level*, *tier*, *stack*, *block*, *expert*, *cache*, *router*, or *gate* names an architecture claim, description, view, representation, publication form, source relation, structure, or claim defined or tested by another pattern, use `C.30.P` or `C.30.STRAT` as triggered before applying C.30 to the recovered architecture portion. Use `C.29` for an unresolved mathematical formulation, transfer or reliance question that changes the architecture work. An adequate domain calculation or ordinary explanation can finish without a separate lens-use note. For those uses, recover the `ArchitectureClaim`, selected architecture-relevant structure, conditional `ArchitectureDescription` bridge use, `C.30.AD` application or other claim at issue. If the work itself is still unclear, start from the result or difficulty in §2 and use §4 to find the relevant structure.
 

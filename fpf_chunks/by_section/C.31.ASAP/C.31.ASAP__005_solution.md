@@ -6,12 +6,12 @@ section_id: "C.31.ASAP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31.ASAP/C.31.ASAP__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.31.ASAP — Which Architecture Is Preferable Under Scale? (Scale Amenability)"
   - "C.31.ASAP:4 — Solution"
-line_start: 87034
-line_end: 87210
+line_start: 87336
+line_end: 87512
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -55,7 +55,7 @@ Compare the same intended service under the proposed arrangements. To find a sca
 
 #### C.31.ASAP:4.1 - Applicability fields
 
-C.31.ASAP applies only when all of the following are present:
+To state the comparison and how far a preference is warranted, establish the following. Use §4 to find the scale variable and §4.3 to examine the grounds:
 
 1. a declared architecture alternative set, described holon, `U.ClaimScope`, and relevant A.2.6 `U.ContextSlice` membership;
 2. a declared scale variable and its window;
@@ -63,7 +63,7 @@ C.31.ASAP applies only when all of the following are present:
 4. the observed scale behavior, a derivation from applicable conditions, evidence from a scale probe, or a reason why the claim remains hypothetical;
 5. the grounds relating the architecture alternatives to that comparison. These may include an applicable quotation for the required service, or differences in structure and local exceptions where those affect the claimed advantage.
 
-If those fields are absent, keep the claim in `C.31` as a temporal or scale-sensitive characteristic cue, in `C.31.RSA` as report-only accounting, in `C.29` as a bounded lens-use output, or in ordinary architecture prose.
+If the necessary grounds for the comparison remain unavailable, keep the claim in `C.31` as a temporal or scale-sensitive characteristic cue, in `C.31.RSA` as report-only accounting, in `C.29` as a bounded lens-use output, or in ordinary architecture prose.
 
 #### C.31.ASAP:4.2 - `ScaleClaimTriage`
 

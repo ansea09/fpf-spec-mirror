@@ -6,12 +6,12 @@ section_id: "A.19.SelectorMechanism:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SelectorMechanism/A.19.SelectorMechanism__014_relations.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19.SelectorMechanism — Selection Kernel"
   - "A.19.SelectorMechanism:12 — Relations"
-line_start: 44963
-line_end: 44989
+line_start: 45232
+line_end: 45258
 dependencies:
   - "A.19.CHR"
   - "A.19.CN"
@@ -59,7 +59,7 @@ keywords:
   * `E.18` when this declaration is used by transformation-flow nodes. A.15.3 governs planned refs only for independently declared receiving positions; operation bindings and any dated selection Work retain their rules.
 * **Coordinates with**
 
-  * `CPM` and other admissible comparison stages as producers of the result bindings whose justified-token union fills the Selector's `ComparisonResultSlot` argument.
+  * `CPM` supplies the binary comparison returns whose justified tokens fill the Selector’s `ComparisonResultSlot` argument. For any other comparison method, check how the required CPM applications use it (§4.1).
   * `ULSAM` and other admissible aggregation stages that must remain explicit rather than hidden inside selection.
   * `E.20` for governing-pattern discipline; `F.18` when a reusable name or alias needs to be chosen. An F.9 semantic Bridge requires its own predicate, not merely a source term.
 

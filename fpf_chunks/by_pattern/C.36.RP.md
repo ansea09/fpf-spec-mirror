@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.36.RP.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.36.RP — Sustain and Renew Shared Ways of Working"
-line_start: 112848
-line_end: 113210
+line_start: 113301
+line_end: 113663
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"
@@ -95,7 +95,7 @@ Work back from the first use that the new arrangement must support. What must ea
 
 - If even a prepared practitioner could not tell which answer to give, check whether one answer can be justified throughout. Otherwise find what the alternatives require the practitioner to distinguish. Recover an earlier way to observe or interpret it if there was one, or use that difference to design a check (§4.4).
 - If the answer can be obtained, follow its use. Can the recipient connect it to the work and act on it in time? Include any conditions under which a provider can supply it.
-- If a participant succeeds with a prompt, find what it supplied. Did it point out an occasion, offer a method or settle a decision? To separate these, [vary the help](https://fpf.tools/E.23.CAE:4.2) where safe. A hint can change later attempts.
+- If a participant succeeds with a prompt, find what it supplied. Did it point out an occasion, offer a method or settle a decision? Compare what the participant could infer from the task and their prior knowledge with and without the prompt (§4.6.1). It may supply several things at once. To find what actually helped, use evidence from their work and, if the difference still matters, [vary the help](https://fpf.tools/E.23.CAE:4.2) where safe. A hint can change later attempts.
 - If copying works, change a condition on which the original choice depended. Does the participant find what the step supplied and replace it under the new conditions? [Examine the adaptation](https://fpf.tools/C.36.MC:4.5).
 
 Use [E.23.CAE §4.2](https://fpf.tools/E.23.CAE:4.2) to distinguish lack of access, failure to recognise the occasion, failure to start a recognised operation and difficulty expressing the result in the required form. Change the relevant condition and check what the participant can now do. Restore the missing access or input when that suffices. If several contributions failed together, try the proposed repair in the whole arrangement. Use E.23.CDI and the relevant learning method when a participant needs to acquire a capability.
@@ -118,7 +118,7 @@ A leader may have decided which jobs to bring to the team. Ask who sees the work
 
 #### C.36.RP:4.4 - Arrange the selected acquisition or transfer
 
-**Can a successor change the method?** For use, recognise when to start and interpret the result. For adaptation, recover dependencies (B.5.RC/RA). For invention, find what the explanation leaves open. Can the successor [devise a comparison](https://fpf.tools/C.40:4.6), locate the first need for a different contribution and [change how proposals are made or selected](https://fpf.tools/Library.Reference:9.1.1.1)? What warrants the change? For copying, varying and putting a variation to a new use, see [§5.2](https://fpf.tools/C.36.RP:5.2).
+**Can a successor change the method?** For use, recognise when to start and interpret the result. For adaptation, recover dependencies (B.5.RC/RA). For invention, find what the explanation leaves open. Can the successor [devise a comparison](https://fpf.tools/C.40:4.6), locate the first need for a different contribution and [change how proposals are made or selected](https://fpf.tools/Library.Reference:9.1.1.1)? What warrants the change? To distinguish copying from varying, leave a change to the successor and see how they derive it. If they must also find a use, leave the occasion for that change open (§§4.1, 4.6.1). See the musical contrast in [§5.2](https://fpf.tools/C.36.RP:5.2).
 
 **Try the translation while we can still act.** Take the material the successor will see. Trace each step of the earlier decision to what made it work. Try changing a condition the earlier decision depended on. Can the new account stay the same? Group the cases by what the successor can tell in time from the account and the evidence still available. Try deriving and justifying one revision for each such group. Check it in every case in that group and check the resulting choices together (§4.6.1). [What must agree](https://fpf.tools/C.39:4.3.5)? A successor might reproduce the effect in each case without knowing in advance which effect it will be. If the original practitioner and the successor must make the same commitment before acting, which promise could each keep? Do they also owe a particular performance, the grounds of the original choice or a way to teach someone else?
 
@@ -185,7 +185,7 @@ Reaching every such group with help suffices. With the proposed help, start team
 * What should the third group discover? Could it succeed another way? If a particular insight matters, observe how the learners arrived at their solution or [devise a challenge that needs that insight](https://fpf.tools/C.40:4.6.1). If they were to invent a method of their own, examine the one they found. Who can [supply the means](https://fpf.tools/C.39:4.3.4.5), including freedom to try unfinished ideas, [without giving the choice away](https://fpf.tools/C.44:4.6)?
 * What alerted the first teacher? [Who could call for comparison now](https://fpf.tools/C.44:4.2) before a rival disappears? A retained comparison can show the contrast yet leave [no way to choose fresh material](https://fpf.tools/C.39.SMS:4.6). Secure both the clues and the means, or find substitutes. Leave the new teachers to decide when to compare, what to keep and how the third group could discover the need. Observe who noticed, devised and used the comparison.
 
-**Choosing help for learners?** Hold the first transfer fixed. Have the same teachers offer different help to comparable newcomers, deciding by lot where possible who receives which help first. Compare attempts before the groups can share what they learnt. If a different group of teachers always supplies each kind of help, the teachers or their preparation could account for a difference. When do learners need a working solution? Compare what they can do at the first attempt and after as many trials as time allows. If earlier attempts also count, compare what the groups achieved over the whole period. Even if the final results are alike, which trials could each group devise, perform and interpret? Which did they try?
+**Choosing help for learners?** Hold the first transfer fixed. Exclude help that settles a choice learners must make themselves (§4.6.1). To compare actual effects, look for comparable attempts with the remaining alternatives. If you still need a trial, have the same teachers offer different help to comparable newcomers, deciding by lot where possible who receives which help first. Compare attempts before the groups can share what they learnt. If a different group of teachers always supplies each kind of help, the teachers or their preparation could account for a difference. When do learners need a working solution? Compare what they can do at the first attempt and after as many trials as time allows. If earlier attempts also count, compare what the groups achieved over the whole period. Even if the final results are alike, which trials could each group devise, perform and interpret? Which did they try?
 
 **Preparing teachers?** Compare ways of preparing them under equivalent prior experience, work, initial learner capabilities and outside support. If the preparation could help teachers invent a better lesson, leave them that choice. Fixing the lesson can remove the very gain you want to establish. The resulting change in material can carry part of the effect of preparation. Do not add that part again ([§5.5](https://fpf.tools/C.36.RP:5.5)).
 

@@ -6,12 +6,12 @@ section_id: "F.18:9"
 section_title: "Conformance Checks"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.18/F.18__011_conformance-checks.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.18 — Local-First Unification Naming Protocol"
   - "F.18:9 — Conformance Checks"
-line_start: 153585
-line_end: 153610
+line_start: 154045
+line_end: 154070
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -59,7 +59,7 @@ Use these checks before a durable name is reused in a pattern. If an F.17 row is
 | Bridge and bounded use | Apply the F.9 predicate only to exact local senses whose `<ReferenceScheme, LocalSenseClaim>` projections differ. Same projection plus another expression is designation; same scheme plus another claim can open the F.9 question; scheme difference opens only the question; where no correspondence is needed, omit both the Bridge reference and the claim about its use. A separate C.2.1 claim says whether an obtaining Bridge suits the named naming use, and A.10 or B.3 supplies the reliance rule. None authorizes or proves that reuse occurred. |
 | Local-plain non-use | A one-off claim about whether an exact Bridge suits a named use stays in ordinary wording. No `NameCard`, public claim kind, or durable CamelCase name is created unless an independent later reuse need reopens F.18. |
 | Lineage and reopen | Rename, alias, split, merge, and retirement history is recorded under `F.13`, and the card names the change or repeated reader error that reopens this settlement. |
-| Reader use | In the text where the designation will be used, a practitioner can identify its referent, apply the relevant limits and reach the subject method when a decision about the referent is required. If a task calls for an independently chosen name, the evidence shows who selected it and what was fixed or supplied. Attribute development of the alternatives or of their distinguishing criteria separately when that contribution is in question. Check the recommendation on its own grounds before matching it to a case. For a name intended to carry a principle between a pattern and practice, use §4.3.1 to identify the type and the concrete subject in the same claim, and check the inference that survives a change of case. Ask for one conclusion with the general relation, disciplinary subject and any decisive local condition present together. Point to the words that assign that type or role to that named subject. First set the example aside. If the general inference needs an unstated local fact, supply its counterpart and grounds for the intended range or narrow the claim. If the author supplied only a general statement and an adjacent untyped example, return the missing connection to the example. |
+| Reader use | Trace the designation through the text and accessible rules to its referent, the limits on its use and the subject method needed for any further decision. Test a competing reading under §4.3.1. If a task calls for an independently chosen name, the evidence shows who selected it and what was fixed or supplied. Attribute development of the alternatives or of their distinguishing criteria separately when that contribution is in question. Check the recommendation on its own grounds before matching it to a case. For a name intended to carry a principle between a pattern and practice, use §4.3.1 to identify the type and the concrete subject in the same claim, and check the inference that survives a change of case. First derive the general inference without the example. Then reconstruct the field inference with the general relation, disciplinary subject and any decisive local condition present together. Point to the words that assign that type or role to that named subject. If the general inference needs an unstated local fact, supply its counterpart and grounds for the intended range or narrow the claim. If the author supplied only a general statement and an adjacent untyped example, return the missing connection to the example. |
 | Work-name boundary | An action nominal remains a morphology cue: a hidden claim-bearing function-like use goes through A.6.F, while an already recovered value is named under its direct pattern. A WBS or Work Package label remains plan- or assignment-episteme content. A performed-Work name is accepted only for one independently grounded A.15.1 occurrence with the A.13 performer basis needed at the claimed scale. Add assignment and F.6 refs only when the naming record or receiving use expressly represents precise assignment-bound attribution; missing or failed attribution alone leaves independently admitted Work and its name intact, subject to the premise recheck in section 5.3. Neighbouring production claims, measurement results, evaluation results, decisions, delivery occurrences, and acceptance verdicts stay under their direct patterns. |
 
 Regression checks:
@@ -67,5 +67,5 @@ Regression checks:
 - After a change of scheme, meaning or expression, compare the exact cells. A new expression for the same meaning under the same scheme needs no Bridge to the old expression. For any affected correspondence, check the exact pair, the proposed use and current reliance (F.15 §11.5). This includes using a renamed cell as an endpoint in a comparison with a third term. Preserve any still valid reference to the old cell.
 - When a system-role-kind description changes in a way that may alter the C.3 candidate domain, membership distinction, member/non-member boundary, continuity, or the naming settlement's reader meaning, re-check the local kind name and any assignment name that depends on it. A provenance-only edit does not split the kind.
 - When a subject pattern changes the named value or the interpretation of borrowed morphology, re-check the affected name.
-- When repeated reader errors occur, reopen candidate comparison instead of adding aliases indefinitely.
+- Reopen candidate comparison if the wording allows a reading that changes the work, or if actual readers repeatedly go astray even with one warranted reading. Compare the names in the instruction before adding aliases (§4.3.2).
 

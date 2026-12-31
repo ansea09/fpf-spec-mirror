@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.31.ASAP.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.31.ASAP — Which Architecture Is Preferable Under Scale? (Scale Amenability)"
-line_start: 86965
-line_end: 87362
+line_start: 87267
+line_end: 87664
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -56,7 +56,7 @@ keywords:
 
 ### C.31.ASAP:1 - Problem frame
 
-Use this pattern when a practitioner compares architecture alternatives under a declared scale variable or scale window and needs to avoid treating a modularity label, platform label, product-line label, reusable-structure share, or coarse-graining metaphor as an automatic scale-preference claim.
+Use this pattern to compare architectures as demand or the range of uses changes. To find what to vary, follow a change in demand to what each design must supply (§4). A modularity label, platform or product-line name, reuse share or coarse-graining metaphor can suggest a comparison.
 
 **What would make you change your preference as scale changes?** Identify the outcome that matters and compare the alternatives over the required range (§4.3). Buying a platform, producing it and using it can give three different cost questions. State what supports a preference or what could reverse it. An ordinary answer can suffice. To keep a `ScaleClaimTriage` use §4.2.
 
@@ -123,7 +123,7 @@ Compare the same intended service under the proposed arrangements. To find a sca
 
 #### C.31.ASAP:4.1 - Applicability fields
 
-C.31.ASAP applies only when all of the following are present:
+To state the comparison and how far a preference is warranted, establish the following. Use §4 to find the scale variable and §4.3 to examine the grounds:
 
 1. a declared architecture alternative set, described holon, `U.ClaimScope`, and relevant A.2.6 `U.ContextSlice` membership;
 2. a declared scale variable and its window;
@@ -131,7 +131,7 @@ C.31.ASAP applies only when all of the following are present:
 4. the observed scale behavior, a derivation from applicable conditions, evidence from a scale probe, or a reason why the claim remains hypothetical;
 5. the grounds relating the architecture alternatives to that comparison. These may include an applicable quotation for the required service, or differences in structure and local exceptions where those affect the claimed advantage.
 
-If those fields are absent, keep the claim in `C.31` as a temporal or scale-sensitive characteristic cue, in `C.31.RSA` as report-only accounting, in `C.29` as a bounded lens-use output, or in ordinary architecture prose.
+If the necessary grounds for the comparison remain unavailable, keep the claim in `C.31` as a temporal or scale-sensitive characteristic cue, in `C.31.RSA` as report-only accounting, in `C.29` as a bounded lens-use output, or in ordinary architecture prose.
 
 #### C.31.ASAP:4.2 - `ScaleClaimTriage`
 
@@ -303,7 +303,7 @@ The account retains its scale variable, window and the basis for the comparison,
 | Safety or certification reuse | Reusable evidence package is counted without validation boundary. | Evidence reuse remains tied to source-return. An evidence-validity or safety claim is tested under its applicable domain rule. Establish the relied-on source grounds; use `A.10` for a needed replayable source-to-use account, `G.6` for needed addressable provenance, and `B.3` when a named assurance claim is current. |
 | Cross-scope residual | A frustration or complexity label is treated as scale mathematics. | Name the range being compared. Establish how the remaining loss changes over that range and what justifies any slope you report. Use C.29 if representation choice, transfer or reliance is unresolved. |
 
-#### C.31.ASAP:5.1 - Filled triage slice
+#### C.31.ASAP:5.1 - Comparing growth in exceptions and quoted prices over a rollout
 
 ```text
 ScaleClaimTriage:
@@ -377,9 +377,9 @@ Report the 82 percent as the team's statement until its basis is established. Pr
 | --- | --- | --- |
 | `ModularThereforeScalable` | The text claims an advantage without saying what changes as use grows. | Identify the alternatives, relevant quantity, range and grounds for the advantage. Retain an untested hypothesis where the comparison is open. |
 | `GenericScaleAudit` | Audit fields appear with no architecture alternative set or preference use. | Recover the architecture question and retain only the content needed to answer it. |
-| `AllExceptionsAreDebt` | Any non-scale-amenable choice becomes debt. | Test waiver reasons and keep justified bounded exceptions out of `ArchitectureHeuristicDebt`. |
+| `AllExceptionsAreDebt` | Any non-scale-amenable choice becomes debt. | First check whether the preference still holds. Revise it if its grounds fail. If it holds, establish who can depart from it and on what terms (§4.6). Keep justified bounded exceptions out of `ArchitectureHeuristicDebt`. |
 | `RGAsScaleProof` | Coarse-graining or RG wording is used as a scale-preference claim. | Establish the mathematical grounds and C.31.ASAP preference conditions. Use C.29 for an unresolved representation or reliance question; retain source return when the inference depends on omitted distinctions. |
-| `ShareAsScalePreferenceEvidence` | `ReusableStructureShare` or `BespokeResidueShare` is used to prefer one alternative. | Keep the share report-only in C.31.RSA until scale variable, window, and admissible comparison are declared. |
+| `ShareAsScalePreferenceEvidence` | `ReusableStructureShare` or `BespokeResidueShare` is used to prefer one alternative. | Keep the qualified C.31.RSA report. Trace how reuse affects the outcome being compared for the intended mix of uses over the range in question (§4.3). Claim a preference only where that comparison warrants it. |
 
 ### C.31.ASAP:9 - Consequences
 

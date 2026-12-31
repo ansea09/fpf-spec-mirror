@@ -6,12 +6,12 @@ section_id: "E.8.ML:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.8.ML/E.8.ML__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.8.ML — Construct a Pattern Language for Connected Methods"
   - "E.8.ML:4 — Solution"
-line_start: 121925
-line_end: 122019
+line_start: 122380
+line_end: 122474
 dependencies:
   - "A.3.2.DE"
   - "B.1.5"
@@ -95,7 +95,7 @@ B.1.5.RS supplies the distinct comparison when a constituent is replaced across 
 
 Work back to what the patterns must supply. A prerequisite needs a way to obtain it. Alternatives need grounds for choosing. A specialization needs the conditions under which the inherited step still works. A conflict needs to be visible before the reader combines the methods. A change to a shared justification calls for checking the conclusions that depend on it. Follow each dependence in the direction in which the reader needs help.
 
-**Try all the omissions together.** For each finding, explanation or decision the reader must supply, set aside every copy you propose to remove. From each entry that reader may use, can that reader recognise the need, reach the supplier and apply the answer in time? Repeat for each intermediate arrangement that users may encounter during the change. If an earlier removal would cut off the last route, make the replacement available and discoverable first. Where readers cannot use it, preserve enough of the explanation locally.
+**Try all the omissions together.** For each finding, explanation or decision the reader must supply, set aside every copy you propose to remove. From each permitted entry, trace what signals the need and how someone with the stated preparation can obtain and apply the answer in time. If one route fails, check the remaining routes before concluding that the answer is out of reach. Repeat for each intermediate arrangement that users may encounter during the change. If an earlier removal would cut off the last route, make the replacement available and discoverable first. Where readers cannot use it, preserve enough of the explanation locally.
 
 **What freedom do the authors need?** To retain every usable arrangement and let groups [combine their choices freely](https://fpf.tools/C.31:4.1.1), try recombining the choices of different groups. If a reader could lose the explanation, find which choices must stay together. Check whole combinations even when every pair can occur (§5.3).
 
@@ -111,7 +111,7 @@ Use all twelve substantive E.8 functions for the connected account: working situ
 
 E.11.PFP governs where readers reach those answers. An inherited answer can be cited precisely; shared whole conditions and profile-specific consequences still need an explanation.
 
-If a language is claimed to expose more structure to its reader, use C.37.CF with [C.2.8](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c28---extractablestructuralinformation--structure-this-reader-can-recover) to test that claim. Select the dependencies, alternatives or stops the reader needs, and distinguish new content from a different expression of the same claims.
+If a language is claimed to expose more structure to its reader, use C.37.CF with [C.2.8](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c28---extractablestructuralinformation--structure-this-reader-can-recover) to compare the two accounts. With the same preparation and access, derive which dependencies, alternatives or stops each account lets the reader recover (C.37.CF §§4.1–2). Distinguish new content from a different expression of the same claims. Use evidence from readers’ work for claims about what they actually recover (§4.3 of that pattern).
 
 Identify the actual preparation, help and source returns. More patterns or links do not establish more extractable structure, and a larger amount does not establish that the language is worth its reading burden. Keep the direct description or smaller language when it suffices.
 

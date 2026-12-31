@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.3.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.3 — Kinds, Intent and Extent, and Typed Reasoning"
-line_start: 62313
-line_end: 62491
+line_start: 62586
+line_end: 62764
 dependencies:
   - "A.1"
   - "A.11"
@@ -59,7 +59,7 @@ Use C.3 to classify a candidate, compare kinds or find all qualifying cases. A l
 
 **Primary EntityOfConcern.** A `U.Kind` with its candidate domain and membership distinction, any required `U.SubkindOf` comparison and the candidate question under C.3.2. Recover the effective scheme from the `KindSignature` edition. Neither scheme nor source provenance identifies the kind.
 
-**First useful move.** What would make this candidate qualify here? Work back from the criterion to the facts needed to settle it. If you rely on an effect to establish a candidate’s contribution, first establish that the effect occurred. Could it have occurred without that contribution? If the evidence and applicable constraints rule this out, use the contribution in applying the criterion (§7). If they leave it open, seek other grounds or retain the uncertainty (§4). Use a separate declaration or list when the recipient needs one.
+**First useful move.** If you must devise a classification, group the cases that still look alike to the recipient. Could the same answer or action serve the whole group? Use §5 to find a distinction to try and C.3.2 §7 for lists and counts. For an existing kind, what would make this candidate qualify here? Work back from the criterion to the facts needed to settle it. If you rely on an effect to establish a candidate’s contribution, first establish that the effect occurred. Could it have occurred without that contribution? If the evidence and applicable constraints rule this out, use the contribution in applying the criterion (§7). If they leave it open, seek other grounds or retain the uncertainty (§4). Use a separate declaration or list when the recipient needs one.
 
 **Other questions.** Use `E.24.UK` for public U-kind admission, the direct subject pattern for the condition that determines membership, `A.2.6` for scope and `C.29` for a separate mathematical representation or transfer issue.
 
@@ -210,9 +210,9 @@ For one supported classification an ordinary conclusion can suffice (§0, pump #
 | check continuity or inclusion | C.3.1 | Kind identity, the two ways to establish inclusion and its preorder. |
 | declare, judge or count | C.3.2 | `KindSignature`, admissibility, four-input judgment and optional `KindExtension`. |
 | transfer across kinds | C.3.3 | Directional correspondence, assertion, grounds and losses. |
-| tailor a use | C.3.4 | `KindUseAdaptationDeclaration`, `KindUseAdaptationJudgment` and any `KindUseAdaptationCorrespondenceDeclaration`. |
-| plan work on a kind | C.3.5 | The editorial `KindAT` facet. |
-| decide whether to allow use | C.3.A | Declaration and candidate checks for regulation, assurance, ESG and Method–Work. |
+| add a local constraint or fix a binding while keeping the kind | C.3.4 | `KindUseAdaptationDeclaration`, `KindUseAdaptationJudgment` and any `KindUseAdaptationCorrespondenceDeclaration`. |
+| plan work on a kind | C.3.5 | `KindAT` can help plan work on definitions or assurance. Membership needs its own test. |
+| decide whether to allow use | C.3.A | Check the declaration alone or assess a candidate. When reconsidering a refusal, check whether it left other tests undone (C.3.A §7). Applications include regulation, assurance, ESG and Method–Work. |
 
 ### C.3:15 - Relations
 

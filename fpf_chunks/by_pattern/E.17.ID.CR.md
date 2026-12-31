@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.17.ID.CR.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.17.ID.CR — Compare Sources Within a Shared Review Frame (ComparativeReviewUnit)"
-line_start: 134295
-line_end: 135017
+line_start: 134758
+line_end: 135480
 dependencies:
   - "A.15"
   - "A.15.2"
@@ -46,7 +46,7 @@ keywords:
 
 **Use this when.** You need a small note, comparison sheet, or guided aid to compare available source epistemes or source publications. The unit should make one bounded contrast or a small set of contrast rows available for inspection, keep their shared review frame visible, and leave downstream claims and effects to the work that establishes them.
 
-**First-minute working moment.** A team has two or more source-pinned notes, sheets, views, or review aids on the table. They need one comparison unit for their review: two design options for one release, two methods for one task family, two vendor bulletins for one control scope, two research syntheses for one uncertainty question, or two programme strategies for one initiative. The note compares the sources. Action selection, approval, ontology repair and wider control of the work remain separate. A comparison can settle which option meets an agreed criterion. Use the governing decision rule for a commissioned choice, and establish who is entitled to make or approve it when that matters.
+**First-minute working moment.** Start with what the review must establish. Compare what the accounts say or what their claims establish about the alternatives. One source may already cover both. If the criterion is yours to devise, trace what the work must achieve or avoid and put the same question to each alternative (§4.1.1). Action selection, approval, ontology repair and wider control of the work remain separate. A comparison can settle which option meets an agreed criterion. Use the governing decision rule for a commissioned choice, and establish who is entitled to make or approve it when that matters.
 
 **First output.** One bounded comparison whose minimum content for ordinary use can be recovered in the unit or its immediate review context. A source-linked paragraph or small comparison table may suffice. The card below helps recover that content. The card can stay in the review context unless a receiving contract requires its separate publication. Include a blocked-use or boundary field only when it changes this comparison’s interpretation or use:
 
@@ -73,7 +73,7 @@ ComparativeReviewUnit:
 3. Is one bounded contrast or small row set being made visible?
 4. Is the downstream claim or effect still outside?
 
-If yes, stay here and keep the ordinary minimum recoverable. If no, use the neighboring-work boundary in `E.17.ID.CR:4.5`.
+To develop the contrast or its criterion, use §4.1.1. If the comparison fits, keep the ordinary minimum recoverable (§4.3.b). For a claim outside that comparison, use the neighboring-work boundary in `E.17.ID.CR:4.5`.
 
 ### E.17.ID.CR:1 - Problem frame
 Engineer-managers, programme leads, and research or cultural reviewers often need to prepare or share a small unit that helps a team read two available source epistemes or source publications together. The aim is to compare them without overstating the downstream claim or effect the unit carries.
@@ -184,7 +184,7 @@ This pattern uses a small local vocabulary for review.
 - **Interpretive lift** = the bounded contrast derived from available source claims; in a small comparison sheet, each row has its comparison criterion and material conditions under the shared review question.
 - **Bridge references** = required `bridgeOccurrenceRef` and `boundedUseClaimRef` when the case depends on bridge-mediated correspondence rather than ordinary source interpretation alone. The use-claim reference resolves a claim whose `EntityOfConcern` is that Bridge occurrence and whose proposed use, direction, correspondence rule, tolerated loss, and polarity match this comparative unit. Optional `bridgeCardRef` cites reusable packaging, and optional `bridgeStanceRef` cites a separate F.9.1 episteme whose `EntityOfConcern` is the same bounded-use claim.
 - **Bounded comparative use** = what this review unit can be used for while it remains only a bounded comparative review unit.
-- **Overread risk** = how the review unit is most likely to be overread into a bridge, action-selection, ontology, or authority claim that it does not carry.
+- **Overread risk** = a feature of the unit or its use that suggests an unsupported bridge, action-selection, ontology or authority claim. Trace the suggested inference to its missing premise. Use evidence from comparable reviews if you need to rank these readings by frequency.
 - **Prompt boundary** = the point at which an explanatory question with rival explanations still open becomes primary under `B.5.2.0` or `B.5.2`; `U.AbductivePrompt` classifies the published account of that initiating question under `B.5.2.0:4.2.1–4.2.2`.
 - **Ordinary minimum block** = the smallest ordinary record that preserves what a reviewer needs to use the comparison within its bounds.
 - **Load-bearing extension** = the fuller declaration record used when the case sits close to bridge, explanation, abductive, ontology, or authority boundaries.
@@ -275,7 +275,7 @@ Use these questions as the ordinary recovery reference for the near-top working-
 - if the applicable rows stay recoverable over the pinned sources, one preserved shared review frame, distinct alternatives where present, and one bounded contrast or small row set, `ComparativeReviewUnit` remains the primary governing pattern.
 
 The nearest stay-here worked slices for this pattern are `E.17.ID.CR:5.4.5` through `E.17.ID.CR:5.4.6.b`.
-The nearest stop-and-reopen worked slice is `E.17.ID.CR:5.4.6.c`.
+When new facts arrive, trace which conclusions depended on the changed premise. A contrast between the same texts can stand even when a judgement about their subject must be reopened (`E.17.ID.CR:5.4.6.c`).
 
 Use the fuller declaration extension only when one of the boundary, reader-fit, or misuse conditions in `E.17.ID.CR:4.3.c` becomes true.
 `ComparativeReviewUnit` remains primary only while the ordinary minimum stays recoverable and the same review unit is still mainly about one bounded comparison, or a small set of bounded contrast rows, over already pinned source epistemes or source publications.
@@ -366,7 +366,7 @@ The lens keeps attention on the review unit and the problem-owning review domain
 
 #### E.17.ID.CR:4.3.h - Working read-out
 
-A working reader can usually say, in one short paragraph:
+Reconstruct the comparison from the unit and what the intended reviewer can reach (§4.1.1). A short account can suffice if it shows
 - what reviewed source episteme or source publication is being comparatively read;
 - what bounded interpretive lift is being added;
 - what shared review frame remains preserved, and, in the special same-EntityOfConcern case, why the same `EntityOfConcernRef` remains preserved;
@@ -377,7 +377,7 @@ If the reader cannot tell what the comparison establishes, return to the receivi
 
 #### E.17.ID.CR:4.4 - Branch-discipline summary
 
-This section is the compact governing-rule summary for `ComparativeReviewUnit` inside the Core. Use the fuller solution, boundary table, worked slices, and relations section here only when you need the wording of a clause, the full field set, or the full reopen conditions.
+Use this summary for a comparison on a known basis. To develop the criterion or derive a contrast, start with §4.1.1. Use the boundary table for a stronger claim and the fuller declaration when §4.3.c calls for it.
 
 1. **Preserve the shared review frame.**
    Keep the reviewed source episteme or source publication set, source references, criteria for each comparison, and distinct alternative identities visible. State `contrastiveQuestion` when the review depends on it.
@@ -669,7 +669,7 @@ Use ID.CR-Core for ordinary comparison notes. Conditional rows apply only when t
 #### E.17.ID.CR:7.2 - ID.CR-Conditional checks
 
 1. **CC-ID-4 - Base-case governing-pattern relation is explicit.**
-   A reviewer can tell why the case does not belong to `A.6.3.*`, an F.9 Bridge or bounded-use branch, an F.9.1 stance-note branch, `E.17.EFP`, `B.5.2(.0)`, `OntologicalReframing`, or `A.6.4`.
+   Identify the contrast derived from the sources and what further claim, if any, needs its own grounds (§4.5). A comparison may depend on work under `A.6.3.*`, an F.9 Bridge or bounded-use branch, an F.9.1 stance-note branch, `E.17.EFP`, `B.5.2(.0)`, `OntologicalReframing`, or `A.6.4`. Establish which rule governs each claim.
 2. **CC-ID-5 - Bridge declaration does not hide.**
    If the case depends on bridge-mediated comparison, `bridgeOccurrenceRef` and `boundedUseClaimRef` are required. The latter resolves a claim whose `EntityOfConcern` is that Bridge and whose use/direction/rule/loss/polarity tuple matches the comparative unit.
 
@@ -699,7 +699,7 @@ Use ID.CR-Core for ordinary comparison notes. Conditional rows apply only when t
 | **Comparison-unit instability** | The text sounds as if it governs a note in one section, a publication unit in another, a comparative move in a third, and a whole review process in a fourth. | Stabilise one bounded comparative review unit early and keep note, sheet, UI, and rendering labels explicit as ordinary forms of that object rather than stylistic substitutes. |
 | **Bridge gloss inflation** | A helpful comparative sentence or stance word starts acting like a Bridge or use licence. | Require `bridgeOccurrenceRef` and `boundedUseClaimRef`; keep any Card optional, and use `bridgeStanceRef` only for a separate F.9.1 episteme about that claim. |
 | **Soft prompt or choice smuggling** | The review unit has begun asking for an explanation or selecting an action but hides that change in comparative prose. | For an explanatory question with rival explanations still open, use `B.5.2.0` or `B.5.2` and publish the prompt's species, open question, scope, and motivating provenance. For a choice among already available actions, probes, or method options, use `C.11`; choice alone requires no `U.AbductivePrompt`. |
-| **Viewing capture** | Same-entity restatement or representation-shift work is pulled into interpretation on the strength of improved readability alone. | Name the base source relation or representation work first and use bounded comparison only when bounded comparative lift is primary. |
+| **Viewing capture** | Same-entity restatement or representation-shift work is pulled into interpretation on the strength of improved readability alone. | Name the base source relation or representation work first and identify any additional contrast derived from source claims under a common criterion. Apply §4.1.1 to that contrast even if preparing the representation is the main task. |
 | **Explanation-face laundering** | Interpretation language is used to avoid explicit `E.17.EFP` class and bounded-use review. | If face class or bounded connective prose is primary, stay with `E.17.EFP`. |
 | **Gentle-tone advisory overread** | A calm explanatory tone can conceal an unsupported recommendation, assurance or gate claim. | State the applicable use limit and recover the grounds required by that stronger claim when it is requested. |
 | **EntityOfConcern shift** | A changed target is mislabeled as interpretation because the prose still sounds comparative. | Apply `OntologicalReframing` or `A.6.4` once continuity witnesses or changed target govern the claim. |
@@ -709,8 +709,8 @@ Use ID.CR-Core for ordinary comparison notes. Conditional rows apply only when t
 
 - The middle band between a short F.9.1 stance note about an existing bounded-use claim and prompt-bearing abduction becomes reviewable rather than rhetorical.
 - Reviewers get a cleaner way to distinguish comparative interpretation from the first crossed claim that would make another governing pattern primary.
-- Authors have a little more to declare. The comparison unit is more stable, and fewer mistakes at the boundaries with neighboring patterns go unnoticed.
-- Guided comparative review units become easier to prepare: authors can state bounded use, overread risk and world-contact limits without implying a broader guidance claim.
+- Stating which source claims and conditions support each contrast lets a reviewer check where a further conclusion would need a new premise or a separate decision. To claim that fewer errors go unnoticed, compare missed errors against an independent assessment of comparable reviews.
+- Authors can state the task, mode of interaction and limits of a guided comparison separately from any advice to act (§4.3.f).
 - Users get a bounded way to keep comparative review units modest while the boundary trigger remains below the first crossed claim.
 
 ### E.17.ID.CR:10 - Rationale

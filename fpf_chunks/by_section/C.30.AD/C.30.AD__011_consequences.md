@@ -6,12 +6,12 @@ section_id: "C.30.AD:8"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.AD/C.30.AD__011_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.30.AD — Architecture Description Adequacy"
   - "C.30.AD:8 — Consequences"
-line_start: 82821
-line_end: 82836
+line_start: 83119
+line_end: 83134
 dependencies:
   - "A.1"
   - "A.10"
@@ -81,7 +81,7 @@ Positive consequences:
 - Architecture descriptions become reusable while remaining distinct from the architecture, obtaining relation, or selected structure they describe.
 - Multi-view work can keep each episteme identity, viewpoint conformance, selected structures, cross-view correspondence, source-to-use paths, source-return conditions, freshness, representation, publication, and specification use inspectable.
 - Separate non-description claims remain identifiable and receive the tests needed for their own use.
-- Architecture decisions can use descriptions whose purpose, correspondence and limits are recoverable.
+- By comparing the arrangements that still fit a description, you can tell which conclusions hold throughout and which design or operating choices need more information (§4.3). Keep the purpose, correspondence and limits available to anyone relying on that result.
 
 Costs:
 

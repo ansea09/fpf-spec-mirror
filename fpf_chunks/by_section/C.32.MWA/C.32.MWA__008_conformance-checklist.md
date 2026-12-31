@@ -6,12 +6,12 @@ section_id: "C.32.MWA:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA/C.32.MWA__008_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.MWA — Synthesize an Architecture Account of Methods and Their Use"
   - "C.32.MWA:7 — Conformance Checklist"
-line_start: 90828
-line_end: 90843
+line_start: 91130
+line_end: 91145
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -39,7 +39,7 @@ keywords:
 
 | Check | Passing observation |
 | --- | --- |
-| **CC-MWA-1 — Recognizable use** | The opening names a current decision that needs one answer across several structures, plus an ordinary non-use boundary. |
+| **CC-MWA-1 — Recognizable use** | The opening names a finding or decision that depends on several structures together, plus an ordinary non-use boundary. |
 | **CC-MWA-2 — Entry status** | Each claim identifies its grounds. Performed Work has its occurrence. An existing right, reserved capacity or accepted design has the grounds that make it effective. A proposed arrangement has an intended use, the conditions it still needs and the evidence needed for any later claim of performance. |
 | **CC-MWA-3 — Subject before layout** | The Methods under consideration and the Work, Systems or other objects needed to explain their performance, support and development are identified before source rows are interpreted. Practice may name the same reusable way as Method; neither that synonym nor the connected account introduces an encompassing Practice object. |
 | **CC-MWA-4 — Candidate difference** | The synthesis distinguishes competing accounts of an arrangement from proposed changes to it. Alternatives differ by decision use or unlike-case failure, not merely labels or picture layout; a better account alone establishes no world-side change. When NQD is current, novelty, use-value and diversity remain distinct. |
@@ -49,5 +49,5 @@ keywords:
 | **CC-MWA-8 — Conflict and moved burden** | When the work depends on a conflict, identify the conditions that cannot jointly hold. For a claimed improvement, account for material burdens the change moves to other participants or occasions. |
 | **CC-MWA-9 — Conditional product branch** | A guidance-product boundary comparison develops the arrangements that could serve the receiving practice and explains any consequential exclusion. Other product boundaries have their own alternatives. |
 | **CC-MWA-10 — Deliberate/distributed distinction** | Project choice and intervention remain distinct from cultural generation, transmission, recognition, selection, retention, and loss. |
-| **CC-MWA-11 — Usable result** | A prepared reader new to this account can recover the short synthesis, any alternative required by the decision, the next use, and the stop or reopen condition without having to invent an operation. |
+| **CC-MWA-11 — Usable result** | Starting with the stated preparation and no prior knowledge of this account, trace how its entries and accessible explanations yield the short synthesis, any alternatives the decision requires, the next use and when to stop or reopen. Identify the grounds for each step, including how to find any operation that the account must teach. |
 

@@ -6,12 +6,12 @@ section_id: "A.22:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.22/A.22__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.22 — Structure and Structural Views"
   - "A.22:4 — Solution"
-line_start: 45711
-line_end: 46052
+line_start: 45980
+line_end: 46321
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -77,7 +77,7 @@ The applied constraints are the constraint claims used in the selection judgment
 
 For identity, use the four discriminators below. For the work of selecting, establish its own grounds (§4.1). A durable result episteme, operation binding, direct participation relation or decision keeps its own identity.
 
-If you start with a diagram, graph, table, model or publication, take something the question asks you to establish. Follow a participant, condition or result it mentions back to a connection the answer depends on (§1). Use the legend, construction rule or author’s account to identify the participants and what would make that connection true. Trace it back to the design, installation or work concerned. For a supply arrow, for example, check what leaves one participant and what reaches the other. To tell whether an ambiguous drawing shows planned or actual delivery, consult the source description or ask the author. To establish actual delivery, seek a receipt or an observation at the receiving end. Leave each question open where its own evidence runs out. Use C.2.1 for a description, E.17.0 for view membership, the relevant publication or source-use pattern for those claims, and C.29 for unresolved mathematical representation, transfer or reliance. Test the relations themselves under their own predicates.
+If you start with a diagram, graph, table, model or publication, take something the question asks you to establish. Follow a participant, condition or result it mentions back to a connection the answer depends on (§1). Use the legend and any applicable construction rule or source description to identify the participants and what would make the connection true. Trace it back to the design, installation or work concerned. For a supply arrow, for example, check what leaves one participant and what reaches the other. Could the same arrow under these conventions represent a plan even if nothing arrived? If both readings fit, ask the author which was intended when that matters. Make the distinction available to anyone who needs it to read the diagram. To establish actual delivery, seek a receipt or an observation at the receiving end. Leave each question open where its own evidence runs out. Use C.2.1 for a description, E.17.0 for view membership, the relevant publication or source-use pattern for those claims, and C.29 for unresolved mathematical representation, transfer or reliance. Test the relations themselves under their own predicates.
 
 #### A.22:4.1 - Base `U.Structure` Identity and Selection
 
@@ -344,7 +344,7 @@ StructuralCoarseningDescription@Context ::= {
 
 #### A.22:4.5 - Structure-use return
 
-What would you conclude or do differently in two arrangements that the shorter account shows alike? A `StructureUseReturnCondition` names the hidden distinction, the use that needs it and when to recover it. Stop with the shorter account if it suffices.
+What would you conclude or do differently in two arrangements that the shorter account shows alike? A `StructureUseReturnCondition` names the hidden distinction, the use that needs it and when to recover it. Stop with the shorter account if it suffices. Otherwise trace the difference back through the steps that produced the account (§4.4). Recover the last source that still distinguishes the arrangements, or look for independent evidence of the connection in question (§4).
 
 **Who can change the way the work is judged?** Follow the result into the recipient’s work to find what would let them proceed. Read any acceptance clause separately. Trace the rule for judging the work to its grounds and check how the test applies it. Try a result that would pass, close to a limit if there is one. Establish what that would settle about acceptance and what the recipient could still be unable to do. Before counting on such a result, check whether the work can produce it. If no attainable result passes, trace the conflict to the rule or the means of meeting it. Trace the expected answer back to its source. If it is a prediction, establish what agreement with it would show. Follow the work to the observation used in that test. Where the two paths share a source, could one mistake change the expected and observed answers together and leave them in agreement? Return to the [applicable constraint and the actual result](https://fpf.tools/A.20:4.3). If the difference is in the original material, who could read it without relying on that source? If it never reached the material, who could still observe the effect in use? A shared influence can also be exposed by [changing how it affects one of the observations](https://fpf.tools/RMP.12:4.2).
 
@@ -362,7 +362,7 @@ A.22 identifies the selected organization. C.30 tests the `ArchitectureRelation`
 | Tempting collapse | A.22 repair |
 | --- | --- |
 | A reliance relation is taken for the structure. | Identify the structure by §4.1. Establish any claim about source description, source use, base dependence, grounding, evidence, lens use, simulation, extraction or representation separately under its own test. |
-| A diagram, graph, table, dashboard or publication is taken for the structure. | Recover the description or view and, where relevant, its publication occurrence, form or carrier. Test reliance as above. |
+| A diagram, graph, table, dashboard or publication is taken for the structure. | Use the legend or construction rule to identify the connection being claimed. Check it in the subject concerned (§4). Recover the description or view and, where relevant, its publication occurrence, form or carrier. Test reliance as above. |
 | A transformation-flow graph expression is the structure in every sense. | Use `E.18` for one selected TFS and its internal paths, crossings, and valuations; use `E.18.NET` for a selected network of independently identified TFS members and cross-member relations; use `E.18.2` for the graph expression and `C.29` only when a mathematical representation-choice, transfer, or reliance question remains unresolved. A.22 supplies only the selected-structure identity, and `C.30.TFS-REL` defines and tests the architecture-to-transformation-flow relation claim. |
 | A mathematical lens output is the structure. | Use `C.29` for lens-use result and admissibility, and cite `MathLensUseOutputRef` when the receiving use needs that reference. Show how to read the needed relation back from that result, what it leaves open and where to stop (§4.4). |
 | A structure is cited as sufficient basis for evidence reliance, assurance, safety, causality, or gate passage. | Use `A.10` for claim-bound evidence reliance, `G.6` when a citable evidence-provenance path is needed, `B.3` for a named assurance claim, the safety pattern for safety, `C.28` for causal use, `A.20` for internal-constraint validity, and `A.21` for a gate decision. |

@@ -6,12 +6,12 @@ section_id: "C.32.FAIL:5"
 section_title: "Worked Repair Cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.FAIL/C.32.FAIL__006_worked-repair-cases.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.FAIL — Architecture Failure Recognition and Repair"
   - "C.32.FAIL:5 — Worked Repair Cases"
-line_start: 92472
-line_end: 92487
+line_start: 92774
+line_end: 92789
 dependencies:
   - "A.10"
   - "A.13"
@@ -64,7 +64,7 @@ keywords:
 
 ### C.32.FAIL:5 - Worked Repair Cases
 
-C.32.FAIL is a repair-entry pattern. It takes a recognizable warning cue and returns one typed repair action over a selected architecture object. It is useful only when the repair action changes architecture handling.
+C.32.FAIL is a repair-entry pattern. Follow the warning to the part or connection at issue. The first step may be to find out which explanation holds before proposing a change.
 
 **Can the temperature-estimator model be used as an installed module?** A model file is being treated as a module in a product architecture. The repair cue names the candidate module-interface relation, blocks the file-equals-module overread, and recovers interface behavior, admissible-use conditions, change policy, and evidence-decay boundary. Safety assurance follows only through its subject pattern. “This file describes the proposed temperature estimator. To substitute it for the installed module, I need an implementation accepted at the controller’s input and output interfaces under its timing limits.” If the file itself is executable, the reviewer can test that implementation with the relevant interface and timing conditions.
 

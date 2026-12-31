@@ -6,12 +6,12 @@ section_id: "C.40.OP:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OP/C.40.OP__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.40.OP — Maintain Opportunities and Stepping Stones"
   - "C.40.OP:5 — Archetypal Grounding"
-line_start: 107224
-line_end: 107285
+line_start: 107567
+line_end: 107628
 dependencies:
   - "A.15.9"
   - "C.11.CRC"
@@ -46,7 +46,7 @@ The table is not a Pareto-improvement claim: maintenance demand increases and th
 
 If the index cannot support retrieval, retire that reason for keeping it (§4.2). If the connection remains unknown, the team can investigate it. Either way, the index could still merit upkeep for manual review. Comparing the two changes requires the starting point of each (§4.3).
 
-Suppose retrieval designers can use the index only if the index team changes how it records disagreements. Could a trial still change that design? If the index team learns which disagreements the retrieval designers need to distinguish only after the format has been fixed for good, keeping the finished index alone buys no such option. The designers can instead try the proposed representation before that commitment and send back the distinctions they cannot recover. If a revision still fits the time and maintenance budget, test it for manual use as well. What one team must learn from the other changes which work to start first (§4.3).
+Suppose retrieval designers can use the index only if the index team changes how it records disagreements. Could a trial still change that design? If the index team learns which disagreements the retrieval designers need to distinguish only after the format has been fixed for good, keeping the finished index alone buys no such option. Before that commitment, the designers can trace each needed distinction through the proposed format. Could two disagreements that call for different responses leave the same record and other available evidence? Send back any such pair. For a revision within the time and maintenance budget, show how to recover what both retrieval and manual review need. Check actual performance where the choice still depends on it. What one team must learn from the other changes which work to start first (§4.3).
 
 #### C.40.OP:5.2 - A retained question can cease to be a stepping stone
 

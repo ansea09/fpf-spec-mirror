@@ -6,12 +6,12 @@ section_id: "C.29.1:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.1/C.29.1__011_architectural-rationale.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.29.1 — Mathematical Result Transfer"
   - "C.29.1:10 — Architectural Rationale"
-line_start: 80364
-line_end: 80397
+line_start: 80662
+line_end: 80695
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -49,7 +49,7 @@ Returns therefore follow the failed dependency. The practitioner can refine a st
 
 #### C.29.1:10.4 - Why expression construction and joint reasoning remain distinct
 
-A.6.3.RT helps construct an expression in a representation language suited to the operation. Defining m and d is such an expression move. Deriving their inverse and update equations establishes the mathematical transfer addressed here. The notation makes that derivation easier to perform and inspect; it does not determine its truth.
+A.6.3.RT helps construct an expression in a representation language suited to the operation. To carry a result over, derive how the operation acts on the newly expressed quantities and show what you can recover. In §5.3, defining the mean and contrast changes the expression. Deriving their inverse and update equations establishes the transfer. The notation makes that derivation easier to perform and inspect; it does not determine its truth.
 
 C.29 supplies the broader choice and use of a mathematical account. B.5.MPC connects a mathematical result with physical interpretation, computation and execution when the working question requires all of them. This pattern contributes the mathematical comparison inside that work and can also be used independently.
 

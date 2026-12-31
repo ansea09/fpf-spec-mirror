@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.PC.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.40.PC — Construct a Worthwhile Problem and Proposed Contribution"
-line_start: 106391
-line_end: 106589
+line_start: 106734
+line_end: 106932
 dependencies:
   - "A.15.9"
   - "A.2.3"
@@ -33,7 +33,7 @@ keywords:
 
 ### C.40.PC:1 - Problem Frame
 
-**Use this when** you have a proposal but cannot say whose work would improve, why the change would matter or what you could offer. You may be the eventual user yourself.
+**Use this when** someone reports a difficulty or suggests a change and you still need to establish whose work could improve, why the change would matter or what you could offer. You may be the eventual user yourself.
 
 Identify the result someone is missing, why it matters and what another contribution could change. Show how the recipient would recognise that contribution. You may find a problem worth tackling, a question to put to the recipient or grounds to drop the proposal. Who would have to develop a new ability? That can be someone other than the supplier or the eventual user.
 
@@ -56,7 +56,7 @@ A niche is a possible fit between a contribution and a use. The problem explains
 
 ### C.40.PC:4 - Solution
 
-*What would happen without the offer? → Whose work could change, and at which step? → Who would have to learn to do what? → What would have to reach the user by then? → What could they establish on receipt? → What else would it take to obtain the benefit? → Has the offer shown us a different problem?*
+*How far could the recipient get with what they have now, and at what cost? → Whose work could change, and at which step? → Would obtaining the result suffice, or must someone develop an ability? → What would have to reach the user by then? → What could they establish on receipt? → What else would it take to obtain the benefit? → Has the offer shown us a different problem?*
 
 #### C.40.PC:4.1 - Recover the receiver's situation
 
@@ -135,7 +135,7 @@ Suppose the reviewer can follow a claim only when they have both the test number
 
 Suppose the approver came at once. The reviewer would still lack the report. Supply both the index and access instead. An absent approver could still delay the decision, even after a sound review. Check when the last missing evidence reached the reviewer and when someone with authority could act. If approval must also come sooner, find which wait could still defeat that aim. Authority to grant approval remains a separate matter.
 
-During a trial, the next shift uses the index to pick up an unfinished case. Does the next reviewer need to reconstruct the grounds after the link expires? Ask before commissioning faster retrieval. If reconstruction is required, try the manual index again with a stable reference and authorised later access (§4.5). If the unit also wants its reviewers to spot omissions themselves, a supplier who flags every gap may satisfy the immediate request. To test the additional claim, let a reviewer try a fresh package with the usual records before anyone points out a gap (§4.1).
+During a trial, the next shift uses the index to pick up an unfinished case. Does the next reviewer need to reconstruct the grounds after the link expires? Ask before commissioning faster retrieval. If reconstruction is required, follow the stable reference in the manual index to what the reviewer could retrieve with authorised later access. Does that material still identify the report and support the inference (§4.5)? A supplier who flags every gap can meet the immediate request even if the reviewers cannot spot omissions themselves. For that separate ability, check earlier reviews with the usual records before any hints. If a consequential doubt remains, observe how a reviewer tackles a fresh package under those conditions (§4.1).
 
 No result yet establishes faster approval or representative model accuracy. Using the model still calls for access and evaluation for this purpose. If the data owner permits only public, non-representative samples, a narrow demonstration remains possible. The original representative-use claim remains unsupported.
 
@@ -182,7 +182,7 @@ A conforming problem/contribution account:
 | --- | --- | --- |
 | “We need a tool” as problem | The answer is embedded before the receiving failure is understood. | Set the proposed tool aside. Follow the work that prompted the request to where it stalls or becomes costly (§4.2). What would let the recipient continue? Keep other ways to supply it and check whether the tool itself is required. |
 | Niche equals demand | A possible fit does not establish that its difference matters. | Obtain the receiving-use evidence or keep a hypothesis. |
-| Faster approval by implication | Qualification support is promoted into an unproved benefit and authority claim. | State the inspectable contribution and qualify stronger benefits separately. |
+| Delivery taken as proof of benefit | The supplier could meet the offer while the recipient still lacks the means or authority to act. | Suppose the supplier delivered exactly what was offered. Follow the recipient’s work to the intended result. Check who can take each remaining step and what else it requires (§4.5). |
 | Offer equals commitment | The content of an offer is mistaken for an obtaining provider relation. | Identify the promise source and separately establish any commitment or provision. |
 | One sponsor speaks for everyone | Effects and conflicting interests disappear. | Preserve attributed concerns and consequential missing voices or evidence. |
 | Unreachable therefore worthless | Missing support is allowed to erase a receiving problem. | Retain the problem and return the direction or reachability gap. |

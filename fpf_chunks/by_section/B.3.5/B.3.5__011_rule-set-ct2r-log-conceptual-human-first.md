@@ -6,12 +6,12 @@ section_id: "B.3.5:9"
 section_title: "Rule‑set — CT2R‑LOG (conceptual, human‑first)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.3.5/B.3.5__011_rule-set-ct2r-log-conceptual-human-first.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.3.5 — Assurance Grounding for Working-Model Relation Claims (CT2R-LOG)"
   - "B.3.5:9 — Rule‑set — CT2R‑LOG (conceptual, human‑first)"
-line_start: 51502
-line_end: 51582
+line_start: 51771
+line_end: 51851
 dependencies:
   - "B.3"
   - "C.13"
@@ -93,7 +93,7 @@ Core prose **MUST NOT** introduce CI/CD terms, file formats, APIs, or machine‑
 
 #### B.3.5:9.4 - Author’s working moves
 
-**M‑1.** Identify the question and state the relation needed to answer it in Working-Model form. If the choice is yours, vary how the participant belongs to a collection, fits an assembly or contributes to an action as relevant. Select the relation whose difference changes the answer. When several relations matter, show how they support that answer together.
+**M‑1.** Identify the question and state the relation needed to answer it in Working-Model form. If the choice is yours, vary how the participant belongs to a collection, fits an assembly or contributes to an action as relevant. Select the relations needed to distinguish the answers or establish their grounds (§4). When several relations matter, show how they support that answer together.
 **M‑2.** Identify which assertions a rule, agreement, commission or authorised choice brings under CT2R-LOG (§4). For each of those assertions, select its grounds and mode together (§4, S‑3). Can a reviewer inspect the right occurrence, rule and participants? Use an adequate readable claim directly where no profile applies.
 
 **M‑3.** When an alternative designation helps readers, link that designation through `tv:AliasOf` to the accepted Tech designation of the same relation. State its local use and cite the definition; apply :5 when the meaning or participant order differs.

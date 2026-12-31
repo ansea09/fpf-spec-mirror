@@ -6,12 +6,12 @@ section_id: "C.32.P2S:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.P2S/C.32.P2S__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.P2S — Problem-to-Structure Architecturing Unfolding"
   - "C.32.P2S:1 — Problem frame"
-line_start: 88562
-line_end: 88713
+line_start: 88864
+line_end: 89015
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -33,7 +33,7 @@ keywords:
 
 ### C.32.P2S:1 - Problem frame
 
-Use this pattern when you know what someone needs from a product or another whole and have to work out what that takes from its design. Follow the need through proposals, a project decision and the work of putting it into effect. Use what you learn from the way the parts actually work together to decide what to do next. Start and stop at the contributions your assignment calls for (§4).
+Use this pattern to work out what the intended use of a product or another whole calls for in its design. You can also start with a complaint or a new means. Try the work as it stands or trace an effect the new means could have to a use worth pursuing (§4, step 1). Follow the need through proposals, a project decision and the work of putting it into effect. Use what you learn from the way the parts actually work together to decide what to do next. Start and stop at the contributions your assignment calls for (§4).
 
 In a systemic product undertaking, recover the product SoI, the extended enterprise organized for it and the intended use or withdrawal from use that justifies the architecture. In work on its creator, keep the organization as the architectural subject and connect its needed capability to that product use. An independently warranted non-system result retains its own receiving question. When a needed use, boundary or functioning hypothesis remains unclear, recover that basis before relying on the dependent architecture choice.
 

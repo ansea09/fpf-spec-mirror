@@ -6,12 +6,12 @@ section_id: "A.3.1.MV:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MV/A.3.1.MV__008_bias-annotation.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.1.MV — Construct and Maintain a Method Variant"
   - "A.3.1.MV:6 — Bias-Annotation"
-line_start: 12948
-line_end: 12959
+line_start: 13111
+line_end: 13122
 dependencies:
   - "A.3.1"
   - "A.3.1.MI"
@@ -26,7 +26,7 @@ keywords:
 | Bias | Likely drift | Repair |
 | --- | --- | --- |
 | file-version bias | Every document or repository version becomes a Method variant. | Compare reusable Method semantics; for an edition-only change, name the maintained result, affected edition claim, and next maintenance or stop action. |
-| local-deviation bias | One Work departure becomes a reusable Method. | Recover intended reuse, a semantic account, and independent admission; otherwise keep Work evidence. |
+| local-deviation bias | One Work departure becomes a reusable Method. | Keep the Work evidence. If you can say when and why to repeat the change, record the proposed rule as a candidate (§4.1, steps 3–6). Admit it as a Method only on its own grounds. |
 | inherited-admission bias | A child or hybrid inherits parent Method status. | Admit every proposed Method independently or preserve candidate status. |
 | tool-identity bias | A new prompt, tool, or platform becomes the variant. | Ask which reusable operations or stops changed; maintain support when none did. |
 | evidence-smearing bias | Parent fit or worth evidence is attached to every descendant. | Bind evidence to semantics, situation, support, capability, alternative set, and window. |

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.3.5.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.3.5 — Assurance Grounding for Working-Model Relation Claims (CT2R-LOG)"
-line_start: 51306
-line_end: 51693
+line_start: 51575
+line_end: 51962
 dependencies:
   - "B.3"
   - "C.13"
@@ -62,7 +62,7 @@ The Working-Model and Assurance layers name E.14's presentation order: the claim
 
 To propose a relation, take a fact the recipient would have to establish. Trace it to the people or objects involved and what must hold between them, when and under which rule. State that much. What could leave this statement true while changing the answer or its grounds? An item can move from a warehouse into an assembly without a change of registration. Responsibility for maintaining an unchanged assembly can pass to another operator. Follow the part relations of the system, the constituent operations of a Method or the parts of performed Work as far as their arrangement affects the requested answer. Establish links between these accounts by the facts they assert, such as who performed the installation and which installed equipment the record describes. A direct fact about one relation can already settle a request confined to that relation.
 
-Choose the distinctions to publish from the same question. Can the reader reach the required decision, with its grounds, in all the arrangements the model describes alike? Keep a missing distinction in the statement or in a grounding account accessible when it is needed. If the commissioned conclusion uses several assertions together, establish their compatibility for the items, times and uses it covers. Supply the grounds the recipient needs in any case. For each assertion, check whether the commission, an agreement or an applicable rule prescribes a profile. Where a choice remains, establish who may make it and what they have chosen. If you are to choose, try tracing the assertion back to its grounds as the reader would. Try the same check with the link to the grounds and the declared mode. Would they let the reader locate or check something they could otherwise miss? Apply CT2R-LOG wherever prescribed or actually selected by those entitled to choose (§9.2).
+Choose the distinctions to publish from the same question. Can the reader reach the required decision, with its grounds, in all the arrangements the model describes alike? Keep a missing distinction in the statement or in a grounding account accessible when it is needed. If the commissioned conclusion uses several assertions together, establish their compatibility for the items, times and uses it covers. Supply the grounds the recipient needs in any case. For each assertion, check whether the commission, an agreement or an applicable rule prescribes a profile. Where a choice remains, establish who may make it and what they have chosen. If you are to choose, start with the names, rules and sources available to the reader. Trace each assertion to the grounds the reader can reach and derive what these establish about that relation or rule. Repeat with the proposed link and declared mode. Which step can the reader now perform or check, and what would still be missing? Apply CT2R-LOG wherever prescribed or actually selected by those entitled to choose (§9.2).
 
 **Which occurrence does the claim concern?** Start from the rule that makes the relation obtain. Recover the participants and what begins, changes or ends the relation. A later occurrence with the same participants may establish that the relation holds now while leaving continuity open. To reconstruct a complete collection from events, account for every entry and exit that could change its membership during the interval in question. For continuity of one membership, check that occurrence for possible endings. For a claim about one date, a source covering that date and participant may already suffice.
 
@@ -200,7 +200,7 @@ A later proof that omits the lemma requires a content-part judgement; the earlie
 
 Begin with what the recipient must learn from the relation account.
 
-1. **State or choose the relation.** Work from the question to the relevant participants, their relation and its conditions. Say, for example, “Impeller ComponentOf Pump” for an assembly claim, or “Vehicle 12 belongs to Fleet North under its registration rule” for an enrolment claim. Establish the asserted relation under its defining rule. For a broader conclusion, explain how the required assertions combine. When the supported readable claim completes the commission and the profile has not been elected, publish it directly.
+1. **State or choose the relation.** Work from the question to the relevant participants, their relation and its conditions. If you must choose, take a fact the reader needs and try stating what must hold between the participants. Could that statement stay true while the answer or its grounds change? Add the distinction the reader needs where they can inspect it (§4). Establish the asserted relation under its defining rule. For a broader conclusion, explain how the required assertions combine. When the supported readable claim completes the commission and the profile has not been elected, publish it directly.
 
 2. **Attach `tv:groundedBy`** for each assertion covered by CT2R-LOG. Select the account by relation kind (§4, S‑3).
 3. **Declare the selected `tv:validationMode`** for each such assertion.
@@ -288,7 +288,7 @@ Core prose **MUST NOT** introduce CI/CD terms, file formats, APIs, or machine‑
 
 #### B.3.5:9.4 - Author’s working moves
 
-**M‑1.** Identify the question and state the relation needed to answer it in Working-Model form. If the choice is yours, vary how the participant belongs to a collection, fits an assembly or contributes to an action as relevant. Select the relation whose difference changes the answer. When several relations matter, show how they support that answer together.
+**M‑1.** Identify the question and state the relation needed to answer it in Working-Model form. If the choice is yours, vary how the participant belongs to a collection, fits an assembly or contributes to an action as relevant. Select the relations needed to distinguish the answers or establish their grounds (§4). When several relations matter, show how they support that answer together.
 **M‑2.** Identify which assertions a rule, agreement, commission or authorised choice brings under CT2R-LOG (§4). For each of those assertions, select its grounds and mode together (§4, S‑3). Can a reviewer inspect the right occurrence, rule and participants? Use an adequate readable claim directly where no profile applies.
 
 **M‑3.** When an alternative designation helps readers, link that designation through `tv:AliasOf` to the accepted Tech designation of the same relation. State its local use and cite the definition; apply :5 when the meaning or participant order differs.
@@ -399,7 +399,7 @@ When participants, rules, traces or evidence change, reconsider the affected ass
 - **Notational Independence (E.5.2)** — CT2R‑LOG refuses to prescribe formats, keeping all obligations conceptual.
 
 **Specialises / feeds**
-- **B.3, B.3.3 and B.3.4** — supplies the publication discipline (Working-Model relations, declared **relation kind** and **validationMode**; **F** per C.2.3 where relevant) that B.3’s trust calculus expects; interacts with ageing and assurance-level assessments without changing the relations themselves.
+- **B.3, B.3.3 and B.3.4** — state the relation and its grounds. Where the profile applies, make the support for that **relation kind** inspectable and declare **validationMode** (§4). Use **F** per C.2.3 where relevant. Assess adequacy and currentness separately for the intended use.
 
 **Non‑relations**
 **No introduction of order/time** — CT2R‑LOG does **not** define `SerialStepOf` / `ParallelFactorOf` / temporal **phases**; use `B.1.5` for Method-order claims, `A.14` and `B.1.4` for same-carrier temporal phases and their aggregation, and `A.15.1` for Work parts and occurrences.

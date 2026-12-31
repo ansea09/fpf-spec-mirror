@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.21.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.21 — Field Health & Structure (Discipline-CHR)"
-line_start: 70764
-line_end: 71047
+line_start: 71037
+line_end: 71320
 dependencies:
   - "A.10"
   - "A.17-A.18"
@@ -153,7 +153,7 @@ Each bullet below names one exact Characteristic and Scale family. A DHC use sel
 
 A discipline-health use may add these coordinates when its question needs them. They do not become evidence, assurance, gate, release, Work, or project-authority results.
 
-11. **EngineeringClaimJustificationRecoverability** — ordinal, polarity higher-is-more-recoverable. It asks whether the exact construction, source, model, lens, or relation carrying an engineering claim's force can be recovered for the intended use. Start with what the engineer has to establish. Trace the stated justification in the material available to the intended reader. Try the inference. Which premises and steps can the reader recover there or from their professional knowledge? Identify any you had to add. A different argument can justify the same conclusion without recovering the one under review. Cite the direct pattern and rule and say how much of the argument that reader could recover.
+11. **EngineeringClaimJustificationRecoverability** — ordinal, polarity higher-is-more-recoverable. It asks whether the exact construction, source, model, lens, or relation carrying an engineering claim's force can be recovered for the intended use. Start with what the engineer has to establish. Trace the stated justification in the material available to the intended reader. Fix the preparation and conventions the engineer can rely on. Reconstruct each inference from those and the available material. Identify any premise or step you had to supply. If the material admits different readings of the stated justification, report what follows on all of them and what remains unsettled. Failure to find a step alone does not show that it is unavailable. A different argument can justify the same conclusion without recovering the one under review. Cite the direct pattern and rule and say how much of the argument that reader could recover.
 
 12. **SemioSubstitutionPressure** — ordinal or ratio as separately declared, polarity lower-is-less-substitution-pressure. It asks how often a representation, fluent wording, record, dashboard, view or source chain is mistaken for its engineering subject, relation or claim. Choose occasions independently of reported mistakes. For each occasion, compare what the representation establishes with the inference actually drawn. To assess unaided judgement, recover the response before any hint. For ordinary use include the help available then. Check the grounds the practitioner actually used, including independent sources. For a rate, count established substitutions under the declared rule and give the denominator. Keep unclear cases unresolved (§4.1, item 3). Wording alone can show a risk.
 
@@ -271,7 +271,7 @@ C.21 counters dashboard, standard-status, popularity, and pseudo-precision bias.
 * Making a comparison that relies on semantic correspondence between distinct local senses without the obtaining F.9 relation and its use/loss basis.
 * Ordering formal status and adoption on one universal maturity ladder.
 * Calling `claims/artifact` and `anchors/claim` alternative Units of one Characteristic.
-* Writing `<entropy/HHI>` as if either formula produced the same reading.
+* Writing `<entropy/HHI>` as if either formula answered both questions. For uncertainty about one draw use entropy. For the chance that two independent draws from the same distribution belong to the same tradition, use HHI (§4.1, items 9–10).
 * Treating a definition set, method description, Work record, series, dashboard row, or publication carrier as the measurement result.
 * Requiring publication and assurance machinery before one useful health claim exists.
 
@@ -295,7 +295,7 @@ Discipline health has multiple dimensions. Reproducibility, formal recognition, 
 | Fortunato et al. (2018) and Wu, Wang, and Evans (2019) disruption-index work | Citation-based disruption and consolidation distinguish kinds of contribution within a declared corpus and method. Any preferred target band is a separate choice for the receiving use. | Disruption is not quality, truth, safety, or usefulness by itself. |
 | Standards lifecycle and ecosystem-adoption practice | Formal recognition and observed adoption are separate. | Official status, popularity, and convergence do not prove one another or SoTA. |
 | Plural-tradition and relation-mapping practice | AlignmentDensity counts exact obtaining directed relations with visible loss. | A relation count is not universal language, consensus, or authority. |
-| Diversity measurement practice | Entropy and concentration retain their separate constructions and directions. | Similar labels do not make their Scales interchangeable. |
+| Diversity measurement practice | For one draw, average the information in its tradition to obtain entropy. For two independent draws from the same distribution, add the squared shares to obtain the probability of a match in tradition (HHI). Both measures can rise together (§4.1). | Similar labels do not make their Scales interchangeable. |
 
 ### C.21:13 - Relations
 
@@ -310,7 +310,7 @@ Minimal DHC claim
   Discipline: <exact discipline>
   Intended use: <question or action>
   ClaimScope: <where the claim holds>
-  Characteristic(s) and Scale(s): <definitions needed for this question>
+  Characteristic(s) and Scale(s): <definitions and what the readings distinguish for this question (§0)>
   For a joint claim: <what connects the observations for the relevant units and period, or a sufficient bound>
   Comparison or observation basis: <population/corpus/cohort/window>
   Ordinary result: <answer, grounds and limits>

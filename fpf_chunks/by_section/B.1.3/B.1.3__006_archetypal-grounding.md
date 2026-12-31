@@ -6,12 +6,12 @@ section_id: "B.1.3:5"
 section_title: "Archetypal grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.3/B.1.3__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.1.3 — Knowledge Aggregation (Γ_epist): Synthesis and Target-Scheme Compilation"
   - "B.1.3:5 — Archetypal grounding"
-line_start: 47387
-line_end: 47448
+line_start: 47656
+line_end: 47717
 dependencies:
   - "A.1"
   - "A.10"
@@ -86,8 +86,8 @@ Selecting that target within one replaceable-scheme argument also requires the d
 
 | Aspect | Knowledge composition (B.1.3:4) | System aggregation decisions (B.1.2:4) |
 | --------------- | ---------------------------------------------------------------- | -------------------------------------------- |
-| What is combined? | Claims, models, datasets and arguments, with their provenance and semantic relations | Established component, material-portion and assembly facts for one engineering decision; each whole-characteristic claim uses its applicable aggregation rule |
-| Conservatism | Support roles, dependence, and mapping limits under the named B.3 model; no invented aggregate | WLNK for a quantity whose physical model justifies a weakest-part bound |
+| What is combined? | Claims, models, datasets and arguments, with their provenance and semantic relations | Proposed or established relations among parts and material portions, their assembly and contributions across the boundary. Use the aggregation or inference rule for the particular characteristic of the whole (B.1.2 §§4.1–4.4) |
+| Conservatism | Support roles, dependence, and mapping limits under the named B.3 model; no invented aggregate | Use WLNK where the physical model warrants a weakest-part bound. For alternatives, check what can disable them together and who can engage a working one in time |
 | Fit | Semantic mappings and their calibration evidence, with a separately warranted receiving use | Interfaces, crossings and compatibility choices under B.1.2:4.3 and their relation rules |
 | Order/time | Argument order; C.2.1 episteme identities and edition relations; A.14 proper temporal restrictions; B.1.4 aggregation of recovered order or temporal relations | A.15.1 for assembly Work and its temporal parts; A.14 for proper phases of enduring carriers; B.1.4 for aggregation of recovered order or temporal relations |
 | Work/cost | Resources spent in synthesis, compilation or validation Work, aggregated under B.1.6 | Resources spent in assembly or operation Work, aggregated under B.1.6 |

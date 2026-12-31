@@ -6,12 +6,12 @@ section_id: "E.8:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.8/E.8__012_architectural-rationale.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.8 — FPF Authoring Conventions & Style Guide"
   - "E.8:10 — Architectural Rationale"
-line_start: 121801
-line_end: 121813
+line_start: 122256
+line_end: 122268
 dependencies:
   - "E.10"
   - "E.10.MOVE"
@@ -63,7 +63,7 @@ The common structure and style principles serve:
 * **P‑2 Didactic Primacy** — narrative flow and grounding in the kinds and relations the reader’s work requires.
 * Guard-Rails 1 & 2 — abstract definitions remain portable; the heading grammar keeps the exact syntax needed for its own conformance conditions, and expressions retain E.5.2 interpretation and mapping.
 
-A unified template also improves retrieval: a chunk containing `A.2:<n> - Bias‑Annotation` remains self‑identifying even when parent headings are missing, and the required footer marker tells the reader whether the pattern’s end is present. An excerpt can include that end and still omit material needed for the task.
+A unified template supplies a local address. Within the identified framework a chunk containing `A.2:<n> - Bias‑Annotation` remains self‑identifying even when parent headings are missing, and the required footer marker tells the reader whether the pattern’s end is present. An excerpt can include that end and still omit material needed for the task.
 
 The ASCII space-hyphen-space separator in H-2 keeps heading entry inexpensive: authors can type it directly on ordinary keyboards, and readers can reuse the same characters in search and plain-text tools. Typographic dash variants require an extra input or conversion step while adding no information to the boundary between an identifier and its title. Where a prose dash is useful, `--` is a keyboard-accessible option; the identifier/title separator remains the one shown in `<FullId> - <Title>`.
 

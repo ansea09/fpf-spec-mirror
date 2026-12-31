@@ -6,12 +6,12 @@ section_id: "A.15.4:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.4/A.15.4__001_intro.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.4 — Work-Relevant Appearance-Based Reliance Repair"
   - "A.15.4:intro — Intro"
-line_start: 35517
-line_end: 35574
+line_start: 35784
+line_end: 35841
 dependencies:
   - "A.10"
   - "A.13"
@@ -64,7 +64,7 @@ keywords:
 
 **First output.** Say what the reader wanted to establish, what the visible item can support now and what would let them go further.
 
-> The link on this tile is stale, so use it to find the decision and withhold the gate-passage claim until you can establish a current pass for this release, target, scope and window (§3.1).
+> For example, the link on this tile is stale, so use it to find the decision and withhold the gate-passage claim until you can establish a current pass for this release, target, scope and window (§3.1).
 
 This settles what to do with the tile. The action itself may have other prerequisites or another sufficient basis. If you can recover the prerequisite immediately, omit the note and apply its direct rule.
 
@@ -103,7 +103,7 @@ These rows represent prerequisites defined by their subject patterns. When the a
 2. Name the attempted use and the subject that use concerns.
 3. What would suffice under the governing rule? Name a missing prerequisite and its test. It can stop a proposed route. If the rule offers alternatives, check them before concluding that none permits the use.
 4. Keep each independently required claim, instituted effect, relation occurrence, result, decision, assignment, evidence relation, currentness relation, or plan separately recoverable. Choose typed rows when their arrangement helps comparison or inspection.
-5. Establish one sufficient combination for the same action, participants, scope and time. Work back from that action to what must already hold when each participant acts. Test the prerequisites together, each on its own grounds. Check coverage over the times they must hold together (§9.1). If the source states a rule, establish both access to it and its applicability wherever the two matter separately (§3.2). Reuse applicable results and recheck changed, missing or expired premises.
+5. Establish a sufficient basis for the same action or conclusion, participants, scope and time. A proof by cases may suffice if the rule accepts it (§3.3). Establish a particular authorisation or route whenever required. Work back from that action to what must already hold when each participant acts. Test the prerequisites together, each on its own grounds. Check coverage over the times they must hold together (§9.1). If the source states a rule, establish both access to it and its applicability wherever the two matter separately (§3.2). Reuse applicable results and recheck changed, missing or expired premises.
 6. A relevant permission or norm conflict, gate decision, or work-entry-readiness result remains a separate prerequisite. An unresolved conflict blocks only the affected use and does not make an independently obtaining grant cease.
 
 **Not this pattern when.** Stay in A.15 when the question is only separation among the acting System, local system-role kind, classification judgment, direct `U.SystemRoleAssignment` species, `U.Method`, `U.MethodDescription`, `U.WorkPlan`, and `U.Work`. Stay in `A.15.2` for WorkPlan construction, `A.15.3` for declaration-local planned-filling content, and `A.15.5` for full-kit condition or work-entry readiness. Stay in `A.16.1` and `C.2.4` for pre-articulation cue preservation, `C.16.Q` for ambiguity about what ‘dynamic quality’ means, `A.6.A` for an action invitation, and E.17 for publication-face exposure. When the direct evidence, gate, constraint, boundary, permission, authority, Work, or other claim is already known, use the pattern and test selected by the §3 lookup instead of A.15.4.

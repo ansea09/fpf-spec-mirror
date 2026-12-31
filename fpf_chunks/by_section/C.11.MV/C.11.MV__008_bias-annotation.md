@@ -6,12 +6,12 @@ section_id: "C.11.MV:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.MV/C.11.MV__008_bias-annotation.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.11.MV — Compare the Worth of a Method Option"
   - "C.11.MV:6 — Bias-Annotation"
-line_start: 65714
-line_end: 65725
+line_start: 65987
+line_end: 65998
 dependencies:
   - "A.3.1.FT"
   - "A.3.1.QM"
@@ -32,5 +32,5 @@ keywords:
 | success-as-causality bias | A favourable occurrence is attributed to the Method. | Establish what occurred under the whole arrangement. If the choice depends on what produced the result or what removing an element would change, qualify the evidence for that specific comparison. |
 | omitted-stop bias | Only active Method alternatives are compared. | Include carrying on as before and stopping the proposed change or the work itself where feasible. What other work would have to wait for the same resources? Include any feasible use of the resources freed that could change the choice (§4.1). |
 | capability-free bias | Training, expertise, tool support, and maintenance appear costless. | Record holder capability and support demands with bearers and currentness. |
-| universal-winner bias | A local branch or keep becomes organization-wide adoption. | Bound the situation discriminator, window, receiver, and non-transfer. |
+| universal-winner bias | A local branch or keep becomes organization-wide adoption. | Check what still holds for the other practice under its conditions and for how long. Establish separately whether the decision binds it (§4.1, step 11). |
 

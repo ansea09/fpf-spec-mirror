@@ -6,12 +6,12 @@ section_id: "A.15.8.MS:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8.MS/A.15.8.MS__012_rationale.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.8.MS — Configure Methodological Support for Work"
   - "A.15.8.MS:10 — Rationale"
-line_start: 37633
-line_end: 37640
+line_start: 37900
+line_end: 37907
 dependencies:
   - "A.15.8"
   - "A.19"
@@ -26,5 +26,5 @@ A repository holds material, a representation presents a claim, a tool returns a
 
 The same tasks determine what to compare (A.19.CPM and A.19.SelectorMechanism) and what must survive disruption (A.15.8). That connects editions, access and provider contributions to the work each user owes.
 
-The one-task replay shows when a direct C.37 answer suffices. The two-task replay shows why C.37.MP relates omissions and edition changes across uses. Neither selects the support arrangement. EC-417 illustrates how to return a gap to the responsible practice. These cases show how to make the comparison. Effectiveness in another setting depends on its tasks and users.
+For one result in one use, check what its recipient must be able to do with the material (C.37, illustrated in §5.1). When different actions depend on complementary representations of the same Method, compare what each leaves out and which changes to the common source would affect several uses (C.37.MP, illustrated in §5.2). In either case, decide separately how to supply the material so users can apply it under the conditions their tasks can impose together. If a task is still undefined, ask those responsible for it to establish the missing input, operation or result before judging support for it (§5.3.1). For a different setting, check what its users and tasks need there.
 

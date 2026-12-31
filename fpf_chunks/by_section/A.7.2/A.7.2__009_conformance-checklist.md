@@ -6,12 +6,12 @@ section_id: "A.7.2:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.7.2/A.7.2__009_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.7.2 — FPF Ontology-Premise Reconciliation"
   - "A.7.2:7 — Conformance Checklist"
-line_start: 30872
-line_end: 30885
+line_start: 31137
+line_end: 31150
 dependencies:
   - "A.10"
   - "A.7.1"
@@ -42,7 +42,7 @@ keywords:
 | `CC-A7.2-4` | Cite the common claim from `A.7.CP` on which the comparison depends. Establish a reasoning-basis occurrence when the conclusion concerns the use of that claim by particular Work. |
 | `CC-A7.2-5` | Every source-use occurrence has the three participants, source and receiving-claim editions, function, claim scope and maximal continuous actual-use interval. Corrected knowledge of that interval does not itself change occurrence identity. Include only qualifiers used or asserted in this reconciliation, with blocked-overread references satisfying §4.3's F.19 conditions. |
 | `CC-A7.2-6` | Evidence, publication, formal semantics, and currentness remain with subject patterns. |
-| `CC-A7.2-7` | The repair reopens the smallest decision set and preserves unrelated FPF decisions. |
+| `CC-A7.2-7` | The repair reopens only decisions whose grounds the defect calls into question (§4.1, step 7) and preserves unrelated FPF decisions. |
 | `CC-A7.2-8` | The result is one of the five declared dispositions with affected use and stop/reopen condition. |
 | `CC-A7.2-9` | Compatibility is demonstrated rather than assumed; context split and non-composition remain valid outcomes. |
 

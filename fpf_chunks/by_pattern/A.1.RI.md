@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.1.RI.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.1.RI — Reidentifying an Object across Observations"
-line_start: 3566
-line_end: 3775
+line_start: 3727
+line_end: 3936
 dependencies:
   - "A.1"
   - "A.3.3.PI"
@@ -37,7 +37,7 @@ Use this pattern when a finding, calculation or action depends on whether observ
 
 The subject practice supplies what counts as continuation of that object: permitted motion, a process lifetime, a material continuity rule or another applicable criterion. The Method constructs and compares the connections that the observations and those rules allow.
 
-**First useful move.** Name the object whose continuation matters and the use that depends on it. Then examine one available observation for a feature that distinguishes continuation from a live competing account. For a process run, different start times on a common clock can settle a question that an unchanged process number leaves open.
+**First useful move.** Name the object whose continuation matters and the use that depends on it. Take one observation. What earlier or later observations could belong to that object under its continuation rule? Try each possible connection alongside the others that would have to hold (§§4.2–4.4). A feature of one observation may already rule a connection out. For a process run, different start times on a common clock can settle a question that an unchanged process number leaves open.
 
 The result is an identification or exclusion supported by the available premises, or the remaining alternatives relevant to the next use. It can be conditional on a stated motion or observation account. An adequate existing identification can be used directly.
 
@@ -189,7 +189,7 @@ The Method can be performed by people, computational agents or coordinated teams
 | Failure in these situations | Consequence | Repair |
 | --- | --- | --- |
 | Treat a reused label as uninterrupted object continuity | Resource totals or actions can be assigned to another run or object. | Apply the relevant lifecycle or continuity rule to the available observations. |
-| Accept a plausible pair without its shared constraints | Another object loses its only possible observation. | Compare the complete associations that must hold together. |
+| Accept a plausible pair without its shared constraints | Another object loses its only possible observation. | Try to complete the association with that pair. Rule it out if no completion meets the shared constraints. Compare the surviving associations (§§4.3–4.4). |
 | Report the best-ranked connection as the only possible one | A scoring preference becomes an unsupported identification. | Keep the ranking assumption and test alternatives when uniqueness matters. |
 | Require identity resolution for an invariant aggregate | Additional observation delays a result already determined. | Evaluate the receiving quantity across the surviving associations. |
 | Treat a failed model as evidence that one convenient association is true | Contradictory observations or rules remain hidden in later reasoning. | Locate the incompatible premise or observation and repair that contribution. |

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.MR.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.MR — Compare Models by Refinement and Abstraction"
-line_start: 55261
-line_end: 55459
+line_start: 55530
+line_end: 55728
 dependencies:
   - "B.1"
   - "B.5.FM"
@@ -101,7 +101,7 @@ Leaving a variable open does not establish that a result at one value holds at e
 
 #### B.5.MR:4.3 - Read the levels of model abstraction and refinement
 
-Read **L0 → L4 as levels of model abstraction** and **L4 → L0 as levels of model refinement**. Both names describe one order. A more concrete model preserves the earlier assertions and rules out an answer the more abstract model allowed. Abstracting a model or refining a model is the work of constructing or selecting the model on the chosen side of that comparison. In a chain of applications the five names below identify what each model specifies.
+For one inquiry, first use §4.2 to find which models form a chain. Read **L0 → L4 as levels of model abstraction** and **L4 → L0 as levels of model refinement** along such a chain. Both names describe one order. A more concrete model preserves the earlier assertions and rules out an answer the more abstract model allowed. Abstracting a model or refining a model is the work of constructing or selecting the model on the chosen side of that comparison. The five names below indicate what has been specified. Two models with the same label can still differ in the answers they allow (§5.5).
 
 **Carry the argument to another level.** From a result in one case, work back to the relations the reasoning actually used. Replace a local choice by any choice satisfying those relations and try deriving the result again. Identify which choices can vary separately, which must stay linked and which alternatives someone must be free to select or exclude. Use the derivation wherever it holds.
 

@@ -6,12 +6,12 @@ section_id: "A.15.1:11"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.1/A.15.1__013_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.1 — U.Work: Dated Performed Work Occurrence"
   - "A.15.1:11 — Common Anti-Patterns and How to Avoid Them"
-line_start: 34731
-line_end: 34746
+line_start: 34998
+line_end: 35013
 dependencies:
   - "A.1"
   - "A.10"
@@ -57,7 +57,7 @@ keywords:
 ### A.15.1:11 - Common Anti-Patterns and How to Avoid Them
 
 * **"The log is the performed occurrence."** Dumping telemetry without recoverable candidate-action facts—the §4.0 performer basis at the stated scale, at least one Method actually followed, time window, and at least one obtaining local containing-system relation, plus any other relation the receiving claim uses—does not establish Work. Recover and admit the occurrence independently, keep the log as evidence, and add F.6 only afterward when precise assignment-bound attribution is current.
-* **Record-handling-as-transformation.** Did the ETL run change the dataset? Keep the grounded Work claim. Identify the change under A.3.4 and test how the run produced it (§4.1a). An undefined rule, missing evidence and evidence against the link call for different repairs.
+* **Record-handling-as-transformation.** Keep the grounded Work claim. Establish whether the subject changed under A.3.4 and, if so, whether this Work brought about that change (§4.1a). For example, a dataset may change during an ETL run through a separate write. An undefined rule, missing evidence and evidence against the link call for different repairs.
 * **Silent cross-locality acceptance.** "Ops accepted it, so audit accepts it." -> Identify the acceptance rule for each receiving use and the facts it requires. Where one decision binds both recipients, establish that scope. Where their terms require separate decisions, identify the qualifying act for each. If no predicate governs the asserted acceptance, return `missing-governor[acceptance]`. Identify evaluation or acceptance Work separately when that occurrence claim is needed; identify a C.2.1 evaluation-result episteme when the result content needs its own reference. If the criteria use different local senses, test the F.9 Bridge, state the proposed cross-local comparison or substitution in a separate bounded-use claim, and check reliance; the Bridge itself transfers no acceptance.
 * **Description-change-as-occurrence-change.** Selecting another MethodDescription episteme is treated as automatically splitting or preserving Work -> State the description-selection change separately. For an identity question raised by an actual history change, first use the direct facts. Apply the named use's continuity-policy criterion only if the grouping remains ambiguous; the policy revises the judgment, not the occurrence. Call the descriptions editions only when their exact C.2.1 relation obtains.
 * **Performed cost and estimate collapse.** Treating an estimate or a statistic across uses of a Method as actual resource use -> recover the dated Work and its resource-use relations. Keep forecasts, allocation and derived statistics under their own accounting rules.

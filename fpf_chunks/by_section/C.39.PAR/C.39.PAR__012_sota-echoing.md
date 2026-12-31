@@ -6,12 +6,12 @@ section_id: "C.39.PAR:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.PAR/C.39.PAR__012_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.PAR — Change How You Devise Methods"
   - "C.39.PAR:11 — SoTA-Echoing"
-line_start: 98307
-line_end: 98318
+line_start: 98621
+line_end: 98632
 dependencies:
   - "B.5.QD"
   - "C.39"
@@ -33,7 +33,7 @@ keywords:
 
 **From a test to a change.** [Dijkstra, §§3.1–3.2 and 4](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html) derives preconditions by substitution and composition. His “formal requirement” for the maximum relates the answer to the two input values. He takes one of the values the specification allows him to try and derives when to assign it. For guarded choice at least one alternative must be enabled and every enabled alternative must give a permitted result and terminate. We adapt this in §4.2 and ask which choice the practitioner can control. For a physical process, the account of its effects and the ability to realise the derived change need independent grounds. [Mayer, Kunčak and Chugh, §§2.2–2.3](https://arxiv.org/pdf/1809.04209#page=6) let a designer inspect competing program updates. We use a difference elsewhere to discover what the user could gain or lose. The user may already know which effect they want. We also consider the case in which the trial helps them decide for the first time. Where later edits have to respect the same choice, making it part of the editor can save repeated inspection at the cost of excluding other repairs. In [engineering design](https://fpf.tools/SYSE.2:4.0) we may have to revise the test itself after seeing what the user can do.
 
-**From one success to another.** Adopt [Nishimura’s reconfiguration graph](https://doi.org/10.3390/a11040052) for §4.3. Vary the allowed moves to discover a useful new one. [Tassa, Theorem 2.2](https://arxiv.org/pdf/1107.4711#page=3) supplies the cycle criterion in §4.3.1. Searching for a return path avoids listing complete timetables. We use its length to minimise the number of reassignments, then work back from several missing paths to one addition that would make each possible. A feasible new pairing can still require a change in how assignments are carried out (§5).
+**From one success to another.** Adopt [Nishimura’s reconfiguration graph](https://doi.org/10.3390/a11040052) for §4.3. Vary the allowed moves to discover a useful new one. [Tassa, Theorem 2.2](https://arxiv.org/pdf/1107.4711#page=3) supplies the cycle criterion in §4.3.1. When only individual fit matters and the old pairs remain suitable, searching for a return path avoids listing complete one-to-one pairings. We use a shortest return path to minimise how many items change partners in one simultaneous exchange that gives an item its requested partner, then work back from several missing paths to one addition that would make each possible. A feasible new pairing can still require a change in how assignments are carried out (§5).
 
 **What will the inventor learn to use?** [Grand and colleagues, LILO](https://proceedings.iclr.cc/paper_files/paper/2024/hash/819cebb05f993840e8a52d7564c5c282-Abstract-Conference.html) combine synthesis, compression and documentation, testing the resulting library in further synthesis. We adopt the test of subsequent use. Solving supplied tasks cannot establish which task the user would set. To investigate a change in which tasks an inventor can discover, leave the task itself open in §4.4.
 

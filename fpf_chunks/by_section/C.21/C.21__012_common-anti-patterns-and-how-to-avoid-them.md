@@ -6,12 +6,12 @@ section_id: "C.21:10"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.21/C.21__012_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.21 — Field Health & Structure (Discipline-CHR)"
   - "C.21:10 — Common Anti-Patterns and How to Avoid Them"
-line_start: 70982
-line_end: 70993
+line_start: 71255
+line_end: 71266
 dependencies:
   - "A.10"
   - "A.17-A.18"
@@ -54,7 +54,7 @@ keywords:
 * Making a comparison that relies on semantic correspondence between distinct local senses without the obtaining F.9 relation and its use/loss basis.
 * Ordering formal status and adoption on one universal maturity ladder.
 * Calling `claims/artifact` and `anchors/claim` alternative Units of one Characteristic.
-* Writing `<entropy/HHI>` as if either formula produced the same reading.
+* Writing `<entropy/HHI>` as if either formula answered both questions. For uncertainty about one draw use entropy. For the chance that two independent draws from the same distribution belong to the same tradition, use HHI (§4.1, items 9–10).
 * Treating a definition set, method description, Work record, series, dashboard row, or publication carrier as the measurement result.
 * Requiring publication and assurance machinery before one useful health claim exists.
 

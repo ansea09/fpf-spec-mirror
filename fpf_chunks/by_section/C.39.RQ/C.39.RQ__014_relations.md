@@ -6,12 +6,12 @@ section_id: "C.39.RQ:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__014_relations.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.RQ — Derive Criteria for a Method in Use"
   - "C.39.RQ:12 — Relations"
-line_start: 102255
-line_end: 102263
+line_start: 102598
+line_end: 102606
 dependencies:
   - "A.3.1"
   - "C.11"
@@ -27,6 +27,6 @@ keywords:
 - `A.3.1` governs Method identity and applicability. C.39.RQ criteria identify or admit no Method.
 - `A.15.6` supplies project-subject distinctions. When building situational criteria, distinguish the Method, Work, description, capability, tool or support arrangement, and viewpoint.
 - A.3.1.QM qualifies one identified Method or candidate account against applicable rows without turning the criteria into admission or whole fit.
-- C.32.MWA.PP compares combined Method, Work, allocation, support, authority, description, subject, capability, or cultural structures when several-structure relations change the decision.
+- Use C.32.MWA.PP when the choice turns on how Methods are performed and supported together. Compare the arrangements, including what they share and how each change affects the participants (§4.1, step 9).
 - `C.11` or the applicable domain decision Method may consume later qualification and architecture results. The C.39.RQ criteria set itself selects nothing.
 

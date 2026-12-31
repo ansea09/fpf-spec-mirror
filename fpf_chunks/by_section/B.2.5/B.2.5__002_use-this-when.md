@@ -6,12 +6,12 @@ section_id: "B.2.5:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.5/B.2.5__002_use-this-when.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.2.5 — Supervisor-Subholon Feedback Relation"
   - "B.2.5:0 — Use This When"
-line_start: 50438
-line_end: 50459
+line_start: 50707
+line_end: 50728
 dependencies:
   - "A.1"
   - "A.10"
@@ -51,7 +51,7 @@ What do you need to establish about a specified exchange, supervision of each me
 
 **What goes wrong if missed.** A control diagram, policy note, dashboard, publication channel, or supervisor word starts carrying part-whole, agency, safety, assurance, timing, gate, or architecture claims that belong elsewhere.
 
-**What this buys.** A compound claim about the participants can support a control description. Each observation, influence and coupling retains its own grounds.
+**What this buys.** To establish feedback or locate a break, trace an observation into the supervisor’s choice and the resulting influence back to the observed holon. For a proposed policy, check which situations the supervisor must distinguish in time to act (§4.4). Each observation, influence and coupling needs its own grounds.
 
 **Not this pattern when.**
 

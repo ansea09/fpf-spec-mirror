@@ -6,12 +6,12 @@ section_id: "A.6.P:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P/A.6.P__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.P — Relational Precision Restoration - Recovering Direct Relations from Under-Specified Claims"
   - "A.6.P:4 — Solution"
-line_start: 24520
-line_end: 24827
+line_start: 24783
+line_end: 25090
 dependencies:
   - "A.1.SCR"
   - "A.1.STM"
@@ -40,7 +40,7 @@ keywords:
 
 Begin with the question about the relation. Recover its participant meanings and what would make the predicate hold. For a particular case, establish the case facts on which the answer depends. If a participant’s identity is unknown, check whether the rule gives the same answer for every possibility the evidence leaves open. An act counts towards that answer only on the terms the rule specifies. Then add only the declaration, assertion detail, occurrence identity, designation, reference or representation demanded by the receiving use.
 
-**Local RPR mantra.** *Name the referents. State the direct relation or comparison with its participants and use the pattern that defines it. Add a declaration, occurrence identity, designation or representation only when the receiving claim needs that contribution. For a change claim, identify what changed and apply its continuity rule. Then shorten without hiding the relation or its participants.*
+**Local RPR mantra.** *Recover the referents (§4.1). For a rule, say who or what qualifies. For a case, establish identity where the claim names a participant or the answer depends on which one took part. State the direct relation or comparison with its participants and use the pattern that defines it. Add a declaration, occurrence identity, designation or representation only when the receiving claim needs that contribution. For a change claim, identify what changed and apply its continuity rule. Then shorten without hiding the relation or its participants.*
 
 `Referents` means the objects recovered in 4.1; it is not a shared kind. `Comparison` means the direct comparison relation governed by `A.19.CPM`. `Actual participants` means the independently governed entities that participate under the relation's participant meanings. The mantra does not ask the reader to fill slots or positions or to create a record.
 
@@ -56,7 +56,7 @@ Find where the reader would use the claim. Read the claim as written. If the par
 4. Recover metonymy. `At the table` can denote location or participation in a negotiation. Both may hold. Use the question and surrounding words to recover which is meant. Establish any local system-role kind or assignment separately.
 5. If the available grounds permit different readings, identify the conclusion that depends on choosing between them. A rule can already be clear while the participants in a future case remain to be determined.
 
-The result of this step is an ordinary sentence containing identifiable objects. It is not a newly minted object kind. When several candidates remain live, use the small working note in A.6.P:4.9.
+State in ordinary language what the relation would connect or which case the claim concerns. Mark any identity the evidence still leaves open. It is not a newly minted object kind. When several candidates remain live, use the small working note in A.6.P:4.9.
 
 Copying an expression such as “my left” or “our project” into another participant's instruction can change its referent. Use `A.6.P.RI` when the receiving use still needs to establish whose reference is intended, what must remain the same, or which performer is to act. The result is a usable interpretation or instruction, or a specific missing condition. When those references and the task are already clear, use ordinary clarification or the relevant domain transformation; A.6.3.RT governs a change of representation language or reasoning medium needed for the receiving operation while the EntityOfConcern stays the same.
 
@@ -205,14 +205,14 @@ When two viewpoints use different readable directions:
 1. keep the same participant referents and their kinds;
 2. name the forward predicate defined or constrained by the direct relation rule;
 3. use an explicit inverse predicate or inverse reading when one is available under that pattern;
-4. keep scope, time, viewpoint, and reference scheme fixed while checking equivalence;
-5. treat a change of participant kind or predicate as a semantic change rather than a stylistic rewrite.
+4. keep scope, time, viewpoint and reference scheme fixed. For “each”, “some” or a denial, expand what would make each sentence true. A participant chosen afresh for each case must not silently become one for all. Check both directions of the claim;
+5. if the participant kind or the relation itself changes, identify the new claim.
 
 #### A.6.P:4.9 - Use an actionable guide and keep a small candidate note when grounding is unresolved
 
 For each ambiguity cluster, guide the reader through this order:
 
-> trigger expression -> where the reader would use it and what would have to hold (§4.1) -> candidate grounded objects and direct relations -> discriminating observations or tests -> readable direct-relation rewrite -> only the additional declaration, assertion, occurrence, designation, or representation needed by the named receiver -> applicable defining or testing rule
+> trigger expression -> where the reader would use it and what would have to hold (§4.1) -> candidate grounded objects and direct relations -> applicable defining or testing rule -> discriminating observations or tests -> readable direct-relation rewrite -> only the additional declaration, assertion, occurrence, designation, or representation needed by the named receiver
 
 Do not organize the guide as a synonym list or make a table field the ontology. A qualifier such as `comparative`, `safe`, `interactive`, or `reliable` narrows wording but does not restore the head kind by itself.
 
@@ -227,7 +227,7 @@ When grounding remains unresolved and the work needs a note, use these prompts t
 | What reading is selected now? | write the selected objects and direct relation, or state that the distinction remains unresolved |
 | What changes after selection? | write the readable sentence, optional declaration need, occurrence-identity need, assertion or representation need, or condition for applying a neighboring pattern |
 
-Does a location observation settle `Alice is at the table`? It can establish her position. To establish participation in the meeting, check what the roster or other evidence records. If both facts hold, the speaker may still have intended just one. An assignment claim requires its own species predicate.
+**What did the speaker mean?** Facts may support several readings at once. Look for what the speaker was answering, what they referred to or what they asked someone to do next. Ask for clarification if the distinction still matters. Does a location observation settle `Alice is at the table`? It can establish her position. To establish participation in the meeting, check what the roster or other evidence records. If both facts hold, the speaker may still have intended just one. An assignment claim requires its own species predicate.
 
 Unresolved alternatives prevent a conclusion that depends on selecting one of them. Name that dependent claim or action and the observation, test or direct-pattern condition that would decide it. The note can still support comparison, further inquiry, publication of the uncertainty, or a decision warranted under every live alternative. Stop only the dependent use; preserve the alternatives and any sufficient unaffected result.
 
@@ -250,7 +250,7 @@ Ordinary authoring, checking or publication can be described directly. If the ac
 
 #### A.6.P:4.11 - Relax wording, then apply the governing rule
 
-After the relation has been recovered, Plain wording may be shorter than the Tech explanation. The shorter wording remains usable when a reader can still recover the participants, direct relation, the pattern that defines its participant and obtaining rules, every qualification that changes the declared use, and the point at which reusable declaration, occurrence identity, assertion detail, or representation becomes necessary.
+After the relation has been recovered, Plain wording may be shorter than the Tech explanation. Expand the shorter wording under the conventions available at the point of use. Compare the claims each reading supports with the intended one in both directions (§§4.1, 4.8). For the intended use, show how to recover the participants, direct relation, the pattern that defines its participant and obtaining rules, every qualification that changes the declared use, and the point at which reusable declaration, occurrence identity, assertion detail, or representation becomes necessary.
 
 Stop using A.6.P when the direct relation and the participant meanings needed for the question are clear. For an occurrence claim, establish enough about the participants to support that predicate for the case. A request for their names requires their identities. The selected direct pattern defines or constrains that relation. Apply the relevant pattern separately to any remaining assertion, occurrence-identity, evidence, work, Bridge, description, publication, designation, or representation question.
 
@@ -322,7 +322,7 @@ This table is a local recovery aid. Select the rows for the actual claims and st
 
 **Back to the wording.** A call, visit, connection, route, restart, deployment or change of scale can help identify the access point or delivery bearer. An endpoint can be just one part of the delivery system.
 
-**Internet access.** For “We sell internet access”, recover the commercial claim. Identify `PromiseContent-IA-18`. What connectivity outcome and acceptance terms does it offer? To establish reliance for `Customer-18`, check which terms cover that account and whether it qualifies. Establish provider and consumer participation separately. Apply A.2 or A.2.1 if the decision also needs a classification or assignment. If the proposed whole is `InternetAccessArrangement-CA17`, evaluate that arrangement. Keep `ProviderGateway-2`, `HomeRouter-18` and connectivity status distinct. A credential alone leaves any grant to be established under A.2.8.PER. Distinguish the connection Method from its procedure or API description. `ProvisionConnectionPlan-18` describes intended work. `ConnectionEstablishmentWork-42` is a dated occurrence. Check status, measurement, evidence, evaluation, delivery, fulfilment and acceptance under their respective rules as needed.
+**Example. Which offer covers this customer?** For “We sell internet access”, trace the offer to the terms quoted to this customer and the period they cover. Suppose they identify `PromiseContent-IA-18`. What connectivity outcome and acceptance terms does it offer? To establish reliance for `Customer-18`, check which terms cover that account and whether it qualifies. Establish provider and consumer participation separately. Apply A.2 or A.2.1 if the decision also needs a classification or assignment. If the proposed whole is `InternetAccessArrangement-CA17`, evaluate that arrangement. Keep `ProviderGateway-2`, `HomeRouter-18` and connectivity status distinct. A credential alone leaves any grant to be established under A.2.8.PER. Distinguish the connection Method from its procedure or API description. `ProvisionConnectionPlan-18` describes intended work. Suppose an execution report identifies `ConnectionEstablishmentWork-42` as the dated occurrence. Check status, measurement, evidence, evaluation, delivery, fulfilment and acceptance under their respective rules as needed.
 
 **Physical repair shop.** “The repair service is delayed.” Where should I leave the machine? Identify the front desk or other intake point. What performs the repair? Identify the workshop or equipment. Who bears responsibility? State the responsibility claim, its actual participants and the conditions under which it holds. A provider label or assignment alone leaves that open. Distinguish the promise to the customer from a commitment to meet a deadline. Use the rows above for the repair Method, procedure card, actual repair, fulfilment or acceptance.
 

@@ -6,12 +6,12 @@ section_id: "B.5.TU:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TU/B.5.TU__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.TU — Construct a Use of an Unfamiliar Theory"
   - "B.5.TU:4 — Solution"
-line_start: 55496
-line_end: 55570
+line_start: 55765
+line_end: 55839
 dependencies:
   - "A.15.9"
   - "A.6.3.RT"
@@ -29,7 +29,7 @@ You can work back from a question to what you need from the theory, or follow a 
 
 #### B.5.TU:4.1 - Choose an application worth constructing
 
-**If the question is set,** say what someone needs to understand, explain, predict, obtain, rule out or change. For an application in practice, read the account of the job, watch an attempt or ask the person who needs the answer to show where they would use it. Which claim needs support? What must the next operation be able to use? Look in the theory for a rule with that conclusion or a construction that could supply what is missing. To compare unfamiliar terms, match who or what acts on what, under which conditions and with what effect (§4.3).
+**If the question is set,** say what someone needs to understand, explain, predict, obtain, rule out or change. For an application in practice, find the step in the job that would use the answer. From the task and any available account, follow what the step does back to the information or means it needs. If the use still matters and remains unclear, ask the person who needs the answer where it would help, or observe the step if you need to know what actually happens. Which claim needs support? What must the next operation be able to use? Look in the theory for a rule with that conclusion or a construction that could supply what is missing. To compare unfamiliar terms, match who or what acts on what, under which conditions and with what effect (§4.3).
 
 If you try a smaller case, say what operation or inference you could take back to the assignment. The question “Can these two operations use the same input?” can expose a missing composition rule. Permission to use a formal input twice still leaves open whether a particular implementation can supply both operations.
 

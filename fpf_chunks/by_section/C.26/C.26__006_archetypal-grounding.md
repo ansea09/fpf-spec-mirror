@@ -6,12 +6,12 @@ section_id: "C.26:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26/C.26__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.26 — Quantum-Like Modeling Lens"
   - "C.26:5 — Archetypal Grounding"
-line_start: 74298
-line_end: 74359
+line_start: 74575
+line_end: 74636
 dependencies:
   - "A.10"
   - "A.15"
@@ -68,7 +68,7 @@ A large state-space model is too expensive for triage, so the team uses four typ
 | Dashboard passively shows release readiness. | The dashboard reports the recorded checks. Examine whether publication also changed how the work was performed or recorded. | Use checks that bear on the release decision. If reporting practices changed, establish which readings remain comparable. |
 | Workshop discovered the boundary. | Establish whether the workshop record contains a proposal or a decision by participants authorized to settle the boundary for this use. | An agreement can govern the cases within its scope. To establish earlier use, or the workshop’s effect on practice, examine the relevant work. |
 | Service is healthy because latency is green. | The latency reading meets its bound. The service commitment also covers the currency of information shown to customers. | Check that condition before confirming the joint commitment. A verified breach already settles a decision requiring both. |
-| Summary preserves architecture state. | Trace a connection the next team needs through the original design and the summary. For a handover, could the team tell who, if anyone, must retry a failed payment and under what conditions? | Use it where the retained distinctions support the receiving decision; consult or reconstruct omitted detail when that decision depends on it. |
+| Summary preserves architecture state. | Trace a connection the next team needs through the original design and the summary. For a handover, derive who, if anyone, must retry a failed payment and under what conditions from the summary and the rules available to the team. Compare with the duty in the design for each failure covered (§4.5). | Use it where the retained distinctions support the receiving decision; consult or reconstruct omitted detail when that decision depends on it. |
 
 Did the service meet all release checks at the end of week W? The recorded decision to reprioritize work after publication and the work log showing its enactment during W explain the change of priorities (C.16 and A.15). To decide about release, match the timestamped results to the required checks at the required times. One failure settles this joint rule. Confirm a pass when every required condition is supported. Where both verdicts remain possible, look for evidence of the condition that could change the answer.
 

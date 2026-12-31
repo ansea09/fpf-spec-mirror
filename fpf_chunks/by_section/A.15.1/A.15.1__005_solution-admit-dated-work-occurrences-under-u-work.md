@@ -6,12 +6,12 @@ section_id: "A.15.1:4"
 section_title: "Solution — admit dated Work occurrences under U.Work"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.1/A.15.1__005_solution-admit-dated-work-occurrences-under-u-work.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.1 — U.Work: Dated Performed Work Occurrence"
   - "A.15.1:4 — Solution — admit dated Work occurrences under U.Work"
-line_start: 34236
-line_end: 34392
+line_start: 34503
+line_end: 34659
 dependencies:
   - "A.1"
   - "A.10"
@@ -132,7 +132,7 @@ When a Work use needs overlap, precedence, containment, or another interval rela
 
 Keep independently established W and T even if their link fails. If no rule governs the link, return `missing-governor[work-to-change]`. For a constructor without current semantics use A.6.RCD’s missing-substrate result. Under a defined rule, distinguish `missing-information` for an undecided test from `factually unsupported` for a failed test. Shared time, referent or wording cannot establish the link. A morphism, delta expression, state-plane trace, pre-state or post-state may support the change claim without becoming a Work field or identity discriminator.
 
-> **How did the work go this time?** One report can describe two inspections. Two reports can describe the same inspection. Compare the performance histories (§5.4).
+> **Do these reports describe the same work?** Compare where each performance began and ended and what happened in between (§5.4). One report can cover several performances, and several reports can cover one.
 
 #### A.15.1:4.2 - Core occurrence references and neighboring links
 
@@ -167,7 +167,7 @@ Report the fit, mismatch or named unresolved premise; stop when that answer suff
 | The **semantic "way of doing"**               | **`U.Method`**             | Does the referent meet A.3.1's conditions for a reusable way of doing under stated applicability? When comparing descriptions or notations, test semantic identity under A.3.1:4.7.                         |
 | The **assignment** (which admitted System is assigned under which local system-role kind in this case) | **one obtaining occurrence of one directly declared species under `U.SystemRoleAssignment`** | Does the direct A.2.1 species' assignment predicate obtain for its actual participants, including the admitted holder System and an assigned kind from that species' declared domain? Identify the occurrence under A.2.1:4.3. |
 | The **ability** ("can do within bounds")      | **Qualified holder ability (A.2.2)**         | Does the claim state what an independently admitted holder System can do or produce, under which conditions and attained bounds, with the support and currentness required by A.2.2 for this use?                             |
-| The **dated occurrence** with logs and resource-use evidence | One Work individual admitted under **`U.Work`** | Does the occurrence satisfy the full §4.1 test, including its A.1:4.2 construction, actual action during the stated extent, the A.13 core for the claimed performance at its stated scale, at least one Method actually followed, and containment under at least one declared local rule? If precise assignment-bound attribution is also claimed, does a separate F.6 relation obtain for the already admitted Work? Are any claimed binding, work-to-referent, or resource-use facts independently obtaining? |
+| The **dated occurrence** of an action | One Work individual admitted under **`U.Work`** | Does the occurrence satisfy the full §4.1 test, including its A.1:4.2 construction, actual action during the stated extent, the A.13 core for the claimed performance at its stated scale, at least one Method actually followed, and containment under at least one declared local rule? If precise assignment-bound attribution is also claimed, does a separate F.6 relation obtain for the already admitted Work? Are any claimed binding, work-to-referent, or resource-use facts independently obtaining? |
 | The **actual state change associated with this occurrence** | **`U.Transformation` plus a named domain predicate or a C.2.1 compound claim under A.6.RCD disposition 2** | What establishes the change under A.3.4? What connects it to this Work? Apply §4.1a to distinguish an absent rule, missing facts and a failed test. |
 
 #### A.15.1:4.4 - Publication-use boundary for `U.Work`

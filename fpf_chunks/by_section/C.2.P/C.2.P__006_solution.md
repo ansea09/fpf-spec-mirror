@@ -6,12 +6,12 @@ section_id: "C.2.P:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.P/C.2.P__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.2.P — Clarify Episteme, Publication, and Source Wording (Epistemic Precision Restoration)"
   - "C.2.P:4 — Solution"
-line_start: 59194
-line_end: 59442
+line_start: 59463
+line_end: 59711
 dependencies:
   - "A.10"
   - "A.15"
@@ -244,7 +244,7 @@ For `describedEntity`, `DescribedEntityRef`, `primary described entity`, `Entity
 
 Use `EntityOfConcernSlot` only while inspecting the exact reusable C.2.1 constitution `RelationSignature`; it is not an episteme field. If no claim-bearing episteme or same-individual `U.View` is current, use a non-claim-bearing kind named by value or plain `topic` or `subject` instead of inventing an `EntityOfConcernRef`.
 
-**What is the section about?** In the example in §5.3 a section on scheduling may quote a report about the pump. Its subject is the schedule. A section about that pump presenting the report’s claims meets both conditions in §4.2.1. An index entry for that pump may carry none of those claims. Use `publicationUnitPrimarySubject` for the separate reading question in E.17.AUD.OOTD. It can designate the same entity under that pattern's conditions.
+**What is the section about?** Find the question the section addresses for its reader and trace what the section explains or establishes. Compare its main subject with that of the account it presents (§4.2.1). A section explaining when to schedule an inspection can use a claim about a pump (§5.3). A section explaining the pump’s behaviour can present that very claim about its main subject. An index entry may carry no such claim. Use `publicationUnitPrimarySubject` for the separate reading question in E.17.AUD.OOTD. It can designate the same entity under that pattern's conditions.
 
 Use ordinary `topic`, `subject`, or `local referent` when those words preserve the distinction needed by the receiving use; use the defined technical designation when episteme constitution or another direct subject rule depends on it. Preserve the applicable register requirements of E.10.
 

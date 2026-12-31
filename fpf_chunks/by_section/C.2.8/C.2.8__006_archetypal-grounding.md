@@ -6,12 +6,12 @@ section_id: "C.2.8:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.8/C.2.8__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.2.8 — ExtractableStructuralInformation — Structure This Reader Can Recover"
   - "C.2.8:5 — Archetypal Grounding"
-line_start: 61801
-line_end: 61881
+line_start: 62074
+line_end: 62154
 dependencies:
   - "A.17"
   - "A.18"
@@ -111,7 +111,7 @@ For the question about S alone, **adding** S to A and B lowers the best one-read
 
 An editor has to check a citation. A diagram from a citation index is at hand. Which paper does the index say made the citation? The diagram shows A → B. In one index the arrow starts at the paper that cites the other. In another it ends there. Establish the convention independently, for instance by checking how the index was built. In the first index the arrow records a citation by A. In the second it records one by B. An editor who knows one index can get the right answer there without reading its legend.
 
-Use two legends. “The paper at the tail cites the paper at the tip” and “The paper at the tip cites the paper at the tail” use exactly the same words. For each convention, try a paraphrase too. The first can read “An arrow points from a paper to one of its sources.” The second can read “An arrow points from a source to a paper citing it.” Compare first readings by similarly prepared editors. Show each editor the diagram with just one of the four instructions or with none. Compare which paper, if any, they identify as the citing paper and why. Without the convention or another clue, either direction fits the diagram. Allow an editor to report that uncertainty. Choosing a paper to inspect first can be sensible under either convention. If editors identify A as the citing paper whichever legend they read, they may be using a familiar convention. Following both conventions on separate occasions would show an ability to apply supplied rules. Allow for the effect of the first reading on the second.
+Use two legends. “The paper at the tail cites the paper at the tip” and “The paper at the tip cites the paper at the tail” use exactly the same words. For each convention, try a paraphrase too. The first can read “An arrow points from a paper to one of its sources.” The second can read “An arrow points from a source to a paper citing it.” With the corresponding legend, both wordings pick out the same citing paper. Without the convention or another clue, either direction fits the diagram. Choosing a paper to inspect first can be sensible under either convention. For a remaining question about actual use, compare first readings by similarly prepared editors. Show each editor the diagram with just one of the four instructions or with none. Compare which paper, if any, they identify as the citing paper and why. Allow an editor to report uncertainty. If editors identify A as the citing paper whichever legend they read, they may be using a familiar convention. Following both conventions on separate occasions would show an ability to apply supplied rules. Allow for the effect of the first reading on the second.
 
-To find out whether editors can discover the convention, give them the index without the legend and access to papers before showing either rule. To see whether they notice the need to investigate it, give them the citation check itself without suggesting a search for the convention. Watch how they use the papers. They could follow one arrow, open both reference lists and check which paper names the other. If each names the other, they need a pair with a citation in just one direction. One such pair can settle the convention when the index uses one of these two rules throughout and the entry is reliable. To support a claim about the papers themselves, check the citation in the paper.
+Can the papers settle the convention? Follow an arrow and check which paper names the other in its reference list. A mutual citation fits both rules. One reliable entry for a citation in just one direction settles the choice if the index uses one of the two rules throughout. To support a claim about the papers themselves, check the citation in the paper. To learn whether editors actually find the convention, use evidence of their work with the index and papers before either rule was supplied. If a further observation matters, give that access without the legend. To see whether they notice the need to investigate, give them the citation check itself without suggesting that search.
 

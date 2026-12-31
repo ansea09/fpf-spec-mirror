@@ -6,12 +6,12 @@ section_id: "C.31:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31/C.31__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.31 — Modularity and Reusable Structure Characteristics"
   - "C.31:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 86251
-line_end: 86261
+line_start: 86553
+line_end: 86563
 dependencies:
   - "A.10"
   - "A.17"
@@ -48,10 +48,10 @@ keywords:
 
 | Anti-pattern | Symptom | Repair |
 | --- | --- | --- |
-| `ScalarModularityScore` | A single score claims architecture quality. | Replace with `ModularityVectorLite`, or justify the score under its subject pattern. Without that basis, report only who gave which score. |
+| `ScalarModularityScore` | A single score claims architecture quality. | Recover the properties that could change the answer (§§4.1–4.1a). State them directly or use `ModularityVectorLite`. To rely on the score itself, justify it under its subject pattern. Without that basis, report only who gave which score. |
 | `UntypedMeasureList` | A table of heads appears without characteristic, scale, declared measurement basis, or repair action. | Classify heads and create C.16-compatible cards only where the recovered claim needs them. |
 | `MeasurementBeforeRepair` | The practitioner is asked for full measurement before one useful move exists. | Follow a required change or use to the step that could fail or impose extra work. What must be available or changed elsewhere for that step to succeed? Compare changing that dependency with leaving it in place (§§4.1, 4.5). Measure the relevant properties when the task requires it. |
-| `OpenInterfaceEqualsModular` | Interface publication is treated as modularity. | Apply relation repair through A.6.M and characterize only the interface or substitutability head under evaluation. |
+| `OpenInterfaceEqualsModular` | Interface publication is treated as modularity. | For substitution, check whether the replacement can do the required work over the conditions of use, including the changeover (§4.1.1). To assess openness, establish who can obtain and implement the specification (§4.5). Use A.6.M for a disputed interface relation. |
 | `ComplexityAsOneCharacteristic` | Algorithmic cost, graph-connectivity cost, policy and approval cost, evidence-maintenance cost, and cognitive cost are averaged. | Keep residual heads claim-scoped and apply lens or measurement patterns when those uses are being made. |
-| `ProxyBecomesValue` | A report-only proxy becomes a beyond-local-repair claim. | State forbidden use and use the subject pattern before relying on that claim. |
+| `ProxyBecomesValue` | A report-only proxy becomes a beyond-local-repair claim. | Try improving the reported value while leaving the work unchanged (§4.7). Check for that divergence against evidence the indicator could miss. Keep the bounded report and justify any stronger claim under its own rule. |
 

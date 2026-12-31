@@ -6,12 +6,12 @@ section_id: "A.1.STM:3"
 section_title: "The attention map"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.STM/A.1.STM__005_the-attention-map.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.1.STM — Connect Project Reasoning (System-Thinking Long Mantra)"
   - "A.1.STM:3 — The attention map"
-line_start: 4955
-line_end: 4985
+line_start: 5118
+line_end: 5148
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -54,7 +54,7 @@ First follow the anticipated contribution **toward receiving use** at the operat
 
 **Whose operating time?** Ask first how the system of interest is to work in use. During *creation and development*, follow what its creators do to bring that about or change it. The same work can be part of a creator’s own operation. In *methodological time*, ask who creates or develops those creators and how they acquire or improve the methods and capabilities they need. The same question can arise again for each creator in the network (E.18.NET). At each change of subject keep the intended effect in use in view. On the way back, show how the changed capability affects what a creator can do and how that affects the system in use. [C.27.RTA](https://fpf.tools/C.27.RTA:4.1) helps you work out when a capability has to become available and how the next participant can know in time to use it.
 
-These questions can concern overlapping periods. Any one of them can concern a short interval or many years (C.27.TA). Use [C.39:4.3.5](https://fpf.tools/C.39:4.3.5) when the reader might mistake a change of question for the next event.
+These questions can concern overlapping periods. Any one of them can concern a short interval or many years (C.27.TA). Use [C.39:4.3.5](https://fpf.tools/C.39:4.3.5) to check a proposed sequence. Which event has to precede another for the work to be possible? A dependence between answers alone establishes no such order.
 
 **When actual relations or a network are the question.** A proposal can be compared before it has been realized. An actuality claim needs the facts for that claim. For an actual runtime change, identify the environment or input referent that changed under A.3.4 separately from the existing system's functioning, causal, interaction or participation claim. Add an assignment, Method or Work claim only when it is needed and independently supported. A required effect or an observed output alone does not establish that change or those system-side relations.
 

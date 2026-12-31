@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.MWA.RL.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.MWA.RL — Choose Which Changes to Release Together"
-line_start: 90901
-line_end: 91055
+line_start: 91203
+line_end: 91357
 dependencies:
   - "A.3.1.MI"
   - "C.31.IA"
@@ -52,7 +52,7 @@ Start with the work to be served and the period over which the choice matters. W
 
 If no gain has been identified, take each change in turn. Follow it to a task it could enable or simplify, or to a choice the recipient could make earlier. Try changes together where one supplies what another needs. For each proposed gain find the first occasion when someone could obtain it. Work back to the changes, earlier provisions and actions needed together by then. What has to be delivered, understood, qualified and available for that occasion? Could another contribution supply the same need? Find [sets sufficient for use](https://fpf.tools/C.32.MWA:4.3.1). If a further change is needed before any such use, try including it, supplying the missing contribution temporarily, or delaying the offer.
 
-A release here makes a specified change available on stated terms. Establish when the recipient could take it up and what they could then achieve. Count earlier access itself where it secures a valued choice. Count a gain from use only to the extent that such use is warranted. If the gain is learning what to do next, identify [which observation could still change which decision](https://fpf.tools/C.11.DUA:4.2.2). Would a smaller trial reveal the same difficulty for the people concerned while you can still change the offer? Compare what would go untried or unused if you waited for the result.
+A release here makes a specified change available on stated terms. Establish when the recipient could take it up and what they could then achieve. Count earlier access itself where it secures a valued choice. Count a gain from use only to the extent that such use is warranted. If the gain is learning what to do next, first work out what the offer already supplies. Trace a first use from the recipients’ starting knowledge, instructions and available help. If the choice still turns on an uncertain fact about use or provision, check existing work and identify [which observation could still change which decision](https://fpf.tools/C.11.DUA:4.2.2). Would a smaller trial reveal the same difficulty for the people concerned while you can still change the offer? Compare what would go untried or unused if you waited for the result.
 
 #### C.32.MWA.RL:4.2 - Build the offers and their continuations
 
@@ -111,7 +111,7 @@ Two offices check terms for a shared glossary. An editor has recovered a distinc
 
 **Who decides about Tuesday?** Now let the experienced office choose on Tuesday whether to use the revised test. The editor could supply it Monday and close the old procedure, or keep both available at extra cost. If the office may insist on the old test, closing it violates the offer. A Monday dispatch only for offices that will switch would save work, but the editor learns their decision on Tuesday. Budget for the whole offer or agree on an earlier choice (§4.3).
 
-**What could a trial replace?** Go back to before Monday. The editor still wants to know whether the test alone suffices for all reviewers. An experienced reviewer succeeds on a borderline case. That leaves the newcomers’ use open. A newcomer using the usual aids misses the distinction without an explanation. On learning this before dispatch, the editor withholds the test alone from newcomers and tries including the missing comparison. Check the revised combination on fresh material. If the only reason for sending the test early was to find that difficulty, the trial has done it. It has not supplied Tuesday’s review. A result arriving on Tuesday can still change the teaching but not Monday’s dispatch.
+**What could a trial replace?** Go back to before Monday. Does the test alone give all reviewers a way to distinguish the two kinds? Follow it to the first comparison that depends on the kind. Suppose it tells reviewers what to do for each kind but leaves them to recognize it. If the newcomers’ usual aids and prior training also leave both kinds possible for the same description, they cannot justify choosing between them on that description. An experienced reviewer's success adds no means for the newcomers. Include how to obtain and use the distinguishing evidence or arrange help. Trace the revised comparison through Tuesday's work. Will newcomers actually notice and use the distinction? If earlier reviews leave that in doubt and the answer could change Monday’s dispatch, a trial on fresh material with the usual aids may reveal a difficulty in time. Such a finding can replace an early dispatch made solely to discover that difficulty. It cannot supply Tuesday's review. A result arriving on Tuesday can still change the teaching.
 
 #### C.32.MWA.RL:5.2 - Can we just merge two of the releases?
 
@@ -134,7 +134,7 @@ If a crew has to wait for training, return to §4.1. The publication dates no lo
 
 ### C.32.MWA.RL:6 - Bias-Annotation
 
-The provider sees the work of each dispatch. Ask the people doing the old work what they lose while waiting and what they would have to repeat after a partial change. A volunteer for early use may have help that other recipients lack.
+The provider sees the work of each dispatch. Follow the old work through the delay and a partial change. Use the schedule, records and rules for reusing work to find what people would lose or have to repeat. Ask those doing it about consequential gaps, including work the records omit. A volunteer for early use may have help that other recipients lack.
 
 ### C.32.MWA.RL:7 - Conformance Checklist
 

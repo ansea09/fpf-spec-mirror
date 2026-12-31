@@ -6,12 +6,12 @@ section_id: "C.40.NP:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NP/C.40.NP__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.40.NP — Continue from a Result to New Attainable Problems"
   - "C.40.NP:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 108636
-line_end: 108645
+line_start: 108979
+line_end: 108988
 dependencies:
   - "C.18"
   - "C.19"
@@ -30,9 +30,9 @@ keywords:
 
 | Failure | Repair |
 | --- | --- |
-| Repeat the successful exercise regardless of the next premise | Recover what the next case needs. |
+| Repeat the successful exercise regardless of the next premise | Recover what made the previous attempt possible. Which input or help might the next performer lack? Try proceeding without it and locate the first choice that would have to change (§§4.1–4.2). |
 | Call a larger backlog open-ended development | Identify the new understanding or construction and the possibilities it opens. |
-| Treat publication as another carrier’s competence | Obtain a reconstruction and receiving-use result. |
+| Treat publication as another carrier’s competence | Derive what the publication makes reconstructible with the available means. For competence, seek evidence of what the recipient can do with that support. |
 | Change the metric and claim the subject improved | Preserve the former comparison and explain the new criterion. |
 | Promise rollback for human or organizational change | Use the subject’s recovery and transition mechanisms. |
 

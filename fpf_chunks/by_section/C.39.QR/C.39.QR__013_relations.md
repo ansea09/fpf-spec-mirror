@@ -6,12 +6,12 @@ section_id: "C.39.QR:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.QR/C.39.QR__013_relations.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.QR — Return Results to the Original Question"
   - "C.39.QR:12 — Relations"
-line_start: 100164
-line_end: 100172
+line_start: 100507
+line_end: 100515
 dependencies:
   - "C.11.DUA"
   - "C.39"
@@ -22,10 +22,10 @@ keywords:
 
 ### C.39.QR:12 - Relations
 
-- C.39 develops a missing obtaining way and its explanation; C.39.WA develops an account of a whole subject.
+- Use C.39 to devise and explain how to get a result when you lack a way to do so; C.39.WA develops an account of a whole subject.
 - C.3/C.3.1, A.14, B.1.5, C.2.1 and C.20 govern the distinct membership, generality and composition questions.
 - C.37, C.29 and A.6.3.CSC support representation choice, mathematical model use and scoped compression; E.13 returns a proxy to the value it serves.
 - F.0.2.RC tests promised source recovery through a receiving explanation.
 - C.41 and its use profiles support the attention questions and reconciliation of returns.
-- A.15.10 supplies recovery of interrupted work; C.11.DUA appraises demanded inquiry and change.
+- A.15.10 supplies recovery of interrupted work; C.11.DUA helps weigh the benefit of further inquiry or change against the burden on those involved.
 

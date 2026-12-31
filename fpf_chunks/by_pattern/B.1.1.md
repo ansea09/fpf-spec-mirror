@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.1.1.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.1.1 — Dependency Structure and Relation Grounding"
-line_start: 46731
-line_end: 46932
+line_start: 47000
+line_end: 47201
 dependencies:
   - "A.1"
   - "A.10"
@@ -40,7 +40,7 @@ Use this pattern when a claim about an assembly, its architecture or its assuran
 
 **First useful move.** Take the conclusion or decision at issue. In the design, records or argument, follow a step needed to reach that conclusion. What connects it to earlier work or to another part? Try changing what the connection carries or when it holds. For a supply, trace the input back to its source and try dropping or delaying it. Follow the consequences for the result and its grounds. Check which relations could carry the effect (§§4.2–4.3). For instance, if a supplier stops approving releases, will the team also lose an input it needs to test them?
 
-**What this buys.** You can tell which dependency a change removes and what the remaining arrangement can still supply. Use §4.4 to check a handover.
+**What this buys.** You can tell which dependency a change removes and what the remaining arrangement can still supply. Use §4.4 to check a handover, find missing inputs or test whether new operations can replace the old ones.
 
 **Not this pattern when.**
 
@@ -131,7 +131,7 @@ Acyclicity, reachability, cutsets, weak links and flow are properties to examine
 | a result used in further work | who produced it, who used it, in which work and by which method. Establish separately who chose the rule or could change it. | E.18.NET §4.7, A.22 §4.5 |
 | representation, dashboard, digital twin, or architecture description | description or representation relation. Establish physical or epistemic parthood separately if the use requires it | `C.2.1`, `E.17`, `C.30.AD`, `C.30.AD.BA` |
 
-#### B.1.1:4.4 - Graph Checks Are Conditional
+#### B.1.1:4.4 - What Can We Still Produce? Conditions for Graph Tests and Replacement
 
 Apply a graph test only where its correspondence holds. Adjacency alone establishes no parthood. Separate paths imply independence only under a rule that warrants it. A planned step gives no evidence of execution by itself. Whole reidentification needs B.2, and an architecture claim needs the holon, selected structure and architecture relation.
 
@@ -210,7 +210,7 @@ The shop foreman needs to know whether this bracket can go to paint. In the rout
 
 ### B.1.1:9 - Consequences
 
-The same representation can support several checks when users can recover the relation meant in each. To explain what the whole depends on, show these meanings in the diagram or alongside it. The cost may include separate views, a C.29 comparison or investigation of a previously hidden supplier.
+To find out what a change leaves possible, try to build the required results using the remaining inputs and operations (§4.4). Preserving a particular result can be easier than replacing each operation throughout its range. The same representation can support several checks when users can recover the relation meant in each. To explain what the whole depends on, show these meanings in the diagram or alongside it. The cost may include separate views, a C.29 comparison or investigation of a previously hidden supplier.
 
 ### B.1.1:10 - Rationale
 

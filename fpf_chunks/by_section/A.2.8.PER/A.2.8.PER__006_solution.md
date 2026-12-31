@@ -6,12 +6,12 @@ section_id: "A.2.8.PER:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.8.PER/A.2.8.PER__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.2.8.PER — Granted Permission, Exercise, and Non-Prohibition"
   - "A.2.8.PER:4 — Solution"
-line_start: 9762
-line_end: 9970
+line_start: 9925
+line_end: 10133
 dependencies:
   - "A.10"
   - "A.13"
@@ -217,7 +217,7 @@ PermissionNormConflictFinding@Context <: U.Episteme
   reopenConditionClaimAddress: ClaimAddress
 ```
 
-Create the finding only when the grant and current prohibition or commitment concern the same beneficiary/action content, overlapping scope/window, and incompatible practical conclusions. Check that match directly from the two claims and their participants. Identify the step the prohibition bars or the duty the proposed action would prevent the bearer from meeting. If the aim is to finish the job, try another time, location or way of doing that part. Check that the alternative meets the terms of the job and that all necessary rights hold together. It can avoid the conflict while the question about the original action remains open. Permission and an obligation to perform the same action are not automatically in conflict.
+Find a beneficiary and a way of exercising the grant within its scope and window. Apply the other norm to that case, including its own rule for who qualifies and when it applies. Different descriptions or classes may cover the same performer. Create the finding only for the overlap where exercising the grant conflicts with the current prohibition or prevents compliance with the commitment. Identify the step the prohibition bars or the duty the proposed action would prevent the bearer from meeting. If the aim is to finish the job, try another time, location or way of doing that part. Check that the alternative meets the terms of the job and that all necessary rights hold together. It can avoid the conflict while the question about the original action remains open. Permission and an obligation to perform the same action are not automatically in conflict.
 
 An unresolved finding may omit `governingPrecedencePolicyRef` when no governing precedence policy has been identified. Keep the disposition unresolved and retain the missing input and what would reopen the question. A settled finding identifies the governing policy and the applicable rule or independently grounded decision result. For a proposed action, `blockedWorkOrRelianceRef` identifies the action or its WorkPlan under the applicable subject rule; it does not designate a future Work occurrence.
 

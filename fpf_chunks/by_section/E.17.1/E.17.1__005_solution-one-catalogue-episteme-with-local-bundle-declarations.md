@@ -6,12 +6,12 @@ section_id: "E.17.1:4"
 section_title: "Solution - one catalogue episteme with local bundle declarations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.1/E.17.1__005_solution-one-catalogue-episteme-with-local-bundle-declarations.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.17.1 — Viewpoint Bundle Library - Reusable Viewpoint Reference Bundles"
   - "E.17.1:4 — Solution - one catalogue episteme with local bundle declarations"
-line_start: 132292
-line_end: 132402
+line_start: 132753
+line_end: 132863
 dependencies:
   - "A.16.0"
   - "A.22"
@@ -113,12 +113,12 @@ When you name a family designator for a describing use, resolve catalogue editio
 
 - `Sigma` is a subset of that declaration's `viewpointRefs` in L;
 - every member is a `U.ViewpointRef` resolving to one admitted viewpoint episteme edition P;
-- every candidate episteme E used under a member is independently identified under C.2.1 and is a `U.View` only when `EpistemeViewpointConformanceRelation(E,P)` obtains; and
+- every candidate episteme E used under a member is independently identified under C.2.1 and qualifies as a `U.View` **under that member’s viewpoint P** exactly when `EpistemeViewpointConformanceRelation(E,P)` obtains. Conformance to another viewpoint can establish `U.View` membership independently (E.17.0 §4.5); and
 - every one-viewpoint selection for one describing use carries a single `viewpointRef`; importing the family neither selects P for that use nor establishes conformance.
 
 A local subset identifies its source catalogue edition L, family designator, members used and omissions. When the project also asks you to choose a subset for a practical question, use §14.1.
 
-When importing from several libraries, identify each source catalogue edition, its family and the members imported. Qualify local designators that could name different catalogues or editions. For a joint reading, resolve the viewpoints separately and establish the connection the question needs. Apply C.13 when claiming membership in a particular collection or identifying its edition. Adjacent entries alone establish no family.
+When importing from several libraries, identify each source catalogue edition, its family and the members imported. Qualify local designators that could name different catalogues or editions. For a joint reading, resolve the viewpoints separately and follow each needed conclusion back to the objects and conditions its account describes. Match them across the accounts and test the connection the question needs (E.17.0 §§4.8, 4.10). Apply C.13 when claiming membership in a particular collection or identifying its edition. Adjacent entries alone establish no family.
 
 Construction, identity viewing, transformation, declaration membership, selection, naming, rendering, or publication grants neither `U.Viewpoint` nor `U.View` membership.
 

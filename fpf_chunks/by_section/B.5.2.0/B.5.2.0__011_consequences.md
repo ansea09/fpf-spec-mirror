@@ -6,12 +6,12 @@ section_id: "B.5.2.0:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2.0/B.5.2.0__011_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.2.0 — Question Form for Entering Abduction (U.AbductivePrompt)"
   - "B.5.2.0:9 — Consequences"
-line_start: 56938
-line_end: 56940
+line_start: 57207
+line_end: 57209
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -38,5 +38,5 @@ keywords:
 ---
 
 ### B.5.2.0:9 - Consequences
-The benefit is a common entry criterion for cue clarification, abductive comparison and later return to the inquiry. The cost is distinguishing the question from its account when either changes; a new form, file or question identifier is unnecessary when the existing publication makes that distinction recoverable.
+Investigators can tell when a cue still needs clarification, when there is enough to compare explanations and what to reopen if the grounds change (§§4.2, 16–17). The cost is distinguishing the question from its account when either changes; a new form, file or question identifier is unnecessary when the existing publication makes that distinction recoverable.
 

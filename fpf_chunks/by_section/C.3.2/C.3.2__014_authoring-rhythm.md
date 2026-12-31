@@ -6,12 +6,12 @@ section_id: "C.3.2:12"
 section_title: "Authoring Rhythm"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.2/C.3.2__014_authoring-rhythm.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.3.2 — Kind Intent, Membership Judgment, and Extension"
   - "C.3.2:12 — Authoring Rhythm"
-line_start: 62864
-line_end: 62873
+line_start: 63137
+line_end: 63146
 dependencies:
   - "A.14"
   - "A.2.6"
@@ -29,7 +29,7 @@ keywords:
 
 ### C.3.2:12 - Authoring Rhythm
 
-1. Start with one readable classification sentence and its practical use.
+1. State in ordinary words what the classification must settle. If you must devise the distinction, use §5. For a declaration alone specify the domain and criterion there and check any proposed reuse under step 3. For a particular judgement continue with step 2. For a list or count start with §7 and check individual candidates as needed.
 2. Recover the candidate and the governed criterion conditions before discussing support.
 3. Reuse an existing signature edition only when it governs candidate ValueKind, criterion, applicability, scheme, and dependencies.
 4. Check admissibility. Stop with `not-applicable` when candidate or slice lies outside the declaration. Resolve uncertainty about applicability before judging.

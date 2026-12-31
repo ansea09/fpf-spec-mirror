@@ -6,12 +6,12 @@ section_id: "C.39.RQ:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.RQ — Derive Criteria for a Method in Use"
   - "C.39.RQ:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 102224
-line_end: 102233
+line_start: 102567
+line_end: 102576
 dependencies:
   - "A.3.1"
   - "C.11"
@@ -25,7 +25,7 @@ keywords:
 
 | Anti-pattern | Repair |
 | --- | --- |
-| “Our five Method Content Theory fields are the Method requirements.” | Use the five fields as source questions, then place each answer with its subject. |
+| “Our five Method Content Theory fields are the Method requirements.” | Use the five fields as prompts (§1). Try the procedure in the intended work. What does each step depend on, what must it achieve and what could replace it? Check any separately prescribed step (§4.1). Assign each criterion to what it actually constrains. |
 | “The product requirement proves this Method fits.” | Find out what the recipient needs from the product and what, if anything, the parties have agreed. Try the product in that work or rehearse the proposed use. Establish separately what this Method would contribute, who could use it and at what cost. For a later judgement of suitability use A.3.1.QM. |
 | “The team is experienced, so assignment, authority, and access are covered.” | Check capability and responsibility separately for each participant. Establish who has access to what, including what a provider can see. Check whose assignment covers the work, who has permission to act and who may decide within the relevant time window. For planned work, identify what each participant would need to do and which decisions would be due. For claims about actual performance, check what each participant did. For a reported decision, establish separately who decided what. Give the evidence for each finding. |
 | “Candidate A satisfies more criteria, so it wins.” | Preserve non-negotiable failures, unknowns, and trade-offs; use the applicable decision Method after qualification. |

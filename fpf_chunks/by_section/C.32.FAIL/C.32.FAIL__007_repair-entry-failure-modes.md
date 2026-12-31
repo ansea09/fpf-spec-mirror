@@ -6,12 +6,12 @@ section_id: "C.32.FAIL:6"
 section_title: "Repair-Entry Failure Modes"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.FAIL/C.32.FAIL__007_repair-entry-failure-modes.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.FAIL — Architecture Failure Recognition and Repair"
   - "C.32.FAIL:6 — Repair-Entry Failure Modes"
-line_start: 92488
-line_end: 92503
+line_start: 92790
+line_end: 92805
 dependencies:
   - "A.10"
   - "A.13"
@@ -67,7 +67,7 @@ keywords:
 | Failure mode | C.32.FAIL repair action |
 |---|---|
 | **Warning name without repair action** | A warning row is useful only when it names the architecture object under stress and the first repair action. Otherwise keep the warning name out of the pattern. |
-| **Evidence collection without a repair question** | Name the affected object and the uncertainty that evidence could settle. Obtain evidence or assurance through its subject pattern when needed; use that result to choose or revise the architecture repair. |
+| **Evidence collection without a repair question** | Trace the disputed use to the connection in doubt. What would you expect to find there under each explanation (§4, steps 1–2)? Obtain evidence or assurance through its subject pattern when needed; use that result to choose or revise the architecture repair. |
 | **Decision jump** | A repair cue does not select an architecture. Recover adequate candidate or residual information for the intended use. Build what is missing; retain a sufficient existing result. Publication, selection and decision keep their own conditions. |
 | **Source expression substitutes for architecture object** | Use a source term, method word, benchmark result, or generated output as a cue to recover selected structures and characteristics; the applicable subject pattern defines or constrains the architecture claim. |
 | **Software-source overfit** | Find what went wrong in the software or AI example, what the repair changed and why it worked. Look for the same dependence by tracing what the local parts supply to one another. Check which local facts support the explanation. If it fails, use §4 to look for another cause. Trace what the proposed repair would supply under local operating conditions. Check whether the recipient could then complete the affected work and whether the repair respects the applicable limits and commitments. Use evidence from that work for any claim that the repair succeeded there. |

@@ -6,12 +6,12 @@ section_id: "A.6.B:6"
 section_title: "Cross‑quadrant link discipline"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.B/A.6.B__008_cross-quadrant-link-discipline.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.B — Boundary Norm Square (Laws / Admissibility / Deontics / Work‑Effects)"
   - "A.6.B:6 — Cross‑quadrant link discipline"
-line_start: 17186
-line_end: 17275
+line_start: 17357
+line_end: 17446
 dependencies:
   - "A.10"
   - "A.2.3"
@@ -58,6 +58,7 @@ keywords:
   - "conflict claims"
   - "direct obtaining conditions"
   - "entry predicates"
+  - "establish the separate relation under §5.3"
   - "evaluated findings"
   - "finding"
   - "individual institution"
@@ -66,7 +67,7 @@ keywords:
   - "observable effects and evidence"
   - "observed condition or support relation it reports"
   - "or (iii) assert evidence existence or measurement outcomes (those are E-*)"
-  - "or (iii) assign responsibility or enforcement (that is D-*)"
+  - "or (iii) impose a duty to enforce the gate (that is D-*). For responsibility"
   - "or MAY) as operators inside the law or definition itself"
   - "responsibility"
   - "then establish the E result under its own predicate"
@@ -123,7 +124,7 @@ When a generic prescription or individual obligation relies on precise term or m
 
 * `D-*` references `L-*` that define the terms or metrics it uses.
 
-Compare what falls under the definition with what the prose covers. Try changing one qualifying fact, including a value at a limit or the condition for an exception. Would applying the prose instead change who owes what, or what would count as fulfilment? If so, restore the intended meaning (§4.4).
+Compare what falls under the definition with what the prose covers. Try a value at a limit or the condition for an exception. Include admissible combinations of changes when comparing coverage in both directions. Would applying the prose instead change who owes what, or what would count as fulfilment? If so, restore the intended meaning (§4.4).
 
 ##### A.6.B:6.2.6 - (A → D/E) Normative or evaluated input to a gate
 

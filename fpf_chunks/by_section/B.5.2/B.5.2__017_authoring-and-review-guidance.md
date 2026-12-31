@@ -6,12 +6,12 @@ section_id: "B.5.2:16"
 section_title: "Authoring and Review Guidance"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2/B.5.2__017_authoring-and-review-guidance.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.2 — Generate and Compare Candidate Explanations (Abductive Loop)"
   - "B.5.2:16 — Authoring and Review Guidance"
-line_start: 56786
-line_end: 56800
+line_start: 57055
+line_end: 57069
 dependencies:
   - "A.10"
   - "A.16"
@@ -29,7 +29,7 @@ keywords:
 
 #### B.5.2:16.1 - For abductive-publication authors
 
-Can the recipient reopen the comparison from §13, including what the preferred hypothesis predicts and permits? If no preference is warranted, give the outcome and grounds under §14.2. Clarify doubtful scope or wording at the prompt.
+Use §14.3 with just the account in §13 and the grounds the recipient can obtain. If you prefer one hypothesis, derive what it predicts and permits. Trace a possible change to the comparison it would reopen. Supply any missing link. If no preference is warranted, give the outcome and grounds under §14.2. Clarify doubtful scope or wording at the prompt.
 
 #### B.5.2:16.2 - For hypothesis reviewers
 

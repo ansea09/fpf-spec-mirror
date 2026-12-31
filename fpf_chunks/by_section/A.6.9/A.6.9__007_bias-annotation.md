@@ -6,12 +6,12 @@ section_id: "A.6.9:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.9/A.6.9__007_bias-annotation.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.9 — Cross-Context Sameness Disambiguation - Restoring the claim behind \"same\", \"equivalent\", and \"align\" (RPR-XCTX)"
   - "A.6.9:6 — Bias-Annotation"
-line_start: 29366
-line_end: 29376
+line_start: 29629
+line_end: 29639
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -59,7 +59,7 @@ keywords:
 
 This pattern is biased toward:
 
-* **Explicit action over fluent ambiguity.** It slows only sentences that would otherwise hide what someone will do.
+* **Explicit action over fluent ambiguity.** Expand a phrase where the readings still open lead to different claims, grounds or choices (§4).
 * **Relation-use separation.** One Bridge can support several independently tested uses without becoming a licence.
 * **Locality of meaning.** Scheme and local-sense claims provide the interpretation basis without a reified context bearer.
 * **Evidence humility.** Scores, counterexamples, and invariants inform claims and reliance but do not manufacture relation truth or permission.

@@ -6,12 +6,12 @@ section_id: "A.19.CPM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CPM/A.19.CPM__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19.CPM — Compare Admitted Profiles under a Declared Comparator"
   - "A.19.CPM:4 — Solution"
-line_start: 44343
-line_end: 44490
+line_start: 44612
+line_end: 44759
 dependencies:
 keywords:
   - "ComparatorSet"
@@ -169,5 +169,5 @@ With a declared total order the comparison can return a single relation. Keep th
 
 **Does the order hold throughout the range?** When any smaller value wins, test `A < B` across the nonempty set of jointly possible pairs. Where differences are admissible, a negative upper bound on `A − B` suffices. If separate bounds leave the order open, look for joint constraints. Trace both readings to shared conditions. Where a common unknown enters both, express both contributions in terms of it before bounding the difference. If the same unknown offset was added to both, it cancels in the difference. Verify that the instrument and timing support a common offset before using that cancellation. Overlapping marginal intervals alone establish neither strict order. For probabilistic bounds retain their target and coverage.
 
-**Can we already rule out dominance?** Under a Pareto rule requiring a candidate to be at least as good on every criterion, establish one strict advantage for each side on a criterion that counts. Each advantage defeats the opposite dominance claim, however the remaining values turn out. This settles that comparison if both alternatives are eligible and the criteria fixed. It leaves their standing against other alternatives open. If a criterion has been added, [recover which earlier exclusions still hold](https://fpf.tools/PSDA.8:4.5).
+**Can we already rule out dominance?** With both alternatives eligible and the Pareto criteria fixed, one established strict advantage for each side rules out dominance in either direction, however the remaining values turn out. If the advantages could shift, apply the rule in each [jointly possible account](https://fpf.tools/C.18:4.4). Check that at least one fits. To establish incomparability, rule out “at least as good throughout” in both directions in every account. The decisive criteria can differ between accounts. A tie also excludes strict dominance but gives a different comparison. This pairwise comparison alone leaves their standing against other alternatives open. If a criterion has been added, [recover which earlier exclusions still hold](https://fpf.tools/PSDA.8:4.5).
 

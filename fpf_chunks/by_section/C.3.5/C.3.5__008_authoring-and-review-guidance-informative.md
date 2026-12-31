@@ -6,12 +6,12 @@ section_id: "C.3.5:7"
 section_title: "Authoring and review guidance (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.5/C.3.5__008_authoring-and-review-guidance-informative.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.3.5 — KindAT — Intentional Abstraction Facet for Kinds (K0…K3)"
   - "C.3.5:7 — Authoring and review guidance (informative)"
-line_start: 63479
-line_end: 63495
+line_start: 63752
+line_end: 63768
 dependencies:
   - "A.2.6"
   - "C.2.2"
@@ -34,7 +34,7 @@ keywords:
 
 #### C.3.5:7.1 - Fast rubric
 
-- Concrete exemplars or a bounded cohort suggest K0.
+- K0 fits when the planned work depends on the identities of named instances or on a curated roster (§3.1). A few examples can also illustrate a kind defined by an invariant.
 - Behavioral obligations with few stable global invariants suggest K1.
 - Explicit invariant-bearing criteria and a reviewed local order suggest K2.
 - An explicit, load-bearing equivalence notion suggests K3.

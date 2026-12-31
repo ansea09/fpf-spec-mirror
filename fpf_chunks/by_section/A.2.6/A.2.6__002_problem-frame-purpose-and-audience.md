@@ -6,12 +6,12 @@ section_id: "A.2.6:1"
 section_title: "Problem frame - Purpose and Audience"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.6/A.2.6__002_problem-frame-purpose-and-audience.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.2.6 — Unified Scope Mechanism (USM): Test Scope Membership and Combine Scopes"
   - "A.2.6:1 — Problem frame - Purpose and Audience"
-line_start: 7888
-line_end: 7902
+line_start: 8051
+line_end: 8065
 dependencies:
   - "A.1.1"
   - "A.15.1"
@@ -33,7 +33,7 @@ keywords:
 
 ### A.2.6:1 - Problem frame - Purpose and Audience
 
-This pattern gives practitioners one question: *does this slice belong to the scope needed by this use?* It applies first to claim scope and reuses the same value algebra for work and publication scopes.
+The common starting question is *does this slice belong to the scope needed by this use?* To establish coverage beyond one slice, trace the dependencies between conditions and the arguments for the cases you need (§7). The same set operations apply to claim, work and publication scopes.
 
 A claim-bearing episteme designates a `U.ClaimScope`. A qualified claim about a holder’s ability designates a `U.WorkScope`. A publication view or form can designate a `U.PublicationScope`. The membership predicate, evaluation work, result episteme, gate, and evidence claim also remain separate.
 

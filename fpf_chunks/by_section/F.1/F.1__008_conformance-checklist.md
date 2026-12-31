@@ -6,12 +6,12 @@ section_id: "F.1:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.1/F.1__008_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.1 — Find and Select Sources for a Current Question"
   - "F.1:7 — Conformance Checklist"
-line_start: 145813
-line_end: 145847
+line_start: 146269
+line_end: 146303
 dependencies:
   - "A.10"
   - "A.7"
@@ -39,7 +39,7 @@ keywords:
 
 Checks that refer to a cut or `SourceCutNote` apply when the work calls for source selection; ordinary finding needs no note identity.
 
-- **SCR-F1-S01 (Question and use).** The receiving question is independently identified as the note's exact EntityOfConcern; the intended use and the source difference that can change the answer remain in its ClaimGraph.
+- **SCR-F1-S01 (Question and use).** The receiving question is independently identified as the note's exact EntityOfConcern; the intended use and the source differences that can change the answer, its grounds or its limits remain in its ClaimGraph.
 - **SCR-F1-S02 (Exact sources).** Every retained source and edition is recoverable.
 - **SCR-F1-S03 (Answer-changing roles).** Every retained source has an inspected role; exclusions and source gaps are explicit.
 - **SCR-F1-S04 (Finite and inspectable).** The cut can be held in view without dropping a known answer-changing source merely to satisfy a count.
@@ -63,7 +63,7 @@ Checks that refer to a cut or `SourceCutNote` apply when the work calls for sour
 - **RSCR-F1-E01 (Edition change).** Check whether the change could affect the answer, including the reason for a previous exclusion. Revisit the affected choices and claims.
 - **RSCR-F1-E02 (Use change).** Recheck which sources, rivals, counterexamples, and limits matter when the question or use changes.
 - **RSCR-F1-E03 (New false friend).** Add a concise warning when recurrent wording confusion changes the receiving answer.
-- **RSCR-F1-E04 (Bounded cut).** Remove non-changing sources or split genuinely different questions when the active cut can no longer be inspected together.
+- **RSCR-F1-E04 (Bounded cut).** When the cut can no longer be inspected together, apply the comparison test in §4.6. Keep the connections a joint conclusion needs even if the questions can be examined separately.
 - **RSCR-F1-E05 (Search drift).** A changed taxonomy, corpus, model, descriptor, scale, distance, threshold, or rank cannot silently change membership.
 - **RSCR-F1-E06 (Finding reach).** Recheck affected material and limits when the question, access or search representation changes; retain findings whose contribution and conditions still hold.
 

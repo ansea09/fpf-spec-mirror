@@ -6,12 +6,12 @@ section_id: "A.3.1.MV:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MV/A.3.1.MV__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.1.MV — Construct and Maintain a Method Variant"
   - "A.3.1.MV:4 — Solution"
-line_start: 12841
-line_end: 12901
+line_start: 13004
+line_end: 13064
 dependencies:
   - "A.3.1"
   - "A.3.1.MI"
@@ -70,7 +70,7 @@ Compare the proposed operation with the variation the parent method permits (A.3
 
 #### A.3.1.MV:4.3 - What Changes in Practice
 
-Teams stop using version labels and project names as Method identities. They can show which reusable semantics changed, which evidence belongs to which branch, why a child is admitted or a candidate, and which description or support edition serves each use.
+To devise a variant, trace a result the current procedure cannot supply, or a costly step whose contribution might be supplied another way. Try the change on the jobs the new procedure must still cover (§4.1, step 5). Teams stop using version labels and project names as Method identities. They can show which reusable semantics changed, which evidence belongs to which branch, why a child is admitted or a candidate, and which description or support edition serves each use.
 
 Local departures can remain Work evidence, descriptions can evolve without multiplying Methods, and semantic branches receive applicability, evidence, currentness, and retirement conditions.
 
@@ -78,7 +78,7 @@ Local departures can remain Work evidence, descriptions can evolve without multi
 
 Identify the decision that could be made earlier and every action it might trigger. Which of these may now proceed? Recover the condition for each from the parent. If an intermediate finding was required before two decisions, a way to reach one of them without it leaves the other obligation in force until there are grounds and authority to change it.
 
-Start with the information still available at the earlier decision. If it suffices under §4.1.1, state how to reach the verdict and when to withhold it. Follow each possible verdict forward. Which uses still require the missing finding? Keep the evidence, access and time needed to obtain it for those uses. When later users could mistake the early verdict for permission to proceed, establish how they will recognise which condition remains open.
+Start with the information still available at the earlier decision. If it suffices under §4.1.1, state how to reach the verdict and when to withhold it. Follow each possible verdict forward. Which uses still require the missing finding? Keep the evidence, access and time needed to obtain it for those uses. Apply the rules for proceeding to the message and other information available to later users. If the same notice could cover both a cleared and a pending case, show how they can tell which condition is still open or give them a way to check before acting.
 
 Compare the proposed change with the parent’s permitted variation. To show that the new rule changes the procedure, look for circumstances in which it would permit an operation or order the parent forbids, or forbid one the parent permits. A change in what an operation does can also matter when the order is unchanged. For a calculation compare the result on the same inputs. For a heuristic ask which searches and judgements remain open to the performer even when two runs give the same answer. Apply the Method’s identity conditions to the difference. If only the support or representation changed, identify what needs maintaining there. Compare these alternatives in §5.3.
 

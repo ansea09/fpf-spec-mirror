@@ -6,12 +6,12 @@ section_id: "A.12:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.12/A.12__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.12 — Acting-Side Externalization and Reflexive Split: Identify Who Acts on What"
   - "A.12:4 — Solution"
-line_start: 32747
-line_end: 32866
+line_start: 33012
+line_end: 33131
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -126,7 +126,7 @@ A temporal phase, system-role assignment, parthood occurrence, software-module d
 The minimal rule is:
 
 ```text
-actingPartOrSubsystemRef != changedPartOrSubsystemRef
+entity identified by actingPartOrSubsystemRef != entity identified by changedPartOrSubsystemRef
 ```
 
 for a Reflexive Split into two internal parts. A claim about what one continuing whole does to change its own condition can remain at that whole’s scale when the internal distinction does no work for the answer.
@@ -137,7 +137,7 @@ An updater installing a poor setting can satisfy Reflexive Split; whether the up
 
 #### A.12:4.3 - Episteme And Publication Cases
 
-If a source says "the document updates itself", identify the acting participant and decide which changed-object reading the claim needs:
+For a claim such as “the document updates itself”, trace the update to its performer as far as the evidence allows. What would have to be different for the claim to hold? Compare what the carrier yields, what the reader can infer and which publication or other relation holds before and after. Check each relevant reading separately.
 
 - **Carrier-change reading.** One exact publication file, representation carrier, or source-record carrier continues through a separately grounded change under its direct carrier identity rule. It may fill `changedSubjectRef` as that exact carrier, not as a `U.Holon` merely by carrier form; use A.3.4 only when the bounded change of that same referent is independently admitted.
 - **Episteme-edition reading.** Changed claim content identifies another episteme, with the predecessor, successor, and exact edition relation governed separately. Do not call it transformation of one unchanged episteme.

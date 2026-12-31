@@ -6,12 +6,12 @@ section_id: "C.40.OP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OP/C.40.OP__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.40.OP — Maintain Opportunities and Stepping Stones"
   - "C.40.OP:4 — Solution"
-line_start: 107099
-line_end: 107223
+line_start: 107442
+line_end: 107566
 dependencies:
   - "A.15.9"
   - "C.11.CRC"
@@ -70,11 +70,11 @@ Which options compete for attention, expertise, access or upkeep? Return an unaf
 
 Stop expanding the account when the next missing result belongs to a holder practice, a pool-treatment decision, or a local choice. The inquiry can return a useful partial set.
 
-##### C.40.OP:4.4.1 - Which alternatives will we need if a service becomes unavailable?
+##### C.40.OP:4.4.1 - Which alternatives and tests must we keep for a later choice?
 
-**Could we still choose the right substitute?** Establish when the dispatcher must act and what they can know then. Trace how the news reaches them, including what they know already and what they can still find out. A failure can take away both a service and the means of telling which substitute would work. What could serve even in the absence of a report (§5.4)?
+**Could we still choose a way that works?** Group the situations the chooser cannot tell apart in time. For each group we need a way that works throughout. To check which tests of a shortlist we can omit, ask which unacceptable shortlists could then pass (below). For service interruptions the chooser may be a dispatcher. Trace what the dispatcher already knows and how further news could arrive before dispatch. A failure can take away both a service and the means of telling which substitute would work. What could serve even in the absence of a report (§5.4)?
 
-**What are we trying to preserve?** Start with a finite set of possible disruptions, including normal service if applicable. Use a row for each situation and possible timely report. Mark all plans that [can complete the promised job](https://fpf.tools/Library.Reference:1.1.7) on the required terms (C.38 §4.1). For simultaneous requests use plans that meet them together. Distinguish what we must spend to keep a plan available from what we pay if we use it. Count each expense once over the agreed period.
+**What are we trying to preserve?** Start with a finite set of possible situations, including normal service and the disruptions to cover when choosing a substitute. Use a row for each situation and possible timely report. Mark all plans that [can complete the promised job](https://fpf.tools/Library.Reference:1.1.7) on the required terms (C.38 §4.1). For simultaneous requests use plans that meet them together. Distinguish what we must spend to keep a plan available from what we pay if we use it. Count each expense once over the agreed period.
 
 * For service alone, keep all these marks. To guarantee a cost limit, keep the marks at or below it. With every row feasible, all plans available together, fixed costs and timely knowledge of the row, the largest of the row minima is the lowest guaranteed limit. Every row needs a response and a cheapest response in each attains that bound.
 * To preserve the cheapest price **in each situation**, keep all ties for that row’s minimum before any withdrawal. A way that meets a common limit can still lose here.
@@ -93,7 +93,7 @@ If only some lists are permitted, consider the permitted extensions of each cove
 **Calculating a guarantee against joint failures.** Suppose we know before dispatch which means of observation and action we have lost. The situation we face can still be uncertain. In a fixed finite table a loss can remove a reading or means of execution. It leaves the possible rows and the surviving readings unchanged. For each plan and proposed use, we know all minimal sets of items that enable it. The plan works exactly when at least one survives. Extra items can be ignored and plans for different reports can coexist. For any nonempty selection of rows `G`, consider two forms of protection.
 
 * **Tell the disruptions apart.** `D(G)` lists each item that gives different readings on at least two rows of G in time for dispatch. Keep any one to split G. Include permanent distinctions among the readings. No allowed loss removes them.
-* **Handle them alike.** `S(G)` lists the alternative sets of items sufficient to execute a single plan across G. Keep one complete set. An empty set of prerequisites is immune to loss. An item can serve both purposes.
+* **Handle them alike.** `S(G)` lists the alternative sets of items sufficient to execute a single plan across G. For each fixed plan, select one enabling set per row, take their union and repeat for all selections. A plan missing an enabling set in any row cannot serve the group. Keeping one complete union suffices under the execution rule above. If someone must choose how to execute the plan, include that choice in the plan and check what they can tell in time. An empty set of prerequisites is immune to loss. An item can serve both purposes.
 
 Why consider all such selections? Once the reports agree across G, the dispatcher needs one plan for G. Conversely, the rows actually giving the same report cannot be split further. Protecting them this way supplies their plan. Apply the [fault tree calculation](https://fpf.tools/B.5.RR:4.3.1) to the single items in `D(G)` and the sets in `S(G)`. Lost items `L` defeat the guarantee exactly when some G has
 
@@ -103,7 +103,7 @@ With distinct reports throughout, service in the individual rows suffices. For o
 
 **Can we check it without listing the groups?** For a proposed loss, use just the groups left by the surviving reports. To cover up to `k` arbitrary losses, begin with none. Construct a working rule for all reports. Identify a set of items that suffices on its own, including the means to choose the responses. Every defeating loss must remove an item from that set, since the rule can ignore the rest. Branch on each vulnerable item in the set, removing it and allowing one fewer loss. Find a rule afresh in each branch. Stop a branch with an adequate rule at the loss limit or a rule immune to further loss. A group with no possible response defeats the guarantee. Failure to find a rule within the search budget leaves it open.
 
-If each rule uses at most `b` vulnerable items, each search leads to at most `b` further searches. Each branch loses at most `k` items. Hence there are at most `1 + b + … + bᵏ` searches. A single search can itself be costly. An interrupted search can leave the guarantee open. For a large problem seek a specific failure or prove a bound directly. In particular, a permanent distinction or more than `k` distinguishing items always split G. Otherwise remove `D(G)` first and test survival of a sufficient set with the remaining loss allowance. Count an item used both ways only once.
+If each rule uses at most `b` vulnerable items, each search leads to at most `b` further searches. Each branch loses at most `k` items. Hence there are at most `1 + b + … + bᵏ` searches. A single search can itself be costly. An interrupted search can leave the guarantee open. For a large problem seek a specific failure or prove a bound directly. In particular, a permanent distinction or more than `k` distinguishing items always split G. Otherwise remove `D(G)` first. If no set in `S(G)` remains intact, the guarantee already fails. Otherwise can a further loss within the remaining allowance hit every surviving set? Such a loss defeats the guarantee. If none can, at least one set survives each loss, possibly a different set each time. Count an item used both ways only once.
 
 To reduce a failing loss, restore each omitted item in turn, keeping it restored if failure persists. A rescue survives further restorations because we can ignore extras. If all subsets are allowed this leaves an inclusion-minimal loss. Rebuild the table if withdrawal changes the cases or meanings.
 

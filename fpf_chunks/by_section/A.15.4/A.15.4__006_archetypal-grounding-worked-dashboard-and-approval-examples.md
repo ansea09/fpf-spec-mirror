@@ -6,12 +6,12 @@ section_id: "A.15.4:3.1"
 section_title: "Archetypal Grounding - Worked Dashboard And Approval Examples"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.4/A.15.4__006_archetypal-grounding-worked-dashboard-and-approval-examples.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.4 — Work-Relevant Appearance-Based Reliance Repair"
   - "A.15.4:3.1 — Archetypal Grounding - Worked Dashboard And Approval Examples"
-line_start: 35739
-line_end: 35806
+line_start: 36006
+line_end: 36073
 dependencies:
   - "A.10"
   - "A.13"
@@ -66,7 +66,7 @@ keywords:
 | Conflicting source relations | Do not resolve by color, visual salience, copied wording, or apparent recency. Name source-relation order, the decision or rule establishing that order, freshness policy, and supersession rule; keep the affected claim or effect contested until resolved. Source finding or a bounded reversible probe needs its own grounds (§3.3). |
 | Register-backed credential status | Identify the entry episteme, publication and rule giving the register authority for this claim. Test the needed status, assignment, grant, exercise or finding with its evidence, currentness and revocation conditions. Apply the performed Work row to any claimed checking or other Work. The entry alone establishes neither exercise nor non-violation. |
 | Rollback command-like cue | Treat the display as a cue; use A.6.A when action-invitation wording leaves its intended claim unclear. Recover any command, authorization, performed-work or result claim independently under the pattern that defines or tests it. |
-| Generated explanation says "authorized" | Use the explanation only to find source publications, claim-bound source relations, or required relations and results. If permission or authority is the live claim, route through the single branch above. The explanation itself supplies none of that branch's objects and proves neither gate passage nor performed work. |
+| Generated explanation says "authorized" | Use that wording to find source publications, claim-bound source relations, or required relations and results. If permission or authority is the live claim, route through the single branch above. Check any grounds the explanation conveys under the applicable rule (§3.5). The word alone establishes neither authority nor gate passage nor performed work. |
 | Extracted source publication, rewrite, representation shift, explanation, then gate or release claim | Identify the operative claim and the basis required for the gate or release use. Return to the source-bearing side or repair a transformation when that use depends on a distinction, source relation or result no longer recoverable after the transformation. Retain independently established support and unaffected uses. Establish each required transformation, evidence, explanation, gate or assurance claim under its own rule before allowing the dependent use. |
 | Repeated green-tile failures without recoverable source relation | Treat recurrence as upstream source-relation repair work: expose decision refs, fix dashboard semantics, add claim-bound source relations and currentness, revise boundary wording, or add review cues so the acting user is not repeatedly forced to reconstruct missing source relation. |
 

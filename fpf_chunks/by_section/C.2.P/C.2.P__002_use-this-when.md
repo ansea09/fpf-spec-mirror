@@ -6,12 +6,12 @@ section_id: "C.2.P:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.P/C.2.P__002_use-this-when.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.2.P — Clarify Episteme, Publication, and Source Wording (Epistemic Precision Restoration)"
   - "C.2.P:0 — Use this when"
-line_start: 59111
-line_end: 59154
+line_start: 59380
+line_end: 59423
 dependencies:
   - "A.10"
   - "A.15"
@@ -90,7 +90,7 @@ The immediate cost is that engineers and FPF authors start making action, eviden
 
 An author, reviewer or engineer-manager can repair one expression in a pattern or project text while keeping its meaning and the work the reader needs to do. Recover the kind and relations before choosing the words. A statement about applying an FPF pattern may leave the project's facts to be established.
 
-**When is the repair enough?** Read the passage with the sources its recipient can use. Can the reader recognize the working situation, see why it matters and make the first useful move? Can they use this premise in the argument and tell which other grounds they need? Judge an example by the step it helps the reader follow (`E.7 §4.1`).
+**When is the repair enough?** Start with the work as the practitioner knows it before seeing the answer. Trace the clues in the passage and accessible sources to the situation, the reason to act and the first move. Use only the knowledge and operations the practitioner can count on. Show how the stated premise enters the argument and which other grounds are still needed. Judge an example by the step it helps the reader follow (`E.7 §4.1`).
 
 Where both registers apply, recover the Tech interpretation of each claim in the Plain account (`E.10:6.2`). Ordinary metaphors can stay light. Recover every consequential claim through the named kind, relation, pattern, project reference or use decision (§4).
 

@@ -6,12 +6,12 @@ section_id: "C.32.MWA.TR:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.TR/C.32.MWA.TR__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.MWA.TR — Choose What to Hand Over and Keep the Means to Intervene"
   - "C.32.MWA.TR:1 — Problem frame"
-line_start: 92086
-line_end: 92093
+line_start: 92388
+line_end: 92395
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.JD"

@@ -6,12 +6,12 @@ section_id: "A.6.RSIR:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RSIR/A.6.RSIR__002_use-this-when.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.RSIR — Relation, Signature, Interface, Role, and Slot Precision Restoration"
   - "A.6.RSIR:0 — Use This When"
-line_start: 26141
-line_end: 26160
+line_start: 26404
+line_end: 26423
 dependencies:
   - "A.10"
   - "A.15"
@@ -67,7 +67,7 @@ RSIR recovers the object, direct relation and participant meaning, actual partic
 
 The intended reader is an FPF practitioner, author or reviewer repairing an engineering phrase so that its next user can recover the object, rule and action it concerns.
 
-**First useful move.** What does the project need to establish, explain or decide? Identify what would make each necessary claim true. Where readings call for different tests, separate them and apply the relevant rule to each. A label can remain shorthand where no governed value is asserted.
+**First useful move.** What does the project need to establish, explain or decide? Follow the phrase to what someone would inspect or change. Would the answer change with the way it is displayed, with the rule or with what actually occurred (§4.1)? Where readings call for different tests, separate them and apply the relevant rule to each. A label can remain shorthand where no governed value is asserted.
 
 **What goes wrong if missed.** The same word is used for differently defined objects without saying which claim is meant. For example, `interface` may denote an API description, reusable signature, functional port, compatibility claim, or module-boundary relation. Bare *role* may point to a system-role kind, one assignment, direct-relation participation, a declaration-local `SlotKind`, a representation position, use of an episteme, another object, or ordinary wording. A later reader then cannot recover which relation obtains, which participant is meant, which declaration is current, whether an operation application binds an actual value, or which representation correspondence is intended.
 

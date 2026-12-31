@@ -6,12 +6,12 @@ section_id: "C.32.ADA:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ADA/C.32.ADA__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.ADA — Architecture Decision Adequacy Scales"
   - "C.32.ADA:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 93439
-line_end: 93451
+line_start: 93741
+line_end: 93753
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -58,8 +58,8 @@ keywords:
 
 | Anti-pattern | Symptom | Repair |
 |---|---|---|
-| `DecisionAdequacyAverage` | Strong rationale and readable ADR produce a high average despite absent method docking. | Remove the average; use weakest triggered coordinates to choose repair. |
-| `ADRCompletenessAsDecisionAdequacy` | The record has all headings, so the decision is treated as adequate. | Evaluate PAD relation, method docking, trade-off, source-return, and reopen conditions separately. |
+| `DecisionAdequacyAverage` | Strong rationale and readable ADR produce a high average despite absent method docking. | Drop the average. Apply the stop conditions for the intended use (§4.3). Locate what prevents the team from acting on the decision, including any conflict between otherwise adequate instructions (§4.4). |
+| `ADRCompletenessAsDecisionAdequacy` | The record has all headings, so the decision is treated as adequate. | Check what the reader can recover from the record against the proposal or decision it describes. Assess each coordinate (§4.2), then check what the intended use requires of them together (§4.3). |
 | `ReviewCommentWithoutRepairPattern` | The reviewer says "unclear" or "not enough detail" without a target repair pattern. | Locate the first step the reader cannot carry out or justify, or the extra work they could avoid (§4.1). Say what they would need there and which decision, instruction or publication could supply it. Assign the weak coordinate to `C.32.PAD`, `C.32.ADR`, `A.15`, `C.30.AD`, `C.32.ACS`, or another subject pattern. |
 | `GateByScale` | A value of `4` or `5` is treated as approval or certification. | Keep ADA as evaluation; use `A.21`, `A.10`, `B.3`, or governance patterns for gate, evidence, assurance, and enforcement claims. |
 | `NotTriggeredAsConvenience` | A difficult coordinate is marked not triggered to close the review. | Require a reason grounded in the declared use. If the coordinate is live, score it only when its basis is available; otherwise identify the missing source or judgement and leave the dependent value unestablished. |

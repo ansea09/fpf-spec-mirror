@@ -6,12 +6,12 @@ section_id: "C.2.3:17"
 section_title: "Guidance for developing and examining expressions"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.3/C.2.3__018_guidance-for-developing-and-examining-expressions.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.2.3 — Formality of an Episteme"
   - "C.2.3:17 — Guidance for developing and examining expressions"
-line_start: 60528
-line_end: 60541
+line_start: 60799
+line_end: 60812
 dependencies:
   - "A.16"
   - "A.18"
@@ -39,7 +39,7 @@ keywords:
 
 #### C.2.3:17.1 - For authors
 
-Try to do the reader’s work with the proposed account. At the first point where you have to choose a meaning or supply an operation or inference, show how you obtained it. If another interpretation can lead to a different answer, locate the rule or observation that settles it. Report the alternatives where the choice really is open. An early informal expression may already suffice.
+Try to do the reader’s work with the proposed account. At the first point where you have to choose a meaning or supply an operation or inference, show how the reader could obtain it from what they have then. Where the readings change the answer, the grounds or who can choose what, look for the rule or observation that settles the difference. Distinguish uncertainty about the rule from a choice it leaves open (§4.3). Give the alternatives where the reader is free to choose. An early informal expression may already suffice.
 
 #### C.2.3:17.2 - For reviewers
 

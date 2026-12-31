@@ -6,12 +6,12 @@ section_id: "A.15.8:7"
 section_title: "Conformance and practical checks"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8/A.15.8__008_conformance-and-practical-checks.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.8 — Work-Performance Configuration and Recovery Testing"
   - "A.15.8:7 — Conformance and practical checks"
-line_start: 37185
-line_end: 37203
+line_start: 37452
+line_end: 37470
 dependencies:
   - "A.1"
   - "A.10"
@@ -43,7 +43,7 @@ keywords:
 
 A use conforms to this pattern only when it passes the checks that its claimed result needs:
 
-1. A cold reader can obtain the first result without deciding whether cognition or mind is extended.
+1. A practitioner starting with the question in §1 and the available facts can derive the first result (§4.3) without deciding whether cognition or mind is extended.
 2. A service-design claim states the result sought, any commitments and the proposed arrangement. State which uses the claim covers, which disruptions the arrangement can withstand, what recovery depends on and how quickly service can resume. A claim about a particular performance or plan identifies the admitted `U.Work` or present `U.WorkPlan` it concerns. Intended performance in the plan remains declaration-local content.
 3. Actual performers, intended performers, supports, values, and environmental conditions remain distinct. Every attempted relation claim names participants and the receiving use, applies a current governor when one exists, and preserves its `factually unsupported`, `missing-information`, inapplicable, negative, or other result; `missing-governor` is used only when no rule can state or test that claim.
 4. No arrangement becomes a System, performer, Agent, capability holder, Structure, architecture, or evidence merely by inclusion or wording.
@@ -54,7 +54,7 @@ A use conforms to this pattern only when it passes the checks that its claimed r
 9. A relied-on account has one truthful C.2.1 focus and effective ReferenceScheme; incompatible focuses split instead of forming a plural EntityOfConcern.
 10. Recognition and assurance remain separate; high-consequence use opens direct evidence, assurance, authority, and domain-stop rules.
 
-**Recognition check.** Ask a reader to produce the compact result from one case in ordinary language. If the reader first needs a theory of attention, a new performer whole, a capability diagnosis, or a full architecture model, repair the entry and boundary.
+**Recognition check.** For a service, trace what would sustain it through the disruption (§4.2). For a memory question, trace the earlier episode or intention to the occasion for recall or action (§4.2.1). From the available facts and the rules of the practice, derive the conclusion or identify the first unresolved dependency. State the result in ordinary language (§4.3). If getting that far requires a theory of attention, a new performer whole, a capability diagnosis or a full architecture model, restore the missing step at the entry or clarify which further question needs it.
 
 **Assurance check.** For consequential use, identify the direct test, evidence, criterion, authority, protected condition, applicability window and stop that the proposed use requires. If a required basis is missing, retain the configuration observation and leave only the dependent readiness, safety, release or permission claim unsupported.
 

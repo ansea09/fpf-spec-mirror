@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.1.4.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.1.4 — Specify Order-Sensitive or Temporal Aggregation (Γ_ctx, Γ_time)"
-line_start: 47531
-line_end: 47816
+line_start: 47800
+line_end: 48085
 dependencies:
   - "A.14"
   - "A.15.1"
@@ -45,7 +45,7 @@ keywords:
 
 **What goes wrong if missed.** A reader may mistake an ordering for parthood, a planned sequence for performed work, a phase for a new whole, or temporal coverage for evidence currentness.
 
-**What this buys.** Determine what the order already settles, which timing differences matter and whether one additional precedence suffices. Use the same intervals to distinguish covered time from elapsed span.
+**What this buys.** Determine what the order already settles and which timing differences matter. Can one additional precedence ensure that a usable alternative is available when needed? Can the person who must choose tell which one to use then (§2.1)? Use the same intervals to distinguish covered time from elapsed span.
 
 ### B.1.4:1 - Problem Frame
 
@@ -75,7 +75,7 @@ Start with the receiving question and the result it needs. An already adequate a
 
 1. **Identify what enters the aggregate.** When designing a rule, specify which positions, values, intervals or phases will qualify, how to identify their bearers and what establishes inclusion. For a temporal rule, start from the period the answer must cover. Locate its endpoints by the stated dates or the events that define them. When using records, check what triggers each entry and which time it reports, allowing for any lag. Specify the time reference and how the window will be set. When applying the rule, recover the inputs for this use and ground their identity and relations in the relevant facts. Use a justified conversion when relating different time references.
 2. **Choose the combining rule and result.** What should the operation return? Distinguish the ordering of inputs from their combined value and the union of intervals from their elapsed span. When the rule is yours to design, change a possible history while holding the proposed summary fixed. Can two histories with that summary give different answers to the receiving question? If so, the summary alone cannot answer it. Use the events, intervals or joint conditions that distinguish the answers the recipient needs. Supply the order, join, independence, coverage and overlap conditions that this operation uses. If the rule needed by the question is missing, retain that gap rather than naming an unsupported aggregate.
-3. **Obtain the requested result.** A specification can suffice. For a computed result apply the operation under the stated conditions. Distinguish an order structure from the result of applying the operations it represents (§5).
+3. **Obtain the requested result.** A specification can suffice. For a computed result apply the operation under the stated conditions. Distinguish the order itself from what the operations produce. For a prediction, follow their effects in the permitted orders. To infer the order from an observed result, find which orders could have produced it (§2.1, illustrated in §5).
 4. **Bound the use and stop.** Name any uncertainty or failure that changes the answer. Narrow or withhold the affected conclusion. Follow §2.2 when a distinct claim matters.
 
 When the receiving use needs an inspectable account, reuse an adequate account or materialize a `ContextTemporalAggregation@Context` record. It can state the input conditions and result specification for a proposed rule, or the independently established inputs and result of an application; it does not establish their subject facts:
@@ -301,7 +301,7 @@ An order structure can be the result or an input to a further calculation. When 
 
 ### B.1.4:8.2 - SoTA-Echoing
 
-For Work intervals, A.15.1:9.1 distinguishes union for coverage from convex hull for elapsed span. C.27.TA:0 and :4.2 supply the bearer, time reference and interval. In §5 these yield four and five hours respectively. Likewise a partial order may answer one question while leaving the numerical result of applying the operations open.
+For Work intervals, A.15.1:9.1 distinguishes union for coverage from convex hull for elapsed span. C.27.TA:0 and :4.2 supply the bearer, time reference and interval. With the same total duration of covered time, a longer gap can delay completion past a deadline (§§2.1 and 5). Likewise a partial order may answer one question while leaving the numerical result of applying the operations open.
 
 The gap test in §2.1 uses two established results. A history up to a decision contains every predecessor of each event it includes, the **consistent cut** condition of [Mittal et al., §2](https://users.ece.utexas.edu/~garg/dist/ipdps04.pdf#page=5). The implications can be applied by forward chaining as in [Dowling and Gallier](https://www.sciencedirect.com/science/article/pii/0743106684900141). The extra implication from all prerequisites to withdrawal follows here from **assuming failure**. It would be wrong as a claim about normal operation.
 

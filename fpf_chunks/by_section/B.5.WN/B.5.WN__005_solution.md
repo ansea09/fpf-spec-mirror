@@ -6,12 +6,12 @@ section_id: "B.5.WN:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.WN/B.5.WN__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.WN — Develop Lines of Thought with Notes"
   - "B.5.WN:4 — Solution"
-line_start: 52861
-line_end: 52956
+line_start: 53130
+line_end: 53225
 dependencies:
   - "A.15.10"
   - "A.15.11"
@@ -104,7 +104,7 @@ When a project or assigned question needs an answer, read that question before s
 
 Turn the selected material into that argument. Supply missing transitions, examine contrary material, remove repetitions and distinguish a useful example from evidence for a general claim. Composition often exposes a premise that seemed present only because the author knew the collection.
 
-If the reader must find a connection, locate the first choice the draft makes for them. Can they get the grounds in time if I withhold that choice? [Try the task before offering the comparison](https://fpf.tools/EXD.5:4.2). For my own use keep the connection with its grounds. Check [what the reader could recover together](https://fpf.tools/C.2.8:4.4) from the material they actually received.
+If the reader must find a connection, locate the first choice the draft makes for them. Set that choice aside. Starting with the reader’s question, familiar terms and available notes, show how to find the contributions in time and derive their connection. If their independent performance matters and earlier work leaves it open, [observe the reader’s attempt before offering the comparison, if time allows](https://fpf.tools/EXD.5:4.2). For my own use keep the connection with its grounds. Check [what the reader could recover together](https://fpf.tools/C.2.8:4.4) from the material they actually received.
 
 A project may develop copies or selected passages differently from the retained notes. Keep a source return where it matters; the new use need not rewrite every original formulation. Conversely, if new evidence defeats a retained claim used elsewhere, return that change to the affected reasoning. Follow the dependency rather than synchronizing every sentence merely because it was copied.
 

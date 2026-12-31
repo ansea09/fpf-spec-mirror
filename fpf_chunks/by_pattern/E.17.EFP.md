@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.17.EFP.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.17.EFP — ExplanationFaithfulnessProfile — explanation-use discipline over existing MVPK faces"
-line_start: 133699
-line_end: 134294
+line_start: 134162
+line_end: 134757
 dependencies:
   - "A.10"
   - "A.15"
@@ -54,7 +54,7 @@ Omitting other source content neither claims whole-source coverage nor by itself
 **First identify the episteme and test the expression (ontic first screen).** Recover the reader’s question from the request for an explanation. An editor may declare a narrower use that the expression can already serve. If so, establish what that use contributes to the requested explanation (C.39.QR:4.1). Identify the source and the claims and grounds the reader needs before assigning a class.
 
 1. Recover the exact source edition's ClaimGraph, EntityOfConcern and effective ReferenceScheme under C.2.1. Equal displayed words alone do not establish this identity.
-2. Test whether the text expresses enough of that edition for the declared use under E.24.PUB §4.2. Preserve every qualification that changes the answer for that use, keep the source return, and disclose use-relevant omissions. A partial expression may qualify. A missing required condition leaves source sufficiency unresolved or fails the test, even when each displayed sentence is individually true. Omission alone does not create a target episteme. Apply A.6.3.RT as well when a representation-change claim is current.
+2. Test whether the text expresses enough of that edition for the declared use under E.24.PUB §4.2. Try the reader’s question with only the text and what the reader can reach. To find a missing premise, vary a condition on the source inference (§4.2.b). For a method, try the step before showing its solution (§4.4). For a mathematical explanation, follow the operation back to the original question (§12a). Preserve every qualification that changes the answer or its required grounds, keep the source return, and disclose use-relevant omissions. A partial expression may qualify. A missing required condition leaves source sufficiency unresolved or fails the test, even when each displayed sentence is individually true. Omission alone does not create a target episteme. Apply A.6.3.RT as well when a representation-change claim is current.
 3. If the text asserts changed content or concerns another entity or effective scheme, identify the exact target under C.2.1 and the source-to-target relation claimed under A.6.3.CR, A.6.3.CSC, A.6.4 or another applicable pattern. Establish that relation independently before EFP classifies the target expression. The class creates neither participant nor relation.
 4. A causal or counterfactual addition belongs to a separately identified target with the source relation and causal grounds required by its claim. Reuse an independently supported C.28 conclusion within its limits; use B.5.2 when a new explanatory hypothesis must be generated or compared. EFP may classify the resulting expression when that classification is still needed.
 
@@ -72,7 +72,7 @@ Omitting other source content neither claims whole-source coverage nor by itself
 
 The note names a source-to-target relation when the text expresses a separately identified target, including a changed concern or effective scheme. MVPK face, pins, provenance, and other source fields are inherited by reference unless ambiguity or a load-bearing use makes them relevant.
 
-**Lower-burden ordinary branch.** Try the note in the reader’s work. If it answers the question and prevents the likely overreading, stop expanding the reader’s note. Check [§4.2.a](https://fpf.tools/E.17.EFP:4.2.a) separately for any required record of the source and reasoning. If a class distinction still affects what the reader can conclude or do, use the compact EFP result.
+**Lower-burden ordinary branch.** Derive the answer from the note and what it makes accessible in time, using the reader’s stated preparation (§4.2.b). If this works and the wording rules out the unsupported inference at issue, stop expanding the note. Check [§4.2.a](https://fpf.tools/E.17.EFP:4.2.a) separately for any required record of the source and reasoning. If a class distinction still affects what the reader can conclude or do, use the compact EFP result.
 
 **Load-bearing use.** Open the fuller explanation review only when the rendering will guide work or reliance, be relied on externally, be disputed, cross contexts, affect the status of a participant covered by the decision, or be cited as evidence, approval, engineering justification, gate, or release reliance.
 
@@ -82,7 +82,7 @@ The note names a source-to-target relation when the text expresses a separately 
 
 | Bounded explanation use | Source-finding check with no downstream claim or effect | Blocked explanation use |
 | --- | --- | --- |
-| A `SourcePinnedExplanation` or `SourceLinkedExplanationReconstruction` helps navigation, bounded restatement, or source inspection with pins and trace visible. | A didactic explanation helps onboarding or source-finding, while any operative claim returns to the exact source or target episteme and its obtaining source-to-target relation. An `A.10` evidence path opens only when the receiving use needs evidence. | A fluent explanation is used as assurance, evidence, approval, gate passage, release permission, or work-occurrence evidence. |
+| A `SourcePinnedExplanation` or `SourceLinkedExplanationReconstruction` helps navigation, bounded restatement, or source inspection with pins and trace visible. | A didactic explanation helps onboarding or source-finding, while any operative claim returns to the exact source or target episteme and its obtaining source-to-target relation. An `A.10` evidence path opens only when the receiving use needs evidence. | Fluency alone is taken to establish assurance, approval, gate passage, release permission, or evidence of a claim or of work performed. Check any grounds the explanation actually supplies under the applicable rule (§4.5.c). |
 
 **Neighboring patterns and project records.** `E.17.ID.CR` supplies the bounded-comparison discipline for a comparative review unit. `A.6.3.CR` and `A.6.3.RT` define same-entity rewrite and representation change. `A.6.3.CSC` defines the narrower-use result, blocked downstream use, and source-bearing reopen needed after deliberate coarsening. `A.6.4` and `OntologicalReframing` address a changed EntityOfConcern.
 
@@ -320,7 +320,7 @@ Do not keep one narrower-use target with declared source-loss mode inside explan
 
 #### E.17.EFP:4.3.b - Entailed connective and `addedLinkPolicy`
 
-Harmless connective wording adds no proposition: conjunction markers, pronoun recovery, and sentence order can make an already explicit source statement readable. No `addedLinkPolicy` is needed for that case.
+To decide whether a conjunction, pronoun or change of order merely clarifies the source, put back the full names and the conditions on each claim. Check which occurrences must refer to the same subject and occasion. If the source already states those connections and the wording adds no proposition, it simply clarifies the source. No `addedLinkPolicy` is needed for that case.
 
 `SourceLinkedExplanationReconstruction` applies to a less obvious connective only when one of two bases is recoverable:
 
@@ -361,7 +361,7 @@ Source-pinned explanation on `AssuranceLane`-facing publication is exceptional. 
 
 When an analogy or scaffold sits beside technical content, make its role visibly distinct. For a method explanation, keep the reader’s starting material, including any answer they must check. Set the worked solution aside. Can the reader recover the required step and its grounds (§4.2.b)? If an argument needed for that step occurs only in the illustration, expose it or point directly to it and state where its premises hold. If it supports only that instance, retain the limit. A visual cue establishes neither episteme identity nor a source relation.
 
-To return to a source or decision, a locator resolving that exact source or decision suffices. Publish exact claim IDs, pins, trace paths, provenance details, or an A.10 evidence relation only when a named claim, dispute, derivative transformation, or receiving reliance consumes them. A reopenable locator does not by itself establish an evidence path.
+To identify the source or decision, a locator resolving it suffices. If the reader must consult it, follow that route with the rights, equipment and time available. Publish exact claim IDs, pins, trace paths, provenance details, or an A.10 evidence relation only when a named claim, dispute, derivative transformation, or receiving reliance consumes them. A reopenable locator does not by itself establish an evidence path.
 
 When a reader-fit difference changes the bounded or blocked use, state only the relevant audience, interaction, question, use, or overread distinction. Do not publish or inherit all five reader-model fields for ordinary reader help.
 
@@ -568,7 +568,7 @@ Use core ordinary checks first. Conditional rows open only when reader-fit, bund
 5. **CC-EF-9 — Source-loss or changed-claim cases retain exact identity and use boundaries.**
    A didactic target names its exact A.6.3 or other relation. A speculative expression names its exact B.5.2 hypothesis episteme. Any material source loss or reliability downgrade states its bounded and forbidden uses without pretending that the EFP class supplies identity or relation evidence.
 6. **CC-EF-10 — Reopen triggers match the class.**
-   The published review note makes class-relevant reopen triggers visible when source claim set, pins, provenance, or face-use assumptions change.
+   The published review note makes class-relevant reopen triggers visible when source claim set, pins, provenance, or face-use assumptions change (§5.5). Identify which source, derivation, reported relation, teaching use or hypothesis the explanation depends on.
 7. **CC-EF-11 — Every non-obvious source-linked connective has a basis in the source.**
    The exact source claims and effective scheme yield a stated derivation, or those source claims already report an exact relation occurrence whose obtaining is independently established. `addedLinkPolicy` points to that basis. Withhold an unsupported connection. When the expression asserts new content, identify and justify the target separately.
 8. **CC-EF-12 — Derivative renderings keep source links operative.**

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.16.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.16 — RoC‑Autonomy Budget & Enforcement"
-line_start: 131362
-line_end: 131658
+line_start: 131823
+line_end: 132119
 dependencies:
   - "A.10"
   - "A.13"
@@ -304,7 +304,7 @@ A lighter alternative gates releases solely by the existing service-level error-
 
 The [Google SRE Workbook's Example Error Budget Policy, 2018](https://sre.google/workbook/error-budget-policy/) provides a comparison. Its four-week budget can freeze changes, explicitly excepts P0/security fixes and supplies an escalation route. **Adopt** policy-bound depletion and explicit exception handling in S2, S4 and S5. **Adapt** the budget to the exact autonomous action and current authority in S1–S2, rather than inferring those facts from the remaining service budget. The example supplies a bounded release policy. It neither sets a general autonomy standard nor establishes that a given gate is complete.
 
-In Show-B a release can be within its error budget while the required allocation overlap remains unknown. Budget-only permission would miss that unresolved premise; ReleaseEntryProfile-E1 blocks until it is established. A changed window reopens the affected permission, while S3 records consumption only after actual performance. Show-A adds two controls: an authority for pause and resume, and a stop when the budget runs out.
+Check the proposed allocation even when the budget suffices. In Show-B a release can be within its error budget while the overlap between assignments remains unknown. Budget-only permission would miss that unresolved premise; ReleaseEntryProfile-E1 blocks until it is established. A changed window reopens the affected permission, while S3 records consumption only after actual performance. S4 and S5 also apply to releases. Show-A illustrates how to identify who may pause and resume autonomous work and to check whether the affected steps actually stopped on depletion.
 
 The same existing policy, ledger and allocation records can supply these inputs; a second accounting system adds no value when their meanings and exact references are already present. The extra work is resolving a current action/allocation question, not copying the budget into another form.
 
@@ -334,11 +334,11 @@ At comparable operational effort, the selected line wins only when an action-sen
 
 Use the steps for the result commissioned. A prospective declaration can be completed before the first action. Permission, accounting for Work performed and exercising an override each depend on their own grounds.
 
-1. **Declare or recover the boundary:** name the autonomy claim, consumer local kind, working situation, policy, ClaimScope, window, budget, override-authority kind, and A.2.7 incompatibility relation.
+1. **Declare or recover the boundary:** when designing a remit, try fixed instructions first. Find which choices need discretion and bound what the performers together could commit before an intervention takes effect (§4, before S1). Name the autonomy claim, consumer local kind, working situation, policy, ClaimScope, window, budget, override-authority kind, and A.2.7 incompatibility relation.
 2. **Identify the proposed action:** keep an unscheduled budget prospective; use action-bound for a scheduled action, its work-entry claim, real assignments/holders and independent authority. Apply the declared action identity and continuation rule.
 3. **Gate permission.** Check the proposed allocation for incompatible roles, authority for the action, guards and available budget. Secure its share against competing claims at grant or make permission conditional on securing it before use. Recheck material changes.
 4. **Record actual Work:** after independent A.15.1 admission, emit the Work-anchored ledger entry, attribution and actual delta; relate it to prior permission through the policy-supported action match.
-5. **Check overrides.** Establish authority and separation under the applicable species before acting. Check what changes for outstanding permissions and ongoing steps.
+5. **Check overrides and depletion.** Establish authority and separation under the applicable species before acting. Check what changes for outstanding permissions and ongoing steps (S4). On depletion, block ordinary continuation and apply S5 to notification, any authorized exception and resumption.
 6. **Publish for the binding state.** Include the required S6 references, scope and window in the UTS row.
 
 Telemetry is optional. S3 accounting still applies. In S7 selection use consumption and guard violations. The Scale-Lens preference is optional.

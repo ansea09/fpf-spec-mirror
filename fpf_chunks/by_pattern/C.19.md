@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.19.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.19 — Explore-Exploit Live-Pool Governor"
-line_start: 69454
-line_end: 69929
+line_start: 69727
+line_end: 70202
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -79,7 +79,7 @@ If a proposed pool policy depends on *learning progress*, information gain, nove
 
 - Which live pool, frontier segment, or family region is under governance?
 - Which lens or policy state is governing it?
-- Is the next admissible pool treatment to widen, keep the frontier, narrow to a subset, or sunset a line?
+- What could the next effort on each line make possible, and what would it displace (§4.0)? On those grounds, should we widen exploration, keep the frontier, narrow to a subset or sunset a line?
 - If the question concerns none of those treatments, which subject pattern applies, and why is it no longer pool policy?
 - What justifies active exploration or cheaper retention now, and what change would end that justification? Readiness for exploitation is a separate question.
 
@@ -273,7 +273,7 @@ The smallest useful `C.19` record usually states:
 - `assuranceResultRef? = ...` when graduation, scaling, or widening relies on one exact B.3 assurance result and its bounded supported scope
 - `whyNotLocalChoice = ...` when the result might otherwise be mistaken for `C.11`
 
-For `keep_frontier`, explain why the identified lines or regions should remain live and what could change the decision (§4.3a).
+For `keep_frontier`, say which lines warrant further investigation now and which only need to remain available. Give the grounds for keeping them live and what could change that judgement (§4.3a).
 
 When `currentTreatment = narrow_to_subset`, `livePool` still names one internal retained subset or one live pool subset. Retaining the subset does not declare a public `Shortlist` or `RankedShortlist` or assign a `ShortlistId`. If selector-facing result declaration is now required, the `C.19` record leaves `currentTreatment` as the last pool treatment and fills `nextQuestionPatternLocator = G.5`, with the reason that the next question concerns result declaration rather than pool policy.
 
@@ -416,7 +416,7 @@ whyNotLocalChoice = this decision ends the live commitment to beta without itsel
 
 Following the producer code shows that its projection after sorting omits the identifier. To use the scores the analyst needs to know which event each belongs to. Can the producer carry that link through the sort? The capture still contains the identifiers, and the replay Method works on that saved capture. Try carrying each identifier with its event through the sort and including it with the corresponding score in the output. Before using the shared setup, look in the capture for two events whose order the sort reverses. Replay the revised procedure on that material. Check each pairing against an independent trace or independently established, distinct scores for the two events. A successful join alone could miss transposed identifiers. If the capture offers no such check, say what further evidence you need.
 
-Ask the receiving team which comparison would consume the joined data and read the corresponding protocol. That use supplies the reason to investigate the mapping; the diagnostic value of beta's scores remains to be established by the comparison.
+Follow the joined data into the receiving analysis. Which comparison uses the pairing of a score with an equipment event? Check the comparison protocol. If the records leave the intended use open and it matters to continuation, ask the receiving team. That use supplies the reason to investigate the mapping. The comparison still has to establish the diagnostic value of beta’s scores.
 
 Recover the remaining replay work from its Method and compare its demands with the actual allocations. If replay fits available analysis time while the shared setup is committed to alpha, compare the limited beta inquiry with cheap retention; a full beta trial remains conditional on obtaining a suitable window. If no receiving comparison is yet established, retain that specific question and use the bounded examination in §4.0 when it is worth its burden.
 
@@ -454,7 +454,7 @@ Keep partial orders unless the applicable policy justifies scalarization. Apply 
 - **C19-7 (pattern-change boundary).** A project-local choice or revision of an `EmitterPolicy`, `DescriptorMap`, `DistanceDef`, sampler, quota, or `δ_family` threshold stays under C.19 and the decision or result that consumes it; it does not invoke E.15 merely because a profile changed. When the definition is changed in an existing FPF pattern edition, use E.15 to compare the exact predecessor and candidate, classify the effect, and repair dependent consumers. Compare materially plausible candidate definitions when the question requires it. Use C.18 for their generation/archive account, C.40 for missing construction and C.19 only when their live-pool policy is the question. No default heterogeneity quota or sampler is defined here. Keep the policy and card ids in the existing decision, change, or SCR result that needs them; create no separate authoring trace.
 
 - **C19-8** When a heterogeneity-first profile is used, provenance **MUST** name each admitted heterogeneity constraint and its governing policy id. If a family or subfamily quota applies, record the exact quota vector and family-definition id; if sampling applies, record the sampler class, seed when relevant, and sampler-policy id.
-- **C19-9** A `PoolPolicyResult` **MUST** identify `livePool`, `governingLens`, `changeTrigger`, and exactly one `currentTreatment` token from `widen | keep_frontier | narrow_to_subset | sunset_line` for the identified part. Check how different treatments of one pool fit together. `lens` and space-separated treatment spellings are not alternate record fields or values.
+- **C19-9** A `PoolPolicyResult` **MUST** identify `livePool`, `governingLens`, `changeTrigger`, and exactly one `currentTreatment` token from `widen | keep_frontier | narrow_to_subset | sunset_line` for the identified part. Check what each treatment commits the pool to, including whether retained lines need new trials (§4.3). Can those commitments be met together? `lens` and space-separated treatment spellings are not alternate record fields or values.
 - **C19-10** If the question under repair is local option choice, an enactment-facing plan, selector-facing result declaration, or publication availability, `C.19` **MUST** name the applicable pattern rather than restate it: `C.11`, the applicable A.15 pattern (`C.24` only for tool or service call planning after the action is fixed), `G.5`, `E.17`, or `E.24.PUB`.
 - **C19-11** If goal- or task-space expansion, autotelic pressure, or capability-discovery support is used, the record **MUST** cite `goalSpaceExpansionPolicyRef` only when one independently declared policy governs the treatment; retain each supporting result or claim under its native direct-owner reference, kind, identity, claim episteme when applicable, and subject-pattern locator; add `a10RelianceRef` when the needed evidence or source basis requires a replayable A.10 account; and use `competenceModelRef` only for one exact model episteme. None of these inputs becomes a generic signal or cue, default dominance coordinate, probe choice, or selector result merely by supporting the treatment; any dominance promotion still requires the explicit lens or policy rule and provenance required above.
 - **C19-12** If exploration collects data for a causal claim, learns or evaluates a causal policy, or treats counterfactual replay as support, `PoolPolicyResult.causalUseSpec?` **MUST** carry the target rung, claim kind, available support-component refs, supported use, unsupported use, and the C.28 support-result ref when one is consumed.
@@ -490,8 +490,8 @@ Which policy would let this pool serve its purpose? For an evolutionary algorith
 
 | Source or source family | Adopted FPF move | Rejected overread | Practitioner implication |
 |---|---|---|---|
-| Russo et al., `A Tutorial on Thompson Sampling`, arXiv:1707.02038v3 (2020-07-14). | Treat explore/exploit balancing as an explicit sequential policy pressure. | Thompson sampling or any bandit algorithm becomes the default C.19 method. | A pool-policy result names the policy or lens and the change trigger; local option choice still requires `C.11`. |
-| Frazier, `A Tutorial on Bayesian Optimization`, arXiv:1807.02811v1 (2018-07-08), and Yu et al., `Efficient and Principled Scientific Discovery through Bayesian Optimization: A Tutorial`, arXiv:2604.01328v3 (2026-04-07). | Keep acquisition, cost, uncertainty, and experiment-selection pressure visible when pool policy is used for expensive probing. | Bayesian optimization vocabulary locally redefines FPF choice, work, or evidence kinds. | Use BO-style source pressure to require policy ids, evidence/cost boundaries, and stop or change triggers, while comparison and enactment stay with their subject patterns. |
+| Russo et al., `A Tutorial on Thompson Sampling`, arXiv:1707.02038v3 (2020-07-14). | Treat explore/exploit balancing as an explicit sequential policy pressure. | Thompson sampling or any bandit algorithm becomes the default C.19 method. | Trace how today’s allocation changes what you can learn and choose next (§4.2). Name the policy or lens and what would trigger a change. Use `C.11` for a local option choice. |
+| Frazier, `A Tutorial on Bayesian Optimization`, arXiv:1807.02811v1 (2018-07-08), and Yu et al., `Efficient and Principled Scientific Discovery through Bayesian Optimization: A Tutorial`, arXiv:2604.01328v3 (2026-04-07). | Keep acquisition, cost, uncertainty, and experiment-selection pressure visible when pool policy is used for expensive probing. | Bayesian optimization vocabulary locally redefines FPF choice, work, or evidence kinds. | Work out what the observations could distinguish in time. Compare the investigation with cheaper retention and the work it would displace (§4.0). Give the policy id, evidence and cost limits and when to stop or change course. Use the appropriate methods for comparison and execution. |
 | Qin et al., `A survey on Quality-Diversity optimization: Approaches, applications, and challenges`, *Swarm and Evolutionary Computation* 100:102240 (2026), DOI `10.1016/j.swevo.2025.102240`, `https://www.sciencedirect.com/science/article/pii/S2210650225003979`. | Preserve live front, archive, coverage, and diversity pressure without collapsing them to one scalarized winner. | QD taxonomy redefines the archive and front relations stated through C.18, redefines the G.5 selected-set result, or authorizes a default family quota, DPP sampler, or max-min rule. | Keep `keep_frontier`, `narrow_to_subset`, and `sunset_line` distinct; use `C.18` for archive and front meaning, `G.5` for result declaration, and a profile admitted by the applicable policy for any heterogeneity rule. |
 
 ### C.19:12 - Relations

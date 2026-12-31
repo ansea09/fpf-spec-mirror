@@ -6,12 +6,12 @@ section_id: "C.2.P:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.P/C.2.P__007_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.2.P — Clarify Episteme, Publication, and Source Wording (Epistemic Precision Restoration)"
   - "C.2.P:5 — Archetypal Grounding"
-line_start: 59443
-line_end: 59486
+line_start: 59712
+line_end: 59755
 dependencies:
   - "A.10"
   - "A.15"
@@ -90,7 +90,7 @@ The wording alone leaves the kind of help open. Here the note appears beside a c
 - project-side publication: dashboards, explanations, cards, documents, front-ends, rendered files, and generated summaries used around evidence, work, gates, decisions, assurance, or methods;
 - external source-expression clarification: seminar fragments, papers, reviews, standards, and tool outputs being clarified before possible FPF use.
 
-For a project reader deciding whether a screen authorizes launch, use the display-and-decision case above. For an author drawing on a paper, identify the claim taken from it and the use the paper’s evidence supports. The reader’s question determines which distinction to recover.
+For a project decision, trace the reported result to what produced it. Check what the applicable rule lets this participant do on that result (§5.0.2). For pattern guidance, try the step the reader must take and check which grounds the cited pattern supplies and which the project must supply (§4.6). For an author drawing on a paper, identify the claim taken from it and the use the paper’s evidence supports. The reader’s question determines which distinction to recover.
 
 #### C.2.P:5.3 - Which fact would settle the inspection decision?
 

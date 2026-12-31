@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.22.PFR.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.22.PFR — Problematic-For Relation"
-line_start: 71743
-line_end: 72147
+line_start: 72020
+line_end: 72424
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -243,7 +243,7 @@ With the same two participants throughout, a non-adverse interval B between adve
 
 ##### C.22.PFR:4.5.1 - Could the problem have ended between checks?
 
-First check whether the same condition and applicability occurrences continued (§4.4). While they do, take the criterion for adversity and ask which intermediate states would make it false. From the earlier observation, could one reach such a state and still reach the later observation with the time, changes and resources left? Check both parts of the same history. Also try to keep the difficulty present throughout. A change of holder or a lapse of the criterion can separate episodes even with the same adverse readings.
+First check whether the same condition and applicability occurrences continued (§4.4). While they do, take the criterion for adversity and ask which intermediate states would make it false. From the earlier observation, could one reach such a state and still reach the later observation with the time, changes and resources left? Check both parts of the same history. Also try to keep the difficulty present throughout. A change of holder or a lapse of the criterion can separate episodes even with the same adverse readings. For a finite model small enough to explore, start with all supported initial states. Follow every permitted sequence through each gap, retaining only histories compatible with the observations. Keep track of whether the episode ended, even if adversity returned. If the surviving histories disagree, report the boundary as unresolved. If none survive, check the model and evidence. The access calculation below gives a shorter test under independent changes.
 
 **A calculation for access.** A team must always be able to repeat a check independently. Did the inability to do so persist? Identifying a particular Problem also requires the two occurrences in §4.2. Which [kits of items](https://fpf.tools/B.1.1:4.4) would enable the check? Access suffices exactly when all items of at least one accepted kit are accessible. Account for substitutes. Use the rule defining the kits directly when listing them would be too costly. For an exact count threshold use the shortcut below. With no acceptable kit, access cannot suffice. Otherwise take two inspections with exact sets of accessible items. Neither set sufficed. Could access have sufficed in between?
 
@@ -274,9 +274,9 @@ Conversely, several cards may designate the same PFR through different ClaimGrap
 
 C.22.2:20.1b illustrates all three branches:
 
-- Two Robot-7 PFR episodes share one A.1-identified `Robot-7` and one card;
-- Robot-7 and Robot-8 PFRs have no direct joint EntityOfConcern and force two ClaimGraphs and cards;
-- Two differently qualified cards retain the unchanged `PFR-InspectionAssignment-17` reference.
+- Several adverse episodes can be described together when the claims concern one independently identified entity under one scheme, as with the two episodes for `Robot-7`.
+- Split the accounts when no such joint subject can be established, as for Robot-7 and Robot-8 in that comparison.
+- Different accounts can designate the same episode, here `PFR-InspectionAssignment-17`.
 
 **What can already be wrong at planning time?** Find what the work or an undertaking calls for, who depends on it and when. Distinguish an outcome sought later from the ability to act that may be needed now. For a future outcome, bring the forecast back to the choice while it can still change ([C.43 §4.1.1](https://fpf.tools/C.43:4.1.1)). To assess a present obligation to guarantee a response, ask what the holder could do with the information, means and authority available at each decision. Work back from the required outcome through the allowed contingencies. Where the holder could not yet distinguish them, one available move must leave a way to finish in each ([C.43 §4.3](https://fpf.tools/C.43:4.3)). If no permitted first move, including waiting, preserves a workable response throughout, the promised capability is already missing even before a request fails. An unresolved search leaves that claim open.
 
@@ -292,7 +292,7 @@ For a first use, name only what decides the case:
 2. the criterion that makes that point adverse, including the selected input path and cut or band;
 3. the entity for which it is a Problem, the use or claim scope, and the applicability window.
 
-Then write one ordinary sentence:
+When the evidence establishes adversity (§4.3), a short statement can suffice. If the evidence rules it out, say so. If it leaves both answers possible, state what is still unknown. For an established Problem write, for instance:
 
 > At `<time or supported interval>`, `<condition>` falls on the adverse side of `<criterion>` for `<entity and use>`. This criterion applies during `<applicability window>`.
 
@@ -363,7 +363,7 @@ It also has a continuous-time bias for occurrence identity. Discrete-state and e
 11. Method availability and solvability claims remain separate from PFR actuality and identity.
 12. Possible conditions remain forecast, scenario, counterfactual, or anticipated-condition claims under their direct governors until both participant relations and adverse predicate truth obtain; assertion polarity and reliance posture do not substitute for those obtaining conditions.
 13. Ordinary readable use can stop before explicit PFR materialization when no receiving claim needs Problem identity.
-14. Installed-component, battery-voltage, proof-gap, clinical-condition, missed-transfer and hot-surface cases remain non-conforming until their named direct condition and, where applicable, problem-for/applicability governors exist; a phrase, measurement, diagnosis, record, card, or position in a flow structure does not supply those relations.
+14. To identify a particular Problem, find the rules that establish the actual condition and criterion applicability, including how to distinguish their occurrences (§§4.1–4.4). If either rule is missing, use A.6.RCD and leave the identification open. The six cases in §5 show why naming an item or citing a measurement, diagnosis, record, card or position in a flow cannot supply the missing relation.
 
 ### C.22.PFR:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -384,7 +384,7 @@ It also has a continuous-time bias for occurrence identity. Discrete-state and e
 
 **Benefits.** PFR gives actual Problems stable identity without turning cards or evaluations into world-side constituents. Two entities or scopes can use one predicate without collision, repeated adverse episodes remain distinguishable, and ongoing episodes can be referenced before closure. Claims state what the evidence leaves unresolved.
 
-**Costs.** A load-bearing use must recover a by-value predicate, its exact condition-to-input rule and problem-for link, and one exact applicability relation. Direct consumer patterns must state how the selected point is obtained and how adverse truth is evaluated, including comparator and polarity semantics. Temporal identity requires a real recovery boundary rather than assessment timestamps.
+**Costs.** A load-bearing use must recover a by-value predicate, its exact condition-to-input rule and problem-for link, and one exact applicability relation. Direct consumer patterns must state how the selected point is obtained and how adverse truth is evaluated, including comparator and polarity semantics. To distinguish episodes, establish an actual break in adversity or in either participant relation (§4.4). Assessment times alone cannot establish that break.
 
 **Limits.** C.22.PFR does not define domain criteria, measurement methods, comparator semantics, acceptance policy, evidence sufficiency, method search, repair work, or problem-card publication. It governs only actual Problem obtaining, dependence, projection, and occurrence identity.
 

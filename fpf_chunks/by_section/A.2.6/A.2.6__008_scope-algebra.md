@@ -6,12 +6,12 @@ section_id: "A.2.6:7"
 section_title: "Scope Algebra"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.6/A.2.6__008_scope-algebra.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.2.6 — Unified Scope Mechanism (USM): Test Scope Membership and Combine Scopes"
   - "A.2.6:7 — Scope Algebra"
-line_start: 8189
-line_end: 8311
+line_start: 8352
+line_end: 8474
 dependencies:
   - "A.1.1"
   - "A.15.1"
@@ -43,17 +43,17 @@ For exact slice `x` and scope `S`, evaluate `member(x, S)`.
 
 For a finite target set `T : ContextSliceSet`, `coversSet(S,T)` abbreviates `for every x in T, member(x,S)`. Scope-to-scope `scopeSubset(S1,S2)` instead means `for every x, member(x,S1) implies member(x,S2)`. A target set is neither a scope nor a substitute for one. There is no “close enough” membership and no implicit widening.
 
-**What is still unknown?** First ask whether you can identify the slice. For example, suppose all the selectors of an installation are known except which of two interface editions it used. Test both candidate slices against the claim scope. If both are members, the claim covers either installation condition. If neither is a member, neither permits you to rely on the claim. If one is a member and one is excluded, find which edition the installation used or state the conditional answers. If a check itself is undecided, keep that possibility open.
+**What is still unknown?** If you cannot identify the exact slice, find the combinations of selector values consistent with the evidence and the dependencies between selectors. If none fits, stop and resolve or report the conflict. Otherwise coverage follows if all are members, exclusion if all are outside. A bound may settle this for a whole range. Keep undecided cases open. Where answers differ, give them with their conditions or seek the distinguishing fact. For instance, coverage may depend on which of two interface editions an installation used.
 
-This argument by cases can establish coverage. If the receiving rule also requires the installation's actual edition, identify it separately. Each application of `evaluateMembership` requires one exact slice, scope and interpretation basis (§6.0). The result for a bound slice can be `unknown` if the evaluator lacks a required interpretation input. A missing binding prevents that application.
+This argument by cases can establish coverage. If the receiving rule also requires the actual selector values, establish them separately. Each application of `evaluateMembership` requires one exact slice, scope and interpretation basis (§6.0). The result for a bound slice can be `unknown` if the evaluator lacks a required interpretation input. A missing binding prevents that application.
 
 For a decision about several jobs, follow each unresolved fact through all the jobs it affects. For example, if the installation ran only one edition throughout a shift, identifying the edition used for one job settles that question for every job there during that shift. In your own count of missed jobs, preserve any such dependence (F.12 §6.2).
 
 Membership evaluation work, its inputs and A.6.1 bindings, an optional C.2.1 result episteme, and a C.29 table remain neighboring objects.
 
-#### A.2.6:7.2 - Serial Composition (Intersection)
+#### A.2.6:7.2 - Serial Composition — When to Intersect and How to Trace Successive Stages
 
-**Rule S‑INT (serial).** Identify the original slice and what the chain must deliver. When each essential condition `Ci` is already expressed on that same slice, all must hold there. The scope defined by these conditions is
+**Rule S‑INT (serial).** Identify the original slice and what the chain must deliver. If the descriptions use different selector schemas, identify what each original condition tests. Where a common input determines each local slice, map it to that slice and apply the local test there. Use as the corresponding scope on common inputs exactly those inputs that pass. Justify the mapping, including any claim that extra fields leave applicability unchanged (§7.5 for different local senses). These scopes on common inputs can differ from the originals. When each essential condition `Ci` is already expressed on that same slice, all must hold there. The scope defined by these conditions is
 
 ```
 Scope_serial = ⋂_{i=1..k} Scope(Ci)

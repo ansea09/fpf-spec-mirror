@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.37.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.37 — Select and Use Representations for One Action"
-line_start: 94776
-line_end: 95087
+line_start: 95078
+line_end: 95389
 dependencies:
   - "A.10"
   - "A.2.4"
@@ -103,7 +103,7 @@ Work back from one action, then apply what the representations tell you.
 
 Use this reminder when deciding what an account can establish. For a decision or authorization, apply the rule in force for that use.
 
-#### C.37:4.1 - Fix the receiving use before inspecting candidates
+#### C.37:4.1 - Fix the receiving use before judging what the candidates support
 
 Write one sentence:
 
@@ -143,7 +143,7 @@ Use ready qualified inputs in the receiving comparison or construction; an unfin
 
 For each candidate record what affects the choice, its grounds or permission to act.
 
-* Follow a fact or operation that matters here from the work or source account into what the recipient sees. Try recovering it there. Change the order, grouping or selection if the source permits it. Which differences stand out, which are no longer visible and which could alter the answer? A [demonstration sorted by the editor](https://fpf.tools/Library.Reference:9.3.2.2) can show the selected answer. With no original positions retained, decline it as evidence that the author always chose the first alternative. To study the effect on a learner, the edited order may itself be what you need.
+* Follow a fact or operation that matters here from the work or source account into what the recipient sees. Try recovering it there. Change the order, grouping or selection if the source permits it. Which differences does the layout put side by side or mark directly, which have to be inferred and which could alter the answer? A [demonstration sorted by the editor](https://fpf.tools/Library.Reference:9.3.2.2) can show the selected answer. If the same display could come from choosing the first alternative every time or from choosing a later one, it cannot settle that question. The original positions may be recoverable from a known ordering rule even without position labels. To study what learners actually noticed, identify what they saw and look for evidence in their work.
 * For which claim? Identify the direct result and grounds for reliance, including the A.10 disposition where needed.
 * To decide when to look again, trace the claim to its premises. Try changing them separately where possible and in combination, or changing the receiving rule. For changes that matter, find what the recipient could notice in time. If no warning would arrive, check before relying again or limit that use.
 
@@ -170,7 +170,7 @@ Use-bounded representation-selection account:
       Claim used:
       Intended first evidence use, if at issue:
       A.10 path, direct use relation, and RelianceDisposition, if at issue:
-      What stands out, what the recipient can still establish or do and how:
+      Which differences are shown directly or highlighted by the layout, what the recipient can still establish or do and how:
       What is concealed, omitted, changed or uncertain and how that affects this use:
       Disposition: select | decline | unresolved
       Return or reconsideration trigger:
@@ -207,7 +207,7 @@ A receiver **co-uses** representations when they rely on claims from two or more
 
 If no interpretation fits all the reports, first check what each one describes and how its terms, times and units were assigned. Compare a disputed entry with its source. To isolate an inconsistency in a finite set of premises, try omitting each premise in turn. If the remainder is still inconsistent, leave that premise out of this test set. Otherwise put it back. With fixed meanings and a conclusive check at each step this leaves a conflict that needs each remaining premise. Once omission of a premise admits an interpretation, deleting still more premises cannot exclude that interpretation. It need not be the only conflict, and a further inquiry is needed to decide what, if anything, to reject. Use independently adequate grounds where possible.
 
-**Which way does a bound work?** To guarantee meeting a ceiling, exhibit a permitted plan whose upper bound meets it. To rule all plans out, show that every permitted plan exceeds the ceiling. A common lower bound strictly above it suffices. If the bound equals an inclusive ceiling, test whether any permitted plan attains that value. All plans can exceed the ceiling with no common positive margin. If a job must start after noon and takes at least one hour, it cannot finish by one, even if the start can be arbitrarily close to noon. The strict starting condition rules out equality. No common later finish bound follows from these premises alone. An upper bound above the ceiling alone leaves open whether the plan meets it. Check what the figure covers. A rule comparing estimates can be applied to estimates. To promise a deadline, account for start times, availability, order and waits.
+**Which way does a bound work?** To guarantee meeting a ceiling, exhibit a permitted plan whose upper bound meets it. If for each plan you can find a case consistent with the available information in which that plan exceeds the ceiling, no choice of plan on that information guarantees success. To rule out meeting the ceiling at all, show that every permitted plan exceeds it in every admissible case. A common lower bound strictly above it suffices. If the bound equals an inclusive ceiling, test whether any permitted plan attains that value. All plans can exceed the ceiling with no common positive margin. If a job must start after noon and takes at least one hour, it cannot finish by one, even if the start can be arbitrarily close to noon. The strict starting condition rules out equality. No common later finish bound follows from these premises alone. An upper bound above the ceiling alone leaves open whether the plan meets it. Check what the figure covers. A rule comparing estimates can be applied to estimates. To promise a deadline, account for start times, availability, order and waits.
 
 Co-use does not establish:
 
@@ -291,7 +291,7 @@ For **eligibility**, recover the estimates, their coverage, the ceiling and the 
 | `CC-C37.4` A.2.4 bounded | First evidence-use or status-use classification is optional and never substitutes for provenance, reliance, or action authority. |
 | `CC-C37.5` Reliance bounded | A relied-on claim has the source, support and actual use conditions it needs. Use A.10 when the source-to-use account remains implicit or must be replayable; then preserve its path, use relation and current `RelianceDisposition`, with the currentness, challenge, unsupported-use boundary and return conditions material to that reliance. |
 | `CC-C37.6` Receiving result | The governing rule and the premises relied on account for the choice, gate, permission, acceptance or other action result. The account identifies what remains open when those premises decide only eligibility. |
-| `CC-C37.7` Exposure and loss | Each selected or declined claim states what the representation draws attention to, which facts or operations the recipient can recover and how omissions, changes and uncertainty affect that use. |
+| `CC-C37.7` Exposure and loss | Each selected or declined claim states which differences the representation shows directly or highlights, which facts or operations the recipient can recover and how omissions, changes and uncertainty affect that use. |
 | `CC-C37.8` Row disposition | Each row is `select`, `decline`, or `unresolved`; `degrade` narrows the selected claim rather than creating another row vocabulary. |
 | `CC-C37.9` Return visible | Every row names the source or governing pattern and the condition that reopens selection. |
 | `CC-C37.10` Co-use bounded | For the same receiver and action, show which premises the claims supply or corroborate, how their subjects or configurations correspond, and how the joint inference works. A claim about an integrated view family needs its own grounds. |
@@ -308,7 +308,7 @@ For **eligibility**, recover the estimates, their coverage, the ceiling and the 
 | Provenance as decision | A current source or authentic carrier is treated as a positive choice or permission result. | Use provenance for the claim it supports; obtain the direct choice, gate, permission or domain result when the receiving work requires it. |
 | Every credible source is credited with the choice | The account lists what the sources show but leaves the decisive premise unstated. | Apply the receiving rule to the supported facts. Keep context for a later question and preserve any independent corroboration the rule requires. |
 | Publication as representation authority | A published diagram is accepted because it is available and readable. | Recover the direct subject result, any conformance or correspondence, and the relied-on claim; E.24.PUB supplies availability only. |
-| Co-use as composition | Several rows become a collection, structure, integrated view, or graph by adjacency. | Keep independent rows; open C.13, A.22, E.17.0, C.29, or a domain integration pattern only for an additional named claim. |
+| Co-use as composition | Several rows become a collection, structure, integrated view, or graph by adjacency. | Keep each source’s grounds and limits distinct. Show how their claims work together for this action (§4.6). Open C.13, A.22, E.17.0, C.29, or a domain integration pattern only for an additional named claim. |
 | Duplicate account | A completed immediate choice is made to create an unused record, or an owning result and standalone episteme repeat the same claims. | Retain the complete basis only for a use that needs it; embed once in the same-use owner when available, otherwise use one identifiable account. |
 | Cross-use carryover | A row selected for one decision is silently reused for tailoring, learning, maintenance, or another action. | Establish the new use account. Reuse unaffected direct results and reassess the claim, loss, path, disposition or receiving result that the changed action affects. |
 | Diagram-first ontology | What exists or what happened is inferred from a graph, table, card, or route shape without the direct subject result. | Use the convention for the diagram, table or card to identify what each relevant mark denotes and how its subjects are related. Check whether the source describes a plan, an observation or a rule. For a claim about what exists or happened, trace the entry to evidence about that subject. State what the representation contributes or why you can do without it. |
@@ -321,7 +321,7 @@ The cost is that some attractive candidates remain declined or unresolved becaus
 
 ### C.37:10 - Rationale
 
-The receiving use is the smallest stable boundary shared across domains. Representation kinds, correspondence relations, view predicates, plan claims, Work records, mathematical objects, and decision results do not converge on one ontology, but practitioners repeatedly need the same action sequence over them: recover the direct result, state the relied-on claim and loss, establish its warranted use and required entry conditions, and select, decline, or stop. Selected inputs contribute to the receiving operation; obtain its action result through the receiving Method.
+The receiving use is the smallest stable boundary shared across domains. Representation kinds, correspondence relations, view predicates, plan claims, Work records, mathematical objects, and decision results do not converge on one ontology, but practitioners repeatedly need the same action sequence over them: recover the direct result, state the relied-on claim and loss, establish its warranted use and required entry conditions, and select the use, decline it or leave it unresolved (§4.3). An unresolved use need not stop an action with independent grounds. Selected inputs contribute to the receiving operation; obtain its action result through the receiving Method.
 
 `Co-use` is chosen instead of *composition* because the rows need not form a new whole. The same receiver may use them together while every candidate and relation retains its own identity, predicate, and return condition.
 

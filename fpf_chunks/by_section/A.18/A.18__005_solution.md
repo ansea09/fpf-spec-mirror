@@ -6,12 +6,12 @@ section_id: "A.18:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.18/A.18__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.18 — CSLC in Kernel (Characteristic ⟷ Scale ⟷ Level ⟷ Coordinate) (A.CSLC‑KERNEL)"
   - "A.18:4 — Solution"
-line_start: 40129
-line_end: 40176
+line_start: 40396
+line_end: 40445
 dependencies:
   - "A.17"
   - "A.19"
@@ -68,6 +68,8 @@ For a magnitude comparison, interpret values under the Characteristic and Scale,
 A mathematical relation can combine quantities into another quantity, as a measurement model does in C.16. Identify that relation, its conditions and the Scale of the resulting quantity. A unit conversion expresses the same quantity on another compatible Scale. A ScoringMethod instead supplies a Score for a declared evaluation and follows A.17-R7's preference rule. For example, for an ohmic resistor under fixed conditions, resistance times current gives voltage. Ranking designs by cost and reliability requires a choice of preference.
 
 An evaluation across characteristics can compare alternatives on each characteristic in its own Scale. Under a Pareto rule, an alternative that costs less but has lower reliability can be incomparable with the other. That result answers a dominance question directly. If the evaluation instead calls for a combined Score, the ScoringMethod declares how the inputs determine it, its Scale and its output range. Specify finite bounds when the method or receiving use requires boundedness (A.19.USCM).
+
+**Could recoding ranks reverse a comparison of averages?** For two nonempty groups of ratings on the same finite ordinal Scale, compare the fractions above each cut between successive ranks. Each coded mean equals the lowest code on the Scale plus the sum of the gaps between consecutive codes, each multiplied by the fraction above its cut. If different groups lead at different cuts, widen the gap at either such cut until the group leading there has the higher mean. Every rank stays in order. If one group matches or exceeds the other at every cut, no strictly increasing coding can put its mean below the other. The comparison can thus have an ordinal basis even when the numerical difference does not.
 
 **Would the conclusion survive a change of units or origin?** Write the rule in the new values. Under one conversion `y = ax + b`, with `a > 0`, a weighted sum becomes `Σ wᵢ yᵢ = a Σ wᵢ xᵢ + b Σ wᵢ`. For a difference the shift cancels. A mean with weights summing to one converts like a single reading. Two weighted sums with the same total weight keep their order. With different totals, the shift can change it. A ratio of readings generally changes with the origin. Use these facts where the quantity and operation are defined. For a score tied to particular numbers, [convert its inputs back or adapt the rule](https://fpf.tools/C.16:5.6).
 

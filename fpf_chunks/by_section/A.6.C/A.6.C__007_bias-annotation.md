@@ -6,12 +6,12 @@ section_id: "A.6.C:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.C/A.6.C__007_bias-annotation.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.C — Contract Unpacking for Boundaries"
   - "A.6.C:6 — Bias-Annotation"
-line_start: 18236
-line_end: 18243
+line_start: 18407
+line_end: 18414
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -59,5 +59,5 @@ keywords:
 * **Arch bias:** optimises evolvability by preventing hidden coupling across stack layers.
 * **Ontological and Epistemic bias:** enforces EntityOfConcern, Description episteme, and carrier separation; requires compatible participants for literal agency claims without rejecting recoverable interface metonymy.
 * **Prag bias:** accepts that “contract” is common vocabulary; offers a disciplined rewrite rather than prohibition.
-* **Did bias:** aims to be teachable via repeated unpacking examples across boundary types.
+* **Didactic risk.** A worked agreement can make its route to acceptance look compulsory. Check which acts the governing terms make sufficient and what other routes they leave open (§4.1).
 

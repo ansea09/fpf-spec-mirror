@@ -6,12 +6,12 @@ section_id: "E.4.CM:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.CM/E.4.CM__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.4.CM — Develop Connected Methods as Framework Contributions"
   - "E.4.CM:5 — Archetypal Grounding"
-line_start: 116789
-line_end: 116868
+line_start: 117242
+line_end: 117321
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -69,7 +69,7 @@ Now the calibration use changes its upper limit to 50 °C. Use B.1.5.RS to follo
 
 Here the team already knows which checks to perform. It uses §4.2 to share a result. If practitioners repeatedly have to design what different recipients can decide from one check, apply §4.5 to that design problem even when the individual tests are familiar.
 
-#### E.4.CM:5.4 - Apply the general studio construction to a framework publication
+#### E.4.CM:5.4 - Explain how to choose and revise a shared preparation method
 
 How can a framework author teach readers to decide which methods to revise when one result serves several uses? Work back from each use to the conditions on which it relies. Trace the change through those dependencies. Revise what supplies a condition that can no longer be met and preserve uses that still have adequate grounds.
 

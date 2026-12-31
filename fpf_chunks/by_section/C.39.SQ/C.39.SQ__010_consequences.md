@@ -6,12 +6,12 @@ section_id: "C.39.SQ:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SQ/C.39.SQ__010_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.SQ — Evaluate and Improve a Synthesis"
   - "C.39.SQ:9 — Consequences"
-line_start: 99777
-line_end: 99780
+line_start: 100120
+line_end: 100123
 dependencies:
   - "A.19.ECS"
   - "C.16"

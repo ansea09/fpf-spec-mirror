@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.13.IP.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.13.IP — Infer an Agent’s Policy or Aim from Its Actions"
-line_start: 33250
-line_end: 33360
+line_start: 33517
+line_end: 33627
 dependencies:
   - "A.13"
   - "A.6.CO"
@@ -67,7 +67,7 @@ Keep the same rule across the occasions on which you claim it held. If it could 
 
 For a common weighted sum of comparable scores, subtract each rival’s scores from the chosen scores. Weight the differences and require the sum to be nonnegative. Use the same weights in all those inequalities, with the restrictions warranted for that agent. Solve them together. With uncertain consideration sets, repeat for each jointly possible history and keep each fit with the history that permits it. A set of weights remains possible if it fits at least one history. With one strict order and no numerical scores, [test the ranking directly](https://fpf.tools/C.40:4.8.4).
 
-**If actions have probabilities.** For each account find how likely it makes the observed record, including any selection. For a finite set of possibilities, divide the histories into mutually exclusive paths covering them all. For example, a route can be closed and a dispatcher can intervene on the same trip. Count that combination once. For each path, multiply the successive probabilities conditional on what came before, including the probability of obtaining this record on that path. Add the products. For data conditional on having been selected, use the distribution in the selected sample. If selection itself is evidence, calculate the joint probability of selection and the record, counting selection once. For continuous observations use ranges or comparable densities. To [update relative support](https://fpf.tools/MMP.13:4), multiply each prior weight by its likelihood and divide by the sum of the products if finite and positive. Justify the initial weights and the model of observation. If two accounts give identical probabilities for all records the arrangement can produce, those observations cannot change their relative support. For an evolving hidden condition, [predict the next state before updating on the next reading](https://fpf.tools/A.3.3.PI:4.4) under the appropriate order of action and observation.
+**If actions have probabilities.** For each account find how likely it makes the observed record, including any selection. For a finite set of possibilities, divide the histories into mutually exclusive paths covering them all. For example, a route can be closed and a dispatcher can intervene on the same trip. Count that combination once. For each path, multiply the successive probabilities conditional on what came before, including the probability of obtaining this record on that path. Add the products. For a comparison within the selected sample, use the conditional distribution of the record and prior weights appropriate to that sample. To obtain these weights from population weights, multiply each by its account’s probability of selection and normalise if the total is finite and positive. In the finite case divide the joint probability of selection and the record by the probability of selection under that account. An account giving selection zero probability supplies no such conditional distribution. If selection itself is evidence, calculate the joint probability of selection and the record, counting selection once. For continuous observations use ranges or comparable densities. To [update relative support](https://fpf.tools/MMP.13:4), multiply each prior weight by its likelihood and divide by the sum of the products if finite and positive. Justify the initial weights and the model of observation. If two accounts assign the same probability to every observable event, including ranges of readings, those observations cannot change their relative support. For an evolving hidden condition, [predict the next state before updating on the next reading](https://fpf.tools/A.3.3.PI:4.4) under the appropriate order of action and observation.
 
 **If an action buys a later opportunity.** How much of the attraction lies in the immediate reward and how much in the situation the action brings about? Even a complete rule for choosing can leave that split open. Suppose the agent maximises the expected discounted sum of bounded rewards. Keep the same feasible policies, expectations about transitions and rule for breaking ties. Check that the agent can still make exactly the same distinctions before each choice. A reward observed along the way can itself reveal which action to take.
 
@@ -75,7 +75,7 @@ Let the discount factor be γ, between zero and one inclusive. Assign each situa
 
 #### A.13.IP:4.4 - Find the next informative occasion
 
-Where would the proposed explanations first favour different actions? Try changing the available alternative, what the agent can learn, the cost of acting or what can be obtained later. To distinguish what matters now from what matters later, look for a change in the later opportunity at the same immediate terms. Establish which other conditions, including the rule for valuing outcomes, could really stay fixed. Compute the possible responses again. If the same reassignment in §4.3 still works across all the proposed settings, optimal choices alone will not distinguish those rewards. Check what a change of reward would reveal both to the agent before the next move and to the observer interpreting the record. Will the difference survive substitution, selection and reporting? If [asking or intervening](https://fpf.tools/C.28.CM:4.6.2) could change the policy, separate what you can learn about the old one from what you can now make possible.
+Look first for evidence already available. Where would the accounts predict different actions or assign different probabilities to what could be observed? Try changing the available alternative, what the agent can learn, the cost of acting or what can be obtained later. To distinguish what matters now from what matters later, look for a change in the later opportunity at the same immediate terms. Establish which other conditions, including the rule for valuing outcomes, could really stay fixed. Compute the possible responses again. If the same reassignment in §4.3 still works across all the proposed settings, optimal choices alone will not distinguish those rewards. Check what a change of reward would reveal both to the agent before the next move and to the observer interpreting the record. Will the difference survive substitution, selection and reporting? If [asking or intervening](https://fpf.tools/C.28.CM:4.6.2) could change the policy, separate what you can learn about the old one from what you can now make possible.
 
 When two accounts still allow a common response, observing it may leave both open. Work out which observations would exclude one, which would merely change their relative support and [which comparison is worth making](https://fpf.tools/C.11.DUA:4.2.3).
 
@@ -105,7 +105,7 @@ A successful prediction can come from a mistaken account of what the agent knew.
 
 ### A.13.IP:7 - Conformance Checklist
 
-* Which alternatives and consequences were available to the agent at the decision?
+* Which alternatives were open to the agent? Which did it actually consider, and what consequences could it anticipate then? Keep competing accounts where the record leaves this open.
 * What other rules, constraints or aims could generate the record, including how it was selected?
 * What can still be predicted, and which difference would call for another observation or arrangement?
 

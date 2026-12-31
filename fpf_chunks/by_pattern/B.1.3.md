@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.1.3.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.1.3 — Knowledge Aggregation (Γ_epist): Synthesis and Target-Scheme Compilation"
-line_start: 47158
-line_end: 47530
+line_start: 47427
+line_end: 47799
 dependencies:
   - "A.1"
   - "A.10"
@@ -314,8 +314,8 @@ Selecting that target within one replaceable-scheme argument also requires the d
 
 | Aspect | Knowledge composition (B.1.3:4) | System aggregation decisions (B.1.2:4) |
 | --------------- | ---------------------------------------------------------------- | -------------------------------------------- |
-| What is combined? | Claims, models, datasets and arguments, with their provenance and semantic relations | Established component, material-portion and assembly facts for one engineering decision; each whole-characteristic claim uses its applicable aggregation rule |
-| Conservatism | Support roles, dependence, and mapping limits under the named B.3 model; no invented aggregate | WLNK for a quantity whose physical model justifies a weakest-part bound |
+| What is combined? | Claims, models, datasets and arguments, with their provenance and semantic relations | Proposed or established relations among parts and material portions, their assembly and contributions across the boundary. Use the aggregation or inference rule for the particular characteristic of the whole (B.1.2 §§4.1–4.4) |
+| Conservatism | Support roles, dependence, and mapping limits under the named B.3 model; no invented aggregate | Use WLNK where the physical model warrants a weakest-part bound. For alternatives, check what can disable them together and who can engage a working one in time |
 | Fit | Semantic mappings and their calibration evidence, with a separately warranted receiving use | Interfaces, crossings and compatibility choices under B.1.2:4.3 and their relation rules |
 | Order/time | Argument order; C.2.1 episteme identities and edition relations; A.14 proper temporal restrictions; B.1.4 aggregation of recovered order or temporal relations | A.15.1 for assembly Work and its temporal parts; A.14 for proper phases of enduring carriers; B.1.4 for aggregation of recovered order or temporal relations |
 | Work/cost | Resources spent in synthesis, compilation or validation Work, aggregated under B.1.6 | Resources spent in assembly or operation Work, aggregated under B.1.6 |
@@ -382,7 +382,7 @@ Now require all four reports. Each single withdrawal defeats coverage. Any excha
 
 * **Traceable composition.** Every retained claim remains tied to its sources; the **SCR** identifies the carriers needed to reconstruct the aggregate.
 * **Qualified synthesis.** Useful formal and complementary support is retained; dependency assumptions, contrary evidence, and mapping limitations constrain the resulting claim.
-* **Target-scheme results.** Compiled epistemes are aligned with one declared reference scheme; any release or publication remains separately governed.
+* **Target-scheme results.** In the chosen reference scheme, can the recipient draw the warranted conclusions and revise them when sources change? Compare which combinations of sources still suffice (§4.5). Release and publication remain separate.
 * **Separate composition questions.** Separates **semantic folding** (Γ\_epist) from **order** (Γ\_ctx), **time** (Γ\_time), **spend** (Γ\_work), and **emergence** (B.2).
 
 **Trade‑offs**
@@ -408,7 +408,7 @@ Now require all four reports. Each single withdrawal defeats coverage. Any excha
 * **Used by:** B.3 assurance uses the aggregate's formal basis, scope, and support account, including any justified R calculation and mapping limitations; use C.11.DUA to appraise a demand for more evidence, C.19.2 for the effort of applying a method and C.11 for a local choice.
 
 > **One‑sentence takeaway.**
-> **Γ\_epist** preserves provenance, distinguishes what each source contributes, and combines support only as its meanings and dependencies warrant—returning a useful bounded synthesis when no common score is justified.
+> **Γ\_epist** traces each claim to its sources, combines their contributions as their meanings and dependencies warrant even without a common score, and tests what recipients can still infer and revise in their own terms.
 
 ### B.1.3:End
 

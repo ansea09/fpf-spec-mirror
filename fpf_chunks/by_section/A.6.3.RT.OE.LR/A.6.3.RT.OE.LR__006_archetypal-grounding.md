@@ -6,12 +6,12 @@ section_id: "A.6.3.RT.OE.LR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT.OE.LR/A.6.3.RT.OE.LR__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.3.RT.OE.LR — Express and Reconstruct a Line of Reasoning"
   - "A.6.3.RT.OE.LR:5 — Archetypal Grounding"
-line_start: 23607
-line_end: 23656
+line_start: 23856
+line_end: 23905
 dependencies:
   - "A.6.3.NAR"
   - "A.6.3.RT.OE"
@@ -43,7 +43,7 @@ Suppose the second policy applied. One editor read the replies in succession. An
 
 A plan view shows two sliding panels crossing the same strip of floor. A note beside one says “Raise the rail.” Did the designer infer a collision? The plan is compatible both with panels that would meet and with panels passing at different heights. An enlargement makes the overlap obvious but leaves both possibilities. A section through the crossing, taken from the full design rather than redrawn from the plan, could settle the heights. Check the revision, the crossing point and the reference level (§4.4). For a collision, check also whether the panels can occupy that space at the same time.
 
-To find out whether the learner would notice the risk, start with the ordinary design brief and the available drawings and motions, without the note or any highlighted crossing. Before asking about interference, observe which features the learner compares, where they stop and what further view they request. Even asking which swept regions to compare could suggest the problem. If the task is just to choose the view, you can point out the crossing. If the marked plans are all you have, report what the learner achieved with that help (§4.4).
+The note singles out a rail for attention. A highlighted crossing supplies a candidate location. Neither supplies the relative heights. Thus even a correct conclusion from a requested section leaves open who first recognised the risk. To investigate that question, look for the comparisons, stops and requests for further views before the hints. Even asking which swept regions to compare could suggest the problem. If the task is just to choose the view, you can point out the crossing. If the marked plans are all you have, report what the learner achieved with that help (§4.4).
 
 A later sketch showing a clash at the original height can explain the proposal. If the original designer had already proposed raising the rail for ease of cleaning, the sketch need not reveal how the idea arose. Suppose a trial shows that cleaning is now easier. The panel also passes above the other one. When did anyone suggest using that clearance to open both at once? Look for the first change to the opening sequence and the reason given for it. The trial alone would leave that turn in the reasoning open (§4.2).
 

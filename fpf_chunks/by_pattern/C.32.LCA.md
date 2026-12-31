@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.LCA.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
-line_start: 87875
-line_end: 88555
+line_start: 88177
+line_end: 88857
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"
@@ -30,7 +30,7 @@ keywords:
 
 Use this pattern when a result depends on decisions and actions that use different information, take different amounts of time, or belong to participants with different authority, and you need to construct or change how those contributions work together.
 
-Trace each proposed command to the means and authority needed to carry it out (§§5.1–5.2).
+For a proposed command, trace what the sender can know, who or what can act and what means, authority and time the action needs (§§4.3–4.8). Sections 5.1–5.2 show how to do this.
 
 **First useful move.** Start with a result someone relies on. Pick a demand on the system, or a disturbance that could make it miss that result. If you have no controller yet, work out what would happen without a new action. Trace a possible loss back to what could still alter it, such as an input to the process or the time when it reaches the process. Try changing that input or timing. Use §§4.1–4.4 to work out which action to take and what the decision would need. Follow the response from the information available at the time, through the decision and permitted action, to the receiving result. Check whether the arrangement supplies the conditions along that path. A missing condition directs construction of an alternative; an adequate path can be retained while examining another consequential case or a justified improvement. Follow each proposed change through the same whole.
 
@@ -76,7 +76,7 @@ Construct the arrangement from the result and its causal dependencies, then comp
 
 **What can we still change in time?** [Can we steer the process with the means we have?](https://fpf.tools/C.43:4.9) If a new plan would come too late, [find what the regulator can correct between updates](https://fpf.tools/C.43:4.1.5). Check which decisions can stay local and which need agreement beforehand ([C.43 §4.7](https://fpf.tools/C.43:4.7)). If the available rules and actions suffice, the arrangement can stand. If information, timing, allocation, means or interaction prevent that response, construct alternatives here. Bring the attainable effects and costs back to the choice of continuation.
 
-**Can we switch to the new arrangement?** [What starting state does the successor need](https://fpf.tools/C.43.CT:4.3) if it cannot tell which update just ran? [Follow the commands still on the way](https://fpf.tools/C.43.CT:4.4). If the decision to let go must precede confirmation, [what works on both acceptance and refusal](https://fpf.tools/C.43.CT:4.5)? Where the transfer fails, what must the design provide before the switch?
+**Can we switch to the new arrangement?** When observations change, check whether each participant can still choose in time and the team can still succeed together. Test the jobs promised, or use §§4.4.1–4.4.3 to compare whole families of guarantees and find which combinations of receivers you could adapt. [What starting state does the successor need](https://fpf.tools/C.43.CT:4.3) if it cannot tell which update just ran? [Follow the commands still on the way](https://fpf.tools/C.43.CT:4.4). If the decision to let go must precede confirmation, [what works on both acceptance and refusal](https://fpf.tools/C.43.CT:4.5)? Where the transfer fails, what must the design provide before the switch?
 
 **The control architect’s long mantra.** What must still be possible, and until when? → Work back to when an intervention could still have its effect. → Who could tell in time which action to take? Who can carry it out? → What can we settle in advance? Which choices can we leave to those doing the work? → Follow the choices forward together, starting with what the proposal itself sets in motion. → Which limit or commitment could the combined actions violate? → What would moving the decision, the signal or the means change? → Which arrangement can we put into use while meeting our existing commitments?
 
@@ -302,7 +302,7 @@ A decision does not necessarily authorize its recipient, and a request does not 
 
 **Who is relying on the proposal already?** Trace the first estimate or request to any action it can start, including a reservation, a refusal of other work or a promise passed on. Follow each of those changes in turn. Compare the time gained with the cost of undoing them and the opportunities that could be lost for good. Return those consequences to [the choice of plan](https://fpf.tools/C.43:4.1.1).
 
-When the proposal changes, start with the first decision that would differ. What has already taken effect? What remains binding? For each dependent choice, find who can still revise it and when the revision must reach them. Use the commitments made and resources held to find those affected, including people who never received the original message. Establish which instruction applies and whether it will be understood and acted on. Where reliance is uncertain, seek confirmation or find a continuation that works either way. Recalculate with the actions and releases that can actually take effect.
+When the proposal changes, start with the first decision that would differ. What has already taken effect? What remains binding? For each dependent choice, find who can still revise it and when the revision must reach them. Use the commitments made and resources held to find those affected, including people who never received the original message. From the instructions each participant can have in time and the rules for using them, work out which actions they allow or require. If more than one response remains possible, check whether the plan works across them. Where it matters which instruction someone understood or acted on, use available records or seek confirmation in time. If reliance remains uncertain, find a continuation that works either way or leave the affected result open. Recalculate with the actions and releases that can actually take effect.
 
 Connect the proposed exchange to effective action. Identify who can request the result, who can commit the affected means, who can perform the work, and who can accept or return its result. For the needed contribution, state the supplied result, usable inputs, scope, time window, acceptance conditions and response to refusal or failure. A participant's right to choose an action and another participant's commitment to carry it out are distinct conditions; either can be missing.
 
@@ -497,7 +497,7 @@ A forecast of a likely change can allow reversible preparation before approval. 
 
 The installer checks the panel in place and reports completion or a problem to the coordinator. The table bounds physical installation. If the venue also needs confirmation by 16:00, include time for this check and report or establish that the approved release already covers them. If the report is missing, examine any other evidence of installation. Receipt of a confirmation is a separate result when the venue has commissioned it. One person may perform several contributions when the demands still fit. Their number does not determine a management hierarchy.
 
-The timing implication is mathematical under its premises. The premises about people, authority, resources and duration need organizational support and observation; they are not supplied by the equation. In actual use, distinguish a committed service bound, an empirical estimate and a planning assumption.
+The timing implication is mathematical under its premises. Check any grant of authority against the act that made it effective and the event it covers. For a claim about actual work, use evidence of who acted, with what means and how long it took. A guarantee needs grounds for the bounds throughout the promised range (§§4.6–4.8). In actual use, distinguish a committed service bound, an empirical estimate and a planning assumption.
 
 The same hour-long bound can cover another panel presented on its own if the path from the content change to physical installation includes all its work and waiting, with the same upper bounds, authority and available capacity. An added wait for material to set can break the bound even if the four operations take the same time. A promise to confirm completion needs a bound through confirmation. To promise two installations with overlapping windows, account for the shared editor and printer across both. One approval can serve both panels only when it covers both and arrives in time for each. Place the shared work and the remaining work on the joint schedule.
 
@@ -567,7 +567,7 @@ Now let the second technician freely choose either setting after seeing the loca
 
 No two rows can share a message. Pick a column in which they differ. On that reading, the first technician would need different settings on identical information. Four messages suffice by sending the row. If the second technician sends the message before making a free choice, even a longer message cannot reveal that later choice.
 
-The extra messages buy the second technician the right to decide. If a prior agreement is acceptable, go back to the two replies that carry just the reading. Section 4.4.1 gives both comparisons.
+If the second technician may choose either setting, four possible messages suffice. The second technician must have chosen by the time of sending and the message must reach the first technician in time to set the other end. If the technicians can agree in advance that the second will always use 0, two possible messages reporting just the reading suffice. Section 4.4.1 gives both comparisons.
 
 #### C.32.LCA:5.7 - Can the laboratory commit before the reading?
 
@@ -646,7 +646,7 @@ Construction itself has a cost. Stop when the finding or choice has sufficient g
 
 ### C.32.LCA:10 - Architectural Rationale
 
-The arrangement is constructed from joint use because the consequence belongs to the connected system or work. Local correctness is useful only when the receiver can use the result under conditions the rest of the arrangement can supply.
+The arrangement is constructed from joint use because the consequence belongs to the connected system or work. To rely on a local result for the whole, check that the receiver can use it and that the rest of the arrangement can supply the conditions it needs. Keep any independent use of the result (§4.8).
 
 Different time demands justify considering a division, not prescribing one. Compare the computation, waiting or coordination saved by separating decisions with what it takes to keep the necessary connections, including timely measurements, commands, authority and responses. Check that the resulting choices still work together. Limiting the applied target lets a designer keep the qualified controller (§5.1). Faster messaging alone cannot give the editor authority to approve a change (§5.2).
 
@@ -660,7 +660,7 @@ The current arrangement can itself become the subject of a slower development ac
 
 **Which line answers the working question?** For constructing joint control under different information, timing and authority, this pattern selects a synthesis of whole-arrangement comparison, explicit dynamic and temporal connections, and domain-specific qualification. A fixed three-layer template is cheaper to draw but leaves those connections to the reader.
 
-The additional work here is justified when a consequential dependency remains unresolved; :5 shows a changed command interface and an authority-dependent deadline. These are conditional constructions, not measured enterprise benefits. Retain a sufficient incumbent and reopen this choice if its extra analysis cannot change the receiving decision.
+The additional work here is justified when a consequential dependency remains unresolved; :5 shows a changed command interface and an authority-dependent deadline. These are conditional constructions, not measured enterprise benefits. Retain a sufficient incumbent. Reconsider it when the demands on it or the grounds for relying on it change. Stop optional analysis when it can no longer affect the finding, its grounds or the choice (§9).
 
 **Adopt joint design rather than independent layer tuning.** Matni, Ames and Doyle's [2024 treatment, §§2–3 and 4.5](https://arxiv.org/html/2401.15185) supports reasoning from a whole control problem to interacting layers. This changes :4.4 and :4.8: a removed consistency condition becomes an obligation to construct the connection. The source develops a research programme, not a universal optimal layer count. The common method adapts that question beyond its technical constructions; a claimed transfer still needs the receiving dynamics, conditions and evidence. Reopen when the proposed separation has no supported interface or a simpler controller answers the same demand.
 

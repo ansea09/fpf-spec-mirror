@@ -6,12 +6,12 @@ section_id: "C.39.INV:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.INV/C.39.INV__012_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.INV — Invent a Method"
   - "C.39.INV:11 — SoTA-Echoing"
-line_start: 98085
-line_end: 98112
+line_start: 98397
+line_end: 98424
 dependencies:
   - "B.5.2"
   - "B.5.2.1"

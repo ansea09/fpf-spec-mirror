@@ -6,12 +6,12 @@ section_id: "C.31:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31/C.31__010_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.31 — Modularity and Reusable Structure Characteristics"
   - "C.31:9 — Consequences"
-line_start: 86262
-line_end: 86276
+line_start: 86564
+line_end: 86578
 dependencies:
   - "A.10"
   - "A.17"
@@ -48,7 +48,7 @@ keywords:
 
 Benefits:
 
-- Modularity findings guide the next repair.
+- Vary one design choice while keeping the interface promises. A lost option or a decision someone else must revisit can reveal where to change the interface, hide the choice or decide it jointly (§4.1.1).
 - Cheap repair remains possible before measurement.
 - Characteristic, declared-measurement-basis, comparability-basis, proxy-risk, and subject-pattern boundaries are visible.
 - DSM, MOSA, platform, product-line, and architecture-operation sources can inform practice without importing their ontology wholesale.

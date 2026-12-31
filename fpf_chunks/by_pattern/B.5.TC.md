@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.TC.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.TC — Compare Theoretical Accounts for a Question"
-line_start: 55687
-line_end: 55900
+line_start: 55956
+line_end: 56169
 dependencies:
   - "B.5.RA"
   - "B.5.RR"
@@ -206,7 +206,7 @@ The cases use small formal constructions so their decisive steps can be inspecte
 
 ### B.5.TC:9 - Consequences
 
-Contributors can now work on the missing mathematical operation, physical premise or computational approximation. Reuse the comparison while its grounds hold. A changed use can make a previously irrelevant distinction decisive.
+Contributors can choose a sufficient account, combine results whose premises hold together or locate the step at which a disagreement matters. That step can direct work on a missing operation, a disputed premise or the accuracy of an approximation. Reuse the comparison while its grounds hold. A changed use can make a previously irrelevant distinction decisive.
 
 ### B.5.TC:10 - Architectural Rationale
 
@@ -226,7 +226,7 @@ For prediction, an alternative to choosing a single account is combining predict
 
 **Adapt** that question-relative choice into :4.5's permission to retain combinations. **Reject** using such predictive weights as a verdict about causal mechanism or mathematical equivalence; those are different comparison questions. The statistical method remains with its domain, including its scoring and validation conditions. Reopen when prediction under another distribution or a different use is required. [Authors' paper](https://sites.stat.columbia.edu/gelman/research/published/stacking.pdf).
 
-What could a comparison of final numbers miss? A lower bound can lack a route that attains it. Equal energy can conceal a phase error. Accurate predictions in ordinary use can leave the effect of intervention open (§§4.3–4.5).
+**What could a comparison of final numbers miss?** Hold the reported result fixed. Vary what the calculation leaves open and trace the effect on the proposed use (§§4.3–4.5). Can the bound be attained? Could an approximation preserve one quantity while another drifts? Would agreement on observations survive the intended intervention?
 
 ### B.5.TC:12 - Relations
 

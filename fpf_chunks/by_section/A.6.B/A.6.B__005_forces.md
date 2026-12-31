@@ -6,12 +6,12 @@ section_id: "A.6.B:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.B/A.6.B__005_forces.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.B — Boundary Norm Square (Laws / Admissibility / Deontics / Work‑Effects)"
   - "A.6.B:3 — Forces"
-line_start: 16975
-line_end: 16983
+line_start: 17146
+line_end: 17154
 dependencies:
   - "A.10"
   - "A.2.3"
@@ -58,6 +58,7 @@ keywords:
   - "conflict claims"
   - "direct obtaining conditions"
   - "entry predicates"
+  - "establish the separate relation under §5.3"
   - "evaluated findings"
   - "finding"
   - "individual institution"
@@ -66,7 +67,7 @@ keywords:
   - "observable effects and evidence"
   - "observed condition or support relation it reports"
   - "or (iii) assert evidence existence or measurement outcomes (those are E-*)"
-  - "or (iii) assign responsibility or enforcement (that is D-*)"
+  - "or (iii) impose a duty to enforce the gate (that is D-*). For responsibility"
   - "or MAY) as operators inside the law or definition itself"
   - "responsibility"
   - "then establish the E result under its own predicate"
@@ -79,7 +80,7 @@ keywords:
 
 | Force                              | Tension                                                                                        |
 | ---------------------------------- | ---------------------------------------------------------------------------------------------- |
-| **Precision vs readability**       | A predicate can make the comparison exact yet leave the reader unable to find the values. An account of the work can identify them yet leave the comparison open. Can the reader do both?                        |
+| **Precision vs readability**       | A predicate can make the comparison exact yet leave the reader unable to find the values. An account of the work can identify them yet leave the comparison open. Trace each input to what the reader has when the comparison is due, then apply the predicate to those inputs (§4.4).                        |
 | **Evolvability vs enforceability** | Stable laws should not embed volatile runtime gates; governance needs enforcement hooks. |
 | **Auditability vs simplicity**     | Evidence makes claims adjudicable; evidence also introduces operational design obligations.    |
 | **Local meaning vs reuse**         | Boundaries must be local; reuse must be explicit via IDs and references, not duplicated prose. |

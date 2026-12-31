@@ -6,12 +6,12 @@ section_id: "C.2.1:9"
 section_title: "Archetypal Grounding — Worked Cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.1/C.2.1__010_archetypal-grounding-worked-cases.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.2.1 — U.Episteme: Constitution, Empirical Grounding, and Edition Relations"
   - "C.2.1:9 — Archetypal Grounding — Worked Cases"
-line_start: 58873
-line_end: 58991
+line_start: 59142
+line_end: 59260
 dependencies:
   - "A.1"
   - "A.10"
@@ -114,7 +114,7 @@ If changing tools changes inference, locate the change in Method, Work or repres
 
 #### C.2.1:9.9 - Develop a naming claim in writing
 
-A naming note starts with a concern that the proposed name hides a distinction. Following C.2.4:4.6, the author puts the name back into the instructions. What would a practitioner try to do on seeing it? Look at how practitioners use the term, if it is in use. For a new name, try applying it to the intended subject and to a nearby alternative the wording could also suggest. Write out the competing readings, what each would name and the grounds for the intended reading. To find out how readers take it, observe a first attempt before suggesting either reading. The note helps obtain the claim; a completed NameCard is useful only when the naming work needs its arrangement and comparison. Identify the resulting claim-bearing whole under :4.1.1 once its content, subject, and interpretation are recoverable.
+A naming note starts with a concern that the proposed name hides a distinction. Following C.2.4:4.6, the author puts the name back into the instructions. Under the conventions available to the practitioner, apply the name to the intended subject and to a nearby alternative. Write out what each reading would designate and follow it through the instruction. Which actions would it license? Cite the rule or wording that excludes a mistaken choice, or show where both readings still fit. For a claim about actual uptake, look for earlier uses under those conventions. Observe an unprompted attempt only if the remaining uncertainty matters for the work. The note helps obtain the claim; a completed NameCard is useful only when the naming work needs its arrangement and comparison. Identify the resulting claim-bearing whole under :4.1.1 once its content, subject, and interpretation are recoverable.
 
 Suppose the designation claim in that card stays the same, but `SelectionRationale` now asserts a different reason for the choice. The complete asserted content changed, so the card's episteme changed. Merely reordering fields or making the same reason easier to read can preserve it. A newly asserted reason needs its own support; preserving the designation does not transfer the earlier justification. If only an external evidence-use relation changes while every assertion in the card stays fixed, reconsider that relation and reliance without automatically changing the card's episteme.
 

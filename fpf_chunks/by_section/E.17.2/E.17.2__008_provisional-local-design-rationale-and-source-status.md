@@ -6,12 +6,12 @@ section_id: "E.17.2:7"
 section_title: "Provisional local design rationale and source status"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.2/E.17.2__008_provisional-local-design-rationale-and-source-status.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.17.2 — TEVB - Project-local Typical Engineering Viewpoint Bundle Template for Holons"
   - "E.17.2:7 — Provisional local design rationale and source status"
-line_start: 133026
-line_end: 133052
+line_start: 133487
+line_end: 133513
 dependencies:
   - "A.22"
   - "A.6.3"
@@ -38,7 +38,7 @@ The four TEVB positions are a provisional local choice for authoring routine hol
 | functional | What does H contribute or need to contribute under the stated conditions of use? Which effects, transformations, capabilities and input/output boundaries bear on that claim (§4.3)? | Module structure does not determine function; procedure does not establish capability or effect; responsibility does not supply transformation semantics. |
 | procedural | What methods, order, state, concurrency, failure, and recovery characterize how relevant behaviour unfolds? | Functional possibility does not determine order or recovery; a method mention does not make the holon-centred view a MethodDescription or performed Work. |
 | module-interface | Which constituent holons, dependencies, interfaces, compatibility conditions, substitutability rules, and change boundaries characterize construction? | Similar function does not identify the same module organization, and a diagram or port label makes no module/interface relation obtain. |
-| allocation-responsibility | Which Systems, local system-role kinds, current C.3.2 classification judgments, obtaining assignments, capabilities, transformations, and separately governed responsibility relations or structures are related to the behaviour? | Neither function nor procedure says which System counts under which kind for which signature edition and slice, is assigned, has capability, participates in the transformation, or bears responsibility. The view establishes none of those relations or judgments. |
+| allocation-responsibility | Which Systems, local system-role kinds, current C.3.2 classification judgments, obtaining assignments, capabilities, transformations, and separately governed responsibility relations or structures are related to the behaviour? | An effect or order of operations alone can leave open who is able, assigned, acting or responsible. Check each claim against its own grounds (§4.3), including the signature edition and slice for a classification. One account can supply several of these grounds. |
 
 The template uses four positions to keep this family small and makes no claim to completeness. The table identifies important concerns outside the four:
 
@@ -54,5 +54,5 @@ The template uses four positions to keep this family small and makes no claim to
 
 Responsibility/allocation is retained because it changes the practical question and avoids a recurrent function/actor collapse.
 
-**Reopen.** Re-run source selection and a bounded actual-use comparison when a current problem-solving source or exercised project result supplies a better reusable family, when routine project replay repeatedly needs one omitted branch at the same frequency and action impact as the four, when two retained positions cease to change different actions, or when the four-position template produces more selection work than it saves. Until such evidence exists, call the cut provisional local rationale and never a computed frontier.
+**Reopen.** Re-run source selection when a current source or project result offers a better reusable family, when an omitted concern recurs as often and matters as much as the four, when two positions cease to change different actions, or when selection costs more work than it saves. Compare what the coverage rules let a project establish (§4.3). Can the same answers and grounds be recovered after combining two positions or leaving one out? For actual frequency, missed decisions or effort, compare existing project uses first. Seek further observations only if the choice still depends on these facts. Keep the cut provisional unless warranted otherwise. A local rationale alone supplies no computed frontier.
 

@@ -6,12 +6,12 @@ section_id: "C.37:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37/C.37__008_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.37 — Select and Use Representations for One Action"
   - "C.37:7 — Conformance Checklist"
-line_start: 95022
-line_end: 95039
+line_start: 95324
+line_end: 95341
 dependencies:
   - "A.10"
   - "A.2.4"
@@ -46,7 +46,7 @@ keywords:
 | `CC-C37.4` A.2.4 bounded | First evidence-use or status-use classification is optional and never substitutes for provenance, reliance, or action authority. |
 | `CC-C37.5` Reliance bounded | A relied-on claim has the source, support and actual use conditions it needs. Use A.10 when the source-to-use account remains implicit or must be replayable; then preserve its path, use relation and current `RelianceDisposition`, with the currentness, challenge, unsupported-use boundary and return conditions material to that reliance. |
 | `CC-C37.6` Receiving result | The governing rule and the premises relied on account for the choice, gate, permission, acceptance or other action result. The account identifies what remains open when those premises decide only eligibility. |
-| `CC-C37.7` Exposure and loss | Each selected or declined claim states what the representation draws attention to, which facts or operations the recipient can recover and how omissions, changes and uncertainty affect that use. |
+| `CC-C37.7` Exposure and loss | Each selected or declined claim states which differences the representation shows directly or highlights, which facts or operations the recipient can recover and how omissions, changes and uncertainty affect that use. |
 | `CC-C37.8` Row disposition | Each row is `select`, `decline`, or `unresolved`; `degrade` narrows the selected claim rather than creating another row vocabulary. |
 | `CC-C37.9` Return visible | Every row names the source or governing pattern and the condition that reopens selection. |
 | `CC-C37.10` Co-use bounded | For the same receiver and action, show which premises the claims supply or corroborate, how their subjects or configurations correspond, and how the joint inference works. A claim about an integrated view family needs its own grounds. |

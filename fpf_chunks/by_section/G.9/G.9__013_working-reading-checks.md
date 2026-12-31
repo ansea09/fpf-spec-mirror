@@ -6,12 +6,12 @@ section_id: "G.9:11"
 section_title: "Working reading checks"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.9/G.9__013_working-reading-checks.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "G.9 — Parity and Benchmark Harness"
   - "G.9:11 — Working reading checks"
-line_start: 159720
-line_end: 159725
+line_start: 160183
+line_end: 160188
 dependencies:
   - "A.19"
   - "A.2.6"
@@ -50,6 +50,6 @@ keywords:
 ### G.9:11 — Working reading checks
 
 - Do the baselines and other inputs meet the freshness and comparison rules that apply to each? Different observed values can be the object of the comparison. Resolve any incompatible measurement or normalization meanings before relying on the result.
-- Can a recipient tell what the report establishes about the compared subjects, which conditions were held constant, and on what grounds a conclusion would apply to the use in question?
+- Use the report and its cited sources to derive the comparison under the conditions held fixed. Could the same reported results warrant different conclusions for the intended use (§§4.2–4.3)? Give the grounds that settle the difference or limit the claim.
 - If a scalar winner is being claimed where only a selected set or partial order is CSLC-admissible, parity is overclaiming and should publish the CSLC-admissible outcome shape instead.
 

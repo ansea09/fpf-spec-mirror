@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.28.CM.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.28.CM — Construct and Challenge a Causal Model"
-line_start: 77679
-line_end: 78050
+line_start: 77957
+line_end: 78328
 dependencies:
   - "A.15.9"
   - "B.5.2"
@@ -224,7 +224,7 @@ State the question and the alternative explanations. Include the mechanisms the 
 
 Recognition can stop at “these two accounts imply different responses”. To rely on a conclusion, [check what supports it](https://fpf.tools/C.28:4.3). A causal estimate needs its identification or design basis. A bound needs its derivation, with estimation only where it uses estimated quantities. A controlled direct effect is a different query from a total effect. For a wider claim about causation or responsibility, state and justify the standard you use. A population effect cannot settle what caused this event.
 
-Which uncertainty could still change the answer? What observation, fact about the mechanism or comparison would resolve it (§§5.1–3)? Temporary mitigation can remain available under its own evidence, costs and authority while the causal question is open.
+Which uncertainty could still change the answer? At the disputed link, compare the responses to the same input and what an observer could distinguish (§§4.5–4.6, illustrated in §§5.1–3). Temporary mitigation can remain available under its own evidence, costs and authority while the causal question is open.
 
 ### C.28.CM:5 - Archetypal Grounding
 
@@ -384,7 +384,7 @@ The comparison concerns usable construction and criticism for a bounded causal q
 | How can a change reveal or erase evidence about the past? **Adapt** the distinction between identifying the initial state and identifying the state reached by an experiment. | A test of the final state can be enough for restoration. For the earlier state, §4.6.1 follows what can still be observed across the change. A surviving record outside the system can resolve a difference lost inside it. | [Kushik, El-Fakih, Yevtushenko and Cavalli, *On adaptive experiments for nondeterministic finite state machines*, §§1, 3](https://doi.org/10.1007/s10009-014-0357-7) distinguish the two experiments. §4.6.1 adapts the two tests of agreement to a bounded investigation with memory. Recheck the possible continuations if a reading is lost or delayed. Neither a finite machine nor causal attribution follows from a list of observed states. |
 | What if the graph itself is uncertain? **Adapt** comparison of the causal query over admissible structures. | Selecting one convenient graph simplifies calculation but can suppress a result-changing rival. :4.5 retains the remaining family and states its shared or differing consequences. | [Padh et al., 2025, §§2 and 6](https://arxiv.org/html/2502.17030v2) supply a computational line with explicit structural uncertainty; their procedure assumes no hidden confounding and has optimization limitations. [Peters et al., 2014, §§3.1, 4.1](https://jmlr.org/papers/volume15/peters14a/peters14a.pdf) motivate the two-direction check with independent additive noise. The check is for a specified pair of alternatives, not unrestricted discovery from a sample. Reopen when a qualified result excludes a live rival or reveals another. |
 | How should feedback affect construction? **Adopt** temporal distinction where it answers the query; otherwise request a suitable cyclic model. | Forcing an equilibrium loop into a DAG can delete the operative mechanism. :4.4 and :5.2 retain the horizon and the controller dependency. | [Bongers et al., 2021, §3.4, Proposition 3.8](https://staff.fnwi.uva.nl/j.m.mooij/articles/21-AOS2064.pdf#page=14) give a sufficient condition for unique solvability after a perfect intervention. Their almost-sure guarantee may leave exceptions. See §6 on separation in cycles and §8 for a class closed under perfect interventions. Reopen when the chosen temporal resolution or equilibrium premise changes. |
-| Is specialized construction needed at all? **Retain** direct use of sufficient general modeling or a supplied mechanism model. | B.5.FM can construct the thermal limiting argument without a causal-model family; C.28.MR can transform supplied equations directly. This pattern adds work only when the causal account or a material alternative is missing. | These internal alternatives determine :1 and :4.7. In :5.2 the additional work distinguishes supply, display and feedback before choosing a transformation. The examples establish conditional reasoning, not superior field performance. Prefer the simpler route when it supplies that distinction already. |
+| Is specialized construction needed at all? **Retain** direct use of sufficient general modeling or a supplied mechanism model. | Use B.5.FM to derive a first model from known relations, as for a thermal limit. Use C.28.MR to derive the consequence of a specified change to given mechanisms. This pattern adds work only when the causal account or a material alternative is missing. | These internal alternatives determine :1 and :4.7. In :5.2 the additional work distinguishes supply, display and feedback before choosing a transformation. The examples establish conditional reasoning, not superior field performance. Prefer the simpler route when it supplies that distinction already. |
 
 ### C.28.CM:12 - Relations
 

@@ -6,12 +6,12 @@ section_id: "F.19:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__008_bias-annotation.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.19 — Rewrite Technical Prose So Readers Can Use It"
   - "F.19:6 — Bias-Annotation"
-line_start: 154163
-line_end: 154174
+line_start: 154626
+line_end: 154637
 dependencies:
   - "A.19.SPR"
   - "A.6.P"

@@ -6,12 +6,12 @@ section_id: "A.15.8.MS:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.8.MS/A.15.8.MS__007_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.8.MS — Configure Methodological Support for Work"
   - "A.15.8.MS:5 — Archetypal Grounding"
-line_start: 37414
-line_end: 37578
+line_start: 37681
+line_end: 37845
 dependencies:
   - "A.15.8"
   - "A.19"
@@ -76,7 +76,7 @@ For a test that includes preparation, give access to the current records through
 
 **What if the worksheet supplier leaves (§4.1, step 11)?** The planner can still run the local sheet. A new approved fixture covers 0–12 V, but the sheet offers only F5 and F10. The successor checks the register and finds that the sheet reads a copy the supplier used to update. Reopening the case cannot put the new fixture on that list. With permission to change the source and continued access to the register, the successor connects the sheet to the current entries. Can another planner now obtain the new fixture choice, reject F10 for this sensor and still stop when the class is unknown?
 
-Suppose the successor must also teach others how to find a fault of this kind. On a fresh task, a planner sees the register and the worksheet. Before suggesting a check of the copy, ask what the planner would investigate. A fixture could disappear when the sheet reads the entries or when it applies the interval test. Does the planner think of comparing the entries before and after the test? Give access to both stages. If access itself points out which test to try, the observation concerns what the planner did with that help.
+Suppose the successor must also teach others how to find a fault of this kind. Trace the missing fixture from the current register into the entries the sheet reads, then through its interval test. If it never reaches the test, inspect the copy and its update. If it reaches the test and fails, compare the tested bounds and rule with the approved ones. To assess what a planner thinks of independently, use work that shows the first investigation before a hint. If needed, use a fresh task with ordinary access to both stages. If access itself points out which test to try, the observation concerns what the planner did with that help.
 
 #### A.15.8.MS:5.2 - Two-Task Trade-off with Two Retained Candidates
 

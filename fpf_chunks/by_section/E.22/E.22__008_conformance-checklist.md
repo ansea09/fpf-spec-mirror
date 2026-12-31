@@ -6,12 +6,12 @@ section_id: "E.22:7"
 section_title: "Conformance checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.22/E.22__008_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.22 — Improvement-Oriented Quality Evaluation Question Framing"
   - "E.22:7 — Conformance checklist"
-line_start: 141079
-line_end: 141095
+line_start: 141533
+line_end: 141549
 dependencies:
   - "A.19.ECS"
   - "C.17-C.19"
@@ -41,7 +41,7 @@ keywords:
 | `CC-E22-7` | Ask what could suffer from a proposal. After application check what improved, stayed the same, deteriorated or remains unresolved. |
 | `CC-E22-8` | Use `E.23` for repeated improvement after one framed evaluation returns findings or proposals. |
 | `CC-E22-8a` | Do not frame `5`, all-`5`, or `5-defensible` as the work target. Frame below-floor repair separately from optional exceptional-improvement proposals. An optional proposal must identify a substantive content change. Allow checked `no proposal` or `stay at current value` when no warranted improvement is found under the declared limits. |
-| `CC-E22-9` | For an automated judge verify reliability for this use (§4.3). Preserve the object-under-improvement evaluation's required scope, evidence basis, complete coordinate set, rationales, and result form. For an E.21 result, include its compact `PrecisionRestorationProfile` under E.21:4.3a; checked evidence and coordinate-specific payloads retain their governing requirements. |
+| `CC-E22-9` | For any reliance on an automated judgement verify reliability for this use (§4.3). Preserve the object-under-improvement evaluation's required scope, evidence basis, complete coordinate set, rationales, and result form. For an E.21 result, include its compact `PrecisionRestorationProfile` under E.21:4.3a; checked evidence and coordinate-specific payloads retain their governing requirements. |
 | `CC-E22-10` | Keep the question frame separate from actual evaluation. An evaluator condition appears in the use declaration only when it changes the question or result admissibility. State the intended evaluator or distinct required evaluators when the work depends on them. For actual dated Work, establish each claimed contribution at its asserted scale through A.13 and admit the Work independently through A.15.1. The obtaining A.13 assignment remains part of the actual performer's admission grounds. Add separate assignment and F.6 refs when the account expressly represents precise assignment-bound attribution. Missing or failed F.6 alone does not revoke independently admitted Work. Recheck shared admission premises as specified in section 4.1. Keep the application, result relation, result episteme, pattern locator, Method, any independently admitted method description, quality model, evidence-basis and result-form descriptions, evidence use, and result-consuming work or decision distinct. |
 | `CC-E22-11` | A low value, finding, failed floor, or improvement aim does not establish an actual Problem. Any actual Problem relied on by the consuming use resolves to one current C.22.PFR occurrence with its direct participants and temporal identity. |
 

@@ -6,12 +6,12 @@ section_id: "C.29.2:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.2/C.29.2__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.29.2 — Computational Formulation"
   - "C.29.2:5 — Archetypal Grounding"
-line_start: 80579
-line_end: 80734
+line_start: 80877
+line_end: 81032
 dependencies:
   - "A.10"
   - "A.3.1"
@@ -66,7 +66,7 @@ This explains the elementary operations and their order. A parser or caller admi
 
 With simple materialized binary arithmetic that scans or copies the current digits, an arithmetic step on `b` bits costs at most proportional to `b`. Summing the growing lengths gives an arithmetic-work upper bound proportional to `n*b0 + n^2` for that implementation. Add program-access costs when they matter to the estimate. A representation that treats doubling differently requires another estimate. On a fixed-width integer implementation, enough increments or doublings can instead overflow; the exact-integer argument then requires a range restriction or a different realization.
 
-**What became possible.** The executor can perform any calculation in this finite instruction class by receiving another sequence. [Turing's 1936 construction, §§5–7](https://www.cs.virginia.edu/~robins/Turing_Paper_1936.pdf), makes encoded computation rules available to an interpreter; this small case uses that constructive idea. Turing's universal-machine result concerns a richer simulation construction. Adding jumps or continuing input to this case changes its progress and cost questions and requires their own argument.
+**What became possible.** The executor can perform any finite sequence of increments and doublings by reading it up to the final `stop`, subject to the storage and arithmetic limits above. [Turing's 1936 construction, §§5–7](https://www.cs.virginia.edu/~robins/Turing_Paper_1936.pdf), makes encoded computation rules available to an interpreter; this small case uses that constructive idea. Turing's universal-machine result concerns a richer simulation construction. Adding jumps or continuing input to this case changes its progress and cost questions and requires their own argument.
 
 #### C.29.2:5.2 - Turn a root condition into a bounded approximation
 

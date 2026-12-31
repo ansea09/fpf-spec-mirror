@@ -6,12 +6,12 @@ section_id: "E.10.ROLE:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.ROLE/E.10.ROLE__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.10.ROLE — Recover What “Role” Means in This Claim"
   - "E.10.ROLE:4 — Solution"
-line_start: 126531
-line_end: 126568
+line_start: 126988
+line_end: 127025
 dependencies:
   - "A.2"
   - "A.2.1"
@@ -38,7 +38,7 @@ keywords:
 Use the sentence's intended claim, not the trigger word, to select the result.
 
 1. Quote or locate the bounded phrase only when its source identity matters.
-2. Write the ordinary sentence the reader should understand, naming the recognizable object and action or relation. When the wording still [allows several readings](https://fpf.tools/F.0.1:4.1), state what follows on each. Use their common consequence if it settles the question. Otherwise identify the fact or passage needed to distinguish them.
+2. Trace the claim to what the reader wants to find out or do. Try the readings in the table that fit the context. Keep what the sentence actually says fixed and vary what it leaves open, such as who did the work if you know only who was appointed. Write the ordinary sentence naming the object and action or relation the intended use requires. When the wording still [allows several readings](https://fpf.tools/F.0.1:4.1), state what follows on each. Use their common consequence if it settles the question. Otherwise identify the fact or passage needed to distinguish them.
 3. Select one branch below from that recovered claim. The examples are non-exhaustive; they illustrate result families and do not define a new role taxonomy.
 4. Apply the selected pattern only as far as the receiving claim needs. Add a Tech designation, occurrence identity, predicate, assertion, reference, evidence, or assurance only when omitting it would change truth, action, reuse, or reliance.
 5. For one recovered claim, stop when you have selected its particular object or relation and the applicable pattern. Otherwise identify the claim that lacks a governing rule (`missing-governor`), state what information is missing, or return the quote-only or ordinary-non-use result.

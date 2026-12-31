@@ -6,12 +6,12 @@ section_id: "A.6.3.CSC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.CSC/A.6.3.CSC__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.3.CSC — Controlled Semantic Coarsening: Shorten an Account for a Bounded Use"
   - "A.6.3.CSC:4 — Solution"
-line_start: 21749
-line_end: 21902
+line_start: 21920
+line_end: 22073
 dependencies:
   - "A.15"
   - "A.20"
@@ -109,7 +109,7 @@ Keep only entries that change the current use or next action:
 - an exact `E.17:5.1b` literal in a local field permitted by `E.17:5.1e` only when that source-relation status changes the next bounded use; CSC keeps no local paraphrase catalog;
 - uncertainty or abstention state when branch interpretation, preserved distinctions, source pin, or named narrower use cannot yet be stated stably;
 - the independent-verification question when downstream testing, assurance, gate, or external reliance appears;
-- `audienceOverReadRisk`, plus a light reader-reliance or user-evidence check when readers may mistake the coarsened rendering for authority it does not carry; and
+- `audienceOverReadRisk` when a summary could be taken as authority. Compare what each supported reading would permit with the governing rule and the facts needed for permission. If the decision depends on how people actually relied on it, first inspect existing uses. Seek further evidence only for an unresolved difference that matters to that decision.
 - whether local re-expansion is enough or the proposed use still requires return to `X`, a source relation, an `authoritySourceRef`, or the pattern that supplies the needed definition, constraint, test, method, evidence rule, or gate rule.
 
 The concrete narrower-use boundary and return trigger govern the current use and are stated once. Name an excluded use only when that explanation passes F.19:4's guard test; keep the underlying admissibility condition in force.
@@ -121,7 +121,7 @@ Ordinary direct semantic compression needs no `coarseningBranch`: state its conc
 | Optional branch cue | Additional rule it selects |
 | --- | --- |
 | source-pinned surrogate, index, or handle | Keep the named source directly reachable and limit the candidate to source-finding, retrieval, or orientation. Naming an `authoritySourceRef` only routes return to its governed relation. |
-| privacy or redaction | What could this audience infer by combining retained details with prior knowledge? Limit disclosure accordingly. Name the audience, permitted uses and uses that need omitted details. Keep any required inventory with the authorised party and give authorised reviewers access to what they need. |
+| privacy or redaction | Work back from what must remain undisclosed. Combine the retained details with what this audience can already establish, including from earlier releases. For an identity, check which candidates still fit all of it together. A unique match can reveal the identity. Several matches can still reveal a fact they share. Limit disclosure accordingly. Name the audience, permitted uses and uses that need omitted details. Keep any required inventory with the authorised party and give authorised reviewers access to what they need. |
 | exceptional interop-facing simplification | Keep `X`, `Y`, and `c` recoverable and name the operative relation claim, such as bounded contrast, broader/narrower, partial overlap, proxy, or lossy normalization. Use E.17.ID.CR when bounded comparison is primary. For an equivalence, substitution, or projection claim, establish the operative relation and support its bounded use under the pattern that governs that relation. Use F.9 when the claim requires a Bridge between local senses with different interpretation bases, and state its bounded-use claim separately; an F.9.1 stance note is optional reader help about that claim. |
 | aggregation or quotient condition | Name the distinctions combined and the aggregation rule while `Y` still concerns the same EntityOfConcern as `X`. A bounded selected set may appear inside `Y`'s claim content but is not an endpoint by itself. If several entities or alternatives become a new class-level or proxy EntityOfConcern, use A.6.4. |
 
@@ -152,7 +152,7 @@ When I shorten my own notes, I may leave out the very fact that would prompt me 
 
 **Give the recipient a way to tell.** Suppose that at a fixed time the recipient must either rely on the short account or request a check. Allow time to obtain and use the reply (C.27.RTA §4.4). Take a case that requires checking. What could the recipient know by then from the account, earlier work and any notices? If a notice can be late, consider what the recipient will know without it. For each way this case could appear, write the instruction using those observations. It must call for a check in **every case that would look the same**. Repeat for each case that needs checking.
 
-Why check a whole group when only some of its members need checking? A rule using only what the recipient can observe has to give the same instruction throughout the group. Skipping that group would miss at least one necessary check. You can spare a group once you establish that the short account suffices throughout it. If that leaves too many checks, what could you retain in the account to separate the cases? Could a custodian compare them earlier? If the checks compete for time or other actions are available, use C.44 §4.2. What can the performer do now that would still let them finish the work in every case they cannot yet tell apart?
+Why check a whole group when only some of its members need checking? A rule based on what the recipient can tell then must give the same instruction throughout the group. Relying on the short account would miss at least one necessary check. If a timely request is impossible or forbidden in even one case, neither instruction works throughout. You can spare a group where the short account suffices throughout and no check is due. If the rule fails or calls for too many checks, what could you safely retain to distinguish the cases? Could an authorised custodian compare them earlier? If checks compete for time or other actions are available, use C.44 §4.2. What can the performer do now that would still let them finish the work in every case they cannot yet tell apart?
 
 **Who spotted the occasion?** To establish what happened, recover who chose what to keep, what the recipient actually received and who started the check. A service may already have picked out just the cases worth reopening. Find out what the recipient still had to decide and what they did with the reply (C.44 §4.6). If the recipient meant to return, distinguish noticing the occasion from recalling what to check (A.15.8 §4.2.1).
 

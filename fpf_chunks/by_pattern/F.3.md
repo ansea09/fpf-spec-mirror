@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.3.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.3 — Source-Local Sense Clustering"
-line_start: 146144
-line_end: 146402
+line_start: 146600
+line_end: 146858
 dependencies:
   - "A.11"
   - "A.7"
@@ -104,7 +104,7 @@ For the difference between what a symbol depicts and what a practitioner can do 
 
 #### F.3:6.3 - Split divergent entailments
 
-If one use entails occurrence in time and another entails a design structure or capability, the uses support different claims.
+Hold the facts and other premises fixed. Split if the expression itself requires an occurrence in one passage and a design or capability in another. If the difference follows from the surrounding predicates, check whether the same meaning works in both (§6.4).
 
 *Example:* a PROV *activity* is a time-bounded occurrence; that claim does not describe a static algorithmic capability.
 
@@ -139,7 +139,7 @@ Use these claims as reference points for reasoning. They can be stated in ordina
 1. **Basis explicit.** Every LocalSenseClaim names the source and edition and the effective reference scheme needed to interpret it.
 2. **Parsimony.** Prefer the coarsest partition that preserves source-grounded differences relevant to use.
 3. **Idiomatic Tech.** A Tech designation, when used, remains source-faithful.
-4. **Didactic Plain.** A Plain designation, when used, aids comprehension without adding scope.
+4. **Didactic Plain.** A Plain designation, when used, expresses the same claim, scope and conditions in terms available to the intended reader.
 5. **Usage first.** Claims follow source passages, not imported taxonomies.
 6. **Counterexample rule.** A source-grounded counterexample that matters to the receiving question forces a split or tighter claim.
 7. **Category boundary.** A local-sense claim does not establish behaviour, obligation, measurement, kindhood, assignment, or Work.
@@ -150,7 +150,7 @@ Use these claims as reference points for reasoning. They can be stated in ordina
 * **Same-conclusion test.** Do the source uses establish the same relevant meaning and preserve the conclusions needed here? If so, merge. If the available passages cannot settle the comparison, retain the unresolved difference and identify the missing basis.
 * **Argument probe.** Match roles and try a participant of the required kind from one use in the other. Split when this exposes incompatible source-required participant kinds or semantic roles. A false instance alone does not establish another sense: “Alice is licensed” and “Bob is licensed” can differ in truth while using `licensed` with the same meaning.
 * **Entailment probe.** Keep the facts fixed. Split when the expression itself requires an occurrence in one use and a description, kind or status in the other (§13).
-* **Label inversion.** When a Plain label is used, read it alone. Check for lost as well as added conditions and uses.
+* **Label inversion.** When a Plain label is used, take only the definitions and conventions available where it occurs. Substitute it for the Tech expression and back again in the source rule and its exceptions. Show which conditions and uses survive each direction.
 * **Test a counterexample.** Use a source-grounded excluded use when it matters to the receiving question. If that use falls inside the claim, refine the boundary.
 * **Memory rule.** Poor recall is a cue to inspect the partition for needless splits. Retain every source-grounded distinction that changes the receiving use.
 
@@ -163,7 +163,7 @@ Use these claims as reference points for reasoning. They can be stated in ordina
 | **A3** | Over-granulation | *SLO* and its full form become separate claims without a difference in use. | Friction rises without gain. | Consolidate aliases whose source uses support the same claim. |
 | **A4** | Under-granulation | Diagram node and real occurrence share one claim. | Later inferences contradict each other. | Split on argument or entailment conflict and add a counterexample. |
 | **A5** | Imported definition | A dictionary replaces the selected source passages. | The result is no longer source-local. | Ground the claim in the passages from the selected source. |
-| **A6** | Label drift | Plain adds scope not present in Tech or the claim. | The cold reader learns the wrong concept. | Keep both labels within the same claim. |
+| **A6** | Label drift | Plain adds scope not present in Tech or the claim. | The gloss licenses an application the source excludes. | Keep both labels within the same claim. |
 | **A7** | Meaning used as factual warrant | A sense claim is used to establish that a policy, equation or kind criterion holds for an instance. | Interpreting a substantive condition and establishing its application are different questions. | Keep defining content needed to explain the source meaning; test the separate substantive claim under its direct pattern. |
 | **A8** | Edition blend | Two editions with changed usage share one unqualified claim. | Replay and comparison become unreliable. | Keep the editions identifiable. Reuse a reading only where the scheme and claim still hold. |
 | **A9** | Cue worship | Similar collocations are treated as proof. | Correlation replaces source meaning. | Use cues to locate passages, then test propositions. |
@@ -217,7 +217,7 @@ The namespace expansion supports the alias consolidation; the temporal-occurrenc
 
 #### F.3:12.5 - OWL 2
 
-**SubClassOf.** Claim: every instance of one class is an instance of another. Counterexample: `rdf:type` relates an individual to a class.
+**SubClassOf.** Claim: every instance of the first class expression is an instance of the second under the same interpretation. Counterexample: `rdf:type` relates an individual to a class.
 
 **EquivalentClasses.** Claim: two class expressions have the same instances under the OWL semantics. Counterexample: `owl:sameAs` is individual identity.
 
@@ -286,7 +286,7 @@ The namespace expansion supports the alias consolidation; the temporal-occurrenc
 
 ### F.3:17 - Didactic close
 
-> “Start with one explicit source and interpretation basis. Merge aliases only when the source uses them interchangeably and no relevant conclusion changes. Split uses when their required argument roles or kinds, entailments, or time stance differ. Add labels when a naming or didactic use needs them, preserving the same claim, and a short counterexample when a boundary test is needed. Use an F.17 cell only when the receiving work needs the address. To test a proposed relation between meanings with different schemes or claims, use F.9.”
+> “Start with one explicit source and interpretation basis. Merge aliases only when the source uses them interchangeably and no relevant conclusion changes. Keep the other premises fixed. Split when the meaning itself changes the required roles or kinds, entailments or time stance. Add labels when a naming or didactic use needs them, preserving the same claim, and a short counterexample when a boundary test is needed. Use an F.17 cell only when the receiving work needs the address. To test a proposed relation between meanings with different schemes or claims, use F.9.”
 
 ### F.3:End
 

@@ -6,12 +6,12 @@ section_id: "A.3.1.MR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MR/A.3.1.MR__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.1.MR — Candidate-Method Recovery from Work Evidence"
   - "A.3.1.MR:5 — Archetypal Grounding"
-line_start: 11467
-line_end: 11500
+line_start: 11630
+line_end: 11663
 dependencies:
   - "A.10"
   - "A.13"
@@ -48,7 +48,7 @@ For a replacement, ask whether the new service must supply the order or only mak
 
 Which checks belong to one inspection? Grouping by pump alone can splice two visits. The team reconstructs one inspection per pump and visit after verifying that limit. For repeat inspections within a visit they also need a way to distinguish the occurrences. Their event-data preparation Method correlates the inspection boundaries and check events on this basis, interprets activities in the plant vocabulary and merges duplicate sensor bursts under a stated rule. Dated preparation Work produces the event log for the selected files, window and configuration.
 
-Verify the source window, correlation key and preparation settings (§4.2). Can you still see the order of the checks after grouping and merging? If you cannot establish it, withhold the dependent inference and report what was lost. With that order preserved, the discovery Method returns a behavioural model of the observed variants. Use §5.1 to recover the rival explanations, the gap concerning the tactile check and the question for the fifth inspection. A sequence alone may warrant only the record in §5.3.
+Verify the source window, correlation key and preparation settings (§4.2). Could two permitted histories with different check orders produce this same prepared log? Compare how the grouping, timestamps and merge rule encode the events. If you cannot establish it, withhold the dependent inference and report what was lost. With that order preserved, the discovery Method returns a behavioural model of the observed variants. Use §5.1 to recover the rival explanations, the gap concerning the tactile check and the question for the fifth inspection. A sequence alone may warrant only the record in §5.3.
 
 #### A.3.1.MR:5.3 - Record-only lowering
 

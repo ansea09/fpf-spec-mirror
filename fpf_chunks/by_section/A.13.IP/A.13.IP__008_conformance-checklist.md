@@ -6,12 +6,12 @@ section_id: "A.13.IP:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.13.IP/A.13.IP__008_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.13.IP — Infer an Agent’s Policy or Aim from Its Actions"
   - "A.13.IP:7 — Conformance Checklist"
-line_start: 33327
-line_end: 33332
+line_start: 33594
+line_end: 33599
 dependencies:
   - "A.13"
   - "A.6.CO"
@@ -29,7 +29,7 @@ keywords:
 
 ### A.13.IP:7 - Conformance Checklist
 
-* Which alternatives and consequences were available to the agent at the decision?
+* Which alternatives were open to the agent? Which did it actually consider, and what consequences could it anticipate then? Keep competing accounts where the record leaves this open.
 * What other rules, constraints or aims could generate the record, including how it was selected?
 * What can still be predicted, and which difference would call for another observation or arrangement?
 

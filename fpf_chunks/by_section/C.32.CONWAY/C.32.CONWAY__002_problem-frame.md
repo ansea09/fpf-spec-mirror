@@ -6,12 +6,12 @@ section_id: "C.32.CONWAY:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.CONWAY/C.32.CONWAY__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.CONWAY — Architecture-Influence and Transformed-Architecture Correspondence"
   - "C.32.CONWAY:1 — Problem frame"
-line_start: 89842
-line_end: 89980
+line_start: 90144
+line_end: 90282
 dependencies:
   - "A.10"
   - "A.12"
@@ -55,7 +55,7 @@ keywords:
 
 Use this pattern when you need to know **how the organization of design shapes the system people can design**. Which alternatives could the teams explore under the present division of work? To make a different architecture possible, which decisions should people be able to make independently and which must they work out together? [Start with the design work](https://fpf.tools/C.32.CONWAY:4.1.1).
 
-Conway’s law concerns the communication structure of the organization that designs a system. The inverse Conway maneuver uses a desired architecture to guide how people organize that design work. This pattern also covers a wider question. How does another arrangement for producing, testing, using or changing a system constrain the architecture? Establish the particular influence in each case.
+Conway’s law concerns the communication structure of the organization that designs a system. The inverse Conway maneuver uses a desired architecture to guide how people organize that design work. This pattern also covers a wider question. How does another arrangement for producing, testing, using or changing a system constrain the architecture? You can also investigate the design of a theory. Trace a conclusion to the premises one account needs from another, then find who can revise the shared assumptions (§4.1.1). Establish the particular influence in each case.
 
 For a claim about two architectures, identify the exact holon and selected `U.Structure` on each side. Distinguish an obtaining C.30 `ArchitectureRelation` from a proposal or other modal `ArchitectureClaim`. A Work arrangement, communication structure, constraint or candidate-synthesis result can also influence a candidate. Identify it in its own terms. Establish separately who performed any actual work.
 
@@ -88,7 +88,7 @@ What could the designers explore? Answer that question from the decisions and co
 4. For an exact reusable row, identify the subject of the change, then select one pair of obtaining C.30 `ArchitectureRelation` occurrences and keep each holon and selected-structure participant visible. If either side is only proposed, required, desired or expected, retain its exact `ArchitectureClaim`. Use the frame for a proposed or reported change.
 5. When developing alternatives, consider changing the source of influence, the architecture it affects or both, or retaining a mismatch within acceptable limits.
 
-Can the reader explain which alternatives the organization could explore, on what grounds and with what uncertainty? For a proposed change, can they explain which alternatives remain open and whether they have grounds for an exact pair row?
+For each alternative in question, trace the design decisions it would take. Use the division of work, agreements and contacts available at the time to establish which steps the designers could take and which remain uncertain (§4.1.1). For a proposed change, show what would still be open. Check the grounds for an exact pair separately (§4.2).
 
 Not this pattern when the current work is only bounded-change identification, system-role assignment or Work attribution, module-interface repair, mathematical structural similarity, local choice, or an architecture decision. Use the governing subject pattern for that work. Return here when a condition on producing, using or changing the target can change its candidate architecture. Trace the condition under :4.1.1. To claim correspondence between two existing architectures, establish the architectural relations on both sides.
 

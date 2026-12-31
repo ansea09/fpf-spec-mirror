@@ -6,12 +6,12 @@ section_id: "B.1.5:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5/B.1.5__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.1.5 — Gamma_method - Order-Sensitive Method Composition and Work Enactment"
   - "B.1.5:1 — Problem Frame"
-line_start: 47823
-line_end: 47855
+line_start: 48092
+line_end: 48124
 dependencies:
   - "A.1"
   - "A.15"
@@ -64,7 +64,7 @@ A change of order can invalidate a protocol. A caller can depend on an interacti
 
 **Primary EntityOfConcern.** When qualifying a proposed composition, take one candidate `U.Method` identified under A.3.1. Whether its part Methods and whole-forming facts qualify it as composite is a further claim. A C.2.1 episteme can carry that claim in its ClaimGraph with the candidate Method as its EntityOfConcern under the effective ReferenceScheme. An inquiry that starts with a known operation takes its search range from the question. Within that range it can identify several encompassing Methods or establish that none includes the operation.
 
-**First useful move.** For a proposed whole, take one contribution and locate the rule admitting it. To find the wholes that include a known operation, follow its uses (§4.1). For construction use B.1.5.CM.
+**First useful move.** For a proposed whole, trace one proposed operation to the contribution the whole needs. Does the rule require or allow performing that operation? The whole may use only its result (§4.1). To find the wholes that include a known operation, follow its uses (§4.1). For construction use B.1.5.CM.
 
 **What goes wrong if missed.** A flowchart becomes the method, a plan item a submethod, a log proof of enactment, an order edge a part, or a registry of alternatives a composite. A successor may then receive test reports without the means to test a revision.
 

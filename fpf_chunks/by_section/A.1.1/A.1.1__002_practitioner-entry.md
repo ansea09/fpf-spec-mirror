@@ -6,12 +6,12 @@ section_id: "A.1.1:0"
 section_title: "Practitioner entry"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.1/A.1.1__002_practitioner-entry.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.1.1 — Bounded Model-Use Structure: Applicability, Use and Expression Coherence (DDD Bounded Context)"
   - "A.1.1:0 — Practitioner entry"
-line_start: 3782
-line_end: 3817
+line_start: 3943
+line_end: 3978
 dependencies:
   - "A.1"
   - "A.14"
@@ -39,7 +39,7 @@ keywords:
 
 ### A.1.1:0 - Practitioner entry
 
-**Working reader and current decision.** Use this pattern when deciding whether to treat several facts about one model together. What is the model applicable to, who actually uses it under which assignment, and which expressions still agree with it? A decision about one use can depend on just one of those facts. A decision about changing the model, releasing a new expression, assigning ownership or coordinating different uses can depend on how they fit together. Start with the difference that could change your decision.
+**Working reader and current decision.** Use this pattern when deciding whether to treat several facts about one model together. What is the model applicable to, who actually uses it under which assignment, and which expressions still agree with it? A decision about one use can depend on just one of those facts. A decision about changing the model, releasing a new expression, assigning ownership or coordinating different uses can depend on how they fit together. Try tracing a proposed conclusion back to the model, its use or an expression of it. Which finding would make you reconsider?
 
 **Governed object in plain language.** A.1.1 governs the selected organization of where one model applies, how it is actually used in assigned Work, and whether concrete expressions still agree with it. The Tech name is `BoundedModelUseStructure`; the familiar Plain retrieval name is **bounded context**. It is a `U.Structure`, not a container for systems, teams, Work, documents, or publications.
 
@@ -53,11 +53,11 @@ keywords:
 3. Recover the remaining direct relations only when their joint organization matters to the decision. To select `BoundedModelUseStructure`, establish all its constituents, obtaining relations, applied constraints and selection-use frame. To decide whether that selection is available, check whether the grounds exclude any required relation or their coexistence in the same selection-use frame. Either finding rules out the structure. If joint satisfaction remains open, a decision requiring positive grounds can still be deferred.
 4. Keep every boundary crossing separate. A proposed source, target, direction, required fit, permitted loss, and claim scope is useful planning content, but it is not an occurrence and cannot identify either endpoint structure.
 
-**Which facts belong in the review?** A press-control team must decide whether to review a controller change as a local code edit or to review it together with the model and its use. Start with the rule governing that decision. Which findings would change what the team must do with the edit?
+**Which facts belong in the review?** Check what the decision requires, including any rule for making it. If the findings each held, but concerned different editions, subjects or occasions, could you still reach the same conclusion? If the pairing matters, check which findings hold together for the use in question (§4.1).
 
-In `PressControlReleaseFrame`, if `PlantReleaseRule-3` requires the three material findings together, give the release reviewers the grounds for applying the model to the press, for its actual use in the assigned work and for agreement of the code with the model. Include the constraints on their joint use. [Section 5.1](https://fpf.tools/A.1.1:5.1) shows how to establish the baseline and what to check again for the revised code. Establish release authority separately.
+Where the decision calls for all three, establish applicability, actual use in the assigned work and agreement of the expression with the model. Include the constraints on their joint use. [Section 5.1](https://fpf.tools/A.1.1:5.1) shows which findings about a controller still hold after a code change. Establish any authority to release the change separately.
 
-If the question concerns only applicability, stop when that question is answered. If the rule is absent or does not call for joint review, return to the individual questions. No crossing is asserted.
+If applicability alone settles the question, stop there. A rule may require a joint review. Even without such a rule, the decision itself can depend on how the findings fit together. A crossing needs its own grounds (§4.2).
 
 **Three quick recognition situations.**
 

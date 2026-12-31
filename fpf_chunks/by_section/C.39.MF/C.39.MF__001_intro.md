@@ -6,12 +6,12 @@ section_id: "C.39.MF:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MF/C.39.MF__001_intro.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.MF — Choose and Reopen a Method Development Focus"
   - "C.39.MF:intro — Intro"
-line_start: 101089
-line_end: 101095
+line_start: 101432
+line_end: 101438
 dependencies:
   - "A.15.6"
   - "A.3.1"
@@ -26,5 +26,5 @@ keywords:
 > **Type:** Method pattern
 > **Status:** Stable
 
-> **Working result:** a **Method-focus result** that identifies what to work on. It can recommend a Method, a proposed Method to investigate or construct, an established family or local grouping, a set of Method relations, or a non-Method return for one project decision. Where the choice remains open, identify what would settle it. The result preserves every Method or candidate-account status and names one observation that would reopen the focus.
+> **Working result:** a choice of what to use, investigate or change to improve the result of the work (the **Method-focus result**). It can recommend a Method, a proposed Method to investigate or construct, an established family or local grouping, a set of Method relations, or work on something else that could settle the project decision, such as access to the tools. Where the choice remains open, identify what would settle it. The result preserves every Method or candidate-account status and names one observation that would reopen the focus.
 

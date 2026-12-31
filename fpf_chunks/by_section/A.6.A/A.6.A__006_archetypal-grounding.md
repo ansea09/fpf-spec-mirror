@@ -6,12 +6,12 @@ section_id: "A.6.A:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.A/A.6.A__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.A — Affordance and Action-Invitation Precision Restoration (ACT-INV)"
   - "A.6.A:5 — Archetypal Grounding"
-line_start: 26791
-line_end: 26842
+line_start: 27054
+line_end: 27105
 dependencies:
   - "A.15"
   - "A.16"
@@ -53,7 +53,7 @@ keywords:
 
 Read an affordance-like sentence as a question about its intended meaning. The result can be an ordinary supported claim, a proposed action, an inquiry question, or a gap. Keep the subject conditions that make that result usable. An optional record can express the result but does not give different subjects one obtaining predicate.
 
-#### A.6.A:5.2 - Does the alarm warrant a rollback?
+#### A.6.A:5.2 - What action is possible, who can detect it and what is permitted?
 
 **Draft:** “The alarm calls for rollback.”
 

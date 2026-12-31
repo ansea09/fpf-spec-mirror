@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.4.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.4 — Coordinate Repeated Adaptation (Canonical Evolution Loop)"
-line_start: 51694
-line_end: 51909
+line_start: 51963
+line_end: 52178
 dependencies:
   - "A.12"
   - "A.15.1"
@@ -31,7 +31,7 @@ keywords:
 
 **What goes wrong if missed.** Teams treat drift, learning, release, and improvement as unrelated events. Specifications become stale, findings lose the evidence needed for their use, and changes appear without a clear basis or treatment of the subject's continuity. When particular Work is asserted, its performer and admission grounds can also be missing. At the opposite extreme, one generic loop is imposed on every subject: a description edit is called a Method change, completed Work is said to be revised, or an internal adaptation is rejected because its acting System is not external.
 
-**What this buys.** The recipient can tell whether to keep the current arrangement, what would warrant a different response, or what changed in use. A proposed way to make those decisions can be assessed before anyone operates it. Subject-specific identity, evidence, authority and publication have their own grounds.
+**What this buys.** The recipient can tell whether to keep the current arrangement, what would warrant a different response, or what changed in use. A proposed way to make those decisions can be assessed before anyone operates it. For repeated corrections, distinguish keeping a deviation within bounds from making it tend to zero (§4.3). Trace what would still reveal the need for a further change once the proposed rule was in use (§4.4). Subject-specific identity, evidence, authority and publication have their own grounds.
 
 **Not this pattern when.** Use the subject pattern directly when one subject-pattern claim answers the change question without a repeated adaptation cycle. Use the relation pattern for relation grounding, adding `B.3.5` where its working-model assurance profile is prescribed for the claim or someone entitled to choose it has done so. Use `B.4.1` to publish candidate routes from a stabilized cue, `B.5.2` for abductive hypothesis work, `C.27.TA` for temporal status and `C.27` for the adequacy of the temporal claim, or `A.15` for method/work alignment without an adaptation-loop claim.
 
@@ -57,7 +57,7 @@ When use, observation, and change are disconnected, three failures can follow:
 
 ### B.4:4 - **Solution**
 
-Begin with what the recipient needs to establish, decide or change. Do they need a recommendation, a rule for later decisions, evidence of what happened or a change put into use? An existing result can settle a question about what is known. Keep any promised observation, trial, publication or deployment. When designing feedback, start from the commission before consulting examples. Identify the decisions already supplied. Make the remaining choices entrusted to you. To assess unaided choice, obtain the first attempt before showing examples.
+Begin with what the recipient needs to establish, decide or change. Do they need a recommendation, a rule for later decisions, evidence of what happened or a change put into use? An existing result can settle a question about what is known. Keep any promised observation, trial, publication or deployment. When designing feedback, start from the commission before consulting examples. Identify the decisions already supplied. Make the remaining choices entrusted to you. To assess the design, derive what its participants can decide in time from what they will know (§4.3). For a claim about a designer’s own unaided choices, look first for work done before a hint or example supplied them. If their ability still matters and remains open, obtain an attempt before offering that help.
 
 Work back from what the recipient will do with the answer. When the scope or model is yours to choose, ask what difference in the subject could change the action or the ground the recipient needs. Whose use is affected? Hold one component’s behavior fixed and vary where, when or alongside what else it is used. Would the decision about the whole change? Hold an overall reading fixed and vary how it arises across parts or occasions. Would a different participant have to act, or would the stated reason cease to hold? Follow the relevant links in each direction until the decision and its grounds are preserved. A rule about each part, dependence of one use on another and an outcome of their combination can require different evidence. A direct ground about the whole can settle the question without reconstructing its parts.
 

@@ -6,12 +6,12 @@ section_id: "E.13:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.13/E.13__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.13 — Pragmatic Utility and Proxy-to-Value Alignment"
   - "E.13:4 — Solution"
-line_start: 130465
-line_end: 130573
+line_start: 130926
+line_end: 131034
 dependencies:
   - "A.10"
   - "A.21"
@@ -107,7 +107,7 @@ A worked illustration can explain how a proposed repair would serve that value; 
 
 **Could missing observations reverse the decision?** For a fixed population with one binary outcome per member, add the number of unverified outcomes to the verified successes for an upper limit. The verified successes give a lower limit. For a success rate divide by the same positive population size. Compare both limits with the threshold for that count or rate. Check how the rule treats equality. If they suggest different decisions, look for shared records or limits on the totals, match them to the same members and period, and check which assignments of the missing outcomes remain possible together. Only feasible assignments giving opposite answers establish that the evidence leaves the decision open.
 
-When relying on a reduction in loss, what change in the frequency of error would justify the proposed effort? Check whether differences in reporting or selection alone could account for the observed change. A mechanism that could prevent a failure leaves open how often it would do so. For a later population (§5), compare which people or cases enter, the conditions of the work and which outcomes are observed. Could the mix alone change the answer? For a mean over a finite partition, weight the group means by the later shares. Justify the mean for each group with positive share in that population. Where a group lacks support, try bounding its contribution. For a causal comparison check the grounds for carrying the effect across settings (C.28 §§4.4, 4.6).
+When relying on a reduction in loss, what change in the frequency of error would justify the proposed effort? Check whether differences in reporting or selection alone could account for the observed change. A mechanism that could prevent a failure leaves open how often it would do so. To go from an observed group to a later population, as in the question left open at the end of §5, compare which people or cases enter, the conditions of the work and which outcomes are observed. Could the mix alone change the answer? For a mean over a finite partition, weight the group means by the later shares. Justify the mean for each group with positive share in that population. Where a group lacks support, try bounding its contribution. For a causal comparison check the grounds for carrying the effect across settings (C.28 §§4.4, 4.6).
 
 #### E.13:4.5 - Repair by Value Movement
 

@@ -6,12 +6,12 @@ section_id: "C.31.IA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31.IA/C.31.IA__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.31.IA — Group Changes for Independent Adoption"
   - "C.31.IA:4 — Solution"
-line_start: 86787
-line_end: 86876
+line_start: 87089
+line_end: 87178
 dependencies:
   - "C.31"
   - "C.32"
@@ -24,7 +24,7 @@ keywords:
 
 ### C.31.IA:4 - Solution
 
-*What must still work while people change over? Which arrangements must remain possible? Which other combinations would work? Who may choose first? What could go wrong if others wait? Which decisions could we link to prevent that? Can the people involved actually change together? Which freedoms would we give up, and with whose agreement?*
+*Follow the work through the change. Distinguish the arrangements people must be able to choose from other combinations that would also work. Who may go first? Try the mixtures that freedom permits. When one fails, look for decisions that could be tied to prevent it while preserving the promised arrangements (§4.4). Check that the people involved can actually switch together. Which freedoms would they give up, and with whose agreement?*
 
 #### C.31.IA:4.1 - What will people rely on during the change?
 

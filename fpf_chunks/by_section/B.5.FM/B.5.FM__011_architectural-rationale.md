@@ -6,12 +6,12 @@ section_id: "B.5.FM:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.FM/B.5.FM__011_architectural-rationale.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.FM — Construct a Model for the Question"
   - "B.5.FM:10 — Architectural Rationale"
-line_start: 55215
-line_end: 55222
+line_start: 55484
+line_end: 55491
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -28,7 +28,7 @@ keywords:
 
 Model construction and model use often develop together. Trying an operation reveals which distinctions are missing, while the revised distinctions permit another inference. The method therefore keeps selection, relation construction, expression and consequence in one connected reasoning move.
 
-The heat case depends on separating temperatures and locating an intervention along a path. The vessel case requires coupling two interacting media. The counting case creates classes from permitted operations. Their shared method is the construction of an inferentially useful account; their subject premises remain different.
+Keep the first description fixed and try a change that it misses. Would the answer or a permitted next operation change? If so, represent the distinction and derive its consequences under the rules of the subject. This can require separating temperatures along a heat path (§5.1), coupling the changes in two media (§5.2) or splitting a group of prefixes by their legal continuations (§5.3).
 
 B.5 coordinates the overall inquiry. This method develops its model-building contribution. B.5.4 gives a narrower entry when an available concept needs a situational interpretation. C.29 supplies mathematical representation choice. A.3.3, C.16 and A.6.3.RT supply state, measurement and expression construction when those questions occur within model building.
 

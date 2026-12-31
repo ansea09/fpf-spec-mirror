@@ -6,12 +6,12 @@ section_id: "A.11.OP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.11.OP/A.11.OP__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.11.OP — Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory"
   - "A.11.OP:4 — Solution"
-line_start: 32478
-line_end: 32551
+line_start: 32743
+line_end: 32816
 dependencies:
   - "A.10"
   - "A.11"
@@ -52,7 +52,7 @@ A contribution can justify keeping a step available. Before insisting on it, est
 2. Follow what the step supplies, changes or prevents. Trace each contribution to the nearest decision, required result, use of evidence or recovery that depends on it. A duplicate message to a dispatcher can be the only warning a later shift receives. Identify who relies on that contribution and by when.
 3. Ask what the participants could still do if they left the step out. Include available results and any alternatives that will remain available. If several steps could go, ask what would happen without them together. A record of completion matters here only if a further use relies on what it certifies.
 
-The nearest substantive horizon is not necessarily the next event. It may include a later decision when the dependency from the present result to that decision is stated. End it before any further use whose receiver and dependency have not been named.
+The nearest substantive horizon is not necessarily the next event. It may include a later decision when the dependency from the present result to that decision is stated. Leave speculative uses out. An intervening event with no identified use need not cut off a later, established dependency.
 
 #### A.11.OP:4.2 - Compare keeping and removing through three branches
 

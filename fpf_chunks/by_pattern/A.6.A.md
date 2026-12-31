@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.A.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.A — Affordance and Action-Invitation Precision Restoration (ACT-INV)"
-line_start: 26386
-line_end: 27008
+line_start: 26649
+line_end: 27271
 dependencies:
   - "A.15"
   - "A.16"
@@ -60,7 +60,7 @@ keywords:
 
 **What this buys.** A sufficient statement of the opportunity, prompt, claim or question, with the participants, conditions and subject rule needed for its use. An unresolved rule or fact is returned as a gap. An ordinary sentence can be the complete result.
 
-**First useful move.** Recover which claim or question the wording conveys in this use. Compare the live alternatives—for example, an available physical action, detection of that opportunity, an operator prompt, or a proposed inquiry. State the supported interpretation or the question that distinguishes the remaining alternatives. Apply the recovered subject rule before asserting its result.
+**First useful move.** What could someone do or find out here? Try changing the prospective actor or the situation. Where possible, keep both fixed and vary who notices the opportunity or what prompt they receive. Which claim would change? Check the surrounding instructions and the use the speaker makes of it (§4.0a). State the supported interpretation or the question that distinguishes the remaining alternatives. Apply the recovered subject rule before asserting its result.
 
 **Not this pattern when.** If the claim and its subject are already clear, use that subject pattern directly—for example, for a Method, MethodDescription, WorkPlan, actual Work, ability, duty, gate, evidence, evaluation or publication. A sufficient existing sentence needs no further recovery note.
 
@@ -254,7 +254,7 @@ Consider these candidate meanings and any source-local alternative that can chan
 **Using the menu.**
 
 * In **ecological and embodied** contexts, consider the physical-opportunity reading, while checking whether the claim instead concerns its perception or detection.
-* In **operator-interface, alarm, or operator-panel** contexts, consider the interface-prompt and control-option readings, retaining both only when the sentence makes both claims. If the wording instead claims module interface, functional port, API, protocol, signature, interface specification, or service-access compatibility, use `A.6.RSIR`, `A.6.M`, `A.6.F`, or `A.6.0` according to the recovered EoC rather than treating the cue as an action invitation.
+* In **operator-interface, alarm, or operator-panel** contexts, distinguish the action the interface suggests from the control the operator has. Attribute each claim only where the source supports it. If the source leaves the choice open, keep the readings as alternatives and say what would distinguish them (§4.0a). If the wording instead claims module interface, functional port, API, protocol, signature, interface specification, or service-access compatibility, use `A.6.RSIR`, `A.6.M`, `A.6.F`, or `A.6.0` according to the recovered EoC.
 * In **epistemic exploration** contexts, "this suggests probing, formalizing, or reframing" can mean an inquiry question, candidate investigation or proposed clarification. Recover any question or proposal the source already gives. To propose one, try the step the draft leaves open. Which readings would lead to different answers, and what would distinguish them? For a proposed formalization, try expressing each reading and interpreting it back in the original scope. Compare the choices left open (A.6.3.RT.OE.LR §4.4.1). For an unexpected observation, compare a change in the subject with a change in how it was observed. Look for a prediction on which the accounts differ. Keep your proposed question distinct from one the source posed.
 * In **learned world-model, active-inference, or policy** contexts, consider a learned policy tendency and a control option as different readings. A model state does not by itself establish a control decision, duty or performed action.
 * If the difficulty is what **better, worse, fit, or merit** means in the judgement, use **C.16.Q**.
@@ -285,7 +285,7 @@ Use the following questions where their answer changes the recovered meaning or 
    Who or what detected the cue; which viewpoint episteme `viewpointRef` resolves to under the effective reference scheme when a viewpoint is selected; and, independently, which already-conforming `view : U.View` is cited when a view itself participates. None follows from another.
 
 7. **Normal form and `articulationHint`.**
-   Whether a particular expression form or articulation cue changes what the receiver can recover or do.
+   Whether a particular expression form or articulation cue changes what the receiver can recover or do. With the same preparation, time and means, derive the next warranted inference or action with and without the cue. Check which alternatives each form preserves (A.6.3.RT.OE.LR §4.5).
 
 8. **Scope and time when relevant.**
    `U.Scope` and `Γ_time` SHALL be explicit when omission changes meaning.
@@ -334,7 +334,7 @@ A conforming `OptionSet` publishes:
 
 * the actions, who can perform each and what conditions affect availability,
 * any local comparator, triage rule, or partial order,
-* admissible incomparability if no total order is admissible.
+* which alternatives the applicable rule leaves incomparable, even if a further rule could order them. Distinguish that result from lacking the facts needed for the comparison.
 
 **ANF-4 — `PolicyHook`.**
 Use when the receiving use needs an explicit reference to an existing controller, gate, playbook, Method or override protocol.
@@ -411,7 +411,7 @@ When a recovery note changes, state what changed. The following verbs are useful
 * **`refreshWitnesses(...)`** — refresh witness bindings.
 * **`changeRelationKind(...)`** — use only when a relation-kind claim changes under its direct governor. A different interpretation of wording need not be a change of relation kind.
 
-These verbs describe changes to an account or its publication. Changed claim content, EntityOfConcern or effective reference scheme identifies a different episteme under C.2.1; an edition or other continuity relation needs its own basis. A change in the actual opportunity follows its direct obtaining and identity rule. Changing wording, its availability or its detector alone supplies no such world-side change. Invitation, commitment, capability and Work claims retain their separate predicates.
+These verbs describe changes to an account or its publication. Changed claim content, EntityOfConcern or effective reference scheme identifies a different episteme under C.2.1; an edition or other continuity relation needs its own basis. A change in the actual opportunity follows its direct obtaining and identity rule. With physical conditions fixed, changing a report or detector alone leaves the physical opportunity in place. Where the actor needs the information in order to act, check whether the change gave them that opportunity or took it away (§4.1). Invitation, commitment, capability and Work claims retain their separate predicates.
 
 **A.6.P rewrite note.**
 The technical retargeting forms apply only when a compatible declared SlotSpec makes the corresponding designation reference-backed. Then apply A.6.5 to the reference change. Otherwise describe the changed participant designation or other by-value content directly and apply C.2.1 to the resulting episteme; do not introduce a SlotSpec merely to revise an ordinary note.
@@ -457,7 +457,7 @@ Once the result identifies an authority, relation, Method, WorkPlan, Work, gate 
 
 Read an affordance-like sentence as a question about its intended meaning. The result can be an ordinary supported claim, a proposed action, an inquiry question, or a gap. Keep the subject conditions that make that result usable. An optional record can express the result but does not give different subjects one obtaining predicate.
 
-#### A.6.A:5.2 - Does the alarm warrant a rollback?
+#### A.6.A:5.2 - What action is possible, who can detect it and what is permitted?
 
 **Draft:** “The alarm calls for rollback.”
 
@@ -621,7 +621,7 @@ Use `C.16.Q` for an evaluative repair, `A.6.B` for the boundary-bearing claim, `
 
 ### A.6.A:11 - SoTA-Echoing — choose wording recovery or a domain form by the receiving task
 
-**Practice question.** For §5.2's “This handle affords pulling,” should the receiver first recover the supported claim or directly produce a domain-specific action representation? The selected answer for ambiguous documentation is §4.0a's six-step recovery, stopping at the useful statement, inquiry or missing basis. The serious alternative is to apply the source's established interpretation and manipulation method directly. **Adopt** that shorter route when the intended meaning and receiving interface are already settled. **Reject** choosing an operational form merely because the sentence contains “affords.”
+**Practice question.** Does the receiver need help deciding what the words warrant, or can they already take the proposed action to a method that will plan it? The selected answer for ambiguous documentation is §4.0a's six-step recovery, stopping at the useful statement, inquiry or missing basis. The serious alternative is to apply the source's established interpretation and domain method directly. In §5.2, planning a movement presupposes an interpretation of what the handle affords. **Adopt** that shorter route when the intended meaning and receiving interface are already settled. **Reject** choosing an operational form merely because the sentence contains “affords.”
 
 [ReKep, PMLR 270 (2025)](https://proceedings.mlr.press/v270/huang25g.html) supplies a concrete form-and-method alternative: language instructions and RGB-D observations can be converted into constraints over 3D keypoints, then used in optimization for robot actions. It is a serious alternative for a manipulation task, not a proposed general theory of wording. **Adapt** its explicit interface demand to the last branch in §5.2: use the representation when the receiver needs that plan and has the required inputs. Its manipulation results do not establish the truth of this pattern's handle claim or validate the six-step recovery.
 

@@ -6,12 +6,12 @@ section_id: "A.16:5"
 section_title: "Worked moves and recoveries"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16/A.16__006_worked-moves-and-recoveries.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.16 — Language-State Moves: Choose the Next Publication and Use of a Cue or Claim"
   - "A.16:5 — Worked moves and recoveries"
-line_start: 39141
-line_end: 39178
+line_start: 39408
+line_end: 39445
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -59,11 +59,11 @@ keywords:
 
 #### A.16:5.1 - Incident-control line
 
-Suppose a vibration alarm on pump P reads 9 mm/s. The plant’s rule calls for a controlled stop when a second instrument at the same bearing confirms a reading above 8 mm/s. With `v` the speed reading in compatible units, `v > 8 mm/s` expresses “above 8 mm/s”. Writing `≥` would also admit exactly 8. Trace the alarm channel through the instrument assignment in force at that time to the bearing it monitored. Keep the reading, unit, time and bearing, with a way to recover which instrument produced it and the operating circumstances the rule needs. Before comparing values, verify that the second reading came from a different instrument on that bearing under the specified circumstances. If the second instrument reads 9 mm/s under the same conditions, the operator has the confirmation needed to start the controlled stop. If it reads 3 mm/s, pass both readings to the team investigating the discrepancy. To report that the pump stopped, consult the operating record.
+When putting a rule into use, check both which answers the new wording allows and how the operator can tell that the observations concern the right subject (§4.5). Suppose a vibration alarm on pump P reads 9 mm/s. The plant’s rule calls for a controlled stop when a second instrument at the same bearing confirms a reading above 8 mm/s. With `v` the speed reading in compatible units, `v > 8 mm/s` expresses “above 8 mm/s”. Writing `≥` would also admit exactly 8. Trace the alarm channel through the instrument assignment in force at that time to the bearing it monitored. Keep the reading, unit, time and bearing, with a way to recover which instrument produced it and the operating circumstances the rule needs. Before comparing values, verify that the second reading came from a different instrument on that bearing under the specified circumstances. If the second instrument reads 9 mm/s under the same conditions, the operator has the confirmation needed to start the controlled stop. If it reads 3 mm/s, pass both readings to the team investigating the discrepancy. To report that the pump stopped, consult the operating record.
 
 #### A.16:5.2 - Inquiry and admissible retreat
 
-Two spectra show a peak at 50 Hz. An analyst proposes that it occurs at the shaft rotation frequency. Use the simultaneous tachometer readings. Here measurement uncertainty is small enough to distinguish the predicted frequencies that differ from 50 Hz. At 25 revolutions per second the prediction fails. At 50 it fits. Withdraw the explanation for the pair, keep the spectra and speed records and investigate why the frequency stayed the same.
+When you withdraw an explanation, what evidence will readers still need? If they may ask whether a single run rules out several explanations, keep the observations linked to the runs that produced them (§4.7). Two spectra show a peak at 50 Hz. An analyst proposes that it occurs at the shaft rotation frequency. Use the simultaneous tachometer readings. Here measurement uncertainty is small enough to distinguish the predicted frequencies that differ from 50 Hz. At 25 revolutions per second the prediction fails. At 50 it fits. Withdraw the explanation for the pair, keep the spectra and speed records and investigate why the frequency stayed the same.
 
 Now test the hypothesis that the peak occurs at twice the shaft frequency. Each hypothesis fails on one run. Did **both fail on the same run**? Neither run shows that. Suppose a third run at 40 revolutions per second now confirms the same peak. It rules out both hypotheses. The summary “each failed somewhere” would still be true.
 

@@ -6,12 +6,12 @@ section_id: "C.41.TF:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.TF/C.41.TF__012_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.41.TF — Construct a Checklist Template That Preserves Its Questions"
   - "C.41.TF:11 — SoTA-Echoing"
-line_start: 109058
-line_end: 109067
+line_start: 109401
+line_end: 109410
 dependencies:
   - "C.37"
   - "C.41"
@@ -22,7 +22,7 @@ keywords:
 
 ### C.41.TF:11 - SoTA-Echoing
 
-When is a local form worth maintaining alongside a shared checklist? **Adapt** Anatoly Levenchuk’s *Methodology* (R7, ch. 5, on transposing tables and tracking work). A heading can supply the common question, a row its answers for one subject. When the time of reaching a state matters, preserve it or the best supported bounds on it. In §§4.1–3 combine this with *Systems Management* (R10, ch. 7 on designing cases with practitioners, ch. 9 on making answers available to colleagues). Identify the local change of state and the action it calls for. Agree who follows it. Try a first entry together. Retain shared meanings and give recipients another view where their work requires one.
+When is a local form worth maintaining alongside a shared checklist? **Adapt** Anatoly Levenchuk’s *Methodology* (R7, ch. 5, on transposing tables and tracking work). A heading can supply the common question, a row its answers for one subject. When the time of reaching a state matters, preserve it or the best supported bounds on it. In §§4.1–3 combine this with *Systems Management* (R10, ch. 7 on designing cases with practitioners, ch. 9 on making answers available to colleagues). Identify the local change of state and the action it calls for. Agree who follows it. Trace what a first entry would establish for each participant. Work through it together where local knowledge or coordination is still needed. Retain shared meanings and give recipients another view where their work requires one.
 
 Keep one master form when it already serves everyone and costs less to maintain. Independent copies can be cheaper for a single occasion. For a reusable view, §4.3 follows the transformation across all permitted entries. In §5 transposition brings subject and answer together on a small screen. Deriving several frequently updated views from one source can justify setup costs that a single occasional copy would never recover.
 

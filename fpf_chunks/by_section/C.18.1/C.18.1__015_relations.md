@@ -6,12 +6,12 @@ section_id: "C.18.1:13"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.18.1/C.18.1__015_relations.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.18.1 — Scaling‑Law Lens Binding (SLL)"
   - "C.18.1:13 — Relations"
-line_start: 69431
-line_end: 69447
+line_start: 69704
+line_end: 69720
 dependencies:
   - "C.16"
   - "C.17"
@@ -47,7 +47,7 @@ keywords:
 - C.27 may flag: a claim that more review capacity, tool calls, tokens, data, model capacity, parallelism, freedom of action, sprints, or another declared scale variable changes rate, learning, recovery, throughput, stabilization, or improvement.
 - This pattern keeps: scale variable, scale window, probe evidence for empirical claims, and the supported class or limit of classification.
 - Non-admissible use: more scale does not by itself establish linear improvement, and a scale word does not create a C.27 rate-change claim by itself.
-- Neighboring-pattern use: for a comparison or benchmark, cite G.9 for parity; if linear improvement is assumed, name the scale variable and scale window or state the improvement claim as an assumption.
+- For a comparison or benchmark, cite G.9 for parity. If you assume linear improvement, say so and give the variable and range. To claim it holds there, justify the relation throughout that range (§§4.2–4.4).
 
 **Builds on:** C.16/17/18.
 
@@ -55,5 +55,5 @@ keywords:
 
 Use C.24 only when a fixed action or option needs tool or service call planning; a scale claim about budgets or freedom of action alone does not require that plan.
 
-> *Pedagogical cue.* **Say what is scaled, use the probe basis and steer only by the behavior it supports.**
+> *Pedagogical cue.* **What varies and which response matters? For a claim inside a model, derive what follows under its assumptions. For an empirical claim of change, compare the response at different settings and allow for uncertainty. Use each result within its limits.**
 

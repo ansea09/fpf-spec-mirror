@@ -6,12 +6,12 @@ section_id: "A.15.4:9"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.4/A.15.4__014_relations.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.4 — Work-Relevant Appearance-Based Reliance Repair"
   - "A.15.4:9 — Relations"
-line_start: 35876
-line_end: 35901
+line_start: 36143
+line_end: 36168
 dependencies:
   - "A.10"
   - "A.13"
@@ -61,7 +61,7 @@ keywords:
 
 #### A.15.4:9.1 - C.29 mathematical-lens use relation
 
-> Use C.29 when choosing or transferring a mathematical representation could answer the reliance question or expose a limit on the proposed inference. Start with the condition the decision requires. If two approvals must hold together, take the times when each is in force. Keep only the times common to both and check that they include every instant when both are required. For two intervals, start with the later start and the earlier end. If the start is later than the end there is no overlap. Count a boundary instant only if both intervals include it. Check how the displayed dates relate to those intervals. Issue dates alone can leave overlap unknown. For another condition, choose a representation that lets you test it, explain what each quantity or relation stands for and check the assumptions and omissions against the proposed inference. State what would defeat that use. An adequate local calculation needs no additional lens account. For a Method, MethodDescription, plan or performed Work claim, use A.3.1, A.3.2, A.15.2 or A.15.1 respectively; A.15 explains their alignment.
+> Use C.29 when choosing or transferring a mathematical representation could answer the reliance question or expose a limit on the proposed inference. Start with the condition the decision requires. When several prerequisites must hold together, find the times when each holds. Keep the times common to all and check that they include every instant when the rule requires them together. If any qualifying basis suffices at each instant, take the union of the times covered by the alternatives. If one basis must last, check it over the whole required period. When the work depends on switching routes, follow the proposed sequence through each switch. Check that the rule permits the sequence and that the performers can carry it through with the time, information and means left by earlier choices ([A.15 §4](https://fpf.tools/A.15:4)). For a rule requiring two approvals together, find when both are in force. For two intervals, start with the later start and the earlier end. If the start is later than the end there is no overlap. Count a boundary instant only if both intervals include it. Check how the displayed dates relate to those intervals. Issue dates alone can leave overlap unknown. For another condition, choose a representation that lets you test it, explain what each quantity or relation stands for and check the assumptions and omissions against the proposed inference. State what would defeat that use. An adequate local calculation needs no additional lens account. For a Method, MethodDescription, plan or performed Work claim, use A.3.1, A.3.2, A.15.2 or A.15.1 respectively; A.15 explains their alignment.
 
 #### A.15.4:9.2 - P2W Result-Related Source Boundary
 

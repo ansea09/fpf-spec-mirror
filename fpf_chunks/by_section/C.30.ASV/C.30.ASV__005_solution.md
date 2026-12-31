@@ -6,12 +6,12 @@ section_id: "C.30.ASV:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.ASV/C.30.ASV__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.30.ASV — Architecture Structural View Adequacy (ASV)"
   - "C.30.ASV:4 — Solution"
-line_start: 83730
-line_end: 84289
+line_start: 84030
+line_end: 84589
 dependencies:
   - "A.1"
   - "A.10"
@@ -236,7 +236,7 @@ ArchitectureStructureKindTriage@Project ::= {
 }
 ```
 
-In `usefulStructureKindRefs` retain the structure kinds sufficient for the next move (§§4.2, 4.8). Try dropping a kind, together with the information it alone supplies. Repeat the test on the proposed combination of omissions, since one view may make another dispensable only while it remains available itself. After each removal, can the practitioner still obtain and justify the needed result from what remains? An earlier `smallestUsefulStructureKindRefs` can provide such a selection without showing that no smaller set will work.
+In `usefulStructureKindRefs` retain the structure kinds sufficient for the next move (§§4.2, 4.8). Try dropping a kind, together with the information it alone supplies. Repeat the test on the proposed combination of omissions, since one view may make another dispensable only while it remains available itself. After each removal, use the retained views, their correspondences and the practitioner’s assumed knowledge to derive the result or construct a justified action for the arrangements still possible (§4.8). If two such arrangements demand incompatible answers before the practitioner can tell them apart, the omission matters. Losing one route alone may leave another. An earlier `smallestUsefulStructureKindRefs` can provide such a selection without showing that no smaller set will work.
 
 `architectureConcernCue?` and `sourcePhrase?` are recognition wording. `claimPatternRefs?` names only patterns that define or test separate claims; it does not assert that a pattern-application occurrence exists. `inspectedDescriptionOrViewRef?` and `candidateViewEpistemeRef?` name epistemes only when identified under C.2.1. None creates an `ArchitectureStructureKindRef`, selected structure, architecture relation, or `U.View`.
 
@@ -260,7 +260,7 @@ Security -> SecurityTrustBoundaryStructure
 
 #### C.30.ASV:4.3a - Evolutionary-engineering candidate structural view
 
-Use this branch when a retained variant, front member, selected set, or architecture-candidate palette needs structural-description triage. The claim is "this candidate makes a selected structure or structure kind relevant to an architecture claim or possible architecture move." It is not "this archive is architecture" or "this record is already a `U.View`."
+Use this branch when a retained variant, front member, selected set, or architecture-candidate palette needs structural-description triage. The claim is "this candidate makes a selected structure or structure kind relevant to an architecture claim or possible architecture move." It is not "this archive is architecture" or "this record is already a `U.View`." Trace a candidate’s proposed effect to the connections that could produce it. Vary one such connection and follow the effect on the characteristic in question (§4.2).
 
 ```text
 ArchitectureCandidateStructuralDescription:
@@ -418,7 +418,7 @@ SecurityTrustBoundaryStructureView ::= {
 
 Apply evidence, assurance, gate, or compliance patterns only when the architecture move relies on evidence sufficiency, assurance verdict, gate passage, regulatory acceptance, or release authority. If the selected move is structural, first recover the structure: trust boundary, loss-control relation, control relation, evidence reuse structure, or affected structure or affected view.
 
-Use a `SafetyLossControlStructureNote` when a safety-architecture concern first needs the architecture-side loss-control structure rather than a safety-case verdict:
+To find the loss-control structure, trace how the controlled system could contribute to a loss and which intervention could prevent it (C.30.LCA §4.0a). A `SafetyLossControlStructureNote` can retain the result for architecture work:
 
 ```text
 SafetyLossControlStructureNote:
@@ -467,7 +467,7 @@ Start with what the Method is for (A.3.1 §§4.1, 4.4). Identify what the perfor
 
 **What must still be possible?** For an existing result, compare what you can establish about that very result with each recipient’s conditions. For a new performance, work back from those conditions to what the proposed Method can deliver with the available means. Keep the two comparisons separate. A changed tolerance can disqualify an old result. A loss of means can instead remove the ability to produce another result to the same standard.
 
-When one choice must serve several uses, find which settings satisfy each. Seek a common setting that can actually be applied. For an upper limit on the error of a single additive correction, suppose you subtract c from a discrepancy d and the permitted absolute error is e. Solve −e ≤ d − c ≤ e for c. Each discrepancy allows settings from d − e to d + e inclusive. For a nonempty finite list, take the largest lower limit and the smallest upper limit. An available setting between them, including either end, works for all. If the lower limit exceeds the upper or no available setting lies in the interval, none works. If the correction subtracts the same amount from every discrepancy, their separation stays fixed. Two discrepancies more than twice the permitted absolute error apart already exclude every correction of this form. For a nonempty finite set with a common tolerance and unrestricted real settings, the midpoint of the extremes attains half their separation as the smallest possible worst error. To carry the conclusion beyond those observations, bound the discrepancies in the rest of the required range and check what applying the correction can change ([§5.1](https://fpf.tools/C.30.ASV:5.1)).
+When one choice must serve several uses, find which settings satisfy each. Keep the settings common to all the uses and available in practice. If the uses must run together, check their demands together before concluding that a setting works (§4.8). For an upper limit on the error of a single additive correction, suppose you subtract c from a discrepancy d and the permitted absolute error is e. Solve −e ≤ d − c ≤ e for c. Each discrepancy allows settings from d − e to d + e inclusive. For a nonempty finite list, take the largest lower limit and the smallest upper limit. An available setting between them, including either end, works for all. If the lower limit exceeds the upper or no available setting lies in the interval, none works. If the correction subtracts the same amount from every discrepancy, their separation stays fixed. Two discrepancies more than twice the permitted absolute error apart already exclude every correction of this form. For a nonempty finite set with a common tolerance and unrestricted real settings, the midpoint of the extremes attains half their separation as the smallest possible worst error. To carry the conclusion beyond those observations, bound the discrepancies in the rest of the required range and check what applying the correction can change ([§5.1](https://fpf.tools/C.30.ASV:5.1)).
 
 **Choose the picture last.** Establish which relations the reader needs and which way each runs. State the convention that gives each axis or arrow its meaning ([A.22 §4.3a](https://fpf.tools/A.22:4.3a)). Compare diagrams by the subjects and relations they describe. A change of direction on the page can leave all those relations intact. A change of relation can alter what a user may rely on even when the drawing stays the same.
 
@@ -621,5 +621,5 @@ A difference between the original and revised accounts can come from the subject
 
 **What could the author establish from the material examined?** If a link disappears from an account, compare the subject and its version, the material made available, what was examined, and the relation the author reported at each point. The link may have changed, been omitted, been corrected or fallen outside the question. Its omission alone establishes none of these explanations. For a claim about maintaining a description during a search, check successive accounts against the same source, including whether earlier answers remained available.
 
-To separate finding material from interpreting it, let a reader interpret the same observations in the same order without having to select them. Match the other relevant conditions, including retained notes and the occasion for reporting. An account built from a different selection can help assess coverage. A difference then cannot be attributed to the work of choosing alone. Test a claim about the cause of a difference under [C.28](https://fpf.tools/C.28:4). [Compare successive maps](https://fpf.tools/C.30.ASV:5.3).
+To separate finding material from interpreting it, reconstruct which observations and notes were available by the time of the report. Use the applicable rules to derive whether the link holds, or show how the same material permits both its presence and its absence. What a particular reader reported is a separate question. Look first for existing records. If the effect of having to select the material still matters and is unresolved, compare performance with and without that task on the same observations in the same order. Match the other relevant conditions, including retained notes and the occasion for reporting. An account built from a different selection can help assess coverage. A difference then cannot be attributed to the work of choosing alone. Test a claim about the cause of a difference under [C.28](https://fpf.tools/C.28:4). [Compare successive maps](https://fpf.tools/C.30.ASV:5.3).
 

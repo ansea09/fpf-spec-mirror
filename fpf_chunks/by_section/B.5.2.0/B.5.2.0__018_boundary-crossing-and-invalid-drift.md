@@ -6,12 +6,12 @@ section_id: "B.5.2.0:16"
 section_title: "Boundary crossing and invalid drift"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2.0/B.5.2.0__018_boundary-crossing-and-invalid-drift.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.2.0 — Question Form for Entering Abduction (U.AbductivePrompt)"
   - "B.5.2.0:16 — Boundary crossing and invalid drift"
-line_start: 57020
-line_end: 57027
+line_start: 57289
+line_end: 57296
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -43,5 +43,5 @@ Entry into `B.5.2` requires a question explicit enough to compare potential expl
 
 Determine what a missing contrast or witness prevents. If it leaves the explanatory question or other membership conditions unrecoverable, `U.AbductivePrompt` membership is not established. If the account meets those conditions but lacks grounds for entry now, retain the account with that current-use limit under §4.2.2.
 
-A common failure mode is drift from cue -> prompt -> hypothesis without anyone naming the boundary crossings. `B.5.2.0` blocks that drift by keeping the prompt package distinct from both the earlier cue pack and the downstream prime hypothesis.
+To check a proposed transition, recover what raised the question, what remains unexplained and which answer, if any, the author now endorses. Compare the stated grounds with what that endorsement requires. `B.5.2.0` establishes when comparison can begin. For a preference among rival explanations, look for the comparison itself (B.5.2 §§4.2–4.4).
 

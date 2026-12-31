@@ -6,12 +6,12 @@ section_id: "A.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.5/A.5__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.5 — Open-Ended FPF Kernel and Extension Layering"
   - "A.5:4 — Solution"
-line_start: 15852
-line_end: 15865
+line_start: 16023
+line_end: 16036
 dependencies:
 keywords:
   - "FPF architecture"
@@ -24,9 +24,9 @@ keywords:
 
 ### A.5:4 - Solution
 
-**What can the two practices share?** Start from a conclusion or operation both need. Work back in each practice. What does each term refer to, what does the operation require and what does its result let the practitioner infer? For a term used in an equation, trace it to a setting, observation or assumption in the first practice. Try the operation in the second practice. Where would it still need an input, or a law connecting two quantities? Look there for a counterpart and check how it enters the work. Then try the same inference with the other practice’s inputs.
+**What can the two practices share?** Start from a conclusion or operation both need. Work back in each practice. What does each term refer to, what does the operation require and what does its result let the practitioner infer? When a declaration gives a rule, take an action it permits in one practice. Check what would allow that action in the other and whether it would warrant the conclusion needed there. To reuse the rule over a range, show that this reasoning holds for every case and choice the receiving practice will rely on. Check the reverse direction for mutual use. For a term used in an equation, trace it to a setting, observation or assumption in the first practice. Try the operation in the second practice. Where would it still need an input, or a law connecting two quantities? Look there for a counterpart and check how it enters the work. Then try the same inference with the other practice’s inputs.
 
-Replace a local value by an unknown everywhere the argument uses that same quantity. Let quantities that merely happen to agree vary separately. Repeat the derivation. Does the unknown cancel? Keep the conditions that made the calculation possible. Dividing out a common flow rate, for instance, still requires nonzero flow. If the answer changes, [work back to the range or relation that would suffice](https://fpf.tools/C.39.SMS:4.3). The practices can share the conditional inference even if they establish that condition in different ways. If they use different laws, find the first operation at which the laws permit different results. Which earlier steps still work in both practices?
+Replace a local value by an unknown everywhere the argument uses that same quantity. Let quantities that merely happen to agree vary separately. Repeat the derivation. Does the unknown cancel? Keep the conditions that made the calculation possible. Dividing out a common flow rate, for instance, still requires nonzero flow. If the answer changes, [work back to the range or relation that would suffice](https://fpf.tools/C.39.SMS:4.3). The practices can share the conditional inference even if they establish that condition in different ways. If they use different laws, find the first operation at which the laws permit different results. Which earlier steps still work in both practices? Check the later steps too. What must each local operation supply for the same argument to continue? Keep that inference wherever both practices can establish its premises.
 
 Use existing Kernel concepts for the shared meanings. Keep a law, fit or assumption with the extension whose conditions warrant it. To reuse a conditional result, establish its premises for the receiving use. If a new Kernel U-kind appears necessary, [try expressing the distinction with existing concepts](https://fpf.tools/A.11:2) and [test the proposed kind across domains](https://fpf.tools/A.8:3) under E.24.UK. Practitioners may still need to recognise and select the whole method for a distinct recurring task. Then [give it a full pattern](https://fpf.tools/E.4.CM:4.5) even if its component methods already have one.
 

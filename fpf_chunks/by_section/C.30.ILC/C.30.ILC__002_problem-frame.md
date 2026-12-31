@@ -6,12 +6,12 @@ section_id: "C.30.ILC:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.ILC/C.30.ILC__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.30.ILC — Cross-Scope Architecture Residual Triage"
   - "C.30.ILC:1 — Problem frame"
-line_start: 85009
-line_end: 85064
+line_start: 85309
+line_end: 85364
 dependencies:
   - "A.10"
   - "A.22"
@@ -44,7 +44,7 @@ keywords:
 
 ### C.30.ILC:1 - Problem frame
 
-Use this pattern to decide **where to intervene when a local improvement impairs another result**. Does the loss follow from the way contributions fit together? Can a different local choice recover both results within the present architecture? Or is there a particular connection to reconsider?
+Use this pattern to decide **whether and where to intervene when results needed across parts or uses seem incompatible**. Does the loss follow from the way contributions fit together? Can a different local choice recover both results within the present architecture? Or is there a particular connection to reconsider?
 
 **Follow the effect.** For a proposed or observed change, start with the result it could affect. With only a report of a loss, trace how the report was made. Compare the reported outcome with what the recipient needed and check what actually reached them. Work back from the shortfall or suspected shortfall to what each step needed and where it came from. Compare with a successful attempt, the design or the conditions for accepting the result. A difference suggests a connection to investigate. Where the outcome depends on composition, trace how the contribution of a constituent reaches the whole. Where a contribution, resource or piece of information has several uses, ask what each use draws on and under what conditions. Follow whichever dependencies can change the answer. A constituent can serve several wholes. A single use can draw on several constituents. The resulting account can cross both scales of a holon and the boundaries of particular uses.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.1.1.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.1.1 — Bounded Model-Use Structure: Applicability, Use and Expression Coherence (DDD Bounded Context)"
-line_start: 3776
-line_end: 4307
+line_start: 3937
+line_end: 4468
 dependencies:
   - "A.1"
   - "A.14"
@@ -44,7 +44,7 @@ keywords:
 
 ### A.1.1:0 - Practitioner entry
 
-**Working reader and current decision.** Use this pattern when deciding whether to treat several facts about one model together. What is the model applicable to, who actually uses it under which assignment, and which expressions still agree with it? A decision about one use can depend on just one of those facts. A decision about changing the model, releasing a new expression, assigning ownership or coordinating different uses can depend on how they fit together. Start with the difference that could change your decision.
+**Working reader and current decision.** Use this pattern when deciding whether to treat several facts about one model together. What is the model applicable to, who actually uses it under which assignment, and which expressions still agree with it? A decision about one use can depend on just one of those facts. A decision about changing the model, releasing a new expression, assigning ownership or coordinating different uses can depend on how they fit together. Try tracing a proposed conclusion back to the model, its use or an expression of it. Which finding would make you reconsider?
 
 **Governed object in plain language.** A.1.1 governs the selected organization of where one model applies, how it is actually used in assigned Work, and whether concrete expressions still agree with it. The Tech name is `BoundedModelUseStructure`; the familiar Plain retrieval name is **bounded context**. It is a `U.Structure`, not a container for systems, teams, Work, documents, or publications.
 
@@ -58,11 +58,11 @@ keywords:
 3. Recover the remaining direct relations only when their joint organization matters to the decision. To select `BoundedModelUseStructure`, establish all its constituents, obtaining relations, applied constraints and selection-use frame. To decide whether that selection is available, check whether the grounds exclude any required relation or their coexistence in the same selection-use frame. Either finding rules out the structure. If joint satisfaction remains open, a decision requiring positive grounds can still be deferred.
 4. Keep every boundary crossing separate. A proposed source, target, direction, required fit, permitted loss, and claim scope is useful planning content, but it is not an occurrence and cannot identify either endpoint structure.
 
-**Which facts belong in the review?** A press-control team must decide whether to review a controller change as a local code edit or to review it together with the model and its use. Start with the rule governing that decision. Which findings would change what the team must do with the edit?
+**Which facts belong in the review?** Check what the decision requires, including any rule for making it. If the findings each held, but concerned different editions, subjects or occasions, could you still reach the same conclusion? If the pairing matters, check which findings hold together for the use in question (§4.1).
 
-In `PressControlReleaseFrame`, if `PlantReleaseRule-3` requires the three material findings together, give the release reviewers the grounds for applying the model to the press, for its actual use in the assigned work and for agreement of the code with the model. Include the constraints on their joint use. [Section 5.1](https://fpf.tools/A.1.1:5.1) shows how to establish the baseline and what to check again for the revised code. Establish release authority separately.
+Where the decision calls for all three, establish applicability, actual use in the assigned work and agreement of the expression with the model. Include the constraints on their joint use. [Section 5.1](https://fpf.tools/A.1.1:5.1) shows which findings about a controller still hold after a code change. Establish any authority to release the change separately.
 
-If the question concerns only applicability, stop when that question is answered. If the rule is absent or does not call for joint review, return to the individual questions. No crossing is asserted.
+If applicability alone settles the question, stop there. A rule may require a joint review. Even without such a rule, the decision itself can depend on how the findings fit together. A crossing needs its own grounds (§4.2).
 
 **Three quick recognition situations.**
 
@@ -323,7 +323,7 @@ A stale description can remain the same episteme while failing to describe the c
 
 #### A.1.1:4.6 - Recover DDD context mapping by direct object
 
-**Where does the model boundary run?** Start at a receiving decision. Trace each distinction it uses back across the exchange. Who chose the categories or rule, who applies them and who checks or translates the reply? Change one distinction at its source. Where would the receiving decision change? Where would anyone catch the difference? Repeat for other distinctions crossing the same interface. The direction of a call alone cannot tell you whose terms the parties follow.
+**Where does the model boundary run?** Start at a receiving decision. Trace each distinction it uses back across the exchange. Who chose the categories or rule, who applies them and who checks or translates the reply? Trace a change in one distinction at its source, carrying along any changes it entails. Which receiving decisions could change, and where would the difference be detected? Include permitted combinations of changes across the same interface, even when no single change would affect the decision. The direction of a call alone cannot tell you whose terms the parties follow.
 
 Map what happens now before comparing designs. Who can get a rule changed? Who must adapt and who will know to repeat the check? For the part both sides can agree to maintain together, compare the work of frequent joint integration and testing with the work and losses of translating at each handover. Where one side sets the terms, check which distinctions the other can preserve through its own translation. Revisit the division if the receiving decision would lose one it needs ([§5.1](https://fpf.tools/A.1.1:5.1)).
 
@@ -369,7 +369,7 @@ Recognize an episteme as `U.View` only after exact E.17.0 conformance. Publish t
 
 #### A.1.1:5.1 - Detailed control-model case
 
-Section 0 introduces the press-control case. Suppose someone reports that the press was operated according to the model. Which part of that report is at issue? The model may apply to this press even if nobody used it on that shift. An operator may have consulted the model even if the controller code omitted a required response. Start with the claim that matters, then use the corresponding evidence below: the scope of the model, the history of the work, or the behaviour specified by the two descriptions. Any claim of authority over the Work needs its own governing basis.
+A press-control team must decide whether a controller change needs more than a local code review. In `PressControlReleaseFrame`, `PlantReleaseRule-3` calls for joint review when applicability, actual use and agreement of the code with the model all matter. Compare the baseline with the proposed revision. Suppose someone reports that the press was operated according to the model. Which part of that report is at issue? The model may apply to this press even if nobody used it on that shift. An operator may have consulted the model even if the controller code omitted a required response. Start with the claim that matters, then use the corresponding evidence below: the scope of the model, the history of the work, or the behaviour specified by the two descriptions. Any claim of authority over the Work needs its own governing basis.
 
 1. **Applicability decision.** `ModelApplicabilityRelation` obtains among model episteme `PressControlModel-5`, system `Press-3`, and claim scope `SafetyControlClaimScope`. C.2.1 fixes `PlantControlReferenceScheme` as the model episteme's effective scheme, so it supplies the interpretation basis without becoming a fourth participant. The derived `ModelApplicabilityInterval` remains open while the model's declared applicability conditions hold for `Press-3` over the exact `U.ContextSlice` values admitted by `member(slice, SafetyControlClaimScope)` under that scheme.
 2. **Actual-use decision.** A.13 first recovers `Operator-12 : U.System` as the performer through obtaining `OperatorAssignment-8`, and A.15.1 independently admits `PressOperationWork-91 : U.Work`. The shift order assigns this operation under Assignment-8, and the work log ties Work-91 to that order during the assignment. On those grounds F.6 `performedUnderAssignment(PressOperationWork-91, OperatorAssignment-8)` then obtains. How did the operator classify a command before feedback arrived? In this case the operator used the rule in `PressControlModel-5` to compare the command and feedback records for `Press-3` and marked the command as pending. The case supplies this use separately from the shift order. If a service had filled in “pending” after an empty response, the same final entry would leave the operator’s use open. Check the original response and the source of the correction. Those four relation participants plus the derived maximal continuous `ModelUseInterval` reidentify one `ModelUseRelation` occurrence.
@@ -390,7 +390,7 @@ Section 0 introduces the press-control case. Suppose someone reports that the pr
 - Its exact constituents are model episteme `PressControlModel-5` and use-locus system `Press-3`.
 - Its selected occurrences are `ModelApplicabilityRelation(PressControlModel-5, Press-3, SafetyControlClaimScope)`, `ModelUseRelation(OperatorAssignment-8, PressControlModel-5, PressOperationWork-91, Press-3)`, and `ModelExpressionCoherenceRelation(PressControlModel-5, PressControllerCode-17, ControllerImplementsControlModelPredicate, PlantControlReferenceScheme)` as established in steps 1–4. `OperatorAssignment-8` and `PressOperationWork-91` remain actual participants used to establish the selected `ModelUseRelation`; they are not copied into the constituent plurality.
 - Its exact applied constraint claims are `PressSafetyScopeUseConstraintClaim`, whose proposition says that every target slice used in the release judgment satisfies `member(targetSlice, SafetyControlClaimScope)`; `PressCommandFeedbackConstraintClaim`, which requires the revised code to preserve the model’s command and feedback distinctions and their prescribed meanings; and `PlantJointReviewConstraintClaim`, whose proposition says that, under independently governed `PlantReleaseRule-3`, all three selected occurrences are required inputs to the release review when each is material. `SafetyControlClaimScope`, any membership outcome, boundary rendering, and the claim carriers enter no discriminator by themselves.
-- Its fourth discriminator is `PressControlReleaseFrame` from section 0: ask whether the change is code-only or jointly model/use/coherence-relevant; provide that joint subject matter to the release review; return to the three direct relations if `PlantReleaseRule-3` is absent or does not require their joint review.
+- Its fourth discriminator is `PressControlReleaseFrame` introduced at the start of §5.1: ask whether the change is code-only or jointly model/use/coherence-relevant; provide that joint subject matter to the release review; return to the three direct relations if `PlantReleaseRule-3` is absent or does not require their joint review.
 
 Apply step 4 to `PressControllerCode-18`. A mismatch defeats the revised selection. An unsettled comparison leaves coherence open. Only a positive result supplies the new pair’s coherence relation. Recheck the scope and use required for this release. The original findings still describe `Press-3` and `PressOperationWork-91` on their stated basis. The release rule determines the next action. Suppose the operator used the rule to wait for feedback without writing an entry. Waiting can still show use if we establish what guided that choice. The absence of an entry alone leaves this open (§4.2).
 
@@ -502,7 +502,7 @@ It also has a model-coherence bias. Actual systems, work, methods, transformatio
 8. DDD Context Mapping is recovered as method, dated Work, claim-bearing product, proposed or obtaining crossing organization, view conformance, representation, and publication under their separate subject patterns. `WF-A1.1-CROSS` blocks a positive cross-structure member while the direct crossing governor or an A.22 discriminator is missing.
 9. A code/schema cue is classified from the exact claim as claim-bearing episteme content, repository/file/form/carrier, or deployed system/structure; the cue itself supplies no common kind.
 10. Two model uses over one subsystem yield two structures only when each independently supplies all three obtaining relation families, applied constraints, and its exact selection-use frame. Missing coherence or another discriminator leaves that side at its direct relations.
-11. Use the structure only when its joint organization changes a receiving decision. The reader can name the admissible action and the stop or return condition.
+11. Use the structure only when its joint organization changes a receiving decision. Apply the rule for the receiving decision to the established facts. Show which conclusion or action it permits and when to stop or return to the direct questions (§§0, 4.1).
 
 ### A.1.1:8 - Common Anti-Patterns and How to Avoid Them
 

@@ -6,12 +6,12 @@ section_id: "B.1.5.EW:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.EW/B.1.5.EW__012_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.1.5.EW — Recover How Constituent Actions Enact Encompassing Work"
   - "B.1.5.EW:11 — SoTA-Echoing"
-line_start: 48430
-line_end: 48439
+line_start: 48699
+line_end: 48708
 dependencies:
   - "A.15.1"
   - "A.22.CGUS"
@@ -28,7 +28,7 @@ Craver and Bechtel's [mechanistic account](https://mechanism.ucsd.edu/bill/resea
 
 [Matni, Ames and Doyle](https://arxiv.org/html/2401.15185v1) explain interacting control functions at different rates. Their analysis helps distinguish a reference update from continuing regulation under that reference. Combine this with the mechanistic question in §4.2. Which contribution performs the enclosing work? What must that contribution achieve now? Across both accounts, compare the required contribution with what the parts can do together and what they actually do. This can locate the intervention in execution, coordination or the demand itself (§§4.4–4.5).
 
-A lifecycle account preserves preparation, delivery and precedence. It leaves open why a smaller partnered step performs the figure better than a larger solo step at the same moment. Sections 4.2 and 4.4 recover organized participation and vary a condition of the whole. For an earlier-result dependency alone, keep the lifecycle account and stop.
+A lifecycle account preserves preparation, delivery and precedence. It can leave open why a change in the joint performance calls for a different action even when the sequence stays the same. Trace what the larger job needs from the action and try keeping the action fixed as that need changes (§§4.2, 4.4). The change in a partner’s step illustrates this test (§5.1). For an earlier-result dependency alone, keep the lifecycle account and stop.
 
 Where the controller, reference and plant are identified, §4.4 lets a designer ask which reference still governs an action at the faster rate. A control diagram alone cannot show which work an action performs. For other subjects establish the organizing connection independently and use their own grounds for feasible performance.
 

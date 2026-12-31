@@ -6,12 +6,12 @@ section_id: "B.5.TC:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TC/B.5.TC__012_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.TC — Compare Theoretical Accounts for a Question"
   - "B.5.TC:11 — SoTA-Echoing"
-line_start: 55877
-line_end: 55890
+line_start: 56146
+line_end: 56159
 dependencies:
   - "B.5.RA"
   - "B.5.RR"
@@ -37,5 +37,5 @@ For prediction, an alternative to choosing a single account is combining predict
 
 **Adapt** that question-relative choice into :4.5's permission to retain combinations. **Reject** using such predictive weights as a verdict about causal mechanism or mathematical equivalence; those are different comparison questions. The statistical method remains with its domain, including its scoring and validation conditions. Reopen when prediction under another distribution or a different use is required. [Authors' paper](https://sites.stat.columbia.edu/gelman/research/published/stacking.pdf).
 
-What could a comparison of final numbers miss? A lower bound can lack a route that attains it. Equal energy can conceal a phase error. Accurate predictions in ordinary use can leave the effect of intervention open (§§4.3–4.5).
+**What could a comparison of final numbers miss?** Hold the reported result fixed. Vary what the calculation leaves open and trace the effect on the proposed use (§§4.3–4.5). Can the bound be attained? Could an approximation preserve one quantity while another drifts? Would agreement on observations survive the intended intervention?
 

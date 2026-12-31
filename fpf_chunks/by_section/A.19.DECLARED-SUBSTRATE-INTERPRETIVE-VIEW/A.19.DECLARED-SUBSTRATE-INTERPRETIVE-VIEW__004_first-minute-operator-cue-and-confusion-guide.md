@@ -6,12 +6,12 @@ section_id: "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:0.b"
 section_title: "First-minute operator cue and confusion guide"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW/A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW__004_first-minute-operator-cue-and-confusion-guide.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW — Interpretive Views of Declared Source Sets and Search/Outcome Spaces"
   - "A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:0.b — First-minute operator cue and confusion guide"
-line_start: 41671
-line_end: 41693
+line_start: 41940
+line_end: 41962
 dependencies:
   - "A.0"
   - "A.19"
@@ -59,5 +59,5 @@ If the base substrate cannot be identified directly or through the source-set or
 | "Which palette-first or tradition-facing atlas reading should I use?" | `G.2` over this family | That is one local specialization of atlas interpretation. |
 | "What do we publish, ship, keep live, or plan next?" | The pattern governing the remaining question; see §4.10. | Distinguish selector outcomes, SoTA-pack shipping, view/episteme availability, live-pool policy and action planning. |
 
-Common confusion to kill early: one visible atlas or metric note does not make atlas form automatically necessary. Thin interpretation is already a complete admissible answer.
+A thin interpretation is a complete answer when readers can draw the required conclusion directly, even if they need a metric. Choose atlas form when they need to see how several views, spaces, maps or qualifications fit together (§4.4).
 

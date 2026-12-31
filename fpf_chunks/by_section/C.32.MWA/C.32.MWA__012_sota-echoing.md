@@ -6,12 +6,12 @@ section_id: "C.32.MWA:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA/C.32.MWA__012_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.MWA — Synthesize an Architecture Account of Methods and Their Use"
   - "C.32.MWA:11 — SoTA-Echoing"
-line_start: 90873
-line_end: 90889
+line_start: 91175
+line_end: 91191
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -37,7 +37,7 @@ keywords:
 
 ### C.32.MWA:11 - SoTA-Echoing
 
-When is a richer account worth the effort? Keep a sequence of steps if it settles the question. Where the same steps give different people different opportunities, trace the first choice that differs and the relations it depends on. Add another description only if it can change a conclusion or its grounds, or reveal an otherwise missing choice.
+When is a richer account worth the effort? Keep a sequence of steps if it settles the question. Where the same steps give different people different opportunities, trace the first choice that differs and the relations it depends on. Add another description only if it can change a conclusion or its grounds, reveal an otherwise missing choice or help a practitioner follow a connection they need to use the result.
 
 | Source line | Contribution and limit | Decision and transfer into this pattern |
 | --- | --- | --- |

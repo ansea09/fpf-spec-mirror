@@ -6,12 +6,12 @@ section_id: "B.1.5.CM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.CM/B.1.5.CM__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.1.5.CM — Construct and Qualify a Composite Method"
   - "B.1.5.CM:4 — Solution"
-line_start: 48755
-line_end: 48800
+line_start: 49024
+line_end: 49069
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -25,7 +25,7 @@ keywords:
 
 **From the use to the parts and back.** Find what the recipient must be able to do. Work back to what that action needs. Find which available operations can supply it. Join them where their results are used. Follow the effects forward, including what one operation makes harder for another. Return the first unmet condition to the choice that can still change it. State what the combination achieves and what it requires. Use an existing arrangement directly where it already answers the question.
 
-#### B.1.5.CM:4.1 - Pattern-Use Unfolding
+#### B.1.5.CM:4.1 - Find and combine the contributions, then test what the design would deliver
 
 1. **Name the receiving use.** Start with the situations the combination should serve, who will do the work, who will use it and what each needs. Trace a possible interruption to its effects during the job and at the end (A.3.1 §4.1). Establish what the combination must deliver or keep available, when and for which decisions or other uses. Identify the configuration or edition and time window when they change the claim or its use.
 2. **Find contributions.** Look for an action that could complete the job. For a change, try the next step with what the caller supplies. If someone has requested a change, imagine giving them exactly that. Trace how far they could then get. Check any separate promise to make the change. Look for a difference a participant could bring about. To establish a fact, take a possible answer. Look for a record, observation or inference that could support or rule it out. For a proof, try a rule that yields the desired conclusion and work back to its premises (A.3.1 §4.1). To keep a service running or a quantity within limits, trace a possible interruption or excursion to a cause a participant could prevent or counter. Try the resulting action. What must already be true for it to work? What must remain true while it runs? Separate what the caller can supply from what the Method must obtain or check (B.1.5 §4.1). For each unmet condition, look for operations whose effects would establish it. Trace what those operations use and what makes them possible back to the means at hand. If each proposed start requires another missing result, find an outside supply or a different start (B.1.1 §4.4). Keep alternative ways of supplying one contribution separate from contributions needed together.

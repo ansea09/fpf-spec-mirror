@@ -6,12 +6,12 @@ section_id: "C.40.JD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JD/C.40.JD__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.40.JD — Develop a Way, Its Holder and Its Provision Together"
   - "C.40.JD:4 — Solution"
-line_start: 107949
-line_end: 108052
+line_start: 108292
+line_end: 108395
 dependencies:
   - "A.12"
   - "C.32.MWA.PP"
@@ -45,7 +45,7 @@ Follow each change back through the other questions. An attempt may expose a dis
 
 **Find a first move the agent can already make.** Work back from the intended capability ([E.23.CDI §§4.2–4.2.1](https://fpf.tools/E.23.CDI:4.2)). What must the performer try, what could reveal the error and how could the performer use that information? For each contribution trace a way to obtain it. Now work forward from what the agent can already do or obtain. Where the two accounts fail to meet, find a blocked step and identify every input it still lacks. Who could supply those inputs together while leaving the judgement to the agent?
 
-**Can this preparation ever start?** Suppose there are finitely many contributions. Each step gives its stated result exactly when all its inputs are present. Include all ways of obtaining these contributions for the conclusion you need. Available contributions persist, extra ones can be ignored and steps do not compete. Include outside help on its actual terms. Starting with what is available, add the results of steps whose inputs you have. Record which step first supplied each result. Stop when all required contributions appear or nothing can be added. Following the recorded steps in order gives a construction. If a target is still missing at a standstill, any successful sequence using these steps would have to produce a first missing contribution from inputs already available. The procedure would have added it.
+**Can this preparation ever start?** Suppose there are finitely many contributions. Each step gives its stated result exactly when all its inputs are present. For a construction, start with known steps. To rule out reaching a target, check that at the stopping point you have covered every permitted way to add a missing contribution from what you have. Repeat this check for each request you reject below. For a finite list of steps you can check each in turn. Available contributions persist, extra ones can be ignored and steps do not compete. Include outside help on its actual terms. Starting with what is available, add the results of steps whose inputs you have. Record which step first supplied each result. Stop when all required contributions appear or nothing can be added. Following the recorded steps in order gives a construction. If a target is still missing at a standstill, any successful sequence using these steps would have to produce a first missing contribution from inputs already available. The procedure would have added it.
 
 **Which requests could we make no smaller?** When the work stalls, [work back from the missing result](https://fpf.tools/C.39.INV:4.5). For each way of obtaining it, which inputs are missing? Repeat for those inputs. A circle can leave every participant waiting for another. If help is available in several forms, a contribution that lets us start might still leave us unable to finish.
 

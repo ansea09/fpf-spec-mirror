@@ -6,12 +6,12 @@ section_id: "A.3.3.TR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.TR/A.3.3.TR__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.3.TR — Construct a Rule for State Change"
   - "A.3.3.TR:4 — Solution"
-line_start: 14467
-line_end: 14570
+line_start: 14636
+line_end: 14739
 dependencies:
   - "A.22.CGUS"
   - "A.3.3"
@@ -45,7 +45,7 @@ For a discrete action, write its enabling condition and its relation between the
 
 An action may leave several after-values possible. Keep the relation broad enough to represent them. An expression x' = f(x,u) is appropriate when the supplied state and input u determine that after-value; a relation R(x,x',u) can retain several possibilities.
 
-For continuous evolution, trace the physical connections ([B.5.MPC §4.2](https://fpf.tools/B.5.MPC:4.2)). At each connection establish which quantities have to agree, which are related by a constraint and what the parts exchange. For each part, relate what crosses its boundary to what changes inside it. Supply the law of the part, including any dependence on its state or rates of change. Include the required initial and boundary conditions.
+For continuous evolution, state what governs each changing quantity over the interval. Use the subject law to relate its values or rates of change to the state, time and relevant inputs. Include the required initial and boundary conditions. For interacting physical parts, trace the connections ([B.5.MPC §4.2](https://fpf.tools/B.5.MPC:4.2)). At each connection establish which quantities have to agree, which are related by a constraint and what the parts exchange. For each part, relate what crosses its boundary to what changes inside it. Supply the law of the part, including any dependence on its state or rates of change.
 
 Choose what to eliminate by asking what you need to find. In an additive balance, equal and opposite contributions cancel when you combine the parts ([C.29.BB §§4.2–4](https://fpf.tools/C.29.BB:4.2)). If you need an internal force, cut the system at that connection and retain the force in a component balance. For motion, derive which velocities and accelerations the active constraints permit. Can the connections together supply reactions consistent with that motion? Keep all solutions that satisfy their physical limits. Check other permitted modes by their own laws and conditions, especially when the assumed constraints cannot hold. Report any missing law or unresolved inconsistency ([§5.2](https://fpf.tools/A.3.3.TR:5.2)).
 

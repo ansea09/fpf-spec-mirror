@@ -6,12 +6,12 @@ section_id: "A.7:5"
 section_title: "Solution — The Clarity Lattice (normative distinctions & vocabulary)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.7/A.7__007_solution-the-clarity-lattice-normative-distinctions-vocabulary.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.7 — Distinction: Repair Conflations of FPF Objects (Clarity Lattice)"
   - "A.7:5 — Solution — The Clarity Lattice (normative distinctions & vocabulary)"
-line_start: 30192
-line_end: 30338
+line_start: 30455
+line_end: 30601
 dependencies:
   - "A.1"
   - "A.10"
@@ -139,7 +139,7 @@ Select the rule for the composition claim. For domain “process” or “behavi
 
 Different descriptions, views, viewpoints, publication units, or role-method-interest positions may concern the same `EntityOfConcern`, different entities of concern, or an unresolved candidate set. A.7 does not accept sameness by publication title, view label, carrier continuity, shared ordinary name, or common reader interest.
 
-Read what each description claims and how it identifies its subject. Where needed, trace it back to what the author inspected, specified or calculated. Two maintenance reports may name the same position on a machine. If the question concerns the installed pump, check the installation record for a replacement between inspections. If it concerns the position, the reports may still be about the same one. Use the following distinctions:
+Read what each description claims and how it identifies its subject. Where needed, trace it back to what the author inspected, specified or calculated. Could the same designation persist while its referent changes? Apply the identity rule to what each description concerns, including any intervening changes. For example, two maintenance reports may name the same position on a machine. If the question concerns the installed pump, check the installation record for a replacement between inspections. If it concerns the position, the reports may still be about the same one. Use the following distinctions:
 
 | Case | A.7 relation case | Admissible move |
 | --- | --- | --- |

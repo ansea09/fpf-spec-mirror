@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.2 — Epistemic holon composition (KD-CAL)"
-line_start: 57960
-line_end: 58108
+line_start: 58229
+line_end: 58377
 dependencies:
   - "A.1"
   - "A.10"
@@ -61,7 +61,7 @@ For each F–G–R computation name the claim and its `U.ClaimScope`. Along a pa
 
 ### C.2:1 - Problem Frame
 
-A **`U.System`** is physically embodied and can act. For example, a controller can switch on a pump. A **`U.Episteme`** is a knowledge holon. It can state the result of a pump test. To assess cooling of the installed assembly, which claims can you bring together? What connects those observations to the conclusion? KD-CAL addresses the composition of the accounts. Establish the physical connections with the relevant system and domain methods (§5).
+A **`U.System`** is physically embodied and can act. For example, a controller can switch on a pump. A **`U.Episteme`** is a knowledge holon. It can state the result of a pump test. KD-CAL combines accounts. To infer what several systems do together, trace the claim to what each account establishes and what must hold between the systems. For cooling in the installed assembly, how does the flow in the bench test bear on the heat removed in operation? Establish the physical connections with the relevant system and domain methods (§5).
 
 ### C.2:2 - Problem
 
@@ -163,7 +163,7 @@ A limited complementary source need not weaken existing grounds. Reconsider affe
 
 1. **C2-1 (Episteme constitution and neighbors).** Every `U.Episteme` **MUST** satisfy C.2.1 constitution (§4.1). State empirical grounding and edition through their separate relations. Apply the rules in §10 for viewpoints, views, expressions, mathematical representations, publications and carriers. Appearance beside a constitution value in a record supplies no additional identity component or episteme slot.
 2. **C2-2 (Assessment meaning).** Any stated or used `[F,G,R]` **SHALL** be recoverable for one claim and use with a brief rationale. Identifying or publishing an episteme does not by itself require this tuple. For F use C.2.3. Declare the scale and mapping for any local rank. Formal validity needs no empirical score. CL is declared for **pairs only**.
-3. **C2‑3 (Composition).** Authors **SHALL** identify support roles and dependencies under B.1.3/C.2.2 before combining inputs. Any numerical R or loss **MUST** have justified meanings, scales, assumptions and a receiving model under B.3. Otherwise return separate support and a bounded synthesis. No universal min/max or F-to-R conversion applies. F requires the properties of the essential constituents and their connections to support the claimed whole under C.2.3; G uses applicable path intersections and supported SpanUnion under A.2.6. For reuse that depends on a changed value or mapping, the actual operation or relation and its warranted limitations **MUST** remain recoverable; do not hide contrary evidence or unsupported scope.
+3. **C2‑3 (Composition).** Authors **SHALL** identify support roles and dependencies under B.1.3/C.2.2 before combining inputs. Any numerical R or loss **MUST** have justified meanings, scales, assumptions and a receiving model under B.3. Otherwise return separate support and a bounded synthesis. No universal min/max or F-to-R conversion applies. F requires the properties of the essential constituents and their connections to support the claimed whole under C.2.3. For G, intersect the scopes of premises that must hold on the same slice. Where one stage supplies the next, trace the reachable results and establish what the chain can deliver (§4.3). Combine independently supported areas by SpanUnion under A.2.6. For reuse that depends on a changed value or mapping, the actual operation or relation and its warranted limitations **MUST** remain recoverable; do not hide contrary evidence or unsupported scope.
 4. **C2‑4 (Cross-notation use).** Cross-notation reasoning **MUST** recover the source and target expressions, their correspondence, and the preservation needed by the inference. A `NotationBridge` edge may record these relations and their limitations. State CL where the receiving rule uses it, including the KD-CAL substitution constraint in §4.1.
 5. **C2‑5 (Work performer).** The performer of `U.Work` **MUST** be a System. Keep any guiding episteme distinct from that performer.
 
@@ -184,7 +184,7 @@ Two expressions can convey one claim with quite different demands on the reader.
 
 ### C.2:11 - Further applications of §4
 
-For what can survive a change of notation and what combining evidence can establish, see §5.
+For a change of notation, trace what the inference must retain (§4.1). To combine evidence, establish which premises must hold together and where the arguments depend on one another (§4.3). See §5 for applications.
 
 ### C.2:End
 

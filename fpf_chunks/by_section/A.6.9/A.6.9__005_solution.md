@@ -6,12 +6,12 @@ section_id: "A.6.9:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.9/A.6.9__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.9 — Cross-Context Sameness Disambiguation - Restoring the claim behind \"same\", \"equivalent\", and \"align\" (RPR-XCTX)"
   - "A.6.9:4 — Solution"
-line_start: 29168
-line_end: 29322
+line_start: 29431
+line_end: 29585
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -77,7 +77,7 @@ For A.6.9, **semantic bounded context** is a Plain practice name for the local i
 
 Open the dispatch when **same**, **identical**, **equivalent**, **align**, **map**, **match**, **correspond**, *treat as*, *reuse*, *share*, *unify*, *canonical source*, *synced*, *normalized*, *one-to-one*, *same ID*, or *mirrors* could hide the current object or action. Apply equivalent triggers in any language.
 
-If the dispatch leaves a semantic-correspondence question, resolve the local senses before deciding whether a Bridge is current. A shared semantic-context projection still exits through ordinary designation. Each candidate endpoint reference must be a `SenseCellAddressRef` resolving one F.17 `SchemeSenseCell`. Keep the cell distinct from each C.2.1 description episteme about it, each F.18 designator, and each address reference. A reference resolves the cell, a designator names it, and a description claims something about it; only the cell fills the Bridge endpoint. A string, system, table, class name, file, context label, card, or identifier may be the source expression or a neighboring evidence object from which that cell is recovered. If a token is metonymic — *the system*, *the model*, *the service*, *that table* — test only governed referents that a plausible intended reader could recover from the local span, then recover the intended local expression and claim. If either endpoint remains unresolved, keep the sentence explanatory and return `unresolved SenseCell endpoint`.
+If the dispatch leaves a semantic-correspondence question, resolve the local senses before deciding whether a Bridge is current. A shared semantic-context projection still exits through ordinary designation. Each candidate endpoint reference must be a `SenseCellAddressRef` resolving one F.17 `SchemeSenseCell`. Keep the cell distinct from each C.2.1 description episteme about it, each F.18 designator, and each address reference. A reference resolves the cell, a designator names it, and a description claims something about it; only the cell fills the Bridge endpoint. A string, system, table, class name, file, context label, card, or identifier may be the source expression or a neighboring evidence object from which that cell is recovered. If a token is metonymic — *the system*, *the model*, *the service*, *that table* — derive the possible referents from the passage and the conventions available to the intended reader. Trace each through its first use (§4). Identify the local expression and claim to the extent those grounds allow. If either endpoint remains unresolved, keep the sentence explanatory and return `unresolved SenseCell endpoint`.
 
 Pin the endpoint reference-scheme and local-sense-claim editions, or an as-of basis, when the correspondence can change with a canon or model edition. `Γ_time` may be used as a compact card label for that basis. It is not a participant. It contributes to profile identity only when it states the profile's applicability or as-of basis.
 
@@ -126,7 +126,7 @@ Only the two endpoint cells fill the direct relation's participant slots. Use co
 
 #### A.6.9:4.3 - Judgement and change
 
-For membership comparisons on a common range, work from the two definitions. Can a case meet both, only the first, only the second? Try satisfying one definition while breaking a condition of the other. To rule a combination out, show why it is impossible throughout that range. Use the actual profile condition for any further claim about meaning. State the F.9 kind warranted by the correspondence or difference at issue: `Equivalence`, `Narrower-than`, `Broader-than`, `Partial-overlap`, `Disjoint`, or one declared cross-family relation kind. The kind settles relation semantics only.
+For a membership comparison, find what each definition classifies. Can both apply to the same subject? Establish the range on which you can test both. If the subjects are merely related, identify that relation before drawing any inference from one classification to the other (§5.1). On a common range, work from the two definitions. Can a case meet both, only the first, only the second? Try satisfying one definition while breaking a condition of the other. To rule a combination out, show why it is impossible throughout that range. Use the actual profile condition for any further claim about meaning. State the F.9 kind warranted by the correspondence or difference at issue: `Equivalence`, `Narrower-than`, `Broader-than`, `Partial-overlap`, `Disjoint`, or one declared cross-family relation kind. The kind settles relation semantics only.
 
 If a Bridge obtains and a use is proposed, judge that use separately:
 
@@ -135,7 +135,7 @@ If a Bridge obtains and a use is proposed, judge that use separately:
 * `Equivalence` is symmetric, but `A -> B` and `B -> A` are different use claims.
 * For inclusion, try two cases the broader rule treats alike. One may meet a narrower condition that the other fails. Membership in the narrower class entails membership in the broader. Established exclusion from the broader excludes from the narrower. Missing evidence establishes neither. Use the direction that preserves the inference the action needs, then check the rule, tolerance and reliance for that use.
 * For a broader-to-narrower use, establish the target conditions required by that use. This may require fresh classification, a bounded use restricted to qualifying cases, or refined cells with a separately tested Bridge. Merely changing a profile cannot make an unsupported use safe.
-* Type-structure reuse requires a separate claim naming the structural rule and loss tolerance. For each relation you use, check whether its counterpart must hold in the other account. For an operation, compare acting before and after translating the inputs. For a subtype link, identify what corresponds to each kind and compare the conditions for membership on both sides. Would each instance the receiving subtype admits also meet the receiving supertype's conditions? Check any additional laws that the proposed inference needs. A `CL` number cannot settle this.
+* Type-structure reuse requires a separate claim naming the structural rule and loss tolerance. For each relation you use, check whether its counterpart must hold in the other account. For an operation, compare translating the source result with applying the receiving operation to the translated inputs. Establish that both routes are defined throughout the range claimed. For several possible results, require a counterpart within tolerance for each in the direction of inference. Check both directions for equivalence. For a subtype link, identify what corresponds to each kind and compare the conditions for membership on both sides. Would each instance the receiving subtype admits also meet the receiving supertype's conditions? Check any additional laws that the proposed inference needs. A `CL` number cannot settle this.
 
 `CL` may remain optional evidence shorthand: `0` contradicted, `1` weakly comparable, `2` bounded support with counterexamples, `3` matched stated invariants with no current material counterexample. It is neither profile identity nor a suitability threshold.
 
@@ -160,7 +160,7 @@ When normative or decision-carrying wording leaves its meaning unresolved, expos
 | --- | --- | --- |
 | ordinary same-context designation | “Both expressions designate this local sense.” | Make the common interpretation recoverable; use F.18 only for durable naming. No Bridge is needed. |
 | cross-family semantic interpretation | “Use A to explain B by rule R.” | Test the cross-family Bridge and the separate explanation-use claim. State a non-use restriction only when its independently grounded contrast changes this use. |
-| naming convenience | “Use the label ‘actor’ in this comparison; keep account and customer eligibility distinct.” | Obtaining Bridge plus a C.2.1 claim naming direction, label rule, and zero tolerance for eligibility transfer. |
+| naming convenience | “Use a common heading for the comparison. Keep the original criteria and judgements distinguishable (§5.1).” | For a cross-context semantic use, establish the Bridge and state the direction, label rule and tolerated loss in a C.2.1 claim. |
 | directional substitution | “For calculation X, read A as B by rule R within tolerance T.” | Obtaining Bridge, affirmative claim for `<X,A->B,R,T>`, and current A.10 `pass` or, for a named assurance claim, B.3 `supported-for-use` for X. A proposed reverse use requires its own claim. |
 | type-structure reuse | “Use this row to infer membership of the broader kind only where the receiving rules warrant inclusion and any loss stays within T (§4.3).” | Obtaining Bridge plus a separately warranted structural-use claim. |
 | contrast | “These senses differ in this stated way.” | An obtaining Disjoint or Partial-overlap Bridge can support the contrast. Judge any proposed substitution separately under its rule and tolerance; contrast alone supplies no blanket prohibition. |
@@ -172,7 +172,7 @@ Keep clear same, align or map wording, including in technical prose. Add a non-i
 
 | Trigger | First question | Default route | Stop |
 | --- | --- | --- | --- |
-| “A is the same as B” | Same local sense or relation between distinct senses? | check designation, then F.9 for distinct cross-context senses | no cells or predicate -> explanatory only |
+| “A is the same as B” | What are you identifying or proposing to use in place of what (§4)? | check the relevant identity or designation rule, then use F.9 for a remaining question about distinct cross-context senses | unresolved senses stop that semantic comparison |
 | “Align A and B” | Shared label, comparison, substitution, or structure use? | name the proposed action; test F.9 only if a semantic-correspondence claim remains | mapping score alone establishes neither relation nor use |
 | “Map A to B” | Semantic reading or operational transformation? | operational only: use its defining operation rule, with Work only when performance is claimed; semantic as well: keep code or ETL as potential evidence and test F.9 | code direction is not use suitability |
 | “Same ID/key/one-to-one” | What is equal or one-to-one: identifiers, index targets, a mapping, or local senses? | apply that relation's rule; use A.6.6 when its relation or participants are hidden, and F.9 only for a remaining cross-local semantic claim | collision-free ids do not establish sense identity |

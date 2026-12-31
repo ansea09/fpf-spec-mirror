@@ -6,12 +6,12 @@ section_id: "D.7:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.7/D.7__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "D.7 — Design a Service That Protects Those at Risk"
   - "D.7:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 115286
-line_end: 115294
+line_start: 115739
+line_end: 115747
 dependencies:
   - "C.32.LCA"
   - "C.43"
@@ -31,6 +31,6 @@ keywords:
 |---|---|---|
 | Would a right of appeal for everyone on the list suffice? | Someone may have been missed before entry. | Where permitted, compare independent evidence from before selection with the resulting list. Who could be missing from both? Could you protect them before selection (§4.2)? |
 | Should we ask only the people who need help? | The invitation itself may identify them. | Check what the invitation would reveal. If necessary, consider other permitted recipients or a different channel (§4.3). |
-| If a trusted colleague decides, could the outcome still reveal a protected fact? | Even a change to the roster can give it away. | Compare what others will see after each permissible act (§4.4). |
+| If a trusted colleague decides, could the outcome still reveal a protected fact? | An observer may infer it from preparation, timing or later effects. | Compare what that observer could learn over the whole period of protection under each proposed arrangement (§§4.4–5). |
 | Is it enough to find a way to protect each person separately? | The ways may demand incompatible actions by the same worker. | Try to deliver the protections together (§4.5). |
 

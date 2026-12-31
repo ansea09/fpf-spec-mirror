@@ -6,12 +6,12 @@ section_id: "C.3.1:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.1/C.3.1__004_problem.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.3.1 — Kind Identity and Subkind Relations (U.Kind and U.SubkindOf)"
   - "C.3.1:2 — Problem"
-line_start: 62518
-line_end: 62521
+line_start: 62791
+line_end: 62794
 dependencies:
   - "A.1"
   - "A.11"
@@ -44,5 +44,5 @@ keywords:
 
 ### C.3.1:2 - Problem
 
-Calling a cooling pump a pump claims inclusion for all members under the stated conditions. Does it follow from the definition? Can we establish it just for the plant inventory? A change of units can preserve the kind. Changing the criterion can break an inclusion even if today's two lists still agree.
+Are we classifying one item or claiming inclusion? Calling a particular cooling pump a pump can settle a question about that item given the grounds for its classification (C.3.2). Inclusion concerns every member under the stated conditions. Does it follow from the definition? Can we establish it just for the plant inventory? A change of units can preserve the kind. Changing the criterion can break an inclusion even if today's two lists still agree.
 

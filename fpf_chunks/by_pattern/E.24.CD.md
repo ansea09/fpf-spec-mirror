@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.24.CD.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.24.CD — Ontic Candidate Detection and First-Use Disposition"
-line_start: 143264
-line_end: 143621
+line_start: 143720
+line_end: 144077
 dependencies:
   - "A.1"
   - "A.14"
@@ -116,7 +116,7 @@ Without an explicit first-use disposition:
 
 Start from the work that is blocked, not from the shape of the source material.
 
-Work through the following questions in order. If all you have is an expression, first look at a passage or task in which someone has to use it. Follow the instruction to the result it should give them, or ask the intended recipient what they need from it. Keep the use open if you can only suggest one.
+Work through the following questions in order. If all you have is an expression, first look at a passage or task in which someone has to use it. Trace the instruction to what the next operation needs. If plausible uses would call for different claims, look for the intended use in the assignment or the work itself. Ask the recipient about the remaining difference if their purpose would settle it. Keep the use open if you can only suggest one.
 
 1. **What must the recipient establish, decide or do?** Name the comparison, classification, publication, repair, decision, or other practical use.
 2. **What is that use about?** Follow the required result back to the thing to be examined, acted on or referred to. Try changing that thing while leaving the wording in place. Name the subject, claim or source expression the use depends on. For a card, row, filename, diagram or field bundle, use §4.2.
@@ -146,11 +146,11 @@ When a durable public `U.*` kind is also proposed, `E.24.UK` returns its separat
 
 #### E.24.CD:4.2 - Recover objects hidden by a visible form
 
-For a project card, row, schema or diagram, take a field or feature on which the work depends. For a proposed form, try filling it from the instructions. For an existing entry, check how it could have arisen and, where needed, how it did. Compare what this can establish with what the recipient needs to infer. Try another way the same entry could have arisen. If the answers differ, check the source rule, the actual work or both as needed. Use the following questions only for the distinctions the work needs.
+For a project card, row, schema or diagram, take a field or feature on which the work depends. For a proposed form, follow the rules for making an entry. What has to be known before it can be made? What follows whenever those rules produce that entry? For an existing entry, check how it could have arisen and, where needed, how it did. Compare what this can establish with what the recipient needs to infer. Look for another admissible way to produce the same entry with a different answer. If the answers differ, check the source rule, the actual work or both as needed. Use the following questions only for the distinctions the work needs.
 
 1. Which filled statements are claims, and what is each claim about?
 2. Which entities or non-entity values are independently identified under their direct patterns?
-3. Which direct predicates are asserted, what are their actual participants, and which independently established facts satisfy their obtaining conditions?
+3. Which predicates does the form allow someone to assert? How does each rule identify the participants? For a particular assertion, find whom or what it concerns and check independently whether the relation holds.
 4. Which rules constitute the publication form? How is the content expressed, what carries it and what interpretation, if any, makes it a representation? Apply the relevant subject-description rule; use C.29 when a mathematical representation, transfer or reliance question remains unresolved.
 5. Does the work need local classification of a candidate, or only a claim about an already governed feature?
 6. For a suspected overread of the visible form, use `F.19`'s grounded-contribution test and state the correction that changes the needed claim or next action.
@@ -185,7 +185,7 @@ When the available facts do not yet justify applying a pattern, say:
 
 > For `<work or decision>`, leave `<exact subject or claim question>` unresolved because `<missing subject, predicate, or subject pattern>`; return when `<missing fact becomes recoverable>`.
 
-Any denied reading must pass `F.19`'s grounded-contribution test. Use a longer explanation only when another author must understand a disputed disposition.
+Any denied reading must pass `F.19`'s grounded-contribution test. Use a longer explanation when the recipient needs it to decide a disputed point or to connect the result to the work in question.
 
 Do not create an `OnticCandidateCluster`, candidate registry, scorecard, or mandatory disposition form. Continue at the applicable pattern or unresolved return; return to E.24.CD when the subject or practical use changes, or when a missing detection fact becomes available for the same inquiry.
 
@@ -245,8 +245,8 @@ Use the schema as source material. Its fields do not establish an ontology. A pr
 | plan, intended work, and actual work | Keep a `U.WorkPlan` or intended-work claim under `A.15.2`. Add a `U.Work` under `A.15.1` only for an independently grounded performed occurrence, whether ongoing with an open end or completed. A proposal, row, trace, or completion label does not make work occur. |
 | `evidence` | First identify what the field points to; do not rename it to fit a pattern. Keep its direct kind: an episteme or evidence record, a carrier, the work that produced or interpreted evidence, a currentness relation, or a provenance relation. If it is an episteme and the meeting asks only about its bounded evidence-use or status-use for the claim, use `A.2.4` first. Use `A.10` when the source-to-use account remains implicit or must be retraceable; include only the record, carrier, work, currentness relation, and provenance relation needed for this claim. Use `B.3` only when a separate assurance claim is current. The field proves neither the claim nor the row's status. |
 | `result` | Identify the result entity, value, or result episteme independently, then state the production, measurement, evaluation, decision, delivery, acceptance, or other result relation claimed. A result label creates no generic result object or relation. |
-| `target` | Identify the affected referent and state an exact work-to-referent, change, effect, or other subject relation only when current. The field does not make the referent a work participant or changed entity. |
-| `source` | Identify the source episteme or expression and the exact source-use relation. Source presence is not evidence, authority, or currentness by itself. |
+| `target` | Use the rule for setting or checking the target to tell a desired value or outcome from an entity the work is meant to affect. Identify what the field denotes and state an exact work-to-referent, change, effect, or other subject relation only when current. The field does not make the referent a work participant or changed entity. |
+| `source` | Trace what the meeting would obtain from the source. For a cited claim, identify the source episteme or expression and the exact source-use relation. For a supply, identify what would come from where. Source presence is not evidence, authority, or currentness by itself. |
 
 Not every row has every listed object, not every filled field is claim-bearing, and co-presence in one row does not constitute a larger subject. The filled row is one C.2.1 episteme only when one exact ClaimGraph forms a claim-bearing whole about one exact EntityOfConcern under one effective ReferenceScheme.
 
@@ -351,7 +351,7 @@ Name the work, the subject and claim you can identify, and the applicable patter
 | --- | --- | --- |
 | Card-to-kind jump | A useful card is promoted into a `U.*` kind because it has repeated fields. | Recover its claims, subject, form, and carrier; use C.2.1 or E.24.PUB as triggered. |
 | Structural U-kind jump | A heading, title, filename, or ToC row keeps `U.*` because the spelling is convenient. | Recover the subject and use E.24.UK for the admission question; naming follows the result. |
-| Column-to-participant jump | A field label is treated as a relation-participant meaning, or a filled field as an actual participant; either is called a `SlotSpec` because of column position. | Recover the direct predicate, its relation-participant meanings, and its actual participants first. Keep the field as a representation element or participant designation; under `A.6.5`, declare a `SlotSpec` only inside a needed `RelationSignature` for that already recovered relation. |
+| Column-to-participant jump | A field label is treated as a relation-participant meaning, or a filled field as an actual participant; either is called a `SlotSpec` because of column position. | Recover the direct predicate, its participant meanings and the rules for identifying the participants. For an actual occurrence, establish who or what participated. Keep the field as a representation element or participant designation; under `A.6.5`, declare a `SlotSpec` only inside a needed `RelationSignature` for that already recovered relation. |
 | One-word candidate | A broad word is renamed and treated as settled. | Recover the subject and predicate; use F.19 when only wording remains and E.10 for unresolved meanings. |
 | Local-kind inflation | A useful project criterion is promoted to durable public ontology. | Use C.3.2 and keep the local kind, declaration, judgment, and extension distinct. |
 | Registry trap | The author keeps a list of possible ontics without deciding the blocked case. | State the blocked work. Apply the subject pattern that fits, or stop and name what remains unresolved. |

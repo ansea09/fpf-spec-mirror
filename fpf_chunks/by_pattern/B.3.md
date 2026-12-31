@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.3.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.3 — Is This Claim Supported for This Use? — Trust and Assurance Calculus"
-line_start: 50679
-line_end: 51031
+line_start: 50948
+line_end: 51300
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -47,7 +47,7 @@ keywords:
 
 **Use this when.** Can we rely on this prediction for the comparison we have to make? How could we tell in future cases? Use B.3 to assess the argument for a specific claim and use or to design that assessment.
 
-**First useful move.** Identify the conclusion its recipient must assess, how it will be used and the work entrusted to the assessor. A sufficient existing argument can settle a question about one claim. To design an assessment, work back from the recipient’s decision to the distinctions the assessment must make (§4.1). To establish how someone actually used a result, identify the decision and the evidence about its use (§4.6). The domain rule governs the resulting action.
+**First useful move.** Identify the conclusion its recipient must assess, how it will be used and the work entrusted to the assessor. A sufficient existing argument can settle a question about one claim. To design an assessment, work back from the recipient’s decision to the distinctions the assessment must make (§4.1). To establish how someone actually used a result, identify the decision and the evidence about its use (§4.6). If a method failed, trace the failure to what any revision would have to retain or could change before ruling out the family (§4.9). The domain rule governs the resulting action.
 
 **What goes wrong if missed.** A badge passes for an argument, or a modest question calls forth a score and a dossier that cannot affect the decision.
 
@@ -334,7 +334,7 @@ Use A.22 only if a separately selected organization contributes another needed p
 
 | Anti-pattern | Why it fails | Repair |
 | --- | --- | --- |
-| Universal weakest-link formula | `min` can be an upper bound for a conjunction and can ignore alternatives or dependence. | Use the dependency model and domain rule; otherwise report inputs separately. |
+| Universal weakest-link formula | Each necessary event bounds success from above. Alternatives can make an event unnecessary. | Identify what success requires on the same occasions. Use the domain model to calculate a value or justify bounds even with incomplete knowledge of dependence (§4.4). Where neither is warranted, report the inputs separately. |
 | Ordinal penalty subtraction | An ordinal label is subtracted from a probability or ratio quantity. | Use a calibrated mapping to the quantity when one exists, or keep the values separate. |
 | Formality raises assurance | A more formal wrong model receives a better result. | State the inspectability gain and the uncertainty it closes; keep truth and empirical adequacy separate. |
 | Same letter, different property | `R` names system reliability in one row and evidence quality in another. | Give each characteristic its bearer and definition. |

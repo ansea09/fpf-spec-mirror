@@ -6,12 +6,12 @@ section_id: "C.40.CU:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.CU/C.40.CU__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.40.CU — Develop a Useful and Reproducible Use of a Construct"
   - "C.40.CU:4 — Solution"
-line_start: 105098
-line_end: 105208
+line_start: 105441
+line_end: 105551
 dependencies:
   - "B.1.5.EW"
   - "B.1.5.RS"
@@ -115,7 +115,7 @@ Recover what made the successful enactment possible: preparation, inputs, operat
 
 Decide which contributions the receiver must perform and which can remain obtainable from elsewhere. Could the receiver do the work now if we restored access or enabled an existing capability? Where a required skill is missing, find a way to acquire it. E.23.CAE distinguishes those gaps under grounded capability claims, E.23.CDI develops the named capability, and C.36.RP arranges acquisition, provision and continuing access. When the work and the way to learn it affect one another, [develop them together](https://fpf.tools/C.40.JD:4.1).
 
-What help will be available when the work changes? A comparable earlier performance by the intended performer with that help may suffice. Otherwise identify a change that calls for a different action. Observe a first attempt before suggesting what to look for ([C.40.JD §5.2](https://fpf.tools/C.40.JD:5.2)). Who noticed the change, who chose the adjustment and who carried it out? A helper might have selected the occasion as well as the response.
+What help will be available when the work changes? Follow the instructions with the information, operations and help the receiver will have. At a change that calls for a different action, show how the receiver could recognise the change and select that action in time. If you also need to know whether this performer does so, check comparable earlier work with that help. If the evidence leaves a consequential doubt, observe a first attempt before suggesting what to look for ([C.40.JD §5.2](https://fpf.tools/C.40.JD:5.2)). Who noticed the change, who chose the adjustment and who carried it out? A helper might have selected the occasion as well as the response.
 
 **Why did the performer change course?** What evidence reached them before they chose? Which of it did they use? Look for a difference between acting on the change and following a suggestion that happened to fit. Recover what the performer considered, ruled out or tried at the time. If both explanations still fit, leave the reason open. A fresh attempt in which the explanations predict different choices can test present ability. A claim about the earlier choice still needs grounds about that occasion ([§5.1](https://fpf.tools/C.40.CU:5.1)). Credit execution, recognition and adaptation separately. Joint success can qualify the arrangement when the same help will be available.
 

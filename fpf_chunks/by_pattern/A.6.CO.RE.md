@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.CO.RE.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.CO.RE — Decide What to Rely On and What to Check"
-line_start: 18914
-line_end: 19012
+line_start: 19085
+line_end: 19183
 dependencies:
   - "A.10"
   - "A.6.CO"
@@ -69,7 +69,7 @@ If outcomes matter differently, compare consequences within each kind before com
 
 Ask what saving, opportunity or other consequence an agent could obtain by changing its behaviour. Follow the difference forward. Who would notice, report, believe and respond? What would the acting agent then gain or lose, relative to performing? Is there a reason for each of the others to play their part? Repeat with the proposed arrangement, including what the agent would learn about it before deciding. To examine the [effect of checking](https://fpf.tools/C.28.CM:4.3), distinguish not being checked on one occasion from knowing in advance that no checks will be made.
 
-For a single later benefit of value b lost only if another encounter occurs and a response then takes effect, let w be the chance of that encounter and q the chance of an effective response **given** that encounter. If the chance of meeting stays the same and performance secures the benefit at that encounter, the expected loss from withholding is wqb. For an agent comparing expected payoffs, this one difference outweighs a saving c when wqb > c. Where reputation affects other partners, they may respond without another encounter with the original partner. [Compare actual continuations](https://fpf.tools/ECO.5:4.2), allowing for overlap. Do not multiply the chances of alternative routes as if both were necessary.
+Suppose performance secures a benefit of value b at the next encounter. The chance w of that encounter stays the same if the agent withholds. In that case the benefit is lost exactly when the encounter occurs and the other party responds by withholding the benefit. For w > 0 let q be the chance of this response **given** the encounter after withholding. The expected loss from withholding is then wqb. With no chance of another encounter the loss through this route is zero. For an agent comparing expected payoffs, this one difference outweighs a saving c when wqb > c. Where reputation affects other partners, they may respond without another encounter with the original partner. [Compare actual continuations](https://fpf.tools/ECO.5:4.2), allowing for overlap. Do not multiply the chances of alternative routes as if both were necessary.
 
 #### A.6.CO.RE:4.4 - Decide how far to rely
 

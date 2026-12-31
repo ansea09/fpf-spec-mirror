@@ -6,12 +6,12 @@ section_id: "C.32.MLAO:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MLAO/C.32.MLAO__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.MLAO — Architecture Candidates to Reduce Cross-Scope Residuals"
   - "C.32.MLAO:4 — Solution"
-line_start: 90453
-line_end: 90526
+line_start: 90755
+line_end: 90828
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -85,7 +85,7 @@ Work in eight steps:
 
 **Should the work be split or should someone mediate?** Identify what one party needs that the other cannot supply under the current conditions. If different demands could each be served separately, find who could distinguish them before routing the work. Check which commitments and limits would still be shared. If an intermediary could change the contribution, derive what it must return from what the recipient needs to do or establish. Which inputs would let it produce that result? Test both new connections together, including delays, failures and what happens if the same intermediary is needed elsewhere. If the available inputs leave incompatible results indistinguishable, changing their form alone cannot help. [Work back to the missing observation or decision](https://fpf.tools/C.32.LCA:4.4).
 
-For a claim of improvement across scopes, identify what is being compared and for whom. Recover the work each proposal entails, what can proceed concurrently and what determines completion. Compare each change with the same starting arrangement. To attribute a difference in frequency to the design, compare the designs on a common mix of cases under the same rules for counting and accepting them. When the mix is unknown, compare the alternatives for each kind of case. Include shared costs and interactions across cases. Use the applicable rules, records or bounds to restrict the possible mixes. If the conclusion holds across them, the exact frequencies can remain open. Otherwise identify which frequencies could change the answer and establish them or give the conditional results. Examine the effects of changes to the counting or acceptance rules separately ([§5](https://fpf.tools/C.32.MLAO:5)).
+For a claim of improvement across scopes, identify what is being compared and for whom. Recover the work each proposal entails, what can proceed concurrently and what determines completion. Compare each change with the same starting arrangement. For the same work, compare frequencies under each design on a common mix of incoming cases with the same rules for counting and accepting them. If the design changes which cases arise or reach a check, follow the same incoming work through both designs. Holding the later mix fixed could hide that effect. To attribute a difference to the design, establish how the change would produce it and account for other changes that could explain it. When the mix is unknown, compare the alternatives for each kind of case. Include shared costs and interactions across cases. Use the applicable rules, records or bounds to restrict the possible mixes. If the conclusion holds across them, the exact frequencies can remain open. Otherwise identify which frequencies could change the answer and establish them or give the conditional results. Examine the effects of changes to the counting or acceptance rules separately ([§5](https://fpf.tools/C.32.MLAO:5)).
 
 | Candidate change family | Consider when | Proposed repair and what to examine |
 |---|---|---|

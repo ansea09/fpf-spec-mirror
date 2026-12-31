@@ -6,12 +6,12 @@ section_id: "B.1.5.RS:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.RS/B.1.5.RS__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.1.5.RS — Evaluate a Method Replacement in Its Encompassing Uses"
   - "B.1.5.RS:5 — Archetypal Grounding"
-line_start: 48589
-line_end: 48646
+line_start: 48858
+line_end: 48915
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -56,7 +56,7 @@ Suppose either way of observing the group gives the evidence needed. Recording s
 
 For example, a print shop inspects every proof before ten. At ten the automatic controller must start the press if the current proof passed and hold it if it failed. It reads one input at that instant, either the current verdict or a blank. For each of the three possible inputs it always issues the same command, start or hold. Under the old delivery method every pass arrived before ten and every failure later. The logs show starts on passes and holds on blanks, with both inputs observed. Exactly two rules fit every entry. One starts on any verdict. The other starts only on a pass.
 
-The proposed method delivers every verdict before ten. The controller could now decide by the verdict. Can the shop leave its rule unchanged? The new input is a timely failure. In a rehearsal with the press disconnected and the same decision logic, supply that input and inspect the command. The first rule starts the press, the second holds it. Another timely pass would leave both predictions intact.
+The proposed method delivers every verdict before ten. The controller could now decide by the verdict. Can the shop leave its rule unchanged? The new input is a timely failure. The first rule starts the press on that input, the second holds it. The record alone therefore gives no guarantee for the unchanged controller. If we need to know which rule is active, check its instructions or a record of its response to a timely failure. If still needed, supply that input in a rehearsal with the press disconnected and the same decision logic, and inspect the command. Another timely pass would leave both predictions intact.
 
 Suppose instead that the shop can adapt the input but cannot inspect or test the controller. The input may stay blank when there is no permission to start. Pass a positive verdict through and leave the input blank on failure. Both rules now work. Keep the actual verdict and time in the inspection record. If the controller itself has to display every verdict as soon as it arrives, this adapter fails that second use.
 

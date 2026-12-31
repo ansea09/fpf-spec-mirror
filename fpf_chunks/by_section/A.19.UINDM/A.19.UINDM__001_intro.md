@@ -6,12 +6,12 @@ section_id: "A.19.UINDM:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.UINDM/A.19.UINDM__001_intro.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19.UINDM — Indicatorization: Select Indicators Under a Declared Policy"
   - "A.19.UINDM:intro — Intro"
-line_start: 43445
-line_end: 43452
+line_start: 43714
+line_end: 43721
 dependencies:
 keywords:
   - "CHR suite stage indicatorize"
@@ -28,5 +28,5 @@ keywords:
 > **Status:** Stable
 > **Normativity:** Normative (unless marked informative)
 
-**Use this when** a receiving comparison, score or dashboard needs a declared choice of indicator positions from an existing CharacteristicSpace. Start with that receiving question and the selection policy, then resolve its chosen positions and Scales. Reuse an already adequate selection while its basis and intended use remain applicable; a measurement alone need not introduce indicatorization.
+**Use this when** a receiving comparison, score or dashboard needs a declared choice of indicator positions from an existing CharacteristicSpace. Start with the receiving question. If a policy is still needed, trace each answer or report entry to the observations that could justify it (§4). Once a policy is declared, resolve its choices to positions and Scales. Reuse an already adequate selection while its basis and intended use remain applicable; a measurement alone need not introduce indicatorization.
 

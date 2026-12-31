@@ -6,12 +6,12 @@ section_id: "G.7:4"
 section_title: "Solution — Bridge calibration kit (BCT + BridgeCards + RegressionSet/Sentinels)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.7/G.7__005_solution-bridge-calibration-kit-bct-bridgecards-regressionset-sentinels.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "G.7 — Cross‑Tradition Bridge Calibration Kit (BridgeMatrix → BridgeCards + BCT/Sentinels)"
   - "G.7:4 — Solution — Bridge calibration kit (BCT + BridgeCards + RegressionSet/Sentinels)"
-line_start: 158255
-line_end: 158496
+line_start: 158718
+line_end: 158959
 dependencies:
   - "A.21"
   - "B.3"
@@ -173,7 +173,7 @@ payloadPins: { BCT.id, RegressionSetId, FreshnessWindowRef, affected RowEntryId[
 
 #### G.7:4.3 - Minimal calibration procedure
 
-When a practitioner must choose what to calibrate for a particular comparison, start at the receiving end. Take a result the recipient needs to justify. Trace it back through the rule or calculation they use. Vary the inputs and conditions within their allowed ranges, including combinations. Which changes could alter the result or its grounds? A common conclusion can suffice if it holds throughout the range. To find a candidate correspondence, follow each practice from what it observes to what it reports about the same subject or the analogous work. Check how the practitioners themselves tell the cases apart. A rule about every member of a collection and a summary of the collection may concern the same members yet support different conclusions. For a known total equal to the sum over disjoint groups covering the population, subtract an upper bound on the other groups’ combined contribution to get a lower bound for this group. Subtract a lower bound to get an upper one. Before calling either limit attainable, check that the contributions can occur together (§5). Look for cases the proposed source description treats alike. If the target question requires different answers, look for a finer source distinction, combine it with another established premise, or limit the transfer to what all cases covered by that description support. Show which source conclusions warrant which target conclusions. Reverse use needs grounds in that direction. A correspondence commissioned for calibration in its own right can start at its given endpoints.
+When a practitioner must choose what to calibrate for a particular comparison, start at the receiving end. Take a result the recipient needs to justify. Trace it back through the rule or calculation they use. Vary the inputs and conditions within their allowed ranges, including combinations. Which changes could alter the result or its grounds? A common conclusion can suffice if it holds throughout the range. To find a candidate correspondence, follow each practice from what it observes to what it reports about the same subject or the analogous work. Apply each practice’s own definitions and rules to what its practitioners have in time. Which distinctions follow, and which cases could still produce the same report? To say which distinction someone actually used, look for evidence in their work. A rule about every member of a collection and a summary of the collection may concern the same members yet support different conclusions. For a known total equal to the sum over disjoint groups covering the population, subtract an upper bound on the other groups’ combined contribution to get a lower bound for this group. Subtract a lower bound to get an upper one. Before calling either limit attainable, check that the contributions can occur together (§5). Look for cases the proposed source description treats alike. If the target question requires different answers, look for a finer source distinction, combine it with another established premise, or limit the transfer to what all cases covered by that description support. Show which source conclusions warrant which target conclusions. Reverse use needs grounds in that direction. A correspondence commissioned for calibration in its own right can start at its given endpoints.
 
 For each selected correspondence, grouped by Tradition pair and comparable construct:
 

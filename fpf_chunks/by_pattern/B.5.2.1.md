@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.2.1.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.2.1 — Instrument Abductive Hypothesis Generation with Novelty–Quality–Diversity (NQD)"
-line_start: 57047
-line_end: 57292
+line_start: 57316
+line_end: 57561
 dependencies:
   - "A.17"
   - "A.18"
@@ -124,7 +124,7 @@ For a generation task, use NQD-Generate or justify an equivalent. Can the propos
 **Step 3 — Plausibility filters.** Compare the candidates whose predictions or mechanisms could answer the explanatory question. A candidate dominated on the chosen coordinates can predict an observation the front leaves unexplained. Restrict this comparison to the front when the exclusions preserve the answers needed here. Apply B.5.2’s plausibility criteria:
 
 * **Falsifiability / probeability** → require an interpretable implication or possible discriminating contrast under B.5.2. Keep a meaningful conjecture distinguishable from the present availability or worth of its check.
-* **Explanatory power** → prioritize candidates whose *Q-improvements* and attached rationales address the stated explanatory question.
+* **Explanatory power** → compare what each candidate explains, under which assumptions and what it leaves open. Where a Q improvement bears on that comparison, show which part of the question it helps answer (§4, §10).
 
 Apply B.5.2 to return a qualified prime conjecture when its comparison warrants one, or an explicit abort, defer or split result. Deduction, evidence acquisition and action choice remain separate questions.
 
@@ -257,7 +257,7 @@ Before investing in those comparisons, establish whether earlier notice can real
 
 ### B.5.2.1:10a - Trade‑offs & mitigations
 
-* **Cognitive effort.** Interpreting Pareto sets and coverage maps adds overhead. Use the compact comparison view in §7 with its coordinate meanings and provenance.
+* **Cognitive effort.** A short comparison can help a reader use the front or archive (§7). Keep the coordinate meanings and provenance available. If the reader must compare explanations, check whether the summary still lets them recover the rival predictions or mechanisms that could change their answer (§4).
 * **Locality.** Reuse novelty/diversity readings only where their declared comparison basis and supported use remain applicable. If a change affects that basis, obtain the needed new reading or establish a suitable mapping and its loss boundary.
 * **Metric gaming & collinearity.** Check whether using correlated Novelty and Surprise readings changes the intended comparison or pool treatment. Preserve both when their distinct meanings matter; revise an unsuitable joint-use rule through the declared policy and record the rationale.
 

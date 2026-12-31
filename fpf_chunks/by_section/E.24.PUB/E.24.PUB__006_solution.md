@@ -6,12 +6,12 @@ section_id: "E.24.PUB:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.24.PUB/E.24.PUB__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.24.PUB — Episteme Publication: Availability, Form and Carrier"
   - "E.24.PUB:4 — Solution"
-line_start: 143687
-line_end: 143888
+line_start: 144143
+line_end: 144344
 dependencies:
   - "A.6.3"
   - "A.6.3.RT"
@@ -42,7 +42,7 @@ Start with this readable publication statement:
 
 > Publication occurrence `<P>` makes episteme `<E>` available to the audience identified by `<A>` for the use bounded by `<U>`, through expression `<X>` recoverable from carrier `<C>`.
 
-Use that statement to identify a publication occurrence. When designing a publication, try the intended task with the reader’s ordinary resources. At a step that needs information, identify what the reader still needs to find out. Find which claims and grounds the selected edition supplies for that step. If essential content is missing, identify the gap and seek an additional source or a revision where authorised (§4.2). Where the choice is open, express the available claims and grounds in a form the reader can interpret on a carrier they can reach in time. Follow each needed claim to the point where the recipient will use it. If several claims are needed together, establish how the recipient can recover their connection and the conditions under which they apply. Their sources can remain separate. Test whether a permitted change of carrier, audience or situation could leave the declared publication available while the reader loses a distinction that affects the work. Retain the existing arrangement when it already supports the intended use.
+Use that statement to identify a publication occurrence. When designing a publication, start with what each intended group can already use. At a step that needs information, establish what the selected edition adds. Show how to obtain what is still needed from the available claims, conventions and operations. For each group the publication must serve, show how it can do its part with the preparation and help available to it. Where preparation is unknown, state what would suffice and which uses remain unconfirmed. If essential content is missing, identify the gap and seek an additional source or a revision where authorised (§4.2). Where the choice is open, express the available claims and grounds in a form the reader can interpret on a carrier they can reach in time. Follow each needed claim to the point where the recipient will use it. If several claims are needed together, establish how the recipient can recover their connection and the conditions under which they apply. Their sources can remain separate. Test whether a permitted change of carrier, audience or situation could leave the declared publication available while the reader loses a distinction that affects the work. Retain the existing arrangement when it already supports the intended use.
 
 When the selected expression follows reusable form F and that conformance matters, name F separately. For disputed availability, identity or change, recover the predicates below.
 

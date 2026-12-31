@@ -6,12 +6,12 @@ section_id: "E.20:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.20/E.20__012_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.20 — Mechanism Introduction Protocol: Introduce or Revise FPF Mechanisms"
   - "E.20:11 — SoTA-Echoing"
-line_start: 139989
-line_end: 139998
+line_start: 140443
+line_end: 140452
 dependencies:
   - "A.15.3"
   - "A.6.1"
@@ -48,5 +48,5 @@ keywords:
 | Source-informed method evolution needs recoverable grounds and a stable owner for mechanism meaning. | Use G.2, G.10 and G.11 when synthesis, release or refresh is current. A source reference can suffice for a bounded choice; a selected pack retains its own requirements. For example, SLSA v1.2 illustrates provenance and attestation, RO-Crate 1.2 illustrates research-package publication, and the 2024 QDax paper illustrates QD-library practice. A domain claim may need a different source, such as a survey of that domain. Use the source and edition on which the claim depends. | Retain the source or pack contribution and apply the affected refresh or shipping rule. Edit the mechanism-subject definition when its meaning changes. | Hiding a semantic change in wiring or requiring unused packs and plans for a sufficient definition repair. |
 | Open-ended and set-valued method evolution may return candidate sets, archives, or selector outputs. | C.18, C.19, and G.5 preserve set-return and selection boundaries; MIP must not force one approved mechanism too early. | Keep candidate mechanisms, selected sets, abstain/reject states, and archive semantics in their receiving loci until a mechanism-governing definition is selected for introduction. | Collapsing open-ended exploration or selector output into one prematurely approved mechanism. |
 | Mechanism-related refresh uses explicit pins and trigger kinds rather than restating method semantics. | G.11-style refresh uses edition pins, policy pins, `PathSliceId`, and RSCR trigger kinds; refresh wiring enables comparable reruns but does not redefine the method. | When a mechanism change affects refresh, name the pins and RSCR trigger kinds and keep method semantics in the mechanism or SoTA-pack locus. | Letting refresh wiring become a second method definition. |
-| Stable identifiers and modular vocabularies preserve reference continuity. | Names, aliases, lexicons, and stable identifiers preserve citeability; they do not establish mechanism law, admissibility, evidence, or gate fit. Mechanism meaning and admissibility belong in definitions, signature, law, and admissibility patterns, suite boundaries, SoTA packs, and wiring modules according to their exact use named by value. | Use alias docking and lexicon updates to preserve references, then return mechanism meaning to the definition that supplies it. | Treating ontology or vocabulary modularity as sufficient mechanism introduction. |
+| Stable identifiers and modular vocabularies preserve reference continuity. | Names, aliases, lexicons, and stable identifiers preserve citeability; they do not establish mechanism law, admissibility, evidence, or gate fit. Trace each operation and its admissibility conditions to the A.6.1 declaration. A suite can constrain their joint use. A pack can justify a choice and a wiring module can bind it (§§4.6–4.8). | Use alias docking and lexicon updates to preserve references, then return mechanism meaning to the definition that supplies it. | Treating ontology or vocabulary modularity as sufficient mechanism introduction. |
 

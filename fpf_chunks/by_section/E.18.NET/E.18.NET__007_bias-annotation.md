@@ -6,12 +6,12 @@ section_id: "E.18.NET:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.NET/E.18.NET__007_bias-annotation.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.18.NET — Network of Transformation-Flow Structures"
   - "E.18.NET:6 — Bias-Annotation"
-line_start: 138728
-line_end: 138739
+line_start: 139191
+line_end: 139202
 dependencies:
   - "A.1.STM"
   - "A.12"
@@ -47,5 +47,5 @@ These five bias risks apply across uses of this pattern: **Gov**, **Arch**, **On
 | **Arch:** a network-shaped case can tempt the reader to invent a containing holon or an obtaining architecture relation. | C.30.TFS-REL distinguishes actual containing-holon, bounded single-holon claim, and explicit inter-holon uses while retaining independent network selection. |
 | **Onto/Epist:** a graph, record, or demonstrative slice can be mistaken for the selected network. | The four A.22 identity discriminators ground a claimed selected network. A provisional description may precede that qualification. |
 | **Prag:** exact member, relation, endpoint, and constraint apparatus can crowd out first use. | The practitioner first produces a network result or a stop that identifies the relation-claim result or the missing network discriminator; the durable record remains optional. |
-| **Did:** the coffee and build-the-builder cases can be over-read as a closed domain ontology or a universal edge vocabulary. | The cases demonstrate boundary choices only; each cross-flow relation still needs an admitted kind, its applicable predicate, and its participants in predicate order. |
+| **Did:** treating a demonstrated connection as the only kind of relation between flows, or as a general licence to draw the same edge. | For each link, establish the applicable predicate of an admitted kind and the participants in predicate order (§4.5). Test what that link settles for the recipient. Delivery can leave use open (§5.1). Knowing the performers and methods can leave open which result was used (§§4.7, 5.2). |
 

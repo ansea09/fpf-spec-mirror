@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.19.1.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.19.1 — Bitter‑Lesson Preference (BLP)"
-line_start: 69930
-line_end: 70141
+line_start: 70203
+line_end: 70414
 dependencies:
   - "A.0"
   - "A.10"
@@ -89,7 +89,7 @@ Without this separation, teams either repeat the Bitter Lesson as a slogan or im
 
 ### C.19.1:2 - Policy clauses (normative)
 
-**BLP-1 — Probe first; select audit depth by claim and risk.**
+**BLP-1 — Examine the available basis first. Choose audit depth by claim and risk.**
 Every BLP use starts with the scale-claim examination above. A claim ready for comparison needs the bearer kind and direct pattern, a recoverable scale predicate, objective vector, comparison basis, evidence form and named receiving use. If any is absent, identify the missing basis and return `no scale claim yet`: the asserted claim remains unsupported, rather than disappearing. A useful local analogy or policy may be retained as such, but it supplies no empirical conclusion and does not bypass an applicable preference or waiver condition.
 
 When the scale claim is current, choose evidence proportional to the bearer, stakes, feasible observations, and receiving use. A selector-facing superiority claim, durable reusable-bearer policy, safety-material override, or expensive irreversible choice normally justifies a fuller audit. A reversible local probe may need only a small matched comparison. The method shall preserve:
@@ -227,7 +227,7 @@ Now suppose a dispatcher starts with A, C and D and removes C exactly when Y fai
 
 `<scopeBranch={empirical-computational | declared-local-analogy}, PreferenceDefault={neutral | declared-prefer-general}, alpha?, delta?, scaleProbeResult?, proportionateComparisonMethod?, fullScaleAuditRef?, WaiverRegister?, E-LOG policyIds?, G.11 telemetryPins?>`.
 
-The row omits fields that are not current. `PreferenceDefault=declared-prefer-general` identifies a local tie-break policy, not an empirical conclusion. A full audit reference appears only after the risk-selected audit exists.
+The row omits fields that are not current. `PreferenceDefault=declared-prefer-general` identifies a local tie-break policy, not an empirical conclusion. State which ties it covers. A trade-off or an unresolved comparison need not be a tie. For any wider preference, cite the applicable policy and check the case it governs (BLP-2) before deciding whether a waiver is needed. A full audit reference appears only after the risk-selected audit exists.
 
 ### C.19.1:7 - Relations
 
@@ -247,7 +247,7 @@ For a claim about the whole search, include the work of preparing and delivering
 
 For a claim of scale advantage or a declared generality policy, start from §0.4. Report the missing basis if the claim remains unsupported. Identify any policy that decides the choice. Select further checks under §2 and cite a bounded comparison, `Scale-Audit` or `BLP-waiver` where applicable. If neither issue arises, apply `C.29` within the stated use and stop where its grounds run out.
 
-> *Memory hook.* **Test what scales; label policy when evidence does not decide.**
+> *Memory hook.* **What changes with the budget? Compare the effects within the supported range. Keep ties, trade-offs and uncertainty distinct. Apply a declared preference only where its terms govern.**
 
 When choosing between a general adaptive loop, a specialized object-family cycle, or a mixed operation-family set for an `E.23` use, `C.19.1` applies only when the decision relies on scale advantage or a declared generality policy. Start with the available evidence and choose any further probe under §2. Compare the declared characteristic values for material resources, tools and instruments, adaptation attempts, skilled attention, rework or delay, risk exposure, and avoided loss on their admitted scales. Keep the components separate. Enforce the binding conditions for this result before excluding an option on grounds of dominance. Its rival must be eligible for the same work. Use the declared project policy to choose or hold among the nondominated alternatives. Net-cost arithmetic is permitted only after every term has been converted to one declared unit through an admissible conversion whose basis, uncertainty, and scope remain visible. Repeated automation alone does not satisfy BLP; the record names the object under improvement, evaluation, protected trade-offs, bounded cost and risk condition, and stop or switch condition. If neither a scale claim nor a declared generality policy is current, `E.23` proceeds without a BLP audit or waiver.
 

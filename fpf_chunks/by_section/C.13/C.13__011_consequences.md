@@ -6,12 +6,12 @@ section_id: "C.13:8"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.13/C.13__011_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.13 — Constructional Mereology (Compose‑CAL)"
   - "C.13:8 — Consequences"
-line_start: 66002
-line_end: 66020
+line_start: 66275
+line_end: 66293
 dependencies:
   - "A.1"
   - "A.14"
@@ -44,5 +44,5 @@ keywords:
 - A world-side construction can obtain before anyone writes a trace, and its direct relation claim can remain usable without an assurance profile. When an authorised party chooses B.3.5 for that claim or an applicable rule, agreement or commission prescribes the profile for it, materialize the required trace and validation mode without treating publication as the cause of construction.
 - The same inputs can support different assemblies, and one whole can survive permitted replacements. Always carry the direct reidentification rule.
 
-> **One-line takeaway.** `sum`, `set`, and `slice` explain identified construction facts in a form another reader can inspect.
+> **One-line takeaway.** Show how the parts form a whole (`sum`), what makes an item belong to a collection (`set`), or how a facet picks out an aspect or a boundary delimits a measured portion (`slice`). Give the facts and rule behind the notation.
 

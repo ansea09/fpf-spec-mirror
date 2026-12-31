@@ -6,12 +6,12 @@ section_id: "E.10:8"
 section_title: "Morphology and Lexical Form (LEX.Morph)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10/E.10__010_morphology-and-lexical-form-lex-morph.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
   - "E.10:8 — Morphology and Lexical Form (LEX.Morph)"
-line_start: 124378
-line_end: 124639
+line_start: 124835
+line_end: 125096
 dependencies:
   - "A.10"
   - "A.15"
@@ -110,7 +110,7 @@ IDs and instances: **flat with delimiters** chosen by the exact local naming sch
 | **Def** | Registry-local alternate token | A direct CG-Spec registry may use **...Def** for one exact governed definition or specification item; the suffix alone does not decide whether that item is an episteme, formal object, method, formula, or publication form | Exact CG-Spec registry | `DistanceDef` is admissible only inside the registry that defines its referent kind and use. Prefer **...Spec** in new normative prose when an exact Description episteme has been admitted for specification use; do not generalize **...Def** as an FPF-wide suffix. |
 | **DefRef** | Pointer | Registry-local reference whose exact referent kind and RefKind are defined by the direct CG-Spec registry | Exact CG-Spec reference pattern; data fields and UTS | `DistanceDefRef` is admissible only when that registry says what it resolves to. If a use must pin one exact CG-Spec episteme, carry a separate governed field typed by `U.EpistemeRef` and use only a selector defined by that registry's direct reference pattern for that episteme edition. Do not treat **...DefRef** as a global synonym for **...SpecRef**. |
 | **Spec** | Description episteme admitted for specification use | Checkable claims and a named means capable of checking the claims for the stated use (C.2.1 §6) | E.10.D2 and the applicable specification rule | Check this basis even for normative calculi, scoring and normalization specifications. |
-| **Slot** | Relation-declaration suffix | Declaration-local **SlotKind** inside one exact A.6.5 `SlotSpec` of a reusable `RelationSignature`; it distinguishes one relation-participant meaning and is neither the actual participant nor a representation place | A.6.0 `RelationSignature`; A.6.5 `SlotSpec` declaration | `EntityOfConcernSlot`, `GroundingHolonSlot`. A mathematical operand or argument place remains a C.29 representation element until explicit correspondence; operation argument and result declarations remain under A.6.1. `Position` and `place` are not alternate FPF names for a declaration slot. |
+| **Slot** | Relation-declaration suffix | Declaration-local **SlotKind** inside one exact A.6.5 `SlotSpec` of a reusable `RelationSignature`; it distinguishes one relation-participant meaning and is neither the actual participant nor a representation place | A.6.0 `RelationSignature`; A.6.5 `SlotSpec` declaration | `EntityOfConcernSlot`, `GroundingHolonSlot`. When using a mathematical expression to represent a declaration, show how the argument places correspond to the declared participant meanings. The operands and places retain their roles in the expression (C.29). Use A.6.1 for operation argument and result declarations. `Position` and `place` are not alternate FPF names for a declaration slot. |
 | **Ref** | Pointer | **Reference or identifier** whose RefKind is admitted by its direct reference pattern; a receiving assertion or relation-occurrence-description episteme may carry a field typed by that RefKind to designate an actual participant, but the reference, field, and participant remain distinct | Direct reference pattern; receiving episteme fields and UTS | `U.EntityRef`, `U.HolonRef`; episteme fields `…Ref : U.EntityRef`. `…Ref` never carries content and is never a ValueKind, SlotKind, or actual participant. |
 | **Series** | Conditional collection or structure label | Not an edition mechanism. Several exact `EpistemeEditionRelation` occurrences may be selected as a lineage structure only when one named receiving use depends on their organization; any selected edition collection and its membership remain separate | C.2.1 with A.22 for the selected structure and A.14 for any collection | Do not mint `U.EditionSeries`; order, shared title, or collection membership establishes no edition continuity. |
 | **edition selector** | Reference selector defined by its direct pattern | Optional only on a governed reference whose referent is one exact `U.Episteme` and whose direct reference pattern defines the selector; it selects an already recoverable edition and establishes neither episteme identity nor historical continuity | Direct reference pattern and C.2.1 | `signatureRef.edition` is admissible where A.6.0 defines that narrow selector. Do not infer a universal `<Thing>Ref.edition` property. |
@@ -163,7 +163,7 @@ IDs and instances: **flat with delimiters** chosen by the exact local naming sch
 
 #### E.10:8.3 - Prefix discipline
 
-**M-P1 (Reserved prefixes).** `U.` is reserved for U-kinds admitted under E.24.UK; `Γ_` for algebraic operators; `CAL, LOG, and CHR` for **pattern packages**. A local glossary, scheme, source label, or use never mints `U.*`.
+**M-P1 (Reserved prefixes).** `U.` is reserved for U-kinds admitted under E.24.UK; `Γ_` for algebraic operators (for the established time-selector use of `Γ_time`, see A.2.6 §8.2 and E.10.P); `CAL, LOG, and CHR` for **pattern packages**. A local glossary, scheme, source label, or use never mints `U.*`.
 
 **M-P2 (Edition and version markers).** Use a model-use marker only when A.1.1's direct model-use relations or a selected `BoundedModelUseStructure` require it. Select one exact episteme edition only through a typed reference whose referent is that `U.Episteme`, with a narrow selector defined at its reference-pattern locator. Do not attach an edition selector to an EntityOfConcern-side `Method`, Space, system, bare `Service`, or their references.
 

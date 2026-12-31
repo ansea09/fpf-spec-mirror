@@ -6,12 +6,12 @@ section_id: "B.1.3:11"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.3/B.1.3__012_relations.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.1.3 — Knowledge Aggregation (Γ_epist): Synthesis and Target-Scheme Compilation"
   - "B.1.3:11 — Relations"
-line_start: 47517
-line_end: 47528
+line_start: 47786
+line_end: 47797
 dependencies:
   - "A.1"
   - "A.10"
@@ -50,5 +50,5 @@ keywords:
 * **Used by:** B.3 assurance uses the aggregate's formal basis, scope, and support account, including any justified R calculation and mapping limitations; use C.11.DUA to appraise a demand for more evidence, C.19.2 for the effort of applying a method and C.11 for a local choice.
 
 > **One‑sentence takeaway.**
-> **Γ\_epist** preserves provenance, distinguishes what each source contributes, and combines support only as its meanings and dependencies warrant—returning a useful bounded synthesis when no common score is justified.
+> **Γ\_epist** traces each claim to its sources, combines their contributions as their meanings and dependencies warrant even without a common score, and tests what recipients can still infer and revise in their own terms.
 

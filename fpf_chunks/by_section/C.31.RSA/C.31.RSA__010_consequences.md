@@ -6,12 +6,12 @@ section_id: "C.31.RSA:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31.RSA/C.31.RSA__010_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.31.RSA — Reusable Structure Accounting"
   - "C.31.RSA:9 — Consequences"
-line_start: 86701
-line_end: 86715
+line_start: 87003
+line_end: 87017
 dependencies:
   - "A.10"
   - "A.19"
@@ -43,7 +43,7 @@ keywords:
 Benefits:
 
 - Reusable structure and bespoke residue become visible without a false architecture amount.
-- Practitioners get a cheap triage before accounting.
+- Comparing what each delivery used with what the next one needs can reveal the remaining local work before anyone counts a share (§4.0).
 - Report-only shares can guide repair without becoming proof.
 - Evidence reuse, work repeatability, interface grammar, and bounded exceptions can be separated instead of averaged.
 

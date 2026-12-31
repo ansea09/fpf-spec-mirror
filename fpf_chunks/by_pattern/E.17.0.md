@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.17.0.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.17.0 — Viewpoint and View Recognition for Multi-View Describing"
-line_start: 131659
-line_end: 132226
+line_start: 132120
+line_end: 132687
 dependencies:
   - "A.22"
   - "A.6.3"
@@ -40,7 +40,7 @@ keywords:
 
 **What this buys.** A description can be planned before its first instance exists. The author can select an adequate viewpoint or fix the concerns and rules for a new one. Once an episteme E is proposed as a view, the same fixed conformance test applies to a directly authored or derived E. The viewpoint and description retain their own identities.
 
-**First action.** For selection, identify what the reader must be able to distinguish for the question, explanation or decision at hand, then use §4.8 to choose the distinctions the description must preserve. Use §4.6 if a needed convention must be authored or revised. For recognition, recover candidate E through C.2.1, resolve the existing `U.ViewpointRef` to P, and read the rules fixed by P. The first result of that test is the conformance judgment below.
+**First action.** For selection, try answering the reader’s question with the information available to them. Look for changes that would affect the answer or its grounds yet leave that information unchanged. Use §4.8 to decide what the description must distinguish. Use §4.6 if a needed convention must be authored or revised. For recognition, recover candidate E through C.2.1, resolve the existing `U.ViewpointRef` to P, and read the rules fixed by P. The first result of that test is the conformance judgment below.
 
 **Result for the commission.** Select an existing viewpoint whose distinctions serve the use. An answer from an adequate description may suffice. When constructing a viewpoint, give its reference and fix the test a later author can apply. For recognition, identify episteme E and viewpoint edition P. If all P’s required conditions hold, E conforms to P and that same E is a `U.View`. Name any failed requirement that rules out this P. Preserve established conformance to other viewpoints. If the pair is unclear or the available interpretation settles neither result, report what remains unresolved.
 
@@ -94,7 +94,7 @@ A common error is using the wrong object to justify the next action. For example
 
 ### E.17.0:4 - Solution
 
-**Recognition test.** Identify the candidate episteme. Resolve the existing viewpoint episteme. Test their fixed conformance predicate. If it obtains, recognize the same episteme as a view; if it fails, name the failed rule and stop or repair. Add construction, selection, correspondence, evaluation, or publication only for the current use.
+**Recognition test.** Identify the candidate episteme. Resolve the existing viewpoint episteme. Test their fixed conformance predicate. If it obtains, recognize the same episteme as a view. If a rule fails, name it and stop or repair. If the pair is unclear or the test remains inconclusive, say what is missing (§4.4). Add construction, selection, correspondence, evaluation, or publication only for the current use.
 
 When the question concerns choosing what each account must show, use §4.8 before selecting a convention. If available conventions omit a needed distinction, §4.6 governs creating or revising one. For the question whether a particular account conforms to an already specified viewpoint, apply the following recognition test.
 
@@ -191,13 +191,13 @@ The F.18 NameCard for the direct conformance kind identifies its naming settleme
 | `TechLabel` | `EpistemeViewpointConformanceRelation` |
 | `PlainLabel` | `the episteme conforms to this exact viewpoint` |
 | `CandidateSet` | selected label, `EpistemeConformsToViewpointRelation`, `ViewpointConformanceRelation`, `ViewConformanceRelation`, `EpistemeViewpointGovernanceRelation`, `ViewpointGovernanceRelation`, `ViewMembershipRelation`, `viewpoint-to-description relation` |
-| `RejectedCandidates` | shorter conformance names hide a participant or assume view membership; governance collapses selection with semantic conformance; membership names the derived classification; the description placeholder narrows arbitrary episteme and omits the predicate. None is an alias. |
+| `RejectedCandidates` | `EpistemeConformsToViewpointRelation` names the same two participants and direction. Retain one public spelling for this predicate. Shorter conformance names hide a participant or assume view membership. The term governance collapses selection with semantic conformance; membership names the derived classification; the description placeholder narrows arbitrary episteme and omits the predicate. None is an alias. |
 | `SelectionRationale` | the selected Tech label names both participant kinds and the obtaining predicate without presupposing that E is already a `U.View` |
 | `BridgeRefs` | none; this naming settlement makes no semantic-correspondence or substitution claim |
 | `PublicRowStatus` | `current` |
 | `UnifiedTermRowRef` | `UTS.EpistemeViewpointConformanceRelation.FPFCore.2026-08-02` |
 | `LineageEntries` | the selected name replaces `viewpoint-to-description relation` without admitting that placeholder as a synonym or second public designation |
-| `RefreshCondition` | reopen only when either participant kind, the conformance predicate, direct occurrence identity, exact scheme/cell/basis/row reference, or repeated reader evidence changes; not for spelling preference, one reaction, layout, repackaging, or unchanged semantics |
+| `RefreshCondition` | reopen only when either participant kind, the conformance predicate, direct occurrence identity, exact scheme/cell/basis/row reference, or repeated reader evidence changes, or a permitted reading of the name in use points to a different participant or predicate (§4.4). A spelling preference, a reaction alone, layout or repackaging leaves the settlement in place |
 
 The card, label, candidate list, and former placeholder are naming evidence only. None is relation admission, occurrence identity, or proof of obtaining.
 
@@ -217,7 +217,7 @@ If E's claim content, EntityOfConcern, or effective scheme changes, C.2.1 identi
 
 #### E.17.0:4.6 - Author or revise a reusable viewpoint only when existing P cannot serve
 
-When authoring, use one self-contained viewpoint episteme P by default. Use the test in §4.6.2 for a convention structure. Continue to use an adequate existing P without reissuing it.
+For either form of a new viewpoint, derive the rules from what readers need to decide or explain. Test what they could still establish with all the omissions allowed together in each case (§4.6.1). To state these rules, use one self-contained viewpoint episteme P by default. Use the test in §4.6.2 for a convention structure. Continue to use an adequate existing P without reissuing it.
 
 **Two viewpoint-authoring tasks.**
 
@@ -226,7 +226,7 @@ When authoring, use one self-contained viewpoint episteme P by default. Use the 
 | A maintenance lead needs a viewpoint for short pump-status descriptions: the candidate must concern an admitted Pump, state operating state and observation time, cite the source reading, and may omit maintenance history. | One P about the admitted Pump kind carries those fixed concerns, allowed episteme kinds, completeness rule, admitted omission, and use frame. The lead can issue `U.ViewpointRef(P)` and immediately test candidate E. | Splitting the same four rules into constituent epistemes, C, Q, selected relations, and S adds objects and selection work but changes no reuse, comparison, maintenance, or conformance action. | The lead can check the description directly. No rule needs separate upkeep here. Use self-contained P without C, Q, S or A.22 selection. |
 | Several viewpoint editions reuse separately versioned measurement, reference-plane, and safety-terminology convention epistemes. A base-edition change must identify every dependent P requiring comparison or maintenance. | Copying those conventions into each P hides shared edition dependence and makes change-impact comparison manual. | Exact constituent editions, obtaining dependency relations, Q, and selected S make the shared organization and affected-P query recoverable. | The independently varying base edition changes the maintenance and comparison action; this is a valid convention-structure trigger. |
 
-The first row sets the ordinary architecture. The second demonstrates the narrower case in which structure pays for itself. Formality, assurance, or the wish to make a diagram does not trigger the second branch.
+One viewpoint can carry the entire test in the first row. In the second, check which interpretations or comparisons could change when a shared convention changes (§4.7). Formality, assurance, or the wish to make a diagram does not trigger the second branch.
 
 ##### E.17.0:4.6.1 - Author the smallest self-contained viewpoint episteme
 

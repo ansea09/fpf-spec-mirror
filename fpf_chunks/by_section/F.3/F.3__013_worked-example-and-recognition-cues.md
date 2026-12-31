@@ -6,12 +6,12 @@ section_id: "F.3:12"
 section_title: "Worked example and recognition cues"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.3/F.3__013_worked-example-and-recognition-cues.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.3 — Source-Local Sense Clustering"
   - "F.3:12 — Worked example and recognition cues"
-line_start: 146296
-line_end: 146337
+line_start: 146752
+line_end: 146793
 dependencies:
   - "A.11"
   - "A.7"
@@ -66,7 +66,7 @@ The namespace expansion supports the alias consolidation; the temporal-occurrenc
 
 #### F.3:12.5 - OWL 2
 
-**SubClassOf.** Claim: every instance of one class is an instance of another. Counterexample: `rdf:type` relates an individual to a class.
+**SubClassOf.** Claim: every instance of the first class expression is an instance of the second under the same interpretation. Counterexample: `rdf:type` relates an individual to a class.
 
 **EquivalentClasses.** Claim: two class expressions have the same instances under the OWL semantics. Counterexample: `owl:sameAs` is individual identity.
 

@@ -6,12 +6,12 @@ section_id: "B.5.TC:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TC/B.5.TC__010_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.TC — Compare Theoretical Accounts for a Question"
   - "B.5.TC:9 — Consequences"
-line_start: 55867
-line_end: 55870
+line_start: 56136
+line_end: 56139
 dependencies:
   - "B.5.RA"
   - "B.5.RR"
@@ -27,5 +27,5 @@ keywords:
 
 ### B.5.TC:9 - Consequences
 
-Contributors can now work on the missing mathematical operation, physical premise or computational approximation. Reuse the comparison while its grounds hold. A changed use can make a previously irrelevant distinction decisive.
+Contributors can choose a sufficient account, combine results whose premises hold together or locate the step at which a disagreement matters. That step can direct work on a missing operation, a disputed premise or the accuracy of an approximation. Reuse the comparison while its grounds hold. A changed use can make a previously irrelevant distinction decisive.
 

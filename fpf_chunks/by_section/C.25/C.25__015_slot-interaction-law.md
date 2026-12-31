@@ -6,12 +6,12 @@ section_id: "C.25:14"
 section_title: "Slot Interaction Law"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__015_slot-interaction-law.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:14 — Slot Interaction Law"
-line_start: 73790
-line_end: 73809
+line_start: 74067
+line_end: 74086
 dependencies:
   - "A.15"
   - "A.18"
@@ -45,7 +45,7 @@ Ask which contributors can vary independently and what relates them in this use.
 
 #### C.25:14.2 - Mechanism and status are gating slots
 
-Redundancy may be required for resilience and certification for publication. Check those prerequisites separately from measured performance.
+Check the governing rule or promise for any mechanism or status it requires separately from measured performance. A passing reading can leave such a prerequisite open, as with required redundancy for resilience or certification for publication.
 
 #### C.25:14.3 - Declare windows that affect the claim
 

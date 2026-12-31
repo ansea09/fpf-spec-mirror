@@ -6,12 +6,12 @@ section_id: "A.6.6:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.6/A.6.6__001_intro.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.6 — Base Declaration Discipline: Say What Something Depends On"
   - "A.6.6:intro — Intro"
-line_start: 28209
-line_end: 28224
+line_start: 28472
+line_end: 28487
 dependencies:
   - "A.10"
   - "A.14"
@@ -46,7 +46,7 @@ keywords:
 
 **Use this pattern when** a sentence says that one thing is calibrated to, based on, attributable to, constrained by, or otherwise usable relative to another, and the relation is still hidden by words such as *anchor*, *support*, *ground*, or *based on*.
 
-**First useful move.** When a broad word hides the relation, check what the passage says about each item and how it connects them (§4.7). For a claim of dependence, name the dependent and base, state the direct relation in an ordinary sentence, and apply that relation's own predicate to the current facts. Stop when this readable assertion answers the receiving question.
+**First useful move.** When a broad word hides the relation, check what the passage says about each item and how it connects them (§4.7). If a conclusion depends on a rule, follow the derivation or the choice of criterion back to the content used (§4.4a). For a direct relation, name the dependent and base, state the relation in an ordinary sentence, and apply its predicate to the current facts. Stop when this readable assertion answers the receiving question.
 
 **What goes wrong if missed.** An umbrella word hides the relation kind or reverses its participants. At the opposite extreme, a simple assertion is expanded into slots, witnesses, editions, and a new record even though no later use needs them.
 

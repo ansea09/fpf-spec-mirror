@@ -6,12 +6,12 @@ section_id: "C.29.1:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.1/C.29.1__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.29.1 — Mathematical Result Transfer"
   - "C.29.1:1 — Problem frame"
-line_start: 79526
-line_end: 79541
+line_start: 79810
+line_end: 79825
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -29,7 +29,7 @@ Mathematical Lens Use, C.29, covers choosing a mathematical account and returnin
 
 **What changes in practice.** Identify what the inputs to a familiar formula represent and check whether its conclusion still holds after the change. A first useful result can be an equality, a sufficient bound or two allowed cases that look the same in the new account yet give different answers. If each case requires its own exact answer, you have to tell them apart. If any one of several actions will do, try finding one that works in both. To guarantee success, it must work in every case the performer still cannot distinguish (§4.4). How much more would you need to know? A single comparison may suffice. You may also be able to answer a narrower question with the information you have.
 
-Will you need the answer only now, or again after an update? A summary that settles the question today may omit what you need to revise it. [Section 5.1](https://fpf.tools/C.29.1:5.1) shows how the number of possible updates changes what you have to retain.
+Will you need the answer only now, or again after an update? A summary that settles the question today may omit what you need to revise it. Try the same permitted sequence from two cases that look alike. If the same subsequent information can leave you needing different exact answers, distinguish the cases now (§4.4). [Section 5.1](https://fpf.tools/C.29.1:5.1) shows how the number of possible updates changes what you have to retain.
 
 **Ordinary non-use boundary.** Use a familiar result directly when the correspondence and its conditions are already established for the present use. A symbol rename or conversion under an established notation rule normally needs only A.6.3.RT. If the mathematical object or result is still missing, construct it in the relevant mathematical practice; C.29 helps choose the account and B.5 helps organize the missing reasoning. Transfer cannot provide an absent theorem by itself. If the mathematical relation is established but its physical interpretation or execution remains unresolved, use B.5.MPC to connect those contributions.
 

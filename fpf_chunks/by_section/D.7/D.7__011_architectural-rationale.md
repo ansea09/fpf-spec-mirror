@@ -6,12 +6,12 @@ section_id: "D.7:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.7/D.7__011_architectural-rationale.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "D.7 — Design a Service That Protects Those at Risk"
   - "D.7:10 — Architectural Rationale"
-line_start: 115301
-line_end: 115304
+line_start: 115754
+line_end: 115757
 dependencies:
   - "C.32.LCA"
   - "C.43"

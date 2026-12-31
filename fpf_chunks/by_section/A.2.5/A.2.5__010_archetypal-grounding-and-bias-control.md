@@ -6,12 +6,12 @@ section_id: "A.2.5:7"
 section_title: "Archetypal Grounding and Bias Control"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.5/A.2.5__010_archetypal-grounding-and-bias-control.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.2.5 — SystemRoleAssignmentStateRelation - Assignment-State Recognition for Work Admission"
   - "A.2.5:7 — Archetypal Grounding and Bias Control"
-line_start: 7748
-line_end: 7759
+line_start: 7911
+line_end: 7922
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -42,5 +42,5 @@ keywords:
 
 **Episteme boundary.** A representation or evidence episteme can describe or support a state claim.
 
-A familiar state label can obscure which condition the receiving work needs. For a planned operation, recover the predicate and when it must hold. To judge an actual assignment, recover its holder, predicate and actual state extent. Add the assertion and evidence-use relation needed for the receiving decision.
+A familiar state label can obscure which condition the receiving work needs. For a planned operation, recover the predicate and when it must hold. To judge an actual assignment, identify its holder and predicate and check the times or share the decision requires (§4.5). Trace the extent of a particular episode when that is the question (§4.3). Add the assertion and evidence-use relation needed for the receiving decision.
 

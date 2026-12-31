@@ -6,12 +6,12 @@ section_id: "F.1:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.1/F.1__007_bias-annotation.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.1 — Find and Select Sources for a Current Question"
   - "F.1:6 — Bias-Annotation"
-line_start: 145804
-line_end: 145812
+line_start: 146260
+line_end: 146268
 dependencies:
   - "A.10"
   - "A.7"
@@ -38,6 +38,6 @@ keywords:
 - **Arch:** The method keeps source roles explicit and the active cut small without claiming exhaustive coverage.
 - **Onto/Epist:** A source, edition, inspected passage, inaccessible lead, source claim, local meaning, source-cut episteme and representation remain different.
 - **Prag:** Direct use of one identified sufficient source is the cheap exit. Add an optional search route only when it can repair a consequential gap at acceptable effort.
-- **Did:** A one-screen representation protects working memory; detailed analysis stays with the receiving work.
+- **Did:** Put the contributions that need comparison in view together where possible. Leave the detailed analysis with the receiving work.
 - **Scope:** Practitioners use F.1 to find material and justify source selection. Truth, adequacy, semantic relations, synthesis, reliance and assurance remain receiving questions.
 

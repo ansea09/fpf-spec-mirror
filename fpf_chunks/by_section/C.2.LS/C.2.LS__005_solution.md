@@ -6,12 +6,12 @@ section_id: "C.2.LS:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.LS/C.2.LS__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.2.LS — Language-State Facet Profile: Publish Readings and Use Conditions Together"
   - "C.2.LS:4 — Solution"
-line_start: 60594
-line_end: 60635
+line_start: 60865
+line_end: 60906
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -74,7 +74,7 @@ Use the definitions of F, AE, CD and representation factors in §4’s cited pat
 When the receiving use relies on a threshold, make its condition and input readings recoverable from the profile or an applicable cited source. Do not describe hidden sub-levels of `F` when the issue is articulation, closure, a source or use condition, or the representation-factor bundle. Test a required relation under its direct predicate. An A.19 `CharacteristicSpacePredicate` retains its declared space, Characteristic and Scale bindings, domain and test under A.19:5.1.8; only declared Characteristic readings supply its slot values.
 
 #### C.2.LS:4.2.a - Local profile-reading witness
-Can a reviewer find the assessed edition, scope, facet selection, readings, any chart and relied-on source or use claims, here or in an applicable source? Can they recover the threshold and inputs for each use? Link informative notes and overlays to the explicit facets. Apply the governing test to each claimed move, Bridge, gate state or downstream result.
+Starting with the profile and the applicable sources available to the reviewer, identify the assessed edition, scope, facet selection, readings, any chart and relied-on source or use claims. For each use trace the threshold and its inputs to those materials, including the dependencies needed to apply it (§4.3). Link informative notes and overlays to the explicit facets. Apply the governing test to each claimed move, Bridge, gate state or downstream result.
 
 #### C.2.LS:4.3 - Composite readings
 Begin with the judgement hidden in the description. Could someone recover the question and every proposed answer yet still have no grounds for choosing among them? Compare what the expression distinguishes with what the evidence excludes. For a diagnosis, derive what you could observe under each explanation. Rule out an explanation when no prediction it permits fits the observations at the available precision. A clearer question may leave the same explanations open. New evidence can settle the choice without changing the original message. Assess the revised account separately. If the judgement depends on how the signal was encoded, examine that encoding at its source. The symbols a reader sees can be produced from different internal codes.

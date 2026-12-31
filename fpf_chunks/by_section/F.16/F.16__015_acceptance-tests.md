@@ -6,12 +6,12 @@ section_id: "F.16:14"
 section_title: "Acceptance tests"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.16/F.16__015_acceptance-tests.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
   - "F.16:14 — Acceptance tests"
-line_start: 151383
-line_end: 151405
+line_start: 151839
+line_end: 151861
 dependencies:
   - "A.10"
   - "A.15"
@@ -52,7 +52,7 @@ keywords:
 
 #### F.16:14.1 - Static conformance
 
-* **SCR-F16-S01 (recognition).** Can the reader see the question the example addresses and how its reasoning warrants the conclusion at the reach claimed? Where a contrast matters, the case brings out the relevant difference. An assignment meant to assess independent choice leaves that choice to the reader.
+* **SCR-F16-S01 (recognition).** Starting with the stated preparation and the page, recover the question and derive the conclusion at the claimed scope. Trace each needed step to those resources. Where a step is missing, check whether another available route supplies it. Where a contrast matters, the case brings out the relevant difference. An assignment meant to assess independent choice leaves that choice to the reader.
 * **SCR-F16-S02 (actual subjects).** Does the worked inference identify each decisive object in the terms of the general method and the field together? Can the reader trace how the relationship between those objects changes what to look for or conclude?
 * **SCR-F16-S03 (direct relations).** Does each decisive relation have the right participants and grounds? With an indicator rule missing, which conclusions still follow directly?
 * **SCR-F16-S04 (conditional F.9).** F.9 appears when the worked claim needs a test of semantic correspondence between local meanings with different interpretation bases. Any asserted Bridge must meet its predicate.

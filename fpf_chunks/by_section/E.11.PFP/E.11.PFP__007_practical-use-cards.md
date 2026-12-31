@@ -6,12 +6,12 @@ section_id: "E.11.PFP:section-006"
 section_title: "Practical-Use Cards"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.PFP/E.11.PFP__007_practical-use-cards.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.11.PFP — Framework Publication Form Profile for Markdown"
   - "E.11.PFP:section-006 — Practical-Use Cards"
-line_start: 129580
-line_end: 129719
+line_start: 130041
+line_end: 130180
 dependencies:
   - "A.3.2"
   - "C.29"
@@ -34,7 +34,7 @@ keywords:
 
 ### Practical-Use Cards
 
-<brief introduction to the selected cross-pattern examples and the questions they help answer>
+<brief introduction to the questions these cards help answer and the contributions readers will need together>
 
 #### <card key> — <plain title>
 
@@ -60,13 +60,13 @@ A card has zero or one expansion. Its compact portion ends after `Stop or return
 
 A product using cards declares a deterministic measure of compactness and two maxima, one for the mantra and one for the complete compact card. Choose a count that makes sense for the language. For example, the English FPF profile allows 80 whitespace-separated tokens for the mantra and 220 for the compact card. At the same count, one version may assume a prerequisite its reader has never learned.
 
-Show how to make the first choice the practitioner faces in the work. Try it with just the short form and the declared prerequisites. If a later decision needs a distinction that will not fit, say when to open the direct pattern or same-key expansion and defer that decision.
+Show how to make the first choice the practitioner faces in the work. Derive the grounds for that choice from just the short form and the declared prerequisites. Where a different first move is needed, show how to recognise when to make it. If a later decision needs a distinction that will not fit, say when to open the direct pattern or same-key expansion and defer that decision.
 
 `E.11` supplies the comparison and recall test. The product-specific E.4 pattern declares the selected keys and forms, with the measure and both limits for cards. Validation checks structure. It cannot decide which examples readers need or whether they cover the product.
 
 Use `First useful result or blocker` for this field in new entries. In existing publications, `First useful result or honest blocker` identifies the same field, with the same value and position; including both labels in one entry repeats the field.
 
-This profile keeps structural field keys in canonical English. A translation may translate surrounding prose and values and may add a human-readable gloss, but it does not silently replace or reorder the field keys. A translated structural-key profile needs a separately selected recovery and checking rule. Test translated and low-tool publications with actual readers and navigation tools rather than treating English parser success as accessibility evidence.
+This profile keeps structural field keys in canonical English. A translation may translate surrounding prose and values and may add a human-readable gloss, but it does not silently replace or reorder the field keys. A translated structural-key profile needs a separately selected recovery and checking rule. For a translation or a low-tool copy, follow the labels, instructions and returns using only the language, aids and navigation operations available there. Show how to recover the intended target and the grounds for the same first choice. For claims about actual access, check the tools in use and available evidence of how the intended readers navigated. Seek further observations when a consequential question about their use remains open.
 
 #### E.11.PFP:4.4 - Keep support units and adjacent products distinct
 
@@ -78,7 +78,7 @@ Examples include a source registry, MethodDescription collection, decision-suppo
 
 One outer presentation carrier may expose several products. Give readers the choice at entry. For a framework with an accompanying course, can a practitioner reach the Method and its grounds without working through a lesson? Can a learner reach the practice and feedback the course promises? Each product keeps its own identity, edition or state, form, access, and any separately established status or maintenance relation. Apply this profile to the FPF, DPF, or LPF constituents. A catalogue, evidence package, guide, service, programme, or other non-framework product uses the form selected for its own kind.
 
-DRRs, build manifests, quality runs, digests, logs, and campaign state are process or maintainer evidence by default. A selected public use can justify a separate reader product or a public explanation drawn from that evidence. Publish durable use-changing reasons in the whole account or the relevant pattern; keep the dated decision, review, and release history in their records.
+DRRs, build manifests, quality runs, digests, logs, and campaign state are process or maintainer evidence by default. A selected public use can justify a separate reader product or a public explanation drawn from that evidence. Publish durable use-changing reasons in the whole account or the relevant pattern. Keep the dated decision, review, and release history in their records. When readers use a release note to find out what they can now do, point to the changed reasoning or operation and explain its effect on their work. If the change was confined to an illustration, say which step it helps them follow (E.11 §4).
 
 
 #### E.11.PFP:4.5 - Check syntax and product truth at the right boundary
@@ -98,7 +98,7 @@ Check Markdown grouping with a focused source-hazard scan and a parser-backed re
 
 The product-specific check compares every visible cue with the exact edition or relation record from which it was projected and checks the product-specific body, reference tail, and any pinned compact-front shape. A syntax-valid but unresolved value fails there. A field absent from the public opening is not a form defect unless a selected reader use and product-specific rule require it.
 
-A reader also follows the twelve content questions in section 4.7 to their public answers. A link or heading proves only that a target exists; reading establishes whether it answers the question at the claimed scale and preserves direct use. Reuse unchanged answers and current matching results. This content reading belongs to the selected authoring or publication question; the common form adds no separate release procedure.
+For each of the twelve questions in §4.7, follow the public route. Derive the answer at the claimed scale from what is available there and the stated preparation, or identify the missing grounds. Start also at the individual pattern and check which answers remain available directly. Reuse unchanged answers and current matching results. This content reading belongs to the selected authoring or publication question; the common form adds no separate release procedure.
 
 Neither check decides framework scale from pattern count. Report `pattern_count = 1` as a diagnostic. Use E.4, E.4.PFAD, E.4.DPF.DA, E.11, E.21, and the applicable subject patterns to judge whether the result is a usable pattern language for its declared field and first use.
 
@@ -162,7 +162,7 @@ When two entries compare models of the same subject for the same inquiry, use B.
 
 A pattern can participate in several profiles, and a profile can draw on several contributions. Describe this structure through the relations that hold.
 
-For a mathematical view, start with the question about the language. For instance, which instructions can a reader reuse unchanged when switching profiles? For each profile identify who acts, under what circumstances and which actions the profile recommends, prescribes or permits. To compare two prescriptions, try following one in a situation covered by the other. Could an action or omission conform to one and violate the other? Check both directions. Count prescriptions as the same for this comparison only when their scope, force and permitted choices agree. Inclusion orders the resulting sets but cannot distinguish profiles with identical sets. To find reusable instructions, start with what both profiles prescribe. Check what each instruction assumes about the work, who will use it and what result it gives under the new conditions. The same instruction can also satisfy different prescriptions. State which objects and relation you model and use the applicable mathematics. Use `C.29` only when a separate question about choosing, transferring, or relying on that mathematical representation remains.
+For a mathematical view, start with the question about the language. For instance, which instructions can a reader reuse unchanged when switching profiles? For each profile identify who acts, under what circumstances and which actions the profile recommends, prescribes or permits. To compare two prescriptions, try following one in a situation covered by the other. Could an action or omission conform to one and violate the other? Check both directions. Count prescriptions as the same for this comparison only when their scope, force and permitted choices agree. Inclusion orders the sets of prescriptions but cannot distinguish profiles with identical sets. To find reusable instructions, take an instruction from one profile and work out what someone following it could do or omit under the other profile. Check its assumptions, the choices it leaves open and the result against what the second profile requires wherever you propose to reuse it. If only some of those choices work, identify the restriction needed. Different prescriptions can admit the same instruction. State which objects and relation you model and use the applicable mathematics. Use `C.29` only when a separate question about choosing, transferring, or relying on that mathematical representation remains.
 
 A partial order is reflexive, antisymmetric and transitive. In a lattice each pair also has a least upper bound and a greatest lower bound. Multiple parentage or overlapping membership alone establishes neither. Keep that mathematical representation distinct from the Methods and their subject-side relations.
 

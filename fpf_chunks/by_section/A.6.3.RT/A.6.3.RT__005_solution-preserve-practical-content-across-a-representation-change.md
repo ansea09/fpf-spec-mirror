@@ -6,12 +6,12 @@ section_id: "A.6.3.RT:4"
 section_title: "Solution — preserve practical content across a representation change"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT/A.6.3.RT__005_solution-preserve-practical-content-across-a-representation-change.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.3.RT — Representation Transition: Change Representation of the Same EntityOfConcern"
   - "A.6.3.RT:4 — Solution — preserve practical content across a representation change"
-line_start: 22498
-line_end: 22700
+line_start: 22669
+line_end: 22871
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -51,16 +51,16 @@ keywords:
 
 #### A.6.3.RT:4.1 - Ordinary representation move
 
-Start with the supplied target if there is one. With only a representation, compare the same mark or connection in other positions or nearby material. Try a reading that fits those uses. Where possible, trace how it was made and what someone does with it. Try changing it in a copy. Apply each plausible reading and look for a difference in what someone would do or observe. Check the intended meaning against the source convention and actual performance against the work or its traces. Without that link, offer the reading as a proposal and identify an observation that could test it. Keep supported alternatives and the question they raise (§5.2.b, A.6.3.RT.OE §4.1.1). Build or repair only what the intended use requires.
+Start with the supplied target if there is one. With only a representation, compare the same mark or connection in other positions or nearby material. Try a reading that fits those uses. Where possible, trace how it was made and what someone does with it. Try changing it in a copy. Apply each plausible reading and look for a difference in what someone would do or observe. Check the intended meaning against the source convention and actual performance against the work or its traces. Where the intended meaning remains open, give the conclusions under the supported readings. Look for a convention, source claim or record that would decide between them. A reading you devise remains a proposal. Keep supported alternatives and the question they raise (§5.2.b, A.6.3.RT.OE §4.1.1). Build or repair only what the intended use requires.
 
-1. What does the user need to compare, inspect, traverse, calculate, communicate or replay? Can they read the notation?
+1. What does the user need to compare, inspect, traverse, calculate, communicate or replay? Which conventions do those steps use? Identify the ones already available, the ones to explain and any you have to assume.
 2. Locate the source. Recover the givens and unfinished work, including constraints, claims, commitments, uncertainties and references that matter. Keep unknowns visible.
 3. For an open question, try arranging the material by time, source or participant and follow a gap or unexpected grouping (A.6.3.RT.OE §4.1.1). For a given question, try an operation the reader already uses for a similar result. Trace it back to its inputs. What would the inputs have to mean for that result to answer the question? Can you obtain them from the source without already knowing the answer?
 4. Choose the form and medium. Arrange the inputs so the user can [recognise and combine them](https://fpf.tools/A.6.3.RT.OE:4.3). Show how to form and read the expression, including any unfamiliar use of position, timing or marks. For a physical arrangement or learned representation, what warrants the reading here?
 5. Compare with the source. What survived? What stands out, moved, disappeared or became harder to recover? Which apparent links did the representation introduce?
-6. Follow the operation through to the conclusion or decision the user needs. For a general claim, show how it follows from the subject rules under the stated conditions. Where a trial can settle a remaining question about use, perform the operation under the conditions that matter. Which part of the arrangement helped or got in the way?
+6. From the givens, reading conventions and assumed skills, show how to perform each operation up to the required conclusion or decision. Check why it works over the stated range. For a question about actual performance, inspect comparable work first. Try the operation under the intended conditions only if the remaining question calls for an observation that can settle it. What part of the arrangement helped or got in the way?
 7. Describe changes in the representation and reasoning medium where they affect use or invite a stronger reading.
-8. State the supported use. What might a reader plausibly infer from the source or the representation that would change their action without grounds? Where that risk matters, say where to stop or what to reopen and when.
+8. State the supported use. Follow each plausible reading of a decisive mark or connection into the action it would suggest. Which actions lack support in the source and other available grounds? Where that risk matters, say where to stop or what to reopen and when.
 
 For a supplied target a grounded judgement can suffice. For a new one provide the target and its note. Credit the givens for preserved claims. A new finding about the same subject needs grounds in the construction, observation or argument that produced it.
 
@@ -189,11 +189,11 @@ Both profiles retain the same EntityOfConcern. A correspondence by itself establ
 
 #### A.6.3.RT:4.4 - Recurring moves and useful deltas
 
-**Who chose the correspondence?** Follow one claim into the new form. What does a new edge mean and which way does it point? Does the source warrant that reading? Hold the new representation fixed and vary [what it omits, including joint changes](https://fpf.tools/B.5.MR:4.2.2). Could the answer change? Check which choices the instructions left open and what the performer did.
+**Who chose the correspondence?** Follow one claim into the new form. Trace a connection the reader might infer from a mark, its position or the way items are grouped. What does it relate, and in which direction? Does the source warrant that reading? Hold the new representation fixed and vary [what it omits, including joint changes](https://fpf.tools/B.5.MR:4.2.2). Could the answer change? Check which choices the instructions left open and what the performer did.
 
 For example, one row per report may turn a second assessment into a second trial. If the next designer must regroup trials, recover which reports concern each trial (A.6.REL §4.2.1) and which features can affect the new test. A supplied table can already embody those choices. Trace a match back to the rule used and who chose it. For changing totals see C.29.1 §§4.4.1–4.4.2. For a change of notation or a diagram, show how to inspect an argument position or follow a dependency. Describe changes in salience, topology, apparent authority, calibration, interaction or use of signs where they affect the work.
 
-**What did I gain?** From the same starting material, can you [replace each new operation](https://fpf.tools/C.39:4.3.4.8) by familiar ones in the previous medium? If each replacement preserves what the user can observe, choose and do next, including on failure, you can reproduce any finite construction by replacing one step after another. The new arrangement may still help you discover the method or finish on time. Compare the work of finding, preparing, using and maintaining the inputs. A failed replacement identifies a step to investigate. Another way to the same result may remain.
+**What did I gain?** From the same starting material, can you [replace each new operation](https://fpf.tools/C.39:4.3.4.8) by familiar ones in the previous medium? Match the starting states. From every reachable match, show how to choose and carry out the replacement with the means and information then available. Preserve what users and the remaining operations can observe, choose and do, including on failure and reuse. Check that the replacement finishes where required and that the states still correspond after each possible outcome. Each replacement then supplies the start for the next in any finite construction in scope. The new arrangement may still help you discover the method or finish on time. Compare the work of finding, preparing, using and maintaining the inputs. A failed replacement identifies a step to investigate. Another way to the same result may remain.
 
 #### A.6.3.RT:4.5 - Preservation, loss, decode, and composition
 
@@ -219,7 +219,7 @@ What does silence about a condition mean? An extract may leave joint operation t
 
 ##### A.6.3.RT:4.5.c - Decode-mediated entry
 
-For a decoder, recover the source about the same concern, the decoding or access relation and evidence of recovery for this use. Which comparison could the decoder itself have supplied? Trace the answer back through the decoder to its inputs and learned or supplied rules. Could the same decoder obtain it without the feature credited to the encoder? Where a comparison is possible, vary the decoder while holding the encoded material fixed. With the decoder fixed, try changing the relevant input distinction while keeping other clues comparable. Identify what each change actually tests. A successful reading alone cannot locate that ability in the encoder.
+For a decoder, recover the source about the same concern, the decoding or access relation and evidence of recovery for this use. Which comparison could the decoder itself have supplied? Trace the answer back through the decoder to its inputs and learned or supplied rules. Could the same decoder obtain it without the feature credited to the encoder? Where the rules are known, derive what can be recovered with and without that feature. For actual behavior, use available records first. If further evidence is needed, consider varying the decoder with the encoded material fixed, or varying the relevant input with the decoder fixed and other clues comparable. Identify what each change could establish before running a comparison. A successful reading alone cannot locate that ability in the encoder.
 
 A latent region, embedding, probe, rendering or publication may suggest where to look. Bound use by the evidence (§4.1). Some readings remain exploratory, report-only or unavailable. For exact reliance establish C.2.1 identity at both ends and recover `v` and its source dependencies (§4.2).
 

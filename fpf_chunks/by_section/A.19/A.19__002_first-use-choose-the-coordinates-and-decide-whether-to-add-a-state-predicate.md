@@ -6,12 +6,12 @@ section_id: "A.19:0"
 section_title: "First use: choose the coordinates and decide whether to add a state predicate"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19/A.19__002_first-use-choose-the-coordinates-and-decide-whether-to-add-a-state-predicate.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19 — CharacteristicSpace: Coordinates, State Predicates and Dynamics Hook (A.CHR‑SPACE)"
   - "A.19:0 — First use: choose the coordinates and decide whether to add a state predicate"
-line_start: 40273
-line_end: 40298
+line_start: 40542
+line_end: 40567
 dependencies:
   - "A.10"
   - "A.15"
@@ -50,7 +50,7 @@ keywords:
 
 ### A.19:0 - First use: choose the coordinates and decide whether to add a state predicate
 
-Begin with the conclusion or action for which someone needs the space. Identify the subject. Which facts does the rule or argument for that conclusion or action depend on? If the grounds are unclear, ask a practitioner to show how they would reach the conclusion or choose the action in the work at hand. For a joint result, trace the required contributions, transfers and shared constraints in the design or the work (C.39.SA §4). Try changing what the conditions of use leave open. Which differences could change the answer or its grounds? Propose characteristics that would reveal them (A.17). When the question concerns a whole, a part, or their interaction, decide which of those subjects each proposed Characteristic describes. A total can answer a question about the whole while leaving the distribution among its parts undetermined. If the question relates several kinds of holon, choose the relevant span of parts and wholes for each kind. Decide what the model at each scale must distinguish. To explain a relation between scales or a joint result, identify what connects the models and which conditions must hold across them. A model of each part can suffice for a local decision while omitting a condition on their joint operation.
+Begin with the conclusion or action for which someone needs the space. Identify the subject. Which facts does the rule or argument for that conclusion or action depend on? If the grounds are unclear, trace the conclusion back through its premises or the action to what must make it possible and appropriate. Use the applicable rules, design or records of the work. If a link is still missing, ask a practitioner how they would justify that step and check the proposed grounds. For a joint result, trace the required contributions, transfers and shared constraints in the design or the work (C.39.SA §4). Try changing what the conditions of use leave open. Which differences could change the answer or its grounds? Propose characteristics that would reveal them (A.17). When the question concerns a whole, a part, or their interaction, decide which of those subjects each proposed Characteristic describes. A total can answer a question about the whole while leaving the distribution among its parts undetermined. If the question relates several kinds of holon, choose the relevant span of parts and wholes for each kind. Decide what the model at each scale must distinguish. To explain a relation between scales or a joint result, identify what connects the models and which conditions must hold across them. A model of each part can suffice for a local decision while omitting a condition on their joint operation.
 
 **Choose the coordinates.** For each proposed slot, try leaving it out. If the user already compares or calculates something, try doing it with the remaining coordinates. For a new use, walk through the work with that slot hidden. Vary its value as far as the remaining facts allow and trace what the user could still establish or do (A.3.1 §4.1). If you can do without that slot, try the remaining set before dropping another. Two readings may each supply the same missing fact. To check the collection, hold all the proposed coordinates fixed. Look for two configurations possible in the intended use that agree on every coordinate yet call for different conclusions or different grounds. If you find them, trace the difference back to a property or relation that would settle the question. Include it in the account or narrow the use. An applicable rule can also establish directly that the retained coordinates suffice. Specify each chosen Characteristic, its subject or input roles, its Scale and admissible values. Shared constraints can make combinations of individually admissible values unreachable.
 

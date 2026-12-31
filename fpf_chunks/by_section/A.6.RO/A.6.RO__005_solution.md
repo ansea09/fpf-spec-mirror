@@ -6,12 +6,12 @@ section_id: "A.6.RO:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RO/A.6.RO__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.RO — Choose Which Reporting Options to Offer Together"
   - "A.6.RO:4 — Solution"
-line_start: 19038
-line_end: 19157
+line_start: 19209
+line_end: 19328
 dependencies:
   - "A.4"
   - "A.6"
@@ -26,7 +26,7 @@ keywords:
 
 #### A.6.RO:4.1 - What must the reports let someone do?
 
-Start with one recipient at one decision. Give them what they will know then, including anything they can establish without these reports. Allow time to use it. Try to finish their work. What counts as success?
+Start with one recipient at one decision. Work from the information available to them then, including anything they can establish without these reports. Allow time to use it. Try to finish their work. What counts as success?
 
 * **Give an exact answer.** In each covered case, what is the answer? Include whether the test applies if the recipient must recognise that too.
 * **Keep the findings the old evidence warranted.** For each covered course of events, compare each possible old record with every new record that could replace it on that course. Include the other evidence each reader could use in time. Evaluate the two records separately. What did the old one establish? The new one must rule out every alternative in which that finding would be wrong or its test inapplicable, even if the old evidence settled nothing in that alternative ([A.4 §4.2](https://fpf.tools/A.4:4.2)). Repeat for all the findings to be preserved. If the record must also show **whether the earlier reader could tell**, ask that further question about the earlier evidence. [See §5.1](https://fpf.tools/A.6.RO:5.1).
@@ -82,7 +82,7 @@ If a group has no message left, try each case in it separately. If even one has 
 
 **Which rules can we offer if the recipient may adapt?** Hold the other parties' offers fixed. The recipient must be able to give an exact answer in every case. Consider a finite list of options for one supplier. The recipient will know the list agreed. We may offer any nonempty selection containing all the mandatory options. Each retained option can be used in every case. Adding an option does not change what can happen under the others, which of those performances the recipient can tell apart or the answer required on any of them.
 
-1. For each option, take all the performances in which this supplier uses it. Include every choice the other parties could make. Give the recipient only what they would know in use. This comparison does not require offering the option on its own. If two such performances can give the same evidence and require different answers, rule out that option.
+1. For each option, take all the performances in which this supplier uses it. Include every choice the other parties could make. For each performance derive what the recipient could know in time from the evidence available in use. This comparison does not require offering the option on its own. If two such performances can give the same evidence and require different answers, rule out that option.
 2. Compare the survivors in pairs. Could the same evidence require different answers depending on which of the two the supplier chose? If so, keep at most one. When the recipient can always identify the choice in time, this second test rules out nothing.
 3. Start with the options you must retain. If you have already ruled one out or two of them conflict, change the arrangement. Otherwise try the other survivors in turn. Add one whenever it conflicts with none kept so far. You need a nonempty list.
 
@@ -109,7 +109,7 @@ Find a conflict by §4.2. For an answer you can use just the two performances th
 Keeping every one of those options would keep every performance in the conflict. So:
 
 1. Try withdrawing **one** of those options that you are free to withdraw. Allow for the change at every use of the report. Keep at least one option for each supplier and a way to meet the terms in every required case.
-2. Test the remaining choices together. If a conflict remains, use it to find what else to withdraw. If there is no permitted withdrawal, return to an earlier choice and try another. If nothing conflicts, try the resulting agreement in the work (§4.6).
+2. Test the remaining choices together. If a conflict remains, use it to find what else to withdraw. If there is no permitted withdrawal, return to an earlier choice and try another. If nothing conflicts, check from the procedures, timing and means available whether the parties could use the agreement (§4.6).
 3. To find all the agreements to which you cannot add another option, try each possible withdrawal in turn at each conflict and discard any successful result contained in another. Stop pursuing smaller lists once the present one succeeds on the evidence test. To minimise cost or meet a separate operating limit, consider smaller lists too if they could improve the result.
 
 Each withdrawal shortens a list. Any agreement that would work by withdrawal alone must make at least one of the withdrawals offered at the first conflict. The same argument applies at the next one. Thus the search can reach that agreement or a larger one that still passes the evidence test. To conclude that none will work, cover every alternative by argument or a feasible complete check. A single conflict involving only required options can settle that question at once.
@@ -122,7 +122,7 @@ If you can limit **combinations** instead, try the same reasoning with each comp
 
 #### A.6.RO:4.6 - Can we use the agreement?
 
-**Who should receive the notice?** Find the answer or action that needs the distinction (§4.2). Who must supply it? That participant must be able to tell which response to give. Someone following the resulting instruction may need only the instruction. When several parties choose, [try the proposed distribution of information](https://fpf.tools/C.26.3.OR:4.5) before relying on what they could learn together. Give each party the choices it would actually have.
+**Who should receive the notice?** Find the answer or action that needs the distinction (§4.2). Who must supply it? That participant must be able to tell which response to give. Someone following the resulting instruction may need only the instruction. When several parties choose, [try the proposed distribution of information](https://fpf.tools/C.26.3.OR:4.5) before relying on what they could learn together. For each party derive a rule using only the choices and information available to it, and check the joint result.
 
 * **Who can tell when to report more?** Find a provider who could observe the difference in time. Try adding a sign only on the occasions that need it. If the provider cannot tell those occasions apart from others, it must use the same rule for all of them. Try sending the sign more often, arranging an earlier indication or changing who reports. If the terms also forbid an unnecessary notice, check that the provider can tell **when** it is required. Rely on silence as a distinct notice only if the recipient can distinguish it from loss, delay and other reasons for hearing nothing. Otherwise keep every explanation still possible. Even then the absence can rule out a case in which a call would certainly have arrived ([C.26.3.OR §4.6](https://fpf.tools/C.26.3.OR:4.6)). Ask [who else could learn what](https://fpf.tools/D.7:4.4).
 
@@ -135,7 +135,7 @@ If you can limit **combinations** instead, try the same reasoning with each comp
   If the provider knows all that other evidence in time and knows the required exact answer, the count simplifies for finite cases. For each body of other evidence, count the different answers still possible. At least that many distinct outcomes are needed or two different answers would look alike. Number the answers separately within each group of cases sharing that evidence. Both parties know which numbering applies. With all assignments allowed, the largest count suffices, since the same numbers can serve again in every other group (§5.1).
 
   If some notices are forbidden or would disclose too much, test the **whole assignment**, including what bystanders could learn. Splitting a group can break a promise of confidentiality. If sending a notice competes with acting on it, compare [what can be done within the shared reserve](https://fpf.tools/C.26.3.OR:4.6).
-* **Can the recipient carry out the decision?** Try the actual instructions or program with every permitted combination. Allow time to identify the reports, compare them and act. If a commitment has to be made earlier, or someone else has to decide later, choices that work separately may be incompatible. Work back from what [must remain possible](https://fpf.tools/C.39:4.3.4.12) and check the choices together, including any reliance on the same people or equipment. Even after different starts, [each participant needs a rule they can follow on their own evidence](https://fpf.tools/C.32.LCA:4.4.2).
+* **Can the recipient carry out the decision?** Trace what the actual instructions or program allow for every permitted combination. A common argument can cover many combinations. To establish actual performance, use records of the work and seek further observation only if it could resolve a material gap. Allow time to identify the reports, compare them and act. If a commitment has to be made earlier, or someone else has to decide later, choices that work separately may be incompatible. Work back from what [must remain possible](https://fpf.tools/C.39:4.3.4.12) and check the choices together, including any reliance on the same people or equipment. Even after different starts, [each participant needs a rule they can follow on their own evidence](https://fpf.tools/C.32.LCA:4.4.2).
 * **Does changing the offer change the work?** If the choices alter the possible events, the evidence from retained options or the resources for using it, derive [what could happen under each arrangement](https://fpf.tools/A.3.3:4.4.1) afresh. A conflict under one arrangement need not persist under another (§5.3).
 
 Find who can revise the terms and establish what has actually taken effect. On a further change, return to the distinctions that relied on the changed report. Could a new option be confused with one still in use? Could a new question require an observation the provider is about to stop making?

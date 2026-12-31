@@ -6,12 +6,12 @@ section_id: "A.6.7:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.7/A.6.7__001_intro.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.7 — MechSuiteDescription — Shared Conditions for Joint Use of Distinct Mechanisms"
   - "A.6.7:intro — Intro"
-line_start: 28650
-line_end: 28687
+line_start: 28913
+line_end: 28950
 dependencies:
   - "A.21"
   - "A.6.1"
@@ -43,7 +43,7 @@ keywords:
 > **Status:** Stable.
 > **Normativity:** Normative [A] (Core).
 
-**Use this when.** You need several distinct mechanism declarations to serve one or more uses under shared conditions. Work back from what the users must obtain to the contracts that supply it. Cite their governing specifications and state an order where one operation depends on another being performed first.
+**Use this when.** You need several distinct mechanism declarations to serve one or more uses under shared conditions. Work back from what the users must obtain to the contracts that supply it. Follow the results forward from the available inputs. Can the contracts supply what the users need together? Establish what must agree across operations (§4.2) and what happens if one cannot proceed (§4.4). Cite their governing specifications and state an order where one operation depends on another being performed first.
 
 **First useful result.** The distinct member declarations, their joint conditions and required specification references are recoverable. Each declared protocol step also resolves to one member declaration edition and one operation in that declaration. Two implementations of the same declaration do not become two members.
 

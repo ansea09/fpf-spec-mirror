@@ -6,12 +6,12 @@ section_id: "C.26.1:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.1/C.26.1__010_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.26.1 — Probe-Coupled Boundary Interaction"
   - "C.26.1:9 — Consequences"
-line_start: 74834
-line_end: 74839
+line_start: 75111
+line_end: 75116
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -41,7 +41,7 @@ keywords:
 
 ### C.26.1:9 - Consequences
 
-The team can now tell which boundary decision the evidence supports. An agreement reached in a workshop may settle tomorrow’s rule even while earlier practice remains open. A dashboard can support a readiness judgement at sampling while its publication changes the next response.
+Reconstructing when an interaction affected the subject lets the reader distinguish evidence about an earlier state from evidence of a change. A conclusion holds across the histories that fit the record, or needs a fact that separates them (§4.4). An agreement reached in a workshop may settle tomorrow’s rule even while earlier practice remains open. A dashboard can support a readiness judgement at sampling while its publication changes the next response.
 
 Dashboards, workshops, surveys, API reads and messages remain useful. A supported probe effect changes only the readings it affects; an unresolved effect limits the dependent conclusion.
 

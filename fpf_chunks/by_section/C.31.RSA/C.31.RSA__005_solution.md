@@ -6,12 +6,12 @@ section_id: "C.31.RSA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31.RSA/C.31.RSA__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.31.RSA — Reusable Structure Accounting"
   - "C.31.RSA:4 — Solution"
-line_start: 86404
-line_end: 86550
+line_start: 86706
+line_end: 86852
 dependencies:
   - "A.10"
   - "A.19"
@@ -139,11 +139,11 @@ RSA is useful because it points to relocation and repair actions:
 | Situation | Repair direction |
 | --- | --- |
 | Repeated delivery work contains structure that is not explicit in the work or method description being used. | Identify who could reuse the rule and the work saved. Compare that gain with the cost of making it explicit, maintaining it and handling variations before changing a `MethodDescription` or work arrangement. |
-| Repeated interface exceptions are handled one by one. | Trace what the two sides exchange in the affected installation. Try the exchange without the adapter to find what would fail. Check any rules governing the connection. Keep a local adapter when it resolves the mismatch economically and its use is allowed. Consider a shared interface change when it would serve the affected configurations and its migration and conformance costs are justified. A.6.M governs the module-interface relation. |
+| Repeated interface exceptions are handled one by one. | Trace what the two sides exchange in the affected installation. Identify what makes this exchange possible despite the mismatch. Trace what would fail without that local change, such as an adapter. Check any rules governing the connection. Keep a local adapter when it resolves the mismatch economically and its use is allowed. Consider a shared interface change when it would serve the affected configurations and its migration and conformance costs are justified. A.6.M governs the module-interface relation. |
 | An undocumented dependency crosses module or view boundaries. | Try varying one choice. Trace which other parts or uses would then need a different choice, a fresh check or a change of work. Make the dependence explicit, move the boundary, relate the two descriptions or say when to return to the source. |
-| Evidence is recreated for each instance. | Identify which claim, configuration and conditions the earlier evidence covers. Reuse the result where it still answers the question. For an uncovered condition, the same procedure may generate new evidence. |
+| Evidence is recreated for each instance. | Identify which claim, configuration and conditions the earlier evidence covers. Reuse the result where it still answers the question. Check separately which observations or trials are due for this instance. The same procedure may serve for these or for conditions the old evidence did not cover. |
 | Regulatory or safety-case residue remains one-off. | Split reusable argument structure from context-specific exception; apply B.3 to the assurance claim, including a claim about safety-case support, and G.6 when a citable provenance path is needed. |
-| Compression hides needed distinctions. | Take what the recipient has to establish or decide. Vary what the summary omits about the deliveries while keeping that summary fixed. Where the answers or their grounds differ, include the missing information or show how to retrieve it in time. Use C.29 when choosing or transferring the mathematical representation, or relying on its result, leaves an unresolved question. |
+| Compression hides needed distinctions. | Take what the recipient has to establish or decide. Vary what the summary omits about the deliveries while keeping that summary fixed. If one choice suffices, look for a choice and justification that work across the remaining possibilities (§4.0). If the recipient needs the exact differences, or no such common choice will do, include the missing information or show how to retrieve it in time. Use C.29 when choosing or transferring the mathematical representation, or relying on its result, leaves an unresolved question. |
 | Bespoke residue protects necessary local variation. | Keep it as a bounded exception with its use conditions and the limits on relying on it. |
 
 Where would the work of accommodating a variation move, who would do it and what would that change for the recipient?

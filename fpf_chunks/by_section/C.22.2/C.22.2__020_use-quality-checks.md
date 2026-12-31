@@ -6,12 +6,12 @@ section_id: "C.22.2:19"
 section_title: "Use-Quality Checks"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.2/C.22.2__020_use-quality-checks.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.22.2 — ProblemCard"
   - "C.22.2:19 — Use-Quality Checks"
-line_start: 72637
-line_end: 72640
+line_start: 72914
+line_end: 72917
 dependencies:
   - "A.10"
   - "A.15"
@@ -58,5 +58,5 @@ keywords:
 
 ### C.22.2:19 - Use-Quality Checks
 
-Can someone recognize the situation before having to classify the relations? Try putting the Thin form (§2.1) on one page. Keep additional fields only where they change the next step. Can the recipient tell which of the uses in §2.1 they can support, what may go into P2W, and where they must turn for a separate decision?
+Try putting the Thin form (§2.1) on one page. Before using the relation names, trace the signal to the work affected and what matters there. For each proposed next use, work back from its first step to the facts, grounds and meanings it needs. Locate them in the card, the sources the recipient can consult or the practice they know. If two readings remain, follow each into that step (§2.2). Keep additional fields where they change what can be done or justified. State what can go into P2W and which decisions still belong elsewhere (§§2.3, 23).
 

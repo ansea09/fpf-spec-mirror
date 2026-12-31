@@ -6,12 +6,12 @@ section_id: "E.4.CM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.CM/E.4.CM__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.4.CM — Develop Connected Methods as Framework Contributions"
   - "E.4.CM:4 — Solution"
-line_start: 116489
-line_end: 116788
+line_start: 116942
+line_end: 117241
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -83,7 +83,7 @@ C.39:4.3.1 supplies the general distinctions among result use, continuation, Met
 
 Choose the composition scales and levels of model abstraction for the reader's decision with C.39.SA:4. Which operations form the Method? Which performances made up this job? Which premises support its conclusion? A system performs the Work, the Work can enact the Method, and a report can describe it. Trace the parts and the enclosing whole for each kind that matters. For each model ask which possible arrangements it must distinguish. A limit on total hours bounds the hours of each constituent job when the total includes each on the same basis with nonnegative contributions. Elapsed hours need not bound person-hours. To infer a result for the whole from its parts, establish how the parts combine. A rule can apply to every part while their interaction changes the result of the whole. To use a schedule and an authorisation together, establish that both cover the agreed work and time, or give the grounds for carrying a conclusion across the difference. C.37.MM:4.1.1 supplies that joint use, and B.5.MR:4.2 supplies the comparison when strict concretisation of one model is claimed.
 
-For example, an author connecting recording preparation to analysis must explain how a corrected recording obtains its interval qualification and how the analysis uses that result. Three marker offsets alone do not justify the interval, and a correction number alone is not an edited recording. The public account must expose the independent interval basis and editing operation or state which of them is missing. C.39:5.2–5.3 develops both the missing-way case and the qualified conditional connection.
+Where one method prepares the material another will use, establish both how to produce it and why it will meet the receiving conditions throughout the required range. A correction calculated at selected points may leave both the operation and its effect elsewhere open. C.39:5.2–5.3 shows how to identify the missing step and justify a conditional use (§5.4 below).
 
 If several Methods remain independently usable, explain shared results and conditions, independent branches and selective returns. Where constituent operations form one Method, qualify that composition under B.1.5. Where their performance constitutes encompassing Work, use B.1.5.EW. Where continuations vary by condition, explain them through the ordinary question in A.22.CGUS and use its formal branch only for the stronger claim. A chapter order, heading tree or longer time window establishes none of those relations.
 
@@ -136,11 +136,11 @@ For an account of several Methods, apply the corresponding questions to their ma
 
 Choose the expression that makes those answers usable: prose, notation, reading order, media and publication location. Each declared pattern keeps E.8's body form; the whole account keeps E.11.PFP's publication form. Those conventions govern the framework publication. An ordinary Method description can use any form that serves its readers. A translation or short entry can preserve the Method; omitting an applicability condition can change it even when every Solution step remains.
 
-Explain how a practitioner obtains the combined result. Which conditions can vary, and why does the conclusion follow over the stated range? Try the entire method without the worked application. Begin before each choice assigned to the reader. Can they make it with their preparation, the explanation and the help available then? A heading, a form or a supplier may have made it for them. Keep the work it supplies and use C.39.GA:4 to restore a missing design step. Now develop a complete receiving case that makes a difficult connection visible. A different case can reveal a hidden restriction. Distinguish a change to the Method, another execution and a revision of its description. Reuse the branches and evidence whose conditions still hold.
+Explain how a practitioner obtains the combined result. Which conditions can vary, and why does the conclusion follow over the stated range? Try the entire method without the worked application. Begin before each choice assigned to the reader. Can they make it with their preparation, the explanation and the help available then? A heading, a form or a supplier may have made it for them. Keep the work it supplies and use C.39.GA:4 to restore a missing design step. Where a reader might miss a connection, show in *Archetypal Grounding* how to recognise or make it. Follow the application as far as the reader needs (E.7 §4). Try varying a condition to uncover a hidden restriction. Give the resulting limits in the Solution. Distinguish a change to the Method, another execution and a revision of its description. Reuse the branches and evidence whose conditions still hold.
 
 Keep the grounds connected as C.39:4.5 requires: need, nature of the proposal, development choices, the content supplied and claims. The framework adds a publication concern: the arrangement described and examined must be the one its readers receive, with necessary source reasoning and support still accessible. A local repair belongs at the source of the connected omission. Short cards, headings and source lists cannot close an absent public explanation.
 
-In §5.4, the tolerances for timing error come from the two stipulated uses, the minimax reasoning selects the constant correction, and independent professional premises support the conditional interval result. The framework account must expose those grounds. Nothing in the pattern form supplies evidence of improved movement analysis, lower learning cost or widespread studio need.
+When a common operation serves several uses, derive what each use requires. Explain which choices can satisfy them together, how to establish that the chosen operation will do so and which uses could continue if one use needed a different result (§5.4). A derivation under stated assumptions leaves the prevalence of the need, learning costs and effects in practice to be established separately.
 
 For a new pattern-quality or admission conclusion, apply E.21 and E.19 at their declared scope. Preserve valid source assurance and unaffected constituent results. A correct constituent, a compatible repertoire and a useful composite are different units of judgement; publication form does not make one answer stand for the others.
 
@@ -251,7 +251,7 @@ Handbook H, edition 3, §4, supports reuse of an earlier review after a display-
 
 If that one description settles the receiving use, A.3.2.DE is sufficient and the practitioner stops. For recurring allocation, review and source-return questions, E.8.ML connects independently useful entries: the review relies on the allocated condition, and a missing coverage relation returns to the affected source decision. This arrangement does not establish three parts of a review Method.
 
-C.37.CF compares earlier prose A with revised prose B that adds the matching-condition and source-return stop, then compares B with a table C preserving those same claims. Merely comparing A with C could not separate the added content from the new presentation. Textual comparison can reveal that A lacks a needed stop. A claim that C helps readers more than B needs an appropriate comparison of their actual use; the table's appearance is not that evidence.
+C.37.CF compares earlier prose A with revised prose B that adds the matching-condition and source-return stop, then compares B with a table C preserving those same claims. Merely comparing A with C could not separate the added content from the new presentation. Textual comparison can reveal that A lacks a needed stop. For a claim about the work required, trace the steps needed to recover the condition in B and C with the same preparation. For a claim that readers actually recognise the need to stop more often with C, compare evidence of their use under comparable conditions.
 
 F.0.2.RC reconstructs the promised reliance answer. A topic entry and source citation are insufficient if the condition cannot be recovered. Its first result names the missing condition or confirms recoverability only for this bounded case.
 
@@ -259,7 +259,7 @@ F.0.2.RC reconstructs the promised reliance answer. A topic entry and source cit
 
 C.39.MC continues from this newly missing result. If only source availability changed, reconsider the current judgment. If the reader instead asks whether publication is authorized, identify that new use and its required result. A prior review is not publication authorization. In Work, identify the chooser and performer.
 
-To find out whether readers can use the connection, give them the changed access to H before showing the response. Which decision must they revisit, what do they need from H and what can they still rely on? A reader who repeats the proposed answer after seeing it may still need help recognising the occasion.
+Trace the changed use back to the argument it requires. With only a locator and excerpts that omit the argument, the reviewer cannot recheck H. Trace the grounds for retaining L’s condition separately. To assess whether readers themselves noticed the need to return, look for their decisions under the changed access conditions before anyone showed them the response. Repeating it afterwards leaves that question open.
 
 ###### E.4.CM:4.8.5.2 - One sufficient direct description
 

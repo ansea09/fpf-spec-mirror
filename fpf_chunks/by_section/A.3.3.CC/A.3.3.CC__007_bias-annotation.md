@@ -6,12 +6,12 @@ section_id: "A.3.3.CC:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.CC/A.3.3.CC__007_bias-annotation.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.3.CC — Construct a Configuration Description under Constraints"
   - "A.3.3.CC:6 — Bias-Annotation"
-line_start: 14358
-line_end: 14365
+line_start: 14525
+line_end: 14532
 dependencies:
   - "A.17"
   - "A.18"
@@ -31,5 +31,5 @@ A familiar coordinate system can make its convenient operations look like proper
 
 Minimal-coordinate preference can also hide a useful relation. In the linkage, fewer coordinates simplify position reconstruction, while the retained constraint equation is useful for a constraint-force question. Choose with that operation in view.
 
-Make the interpretation recoverable to the next participant, including when a computation is delegated.
+For the next use, including a delegated calculation, use the definitions available to the next participant to reconstruct what each input and result denotes, including any fixed quantities. Check that the reconstructed constraint tests the intended relation (§4.1).
 

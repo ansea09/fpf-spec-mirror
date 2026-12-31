@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.2.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.2 — Meta-Holon Transition - Whole Reidentification"
-line_start: 49142
-line_end: 49537
+line_start: 49411
+line_end: 49806
 dependencies:
   - "A.1"
   - "A.10"
@@ -69,7 +69,7 @@ Typical moments:
 
 **What goes wrong if missed.** Emergence becomes rhetoric, ordinary improvement is overclaimed as a new whole, or a new whole remains hidden under old part, evidence, assurance, architecture, or responsibility claims.
 
-**What this buys.** The practitioner can decide whether the claim concerns the existing whole or a new one, using the changed facts and each whole's identity grounds. The result guides subsequent records and reliance decisions.
+**What this buys.** Test separately whether the same whole continued and whether it could still meet the need. Establish which whole can carry the claim from the changed facts and each whole’s identity rule. Where identity remains open, you may still act on what all the supported accounts allow (§4.2). The result guides subsequent records and reliance decisions.
 
 **Not this pattern when.**
 
@@ -325,7 +325,7 @@ B.2.3:5.1 shows a complete constructed comparison: an existing episteme supports
 
 A team gains a capability with outside help. What can the same team do after that help changes?
 
-For example, a supplier selected parts of two methods for each order. The team assembled and tested the combinations. Now it must generate them too. Withhold the supplier’s selections. Can the team still get the facts on which to choose (A.2.2 §2.1)? Which choices can each participant make in time? C.40 §4.11.3 shows how to find the missing distinction even when every order has a feasible combination.
+For example, a supplier selected parts of two methods for each order. The team assembled and tested the combinations. Now it must generate them too. Set the supplier’s selections aside in the analysis. For each order, trace what each participant could still learn in time to choose (A.2.2 §2.1). If the choices leave that information unchanged, try assigning one choice to each participant for each input that participant can distinguish. Can the choices work together under every possible combination of inputs on every order? C.40 §4.11.3 shows how to find the missing distinction even when every order has a feasible combination.
 
 With the facts alone, who can devise or revise the rule for combining parts? Try a newly permitted combination. Follow it through generation and checking. Which rule still blocks it and who can change that rule (C.40 §4.2.1)? Recover actual contributions under B.1.5.EW §4.3. Apply :4.2 to the team’s continuity under its own rule. Use B.2.4 when the capability or functioning change calls into question which whole can carry that claim.
 
@@ -425,7 +425,7 @@ Holonic work needs a way to recognize when the prior EntityOfConcern no longer c
 | When may a configured production arrangement be treated as a distinct operating whole? | Bartels et al., [*Dependable Cyber-Physical Matrix Production Systems Utilizing Holonic Multi-agent Systems*](https://www.dfki.de/en/web/research/projects-and-publications/publication/16121) (2025), and Macherki et al., [*QHAR: Q-Holonic-Based Architecture for Self-Configuration of Cyber-Physical Production Systems*](https://www.mdpi.com/2076-3417/11/19/9013) (2021), with a production-system case illustrating how the architecture could support reconfiguration. | **Adopt** the practical need to recover entities, flows, coordination, dynamic interdependence, control organization, and reconfiguration purpose. **Reject** a named holonic architecture, control layer, or reconfiguration event as sufficient whole identity. | Section 4 requires the A.1 and applicable kind-specific criteria for a positive new-whole claim. Section 4.2 distinguishes loss of control from loss of identity. Section 5.7 compares the proposed identity rules and applies the supported one. Section 5.1 shows how to record a trigger and an established result separately. |
 | What separates inputs, construction, and the resulting whole? | Florio and Linnebo, [*Introduction to Constructional Ontology*](https://philarchive.org/rec/FLOITC-3) (2024), and Borgo and Righetti, [*Towards Applied Constructional Ontology*](https://doi.org/10.3233/FAIA250480) (2025). | **Adopt** the separation among accepted inputs, constitutive organization, and resulting identity. **Adapt** it to FPF's direct part relations, assembly, reidentification rule, and admitted holon kinds. **Reject** a trigger profile, record, tuple, or Method label as the constructor that makes the whole exist. | Sections 1, 4, 4.3, and 5 distinguish world-side construction from comparison and record epistemes. |
 | How should agency bear on whole reidentification? | Michael Levin, [*Technological Approach to Mind Everywhere*](https://www.frontiersin.org/journals/systems-neuroscience/articles/10.3389/fnsys.2022.768201/full) (2022). | **Adopt** non-binary, multi-characteristic, empirically tested agency and multi-scale competency as possible evidence about a system. **Reject** an agency label or threshold as a root kind or automatic new-whole result. | Section 4.5 treats an agency threshold as a possible trigger when it raises a consequential question about retaining or reidentifying the whole. |
-| What can a multiscale mathematical signal contribute? | Akhtyrchenko, Katsnelson, and Ustyuzhanin, [*Directing Open-Ended Evolution in Artificial Life via Multi-Scale Path Divergence*](https://arxiv.org/abs/2606.17091) (v2, 3 August 2026), defines MSPD over realized trajectories as a multiscale analytical and optimization measure. | **Adopt** MSPD as a possible analytical input when its trajectory assumptions match the case. **Reject** a high MSPD, RG-like score, graph pattern, or benchmark jump as whole reidentification. | Sections 0, 4.7, and 8 use C.29 for a remaining representation-choice, transfer or reliance question and retain the B.2 identity comparison. |
+| What can a multiscale mathematical signal contribute? | Akhtyrchenko, Katsnelson, and Ustyuzhanin, [*Directing Open-Ended Evolution in Artificial Life via Multi-Scale Path Divergence*](https://arxiv.org/abs/2606.17091) (v2, 3 August 2026), defines MSPD over realized trajectories as a multiscale analytical and optimization measure. | **Adopt** MSPD as a possible analytical input when its trajectory assumptions match the case. **Reject** a high MSPD, RG-like score, graph pattern, or benchmark jump as whole reidentification. | Compare histories that give the same signal (§4.7). If they include both continuity and a break, check which histories the construction and evidence permit before using the signal to judge identity. See §§0 and 8 for when to use C.29. |
 
 Constructional ontology makes the identity consequences of inputs and organizing relations inspectable. Its applied use depends on the intended ontology and domain commitments; those grounds determine which proposed construction answers the identity question. Section :4.0 connects their recovery with B.5.TC's comparison of competing accounts.
 

@@ -6,12 +6,12 @@ section_id: "B.2:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2/B.2__002_use-this-when.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.2 — Meta-Holon Transition - Whole Reidentification"
   - "B.2:0 — Use This When"
-line_start: 49148
-line_end: 49176
+line_start: 49417
+line_end: 49445
 dependencies:
   - "A.1"
   - "A.10"
@@ -64,7 +64,7 @@ Typical moments:
 
 **What goes wrong if missed.** Emergence becomes rhetoric, ordinary improvement is overclaimed as a new whole, or a new whole remains hidden under old part, evidence, assurance, architecture, or responsibility claims.
 
-**What this buys.** The practitioner can decide whether the claim concerns the existing whole or a new one, using the changed facts and each whole's identity grounds. The result guides subsequent records and reliance decisions.
+**What this buys.** Test separately whether the same whole continued and whether it could still meet the need. Establish which whole can carry the claim from the changed facts and each whole’s identity rule. Where identity remains open, you may still act on what all the supported accounts allow (§4.2). The result guides subsequent records and reliance decisions.
 
 **Not this pattern when.**
 

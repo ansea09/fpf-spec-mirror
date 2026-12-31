@@ -6,12 +6,12 @@ section_id: "C.36:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36/C.36__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.36 — Cultural Evolution and Cultural-Evolution Engineering"
   - "C.36:1 — Problem frame"
-line_start: 94266
-line_end: 94307
+line_start: 94568
+line_end: 94609
 dependencies:
   - "A.1"
   - "A.10"
@@ -69,11 +69,11 @@ A performance can become widely known while the technique for varying it disappe
 
 #### C.36:1.2 - What this buys
 
-Trace what participants saw, what they could try, what they did and what reached the next participants. A break in that sequence can tell you where an intervention might help. When a change of participants, tools or questions puts a shared method out of reach, C.36.RP helps restore its use and renewal.
+Trace what participants saw, what they could try, what they did and what reached the next participants. A break in that sequence can tell you where an intervention might help. To decide what to change, compare what different material, partners or support would let successors do (§4.2). When a change of participants, tools or questions puts a shared method out of reach, C.36.RP helps restore its use and renewal.
 
 #### C.36:1.3 - First useful move
 
-Start with something people or agents have done or would like their successors to be able to do. For a handover, follow the work to the first step or choice the successors would face. What can they learn from an available performance, description or rehearsal, and what would they have to work out for themselves? If you have observed a change in the practice, compare what participants could do before it with what they can do now. For continued access, try retrieving and using the variant under the conditions ahead. For transmission, trace it from source to recipient. For learning, find what the recipient acquired and can still do. To credit a source, locate what participants took from it and where they used it. For spread, recover the opportunities to use the variant across the population and how use became visible. The history may matter even when the same action would serve either way. When that is enough to act, say what to do now and what the history still leaves open.
+Start with something people or agents have done or would like their successors to be able to do. For a handover, follow the work to the first step or choice the successors would face. Trace what the step needs to what an available performance, description or rehearsal supplies. With the successors’ prior skills, which choices can they justify and what remains for them to work out (§4)? If you have observed a change in the practice, compare what participants could do before it with what they can do now. For continued access, trace a way to retrieve and use the variant under the conditions ahead. For transmission, trace it from source to recipient. For learning, find what the recipient acquired and can still do. To credit a source, locate what participants took from it and where they used it. For spread, recover the opportunities to use the variant across the population and how use became visible. The history may matter even when the same action would serve either way. When that is enough to act, say what to do now and what the history still leaves open.
 
 When a card helps retain or share the result, use:
 

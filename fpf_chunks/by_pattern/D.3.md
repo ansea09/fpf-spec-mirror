@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/D.3.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "D.3 — Describe the Claims and Grounds of an Ethical Conflict"
-line_start: 114022
-line_end: 114284
+line_start: 114475
+line_end: 114737
 dependencies:
   - "A.1"
   - "A.10"
@@ -136,7 +136,7 @@ EthicalConflictDescription — C.2.1 identity:
   effectiveReferenceSchemeRef
 ```
 
-When a restriction on the whole description matters, `descriptionClaimScopeRef` identifies the conditions under which its claims apply. Identify any subsystem affected on one side. The subject of the whole description can still be a fleet-wide decision. Change that subject only if the claim is now about the subsystem itself. Each side can also have its own ClaimScope or refer to a particular Work and its extent. Give the whole description its own scope when that further restriction matters.
+When a restriction on the whole description matters, `descriptionClaimScopeRef` identifies the conditions under which its claims apply. Identify what each side says is affected. A claim about one constituent, population or use can help explain a conflict over a broader decision. To tell which is the subject of the account, ask what the conflicting claims together are meant to explain (§2.2). Each side can also have its own ClaimScope or refer to a particular Work and its extent. Give the whole description its own scope when that further restriction matters.
 
 For another setting, carry over the reasoning that connects the action to a consequence under a value premise. Check whether the same dependency, value premise and relevant constraints apply there. One affected party may belong to several groups. Count distinct people once for a headcount. For a claim about burdens, establish whether the same party bears one burden reported twice or several distinct burdens. State what can be concluded about the whole under the relevant counting or composition rule.
 
@@ -235,8 +235,8 @@ If the consulting agreement explicitly excludes deployment decisions, it grants 
 
 | Anti-pattern | What goes wrong | Repair |
 | --- | --- | --- |
-| Political label as structure | The conflict is named by a slogan such as society versus innovation. | Write the sides, affected entities, scopes, value frames, consequences, and horizon. |
-| Flat inventory | The map lists values, entities, evidence, and relations without showing which belong together. | Use side rows and one tension statement. |
+| Political label as structure | The conflict is named by a slogan such as society versus innovation. | Try meeting one claim. Trace its effects to those who could gain or lose, state what each has reason to protect and over what period, then try meeting the other claims (§2.1). |
+| Flat inventory | The map lists values, entities, evidence, and relations without showing which belong together. | For each side connect its claim to whom it concerns, how they could be affected and why that matters. Explain which claims might not be met together or whose priority remains unsettled (§2.1). |
 | Actor by plural noun | A collection is made responsible because its name is plural or institutional. | Trace the act to its performers and the duty to its bearers. State what would make the named party responsible and what supports, rules out or leaves open that attribution. |
 | Description-only conflict | The case becomes only a wording problem about a report, model, or standard. | Keep episteme identity and publication with their patterns while D.3 describes the affected systems, decisions, and ethical tension. |
 | Mediation inside map | The description chooses the compromise. | Stop at the tension and next-use question; use D.4 for mediation or decision use. |

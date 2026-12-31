@@ -6,12 +6,12 @@ section_id: "E.12:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.12/E.12__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.12 — Didactic Primacy & Cognitive Ergonomics"
   - "E.12:4 — Solution"
-line_start: 130264
-line_end: 130331
+line_start: 130725
+line_end: 130792
 dependencies:
   - "C.11.DUA"
   - "E.13"
@@ -49,7 +49,7 @@ Name the question or decision the assurance helps with. Trace the argument back 
 
 > **The "So What?" Test for Managers**
 >
-> When your team presents a complex, formally checked episteme or publication, ask them to explain its benefit in the `rationale`. For example, how does the formal work help you ship a better product, make a better investment, or avoid a critical risk? If the answer is not clear in the `rationale`, the formal work's claimed practical benefit remains unexplained.
+> When your team presents a complex, formally checked episteme or publication, ask them to explain its benefit in the `rationale`. Ask what you could justify without that support and what the argument now lets you establish under the conditions of your work (§4.2). That may change a product, investment or risk decision, or give firmer grounds for the same decision. If the answer is not clear in the `rationale`, the formal work's claimed practical benefit remains unexplained.
 >
 > Use this question to keep the team's formal work focused on the value it is meant to create. Any assurance-level claim needs its own applicable `B.3.3` profile and result.
 
@@ -60,19 +60,19 @@ Use this inquiry when the working result gives reason to examine what a passage 
 1. **Recover the working question.** Read the recipient's commission beside the task they actually received. Identify who had to decide or explain what, which objects and conditions mattered, and which choices the instructions or ordinary help already supplied. Follow the difference to its consequence for the intended work. If the author used a model, work back from a claim or choice the reader must justify. What distinction in the work could change it or its grounds? Follow that feature through the modelling assumptions and the author’s explanation. Check related features together where the conclusion depends on their combination. Read that explanation back, using only what readers can identify, measure or do in their own situation. Compare each step with the intended method. Where the original derivation is unknown, distinguish a possible interpretation from what the source establishes.
 
    Preserve the relevant assurance and control conditions. If the suspected demand cannot change a worthwhile result, C.11.DUA can justify stopping the inquiry at that limit.
-2. **Inspect the initial attempt before explaining.** Retain what the reader understood and did with the published passage, task inputs and ordinary permitted support. Include a successful answer to a different task when it helps locate the change of question.
+2. **Separate what the passage provides from what someone did.** Derive the step from the passage, the task inputs and the assumed preparation and help. Trace each premise to one of these sources. If two readings still fit, follow both to the first difference that matters. For an actual difficulty, inspect the initial attempt before explaining. Retain evidence of what the reader understood and did with the support then available. Include a successful answer to a different task when it helps locate the change of question.
 
    Distinguish an implicit condition, a missing stated prerequisite and an unavoidable subject question.
 
    Choose the inquirer for this question; profession, competence, assignment and amendment authority remain distinct.
 3. **Compare an alternative for the original use.** Look for an operation the reader already uses on this material. What does it let the reader establish or change? Try to reach the required inference through that operation (EXD.3 §4.1.1). If a new operation is necessary, show how to perform it and when to use it. Make a hidden condition explicit, remove an unnecessary demand or restore a choice the reader was commissioned to make. What could the recipient conclude or do on the earlier grounds? Which of those choices can the new grounds rule out, and which new choices do they justify? Distinguish a change to the wording or help from a change to the work assigned.
 
-   Keep the commissioned task, ordinary prerequisites and assurance requirements constant when comparing expressions. If the previous assignment asked for a different result, record that difference and judge the repaired assignment against the original commission. Use F.19 on the connected passage. When considering a shorter entry to a pattern or Reference, compare what the same kind of reader can find, justify and adapt by each route. Include the effort of retrieving a missing explanation. For independent use after instruction, observe a later attempt with the aids the work permits. Leave the choice of method open when selecting it is part of the claim.
+   Keep the commissioned task, ordinary prerequisites and assurance requirements constant when comparing expressions. If the previous assignment asked for a different result, record that difference and judge the repaired assignment against the original commission. Use F.19 on the connected passage. For a shorter entry, show how to find, justify and adapt the result from the same starting material and preparation. Try a choice the original precluded. Could the shorter entry now justify it? Count the work of retrieving a missing explanation. To establish independent use after instruction, look first for evidence of a later attempt with the aids the work permits. Leave the choice of method open when selecting it is part of the claim.
 
    Evaluate the attainable inquiry's burden under C.11.DUA.
-4. **Qualify the evidence.** An expert walkthrough judges recovery from the public text; it is not an observed reader response.
+4. **Qualify the evidence.** An expert can check the derivation against the public text. Identify any step supplied by the expert. An account of what the reader actually recovered requires evidence from that reading. Before declaring an ability essential, rule out other permitted ways to do the work without it.
 
-   Preserve the first attempt and the support available to the reader at the time. Unaided recognition requires an unaided first attempt. In a practice with ordinary help, observe what the reader can do with that help. A repeat after the reviewer's explanation shows performance under the changed conditions.
+   Preserve the first attempt and the support available to the reader at the time. Unaided recognition requires an unaided first attempt. For use with ordinary help, examine evidence of what the reader did with that help. Seek a new observation when required or when existing evidence leaves a consequential question about performance that the observation could settle. A repeat after the reviewer's explanation shows performance under the changed conditions.
 
    Psychometric or causal conclusions require their own selected domain methods and data.
 5. **Stop with the supported result.** Return a justified wording/content repair, no change, or the exact evidence limit and any worthwhile next question.
@@ -85,7 +85,7 @@ Here the commission is to answer the same question from the available grounds. E
 
 E.11.PUR says “Where they still match, cite and use that contribution.” It preserves the required A.10 reliance and G.11 currentness checks, and reopens the affected question when a condition changes.
 
-Compare that wording with “Where its subject and edition, question and use, source and dependency conditions, qualification and currentness still match, cite and use that contribution.” Keep the same preceding list and subsequent rules. Both instructions require reuse on the stated condition. Replacing *where* with *only where* would instead specify a prerequisite and leave open what to do when it holds.
+Compare that wording with “Where its subject and edition, question and use, source and dependency conditions, qualification and currentness still match, cite and use that contribution.” Keep the same preceding list and subsequent rules. Both instructions require reuse on the stated condition. Read “Reuse is permitted only where they match” as a restriction. It excludes reuse on a mismatch. It leaves open whether to reuse on a match. The original instruction requires reuse on a match.
 
 An expert can recover all four comparison duties from the preceding list. A separately commissioned independent performance would still be due even if the earlier answer sufficed for this question. No reader observation or workload measurement is asserted by this example.
 

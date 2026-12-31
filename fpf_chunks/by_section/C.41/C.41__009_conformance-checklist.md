@@ -6,12 +6,12 @@ section_id: "C.41:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41/C.41__009_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.41 — Select Checklist Questions for a Work Result"
   - "C.41:7 — Conformance Checklist"
-line_start: 108853
-line_end: 108864
+line_start: 109196
+line_end: 109207
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -25,7 +25,7 @@ keywords:
 
 ### C.41:7 - Conformance Checklist
 
-To examine this Method's use, inspect the selected questions:
+To examine this Method's use, take the selected questions and what users will have when they need the answers. Trace each judgement below to those grounds (§§4.1–4.3). If two readings still fit, compare what they would let the user decide or do.
 
 - Can a user identify the work result, each subject and the intended occasion?
 - Can the user tell why a characteristic matters in use, which terms govern acceptance and what any participant undertook to deliver?

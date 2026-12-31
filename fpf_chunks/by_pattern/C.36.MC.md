@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.36.MC.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.36.MC — Qualify and Develop a Method Culture"
-line_start: 113211
-line_end: 113628
+line_start: 113664
+line_end: 114081
 dependencies:
   - "A.15.1"
   - "A.3.1"
@@ -379,9 +379,9 @@ Return to [§4.6](https://fpf.tools/C.36.MC:4.6). If a restored instruction dire
 | “The project designers may change practitioner choices.” | Name the assignment, permission, or authority predicate and the project subjects it permits them to change. |
 | “The later result proves our carrier change worked.” | Look for the same feature of the work in earlier attempts. What else reached the practitioner before the choice (§4.6)? Keep the explanations that still fit and say what the evidence leaves open. Carry out any required checks. For an optional inquiry, weigh what it could distinguish against its cost. Use C.28 to assess a causal claim. |
 | “Every continuation needs another experiment.” | Finish the supported bounded account or decision. Select a new observation or change for its feasible receiving contribution, not to fill a result field. |
-| “The security assessment is mandatory, so its burden is justified.” | Find which judgements still have support and what a new assessment could reveal, including on a feature never assessed. Compare the protection a finding could enable with the work the assessment would displace. Find the rule and exceptions in force, who can change them and when the change could take effect (§5.1). |
+| “The practice is mandatory, so its burden is justified.” | Ask what would be lost by omitting or changing the work, what could supply that contribution instead and what other work it displaces (§4.5). Check the rule and any exceptions in force, who can change them and when a change could take effect. For an assessment, compare the protection a fresh finding could enable with the cost of obtaining and using it, including where no earlier assessment exists (§5.1). |
 | “Successful practice has nothing to return until an earlier claim fails.” | Recover a useful new operation or support contribution and its receiving use; retain a qualified candidate without inventing a defect in the parent. |
-| “These cases show one adoption path.” | Keep every population, predicate, interval, intervention, and consequence separate. |
+| “These cases show one adoption path.” | Identify what each population adopted, when and on what evidence. To connect their histories, trace how a feature of the practice passed between them (§4.6). Without that link, report the separate findings. Establish the effects of each intervention separately. |
 
 ### C.36.MC:9 - Consequences
 

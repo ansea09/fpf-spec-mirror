@@ -6,12 +6,12 @@ section_id: "C.18.1:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.18.1/C.18.1__001_intro.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.18.1 — Scaling‑Law Lens Binding (SLL)"
   - "C.18.1:intro — Intro"
-line_start: 69307
-line_end: 69322
+line_start: 69580
+line_end: 69595
 dependencies:
   - "C.16"
   - "C.17"
@@ -49,7 +49,7 @@ keywords:
 
 **What goes wrong if missed.** Teams compare unequal budgets, call coverage telemetry an objective, claim a knee without probe evidence, or assume more scale means linear improvement across a window where the behavior has already changed.
 
-**What this buys.** A scale-law lens: declare the scale variables, ScaleWindow, probe points, supported class or limit of classification, parity notes and applicable policy thresholds before treating an empirical scale claim as usable in selection, parity, refresh, shipping, or mathematical-lens work.
+**What this buys.** Distinguish a better use of the same allowance from a gain at a larger one (§4.4). For an empirical claim, compare the response at distinct settings. Give the variables, ScaleWindow, probe points, supported class or limit of classification, parity notes and applicable thresholds for the intended use.
 
 **Purpose.** Declare which scale variables change, the ScaleWindow and the supported behavior class. Numeric fits remain domain work. G.9 governs parity, and a selector policy must admit any decision use of illumination.
 

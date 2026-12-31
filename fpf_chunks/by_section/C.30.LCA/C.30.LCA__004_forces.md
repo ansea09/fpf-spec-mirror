@@ -6,12 +6,12 @@ section_id: "C.30.LCA:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.LCA/C.30.LCA__004_forces.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.30.LCA — Control Structure View Adequacy (LCA)"
   - "C.30.LCA:3 — Forces"
-line_start: 84695
-line_end: 84703
+line_start: 84995
+line_end: 85003
 dependencies:
   - "A.10"
   - "A.20"
@@ -48,7 +48,7 @@ keywords:
 ### C.30.LCA:3 - Forces
 
 * Control terminology helps engineers identify observations, commands, feedback and their participants; preserve it when its local meaning is clear.
-* The same source labels can name different things. C.30.LCA applies after a direct control relation, rate-band relation, control-layer relation, or `B.2.5` supervisor-subholon relation is recovered. An assignment is neither required nor sufficient for control; include it only when it independently obtains. A model-use structure is cited only when that independently selected structure changes interpretation.
+* The same source labels can name different things. Once the question concerns control, use §4.1 to identify the proposed or actual control relation, rate band, control layer or `B.2.5` supervisor-subholon relation. For a label whose use is still unclear, start with C.30.STRAT. An assignment is neither required nor sufficient for control; include it only when it independently obtains. A model-use structure is cited only when that independently selected structure changes interpretation.
 * Layered and multi-rate control descriptions often need timing and dynamics claims before they can carry stability or safety claims.
 * `B.2.5` supplies a compound supervisor-subholon feedback claim grounded in observation, return and coupling facts. A feedback diagram alone establishes none of those facts.
 * Mathematical graph descriptions of E.18 `TransformationFlowStructure` values can describe flow, path, crossing, or transformation-flow relations relevant to control, but the selected flow structure, graph expression, and control structure remain distinct.

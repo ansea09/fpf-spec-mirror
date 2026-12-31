@@ -6,12 +6,12 @@ section_id: "C.3.4:5"
 section_title: "Solution — Declaration, Correspondence, and Judgment"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.4/C.3.4__007_solution-declaration-correspondence-and-judgment.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.3.4 — KindUseAdaptationDeclaration — Tailor the Use of an Existing Kind"
   - "C.3.4:5 — Solution — Declaration, Correspondence, and Judgment"
-line_start: 63211
-line_end: 63253
+line_start: 63484
+line_end: 63526
 dependencies:
   - "A.2.6"
   - "C.2.1"
@@ -25,7 +25,7 @@ keywords:
 
 ### C.3.4:5 - Solution — Declaration, Correspondence, and Judgment
 
-A `KindUseAdaptationDeclaration` is a named, versioned C.2.1 declaration episteme about one local use. The base kind is its `EntityOfConcern`; its effective scheme gives meaning to declaration names and predicates. To assess a proposed restriction, look for a case where a member of the base kind lacks the extra property. If the case is possible, trace what the recipient could still do and where the use would fail, if at all. Where a rule already restricts use, recover its exact test and scope. Assessing a proposed revision does not enact it. The declaration’s claim content states:
+A `KindUseAdaptationDeclaration` is a named, versioned C.2.1 declaration episteme about one local use. The base kind is its `EntityOfConcern`; its effective scheme gives meaning to declaration names and predicates. If you need to devise a restriction, try the intended use with members of the base kind. Where could it fail? Trace that failure to a property the procedure can check in time (C.3 §5). See whether requiring it would prevent the failure and which suitable candidates it could exclude. To assess a proposed restriction, look for a case where a member of the base kind lacks the extra property. If the case is possible, trace what the recipient could still do and where the use would fail, if at all. Where a rule already restricts use, recover its exact test and scope. Assessing a proposed revision does not enact it. The declaration’s claim content states:
 
 1. the exact base kind and pinned base `KindSignature` edition;
 2. the receiving use and adaptation type: constraint, vocabulary, or composite;

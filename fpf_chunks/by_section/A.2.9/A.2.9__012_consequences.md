@@ -6,12 +6,12 @@ section_id: "A.2.9:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.9/A.2.9__012_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.2.9 — U.SpeechAct — Communicative Work and Its Intended Use"
   - "A.2.9:9 — Consequences"
-line_start: 10532
-line_end: 10546
+line_start: 10695
+line_end: 10709
 dependencies:
   - "A.10"
   - "A.13"
@@ -56,5 +56,5 @@ keywords:
 **Trade-offs / mitigations**
 
 * A receiving-use judgement may remain conversational when no later claim must cite it. A reliance-bearing use requires a small structured `SpeechActRecord` plus adequate evidence only when the occurrence itself must remain addressable.
-* Requires one exact recognition-taxonomy episteme and effective reference scheme for `SpeechActTypeRef`; mitigated by starting with a small set (Approve, Revoke, Publish, Notify, Authorize) and extending that taxonomy deliberately.
+* For `SpeechActTypeRef`, use an exact recognition-taxonomy episteme and effective reference scheme. To keep the taxonomy small, start from the distinctions the recipient needs. Which functions of an utterance would lead to different conclusions about what was communicated or what could follow? Include the criteria for recognising each, allowing several to apply to one act (§§4.1, 4.5).
 

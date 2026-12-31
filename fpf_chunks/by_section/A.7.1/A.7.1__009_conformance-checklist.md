@@ -6,12 +6,12 @@ section_id: "A.7.1:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.7.1/A.7.1__009_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.7.1 — Consequence-Guided Ontological Problem Solving"
   - "A.7.1:7 — Conformance Checklist"
-line_start: 30633
-line_end: 30647
+line_start: 30898
+line_end: 30912
 dependencies:
   - "A.11"
   - "A.7"
@@ -35,7 +35,7 @@ keywords:
 
 | ID | Check |
 |---|---|
-| `CC-A7.1-1` | The use names one engineering result, guarantee, smallest disputed claim, and consequence failure. |
+| `CC-A7.1-1` | The use names one engineering result, guarantee, disputed claim or combination needed to explain the failure (§4.2), and consequence failure. |
 | `CC-A7.1-2` | One grounded defeated reading can trigger the method; fabricated alternatives are not required. |
 | `CC-A7.1-3` | The inquiry addresses differences that can change the result through the relevant domain, wording, typed account or constructive grounds (§§4.3–4.5). |
 | `CC-A7.1-4` | The normal case uses the already selected A.7.1 analysis method as its one apparatus; the engineering subject and its subject pattern remain inputs and constraints. Develop an alternative if a suitable one is missing. Choose among available eligible alternatives for the same use and guarantee when a choice is needed. |

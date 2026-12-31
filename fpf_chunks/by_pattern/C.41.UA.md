@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.41.UA.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.41.UA — Use a Checklist to Answer Questions and Act on the Results"
-line_start: 109254
-line_end: 109419
+line_start: 109597
+line_end: 109762
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -29,7 +29,7 @@ keywords:
 
 ### C.41.UA:1 - Problem frame
 
-**Use this when** a checklist is being used on an occasion, or an earlier answer is being considered for reuse. The list may be familiar, but the cards, description, room or software state can have changed.
+**Use this when** a checklist is being used on an occasion, or an earlier answer is being considered for reuse. What did the earlier answer establish about its subject? Check whether the subject, criterion or circumstances have changed in a way that could affect the answer now (§4.1).
 
 This Method obtains answers with sufficient grounds for their intended use and, when a further action is in question, informs that choice. Start by identifying the subject and the question being answered. The useful result can be Yes, No, an unresolved answer, an applicable existing result, or a missing contribution. A positive completion record is only one possible outcome.
 
@@ -65,7 +65,7 @@ Recover prior answers or competent results that might already settle the questio
 
 **After an interruption**, recover what the checks were to support and whether that work is still due. What did you last establish? What remained open, including any earlier question left for later? Reconsider changed premises before relying on the answers. Resume the first unfinished operation that could affect the remaining work.
 
-**What must the cue restore?** Try the same position with a different prior action or finding. Could the next check or its basis differ? When the performer can already recover both and identify every outstanding question, a position alone may suffice. Otherwise keep the distinction with the cue or provide a way to recover it. When the cue might be missing, try resuming without it. Check what the performer actually does next and which questions they skip or repeat, as well as the time they take (§5).
+**What must the cue restore?** Try the same position with a different prior action or finding. Could the next check or its basis differ? When the performer can already recover both and identify every outstanding question, a position alone may suffice. Otherwise keep the distinction with the cue or provide a way to recover it. If the cue could be missing, derive the next step and the outstanding questions from the remaining records and the performer’s knowledge. Could a different stopping point fit the same evidence and require a different next step? If performance matters, use records of comparable returns or, where needed, observe what the performer actually does next, which questions they skip or repeat and how long they take (§5).
 
 For a present condition, compare the effort of recovering adequate grounds with the cost and consequences of another observation. Observe again if the earlier basis has lapsed and nothing else settles the question, or if fresh evidence is easier to obtain on the required terms. For a past event, seek evidence of that occasion (A.15.8 §4.2.1). Carry out any fresh check required in its own right. If all that was asked for is the answer and you have established it, give it.
 
@@ -152,7 +152,7 @@ For the answers on this occasion, ask:
 
 | Failure | Repair |
 | --- | --- |
-| A revised description turns a known mismatch into “unknown.” | Use the retained subject facts and new description to answer the comparison. |
+| A change of criterion leads the user to discard evidence that still settles the question. | Apply the new criterion to what the evidence still allows. Give the answer if all possibilities agree. Otherwise say what remains open (§4.1). |
 | An old pass is copied to a subject that may have changed. | Recover current grounds or state the unresolved question. |
 | A completion entry is taken as evidence that work happened. | Obtain the observation or competent result on which the answer depends. |
 | A negative answer automatically orders corrective work. | Separate the comparison from the decision about subject, description and use. |
@@ -173,7 +173,7 @@ How much recovery or fresh checking is needed after an interruption or changed p
 
 Retaining the question and its grounds costs effort. It can save work when a change affects only some answers. A change of criterion may even settle the new comparison using earlier observations (§4.1). If a change to the subject could instead yield either verdict, recover what changed or obtain fresh grounds for the current state.
 
-**Adapt** [Chen and colleagues’ experiments](https://doi.org/10.1016/j.ergon.2023.103453). Distinguish help with calculation from a cue to previous work on resuming it. In §4.1 and §5, vary what the position tells the next performer. [Bahnsen, Dischinger and Grundgeiger (2025)](https://doi.org/10.1145/3706598.3713685) varied whether a cue appeared on returning to a sorting task. When a cue failed to appear, one group resumed more slowly and another made more errors. Test that occasion too before relying on the aid. Neither study establishes the right cue for a particular workplace.
+**Adapt** [Chen and colleagues’ experiments](https://doi.org/10.1016/j.ergon.2023.103453). Distinguish help with calculation from a cue to previous work on resuming it. In §4.1 and §5, vary what the position tells the next performer. [Bahnsen, Dischinger and Grundgeiger (2025)](https://doi.org/10.1145/3706598.3713685) varied whether a cue appeared on returning to a sorting task. When a cue failed to appear, one group resumed more slowly and another made more errors. Allow for a missing cue when establishing what the remaining evidence determines (§4.1). Investigate local delays or errors on that occasion if they could change reliance on the aid. Neither study establishes the right cue for a particular workplace.
 
 **Adapt** Anatoly Levenchuk’s distinction between work and reporting in *Methodology* (R7, ch. 5) and *Systems Management* (R10, ch. 9). Follow the observation behind the entry (§§4.1–2). [Anthropic's 2025 account](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents) shows an agent testing a feature before marking it complete. Its [2026 account](https://www.anthropic.com/engineering/harness-design-long-running-apps) shows why the work of handing over depends on the agent’s ability to continue. Revisit what a successor can recover as that ability changes. In §5 a new test can settle a present question and leave the previous run unexplained.
 

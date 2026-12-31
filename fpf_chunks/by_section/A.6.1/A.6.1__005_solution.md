@@ -6,12 +6,12 @@ section_id: "A.6.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.1/A.6.1__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.1 — U.Mechanism - Reusable Law-Governed Operation Declaration"
   - "A.6.1:4 — Solution"
-line_start: 20377
-line_end: 20700
+line_start: 20548
+line_end: 20871
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -64,7 +64,7 @@ When a receiving question concerns available continuations and their conditions,
 
 #### A.6.1:4.1 - Admit and identify U.Mechanism
 
-`U.Mechanism` is a dependent durable U-kind governed through `U.Signature` and therefore through `U.Episteme`. Its identity is:
+`U.Mechanism` is a dependent durable U-kind governed through `U.Signature` and therefore through `U.Episteme`. To compare identities, resolve `EntityOfConcernRef` and compare the subjects it designates. Two differently written references can identify the same operation family. The three terms below stand for the interpreted content, that subject and the effective interpretation rules.
 
 ```text
 <content, EntityOfConcernRef, effectiveReferenceScheme>
@@ -152,7 +152,7 @@ Keep neighboring facts outside mechanism identity-bearing content. Cite an F.9 B
 
 **What does each call determine?** When laws constrain several values together, fix what is supplied, impose all the laws and find which assignments of values remain. For finite ranges, try the combinations allowed by the supplied values and discard each that breaks a law. In equations, substitute known values and try expressing one unknown in terms of the others and substituting that expression. Keep every admissible branch, including cases in which the step would be invalid. If a factor could be zero, treat that case before dividing by it. Check that some assignment exists. To claim that the laws determine a particular result, the result must be defined and the same in every such assignment. Other values may still vary. A rule that chooses among possible results needs its own grounds. The order of equations alone supplies no such rule. [What does a connection determine?](https://fpf.tools/A.6.1:5.1)
 
-When a bound depends on argument values, retain each bound with its conditions. For several operations check which values can arise together, including dependencies on earlier results. For additive costs sum the applicable bounds along each possible execution. A common allowance covering all those sums suffices. To prove that less cannot suffice, establish attainable costs or costs approaching the limit. [How much comparison time should we allow?](https://fpf.tools/A.6.1:5.3)
+When a bound depends on argument values, retain each bound with its conditions. For several operations check which values can arise together, including dependencies on earlier results. For additive costs sum the applicable bounds along each possible execution. A common allowance covering all those sums suffices for those costs. For a completion deadline, follow the work through to completion, including any waiting and other work that could delay it. To prove that less cannot suffice, establish attainable costs or costs approaching the limit. [How much comparison time should we allow?](https://fpf.tools/A.6.1:5.3)
 
 A new neighboring occurrence or binding does not change `U.Mechanism` identity unless it reveals changed semantic content.
 
@@ -245,7 +245,7 @@ Any additional enactment, participation, resource-use, continuity or Work-mereol
 
 ##### A.6.1:4.5.1 - Did the selector consider the missing candidate?
 
-Which candidates did the team need to consider? Find what was being compared and for what use. Establish which designs belonged in that comparison from the task, any request and the rules in force at the time. For a question about submissions, recover the original proposals. Look for grounds independent of the shortlist. If the comparison covers every feasible design, try to construct one that the generator could never offer (C.40 §4.2). For a claim about submitted proposals, match the submissions to the candidates used for comparison. Trace a missing candidate through the admission tests to the inputs of the operation. Work back from the reported result as well. What did the operation return? Which part did the recipient get in time to choose? At which step did the candidate first disappear?
+Which candidates did the team need to consider? Find what was being compared and for what use. Establish which candidates belonged in that comparison from the task, any request and the rules in force at the time. For a question about submissions, recover the original proposals. Look for grounds independent of the shortlist. If the comparison covers every feasible candidate, try to construct one that the way candidates are found or generated could miss (C.40 §4.2). For a claim about submitted proposals, match the submissions to the candidates used for comparison. Trace a missing candidate through the admission tests to the inputs of the operation. Work back from the reported result as well. What did the operation return? Which part did the recipient get in time to choose? At which step did the candidate first disappear?
 
 If the candidate reached the comparison, check whether the results justify its exclusion under the rule applied there. To explain a past rejection, establish what led to it at the time. A valid reason discovered later can justify a new decision. If the candidate never reached the comparison, check how the proposals were generated, filtered and passed on.
 
@@ -272,7 +272,7 @@ The relation has these positions when typed reuse needs them:
 
 Within the stated scope and interval the realizing entity must provide the declared operations, enforce the admission rule on proposed uses and preserve the laws on admitted uses. Together these conditions establish realization. Check also the proposals the rule excludes. A correct result on every admissible input can conceal an invalid admission.
 
-**What can a test distinguish?** Start from [the behavior expected in use](https://fpf.tools/SYSE.2:4.0). Take the admission rule and the declared effects in turn. Trace what each depends on, including earlier calls (§4.4). Vary arguments or histories within scope, together if necessary. Look for a pair of cases the declaration treats differently. Also try a change that should leave the effect unchanged. Use whichever comparisons the declaration admits. For each case you can reproduce, compare what the proposed realizer permits and produces with what the declaration allows. One counterexample within scope can refute realization. Passing the selected tests warrants a general conclusion only with grounds covering the remaining uses.
+**What can a test distinguish?** Start from [the behavior expected in use](https://fpf.tools/SYSE.2:4.0). Take the admission rule and the declared effects in turn. Trace what each depends on, including earlier calls (§4.4). Vary arguments or histories within scope, together if necessary. Look for a pair of cases the declaration treats differently. Also try a change that should leave the effect unchanged. Use whichever comparisons the declaration admits. Compare what the proposed realizer permits and produces with what the declaration allows. Where the realizer’s rules and operating conditions determine the answer, derive it. For a question about actual behavior, use adequate records first. Test a remaining difference when observing it could change the finding. One counterexample within scope can refute realization. Passing the selected tests warrants a general conclusion only with grounds covering the remaining uses.
 
 If an operation temporarily changes which actions are possible, follow what happens within its scope and what resumes outside it. Which actions or resources must cease to be available on exit? Which earlier choices must survive? Check early exits and work passed on for later execution. When a returned value can cause further work, establish which conditions apply when that work actually runs. [What could a deferred comparison change?](https://fpf.tools/A.6.1:5.3)
 
@@ -366,7 +366,7 @@ These conditions govern different objects. If the receiving question concerns av
 
 #### A.6.1:4.11 - Change the object that changed
 
-When content, `EntityOfConcernRef` or effective `ReferenceScheme` changes, C.2.1 identifies the resulting episteme. Judge its `U.Signature` and `U.Mechanism` membership from its own declaration content. A changed operation, argument or result declaration, application predicate, identity or extent rule, law, admission predicate, applicability claim or dependency changes episteme identity when its semantic content changes.
+When content, the `EntityOfConcern` designated by `EntityOfConcernRef` or the effective `ReferenceScheme` changes, C.2.1 identifies the resulting episteme. Judge its `U.Signature` and `U.Mechanism` membership from its own declaration content. A changed operation, argument or result declaration, application predicate, identity or extent rule, law, admission predicate, applicability claim or dependency changes episteme identity when its semantic content changes.
 
 Call that later episteme an edition of an earlier mechanism only when the C.2.1 `EpistemeEditionRelation` obtains. G.11 may then follow the lineage, while a use of the later declaration must satisfy its own conditions. Without an established edition relation, assess the later declaration independently; leave historical continuation unresolved when the needed facts are missing. A shared label, refinement claim, later publication or changed filename alone supplies no continuity.
 

@@ -6,12 +6,12 @@ section_id: "A.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1/A.1__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.1 — Recognize a Whole with Parts (U.Holon and Admitted Holon Kinds)"
   - "A.1:4 — Solution"
-line_start: 3243
-line_end: 3389
+line_start: 3404
+line_end: 3550
 dependencies:
   - "A.1.1"
   - "A.1.STM"
@@ -155,7 +155,7 @@ A system may decide, approve, perform work, promise, revise, authorize, or bear 
 
 #### A.1:4.6 - Recover Holon Delimitation And Boundary Crossing
 
-For a line on a drawing, check the key or drawing convention. Does it mark which items belong together, a passage between them or simply the extent of the view? For a proposed assembly, follow the connections the construction requires. For an existing one, check the assembly itself or its installation history to distinguish a constituent from an outside supply or an item shown alongside. Leave unresolved any distinction the evidence cannot settle. When a claim concerns where a holon is delimited, recover the delimitation relation, criterion, or selected structure supplied by the direct holon, mereology, architecture, or domain pattern. Do not force an identity rule, collection-belonging relation, environment relation, selected structure, and boundary condition into one universal relation signature. Those objects have different kinds and predicates.
+Start with the whole and the contribution in question. Under the construction rule for that kind of whole, what would make the contributor a part of it (§§4.2.1–4.3)? Look for the connection that rule requires. If you start from a line on a drawing, check the key or drawing convention. Does it mark which items belong together, a passage between them or simply the extent of the view? For a proposal, trace the connections the design provides for. For an existing whole, check how the contributions actually fit together. For installed equipment, the assembly itself or its installation history can help distinguish a constituent from an outside supply or an item shown alongside. Leave unresolved any distinction the evidence cannot settle. When a claim concerns where a holon is delimited, recover the delimitation relation, criterion, or selected structure supplied by the direct holon, mereology, architecture, or domain pattern. Do not force an identity rule, collection-belonging relation, environment relation, selected structure, and boundary condition into one universal relation signature. Those objects have different kinds and predicates.
 
 When one direct relation crosses that delimitation, keep the direct relation occurrence under its own pattern. State the delimited holon, the direct crossing relation, direction, fit, loss, scope, and qualification window that are current for that use. When the claim also needs a semantic correspondence or difference between two F.17 local senses from different semantic contexts, use F.9 for that Bridge question. A crossing classification does not replace the signal, control, measurement, transformation, source-use, publication-use, evidence-use, coupling, or other direct relation occurrence.
 

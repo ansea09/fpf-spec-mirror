@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.13.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.13 — The Agential Role & Agency Spectrum"
-line_start: 33025
-line_end: 33249
+line_start: 33290
+line_end: 33516
 dependencies:
   - "A.10"
   - "A.12"
@@ -43,7 +43,9 @@ keywords:
 
 ### A.13:0 - Use This When
 
-Use this pattern when a precise claim of agency matters: which System qualifies for a local goal-directed system-role kind, and which assignment actually holds for the action in question? Start with that System, the kind and criterion it satisfies, the obtaining assignment, and only the scope, situation and window the use needs. Keep the evidence for those facts recoverable. The first result is a supported agency claim, not a five-characteristic measurement exercise.
+Use this pattern when a precise claim of agency matters: which System qualifies for a local goal-directed system-role kind, and which assignment actually holds for the action in question? If the candidate is unknown, trace what the outcome needs back to whoever could initiate or correct the relevant operations (§4.1). Check the local criterion and the assignment separately for the scope, situation and window at issue. Keep the grounds for each finding and identify what remains open.
+
+To find who settled a choice or what a participant or successor can guarantee, use §4.1. Trace the alternatives open at the time. For a guarantee, ask what the participant can secure with the information available despite others’ permitted responses.
 
 Open the characteristic profile when a Grade, autonomy or profile claim consumes it, when the local kind’s criterion depends on a characteristic, or when a named assurance use requires it. Otherwise stop at the core. A characteristic-only claim about an admitted System need not assert a system-role assignment.
 
@@ -102,7 +104,7 @@ An ordinary-language **"agent"** is not a fundamental FPF type. When a precise a
 
 **Will a successor keep every such guarantee?** Check known undertakings directly. For a wider comparison, allow any set of acceptable outcomes drawn from the possibilities. Suppose the participant knows that set before choosing how to act. Keep the same starting conditions and outcome descriptions. Include the initial situation in each outcome if acceptability can depend on it.
 
-Take one course the predecessor could follow. Mark every possible outcome of that course, including any failure to act or finish. Can the successor choose a course that stays within that set? If so, any set that includes every marked outcome includes every possible outcome of that new course. If no such course exists, take just the marked outcomes as acceptable. The predecessor could guarantee an acceptable outcome and the successor cannot. Repeat for every old course or prove the inclusion for all at once. For a finite list you can skip any old set that contains another already covered. A replacement that stays in the smaller set stays in both. Include the Method used if its selection matters.
+Take one course the predecessor could follow. Mark every possible outcome of that course, including any failure to act or finish. Can the successor choose a course that stays within that set? If so, any set that includes every marked outcome includes every possible outcome of that new course. If no such course exists, take just the marked outcomes as acceptable. The predecessor could guarantee an acceptable outcome and the successor cannot. Repeat for every old course or prove the inclusion for all at once. For a finite list you can skip any old set that contains another already covered. A replacement that stays in the smaller set stays in both. Include the Method used if its selection matters. To act on a known objective with a finite table of courses and outcomes, keep a successor course whose entire row meets that objective. You need not be told the predecessor’s choice. If the table is unavailable, establish how the successor can find and adopt a suitable course in time before relying on the comparison for that task.
 
 **Can we leave the choice open until later?** Separate plans for different requests can depend on incompatible preparations. [Find one preparation](https://fpf.tools/C.32.LCA:4.4.2) before the requests can be distinguished. Keep it only if the successor can still meet each possible request from every situation it can leave, using the information then available. Include how the successor will [notice the need to revise](https://fpf.tools/C.43:4.6) if nobody will ask.
 
@@ -163,7 +165,7 @@ The Grade 0 label summarizes a profile; it does not settle the separate local-ki
 
 The profile states characteristic claims and their supporting evidence; the Grade is a pedagogical summary. An actual Grade claim needs a supported profile and a stated mapping from its values to the label, including thresholds when the mapping uses them. Without that basis, leave the Grade unresolved. CC-A13.3 governs that support; CC-A13.4 excludes the Grade as a normative premise.
 
-A local mapping may cover only the profiles needed for its communication use. State non-overlapping conditions for the labels it assigns and leave other cases unclassified. When a supported value is a range, check the permitted values against those conditions. One label is supported only when all consequential admissible values select it; otherwise retain the uncertainty or alternatives allowed by the mapping. Preserve the characteristic results that the label does not summarize.
+A local mapping may cover only the profiles needed for its communication use. State non-overlapping conditions for the labels it assigns and leave other cases unclassified. When values are uncertain, apply those conditions to the combinations the evidence permits together. One label is supported only when every such combination selects it; otherwise retain the uncertainty or alternatives allowed by the mapping. Preserve the characteristic results that the label does not summarize.
 
 ### A.13:5 - Archetypal Grounding
 
@@ -194,7 +196,7 @@ The same ontology works for a thermostat, a predictive controller, a learning Sy
 
 To decide whether calibration will meet a deadline, start with the residual error allowed at that time. Which readings, update rule and uncertainty bound could establish it? Identify control and assignment separately when you also need to attribute the actions. Consider one installed `SensorArray-S7`, admitted as a System. This constructed case supplies its local `IndustrialProcessAdaptiveController` criterion and obtaining assignment: S7 detects deviation from a reference signal, selects a permitted offset update or stops calibration on an invalid input, and has the designation and enabled connection for that control. Those premises establish the agency core. The additional question is what its bench profile shows and whether calibration reaches residual error at most 0.1 °C within three minutes.
 
-The measurement definitions and observations below are stipulated case inputs. The raw indication is `z` and the reference value is `r`. Their observed difference `z - r` is a constant 0.6 °C for this test. The controller stores an estimate `b` of that offset and predicts the indication as `z_hat = r + b`. Its current residual is the observed difference minus the stored estimate, `z - r - b`. The admitted `OffsetUpdateMethod-3` reads that reference, checks the allowed update and commits the new offset once per minute. Assume storage without rounding for the three recorded updates and the two further updates we will consider. The rule is
+The measurement definitions and observations below are stipulated case inputs. The raw indication is `z` and the reference value is `r`. Their observed difference `z - r` is a constant 0.6 °C for this test. The controller stores an estimate `b` of that offset and predicts the indication as `z_hat = r + b`. Its current residual is the observed difference minus the stored estimate, `z - r - b`. The admitted `OffsetUpdateMethod-3` reads that reference, checks the allowed update and calls for a commit at the end of each minute from the start of calibration. In this run the first three commits occur on schedule. Assume storage without rounding for the three recorded updates and the two further updates we will consider. The rule is
 
 `b_next = b + 0.5 * (z - r - b)`.
 
@@ -235,12 +237,12 @@ Apply these normative checks to the corresponding agency, profile or Grade claim
 | :--- | :--- |
 | **Agency core:** Local kind, classification and obtaining assignment answer different questions; the same System may qualify and be assigned in one situation but not another. | **Modeling granularity:** Distinguish those claims and any performed Work; state scope or window when it changes the claim. Use a short ordinary-language account first and expose identifiers only when needed. |
 | **Characteristic claims:** The profile separates the capabilities being claimed and the evidence needed for their values. | **Measurement effort:** Testing, analysis and data gathering take work. Build the profile iteratively; an initial estimate can be used with its uncertainty and evidence limits explicit. Missing support for that estimate does not imply low System reliability. |
-| **Didactic communication:** The 0–4 scale gives a short vocabulary for discussing profiles, from simple automation to strategic intelligence. | **Grade misuse:** A Grade claim needs the underlying profile under CC-A13.3 and cannot replace its characteristic values in formal reasoning under CC-A13.4. |
+| **Didactic communication:** A local mapping to labels 0–4 can summarize selected profile characteristics. A claim about strategic choice needs its own grounds (§§4.1, 4.4). | **Grade misuse:** A Grade claim needs the underlying profile under CC-A13.3 and cannot replace its characteristic values in formal reasoning under CC-A13.4. |
 | **Collective agency:** The same core distinguishes agency claims for admitted team, swarm and organization Systems. | **Attribution:** A result secured together may be beyond any one participant. Test the choices left to each at the time they act (§4.1). |
 
 ### A.13:8 - Rationale
 
-The core answers which System qualifies for a local kind and holds its assignment. The profile answers separate questions about that holder’s capabilities. A Grade summarizes the profile for communication; it does not replace the detailed characteristic results needed by an assurance use.
+The core answers which System qualifies for a local kind and holds its assignment. To find what follows from leaving a choice to that System, compare the outcomes it can secure under each available course of action (§4.1). Establish separately which choice was actually made. The profile answers separate questions about that holder’s capabilities. A Grade summarizes the profile for communication; it does not replace the detailed characteristic results needed by an assurance use.
 
 The five characteristics are FPF engineering choices. A domain profile develops their operational definitions for its intended use; its measurement methods and any Grade mapping need their own stated basis. The following research contributions inform different agency questions:
 

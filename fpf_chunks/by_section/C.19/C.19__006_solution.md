@@ -6,12 +6,12 @@ section_id: "C.19:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19/C.19__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.19 — Explore-Exploit Live-Pool Governor"
   - "C.19:4 — Solution"
-line_start: 69522
-line_end: 69739
+line_start: 69795
+line_end: 70012
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -206,7 +206,7 @@ The smallest useful `C.19` record usually states:
 - `assuranceResultRef? = ...` when graduation, scaling, or widening relies on one exact B.3 assurance result and its bounded supported scope
 - `whyNotLocalChoice = ...` when the result might otherwise be mistaken for `C.11`
 
-For `keep_frontier`, explain why the identified lines or regions should remain live and what could change the decision (§4.3a).
+For `keep_frontier`, say which lines warrant further investigation now and which only need to remain available. Give the grounds for keeping them live and what could change that judgement (§4.3a).
 
 When `currentTreatment = narrow_to_subset`, `livePool` still names one internal retained subset or one live pool subset. Retaining the subset does not declare a public `Shortlist` or `RankedShortlist` or assign a `ShortlistId`. If selector-facing result declaration is now required, the `C.19` record leaves `currentTreatment` as the last pool treatment and fills `nextQuestionPatternLocator = G.5`, with the reason that the next question concerns result declaration rather than pool policy.
 

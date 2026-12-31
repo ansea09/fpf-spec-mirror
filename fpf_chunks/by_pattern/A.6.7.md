@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.7.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.7 — MechSuiteDescription — Shared Conditions for Joint Use of Distinct Mechanisms"
-line_start: 28650
-line_end: 29104
+line_start: 28913
+line_end: 29367
 dependencies:
   - "A.21"
   - "A.6.1"
@@ -42,7 +42,7 @@ keywords:
 > **Status:** Stable.
 > **Normativity:** Normative [A] (Core).
 
-**Use this when.** You need several distinct mechanism declarations to serve one or more uses under shared conditions. Work back from what the users must obtain to the contracts that supply it. Cite their governing specifications and state an order where one operation depends on another being performed first.
+**Use this when.** You need several distinct mechanism declarations to serve one or more uses under shared conditions. Work back from what the users must obtain to the contracts that supply it. Follow the results forward from the available inputs. Can the contracts supply what the users need together? Establish what must agree across operations (§4.2) and what happens if one cannot proceed (§4.4). Cite their governing specifications and state an order where one operation depends on another being performed first.
 
 **First useful result.** The distinct member declarations, their joint conditions and required specification references are recoverable. Each declared protocol step also resolves to one member declaration edition and one operation in that declaration. Two implementations of the same declaration do not become two members.
 
@@ -204,7 +204,7 @@ Changing declaration content, EntityOfConcern or effective reference scheme foll
 
 A MechSuiteDescription may state additional shared conditions within the member contracts and applicable FPF rules. The names in §4.1 are reusable examples, not an exhaustive inventory.
 
-Use `SuiteConditions` to state each applicable condition once. To choose the clauses, trace the work from one operation to the next. Which inputs, meanings and decisions about eligibility have to stay the same for the next operation to use this result? Which can change under a stated conversion or correspondence? Check the combination as well. Where operations share one input, check whether any one version of it works for all of them. When each can use a separate version, test the correspondence that the receiving decision relies on. Select the relevant clauses from §4.1 and state any additional conditions explicitly.
+Use `SuiteConditions` to state each applicable condition once. To choose the clauses, trace the work from one operation to the next. Which inputs, meanings and decisions about eligibility have to stay the same for the next operation to use this result? Which can change under a stated conversion or correspondence? Check the combination as well. Where operations share one input, check that the same version works for all of them. If you can choose it, find one you can select in time. For a guarantee with the version supplied by others, cover every version they may supply and the responses available then (§4.4). When each can use a separate version, test the correspondence that the receiving decision relies on. Select the relevant clauses from §4.1 and state any additional conditions explicitly.
 
 **How to interpret the clauses.**
 
@@ -462,7 +462,7 @@ A `MechSuiteDescription` is conformant iff all applicable items hold:
 
 ### A.6.7:10 - Rationale
 
-Characterization and admissibility-gated selection pipelines are unified by:
+Several operations can each admit an input without admitting the same input together. Trace which results and choices they share to find the conditions that make joint use possible (§§4.2, 4.4). For example, characterization and admissibility-gated selection pipelines can share the following provisions.
 
 * shared governing spec refs (e.g., CN‑Spec / CG‑Spec),
 * shared conditions for actual semantic, kind and plane relations, independently governed flow/gate crossings, and loss assessed under the receiving-use rule,

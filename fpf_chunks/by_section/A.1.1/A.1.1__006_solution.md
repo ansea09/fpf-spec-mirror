@@ -6,12 +6,12 @@ section_id: "A.1.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.1/A.1.1__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.1.1 — Bounded Model-Use Structure: Applicability, Use and Expression Coherence (DDD Bounded Context)"
   - "A.1.1:4 — Solution"
-line_start: 3848
-line_end: 4104
+line_start: 4009
+line_end: 4265
 dependencies:
   - "A.1"
   - "A.14"
@@ -252,7 +252,7 @@ A stale description can remain the same episteme while failing to describe the c
 
 #### A.1.1:4.6 - Recover DDD context mapping by direct object
 
-**Where does the model boundary run?** Start at a receiving decision. Trace each distinction it uses back across the exchange. Who chose the categories or rule, who applies them and who checks or translates the reply? Change one distinction at its source. Where would the receiving decision change? Where would anyone catch the difference? Repeat for other distinctions crossing the same interface. The direction of a call alone cannot tell you whose terms the parties follow.
+**Where does the model boundary run?** Start at a receiving decision. Trace each distinction it uses back across the exchange. Who chose the categories or rule, who applies them and who checks or translates the reply? Trace a change in one distinction at its source, carrying along any changes it entails. Which receiving decisions could change, and where would the difference be detected? Include permitted combinations of changes across the same interface, even when no single change would affect the decision. The direction of a call alone cannot tell you whose terms the parties follow.
 
 Map what happens now before comparing designs. Who can get a rule changed? Who must adapt and who will know to repeat the check? For the part both sides can agree to maintain together, compare the work of frequent joint integration and testing with the work and losses of translating at each handover. Where one side sets the terms, check which distinctions the other can preserve through its own translation. Revisit the division if the receiving decision would lose one it needs ([§5.1](https://fpf.tools/A.1.1:5.1)).
 

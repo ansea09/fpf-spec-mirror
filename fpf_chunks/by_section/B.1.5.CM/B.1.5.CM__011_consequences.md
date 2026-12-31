@@ -6,12 +6,12 @@ section_id: "B.1.5.CM:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.CM/B.1.5.CM__011_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.1.5.CM — Construct and Qualify a Composite Method"
   - "B.1.5.CM:9 — Consequences"
-line_start: 48881
-line_end: 48884
+line_start: 49150
+line_end: 49153
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -23,5 +23,5 @@ keywords:
 
 ### B.1.5.CM:9 - Consequences
 
-The comparison can expose an open question of identity or composition. After useful trials some proposals remain candidates and some resolve into several Methods or a structure of other relations.
+You can devise a combination before you know all its parts. Work back from the effect needed in use, then check what each proposed operation could delay or undo for another (§4.1). The comparison can expose an open question of identity or composition. After useful trials some proposals remain candidates and some resolve into several Methods or a structure of other relations.
 

@@ -6,12 +6,12 @@ section_id: "A.13.IP:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.13.IP/A.13.IP__003_problem.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.13.IP — Infer an Agent’s Policy or Aim from Its Actions"
   - "A.13.IP:2 — Problem"
-line_start: 33259
-line_end: 33262
+line_start: 33526
+line_end: 33529
 dependencies:
   - "A.13"
   - "A.6.CO"

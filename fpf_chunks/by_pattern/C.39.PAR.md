@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.PAR.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.PAR — Change How You Devise Methods"
-line_start: 98121
-line_end: 98325
+line_start: 98433
+line_end: 98639
 dependencies:
   - "B.5.QD"
   - "C.39"
@@ -64,6 +64,8 @@ The parts can be steps in your own reasoning. If you always explain an observati
 
 Stop just before a step you expect to perform in one go. Trace what you use back to an earlier choice, something you have learnt or something you received ready to use. Set it aside in thought and try to continue. The first step you can no longer take or justify tells you what that contribution made possible. If another contribution takes its place, try [removing them together](https://fpf.tools/C.40:4.12.2).
 
+**Did I take a condition for granted?** I can assume it and keep my conclusion conditional. Or I can use it to test a proposal. To discover a requirement, try restoring just what would let the interrupted step proceed. This suggests a condition. To establish that the work requires it, rule out ways to succeed without it. To make the condition hold, [look for a choice I can still change](https://fpf.tools/C.39.PAR:4.2).
+
 **A proposal you missed.** Take a proposal you would now consider. Try to produce it by your former method. A rule might exclude it from consideration, the moves you know might never generate it, or you might stop before reaching it. If you could produce it, judge it on your former grounds. Try changing just what blocked it. When you change how you judge proposals, look for places you used that judgement to decide what to generate in the first place. Reconsider the starts you discarded there.
 
 If you rejected several proposals, compare the reasons. Trace different objections back to the facts or assumptions they use. If two rely on one assumption, try changing it and reconsider both. Check the proposals separately too. A rejection may still have independent grounds. Start with a change that could reopen a choice you need.
@@ -84,7 +86,7 @@ Try to do in both cases what you could do in only one. Check whether each still 
 
 **You are designing a change.** Start with the people who do the work or experience its effects. Follow what they receive into what they can do with it. For a request, walk through what they could do if they got exactly what they asked for. Follow the work even after a successful delivery. If the circumstances or what people value may have changed, rehearse the old way of working, even if nobody has asked for a change. Look for a step that now takes extra effort, has to wait or can no longer be completed. When the work still succeeds, compare the effects on those involved. Ask what they value and what they would like to change. For a new use, try the first thing someone would do with what you could supply.
 
-At the first difficulty or the first consequence someone would like to change, [work back from the effect you need](https://fpf.tools/C.39.INV:4.1). Trace what happens back to the step that produces it. In thought, change what reaches the person there or when it arrives. If that helps, look for a source, or try changing how the work is done so the help becomes unnecessary. If another practice already produces the effect, borrow the step that produces it and check what you would need to do it here. You can use this search even before you have a first proposal.
+At the first difficulty or the first consequence someone would like to change, [work back from the effect you need](https://fpf.tools/C.39.INV:4.1). Trace what happens back to the step that produces it. In thought, change what reaches the person there or when it arrives. If that helps, look for a source, or try changing how the work is done so the help becomes unnecessary. If another practice already produces the effect, borrow the step that produces it and check what you would need to do it here. For a first proposal, look for part of the effect even in a step you usually undo. Try using it where that effect would help. Predict what it would achieve and what else it would disturb. Look for a consequence that could tell you where your proposal or its assumptions fail.
 
 Develop an account of that use with the people who know the work. If you have to start from records of their work, mark what you still have to check with them. Turn the episode into a [test of the behaviour you expect](https://fpf.tools/SYSE.2:4.0). Try continuing the job from the moment the test says you have succeeded. Compare the consequences for each person with what they hoped to accomplish or avoid. If a test can pass while someone still loses out, trace where that happens. Try changing the proposed behaviour, the way you bring it about or what the test observes. Reconsider the alternatives you set aside. Check any commitment on its own terms. A better idea may give you a reason to seek a change to an agreement. Only those with authority can make that change.
 
@@ -113,7 +115,7 @@ Establish the claim before the first test. Assume it at an arbitrary test that c
 3. **Make the joint change an operation.** Derive both choices from one setting, carry a correction along with each change or arrange an interaction that makes the correction for you. To free a choice, find where one setting feeds both uses. Give one use its own adjustment and derive the limits within which the other can stay as it was.
 4. **Invent with it.** Try using the joint adjustment to do a different job. See which choices you no longer have to work out separately. Now take a former success and try to reproduce it. For a loss the familiar cases might hide, try to change just one of the things you have tied together. Look for a use that needs the other to stay as it was (§4.1).
 
-**With a formula.** For the [assignment `x := e`](https://fpf.tools/Library.Reference:7.3.3.3), the expression `e` gives the new value of `x` in terms of the old values. Suppose it is defined and has no side effects. In the formula stating what should hold after the assignment, replace each free occurrence of `x` by `e`. Rename bound variables first where needed so that the names in `e` still refer to the same things.
+**With a formula.** For the [assignment `x := e`](https://fpf.tools/Library.Reference:7.3.3.3), the expression `e` gives the new value of `x` in terms of the old values. Suppose it is defined and has no side effects. In the formula stating what should hold after the assignment, replace each free occurrence of `x` by `e`. Rename bound variables first where needed so that the names in `e` still refer to the same things. The resulting formula tells you exactly when performing this assignment will make the original formula true. Its variables refer to values before the assignment.
 
 **How can I find the maximum of two numbers?** Suppose the answer must be one of two numbers, `x` and `y`, and at least as large as each. Try returning the first, `x`. Use `x` as the proposed answer in both tests. It is one of the two and at least as large as itself. The remaining comparison, `x ≥ y`, tells you when to use the proposal. Where it fails, try returning `y`. The same reasoning gives `y ≥ x`. Together they cover every pair in a total order. At a tie either choice works. The way of deciding when to act was one of the things we had to invent.
 
@@ -169,11 +171,11 @@ To put the change into effect, trace each step to what the person or device must
 
 Trace each approach to the first commitment that would rule out the other finish. Stop just before that commitment. Try bringing forward just the part of the later work that would [reveal the difference](https://fpf.tools/C.39.INV:4.3.1). You may be able to make **one unfinished result** that lets you discover which finish you need. For each possible answer, check that you can still finish in the time and with the means left. Allow for getting no answer if that can happen.
 
-**Did I change paradigm?** Predict where your next attempt would first differ. Vary the task with the same tools, then the tools on the same task. Try the old approach with the new notation too. If you formalized a method or put a formula into words, [separate changes to the rules of expression, the model and the way of reasoning](https://fpf.tools/A.6.3.RT.OE.LR:4.4.1). Look across tasks for a change in the questions you raise, how you generate proposals or what earns your acceptance.
+**Did I change paradigm?** Predict where your next attempt would first differ. Vary the task with the same tools, then the tools on the same task. Try the old approach with the new notation too. If you formalized a method or put a formula into words, [separate changes to the rules of expression, the model and the way of reasoning](https://fpf.tools/A.6.3.RT.OE.LR:4.4.1). For the return to the reader, [derive the instructions from the choices the reader still has to make](https://fpf.tools/C.47:4.3). Look across tasks for a change in the questions you raise, how you generate proposals or what earns your acceptance.
 
 To assess your own invention, [keep the first attempt](https://fpf.tools/C.39:4.3.4.10) before seeing the proposed change. Leave the question open too if finding it is part of the work. Recover what you had already seen, including hints in the choice of material. Distinguish noticing a difference, devising a comparison and actually making it. If the record starts with the answer, leave its origin open.
 
-Compare the cost of acquiring, using, checking and revising both approaches. As the task grows, separate work repeated for every candidate from preparation that serves several. Estimate how often you can reuse it before its grounds change. Keep the old approach where it costs less for the same benefit or preserves [a later choice](https://fpf.tools/C.39:4.3.4.17) the new one would settle too soon. Measure what each approach lets you accomplish on comparable work. Which approach you pick when both are available is a separate observation. Try each where possible. Include mistakes, recovery time and lost alternatives.
+Compare the cost of acquiring, using, checking and revising both approaches. As the task grows, separate work repeated for every candidate from preparation that serves several. Estimate how often you can reuse it before its grounds change. Keep the old approach where it costs less for the same benefit or preserves [a later choice](https://fpf.tools/C.39:4.3.4.17) the new one would settle too soon. For comparable tasks, derive what each approach lets you construct or exclude with the available operations (§§4.2–4.3). For actual performance, look at work done each way. Which approach you pick when both are available is a separate observation. If a difference still in doubt could change your choice, try a comparison that could settle it. Include mistakes, recovery time and lost alternatives.
 
 ### C.39.PAR:5 - Archetypal Grounding
 
@@ -196,7 +198,7 @@ My record of successful changes favours what my existing tools let me try. Look 
 * Which choice did you treat as settled? What changed when you reopened it?
 * How would you generate a proposal with the revised operation, and what warrants accepting it? What could it leave out?
 * Who can make the change, with what preparation and means? What happens between the start and the result?
-* What would distinguish a change of paradigm from a different execution or expression of a familiar method? Which of these gains do you have evidence for? To check for a change of habit, compare first attempts on fresh tasks before suggesting the move.
+* What would distinguish a change of paradigm from a different execution or expression of a familiar method? Which of these gains do you have evidence for? For a change of habit, compare first attempts on fresh tasks before and after the change, using work done before any hint on that task. Look first for such attempts in earlier work (§4.4).
 
 ### C.39.PAR:8 - Common Anti‑Patterns and How to Avoid Them
 
@@ -210,7 +212,7 @@ You can invest in a different operation, change how you look for uses of a famil
 
 ### C.39.PAR:10 - Architectural Rationale
 
-One person can devise an operation, build what makes it possible and use it. These jobs have different results. The designer can derive a whole family of exchanges from a constraint. The builder has to make them possible. The planner can then devise timetables around the exchanges actually available. The limits of each shape the questions worth asking in the others.
+One person can devise an operation, build what makes it possible and use it. These jobs have different results. Work back from what several choices must achieve together to an operation that would keep them in step. Establish where and how it could be carried out. Then try devising methods with the operation now available. A loss at any of these steps can change what is worth inventing at the others. In §5 the designer derives a family of exchanges, the builder makes them possible and the planner can devise timetables around the exchanges actually available.
 
 ### C.39.PAR:11 - SoTA-Echoing
 
@@ -218,7 +220,7 @@ One person can devise an operation, build what makes it possible and use it. The
 
 **From a test to a change.** [Dijkstra, §§3.1–3.2 and 4](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html) derives preconditions by substitution and composition. His “formal requirement” for the maximum relates the answer to the two input values. He takes one of the values the specification allows him to try and derives when to assign it. For guarded choice at least one alternative must be enabled and every enabled alternative must give a permitted result and terminate. We adapt this in §4.2 and ask which choice the practitioner can control. For a physical process, the account of its effects and the ability to realise the derived change need independent grounds. [Mayer, Kunčak and Chugh, §§2.2–2.3](https://arxiv.org/pdf/1809.04209#page=6) let a designer inspect competing program updates. We use a difference elsewhere to discover what the user could gain or lose. The user may already know which effect they want. We also consider the case in which the trial helps them decide for the first time. Where later edits have to respect the same choice, making it part of the editor can save repeated inspection at the cost of excluding other repairs. In [engineering design](https://fpf.tools/SYSE.2:4.0) we may have to revise the test itself after seeing what the user can do.
 
-**From one success to another.** Adopt [Nishimura’s reconfiguration graph](https://doi.org/10.3390/a11040052) for §4.3. Vary the allowed moves to discover a useful new one. [Tassa, Theorem 2.2](https://arxiv.org/pdf/1107.4711#page=3) supplies the cycle criterion in §4.3.1. Searching for a return path avoids listing complete timetables. We use its length to minimise the number of reassignments, then work back from several missing paths to one addition that would make each possible. A feasible new pairing can still require a change in how assignments are carried out (§5).
+**From one success to another.** Adopt [Nishimura’s reconfiguration graph](https://doi.org/10.3390/a11040052) for §4.3. Vary the allowed moves to discover a useful new one. [Tassa, Theorem 2.2](https://arxiv.org/pdf/1107.4711#page=3) supplies the cycle criterion in §4.3.1. When only individual fit matters and the old pairs remain suitable, searching for a return path avoids listing complete one-to-one pairings. We use a shortest return path to minimise how many items change partners in one simultaneous exchange that gives an item its requested partner, then work back from several missing paths to one addition that would make each possible. A feasible new pairing can still require a change in how assignments are carried out (§5).
 
 **What will the inventor learn to use?** [Grand and colleagues, LILO](https://proceedings.iclr.cc/paper_files/paper/2024/hash/819cebb05f993840e8a52d7564c5c282-Abstract-Conference.html) combine synthesis, compression and documentation, testing the resulting library in further synthesis. We adopt the test of subsequent use. Solving supplied tasks cannot establish which task the user would set. To investigate a change in which tasks an inventor can discover, leave the task itself open in §4.4.
 
@@ -227,7 +229,7 @@ One person can devise an operation, build what makes it possible and use it. The
 ### C.39.PAR:12 - Relations
 
 * [C.39](https://fpf.tools/C.39:4.3.4) develops families of methods from familiar operations. [C.40](https://fpf.tools/C.40:4.11.1) derives what must change together when combining parts of successful designs.
-* [C.39.SMS](https://fpf.tools/C.39.SMS:4.2) brings different schools’ ways of working into a common explanation. [C.40.JD](https://fpf.tools/C.40.JD:4.2) helps develop the performer’s capability and the means to exercise it together.
+* [C.39.SMS](https://fpf.tools/C.39.SMS:4.2) helps you find what several schools can explain together and use it with each school’s premises to devise or revise methods. [C.40.JD](https://fpf.tools/C.40.JD:4.2) helps develop the performer’s capability and the means to exercise it together.
 
 ### C.39.PAR:End
 

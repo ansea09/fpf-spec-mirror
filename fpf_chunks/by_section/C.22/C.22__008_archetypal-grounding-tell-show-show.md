@@ -6,12 +6,12 @@ section_id: "C.22:6"
 section_title: "Archetypal Grounding (Tell–Show–Show)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22/C.22__008_archetypal-grounding-tell-show-show.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.22 — Task Typing and TaskSignature Assignment (Problem-CHR)"
   - "C.22:6 — Archetypal Grounding (Tell–Show–Show)"
-line_start: 71357
-line_end: 71414
+line_start: 71630
+line_end: 71689
 dependencies:
   - "A.6.0"
   - "C.16"
@@ -32,17 +32,17 @@ keywords:
 
 ### C.22:6 - Archetypal Grounding (Tell–Show–Show)
 
-Trace how the result of the calculation will be used. Identify the comparisons it must support, the accuracy they need and when the result would still be useful. Check any limits on the calculation itself. Work back to what the person choosing a solver must know about the task. If an answer misses its tolerance, how would the recipient know? If it meets the tolerance but arrives after the time limit, would it still be useful? For scheduling, an agreed rank such as B or better can settle service acceptance, while adding staff-hour costs requires quantities in compatible units. These differences tell the practitioner what to look for in the problem and which field a subsequent decision will consume. The compact TaskSignature projections below show the resulting declarations. §5.2 governs the complete signature and assignment.
+What must a task description let the recipient decide? Group the tasks the chooser cannot tell apart in time. For an exact list of eligible methods, check that the lists agree within each group. For one usable method, check whether the same choice works throughout the group (§5.2). In A and B, trace how the result of the calculation will be used. Identify the comparisons it must support, the accuracy they need and when the result would still be useful. Check any limits on the calculation itself. Work back to what the person choosing a solver must know about the task. If an answer misses its tolerance, how would the recipient know? If it meets the tolerance but arrives after the time limit, would it still be useful? For scheduling, an agreed rank such as B or better can settle service acceptance, while adding staff-hour costs requires quantities in compatible units. These differences tell the practitioner what to look for in the problem and which field a subsequent decision will consume. The compact TaskSignature projections below show the resulting declarations. §5.2 governs the complete signature and assignment.
 
 **A. Differential equations (continuous systems, solver choice).**
 
-*TaskSignature fields.* `DataShape=ODE, stiff?=unknown, SizeAndConditionProfile={n≈10^3}, ObjectiveProfile={↓error@ratio, ↑throughput@ratio}, ConstraintRefs={budget-envelope relation, safety-predicate relation}, RegularityTraits={Lipschitz known?=unknown, Jacobian sparsity=high}`. Stiffness and the Lipschitz condition remain unconfirmed. Applying the eligibility rule below requires no assumption about why.
+*TaskSignature fields.* `DataShape=ODE, stiff?=unknown, SizeAndConditionProfile={n≈10^3}, ObjectiveProfile={↓error@ratio, ↑throughput@ratio}, ConstraintRefs={budget-envelope relation, safety-predicate relation}, RegularityTraits={Lipschitz in the state?=unknown, differentiable in the state?=unknown, Jacobian sparsity=high where evaluated}`. For the differentiability test below, check the right-hand side throughout the region the method requires. A sparse Jacobian at the points examined leaves differentiability elsewhere open. Even a Lipschitz bound there would allow a corner. Here the rules admit `unknown` for each unconfirmed trait.
 
 *Attachment.* Selector consumes TaskSignature; **eligibility** filters MethodFamilies whose eligibility conditions require known stiffness or differentiability, with unknown yielding **degrade or abstain** per family. **Acceptance** tests its `safety_gate` condition on the declared ordinal safety level using order comparison (`ORD_COMPARE_ONLY`), and uses **unit-aligned sums** for ratio-scale budgets. The selector declares a `Shortlist` retaining the non-dominated candidates and its comparison basis; no cross-ordinal weighting.
 
 **B. Mixed‑integer optimisation (planning and scheduling).**
 
-*TaskSignature fields.* `DataShape=MIP, NoiseModel=deterministic, ObjectiveProfile={↓cost@ratio, ↑service_level@ordinal}, Constraints={SLA hard, workforce soft}, RegularityTraits={convex_relaxation=available}, SizeAndConditionProfile={vars~10^5}`. A deterministic noise model would not explain why entries might be missing from the staffing records.
+*TaskSignature fields.* `DataShape=MIP, NoiseModel=deterministic, ObjectiveProfile={↓cost@ratio, ↑service_level@ordinal}, Constraints={SLA hard, workforce soft}, RegularityTraits={convex_relaxation=available}, SizeAndConditionProfile={vars~10^5}`. A deterministic noise model would not explain why entries might be missing from the staffing records. A continuous relaxation can admit fractions of a worker. Its cost bound can be useful even when the cheapest relaxed schedule cannot be staffed (§5.1).
 
 *Attachment.* **CG‑Spec** forbids means over **service_level** (ordinal); **Acceptance** holds acceptance-gate thresholds; **Eligibility** checks convex-relaxation availability; **Selection** applies the **lexicographic** guard (assumption-fit before evidence-fit before resource). If this receiving use makes a named assurance claim about an exact target claim, including when a material-reliance rule requires it, use B.3 to obtain its separate assurance result from the relied-on evidence relations and the declared policy; otherwise this example adds no assurance fold. If the admissible comparison remains partial, the selector can declare an unordered `Shortlist` from the non-dominated candidates, with the comparison basis and unresolved ties.
 
@@ -65,6 +65,8 @@ Trace how the result of the calculation will be used. Identify the comparisons i
 *Problem-side episteme.* `PartFamilyFinishingProblemCard-E2 : U.Episteme` is the exact C.22.2 ProblemCard for a shop that must finish `AlloyPartFamily-17` on one machine under `ShopInspectionScheme-E4` and a production-window ClaimScope. The receiving question is which available finishing-method families can be compared without presuming one of them.
 
 *TaskSignature.* `SurfaceFinishingEligibilitySignature-E1` declares `EntityOfConcernRef=AlloyPartFamilyFinishingTarget-17`, `effectiveReferenceScheme=ShopFinishing-Scheme-A`, `TaskKind=surface-finishing work`, `ScopeSlice(G)=AlloyPartFamily-17 during [2026-09-01T00:00Z, 2026-10-01T00:00Z)`, `ObjectiveProfile={surface roughness Ra@ratio in micrometres with downward polarity, throughput@ratio}`, `ConstraintRefs={geometric-tolerance relation, heat-distortion relation, resource-envelope relation}`, and material hardness as a live `unknown`, with the rule for obtaining the needed measurement and the policy for handling that unknown in eligibility.
+
+Suppose the shop replaces a visual grade with a limit on surface roughness `Ra` in micrometres. Parts of the same grade can fall on opposite sides of the limit. Revise the scale, unit and comparisons, and seek measurements under relevant conditions or a conversion accurate enough for that judgement (§5.0a). The task kind and unaffected constraints can stay the same.
 
 For example, compare the hardness ranges in the order and the method specifications. Check for gaps inside the range as well as at its ends. When can the shop establish the hardness of the actual parts? For a choice covering all the parts, establish which settings the shop must commit to before that measurement and whether one such choice leaves a way to respect the geometric, thermal and resource limits at every possible hardness. Base later adjustments only on distinctions the shop can make in time. The TaskSignature makes eligibility reviewable; it does not select grinding, honing, polishing, or another method and does not establish that any part was finished.
 

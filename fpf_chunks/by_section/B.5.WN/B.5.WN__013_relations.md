@@ -6,12 +6,12 @@ section_id: "B.5.WN:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.WN/B.5.WN__013_relations.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.WN — Develop Lines of Thought with Notes"
   - "B.5.WN:12 — Relations"
-line_start: 53101
-line_end: 53111
+line_start: 53370
+line_end: 53380
 dependencies:
   - "A.15.10"
   - "A.15.11"

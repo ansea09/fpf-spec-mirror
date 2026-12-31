@@ -6,12 +6,12 @@ section_id: "A.6.4:4"
 section_title: "Solution — separate the arrow, use claim, current-case judgement, and any application"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.4/A.6.4__005_solution-separate-the-arrow-use-claim-current-case-judgement-and-any-application.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.4 — EntityOfConcern Retargeting: Judge a Bounded Use Across Different Entities"
   - "A.6.4:4 — Solution — separate the arrow, use claim, current-case judgement, and any application"
-line_start: 24237
-line_end: 24357
+line_start: 24500
+line_end: 24620
 dependencies:
   - "A.10"
   - "A.15"
@@ -51,7 +51,7 @@ Keep four things distinct:
 3. **Current-case judgement.** Do the current facts support the proposition as stated? Report `satisfies`, `fails` or `cannot decide`. A reference in q can locate the facts. The judgement neither changes q’s polarity nor reidentifies q or r.
 4. **Application.** If a system actually uses a declared operation, identify the A.6.1 application, argument and result bindings, performing system and any Work separately (ER-6). The arrow alone names no occurrence.
 
-**What can the recipient use the result for?** Take a step in which the recipient would rely on it. Establish what they need to know or be able to do at that step. Trace the required facts or choices to each account. In this pattern an *invariant* says exactly what should agree when you move between them. For a routing check, for instance, match each input the technician must test to the output it should reach. The two accounts might agree on those pairs yet tell you different things about other inputs. To propose an invariant, work back from a way the recipient could go wrong. Try altering what they need in one account while keeping everything the other tells them fixed. Check the direction the job requires.
+**What can the recipient use the result for?** Take a step in which the recipient would rely on it. Establish what they need to know or be able to do at that step. Trace the required facts or choices to each account. In this pattern an *invariant* says exactly what should agree when you move between them. To propose an invariant, work back from a way the recipient could go wrong. Try altering what they need in one account while keeping everything the other tells them fixed. Check the direction the job requires.
 
 | If you propose to… | Try to find… |
 | --- | --- |

@@ -6,12 +6,12 @@ section_id: "A.2.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.5/A.2.5__007_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.2.5 — SystemRoleAssignmentStateRelation - Assignment-State Recognition for Work Admission"
   - "A.2.5:4 — Solution"
-line_start: 7564
-line_end: 7672
+line_start: 7727
+line_end: 7835
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -34,7 +34,7 @@ keywords:
 
 ### A.2.5:4 - Solution
 
-What contribution is needed, under which assignment and when? For a reservation before the holder is named, start at [§4.5](https://fpf.tools/A.2.5:4.5). For an actual assignment, establish which condition held and when ([§6.1](https://fpf.tools/A.2.5:6.1)).
+What contribution is needed, under which assignment and when? For a reservation before the holder is named, start at [§4.5](https://fpf.tools/A.2.5:4.5). To devise a condition, trace what could prevent the contribution and compare ways of meeting the same terms (§4.2). For an actual assignment, test the required instants, interval or share under §4.5. Use §4.3 for gaps in the record or a question about distinct episodes. A recalibration can reveal the difference between duration and continuous readiness ([§6.1](https://fpf.tools/A.2.5:6.1)).
 
 When a receiving use needs reusable participant typing, use the declared `RelationSignature`. When it needs occurrence identity, apply the world-side identity rule in section 4.3.
 
@@ -75,7 +75,7 @@ Do not replace the identity rule with a tuple key. One `SystemRoleAssignmentStat
 
 An affirmative assertion or occurrence description may state the currently known `systemRoleAssignmentStateExtent`. Recording an end boundary for a previously open extent refines the description of the same occurrence when assignment obtaining and predicate truth were uninterrupted. A demonstrated predicate gap separates occurrences. Thus `true → false → true` produces two state occurrences inside one continuing assignment.
 
-Check for at least one history consistent with the rules and observations. Resolve or report a conflict if none fits. Allow for gaps within the record and, for future claims, possible continuations. Does the condition hold in all the remaining histories, in none, or can you find both outcomes? In the last case, seek an observation that distinguishes them. Silence rules out a violation only if it would have been detected and reported by then. A corrected assertion need not change the occurrence. A gap in evidence supplies no third assertion polarity.
+Check for at least one history consistent with the rules and observations. Resolve or report a conflict if none fits. Allow for gaps within the record and, for future claims, possible continuations. Does the condition hold in all the remaining histories, in none, or can you find both outcomes? In the last case, check what follows across those histories for the question at hand (§4.5). If it still matters which outcome holds, trace the disagreement to a time and condition where the histories differ. Look for records or other grounds that settle it before seeking a further observation. Silence rules out a violation only if it would have been detected and reported by then. A corrected assertion need not change the occurrence. A gap in evidence supplies no third assertion polarity.
 
 #### A.2.5:4.4 - Assertion and Evidence Use
 

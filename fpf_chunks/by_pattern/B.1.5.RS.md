@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.1.5.RS.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.1.5.RS — Evaluate a Method Replacement in Its Encompassing Uses"
-line_start: 48454
-line_end: 48705
+line_start: 48723
+line_end: 48974
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -190,7 +190,7 @@ Suppose either way of observing the group gives the evidence needed. Recording s
 
 For example, a print shop inspects every proof before ten. At ten the automatic controller must start the press if the current proof passed and hold it if it failed. It reads one input at that instant, either the current verdict or a blank. For each of the three possible inputs it always issues the same command, start or hold. Under the old delivery method every pass arrived before ten and every failure later. The logs show starts on passes and holds on blanks, with both inputs observed. Exactly two rules fit every entry. One starts on any verdict. The other starts only on a pass.
 
-The proposed method delivers every verdict before ten. The controller could now decide by the verdict. Can the shop leave its rule unchanged? The new input is a timely failure. In a rehearsal with the press disconnected and the same decision logic, supply that input and inspect the command. The first rule starts the press, the second holds it. Another timely pass would leave both predictions intact.
+The proposed method delivers every verdict before ten. The controller could now decide by the verdict. Can the shop leave its rule unchanged? The new input is a timely failure. The first rule starts the press on that input, the second holds it. The record alone therefore gives no guarantee for the unchanged controller. If we need to know which rule is active, check its instructions or a record of its response to a timely failure. If still needed, supply that input in a rehearsal with the press disconnected and the same decision logic, and inspect the command. Another timely pass would leave both predictions intact.
 
 Suppose instead that the shop can adapt the input but cannot inspect or test the controller. The input may stay blank when there is no permission to start. Pass a positive verdict through and leave the input blank on failure. Both rules now work. Keep the actual verdict and time in the inspection record. If the controller itself has to display every verdict as soon as it arrives, this adapter fails that second use.
 
@@ -234,7 +234,7 @@ The participant proposing a replacement often sees its local saving more clearly
 | --- | --- |
 | One matching output stands in for preserved behavior. | Recover the timing, interaction or property used by the whole and test that contribution. |
 | Compatibility in one whole is exported to every user. | Separate receiving uses and restrict the conclusion accordingly. |
-| Every implementation detail must remain unchanged. | Preserve what the declared use relies on; permit changes outside that dependence. |
+| Every implementation detail must remain unchanged. | Check what each use relies on, including choices the caller retains (§4.1). Where those remain possible, check which changes the Method and the agreement allow before adopting one (§4.5). |
 | An adapter is omitted from the candidate's cost or failure analysis. | Include the adapter in the candidate arrangement and follow the combined behavior. |
 | A successful trial becomes an unconditional guarantee. | State its supported scope and establish stronger claims only when required. |
 
@@ -254,7 +254,7 @@ When the uses are understood, start directly from what each user has to receive,
 
 [Mazo, Compton, Cohen and Ames](https://arxiv.org/html/2409.14902v1) formulate compositional contracts for layered control systems. Their contribution supports checking what adjacent functions assume and supply, including their different signal and timing models. This pattern uses that conditional-composition idea beyond the paper's system class; its formal guarantees are not generalized.
 
-The stable-sort case illustrates contextual preservation by an elementary algorithmic counterexample. The bounded-estimate case applies ordinary interval reasoning. These are constructed cases of the common Method, not evidence that every constituent requires a formal contract or a numerical error bound.
+Keep the change fixed and vary the receiving use. Which differences in the result could alter what the recipient can do? One allowed reversal can defeat an ordering guarantee and leave a count intact (§5.1). The same error bound can settle one comparison and leave another open (§5.2). These constructed contrasts require neither a formal contract for every constituent nor a numerical error bound for every comparison.
 
 [D’Amour and colleagues](https://jmlr.org/papers/v23/20-1335.html) show how predictors with comparable test performance can behave differently in deployment. [El-Yaniv and Wiener, §2.3](https://jmlr.org/papers/volume13/el-yaniv12a/el-yaniv12a.pdf#page=5) describe disagreement among classifiers consistent with the observations. Section 4.3 uses that idea to choose a trial when several rules fit the record. For replacement the question is whether the actions that could follow each prediction still work for the recipient. Disagreement alone need cause no loss. The print example assumes a fixed controller with the stated inputs.
 

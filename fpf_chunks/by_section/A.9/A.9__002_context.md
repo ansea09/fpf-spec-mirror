@@ -6,12 +6,12 @@ section_id: "A.9:1"
 section_title: "Context"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.9/A.9__002_context.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.9 — Choose and Check an Aggregation Law for the Intended Result"
   - "A.9:1 — Context"
-line_start: 31315
-line_end: 31322
+line_start: 31580
+line_end: 31587
 dependencies:
   - "A.19.CN"
   - "A.19.ULSAM"
@@ -30,7 +30,7 @@ keywords:
 
 ### A.9:1 - Context
 
-**Use this when** a receiving decision needs a combined result, but the law that gives the proposed operation its meaning or preserves a needed property is unresolved. The same input values can support different operations: component success probabilities combine differently for “both succeed” and “at least one succeeds”. Reordering functions can change their result even when the notation looks like an ordinary fold.
+**Use this when** you need to combine inputs, choose what to send for a later combination or check a proposed change to the calculation. Which law gives the intended result under the conditions of use? Which property must the calculation preserve? The same input values can support different operations: component success probabilities combine differently for “both succeed” and “at least one succeeds”. Reordering functions can change their result even when the notation looks like an ordinary fold.
 
 The first useful result is a justified combining law with its applicable conditions, a supported limited result or bound, retained separate inputs, or the missing premise. Reuse an adequate domain law and its current applicability result without creating another A.9 record.
 

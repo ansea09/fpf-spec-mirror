@@ -6,12 +6,12 @@ section_id: "C.2:11"
 section_title: "Further applications of §4"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2/C.2__012_further-applications-of-4.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.2 — Epistemic holon composition (KD-CAL)"
   - "C.2:11 — Further applications of §4"
-line_start: 58103
-line_end: 58106
+line_start: 58372
+line_end: 58375
 dependencies:
   - "A.1"
   - "A.10"
@@ -42,5 +42,5 @@ keywords:
 
 ### C.2:11 - Further applications of §4
 
-For what can survive a change of notation and what combining evidence can establish, see §5.
+For a change of notation, trace what the inference must retain (§4.1). To combine evidence, establish which premises must hold together and where the arguments depend on one another (§4.3). See §5 for applications.
 

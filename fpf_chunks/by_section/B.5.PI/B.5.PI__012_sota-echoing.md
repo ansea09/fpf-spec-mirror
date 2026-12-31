@@ -6,12 +6,12 @@ section_id: "B.5.PI:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.PI/B.5.PI__012_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.PI — Initiate Inquiry from Work"
   - "B.5.PI:11 — SoTA-Echoing"
-line_start: 57722
-line_end: 57741
+line_start: 57991
+line_end: 58010
 dependencies:
   - "A.1.STM"
   - "A.15.11"

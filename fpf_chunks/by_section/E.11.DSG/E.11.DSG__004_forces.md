@@ -6,12 +6,12 @@ section_id: "E.11.DSG:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.DSG/E.11.DSG__004_forces.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.11.DSG — Architectural Reference"
   - "E.11.DSG:3 — Forces"
-line_start: 129928
-line_end: 129940
+line_start: 130389
+line_end: 130401
 dependencies:
   - "C.2.1"
   - "C.2.P"

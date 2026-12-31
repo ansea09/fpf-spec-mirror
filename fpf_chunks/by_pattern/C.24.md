@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.24.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.24 — Plan Tool or Service Calls for a Fixed Action (C.Agent-Tools-CAL)"
-line_start: 73093
-line_end: 73573
+line_start: 73370
+line_end: 73850
 dependencies:
   - "A.10"
   - "A.15"
@@ -263,7 +263,7 @@ A `commitTrigger` names the condition for using a specified plan. If the holder 
 
 **Can I defer producing part of the answer?** Separate what the next operation needs from what a later recipient requires. What could I release now and recover after peak demand? Include the inputs, rights, version and state needed for recovery. Compare both orders by [§4.1](https://fpf.tools/C.24:4.1), charging the recovery time and cost. A fresh run can give a usable new answer while leaving the original outcome unknown. If the job requires that earlier observation, establish how to recover it.
 
-**When the plan fails, what needs changing?** Recover the instruction and the state reached. Would the intended calls, correctly executed, have supplied what was ordered? Could the performer identify the right operation and inputs at the time? Check what actually ran and whether the result reached its next use (ATC-5). At a departure from the plan, what could the performer recognise and still change? Revise from the state left by the attempt. If repetition could break a commitment, hold the repeat. Use a receipt, a status check tied to that request or evidence of the effect itself to establish what has already taken effect and what the provider could still do. Acceptance alone can leave both open. While the effect remains uncertain, look for a permitted route that works in all remaining cases, including partial completion, a late success or no reply (§4.1).
+**When the plan fails, what needs changing?** Recover the instruction and the state reached. Would the intended calls, correctly executed, have supplied what was ordered? Use the instructions, interface edition and conventions available to the performer at the time. Trace each planned call to the operation and inputs they specify. Where several readings fit, follow each to the required result. Check what actually ran and whether the result reached its next use (ATC-5). At a departure from the plan, what could the performer recognise and still change? Revise from the state left by the attempt. If repetition could break a commitment, hold the repeat. Use a receipt, a status check tied to that request or evidence of the effect itself to establish what has already taken effect and what the provider could still do. Acceptance alone can leave both open. While the effect remains uncertain, look for a permitted route that works in all remaining cases, including partial completion, a late success or no reply (§4.1).
 
 When no admitted route fits, return the rejected choices and the binding constraint. Did [selection discard a usable route](https://fpf.tools/C.40:4.2.10)? If each situation admits a route but you cannot tell which to take, [design a probe that leaves a usable route for each possible reply](https://fpf.tools/C.39.INV:4.3.1). If even full knowledge leaves a situation without a route, [work out what operation could connect a reachable start to a feasible finish](https://fpf.tools/C.39.INV:4.4.1). Submit any new Method for admission (A.3.1). Reuse recorded answers under a new order where their validity carries over. Obtain missing grounds where the old order stopped early or the new one changes what is observed.
 
@@ -271,7 +271,7 @@ When no admitted route fits, return the rejected choices and the binding constra
 
 **ATC-1 — Plan the call, not the app.** A plan step selects a Method. A route description, endpoint, service promise, trace row, or response does not become that Method or an actual call.
 
-**ATC-2 — Use the C.19.1 probe.** Plan under the task, budget and guards when no scale claim or generality policy applies. Otherwise establish which scale conclusions are supported, what policy governs the choice and what further comparison or audit the decision requires (C.19.1 §0.4).
+**ATC-2 — Use the C.19.1 probe for a scale claim or a generality policy.** Plan under the task, budget and guards when no scale claim or generality policy applies. Otherwise establish which scale conclusions are supported, what policy governs the choice and what further comparison or audit the decision requires (C.19.1 §0.4).
 
 A completed comparison of usable responses over the receiving budget range, with uncertainty and applicable floors, may then warrant a bounded preference or `no scale-based preference`. A larger slope alone is insufficient; a generality tie-break needs its separate policy basis.
 
@@ -339,7 +339,7 @@ The field states the planned causal use and any support already consumed. It doe
 
 #### C.24:4.6 - Public quick card
 
-*What fixes the action? → What has to reach whom? → Which admitted Methods can supply it together? → What must still be available after each call? → Who can use the answer, proceed, replan or stop?*
+Recover what fixes the action. Work back from what must reach the recipient to admitted Methods and their inputs. Then follow each possible outcome forward. Check that the chooser can tell which call to make in time and that the earlier calls leave the means to finish (§4.1). Identify who can proceed, replan or stop.
 
 An existing plan in ordinary prose can suffice. Include material dependencies, concurrency, budgets, guards and the next action. Bind a route description under ATC-7 when needed. Add policy, assurance, causal-use or provenance references only for the uses in §§4.3–4.5.
 
@@ -467,7 +467,7 @@ Keep notation and vendors out of the conceptual contract. Do not average unlike 
 8. A `CheckpointReturn` states tested Methods, evidence, burned and residual budget, next action, and commit trigger.
 9. For claims of execution, receipt or use, are the corresponding grounds available (ATC-5), including those for replay if needed?
 10. A causal action-use branch uses the current C.28 question, support-component, and support-result contract and grants no downstream authority.
-11. The ordinary quick path remains readable without ontology or assurance apparatus.
+11. From the quick card (§4.6) and the stated terms of the job, recover what fixes the action, how the calls can deliver it within the limits and who can act on the replies. Trace any missing step to §4.1. For an ordinary plan this should require no separate ontology or assurance account.
 
 ### C.24:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -486,7 +486,7 @@ Tool use becomes inspectable before execution: the result shows what fixed the a
 
 ### C.24:10 - Rationale and current practice
 
-A cheaper call can leave the chosen route infeasible yet make a different order feasible. Track what the operation returns and what the next one can still use. An end result can conceal whether the route was adequate, whether the intended call ran and whether anyone could respond to a surprise.
+A call can supply the right answer and still leave no feasible way to finish the job. Check what each outcome lets the chooser know and what means it leaves for the rest of the work. A change in price may open a different route, including one that recovers a result later (§4.2). An end result can conceal whether the route was adequate, whether the intended call ran and whether anyone could respond to a surprise.
 
 ### C.24:11 - SoTA-Echoing
 

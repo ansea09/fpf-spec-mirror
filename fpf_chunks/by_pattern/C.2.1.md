@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.1.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.2.1 — U.Episteme: Constitution, Empirical Grounding, and Edition Relations"
-line_start: 58109
-line_end: 59104
+line_start: 58378
+line_end: 59373
 dependencies:
   - "A.1"
   - "A.10"
@@ -52,7 +52,7 @@ keywords:
 
 A theory, model, specification, proof or diagnosis can be an episteme when the selected object is that claim-bearing whole. A diagram can carry such claims too. When the task concerns its layout or the calculations available through its notation, use the publication or representation branch in :4.0.
 
-**Not this pattern when.** Use the subject's direct method to inspect or change the pump, perform work or apply a calculation when its account and grounds already suffice. Open C.2.1 when interpretation, episteme identity, grounding or a change in the account leaves the receiving use unclear. A separately inspected classification assertion has its own claim content, subject and scheme; its criterion remains under `A.1` or `C.3.2`, with `E.24.UK` used for public U-kind admission.
+**Not this pattern when.** When the account and its grounds already suffice, use the subject's direct method to inspect or change what the account describes, carry out the work or perform the calculation. Open C.2.1 when interpretation, episteme identity, grounding or a change in the account leaves the receiving use unclear. A separately inspected classification assertion has its own claim content, subject and scheme; its criterion remains under `A.1` or `C.3.2`, with `E.24.UK` used for public U-kind admission.
 
 ### C.2.1:1 - Problem Frame
 
@@ -264,7 +264,7 @@ For an ordinary correction, stop once the meaning is clear and you have reconsid
 
 ##### C.2.1:4.0.11 - What a further check must establish
 
-Apply §§4.0.4 and 4.0.7 to the same evidence. For one feasible solution, show that it meets the conditions. For an optimum, also rule out any better feasible solution. Where that is open, vary the doubtful inputs together within the evidence. Look for two possibilities calling for different answers. Which available check could tell them apart in time? For each possible finding, including an inconclusive one, could the remaining uncertainty still reverse the comparison? Distinguish a shared source of uncertainty from a constraint on how the inputs can vary together. See §9.10 for the comparison.
+Apply §§4.0.4 and 4.0.7 to the same evidence. For one feasible solution, show that it meets the conditions. To identify an unbeaten solution, also rule out every better feasible one. If the recipient needs a greatest solution, show that it is at least as good as every feasible alternative, including any whose relation to it is uncertain (§4.0.4). Where that is open, vary the doubtful inputs together within the evidence. Look for two possibilities calling for different answers. Which available check could tell them apart in time? For each possible finding, including an inconclusive one, could the remaining uncertainty still reverse the comparison? Distinguish a shared source of uncertainty from a constraint on how the inputs can vary together. See §9.10 for the comparison.
 
 ##### C.2.1:4.0.12 - Read the relationships
 
@@ -662,7 +662,7 @@ An episteme used as a description is admitted for specification use only when th
 | one named describing use selects one already identified `U.Viewpoint` episteme P | update only that use's exact viewpoint selection; the selection creates no context object, selects no view, and establishes neither conformance, `U.View` membership, nor episteme identity |
 | claim scope changes | update the exact `U.ClaimScope` and its A.2.6 membership semantics. If the account itself asserts a different condition, identify the changed content under §4.1.1. A separate revision to where a reader may rely on it can leave the account intact |
 | selected bounded model-use or multi-view structure changes | update the exact collection or structure relation and re-evaluate affected interpretation claims; do not infer another episteme or view family automatically |
-| publication form, carrier, rendering, audience, bounded use, or publication occurrence changes | establish the exact E.24.PUB change only; publication is not view membership or episteme succession |
+| publication form, carrier, rendering, audience, bounded use, or publication occurrence changes | identify the exact E.24.PUB change. Check what the intended recipient can now recover and do (§4.0.10). A publication change alone establishes neither view membership nor episteme succession |
 | mathematical or tool representation changes | use `A.6.3.RT` for a same-EntityOfConcern representation transition, or the applicable direct transition pattern for another transition; use `C.29` only for an unresolved mathematical-lens choice, transfer or reliance question |
 
 #### C.2.1:4.9 - Hand episteme transformations to their subject patterns
@@ -877,7 +877,7 @@ If changing tools changes inference, locate the change in Method, Work or repres
 
 #### C.2.1:9.9 - Develop a naming claim in writing
 
-A naming note starts with a concern that the proposed name hides a distinction. Following C.2.4:4.6, the author puts the name back into the instructions. What would a practitioner try to do on seeing it? Look at how practitioners use the term, if it is in use. For a new name, try applying it to the intended subject and to a nearby alternative the wording could also suggest. Write out the competing readings, what each would name and the grounds for the intended reading. To find out how readers take it, observe a first attempt before suggesting either reading. The note helps obtain the claim; a completed NameCard is useful only when the naming work needs its arrangement and comparison. Identify the resulting claim-bearing whole under :4.1.1 once its content, subject, and interpretation are recoverable.
+A naming note starts with a concern that the proposed name hides a distinction. Following C.2.4:4.6, the author puts the name back into the instructions. Under the conventions available to the practitioner, apply the name to the intended subject and to a nearby alternative. Write out what each reading would designate and follow it through the instruction. Which actions would it license? Cite the rule or wording that excludes a mistaken choice, or show where both readings still fit. For a claim about actual uptake, look for earlier uses under those conventions. Observe an unprompted attempt only if the remaining uncertainty matters for the work. The note helps obtain the claim; a completed NameCard is useful only when the naming work needs its arrangement and comparison. Identify the resulting claim-bearing whole under :4.1.1 once its content, subject, and interpretation are recoverable.
 
 Suppose the designation claim in that card stays the same, but `SelectionRationale` now asserts a different reason for the choice. The complete asserted content changed, so the card's episteme changed. Merely reordering fields or making the same reason easier to read can preserve it. A newly asserted reason needs its own support; preserving the designation does not transfer the earlier justification. If only an external evidence-use relation changes while every assertion in the card stays fixed, reconsider that relation and reliance without automatically changing the card's episteme.
 
@@ -981,9 +981,9 @@ Sections :4.3 and :4.8 therefore select explicit covered claims, their mappings 
 
 Section :4.5 therefore uses provenance as a case fact and tests an explicit continuity policy over the two episteme identities, source use, preserved features, permitted changes and failure conditions. The cost is recovering the policy and the changed features; the gain is a decision that distinguishes the accepted correction from translation, retargeting or independent reconstruction under the same policy. A trusted revision assertion can be consumed for a use that accepts its producer's criterion. A use requiring the local edition judgment must test the local criterion. Reopen that judgment when the source-use facts, policy or required preserved features change.
 
-**When may observations be identified as concerning the same object?** [Rodin's reconstruction, §§2–7](https://philsci-archive.pitt.edu/12116/1/vh.pdf), makes a theoretically supported connection between observations part of the identifying construction. Section :9.6 retains the episteme/object distinction and directs the identifying construction to A.1.RI:5.1. The two association candidates require displacements of either 1 cm or 9 cm. The 2 cm/s premise selects one; the 10 cm/s premise admits both.
+**When may observations be identified as concerning the same object?** [Rodin's reconstruction, §§2–7](https://philsci-archive.pitt.edu/12116/1/vh.pdf), makes a theoretically supported connection between observations part of the identifying construction. Establish what counts as continuation of this object. Construct the connections allowed by the subject and observation rules and test them together (A.1.RI §§4.1–4.4). If none fits, recheck the observations, rules and assumptions. If one or more survive and they all agree on the identification in question, use it under those premises. If they disagree, keep that question open. Identifying one object can leave two distinct accounts of it (§9.6). A.1.RI:5.1 shows how relaxing one bound can restore an alternative.
 
-For this ordinary conditional identification, :4.2.3/:9.6 retain an ordinary identifying claim supported by A.1.RI's domain criterion, motion premises and comparison of associations. Requiring a separately governed relation occurrence first would add a declaration dependency without changing that calculation. The occurrence account is worth its additional cost when a later assertion must designate that exact occurrence; then `A.6.REL` supplies its predicate and identity requirements. A changed speed bound reopens the identification itself, whereas a missing occurrence rule blocks only the occurrence-dependent use.
+An identifying claim can state that conditional result directly (§§4.2.3, 9.6). When a later assertion must designate an exact relation occurrence, also establish its predicate and identity under the direct relation pattern and `A.6.REL`. A missing occurrence rule blocks only that use. A change to a premise used to rule out a connection can reopen the identification itself.
 
 These comparisons select different information for different questions. The three identity answers suffice for identifying the episteme; empirical coverage, edition continuity and occurrence designation are added for the respective uses above.
 

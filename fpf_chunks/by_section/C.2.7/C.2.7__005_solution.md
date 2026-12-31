@@ -6,12 +6,12 @@ section_id: "C.2.7:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.7/C.2.7__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.2.7 — LanguageStateRepresentationFactorBundle — How Is the Representation Organized?"
   - "C.2.7:4 — Solution"
-line_start: 61479
-line_end: 61521
+line_start: 61752
+line_end: 61794
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -49,7 +49,7 @@ Each factor has its own Characteristic and Scale, bound in the chart under A.18/
 | `Sparsity` | What share of the declared units is active or used for the value being represented? | sparse / mixed / dense |
 | `Symbolicity` | How explicit are the symbolic structures and tokens? | symbolic / mixed / subsymbolic |
 
-**Which units carry the distinction?** Fix the code, unit order and decoder. Suppose the recipient must recover one specified function of the codeword from exact readings at preselected positions alone. Take any two admissible codewords that require different answers. Mark the positions where they differ. The selection must include at least one marked position for every such pair. This suffices too. Among codewords matching the readings, all then give the same answer. To prepare for several rules, include a pair whenever any one of the rules distinguishes it. If the source reports active addresses instead, compare what those messages distinguish. Finding an active unit and reading a preselected unit are different operations.
+**Which units carry the distinction?** If you need an exact answer about the cases represented, could two cases requiring different answers yield the very same codeword? If so, even a complete reading alone will fail. When devising a code for specified rules, group the cases by the answers those rules require. Try giving each group a distinguishable signal the sender can produce from the information available. Check what can actually be read. For the following test fix the code, unit order and decoder. Suppose the recipient must recover one specified function of the codeword from exact readings at preselected positions alone. Take any two admissible codewords that require different answers. Mark the positions where they differ. The selection must include at least one marked position for every such pair. This suffices too. Among codewords matching the readings, all then give the same answer. To prepare for several rules, include a pair whenever any one of the rules distinguishes it. If the source reports active addresses instead, compare what those messages distinguish. Finding an active unit and reading a preselected unit are different operations.
 
 For a binary code with exactly *k* active units among *n* positions, the active fraction `k/n` says how many units are on. The pair test says where to look. To call the code sparse, state the local criterion. To interpret a symbolic report, identify what the symbols designate and how the decoder uses their combination. Apply these judgements to the representation being compared. A list of active positions and a full vector can describe the same code even when their written lengths differ. If the source chooses which active address to send, compare the codewords compatible with its selection rule. The choice itself can reveal more than the state of that one position ([§5](https://fpf.tools/C.2.7:5)).
 

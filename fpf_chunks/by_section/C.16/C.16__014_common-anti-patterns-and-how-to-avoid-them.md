@@ -6,12 +6,12 @@ section_id: "C.16:11"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16/C.16__014_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.16 — Measurement & Metrics Characterization (MM‑CHR)"
   - "C.16:11 — Common Anti-Patterns and How to Avoid Them"
-line_start: 66354
-line_end: 66363
+line_start: 66627
+line_end: 66636
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -56,10 +56,10 @@ keywords:
 ### C.16:11 - Common Anti-Patterns and How to Avoid Them
 
 - **Template as occurrence.** A reusable measurement specification, model, signature, or calibration procedure is treated as proof that work occurred. Ground dated work and actual bindings.
-- **Generic result field.** A record has `result=...` without saying whether it is output, indication, measurement result, diagnosis, verdict, or decision. Name the direct result kind and governor.
+- **Generic result field.** A record has `result=...` without saying whether it is output, indication, measurement result, diagnosis, verdict, or decision. Trace the entry to the operation that produced it. What did that operation establish? Use §8 to name the result and find what else a later claim would need.
 - **Evidence algebra.** Evidence locators are unioned as though idempotence or count determined uncertainty or warrant. Use measurement-model uncertainty propagation and A.10/B.3 reliance separately.
 - **Scale drift.** A template id is reused as though changed Scale, model, unit, or calibration requirements preserved the same specification. Publish a successor and state the relation; do not mutate historical readings.
-- **Arithmetic on ordinal.** Encoded levels are averaged or ratio-compared. Stay with order-preserving operations or introduce a separately governed scoring method and Scale.
+- **Arithmetic on ordinal.** Encoded levels are averaged or ratio-compared. Would the conclusion survive every recoding that preserves the order and ties? Try changing the origin or the gaps between adjacent codes. To use a result that depends on those choices, justify the extra structure under a separate model or scoring method and Scale (A.18).
 - **Multi-Characteristic stuffing.** A vector combines independent attributions as one reading. Keep a profile of the readings (§5.5.1) and declare any later aggregation.
 - **From a reading to acceptance.** Compare the result and its uncertainty with the applicable criterion. If the rule gives a passing result binding effect, establish that the rule covers this item and occasion and that the result passes by that rule. If an authorized party must also accept the item, establish that party’s decision before reporting acceptance.
 

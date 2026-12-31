@@ -6,12 +6,12 @@ section_id: "C.37.MM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MM/C.37.MM__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.37.MM — Coordinate Related Models for Use and Handover"
   - "C.37.MM:4 — Solution"
-line_start: 95636
-line_end: 95725
+line_start: 95944
+line_end: 96033
 dependencies:
   - "B.5.MR"
   - "C.2.1"
@@ -26,7 +26,7 @@ keywords:
 
 Start with the result a person or system needs to infer, act on, change or reproduce. Try to obtain it from one account. At the first step where a fact, a convention or a way of working is missing, look for what could supply it in the other accounts. If no such step is apparent, try a different possible reading of what seems settled. Check whether the answer, the action available or its grounds change. Identify which model supplies which premise. For each premise recover the modeled entity, conditions, interpretation and relevant edition. A local name for several models supplies a convenient reference. If the proposed **multimodel** is to be relied on as a coordinated set, establish the consequential connections that let the models support this use.
 
-*What must we work out together? Trace each part of the argument to the model that supplies it. Try another way to connect the models. What changes in the answer? Who can settle the difference or revise the models? Check that the next user can still obtain the facts and make the choices their work requires.*
+*What must we work out together? Trace each part of the argument to the model that supplies it. Try another way to connect the models. What changes in the answer? Who can settle the difference or revise the models? Start with what the next user will have and know how to do. Follow the links to each fact they need. Which choices will still be open when they have to act?*
 
 **May I add these time bounds?** Identify the event at each end of every interval. Match the end of one to the start of the next along the same execution. When those events coincide, the intermediate times cancel in the sum of elapsed times. If the bounds apply together, their sum bounds the elapsed time between the two outer events. For a gap, include its own bound. For overlap, adding the durations counts the shared time twice. Check whether the resulting upper bound is useful and whether the intervals cover the whole delay.
 
@@ -75,9 +75,9 @@ Trace a changed observation, edition or interpretation to the conclusions and ac
 
 **What can I change in one view?** Trace each affected value to its source. Check whether it reports an independently fixed decision, follows from a calculation or is open to the editor. For a calculated value, find the inputs on which it depends. For a commitment, check who can change it and when. [An untouched field](https://fpf.tools/NOT.6:4.5) can play any of these roles. Keep independent observations as evidence. For edits through several views [find one revision](https://fpf.tools/C.39.RO:4.3) that meets all the intended changes together. If the conditions cannot hold together, [locate the conflict](https://fpf.tools/C.37.MM:4.2). If a dependence is still unknown, say what would settle it.
 
-**Which models must stay fixed this time?** Protect them even if you can edit them on other occasions. For each relation among values that the revision must preserve, establish whether it must hold only at the end or throughout the work. In the latter case, try a joint update if separate edits would break it, and check whether you can make that update in one permitted step. Where models disagree, work out which others could change to restore consistency. If two fixed models alone force a conflict, changing a third cannot resolve it. [Try fixing another dimension](https://fpf.tools/C.37.MM:5.5).
+**Which models must stay fixed this time?** Protect them even if you can edit them on other occasions. For each relation among values that the revision must preserve, establish whether it must hold only at the end or throughout the work. In the latter case, try a joint update if separate edits would break it, and check whether you can make that update in one permitted step. Where models disagree, work out which others could change to restore consistency. If two fixed models alone force a conflict, changing a third cannot resolve it. Trace the conflict to what must stay fixed. If a commitment can be reconsidered, take it to whoever can change it. [See how fixing one more dimension can rule out a proposed edit](https://fpf.tools/C.37.MM:5.5).
 
-**How far does a correction reach?** Trace it back to a local input, a shared rule or both. Keep the way of producing the views fixed. A rule can then vary if supplied as an editable input. From each proposed source regenerate all affected views. Check every intended change and retained decision. If none works, reconsider the commitments or redesign how the views are produced and check the new correspondence.
+**How far does a correction reach?** Trace it back to a local input, a shared rule or both. Keep the way of producing the views fixed. A rule can then vary if supplied as an editable input. From each proposed source regenerate all affected views. Check every intended change and retained decision. If these proposals fail, look for another permitted revision using the search below. Where the commitments cannot be met together, ask who can revise them or redesign how the views are produced. Check the new correspondence.
 
 **In what order can I update the models?** For a finite set of models, draw a link for each pair that has to agree. If these are the only dependencies and a unique simple path leads from one fixed model to each of the others, you have a tree rooted at the fixed model. Work outwards from it. At each link, take the model nearer the root as the parent. For every situation the procedure can reach there, check that the other model, the child, already agrees with the parent or can be brought into agreement by an allowed change to the child alone. Check the intermediate states too. An agreed link stays correct because later steps change neither model. If some earlier choices would block a later update, restrict those choices or search jointly as below. Starting at the leaves can leave an earlier result out of date.
 

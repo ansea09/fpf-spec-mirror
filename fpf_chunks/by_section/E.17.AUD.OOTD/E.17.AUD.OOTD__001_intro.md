@@ -6,12 +6,12 @@ section_id: "E.17.AUD.OOTD:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.AUD.OOTD/E.17.AUD.OOTD__001_intro.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.17.AUD.OOTD — Clarify the Primary Subject of a Publication Unit (PublicationUnit Primary-Subject Discipline)"
   - "E.17.AUD.OOTD:intro — Intro"
-line_start: 135624
-line_end: 135662
+line_start: 136087
+line_end: 136125
 dependencies:
   - "A.10"
   - "A.15"
@@ -63,7 +63,7 @@ keywords:
 
 **What goes wrong.** A publication unit changes its subject, concern, claim, communicative move, or downstream use without marking the change. Reviewers argue over sentences while the reading of the unit as a whole shifts. Readers then give it decision weight or scope it never claimed.
 
-**Practical gain.** A team can prevent an unmarked change of reading before a memo, note, or review unit comes to stand for rollout, approval, wider architecture strategy, or another concern beyond the unit without saying so. Reviewers can identify what needs to be stabilized sooner, keep downstream work outside the unit, and decide more quickly whether its interpretation is stable enough for continued use.
+**Practical gain.** A team can prevent an unmarked change of reading before a memo, note, or review unit comes to stand for rollout, approval, wider architecture strategy, or another concern beyond the unit without saying so. Reviewers can trace the first shift to the claim it changes and decide whether to mark a transition, keep related sections together or issue them separately (§4.2.a).
 
 **When to use another approach.** Use another approach when:
 - the problem is still local lexical-head kind or qualifier repair and `E.17.AUD.LHR` (`Local Head Restoration`) is enough;
@@ -72,7 +72,7 @@ keywords:
 - the question under repair is view, face, carrier, or publication architecture rather than publication-unit interpretation instability;
 - the unit is already being used to approve, assign, adjudicate, or direct work and should use the downstream decision, work, or reliance publication appropriate to that use.
 
-**Quick recovery.** State the scope in ordinary language (§4.3). One or two sentences can suffice. If readers need an assessment, give the criterion, relevant facts and resulting judgement. Use the diagnostic or consult a worked passage (§5) where a difficulty remains.
+**Quick recovery.** State the scope in ordinary language (§4.3). One or two sentences can suffice. If readers need an assessment, give the criterion, relevant facts and resulting judgement. If the subject is still in doubt, follow the reader’s question to where the property or relation could arise (§4.1). To decide what must stay together, try the proposed extract on its own (§4.2.a). Use the diagnostic or a worked passage (§5) to clarify a remaining difficulty.
 
 **What this pattern does.** `PublicationUnit Stability Discipline` names the broader family. `PublicationUnit Primary-Subject Discipline` is the local writing-and-review pattern for making one unit's primary subject, carried move, downstream-use boundary, and outside-work boundary clear together.
 

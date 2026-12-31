@@ -6,12 +6,12 @@ section_id: "F.12:6"
 section_title: "The binding, as eight practical rules"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.12/F.12__007_the-binding-as-eight-practical-rules.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.12 — Evaluate Promise Fulfilment from Work Evidence (Service Acceptance)"
   - "F.12:6 — The binding, as eight practical rules"
-line_start: 149685
-line_end: 149776
+line_start: 150141
+line_end: 150232
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -135,7 +135,7 @@ The terms may be clear while some facts that determine eligibility are still mis
 
 **What will the next evaluator need?** Take the cases with the same success criterion and unchanged weights. For a given record, find one account consistent with it and all the other evidence the evaluator will have. If none fits, resolve the conflict. Can another such account reverse the verdict? If one can, the evidence cannot settle it. Otherwise the first verdict holds throughout. For a guarantee, [check every record that could arise](https://fpf.tools/C.29.1:4.4.1).
 
-For **any later minimum** and positive total eligible weight, the record with that evidence must determine the success share. If two shares differ, any minimum above the smaller and at most the larger separates them. Conversely the exact share settles every such test. Keeping the total eligible weight and the weight of successes suffices. For unit weights keep the two counts. Apply the terms for an empty group or zero total weight separately. If eligibility can change, return to §6.1. [Which information can an earlier pass or failure hide](https://fpf.tools/F.12:9.6)?
+For positive total eligible weight, consider which minimum shares the next evaluator might have to test. Two possible shares give different verdicts exactly for minima above the smaller and at most the larger. The record and available evidence suffice if no allowed minimum separates any two shares still possible. To answer for **every minimum from zero to one**, they must therefore determine the share itself. Conversely the exact share settles all those tests. Keeping the total eligible weight and the weight of successes suffices. For unit weights keep the two counts. Apply the terms for an empty group or zero total weight separately. If eligibility can change, return to §6.1. [Which information can an earlier pass or failure hide](https://fpf.tools/F.12:9.6)?
 
 **For your own evaluation**, trace each disputed case to the condition that would make it count. Check which other cases the same approval, period or event would include or exclude. When groups depend on each other, one answer can settle several contributions at once. Recompute the attainable range under each answer, observing the joint conditions. The largest individual contribution can then point you to the wrong question. If the evidence permits no consistent account, resolve the conflict before relying on the calculation. For a duty to reply in an individual case, establish separately who was bound and on what grounds (A.2.8).
 

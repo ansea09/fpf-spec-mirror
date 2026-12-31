@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.11.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.11 — Ontological Parsimony"
-line_start: 32250
-line_end: 32414
+line_start: 32515
+line_end: 32679
 dependencies:
   - "A.6.P"
   - "A.6.RCD"
@@ -55,7 +55,7 @@ In this pattern, an **existing governed expression** is an expression whose use 
 
 ### A.11:1 - Problem Frame
 
-FPF needs enough primitives to be useful, but every new primitive creates learning cost, bridge cost, and future repair cost. Ontological parsimony is not anti-growth. It tests whether composition, reuse, dependent-value settlement, and subject patterns can express the action-facing claim without material loss. A positive parsimony finding is necessary for the proposed addition; it does not complete its admission.
+FPF needs enough primitives to be useful, but a new primitive can call for new learning, comparison with local terms and future repair. Ontological parsimony is not anti-growth. It tests whether composition, reuse, dependent-value settlement, and subject patterns can express the action-facing claim without material loss. A positive parsimony finding is necessary for the proposed addition; it does not complete its admission.
 
 When source or draft wording proposes a candidate durable value in `U.*` form, treat that as a proposal requiring an admission decision. Apply A.11 after `E.24.UK` recovers the governed object and before naming patterns choose a public label.
 
@@ -69,7 +69,7 @@ A useful project word, slot-position label, publication form, diagram element, m
 
 | Force | Tension |
 | --- | --- |
-| Expressive reach vs. kind inflation | FPF must name durable objects clearly, but each extra root kind increases learning, checking, and bridge cost. |
+| Expressive reach vs. kind inflation | FPF must name durable objects clearly, but each proposed root kind calls for a comparison with what users would have to learn, check and relate without it. |
 | Local usefulness vs. universal burden | A local project name may be helpful in one context, while a U-kind becomes a cross-corpus obligation. |
 | Composition vs. material loss | Existing slots, relations, and patterns often express the claim, but some candidates preserve a distinction that composition would hide. |
 | Reader clarity vs. ontology compactness | A plain label can help users, but a convenient label must not conceal a relation, slot position, publication form, or mathematical lens. |
@@ -77,7 +77,7 @@ A useful project word, slot-position label, publication form, diagram element, m
 
 ### A.11:2 - Solution
 
-Work back from the required claim or action to the distinctions the expression must carry. To build a first expression, state the conditions that would warrant the claim or action without using the proposed term. Look up how the subject patterns identify the things involved and test those conditions. Try a direct expression first. Where several rules contribute, match the subjects, scope and time their joint use requires. Vary a fact the proposed distinction turns on. Can the reader still tell which claim or action is warranted? Where a difference disappears, look for an existing rule or value that carries it. Use the strongest applicable combination you can justify. Show how to use it. If it suffices, the ontology question can stop here unless a complete assessment is required. When deciding how to teach a recurring method built with these terms, [ask whether practitioners need to recognise and select that method as a whole](https://fpf.tools/E.4.CM:4.5). If the existing expression fails, could a different combination repair the loss? For the same question and rules, two cases cannot be distinguished on the information in identical descriptions alone. If the work needs different answers, identify what else it must distinguish. A limit on one family of descriptions leaves alternatives outside that family open.
+Work back from the required claim or action to the distinctions the expression must carry. To build a first expression, state the conditions that would warrant the claim or action without using the proposed term. Look up how the subject patterns identify the things involved and test those conditions. Try a direct expression first. Where several rules contribute, match the subjects, scope and time their joint use requires. Vary the facts as the rules allow, together where necessary. Seek a claim or action justified under one account but left open or excluded under the other. To establish adequacy, derive the required distinction from the existing expression and available facts for an arbitrary case in scope. If the task includes making a choice, show how to make it from what is available at that point. Where a difference disappears, look for an existing rule or value that carries it. Use the strongest applicable combination you can justify. Show how to use it. If it suffices, the ontology question can stop here unless a complete assessment is required. When deciding how to teach a recurring method built with these terms, [ask whether practitioners need to recognise and select that method as a whole](https://fpf.tools/E.4.CM:4.5). If the existing expression fails, could a different combination repair the loss? For the same question and rules, two cases cannot be distinguished on the information in identical descriptions alone. If the work needs different answers, identify what else it must distinguish. A limit on one family of descriptions leaves alternatives outside that family open.
 
 For a positive parsimony finding or a complete assessment, apply all four tests to the same candidate, use and facts. Take any admission question to E.24/E.24.UK or the subject-kind governor.
 
@@ -165,7 +165,7 @@ It also corrects false-parsimony bias. A compact ontology is not achieved by ref
 | --- | --- | --- |
 | Smaller durable vocabulary | Reusing adequate expressions reduces the number of U-kinds that readers must learn and relate across domains. | Show the expression used and what the comparison covers. Keep it recoverable when later use depends on it. |
 | Better U-kind admissions | Complete admission requires the parsimony evidence: material loss, non-redundancy, action-facing contribution, boundary test, and reopen condition; these do not replace the other admission conditions. | Some attractive names remain local or dependent even when they are common in source traditions. |
-| Clearer neighboring-pattern use | Readers know when to use E.24.UK, A.8, C.3, Part F naming, or a subject pattern. | The pattern supplies the parsimony finding; the governing admission test decides admission and Part F chooses the public name. |
+| Clearer neighboring-pattern use | The question selects the rule. Use E.24.UK for U-kind admission, A.8 for kernel placement, C.3 for local kinds, Part F for naming and the subject pattern for the claim itself. | The pattern supplies the parsimony finding; the governing admission test decides admission and Part F chooses the public name. |
 
 ### A.11:7 - Rationale
 

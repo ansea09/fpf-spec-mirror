@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.9.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.9 — Relate Local Meanings across Contexts (Alignment and Bridge)"
-line_start: 148151
-line_end: 148796
+line_start: 148607
+line_end: 149252
 dependencies:
   - "A.10"
   - "A.13"
@@ -180,7 +180,7 @@ A later applicability or as-of basis changes the profile and therefore opens ano
 
 #### F.9:4.2 - Judge a bounded use separately
 
-When the question is whether an established Bridge `b` suits a particular use, work back from the recipient’s intended inference or action. Take a step the recipient must justify. Trace the distinctions it needs back to the source. Use the agreed limits on error or omission. To propose a tolerance, try dropping or blurring one of those distinctions. Which cases could then look alike to the recipient? Check losses together. When larger losses can only remove information, look for a bound within which the step remains justified. Otherwise specify which combinations it tolerates. Keep any proposed limit separate from one already accepted. Try source cases that the receiving expression treats alike. Can the same answer with the required grounds serve all the cases still possible, within the permitted loss? If so, check that the proposed rule actually gives such an answer. Otherwise preserve the distinction, restrict the use to a range for which the rule works, or reject that use. Name the finding that must survive translation. One counterexample can refute a universal guarantee. To warrant it show how the rule preserves the finding over the stated range. Leave suitability open where neither conclusion follows.
+When the question is whether an established Bridge `b` suits a particular use, work back from the recipient’s intended inference or action. Take a step the recipient must justify. Trace the distinctions it needs back to the source. Use the agreed limits on error or omission. To propose a tolerance, try dropping or blurring one of those distinctions. Which cases could then look alike to the recipient? Check losses together. When larger losses can only remove information, look for a bound within which the step remains justified. Otherwise specify which combinations it tolerates. Keep any proposed limit separate from one already accepted. Group source cases by what the recipient can tell at that step from the translation and any other information the use allows. If one answer suffices, take each group in turn. Does the proposed rule give a justified answer that works throughout that group? The answer can differ between groups. If the recipient must retain a choice, check that each promised option remains available when they choose. Apply the agreed tolerance in either comparison. Where a check fails, preserve the distinction, restrict the use to a range for which the rule works, or reject that use. Name the finding that must survive translation. One counterexample can refute a universal guarantee. To warrant it show how the rule preserves the finding over the stated range. Leave suitability open where neither conclusion follows.
 
 **Which answer can you infer in each direction?** Suppose every case that passes a narrower test also passes a broader one. A pass on the narrower test entails a pass on the broader one. A definite failure on the broader test therefore rules out a pass on the narrower one. If some cases pass both tests and others pass only the broader one, a pass on the broader test alone leaves the narrower result open. Apply these rules to the same case under the conditions that warrant the inclusion. To rule out the property itself, establish that every case with that property would have passed the broader test. Check also that a reported failure was an actual negative result. A missing report alone tells you neither outcome. Judge each inference as a separate use. The orientation of the Bridge stays the same.
 
@@ -329,7 +329,7 @@ When a state, metric, option, causal reading, or viability claim crosses the sem
 9. **Card separation.** Card identity, completion, approval, registration, and publication neither make the relation obtain nor make the use happen.
 10. **Loss separation.** Observed semantic loss is evidence; permitted loss is tolerance inside the bounded-use claim.
 11. **No authorization by implication.** Semantic suitability, evidence reliance, and assurance are not legal, policy, or deontic permission.
-12. **No silent inverse or composition.** An inverse asymmetric relation and any direct A-to-C relation are tested independently.
+12. **No silent inverse or composition.** For an inverse asymmetric relation or a direct A-to-C relation, show why its own profile applies and holds. Reuse sufficient proofs (§14.7).
 13. **Two-SlotSpec declaration.** The reusable RelationSignature declares only source and receiving SenseCell participant meanings; `CL`, Loss Notes, scope/admitted use, evidence, counterexamples, policy, time, model-use structure, description, publication, and registry values remain qualifiers or neighbors.
 14. **Recurrence and identity.** The non-optional identity rule uses the canonical exact endpoints and exact profile; one fixed tuple/profile is non-recurrent, and a changed applicability/as-of basis changes the profile before another candidate is admitted.
 15. **Description and publication separation.** A Bridge description/Card is independently constituted under C.2.1, and E.24.PUB independently governs any selected edition's publication occurrence, form, and carrier. None establishes relation truth or identity.
@@ -556,7 +556,7 @@ The card concerns the admitted direct Bridge relation kind and places proposed e
 * **SCR-F9-S07 (No authorization overread).** Semantic fit, A.10 reliance, and B.3 assurance are not described as legal, policy, or deontic permission.
 * **SCR-F9-S08 (Receiving-object boundary).** A named proposed use is never treated as performed Work, assertion, publication, relation, or operation application.
 * **SCR-F9-S09 (Card truthfulness).** An actual card concerns an already individuated occurrence; a candidate or negative card concerns the admitted relation kind and has no positive occurrence ref.
-* **SCR-F9-S10 (Plain action).** A practitioner can tell what relation to test, what use is proposed, what would stop reliance, and which downstream claim still needs an applicable pattern.
+* **SCR-F9-S10 (Plain action).** From the terms and rules available in the practice, trace the stated conclusion back to the two local meanings. Show how the account determines what relation to test, and, for a proposed use, what it involves, what would stop reliance and which downstream claims need separate grounds.
 * **SCR-F9-S11 (Non-optional identity and recurrence).** The declaration states `BridgeOccurrenceIdentityRule`, asymmetric ordering or symmetric canonicalization, and the non-recurrence of one fixed endpoint/profile tuple; a later basis changes the profile before another candidate is admitted.
 * **SCR-F9-S12 (Description and publication boundary).** Every actual description/Card concerns an already individuated occurrence under C.2.1; every modal proposal has no positive occurrence ref; E.24.PUB publication, form, carrier, and registry identity establish neither.
 * **SCR-F9-S13 (No adjacent fact by Bridge).** No Bridge creates a local system-role kind or assignment, Work, evidence authority, status transfer, U-kind admission, publication, model-use crossing, or another subject relation.
@@ -627,7 +627,7 @@ A positive Bridge claim conforms if and only if it meets the applicable conditio
 9. no reliance or assurance statement is read as authorization;
 10. any actual receiving object is recovered under its subject pattern;
 11. description episteme, Card, registry record, E.24.PUB publication occurrence, form, and carrier remain distinct from Bridge occurrence and receiving-use occurrence;
-12. inverse and composed relations are tested independently;
+12. for an inverse or a direct relation across a chain, the grounds show that its own profile applies and holds (§14.7), even when the earlier proofs suffice;
 13. the reusable RelationSignature declares only two endpoint SlotSpecs, while every `CL`, Loss Note, scope/admitted-use, evidence, counterexample, policy, time, model-use, description, publication, or registry value remains a qualifier or neighbor;
 14. the non-optional occurrence identity and non-recurrence rule is stated and applied before a Bridge occurrence is referenced; and
 15. same-context designation remains outside F.9; claim-bearing source wording with *role* first uses E.10.ROLE, and each recovered system-role kind, assignment, access, permission, authority, Work, evidence-authority, status, U-kind, publication, structure-crossing, or other subject claim returns to its direct pattern.
@@ -681,7 +681,7 @@ When a quality-family claim crosses contexts, observed loss may bear on its boun
 
 ### F.9:27 - C.29 mathematical-lens use relation
 
-When a mathematical-lens use relies on cross-local meaning, first recover an actual F.9 Bridge. Then state the exact bounded-use claim for the lens direction, correspondence rule, and tolerated loss, and recover current reliance. If the mathematics is still to be chosen, take the intended inference back to what it depends on in the work and try representing that dependence (C.29 §4.2b). Identify the mathematical object and `LensMappingMode`. Trace what each part of the representation stands for. Carry out the proposed operation and interpret its result for the recipient. Which distinctions has the representation lost? Where it leaves a condition open, vary it. If the required answer or its necessary grounds change, restore the distinction, obtain the missing grounds elsewhere or narrow the use. For a positive judgement establish why the representation supports the inference over the claimed range. For a claim about actual use, establish who used what and when (A.15.1, and A.1.1 for use of a model in assigned work). A Bridge can make a lens interpretable without making any lens use occur.
+If the mathematics is still to be chosen, take the intended inference back to what it depends on in the work and try representing that dependence (C.29 §4.2b). Identify the mathematical object and `LensMappingMode`. When a mathematical-lens use relies on cross-local meaning, first recover an actual F.9 Bridge. Then state the exact bounded-use claim for the lens direction, correspondence rule, and tolerated loss, and recover current reliance. Trace what each part of the representation stands for. Carry out the proposed operation and interpret its result for the recipient. Which distinctions has the representation lost? Where it leaves a condition open, vary it. If the required answer or its necessary grounds change, restore the distinction, obtain the missing grounds elsewhere or narrow the use. For a positive judgement establish why the representation supports the inference over the claimed range. For a claim about actual use, establish who used what and when (A.15.1, and A.1.1 for use of a model in assigned work). A Bridge can make a lens interpretable without making any lens use occur.
 
 ### F.9:28 - Review matrix
 

@@ -6,12 +6,12 @@ section_id: "F.3:6"
 section_title: "Solution — how to think about clustering"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.3/F.3__007_solution-how-to-think-about-clustering.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.3 — Source-Local Sense Clustering"
   - "F.3:6 — Solution — how to think about clustering"
-line_start: 146201
-line_end: 146234
+line_start: 146657
+line_end: 146690
 dependencies:
   - "A.11"
   - "A.7"
@@ -48,7 +48,7 @@ For the difference between what a symbol depicts and what a practitioner can do 
 
 #### F.3:6.3 - Split divergent entailments
 
-If one use entails occurrence in time and another entails a design structure or capability, the uses support different claims.
+Hold the facts and other premises fixed. Split if the expression itself requires an occurrence in one passage and a design or capability in another. If the difference follows from the surrounding predicates, check whether the same meaning works in both (§6.4).
 
 *Example:* a PROV *activity* is a time-bounded occurrence; that claim does not describe a static algorithmic capability.
 

@@ -6,12 +6,12 @@ section_id: "C.40.CD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.CD/C.40.CD__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.40.CD — Develop Problems and Ways of Solving Them Together"
   - "C.40.CD:4 — Solution"
-line_start: 104807
-line_end: 104919
+line_start: 105150
+line_end: 105262
 dependencies:
   - "B.5.MPC"
   - "B.5.MPC.R"
@@ -30,7 +30,7 @@ keywords:
 
 ### C.40.CD:4 - Solution
 
-*What let us solve it? → What else did we produce? → Which condition could we change? → What must still hold? → Which difference could change our way of working? → Can we still bring it out if we make this choice? → How else could we obtain the result? → What does the new way now let us ask? → [Does that change what we should try or keep?](https://fpf.tools/C.40.CD:4.5)*
+*How far did we get, and what made that possible? → What else did we produce or learn along the way? → Which condition could we change? → What must still hold? → Which difference could change our way of working? → Can we still bring it out if we make this choice? → How else could we obtain the result? → What does the new way now let us ask? → [Does that change what we should try or keep?](https://fpf.tools/C.40.CD:4.5)*
 
 #### C.40.CD:4.1 - Recover what is being sought and what can already be done
 
@@ -51,7 +51,7 @@ Choose a starting point in the work already done.
 - **The same success gave you something else.** What did you know or have partway through that you lost by the end? What did you measure only to check the result? Try making that intermediate result, observation or by-product an output in its own right. What would it let you do? Could you use it sooner, or in place of a separate operation (§5.3)?
 - **We acquired an operation.** [Trace its effect into other work](https://fpf.tools/C.40.NU:4.2). Look for a step that could now proceed because this effect is available. Try that step and trace what new result could be worth pursuing. Or find an old refusal that depended on inability to produce that effect. Does the new operation remove the obstacle in time and leave the other conditions intact?
 
-[Pose the changed question](https://fpf.tools/B.5.QD:4) by specifying the result you now want, under what conditions and with which operations. What would count as an answer? Which steps could you now omit or combine? If a resource limit stopped us, hold the other requirements fixed and ask how little would suffice, provided extra supply can be left unused. Every feasible construction gives an upper bound on the minimum. Find a demand every construction must meet to obtain a lower bound. Where can work be shared? Count only what must be supplied together. When the bounds meet, compare the amount required with what the recipient can actually secure. See §5.2 for the passage from an obstruction to a resource question.
+[Pose the changed question](https://fpf.tools/B.5.QD:4) by specifying the result you now want, under what conditions and with which operations. What would count as an answer? Which steps could you now omit or combine? If a resource limit stopped us, hold the other requirements fixed and ask how little would suffice, provided extra supply can be left unused. Every feasible construction gives an upper bound on the minimum. Find a demand every construction must meet to obtain a lower bound. Count a shared contribution only once. For reusable capacity, find what must be available at the same time. For a supply that gets used up, include consumption over the whole job. When the bounds meet you know the minimum. Even before then, a construction within reach can establish feasibility, or a lower bound above the available supply can rule it out. See §5.2 for the passage from an obstruction to a resource question.
 
 If the opening is an incompatibility, B.5.QD.CF examines the premise that makes the demands conflict and constructs a question about another means or a legitimate distinction. Try the candidate on the original job with the means available there (§4.1). Where it works only on a changed assumption, establish what would make that assumption hold or keep the result conditional.
 
@@ -96,9 +96,9 @@ What does this result settle for the original job? What remains to do? When choo
 
 For each continuation, identify what the next result could settle or change on the original job or in the inquiry that grew out of it. Keep track of what remains open. A problem can be worth keeping for the distinction it lets us investigate even while demand for a solution remains open.
 
-**What must we keep now to try a different method later?** Start with what a later choice could turn on. When a known answer suffices and will still apply, pass it on with its grounds. To repeat a comparison, recover how to apply both methods to a suitable task and tell their effects apart in time. Which methods, tasks or tests did we prepare with the source we are losing? What can the successor still use and what must they rebuild? Try the comparison with what they can obtain and use in time. To ask whether we could have made it without that source, [start before the source first influenced the methods, task or test](https://fpf.tools/C.40:4.2). To invent another method, find which operation the next developer must be able to change. Could they vary it, restore what the change disturbs and test the result? A record can tell us who won and leave open whether we could repeat the comparison, devise it without the source or invent another method.
+**What must we keep now to try a different method later?** Start with what a later choice could turn on. When a known answer suffices and will still apply, pass it on with its grounds. To repeat a comparison, recover how to apply both methods to a suitable task and tell their effects apart in time. Which methods, tasks or tests did we prepare with the source we are losing? What can the successor still use and what must they rebuild? Trace both methods to their results and the comparison from what the successor could obtain and use in time. If success depends on uncertain performance, look for evidence from comparable work. To ask whether we could have made it without that source, [start before the source first influenced the methods, task or test](https://fpf.tools/C.40:4.2). To invent another method, find which operation the next developer must be able to change. Could they vary it, restore what the change disturbs and test the result? A record can tell us who won and leave open whether we could repeat the comparison, devise it without the source or invent another method.
 
-**Which results could replace access to the original material?** Suppose the next developer will have to give the exact answer to any one of a known range of questions after access ends. Take two possible versions of the material that would leave the same record. Give the developer the same later question and the same other information they could receive with either. Must the answers agree? If they can differ, find what distinguished the answers before preparing the record. Preserve that difference or compute its consequence while you can.
+**Which results could replace access to the original material?** Suppose the next developer will have to give the exact answer to any one of a known range of questions after access ends. Take two possible versions of the material that would leave the same record. Fix a later question and other timely information possible with either version. Derive the answer required on each version. Must the answers agree? If they can differ, find what distinguished the answers before preparing the record. Preserve that difference or compute its consequence while you can.
 
 For a finite list of versions and questions, work out each required answer. For each question, group versions by the same record and the same other information the developer could obtain before the decision. A version can occur in several groups. With one answer throughout each nonempty group, the developer can use it whenever that question, record and other information occur together. If identifying an inapplicable question matters, include that verdict among the answers. Can you supply the means to recover it in time, with permission to use it? This suffices for the answer. It may leave the developer unable to repeat the comparison or change the operation that produced it (§5.1).
 

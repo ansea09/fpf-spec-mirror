@@ -6,12 +6,12 @@ section_id: "A.6.H:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.H/A.6.H__001_intro.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.H — Wholeness Language Unpacking — RPR-WHOLE"
   - "A.6.H:intro — Intro"
-line_start: 29817
-line_end: 29834
+line_start: 30080
+line_end: 30097
 dependencies:
   - "A.1"
   - "A.10"
@@ -76,5 +76,5 @@ keywords:
 
 **What this buys.** A short identity-first repair from overloaded prose to one or more direct claims with participants and, when needed, PatternID locators for their definitions or tests—or to an explicit blocker when a needed predicate is absent.
 
-**What changes in practice.** Name the entity, the relation and its participants, and the rule that defines or tests the claim. Include what the reader needs to answer the question or make the decision. Add a blocked-inference guard only when its rejected reading has an independent local ground, is plausible for the intended reader, and changes truth, understanding or use; use the smallest clear correction under F.19.
+**What changes in practice.** For a claim about the whole, start from the contribution at issue and find what the rules count together as one thing (§4.2). For a claim of completeness, work back from what the recipient must obtain to what would have to be covered (§4.5). Name the relevant participants, relation and rule. Add a blocked-inference guard only when its rejected reading has an independent local ground, is plausible for the intended reader, and changes truth, understanding or use; use the smallest clear correction under F.19.
 

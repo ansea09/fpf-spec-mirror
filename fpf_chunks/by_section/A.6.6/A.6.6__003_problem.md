@@ -6,12 +6,12 @@ section_id: "A.6.6:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.6/A.6.6__003_problem.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.6 — Base Declaration Discipline: Say What Something Depends On"
   - "A.6.6:2 — Problem"
-line_start: 28255
-line_end: 28291
+line_start: 28518
+line_end: 28554
 dependencies:
   - "A.10"
   - "A.14"
@@ -52,7 +52,7 @@ Typical failure modes this pattern is designed to eliminate:
    Evidence, pins, certificates, or proofs are treated as “the base”, even when they are only witnesses for a base relation (or conversely: a base is treated as a mere witness).
 
 4. **Scope/time collapse.**
-   A time-dependent assertion leaves its interval or temporal rule unclear, so readers cannot tell which case it covers.
+   A time-dependent assertion admits different intervals or temporal rules. Check whether an occasion falls within one and outside another, given the dates and conventions available to the reader.
 
 5. **`Γ_time` used as a proxy for freshness.**
    Authors treat `Γ_time` as “freshness” or “evidence decay”, collapsing TimePolicy with witness-timespan/freshness predicates.

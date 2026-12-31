@@ -6,12 +6,12 @@ section_id: "C.22:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22/C.22__001_intro.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.22 — Task Typing and TaskSignature Assignment (Problem-CHR)"
   - "C.22:intro — Intro"
-line_start: 71048
-line_end: 71060
+line_start: 71321
+line_end: 71333
 dependencies:
   - "A.6.0"
   - "C.16"
@@ -34,7 +34,7 @@ keywords:
 > **Status:** Stable
 > **Type:** Calculus (C)
 
-**Purpose.** Declare a minimal, portable `TaskSignature` for selector-facing use after the problem-side episteme is stable enough for [Problem-to-Work](https://fpf.tools/E.18.1:4.0), eligibility, acceptance, or policy-governed choice. `C.22.2` carries the first problem-framing episteme for a messy signal.
+**Purpose.** Describe a task so that whoever must assess or choose a method can distinguish the cases that need different answers or grounds (§5.2). Declare a minimal, portable `TaskSignature` for selector-facing use after the problem-side episteme is stable enough for [Problem-to-Work](https://fpf.tools/E.18.1:4.0), eligibility, acceptance, or policy-governed choice. `C.22.2` carries the first problem-framing episteme for a messy signal.
 
 Use C.22 to constitute one CHR-grounded `U.Signature` and, when a receiving use is current, relate the exact problem-side episteme to that signature through `TaskSignatureAssignmentRelation`. Typed characteristics and unknowns stay visible. The declaration includes scope and only those basis, currentness, evidence-use, or crossing relations on which the receiving use relies; none adds a generic setting, carrier, or organization as a participant.
 

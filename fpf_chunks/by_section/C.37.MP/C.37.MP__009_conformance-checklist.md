@@ -6,12 +6,12 @@ section_id: "C.37.MP:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MP/C.37.MP__009_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.37.MP — Maintain a Method Representation Profile"
   - "C.37.MP:7 — Conformance Checklist"
-line_start: 95287
-line_end: 95300
+line_start: 95589
+line_end: 95602
 dependencies:
   - "A.10"
   - "A.3.1"
@@ -34,5 +34,5 @@ keywords:
 - [ ] Project, process, and case accounts retain their recovered direct subjects; co-use for one action has its own complete C.37 basis, and every claimed view has its own conformance result.
 - [ ] A mathematical-use claim states the formal object, correspondence, intended use, and loss boundary under the applicable domain result; `C.29` addresses a remaining representation, transfer, or reliance question.
 - [ ] When grounds for one conclusion are missing or fail, the account says what can still be established, what is missing or refuted and whether a separately supported finding can supply what this use still needs.
-- [ ] Current adequacy may be established by direct inspection or matching prior observations. A separately commissioned user trial is carried out under its stated conditions. An additional probe is chosen for an attainable use question worth its full cost; a claimed observed success or failure has supporting evidence and no wider capability, enactment, fit, transfer, worth or authority claim.
+- [ ] The account and what is available to each user support the stated inferences and actions, or the profile identifies a limit or unresolved use. A separately commissioned trial follows its terms. Actual performance claims stay within the evidence about the participants and conditions covered. Establish any further claim about capability, enactment, fit, transfer, worth or authority on its own grounds. An additional trial addresses a remaining question about performance worth its full cost (§4.1, step 8).
 

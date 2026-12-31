@@ -6,12 +6,12 @@ section_id: "A.10:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.10/A.10__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.10 — Evidence Graph Referring: Claim-Bound Evidence and Provenance Graph"
   - "A.10:1 — Problem frame"
-line_start: 31466
-line_end: 31485
+line_start: 31731
+line_end: 31750
 dependencies:
   - "A.10"
   - "A.13"
@@ -56,7 +56,7 @@ Use this pattern when a source, carrier, result episteme, credential, dashboard,
 
 **Primary EntityOfConcern.** The relied-on claim and bounded use. A.10 builds a descriptive evidence-provenance path that represents the independently established sources, carriers, work, result epistemes, provenance relations, currentness, and later-use relations needed to judge that use. The path is not a new world-side relation and its edges establish none of the facts they cite.
 
-**First useful move.** Name the selected claim `C` in episteme `E` and its bounded use `U`. Recover the cited sources, carriers, and direct relations `S`, and currentness `T` when it affects that use. Do these sources support `C`, count against it or leave the question open? Identify what the recipient needs to establish for `U` and what evidence the applicable rules call for. Choose `D` on those grounds (§4.5). For a report or display use §4.6b. Name any missing basis.
+**First useful move.** Work back from what the recipient needs to establish to the part of the source that bears on it (§4.1). Name the selected claim `C` in episteme `E` and its bounded use `U`. Recover the cited sources, carriers, and direct relations `S`, and currentness `T` when it affects that use. Do these sources support `C`, count against it or leave the question open? Identify what the recipient needs to establish for `U` and what evidence the applicable rules call for. Choose the `RelianceDisposition` on those grounds (§4.5). For a report or display use §4.6b. To establish actual use for a particular result, trace the contribution in §4.6. Name any missing basis.
 
 When `C` states a local result `R`, retain the rule that defines or tests `R` and the episteme stating it. Add a dated `U.Work` occurrence only when that Work is itself a current claim. If the account says that Work returned, produced, or obtained a value, name the A.6.1 application binding, one local A.15.PROD claim, or a direct subject relation under its own pattern; otherwise keep the Work and value as separate facts. Mark any missing rule or relation as a gap.
 

@@ -6,12 +6,12 @@ section_id: "A.6.9:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.9/A.6.9__004_forces.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.9 — Cross-Context Sameness Disambiguation - Restoring the claim behind \"same\", \"equivalent\", and \"align\" (RPR-XCTX)"
   - "A.6.9:3 — Forces"
-line_start: 29156
-line_end: 29167
+line_start: 29419
+line_end: 29430
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -59,7 +59,7 @@ keywords:
 
 | Force | Pull | Push |
 | --- | --- | --- |
-| Brevity | One word such as “same” is fast. | It hides the object, action, direction, rule, tolerance, and stop. |
+| Brevity | One word such as “same” can refer back to an established match. | Check which object, action, direction, rule, tolerance and stopping point are recoverable in context. |
 | Practical interoperability | Teams want shared labels and reusable mappings. | Shared labels and running code are not semantic identity or proof of a safe use. |
 | Relation versus use | One semantic relation can remain fixed. | Different uses of it can have opposite polarity or different evidence. |
 | Direction | A relation may be symmetric or oriented. | Every proposed use still has its own source-to-receiving direction. |

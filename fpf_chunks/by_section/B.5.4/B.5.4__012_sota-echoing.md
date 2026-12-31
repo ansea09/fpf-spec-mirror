@@ -6,12 +6,12 @@ section_id: "B.5.4:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.4/B.5.4__012_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.4 — Recognize a Concept in a Situation"
   - "B.5.4:11 — SoTA-Echoing"
-line_start: 57486
-line_end: 57501
+line_start: 57755
+line_end: 57770
 dependencies:
   - "A.7.1"
   - "B.5"
@@ -22,7 +22,7 @@ keywords:
 
 ### B.5.4:11 - SoTA-Echoing
 
-In [B.5:4.1.1][fpf-b5-4-1-1-ref] the engineer decides which tests and resources must remain distinguishable and proposes their connection. That route can solve §5.2. A sketch of exclusive conflicts gives {A,C} and \{B\}. Checking for omitted interactions can expose the shared current limit.
+[B.5:4.1.1][fpf-b5-4-1-1-ref] starts from the work a model must support. Follow an operation to what it uses, propose a relation that would explain or limit the result and check what an omitted interaction could change. Applied to §5.2 here, that route can expose both competition for an exclusive resource and a limit on shared capacity.
 
 Here the reader understands a concept but cannot yet use it. Steps 3–4 start from the places in its relation. Fill them with participants from the situation, recover what makes the relation hold and check what is lost by keeping only that relation. In §5.2 this exposes both the causes of the edges and the joint restriction an empty graph would miss.
 

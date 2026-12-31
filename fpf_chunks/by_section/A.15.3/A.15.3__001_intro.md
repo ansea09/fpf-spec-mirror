@@ -6,12 +6,12 @@ section_id: "A.15.3:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.3/A.15.3__001_intro.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.3 — SlotFillingsPlanItem: Plan a Value for an Existing Declaration Member"
   - "A.15.3:intro — Intro"
-line_start: 35152
-line_end: 35197
+line_start: 35419
+line_end: 35464
 dependencies:
   - "A.15.1"
   - "A.15.2"
@@ -52,7 +52,7 @@ keywords:
 > **Used by:** planners who need to record a future participant, operation argument, expected result or other value for a declared member
 
 
-**At a glance.** Did my test plan fix the instrument or leave me a choice? What shows which one I used? For ordinary equipment planning use [A.15.2 §4.2](https://fpf.tools/A.15.2:4.2). If the plan specifies a value for an existing declaration member, such as the instrument argument of a measurement operation, use `SlotFillingsPlanItem`. Identify the member, record what you fixed in advance and say how to settle any remaining choice ([§4.2](https://fpf.tools/A.15.3:4.2)). Compare the plan with independent evidence of use ([§4.5](https://fpf.tools/A.15.3:4.5)). A field name, compatible type, Method phrase, form position or plan label alone establishes neither a declaration nor use.
+**At a glance.** Which participant, argument or expected result did the plan specify? What did it leave open? For ordinary planning use [A.15.2 §4.2](https://fpf.tools/A.15.2:4.2). If the plan specifies a value for an existing declaration member, such as the instrument argument of a measurement operation, use `SlotFillingsPlanItem`. Identify the member, record what you fixed in advance and say how to settle any remaining choice ([§4.2](https://fpf.tools/A.15.3:4.2)). When you need to know what happened, compare the plan with independent evidence of use ([§4.5](https://fpf.tools/A.15.3:4.5)). A field name, compatible type, Method phrase, form position or plan label alone establishes neither a declaration nor use.
 
 **Use this when.** Use this pattern only when the choice points to a member already defined in a `RelationSignature`, an A.6.1 `OperationDeclaration`, or another declaration whose own pattern states both the member's meaning and the rule for its later actual use. If the plan merely says *use this method*, *reserve this resource*, or *meet this threshold* without reusing such a member, keep ordinary A.15.2 plan content.
 

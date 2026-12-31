@@ -6,12 +6,12 @@ section_id: "C.28:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28/C.28__002_use-this-when.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.28 — CausalUse-CAL: Causal-Use Questions, Identification, and Realizability"
   - "C.28:0 — Use This When"
-line_start: 76806
-line_end: 76876
+line_start: 77083
+line_end: 77153
 dependencies:
   - "A.10"
   - "A.15"
@@ -67,7 +67,7 @@ Use C.28 when an explanation or decision depends on **what caused an outcome or 
 
 #### C.28:0.2 - What This Buys
 
-A supported answer, its limits and the next useful step. Add a specialist result (:4.0) only when the question needs it.
+Find which claims survive across the accounts compatible with the evidence. A range can settle a choice even when the exact effect is unknown (§§4.4, 4.13). If the answer remains open, identify what could settle it. Add a specialist result (:4.0) only when the question needs it.
 
 #### C.28:0.3 - First-Minute Questions
 
@@ -81,7 +81,7 @@ Assessing the evidence may finish a review. An explanation also needs a mechanis
 
 #### C.28:0.4 - First Output
 
-**Ordinary first result.** State the comparison the evidence warrants and what else could account for it. To find another explanation, follow the cases from before the first possible difference to the outcomes recorded. Could a change in which cases were included or how the outcome was measured account for the comparison (§4.3)? Which difference in the explanations would matter to the recipient? What observation or argument would settle it (§5.1)?
+**Ordinary first result.** State the comparison the evidence warrants and what else could account for it. To find another explanation, follow the cases from before the first possible difference to the outcomes recorded. Could a change in which cases were included or how the outcome was measured account for the comparison (§4.3)? Follow the rival explanations to the consequence in question. Where they disagree, look for an observable difference and check what each account predicts we could record (C.28.CM §§4.5–4.6). A bound may already settle the question (§4.4, illustrated in §5.1).
 
 That answer can stand alone. For separate references use:
 

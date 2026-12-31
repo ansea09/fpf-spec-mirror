@@ -6,12 +6,12 @@ section_id: "C.2.P.DR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.P.DR/C.2.P.DR__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.2.P.DR — Repair Claims Based on Declarative Form Alone (Declarative Representation Precision Restoration)"
   - "C.2.P.DR:4 — Solution"
-line_start: 62023
-line_end: 62157
+line_start: 62296
+line_end: 62430
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -178,5 +178,5 @@ The source distinctions below help identify what an expression is being used to 
 
 Use the distinction relevant to the case to recover the object or claim, then apply its subject pattern.
 
-If the issue is a *paradigm of thinking*, recover the choices open to the agent before the answer was known. Check the inputs the agent then had, intermediate attempts, rejected variants and reasons given at the time. What did the agent try to construct? What led them to accept it or try a different approach? A new derivation of the same answer can leave the original choice unknown. The semantics of the language can establish what the expression means. A claim about how the agent came to choose the method calls for evidence of the work. Use C.39:4.3.4 to compare ways of generating and justifying methods and A.6.3.RT.OE:4.1 to find which cases share a choice in an expression.
+Does the expression show a change of *paradigm of thinking*? Hold the task, available facts and criteria fixed. Try expressing the same claims differently. Then compare what two models allow in the same notation. With the same notation and model, what would change in how you generate or justify a method? Compare the choices the two approaches let you make. Where the changes depend on one another, compare the combinations (C.39 §4.3.4.10). To establish how an agent actually proceeded, recover the choices open to that agent before the answer was known. Check the inputs the agent then had, intermediate attempts, rejected variants and reasons given at the time. What did the agent try to construct? What led them to accept it or try a different approach? A new derivation of the same answer can leave the original choice unknown. The semantics of the language can establish what the expression means. A claim about how the agent came to choose the method calls for evidence of the work. Use C.39:4.3.4 to compare ways of generating and justifying methods and A.6.3.RT.OE:4.1 to find which cases share a choice in an expression.
 

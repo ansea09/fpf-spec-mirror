@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.4.1.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.4.1 — Publish Candidate Routes for a Stabilized Cue (RoutedCueSet)"
-line_start: 51910
-line_end: 52163
+line_start: 52179
+line_end: 52432
 dependencies:
   - "A.15"
   - "A.16"
@@ -52,7 +52,7 @@ A cue publication can lose its useful continuations when it is forced prematurel
 | Force | Tension |
 |---|---|
 | **Early capture vs endpoint discipline** | Preserve low-articulation cues without collapsing route discipline. |
-| **Plural route set vs recorded selection** | Permit multiple candidate routes while requiring a selection record when selection occurs. |
+| **Plural route set vs recorded selection** | Show which alternatives remain open. When publishing a choice, distinguish who made it from what is known of their reasons (§7). |
 | **Useful publication vs extra kinds** | Make routes inspectable without introducing a new publication kind for every case. |
 | **Route content vs reader presentation** | Preserve the meaning of the proposed routes and the grounds for choosing among them when selecting an MVPK face for the reader. |
 
@@ -179,13 +179,13 @@ The pattern favors preserving low-articulation cues and exposing real alternativ
 - **Projection capture.** Treat a typed downstream projection publication or its MVPK face as if it governed the endpoint family.
 
 ### B.4.1:9 - Consequences
-Recipients can inspect candidate continuations, their grounds, and any selection before a downstream result is established. The cost is an additional route publication and its maintenance.
+Recipients can inspect candidate continuations, their grounds, and any selection before a downstream result is established. Where existing material suffices, recipients can use it directly. Otherwise, allow for preparing and maintaining the required publication (§4).
 
 ### B.4.1:10 - Rationale
 Cue preservation and route choice answer different questions. A separate route publication makes the proposed continuations inspectable while retaining the cue pack as the account of the stabilized cue.
 
 ### B.4.1:11 - SoTA-Echoing
-The latency rise in §13.1 cannot establish whether the response-time clause applies. Preserving the cue under A.16 leaves the possible responses implicit. Publishing them under §4 lets the operator explain an intervention while leaving the cause and the duty open.
+A.16 preserves what was noticed. To decide what to publish about possible responses, trace the cue to each question it opens for the recipient (§4). Evidence that warrants timely action can still leave its cause and any duty to act open. In §13.1 the operator can check who needs a warning even while the explanation of the delay is in doubt.
 
 Existing content can serve as that publication when it exposes the needed distinctions. Reconsider the route set when its grounds or the receiving question change.
 

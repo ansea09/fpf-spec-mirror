@@ -6,12 +6,12 @@ section_id: "B.1.1:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.1/B.1.1__002_use-this-when.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.1.1 — Dependency Structure and Relation Grounding"
   - "B.1.1:0 — Use This When"
-line_start: 46737
-line_end: 46752
+line_start: 47006
+line_end: 47021
 dependencies:
   - "A.1"
   - "A.10"
@@ -35,7 +35,7 @@ Use this pattern when a claim about an assembly, its architecture or its assuran
 
 **First useful move.** Take the conclusion or decision at issue. In the design, records or argument, follow a step needed to reach that conclusion. What connects it to earlier work or to another part? Try changing what the connection carries or when it holds. For a supply, trace the input back to its source and try dropping or delaying it. Follow the consequences for the result and its grounds. Check which relations could carry the effect (§§4.2–4.3). For instance, if a supplier stops approving releases, will the team also lose an input it needs to test them?
 
-**What this buys.** You can tell which dependency a change removes and what the remaining arrangement can still supply. Use §4.4 to check a handover.
+**What this buys.** You can tell which dependency a change removes and what the remaining arrangement can still supply. Use §4.4 to check a handover, find missing inputs or test whether new operations can replace the old ones.
 
 **Not this pattern when.**
 

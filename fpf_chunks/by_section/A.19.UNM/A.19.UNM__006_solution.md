@@ -6,12 +6,12 @@ section_id: "A.19.UNM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.UNM/A.19.UNM__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19.UNM — Normalize Coordinate Values under Declared Invariants"
   - "A.19.UNM:4 — Solution"
-line_start: 43060
-line_end: 43303
+line_start: 43329
+line_end: 43572
 dependencies:
 keywords:
   - "CV→NCV"
@@ -29,7 +29,7 @@ keywords:
 
 UNM declares directed normalization operations. For an admitted input in the selected transformation's domain, return its NCV. Identify the comparisons that the user can still make from that result and the differences that it hides. An undefined input has no normalization result. Use the additional branches below only when the receiver needs an inverse, classes, a class-level operation or a representative.
 
-To choose among permitted transformations, express the comparison in the original quantities. For a ratio of lengths, read the units and express both in one unit before dividing by the nonzero reference length. If the units differ, use the stated conversion for each. From a common unit, scaling both numbers by the same positive factor leaves the ratio unchanged because the factor cancels. Merely putting each reading on a 0–1 scale can lose that result. Check the proposed method over the required range (§4.4). Select the configured method and apply the declaration below:
+To choose among permitted transformations, express the comparison in the original quantities. Try the same judgement using only what each transformation returns. If two admissible inputs now look alike, could replacing one with the other change the answer (§4.4)? For a ratio of lengths, read the units and express both in one unit before dividing by the nonzero reference length. If the units differ, use the stated conversion for each. From a common unit, scaling both numbers by the same positive factor leaves the ratio unchanged because the factor cancels. Merely putting each reading on a 0–1 scale can lose that result. Check the proposed method over the required range (§4.4). Select the configured method and apply the declaration below:
 - **Routing** lives in `CN_Spec.normalization` and `CN_Spec.comparability.mode`.
 - **Evidence and validity.** Apply the eligibility rule in §4.1. Use C.16 for measurement and calibration (§4.3).
 - **Method definitions** come from the selected normalization methods and their descriptions. G.2 can supply method families; extensions identify the methods and references used.
@@ -216,9 +216,9 @@ where `GuardDecision ∈ {pass | degrade | abstain}` and follows this predicate 
 **Applicability**
 UNM is applicable when:
 - `CN_Spec.comparability.mode = normalization-based`, or
-- a declared downstream step requires “compare-on-invariants” and thus requires normalization.
+- a characterization, downstream operation or separate commission calls for a transformed value, the transformation itself or a result derived from it (§4.4).
 
-UNM is typically skipped when `comparability.mode = coordinatewise` (unless an explicit downstream step requires a declared quotient/fix anyway).
+For `comparability.mode = coordinatewise`, compare directly on the common chart. Check separately for any of the other uses above.
 
 **Relation and reuse boundary.** Apply UNM-L2a to the normalized value and UNM-L5 to each relation the receiving use needs. Keep the preservation and loss grounds with the use they support.
 

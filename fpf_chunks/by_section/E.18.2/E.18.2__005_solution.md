@@ -6,12 +6,12 @@ section_id: "E.18.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.2/E.18.2__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.18.2 — Transformation Flow Mathematical Description"
   - "E.18.2:4 — Solution"
-line_start: 137526
-line_end: 137643
+line_start: 137989
+line_end: 138106
 dependencies:
   - "A.10"
   - "A.15"
@@ -44,7 +44,7 @@ If a separate representation, transfer or adequacy question remains beyond the s
 
 #### E.18.2:4.1 - First-use account
 
-Start with what the recipient wants to infer about the selected structure or network. To choose an expression, trace the result back from its use to the work that supplied it. For a proposed flow, start with what the next operation requires and look for ways to supply it. Follow each contribution forward to see which later results depend on it (E.18 §5.1 and E.18.NET §4.7). To find what depends on a result, trace where it enters the work of others. You might draw a graph, adding one link for each direct dependency you establish. Where several inputs must work together, show the combinations that can supply the result. If a quantity must balance, write how the inputs, outputs and changes within the boundary are related (§4.2). Try varying the supplier, the result used or the way contributions are combined within the conditions of the task. Keep the connections that affect the answer.
+Start with what the recipient wants to infer about the selected structure or network. To choose an expression, trace the result back from its use to the work that supplied it. For a proposed flow, start with what the next operation requires and look for ways to supply it. Follow each contribution forward to see which later results depend on it (E.18 §5.1 and E.18.NET §4.7). When asked which results could be affected, trace possible uses as well. Distinguish these from established dependencies. Before excluding other uses, check the coverage of the search (§5.13 of E.18). You might draw a graph, adding one link for each direct dependency you establish. Where several inputs must work together, show the combinations that can supply the result. If a quantity must balance, write how the inputs, outputs and changes within the boundary are related (§4.2). Try varying the supplier, the result used or the way contributions are combined within the conditions of the task. Keep the connections that affect the answer.
 
 For example, given a gearbox, trace its run back to the cell, the calibration in force and the rig used. To investigate the rig’s manufacture, continue to the work that produced it.
 
@@ -83,7 +83,7 @@ For a one-TFS description, recover the E.18 selection S and the mappings the exp
 
 A valuation claim uses E.18:5.2’s tagged connection/cut domain, declared channels and regime. A value on a drawn binary edge is not automatically a value on r or on a cut. Name the cut’s path family, boundary and crossing incidences, and declare any aggregation rule. A coarse drawing may omit detail, but an inference that needs an omitted n-ary argument, multiplicity or boundary must return to the complete representation. Record that loss and stop the unsupported inference.
 
-When the question is whether a proposed calculation on the summaries preserves an answer, compare the two orders for that answer. Connect the detailed models under the subject's constraints and interpret the result, then compare it with combining the summaries and their retained relations. A proof about the admitted arrangements can establish the comparison. For a threshold or an existence question, stop when a sufficient bound, compatible realization or independent ground already gives the required answer. A summary can give an exact answer if all admitted detailed cases it merges agree on that answer and the proposed calculation returns it. For a complete list of attainable outcomes, cover every detailed case and establish a detailed realization for each listed outcome. For one possibility, a single compatible realization or an existence proof suffices (C.29.1:4.3–4.5, C.37.MM:4.2).
+When the question is whether a proposed calculation on the summaries preserves an answer, compare the two orders for that answer. Connect the detailed models under the subject's constraints and interpret the result, then compare it with combining the summaries and their retained relations. A proof about the admitted arrangements can establish the comparison. If the question concerns only a threshold or existence, stop when a sufficient bound, compatible realization or independent ground gives the answer. That answer alone leaves open whether the calculation on summaries preserves it. A summary can give an exact answer if all admitted detailed cases it merges agree on that answer and the proposed calculation returns it. For a complete list of attainable outcomes, cover every detailed case and establish a detailed realization for each listed outcome. For one possibility, a single compatible realization or an existence proof suffices (C.29.1:4.3–4.5, C.37.MM:4.2).
 
 Empty-path identity and associative concatenation belong to the mathematical description. Check E.18’s complete-path admissibility separately, including required side inputs, editions, modes and budgets. Those laws establish neither actual execution nor a prescribed Work order.
 

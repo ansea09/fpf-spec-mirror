@@ -6,12 +6,12 @@ section_id: "B.5.MPC.IC:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC.IC/B.5.MPC.IC__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.MPC.IC — Choose Indications and Commands for a Required Physical Effect"
   - "B.5.MPC.IC:1 — Problem frame"
-line_start: 53898
-line_end: 53907
+line_start: 54167
+line_end: 54176
 dependencies:
   - "B.5.MPC"
   - "B.5.MPC.R"

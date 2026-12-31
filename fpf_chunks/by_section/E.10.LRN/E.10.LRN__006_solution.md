@@ -6,12 +6,12 @@ section_id: "E.10.LRN:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.LRN/E.10.LRN__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.10.LRN — Recover What “Learning” Means in This Claim"
   - "E.10.LRN:4 — Solution"
-line_start: 125058
-line_end: 125119
+line_start: 125515
+line_end: 125576
 dependencies:
   - "A.10"
   - "A.15"
@@ -94,7 +94,7 @@ An FPF pattern is an action-guiding episteme. In a named cultural case it can al
 
 #### E.10.LRN:4.4 - Lightweight local result
 
-Suppose a training record records optimization of both networks and links that minimax run to its resulting generator G-17 and identifies G-17 as the source of the samples evaluated in T1–T3. This supports the following clarification.
+To clarify a result, follow the evidence back to the work or change it establishes. State separately what would still have to be shown for the claim as worded. For instance, a GAN training record links a minimax run that optimized both networks to the resulting generator G-17 and identifies G-17 as the source of the samples evaluated in T1–T3. The objective tells us what the run sought to achieve. Which results does the record establish?
 
 ```text
 source wording: the GAN learned the target distribution

@@ -6,12 +6,12 @@ section_id: "E.18.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.1/E.18.1__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.18.1 — P2W Problem-to-Work Carry-Through"
   - "E.18.1:5 — Archetypal Grounding"
-line_start: 137193
-line_end: 137332
+line_start: 137656
+line_end: 137795
 dependencies:
   - "A.15"
   - "A.15.PROD"
@@ -109,7 +109,7 @@ For a planning continuation (§5.1, item 2), cite any planned filling through it
 
 Use `A.19` and `A.19.CPM` to establish comparable characteristics and the comparison rule. Recover the prototype observations and their support for this use (`A.10`, `B.3`). Apply `C.18` to the alternatives. A `G.5` declaration can report a warranted abstention while selection remains open. Where retention changes the selected structure, compare those architectures under `C.30`. Revisit dependent comparisons when descriptors, tests, competitors or sources change (`G.11`).
 
-Generating ten times as many layouts leaves the missing thermal comparison open. Suppose the team can now derive a bound on thermal margin from the geometry. Can it use that bound on the next layout without asking the original analyst? If the team can establish adequate margin before each trial, it can consider layouts it previously had to set aside. Try using it to select a trial and decide what a failure would change in the next design ([§4.1a](https://fpf.tools/E.18.1:4.1a)).
+Generating ten times as many layouts leaves the missing thermal comparison open. Suppose the team can now derive a bound on thermal margin from the geometry. To establish that the work can proceed without the original analyst, recover the rule and its range from what the team has. Check that the next layout falls in that range and derive the bound from the geometry available before the trial. If the team can establish adequate margin before each trial, it can consider layouts it previously had to set aside. Try using it to select a trial and decide what a failure would change in the next design ([§4.1a](https://fpf.tools/E.18.1:4.1a)).
 
 Suppose the winning layout combines a familiar fin shape and a familiar mounting. Did the search gain a new design option? If the old generator could already combine them, the new test may have revealed the value of an available design. If all starting layouts had a fixed pairing that excluded this layout and every old operation preserved it, find the step that first broke the pairing. In either case check the layout’s performance separately.
 

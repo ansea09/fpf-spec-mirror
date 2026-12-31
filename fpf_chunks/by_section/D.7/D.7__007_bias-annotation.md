@@ -6,12 +6,12 @@ section_id: "D.7:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.7/D.7__007_bias-annotation.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "D.7 — Design a Service That Protects Those at Risk"
   - "D.7:6 — Bias-Annotation"
-line_start: 115274
-line_end: 115277
+line_start: 115727
+line_end: 115730
 dependencies:
   - "C.32.LCA"
   - "C.43"
@@ -27,5 +27,5 @@ keywords:
 
 ### D.7:6 - Bias-Annotation
 
-The people who made it as far as an appeal are often the easiest to consult. Look for those who would bear a cost just to enter the process. Ask separately what an unsolicited offer would mean to them. A test with the staff who designed it can miss what neighbours, co-workers or relatives already know. Do not expose the people at risk to discover whether the proposal would expose them.
+The people who made it as far as an appeal are often the easiest to consult. Look for those who would bear a cost just to enter the process. Apply the offer rule to what neighbours, co-workers or relatives could already know (§4.3). What could they rule out on seeing the offer? A test with the designers alone can miss that inference. Establish separately how those at risk would regard the offer, using their accounts where available. Do not expose the people at risk to discover whether the proposal would expose them.
 

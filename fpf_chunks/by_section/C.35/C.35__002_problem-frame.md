@@ -6,12 +6,12 @@ section_id: "C.35:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.35/C.35__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.35 — Assess Generated or Discovered Results for Architecture Use"
   - "C.35:1 — Problem frame"
-line_start: 93944
-line_end: 94060
+line_start: 94246
+line_end: 94362
 dependencies:
   - "A.22"
   - "A.6.M"
@@ -80,7 +80,7 @@ Next use: <supported use and any unresolved condition>
 Limit and return, if needed: <material limitation and how to resolve it>
 ```
 
-Stop there when another practitioner can make the intended next move safely. Only when result identity, branch evidence, or a receiving claim must be reidentified independently, extend those four facts into the optional `StructuralSynthesisDiscoveryAdequacyNote@Project` C.2.1 episteme:
+Work back from what a practitioner must establish to take that step safely. Stop here if the account and the sources, rules and skills available in time supply those grounds (§4). Only when result identity, branch evidence, or a receiving claim must be reidentified independently, extend those four facts into the optional `StructuralSynthesisDiscoveryAdequacyNote@Project` C.2.1 episteme:
 ~~~text
 StructuralSynthesisDiscoveryAdequacyNote@Project:
   resultRef:
@@ -158,7 +158,7 @@ An entry in `obtainingStructureRefs` resolves to an A.22 `U.Structure` with inde
 
 A proposal records a possible or intended organization. To say that this organization now obtains, identify the arrangement actually in use and the grounds for the claim. Supply `modalArchitectureClaimRef` when the proposed arrangement must be independently reidentified. A result, representation, publication item, graph, cluster or description supplies only the structural facts it establishes.
 
-**Adoption test.** After using C.35, another practitioner can state the four-line minimum or an equivalent sentence: the result, the organization concerned and whether the claim about it is established, refuted or unestablished, or presents a proposal, the supported next use and any unresolved condition, material limitation or required return. That practitioner can also distinguish claim content, an obtaining A.22 structure, its representation, and a publication-side object when those distinctions affect use. Additional identity, branch, Work, bearer, publication, evaluation, or next-claim detail appears only when the receiving use relies on it.
+**Adoption test.** Using only the account and what the next practitioner can draw on, reconstruct the four points in §1 in any equivalent wording. Recover the result, the organization concerned and whether the claim about it is established, refuted or unestablished, or presents a proposal, the supported next use and any unresolved condition, material limitation or required return. Use those grounds to justify the next step. In a search, distinguish finding one qualifying design from ruling out alternatives (§4). Where necessary, follow the references to distinguish claim content, an obtaining A.22 structure, its representation, and a publication-side object for that use. Additional identity, branch, Work, bearer, publication, evaluation, or next-claim detail appears only when the receiving use relies on it.
 
 **What C.35 buys in practice.** The practitioner can keep a useful generated or discovered result without treating it as authority for architecture claims. Architecture use attaches to the result; changing a rendering or file does not silently change the admitted claim, and admitting a carrier does not silently admit claim content.
 

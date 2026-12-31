@@ -6,12 +6,12 @@ section_id: "E.24.CD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.24.CD/E.24.CD__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.24.CD — Ontic Candidate Detection and First-Use Disposition"
   - "E.24.CD:4 — Solution"
-line_start: 143325
-line_end: 143401
+line_start: 143781
+line_end: 143857
 dependencies:
   - "A.1"
   - "A.14"
@@ -56,7 +56,7 @@ keywords:
 
 Start from the work that is blocked, not from the shape of the source material.
 
-Work through the following questions in order. If all you have is an expression, first look at a passage or task in which someone has to use it. Follow the instruction to the result it should give them, or ask the intended recipient what they need from it. Keep the use open if you can only suggest one.
+Work through the following questions in order. If all you have is an expression, first look at a passage or task in which someone has to use it. Trace the instruction to what the next operation needs. If plausible uses would call for different claims, look for the intended use in the assignment or the work itself. Ask the recipient about the remaining difference if their purpose would settle it. Keep the use open if you can only suggest one.
 
 1. **What must the recipient establish, decide or do?** Name the comparison, classification, publication, repair, decision, or other practical use.
 2. **What is that use about?** Follow the required result back to the thing to be examined, acted on or referred to. Try changing that thing while leaving the wording in place. Name the subject, claim or source expression the use depends on. For a card, row, filename, diagram or field bundle, use §4.2.
@@ -86,11 +86,11 @@ When a durable public `U.*` kind is also proposed, `E.24.UK` returns its separat
 
 #### E.24.CD:4.2 - Recover objects hidden by a visible form
 
-For a project card, row, schema or diagram, take a field or feature on which the work depends. For a proposed form, try filling it from the instructions. For an existing entry, check how it could have arisen and, where needed, how it did. Compare what this can establish with what the recipient needs to infer. Try another way the same entry could have arisen. If the answers differ, check the source rule, the actual work or both as needed. Use the following questions only for the distinctions the work needs.
+For a project card, row, schema or diagram, take a field or feature on which the work depends. For a proposed form, follow the rules for making an entry. What has to be known before it can be made? What follows whenever those rules produce that entry? For an existing entry, check how it could have arisen and, where needed, how it did. Compare what this can establish with what the recipient needs to infer. Look for another admissible way to produce the same entry with a different answer. If the answers differ, check the source rule, the actual work or both as needed. Use the following questions only for the distinctions the work needs.
 
 1. Which filled statements are claims, and what is each claim about?
 2. Which entities or non-entity values are independently identified under their direct patterns?
-3. Which direct predicates are asserted, what are their actual participants, and which independently established facts satisfy their obtaining conditions?
+3. Which predicates does the form allow someone to assert? How does each rule identify the participants? For a particular assertion, find whom or what it concerns and check independently whether the relation holds.
 4. Which rules constitute the publication form? How is the content expressed, what carries it and what interpretation, if any, makes it a representation? Apply the relevant subject-description rule; use C.29 when a mathematical representation, transfer or reliance question remains unresolved.
 5. Does the work need local classification of a candidate, or only a claim about an already governed feature?
 6. For a suspected overread of the visible form, use `F.19`'s grounded-contribution test and state the correction that changes the needed claim or next action.
@@ -125,7 +125,7 @@ When the available facts do not yet justify applying a pattern, say:
 
 > For `<work or decision>`, leave `<exact subject or claim question>` unresolved because `<missing subject, predicate, or subject pattern>`; return when `<missing fact becomes recoverable>`.
 
-Any denied reading must pass `F.19`'s grounded-contribution test. Use a longer explanation only when another author must understand a disputed disposition.
+Any denied reading must pass `F.19`'s grounded-contribution test. Use a longer explanation when the recipient needs it to decide a disputed point or to connect the result to the work in question.
 
 Do not create an `OnticCandidateCluster`, candidate registry, scorecard, or mandatory disposition form. Continue at the applicable pattern or unresolved return; return to E.24.CD when the subject or practical use changes, or when a missing detection fact becomes available for the same inquiry.
 

@@ -6,12 +6,12 @@ section_id: "G.3:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.3/G.3__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "G.3 — CHR Authoring for a CG‑Frame: Characteristics, Scales, Levels, Coordinates"
   - "G.3:5 — Archetypal Grounding"
-line_start: 156503
-line_end: 156538
+line_start: 156966
+line_end: 157001
 dependencies:
   - "A.10"
   - "A.15.2"
@@ -88,7 +88,7 @@ An analyst wants to compare the observed sensitivity in two evaluation cohorts t
 
 A composer asks whether an archive offers both sparse and dense rhythms **per beat**, regardless of playback speed. Suppose two phrases each have two note onsets per beat. At 60 and 120 beats per minute they give 120 and 240 onsets per minute respectively. A descriptor that bins by onsets per minute could put them in different cells even though they have identical density for the composer's purpose. The phrases agree on this coordinate. Other descriptors can put them in different archive cells. An editor can use the onset rate to estimate how many cuts a minute might allow. To synchronize them, recover the event times.
 *System:* a quality-diversity search system supplies an archive or front. In the CG-Frame, that set is the source for a declared set-result outcome under `G.5`.
-*CHR authoring:* declare which Characteristics play Q/D/QD‑score roles and pin the metric definitions (descriptor map, distance definition, method editions) so archives are reproducible across runs and refresh can be triggered on edition changes. CHR does not scalarize partial orders; set‑return semantics are pinned through `G.Core`.
+*CHR authoring:* declare which Characteristics play Q/D/QD‑score roles and pin the metric definitions (descriptor map, distance definition, method editions) so others can apply the same measurements and identify edition changes that call for refresh. To reconstruct the archive itself, recover its contents or enough to derive them under the retention policy, including the competing variants and any consequential order or tie choices (C.18 §§4.1, 4.3). CHR does not scalarize partial orders; set‑return semantics are pinned through `G.Core`.
 
 **AG‑4 — Library requests.** A reader waits from placing a request until the book is ready. Two staff members can prepare the book and arrange access at the same time. Starting both preparations together can shorten the wait while using the same staff hours. Changing minutes to seconds leaves the unit of observation unchanged. For a report on all requests placed this month, include requests still waiting at the end of the month. The time already spent waiting gives a lower bound on the eventual wait if the request is fulfilled.
 

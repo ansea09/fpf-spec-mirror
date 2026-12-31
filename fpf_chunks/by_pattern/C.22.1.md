@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.22.1.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.22.1 — Task-family adaptation signature"
-line_start: 71516
-line_end: 71742
+line_start: 71791
+line_end: 72019
 dependencies:
   - "A.15"
   - "C.19.1"
@@ -47,7 +47,7 @@ Compare how a holder, dyad or bounded specialist portfolio acquires usable speci
 
 ### C.22.1:1 - Problem frame
 
-Two teams reach the same score. Which could change the search if the customer changed the order? Use §7.1 when the successor must do that work. Section 9 shows how to distinguish the cost to the first observed pass from a change in what the team can do.
+The same performance today can follow very different amounts of preparation and help. Compare what each holder could already do with what they can now do on the same task family (§7). When a successor must adapt the method, establish which later changes one preparation must cover and who can make the necessary choices (§7.1). Section 9 distinguishes the cost to the first observed pass from evidence of acquisition.
 
 ### C.22.1:2 - Problem
 
@@ -99,21 +99,21 @@ Compare speed and cost on one task family. G.5 and G.9 can use that comparison a
 
 #### C.22.1:7.1 - Can one preparation cover all the changes?
 
-The supplier still gets the right answer. What could the customer change after preparation that would require the successor to do some of the design? Find the first choice that would have to change. Who made it, on what grounds, and where did it take effect? A supplier may have built a restriction into generation, checked proposals later, or done both. Replaying the winner leaves those possibilities open.
+Start with what the holder must be ready to change after preparation. Compare the permitted changes with what the existing method can produce under the support then available. A restriction matters if it prevents a required result or takes a choice away from the holder. When a successor takes over from a supplier, which changes in the order would require the successor to do some of the design? Find the first choice that would have to change. Who made it, on what grounds, and where did it take effect? A supplier may have built a restriction into generation, checked proposals later, or done both. Replaying the winner leaves those possibilities open.
 
 **What choice has to return?** Lifting a restriction alone leaves an earlier satisfactory answer admissible. If any satisfactory answer will do, check whether the old generator can still supply one. To show why the old design will fail, find a demand it cannot meet in time or a set of demands it cannot cover from one preparation (§7.1 below). Include any choice or explanation the customer requires. An unsuccessful search alone leaves that open. [How many different answers](https://fpf.tools/C.22.1:7.2) could one ranking still give?
 
 If the successor must be able to choose a previously excluded way, **keep an old answer working** where possible. Can the successor also build the newly permitted alternative? Try to obtain it without having the supplier pick it. When combining two methods under pairwise restrictions, [derive what to ask for](https://fpf.tools/C.40:4.11.1) from what each replacement still forces. Which part could you now leave unchanged? If a choice is missing, find where it disappeared (§9, [C.40:4.2](https://fpf.tools/C.40:4.2)). When testing recognition, keep your diagnosis out of the task.
 
-**Who recognized the need to change?** Give the successor the new commission with the help promised for the job. If the successor must spot the restriction, keep their first attempt before pointing it out or suggesting a replacement. Follow a newly possible proposal from its construction through evaluation to use. Who located the exclusion? What had to change in generation, evaluation or both? Who made and justified each change? If the supplier did a necessary part, check access and authority before prescribing training. After teaching, try a different change without the temporary cue. If the filter hides future reasons to revise it, arrange another way for the successor to find out ([B.4:4.4](https://fpf.tools/B.4:4.4)).
+**Who recognized the need to change?** Trace the first attempt in the work already available. Who had seen the restriction or a proposed remedy by then? If you need to establish recognition on a new occasion, give the successor a fresh commission with the help promised for the job. If the successor must spot the restriction, keep their first attempt before pointing it out or suggesting a replacement. Follow a newly possible proposal from its construction through evaluation to use. Who located the exclusion? What had to change in generation, evaluation or both? Who made and justified each change? If the supplier did a necessary part, check access and authority before prescribing training. To assess transfer after teaching, look for performance on a different change without the temporary cue. If the filter hides future reasons to revise it, arrange another way for the successor to find out ([B.4:4.4](https://fpf.tools/B.4:4.4)).
 
 **What should the supplier still provide after training?** Take a job within the agreed scope. Vary what the customer asks for or how they will use the result, staying within that scope. For each revision that could meet one changed order, look for an allowed order that would rule it out. Which of these orders, taken together, leave no common revision? What could distinguish them before the first choice that has to differ? Trace the needed evidence to whoever could obtain it in time. If only the supplier can, try making it available to the successor. If only the successor knows which change matters, try supplying a way to investigate each one. When the successor must recognise the occasion, would the [timing of the help](https://fpf.tools/HCD.9:4.4) give it away? Try keeping the means available across occasions and letting the successor decide when to use them.
 
-Follow the work through with that support. What must the successor still learn to notice, choose or construct? Try the work with each contribution alone, with both and with neither. Allow replacements and start [before either could affect the work](https://fpf.tools/C.46:4.2). If the trained group can revise the model only with the instrument or service in place, keep it available. Check whether the same provision works for [all the groups that rely on it](https://fpf.tools/C.39.SMS.MP:4.2).
+Follow the work through with that support. What must the successor still learn to notice, choose or construct? For each choice work back to what the holder must know or be able to do by then. Work out how the revision could proceed with each contribution alone, with both and with neither. Allow replacements and start [before either could affect the work](https://fpf.tools/C.46:4.2). To establish that a contribution is indispensable, rule out all permitted ways of proceeding without it. Use evidence of the group’s work for what they already know how to do (§7). If the trained group can revise the model only with the instrument or service in place, keep it available. Check whether the same provision works for [all the groups that rely on it](https://fpf.tools/C.39.SMS.MP:4.2).
 
 **What had to be ready beforehand?** If the customer may later choose any one of several changes, find one affordable preparation covering the whole offer. Can the same holder handle every allowed choice, however that preparation turns out? Work back from the first move that must differ. What must the holder know, have, learn or obtain by then? Can they start before they know which job is theirs? Where demands still look alike, find a common move that allows every required continuation. Check each later choice all the way to completion. Base each move on the distinctions the holder can make then, including what they can tell about the outcome of preparation ([C.39:4.3.4](https://fpf.tools/C.39:4.3.4)). If that fails, what would earlier notice, another generator or an assured service let you offer? Which decisions would the holder still make?
 
-**Can I combine the earlier successes?** Follow the same holder from the same preparation. For each change, go back to the point in the earlier attempt where that choice was made. Did a service know the order and select the preparation? Did the holder see the solution? If so, what shows they could make that choice when it falls to them? For each operation you carry over, establish why its inputs, means and effect would still be available. At the first gap, look for a record of the missing choice, derive a way to make it or arrange a trial that leaves it open.
+**Can I combine the earlier successes?** Follow the same holder from the same preparation. For each change, go back to the point in the earlier attempt where that choice was made. Did a service know the order and select the preparation? Did the holder see the solution? If so, what shows they could make that choice when it falls to them? For each operation you carry over, establish why its inputs, means and effect would still be available. At the first gap, look for a record of the missing choice. To justify a common way forward, derive the choice from what the holder could distinguish and do then (§7.1). If actual performance still matters and the record cannot settle it, arrange a trial that leaves the choice open.
 
 To test one step, restore the state just before it. To test what one preparation makes possible, start each trial from that preparation, before the task is revealed to anyone who could tailor the setup. To test the choice of preparation itself, start before that choice. For a program you may be able to restore the same prepared version, data and settings. What covers the other possible outcomes of preparation? One trial may teach the next. If you cannot restore the starting conditions, report what the sequence shows and leave untried first choices open.
 
@@ -121,7 +121,7 @@ With separate pass totals for the same holders, [C.2.2:4.3.1](https://fpf.tools/
 
 #### C.22.1:7.2 - When would the variety of answers require a new way of choosing?
 
-A team answers different requests. For each it takes the highest available alternative under one strict ranking. How many different answers could the team use? To demand more would force a change (§7.1) if the offers stay fixed. Check first that a different method could meet the demand with the means available.
+To test whether a holder can revise a selection rule, look for a feasible demand the old rule cannot meet. For a rule that always takes the highest available alternative under one strict ranking, first bound the number of distinct answers one ranking can yield across the requests. Even within this bound, a particular combination of choices may be impossible (§9). To demand more would force a change (§7.1) if the offers stay fixed. Check first that a different method could meet the demand with the means available.
 
 Start with the permitted alternatives for each request. Take a finite family of requests with finite, nonempty offers. Then [build the ranking lowest first](https://fpf.tools/C.40:4.8.4). An answer can win as soon as all its rivals on **one** request rank below it. Add any such answer. When stuck, the next answer cannot win. Try each possible next answer in turn, counting it as unused. With no earlier choices to explain, we could rank all unused answers lowest in any order.
 
@@ -160,6 +160,8 @@ A shortest loop therefore uses the fewest requests that can expose the loss. If 
 
 ### C.22.1:9 - Worked moment
 
+**What did the holder learn to change?** First separate success under the old rule from the ability to construct a choice it excludes (§§7.1–7.2). Then compare the work and help needed to reach a performance threshold under comparable starting conditions (§7). The two inquiries can be made separately.
+
 **Example of changing the search itself.** A customer requests a pair of materials. Exactly one material in stock is bad, possibly any one on each occasion. Before choosing a test the technician knows only the procedure, possible pairs and one reliable message determined by the pair. They can test a separate sample of one material reliably. The customer then names the pair. Supply a good member.
 
 Test a member. Supply it if good, the other otherwise. Testing outside could return “good” with either member bad. So every pair sharing a message must contain the test material.
@@ -186,7 +188,7 @@ Under one ranking the components are ABC and DE. Section 7.2 gives at most three
 
 For larger offers with one trial and a strict ranking, [§7.2](https://fpf.tools/C.22.1:7.2) gives the reply count. Each material names one test. Each request offers the tests of its members. Earlier choices can require more unused materials.
 
-**Back to acquisition.** To see whether the successor can redesign the selection rule, ask for more distinct winners than the old ranking method permits or for a combination it excludes (§7.2). First establish that independent choices can meet the request with the available replies and fixtures. Did the successor invent the assignment, change the generator or revise the evaluation? What could they do before preparation with comparable help? Keep the first attempt before suggesting how to group pairs or what to try. Check what the successor still had to devise if someone supplied the design.
+**Back to acquisition.** Find a demand that exceeds the maximum number of distinct winners or forces a cycle under the old ranking method (§7.2). Establish that independent choices can meet it with the available replies and fixtures. Meeting that demand would require changing how the team selects. Look for the successor’s own work on such a demand. Set a fresh one only if their performance still needs establishing. Did the successor invent the assignment, change the generator or revise the evaluation? What could they do before preparation with comparable help? Keep the first attempt before suggesting how to group pairs or what to try. Check what the successor still had to devise if someone supplied the design.
 
 **Comparing adaptation costs.** In a different example, setups A and B adapt to one catalyst-search family. Require at least 80 accepted predictions on the same 100 held-out cases under a fixed rule at round end. Both start with the same corpus, neither previously exposed to these cases. Count time from starting adaptation and all adaptation and evaluation calls.
 

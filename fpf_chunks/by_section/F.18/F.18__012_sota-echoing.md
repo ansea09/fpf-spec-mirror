@@ -6,12 +6,12 @@ section_id: "F.18:10"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.18/F.18__012_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.18 — Local-First Unification Naming Protocol"
   - "F.18:10 — SoTA-Echoing"
-line_start: 153611
-line_end: 153632
+line_start: 154071
+line_end: 154092
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -59,7 +59,7 @@ Cases `7.1` and `7.2` expose the concrete cost of a short head that confuses a s
 
 Section `7.5` and the public-use branch in `4.4/4.4.1` preserve local wording and test a needed correspondence separately; a label or generic mapping is not authority for that use. **Reject** choosing by familiarity alone, adding a card for every phrase, or treating a source's preferred label as the identity or admission rule for the named thing.
 
-Judge reader ergonomics in `4.3` against the actual candidate and intended readers. Prefer a shorter label when it still fits the governing naming rule and helps the intended readers recognize the same value for the same admitted use. `C.18` supplies comparison discipline only if Pareto or quality-diversity methods are used; it is not independent evidence that this name wins.
+Apply §4.3 to the actual candidates. Among labels that satisfy the naming rule and preserve the route to the same value for the same use, prefer a shorter one if it helps the intended readers recognise that value at acceptable effort or saves work without impairing recognition. Account for any extra lookup. A claim of faster recognition needs evidence of use (§4.3.2). `C.18` supplies comparison discipline only if Pareto or quality-diversity methods are used; it is not independent evidence that this name wins.
 
 **Reopen.** Compare again if a lighter naming procedure preserves the same object distinctions and later reuse with less effort; if readers still infer the wrong object from the chosen head; or if the actual use needs linguistic or multilingual modeling that the simple settlement does not support. Use evidence about the naming procedure and its receiving use to make that comparison.
 

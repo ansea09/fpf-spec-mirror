@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.2.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.2 — Effect-Free Episteme Morphing: Laws for Mathematical Relations Between Epistemes"
-line_start: 20958
-line_end: 21426
+line_start: 21129
+line_end: 21597
 dependencies:
   - "A.6.0"
   - "A.6.1"
@@ -231,7 +231,7 @@ Let `content_X = content(X)` and `content_Y = content(Y)`, with their effective 
 
 > Every assertion in `content_Y` must be recoverable as a logical consequence, conservative re-expression, selection, or declared aggregation of the identified source ClaimGraphs and admitted facts under the named schemes. This includes assertions about an episteme's edition, source, status, witness, provenance, or evidence. Calling an assertion metadata does not exempt it from P2.
 
-An EFEM arrow may omit claims or conservatively reorganize and re-express them. To find an unsupported assertion, try to satisfy the admitted premises while denying that assertion under the proposed interpretation. A possible case refutes entailment. Where the argument rests on additional facts, identify which step uses them. For the receiving use, try also to recover what the recipient needs from Y alone or with the other grounds available there. An omission can pass P2 and still defeat that use. The arrow may not introduce an unsupported atomic commitment, silently widen claim scope, or cross a ReferencePlane without the relation required for that move.
+An EFEM arrow may omit claims or conservatively reorganize and re-express them. For entailment, use the consequence relation of the selected substrate. Under classical semantics, one model satisfying the admitted premises in which the assertion fails refutes entailment. Inconsistent premises entail even contradictory conclusions there. To rely on a possible case, show that its premises can hold together. Identify where each additional fact enters. To claim unchanged meaning, also recover the original assertions from the rewrite under the stated interpretation (§5.2). For the receiving use, derive the needed conclusion or show how to perform the next operation from Y with the grounds and skills available there. An omission can pass P2 and still defeat that use. The arrow may not introduce an unsupported atomic commitment, silently widen claim scope, or cross a ReferencePlane without the relation required for that move.
 
 **When does a rewrite preserve a decision?** Suppose X and Y describe the same check and each gives a definite pass or fail for every case under discussion. Try to construct a case that passes under Y and fails under X. Then look for a case that passes under X and fails under Y. The two rules agree on a range exactly when that range excludes both kinds of disagreement. For the narrower promise that every case passing under Y would pass under X, only the first kind defeats the promise.
 
@@ -241,7 +241,7 @@ A separately obtaining edition, provenance, evidence, or status relation remains
 
 Where `entityOfConcernChangeMode(f) = retarget`, the arrow declaration states its formal cross-entity correspondence; it does not itself establish conservativity for a receiving use. For a claimed receiving use, a separate A.6.4 bounded-use assertion `q` states the invariant, visible loss, receiving use, conditions, and polarity. When judging a current case, test its facts against `q`.
 
-An ordinary time-to-frequency representation of the same signal instead routes through A.6.3.RT; apply C.29 when the case also makes a mathematical-lens-use claim. A Fourier relation enters a retargeting case only after C.2.1 independently identifies a different receiving EntityOfConcern.
+For a change of representation of the same subject, use A.6.3.RT. Apply C.29 when the comparison also relies on a mathematical lens. For example, representing the same signal in time and frequency does not establish a change of subject. Retargeting requires a different receiving EntityOfConcern independently identified under C.2.1.
 
 ##### A.6.2:4.3.4 - P3 — Category structure and EntityOfConcern mapping
 
@@ -291,7 +291,7 @@ The common EFEM model treats `f : X -> Y` as one arrow with endpoints, an arrow 
 
 A concrete substrate may add an evaluation operation only after declaring its argument kind, result kind, and relation to these arrows; that extra operation is not part of the common EFEM laws.
 
-No universal idempotence follows. A normalization or another endomorphism `f : X -> X` may separately claim a repeat law such as `compose(f,f) ≃ f` only when composition is defined on the declared domain, `≃` is the substrate's stated equivalence, and the equation holds. A fixture covers the arrows it tests. For a family, show coverage or prove the law for an arbitrary admitted member. The law supplies no evidence of execution.
+No universal idempotence follows. A normalization or another endomorphism `f : X -> X` may separately claim a repeat law such as `compose(f,f) ≃ f` only when composition is defined on the declared domain, `≃` is the substrate's stated equivalence, and the equation holds. For normalization from `X` to a different `Y`, start the next arrow at `Y`. To claim that repeating the rule leaves the result and arrow unchanged, show that this next arrow ends at `Y` under C.2.1 and that its composite with the first is equivalent to the first (§5.2). A fixture covers the arrows it tests. For a family, show coverage or prove the law for an arbitrary admitted member. The law supplies no evidence of execution.
 
 ##### A.6.2:4.3.6 - P5 — Formal domain and separate use conditions
 

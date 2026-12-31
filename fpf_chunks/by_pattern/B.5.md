@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5 — Choose the Next Reasoning Contribution (Canonical Reasoning Cycle)"
-line_start: 52164
-line_end: 52647
+line_start: 52433
+line_end: 52916
 dependencies:
   - "A.10"
   - "B.5.1"
@@ -35,7 +35,7 @@ When work continues without a question because its outcomes are treated as ordin
 
 **First useful move.** Recover what the recipient needs to understand or make possible and what they have left you to choose. In your own inquiry you may be choosing the question itself. Use an existing answer if it settles the question. Recover any performance the commission also requires. Otherwise ask what a proposed next operation would establish even if it succeeded completely. Where it supplies a premise, identify what will connect that premise to the answer. Section 4.1.2 helps when the possible operations or distinctions are themselves unknown.
 
-When a model supplies another quantity, ask what range of the required quantity is still possible with that result (§5.2). Use the answer to decide what you need to find out before fitting the model again.
+When a model supplies another quantity, hold its result fixed. Vary what the model leaves open within the stated assumptions. Can a bound on the quantity you need already settle the question? If the answers can differ, find out what would distinguish them before fitting the model again (§4.3, worked comparison in §5.2).
 
 The practical gain is a useful answer or a better-founded next question. A correct answer to an inadequate formulation can otherwise consume the inquiry's effort.
 
@@ -210,7 +210,7 @@ What would another practitioner have to establish afresh to use the result? Show
 
 Start from what the whole must supply. Trace each contribution from where it was established to where the whole needs it. What could change it on the way? For a conserved quantity over a common interval, account for everything that enters, returns, accumulates or leaves across the chosen boundary. Total input equals total output plus the change in storage. Isolate the unknown term and establish which other terms can be measured or bounded (§5.11).
 
-A name can suffice for identification. Use the field name, its type or both where they determine which rule applies, what to measure or how far the conclusion travels. E.7:4.1 tests which inference the peer can recover from the explanation.
+A name can suffice for identification. Use the field name, its type or both where they determine which rule applies, what to measure or how far the conclusion travels. With the example set aside, derive the needed inference from the explanation and what the intended practitioner already knows. Use E.7:4.1 to decide which step to illustrate.
 
 **Recover the argument needed for that use.** Begin with the conclusion or proposed change the receiver needs to understand. B.5.RA develops both the main reason for the result and the local transitions needed to use it.
 
@@ -266,7 +266,7 @@ Use [A.15.9][fpf-a15-9-ref] for a result from another practice. Establish what t
 
 **Who made the choice?** Trace a decisive step back from the result actually used. Who proposed that question? Who could adopt it? Which choices had the author of the model or program already made, which did the running service make, and which did the recipient make using its answer? Compare the contribution requested of each participant with what they did on that occasion (A.15.1). If you need to establish that the work was performed under a particular assignment, use F.6 after identifying the work. An acceptable result can leave the source of an inference unknown (§5.4).
 
-Whose capability are we assessing? At the scale the commission specifies, derive the capability from the later work. What must that team, service or individual be able to understand, construct, criticize or arrange with the help available then? If several ways of providing the result would satisfy the commission, determine which could have produced the evidence you have. What would distinguish them? To assess independent judgement, leave the choice open under the permitted assistance. Examine the first attempt before a hint supplies the question or the operation (§§5.1–2, 5.4, [HCD.12 §4.2](https://fpf.tools/HCD.12:4.2)).
+Whose capability are we assessing? At the scale the commission specifies, derive what the later work requires. What must that team, service or individual be able to understand, construct, criticize or arrange with the help available then? If several ways of providing the result would satisfy the commission, determine which could have produced the evidence you have. What would distinguish them? For independent judgement, identify any choice the task or the help already settles. Look for evidence of what the performer chose before a hint supplied the question or the operation. If their ability is still at issue, observe an attempt that leaves that choice open under the permitted assistance (§§5.1–2, 5.4, [HCD.12 §4.2](https://fpf.tools/HCD.12:4.2)).
 
 ### B.5:5 - Archetypal Grounding
 
@@ -320,7 +320,7 @@ For the next physical inquiry, ask: which temperature differences are possible u
 
 The mathematical argument exposes the lost information. For physical use, justify the two-temperature approximation. A more accurate fit to the same mean cannot settle that lost distinction. The first useful return is the changed quantity and representation question plus the physical premise that would distinguish the continuations.
 
-To assess the engineer’s judgement (§4.5), give the proposed model and the question about the cabinet before anyone suggests comparing states with the same mean. Can the engineer notice what the mean leaves open? Explaining the comparison after seeing it and revising the physical theory of the cabinet are further, different tasks.
+The two states settle what the model leaves open. To assess the engineer’s judgement (§4.5), look for a previous attempt with no hint of the missing distinction. If needed, give the proposed model and the question about the cabinet before anyone suggests comparing states with the same mean. Can the engineer notice what the mean leaves open? Explaining the comparison after seeing it and revising the physical theory of the cabinet are further, different tasks.
 
 #### B.5:5.3 - The hypothesis-led route remains short
 
@@ -342,7 +342,7 @@ The relaxation also answers a threshold question. Every allowed whole-job choice
 
 With five hours instead, the same argument gives V <= 7.5 + 0.5x <= 8. The choice x = 1, y = 1 attains value 8 in both formulations. The planner can use that relaxed optimum as the whole-job answer because this returned choice satisfies the integer conditions.
 
-A planner can use assisted optimization while specifying whole jobs, recovering the constraints solved and deciding whether an answer is attainable. Developing the optimization Method also calls for construction and proof. For an assessment, change the window or divisibility rule. Who chose the formulation this time? If the service chose it, the learner can still explain the bound. To observe the learner’s own choice, leave it open.
+A planner can use assisted optimization while specifying whole jobs, recovering the constraints solved and deciding whether an answer is attainable. Developing the optimization Method also calls for construction and proof. Changing the window or divisibility rule can change whether the returned optimum is usable. To assess the learner’s own choice of formulation, check who set the constraints in earlier work. If the service chose them, the learner may still be able to explain the bound. If further evidence of choice matters, leave the formulation open with the changed terms.
 
 An AI-assisted report could supply the requested optimum and proof while leaving open who found the proof. A service could use a specialist and a checker, or an automated prover. To attribute the reasoning, recover the work that produced the argument (§4.5).
 

@@ -6,12 +6,12 @@ section_id: "C.29.PO:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.PO/C.29.PO__008_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.29.PO — Establish What an Order Allows You to Conclude"
   - "C.29.PO:7 — Conformance Checklist"
-line_start: 81655
-line_end: 81658
+line_start: 81953
+line_end: 81956
 dependencies:
   - "A.18"
   - "A.19"
@@ -36,5 +36,5 @@ keywords:
 
 ### C.29.PO:7 - Conformance Checklist
 
-Check that the reader can identify the items and use the comparison in the direction the task requires (§4.1). To establish incomparability, try the same pair in both directions. Check the grounds for the claimed order and distinguish incomparability from missing evidence. For an inference across scales or decisions, trace the interaction or rule that warrants it (§§4.3.2–4.4). For transferred precedence rules, construct a sequence allowed on one side only or establish inclusion. For grading by thresholds, recover each required verdict under the stated order. To show that a group is indispensable for deciding from individual checks, establish two possible cases that only a check in that group can separate (§4.2.4).
+From the passage and the conventions it relies on, name both items and read the comparison as a sentence (§4.1). Derive what carries from which item to which other. If another reading would change the conclusion, resolve it where the comparison is made (§4.3.1). To establish incomparability, try the same pair in both directions. Check the grounds for the claimed order and distinguish incomparability from missing evidence. For an inference across scales or decisions, trace the interaction or rule that warrants it (§§4.3.2–4.4). For transferred precedence rules, construct a sequence allowed on one side only or establish inclusion. For grading by thresholds, recover each required verdict under the stated order. To show that a group is indispensable for deciding from individual checks, establish two possible cases that only a check in that group can separate (§4.2.4).
 

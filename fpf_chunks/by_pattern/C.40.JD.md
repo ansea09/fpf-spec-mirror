@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.JD.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.40.JD — Develop a Way, Its Holder and Its Provision Together"
-line_start: 107923
-line_end: 108138
+line_start: 108266
+line_end: 108481
 dependencies:
   - "A.12"
   - "C.32.MWA.PP"
@@ -70,7 +70,7 @@ Follow each change back through the other questions. An attempt may expose a dis
 
 **Find a first move the agent can already make.** Work back from the intended capability ([E.23.CDI §§4.2–4.2.1](https://fpf.tools/E.23.CDI:4.2)). What must the performer try, what could reveal the error and how could the performer use that information? For each contribution trace a way to obtain it. Now work forward from what the agent can already do or obtain. Where the two accounts fail to meet, find a blocked step and identify every input it still lacks. Who could supply those inputs together while leaving the judgement to the agent?
 
-**Can this preparation ever start?** Suppose there are finitely many contributions. Each step gives its stated result exactly when all its inputs are present. Include all ways of obtaining these contributions for the conclusion you need. Available contributions persist, extra ones can be ignored and steps do not compete. Include outside help on its actual terms. Starting with what is available, add the results of steps whose inputs you have. Record which step first supplied each result. Stop when all required contributions appear or nothing can be added. Following the recorded steps in order gives a construction. If a target is still missing at a standstill, any successful sequence using these steps would have to produce a first missing contribution from inputs already available. The procedure would have added it.
+**Can this preparation ever start?** Suppose there are finitely many contributions. Each step gives its stated result exactly when all its inputs are present. For a construction, start with known steps. To rule out reaching a target, check that at the stopping point you have covered every permitted way to add a missing contribution from what you have. Repeat this check for each request you reject below. For a finite list of steps you can check each in turn. Available contributions persist, extra ones can be ignored and steps do not compete. Include outside help on its actual terms. Starting with what is available, add the results of steps whose inputs you have. Record which step first supplied each result. Stop when all required contributions appear or nothing can be added. Following the recorded steps in order gives a construction. If a target is still missing at a standstill, any successful sequence using these steps would have to produce a first missing contribution from inputs already available. The procedure would have added it.
 
 **Which requests could we make no smaller?** When the work stalls, [work back from the missing result](https://fpf.tools/C.39.INV:4.5). For each way of obtaining it, which inputs are missing? Repeat for those inputs. A circle can leave every participant waiting for another. If help is available in several forms, a contribution that lets us start might still leave us unable to finish.
 
@@ -166,13 +166,13 @@ Apply [§4.2](https://fpf.tools/C.40.JD:4.2) once the leads have noticed the rev
 
 The leads also need time, permitted data and access to the specialist. A manager proposes to use every uncertainty report against the person who raised it. The leads explain why that would discourage early reporting. The manager agrees to protect the inquiry and allocates the time. Without those agreements the proposed arrangement would still depend on a change in working conditions.
 
-#### C.40.JD:5.2 - Show the changed capability in consequential work
+#### C.40.JD:5.2 - What would show a gain in capability when access may have changed?
 
 Apply [§4.4](https://fpf.tools/C.40.JD:4.4). The first lead has noticed changes in source records. The specialist calls some of them replacements. When the lead questions a total, one colleague would count both records and another would keep only the later one. The lead asks which record the supplier withdrew. They agree how to distinguish a replacement from a new order, and the supplier undertakes to answer before the lead commits to a total. The lead can now raise the next query directly.
 
 On two further jobs the definition is stable and the records clearly distinguish replacements. On each job the lead has her usual access to the schedule. She decides whether to commit before anyone suggests a check. On one job the data will be available in time. She uses the familiar calculation and commits to the report. On the other, even an instant calculation would come too late. She asks whether the source can deliver earlier or the recipient can use a later report. Reopening the definition on both jobs would have missed what mattered. Had the adviser suggested checking the time, we could still judge how she did it and what she did about the delay.
 
-Earlier records might show that she asked about late delivery whenever she had the schedule. In that case giving her access to the schedule restored an opportunity. To judge whether she learned to spot the risk herself, look for earlier work with comparable access and help. Observe her first attempt on a different job before asking what might have changed. The question itself could prompt her to look ([§4.3](https://fpf.tools/C.40.JD:4.3)).
+Earlier records might show that she asked about late delivery whenever she had the schedule. In that case giving her access to the schedule restored an opportunity. To judge whether she learned to spot the risk herself, look for earlier work with comparable access and help. The two later jobs show what she did with access. If a further comparison could distinguish remaining explanations, observe her first attempt on a different job before asking what might have changed. The question itself could prompt her to look ([§4.3](https://fpf.tools/C.40.JD:4.3)).
 
 #### C.40.JD:5.3 - Support several masteries in a company without centralising every judgement
 
@@ -190,7 +190,7 @@ The teams can share a way of requesting and interpreting specialist answers whil
 
 Now confidential material rules out a session for all four. May two pairs meet separately? If so, two sessions require four hours, and the reviews and existing work bring the total to eight. If each team must meet separately, the four sessions alone take eight hours and the total is twelve. Neither arrangement fits. Could the specialist use material cleared for all four in one session, leaving confidential judgements to the individual reviews? The original six hours suffice only if that material supports the common work and the individual reviews together fit the two remaining hours, for instance half an hour each as before. Otherwise find a different division, more time or a change to the commitments ([§4.5](https://fpf.tools/C.40.JD:4.5)).
 
-A specialist from outside the company can assess the estimates once consulted. Who noticed the need to ask? An adviser or an AI assistant might save time by selecting the promises to compare. The lead may still judge them correctly. To assess recognition, let the lead see the ordinary commitments before anyone singles out the pair ([§4.3](https://fpf.tools/C.40.JD:4.3)). This changes what the adviser should leave to the lead ([§4.5](https://fpf.tools/C.40.JD:4.5)).
+A specialist from outside the company can assess the estimates once consulted. Who noticed the need to ask? An adviser or an AI assistant might save time by selecting the promises to compare. The lead may still judge them correctly. A correct judgement on a selected pair leaves open whether the lead would have picked it. Look for that choice in the lead’s earlier handling of ordinary commitments. If the evidence is missing and recognition matters, observe how the lead handles ordinary commitments before anyone singles out a pair ([§4.3](https://fpf.tools/C.40.JD:4.3)). This changes what the adviser should leave to the lead ([§4.5](https://fpf.tools/C.40.JD:4.5)).
 
 ### C.40.JD:6 - Bias-Annotation
 

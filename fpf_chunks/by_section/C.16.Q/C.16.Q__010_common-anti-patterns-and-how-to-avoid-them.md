@@ -6,12 +6,12 @@ section_id: "C.16.Q:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.Q/C.16.Q__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.16.Q — Quality-Term Precision Restoration"
   - "C.16.Q:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 68150
-line_end: 68165
+line_start: 68423
+line_end: 68438
 dependencies:
   - "A.10"
   - "A.16"
@@ -43,10 +43,10 @@ keywords:
 
 | Anti-pattern | Symptom | Why it fails | How to avoid or repair |
 | --- | --- | --- | --- |
-| **Magic scalar quality** | one number silently stands for several evaluative families | conflates senses and bearers and ignores scoring legality | publish the known endpoint or an explicit transitional `QualitySense` with an admissible normal form |
+| **Magic scalar quality** | one number silently stands for several evaluative families | conflates senses and bearers and ignores scoring legality | separate what each assessment concerns. Keep a joint score only if the scales, scoring rule and intended comparison justify it (§11). Use the known endpoint or, for unresolved readings that need inspection, a transitional ascription for each (§4.1) |
 | **Preconceptual-as-metric** | felt fit is presented as if it were already a measured characteristic | erases articulation stage and overstates evidence | report the felt fit or mismatch when that answers the question. For a measurement, derive the criterion from the intended use (§4.7) and obtain the observation (C.16 §5). Justify any use of the indicator as a proxy |
 | **Engineering adjective drift** | an engineering quality family such as reliability or maintainability is assessed without an explicit Characteristic or Bundle | hides measurement shape and scope | state the `U.Characteristic` or `Bundle` under §4.5 |
-| **Selector ambiguity** | *quality in QD and NQD* is left undefined | confuses candidate value with claims about the search | default to `QS.UseValue` only for the evaluative Q head unless a different sense is declared |
+| **Selector ambiguity** | *quality in QD and NQD* is left undefined | confuses candidate value with claims about the search | check what was evaluated. For the selector’s Q head use `QS.UseValue` unless another sense is declared. For the search or archive, recover what the run produced or the collection covers and compare that with what was sought (§5.4) |
 | **Model-quality collapse** | latent fit, explanatory merit, and control adequacy are merged under one phrase | destroys bearer and frame distinctions | state the distinct claims under their endpoints; use separate transitional ascriptions only while the meanings remain unresolved |
 | **Architecture-vs-description collapse** | *architecture quality* leaves its bearer unclear | conflates a system with its description, carrier or publication | identify the bearer and apply its own criterion (§4.9). Use §5.3a for system and description readings |
 | **Action-invitation-as-quality** | action invitations are narrated as if they were evaluations | the rewrite hides action semantics instead of clarifying them | stop the Q-rewrite and use the subject rule for the recovered claim or question; use `A.6.A` only while the action meaning remains unclear; state the claim or question and the participants and conditions its use needs; retain the cited source meaning of `affordance` when that source-local term is used |

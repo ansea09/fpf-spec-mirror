@@ -6,12 +6,12 @@ section_id: "A.15.1:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.1/A.15.1__001_intro.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.1 — U.Work: Dated Performed Work Occurrence"
   - "A.15.1:intro — Intro"
-line_start: 34169
-line_end: 34211
+line_start: 34436
+line_end: 34478
 dependencies:
   - "A.1"
   - "A.10"
@@ -66,7 +66,7 @@ keywords:
 
 **Primary reader.** Engineers, operators, process owners, modelers, auditors, and FPF authors who need to establish what happened as performed Work and which claims the available evidence supports.
 
-**First useful object and short-account rule.** If you start from a log, find what makes an entry appear. Trace it back to the job, object and occasion. An inspection entry might come from dispatch. Look for a reading tied to that job or ask the inspector what they did and when. Check whether a test run or a copied reading could have left the same trace. Name the candidate dated action and keep the evidence needed by §4.1 recoverable. A Work-only account may stop after admission. Add another enactment, containment, attribution or neighboring claim only when the receiving use needs it; §4.6 routes result, change, production, delivery and judgment claims.
+**First useful object and short-account rule.** If you start from a log, find what makes an entry appear. Trace it back to the job, object and occasion. Could the same entry arise before performance or without it? Look for a trace produced by the action itself or ask someone who could observe it what happened and when. For example, dispatch may generate an inspection entry. Check whether a reading attributed to that inspection could have come from a test run or a copy. Name the candidate dated action and keep the evidence needed by §4.1 recoverable. A Work-only account may stop after admission. Add another enactment, containment, attribution or neighboring claim only when the receiving use needs it; §4.6 routes result, change, production, delivery and judgment claims.
 
 Use the following route:
 
@@ -87,7 +87,7 @@ A separate assurance use can evaluate obstacle response, policy choice, persiste
 
 **Nearest non-use example.** A dashboard says *inspection complete* but exposes only a schedule row and a copied log. Keep the schedule as WorkPlan content and the log as possible evidence. Inspect the log for the facts it supports; leave Work admission unresolved until the A.13 performer basis and all occurrence premises can be recovered.
 
-**Recognition check.** Can the team recover the full §4.1 basis for one dated occurrence? When precise assignment-bound attribution is needed, can it also establish the separate F.6 relation under the conditions stated there?
+**Recognition check.** For one dated occurrence, match each §4.1 premise to the facts the team can establish from the available sources. Do they hold together for that occurrence? For precise assignment-bound attribution, also establish that the performer carried out this work under the particular assignment (F.6).
 
 **Stop condition.** Stop the admission branch once the candidate is admitted under §4.1 as one `U.Work` at the needed granularity, or the account has been limited to the independently supported neighboring claim. Keep an unresolved admission distinct from a failed proposed admission basis. If precise assignment-bound attribution is current, resolve that separate F.6 claim; missing or rejected attribution alone leaves established Work intact. Recheck an admission premise only when the same finding questions it under §4.1. A missing optional profile blocks only the Grade, autonomy, profile, criterion-dependent or assurance claim that requires it.
 

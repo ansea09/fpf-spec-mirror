@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/D.7.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "D.7 — Design a Service That Protects Those at Risk"
-line_start: 115084
-line_end: 115324
+line_start: 115537
+line_end: 115777
 dependencies:
   - "C.32.LCA"
   - "C.43"
@@ -168,7 +168,7 @@ For each observer apply every test their protection requires. When certain answe
 
 #### D.7:4.6 - Return the new burden to the decision
 
-Compare an ordinary day before and after the change. Trace each new task to whoever must maintain the list, keep time free, disclose a fact, accept a delay or challenge a mistake. Repeat for a day when several people need the remedy together. Check capacity and the grounds for asking them to do it. If the service relies on a person noticing a loss, try the changed service from before the first notice. Ask how they would recognise what is missing, bring in fresh evidence and reach someone able to change the outcome. Try a case in which the person entitled to a hearing is mistaken. If a hearing is owed even when the decision stands, how will they get it?
+Compare an ordinary day before and after the change. Trace each new task to whoever must maintain the list, keep time free, disclose a fact, accept a delay or challenge a mistake. Repeat for a day when several people need the remedy together. Check capacity and the grounds for asking them to do it. If protection depends on a person noticing a loss, start before the first notice. Could they receive the same information in time if nothing had gone wrong? If so, they cannot tell from that information alone whether the loss occurred. Trace how they could obtain further evidence and reach someone able to change the outcome (§4.2). Use evidence of their work to judge whether they actually noticed. Try a case in which the person entitled to a hearing is mistaken. If a hearing is owed even when the decision stands, how will they get it?
 
 Follow those affected into the evidence you will use. Changes in who can object can alter the evidence about losses. A reduction in recorded objections alone cannot establish a reduction in harm. [Who could be missing from the count?](https://fpf.tools/D.5:2.1) If the way to object has disappeared, you may already know that the promise of a hearing was broken even when you cannot tell how many decisions were wrong. If you need the effect of offering protection, [start before the offer or its preparation could make a difference](https://fpf.tools/C.46:4.2). Compare with what would have happened without it. Contact alone can help or expose someone even if they decline. Comparing only those who accept with those who decline misses that effect and can mix it up with differences that influenced their decisions.
 
@@ -216,7 +216,7 @@ What if readers must see the same verdict whenever only the witness's choice dif
 
 ### D.7:6 - Bias-Annotation
 
-The people who made it as far as an appeal are often the easiest to consult. Look for those who would bear a cost just to enter the process. Ask separately what an unsolicited offer would mean to them. A test with the staff who designed it can miss what neighbours, co-workers or relatives already know. Do not expose the people at risk to discover whether the proposal would expose them.
+The people who made it as far as an appeal are often the easiest to consult. Look for those who would bear a cost just to enter the process. Apply the offer rule to what neighbours, co-workers or relatives could already know (§4.3). What could they rule out on seeing the offer? A test with the designers alone can miss that inference. Establish separately how those at risk would regard the offer, using their accounts where available. Do not expose the people at risk to discover whether the proposal would expose them.
 
 ### D.7:7 - Conformance Checklist
 
@@ -232,7 +232,7 @@ The people who made it as far as an appeal are often the easiest to consult. Loo
 |---|---|---|
 | Would a right of appeal for everyone on the list suffice? | Someone may have been missed before entry. | Where permitted, compare independent evidence from before selection with the resulting list. Who could be missing from both? Could you protect them before selection (§4.2)? |
 | Should we ask only the people who need help? | The invitation itself may identify them. | Check what the invitation would reveal. If necessary, consider other permitted recipients or a different channel (§4.3). |
-| If a trusted colleague decides, could the outcome still reveal a protected fact? | Even a change to the roster can give it away. | Compare what others will see after each permissible act (§4.4). |
+| If a trusted colleague decides, could the outcome still reveal a protected fact? | An observer may infer it from preparation, timing or later effects. | Compare what that observer could learn over the whole period of protection under each proposed arrangement (§§4.4–5). |
 | Is it enough to find a way to protect each person separately? | The ways may demand incompatible actions by the same worker. | Try to deliver the protections together (§4.5). |
 
 ### D.7:9 - Consequences
@@ -257,7 +257,7 @@ An existing remedy may already meet all those terms. Where a permitted exchange 
 
 ### D.7:12 - Relations
 
-- [D.4 §4.1](https://fpf.tools/D.4:4.1) compares ways to cover a shift. Use §4.4 here when assigning someone else to decide. Return the burdens of cover to that comparison.
+- Use [D.4 §2.1.1](https://fpf.tools/D.4:2.1.1) to compare ways to provide the benefit and protect those affected. If someone else could decide, check what the change would reveal (§4.4). Include the new burdens in the comparison. [D.4 §4.1](https://fpf.tools/D.4:4.1) shows how this affects cover for a shift.
 - If a rule for assessing the work can itself deny a claim, [E.13 §4.5.1](https://fpf.tools/E.13:4.5.1) asks what the assessors would need to see. Recheck the consequences of showing it to them.
 - If help could take away the person's chance to act, [C.46 §4.5](https://fpf.tools/C.46:4.5) helps decide how long to wait. Check what their silence could establish.
 

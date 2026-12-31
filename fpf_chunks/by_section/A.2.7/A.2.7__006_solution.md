@@ -6,12 +6,12 @@ section_id: "A.2.7:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.7/A.2.7__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.2.7 — SystemRoleKindRelationStructure - Relations among System-Role Kinds"
   - "A.2.7:4 — Solution"
-line_start: 8926
-line_end: 9149
+line_start: 9089
+line_end: 9312
 dependencies:
   - "A.2"
   - "A.2.1"
@@ -125,7 +125,7 @@ For a release-action species, identify the artifact edition, target environment,
 
 The kind relation can obtain under its constituting policy before any prohibited allocation occurs.
 
-Actual or proposed assignments, their holders, the proposed action and intended allocation windows are receiving-test inputs. A known prohibited same-holder/action/overlap case supports rejection; where missing facts could change the result, leave that decision open or defer under A.21. Any independent authority and other gate conditions remain separate.
+Actual or proposed assignments, their holders, the proposed action and intended allocation windows are receiving-test inputs. A known prohibited same-holder/action/overlap case supports rejection; where missing facts could change the finding of incompatibility, leave that finding open. Apply the rule for deciding with missing information (A.21 for a gate). Any independent authority and other gate conditions remain separate.
 
 Once performance occurs, identify its Work under A.15.1 and match it to prior permission through the policy's actual action-match rule. The actual-Work species and §4.6 continuity law remain unchanged.
 
@@ -235,7 +235,7 @@ This recovery introduces no system-role mereology. Recover kinds, relations, ass
 
 #### A.2.7:4.9 - Representation, Model-Use, and Cross-Scheme Boundaries
 
-A graph, table, matrix, algebra, embedding, policy file, taxonomy, or organization chart may describe a `SystemRoleKindRelationStructure` or support a C.29 mathematical-lens use. It is not the selected structure or any selected relation occurrence by form. Follow one mark back to the rule for putting it there and forward to the check that uses it. For a chart of seniority, ask who may stand in for whom, for which jobs and when. Can a senior technician be barred from a pressure test while the same arrow stays on the chart? Compare the chart with the admission rule and the assignments it covers. If the arrow shows only grade, look for the rule on substitution and test it separately (§4.2). Check any permission to act on its own grounds. For each comparison your decision needs, state what you can infer from the representation and what it leaves open, including whether one holder may cover both jobs (§4.5).
+A graph, table, matrix, algebra, embedding, policy file, taxonomy, or organization chart may describe a `SystemRoleKindRelationStructure` or support a C.29 mathematical-lens use. It is not the selected structure or any selected relation occurrence by form. Follow one mark back to the rule for putting it there and forward to the check that uses it. Keeping the mark and its meaning fixed, could the rule or its application give a different answer? Establish whatever the mark leaves open from the applicable clause and the facts of the allocation (§4.8). For example, on a chart of seniority, ask who may stand in for whom, for which jobs and when. Can a senior technician be barred from a pressure test while the same arrow stays on the chart? Compare the chart with the admission rule and the assignments it covers. If the arrow shows only grade, look for the rule on substitution and test it separately (§4.2). Check any permission to act on its own grounds. For each comparison your decision needs, state what you can infer from the representation and what it leaves open. For joint admission, check whether one holder may cover both jobs (§4.5).
 
 Reference an independently selected `BoundedModelUseStructure` only when interpretation depends on that model-use organization. Keep it with the receiving assertion or use unless one direct relation predicate depends on its edition; only then does that edition enter the predicate's semantic basis.
 
@@ -245,7 +245,7 @@ Apply the direct rule for each claim of bounded-use suitability, an A.2.7 relati
 
 #### A.2.7:4.10 - Lightweight Path
 
-Once the rule supports the proposed substitution, ordinary prose can state the relation directly.
+Give the relation, its direction where relevant and the limits of the rule in ordinary prose (§4.8). For example, a rule permitting substitution can be stated as follows.
 
 ```text
 For pump pressure tests at Plant A in 2026H2, a SeniorHydraulicsTechnicianSystemRole assignment

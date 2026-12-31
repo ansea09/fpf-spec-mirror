@@ -6,12 +6,12 @@ section_id: "E.14:11"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.14/E.14__014_rationale.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.14 — Human-Centric Working-Model: Readable Claims and Recoverable Assurance"
   - "E.14:11 — Rationale"
-line_start: 131059
-line_end: 131070
+line_start: 131520
+line_end: 131531
 dependencies:
   - "B.3.5"
   - "C.13"
@@ -30,7 +30,7 @@ keywords:
 
 Authors select the contribution that addresses the current assurance question: meaning correspondence for **Concept-Bridge Assurance (CBA)**, a reasoned consequence or constructive argument for **Verification Assurance (VA)**, or empirical support for **Validation Assurance (LA)** under B.3.3. Each contributes only what its actual argument establishes for the receiving use.
 
-**Why patterns teach before they tighten.** This pattern places its rule beside System and Episteme cases because the contrast helps readers recognize different conditions of use. E.7 selects the subject, scale and model for each grounding from the rule the reader must apply. The cases make application conditions and the recognition-to-assurance return inspectable. They do not by themselves establish reduced cognitive load, practical effectiveness, or universal applicability.
+**Why patterns teach before they tighten.** Begin with what the reader must establish. A claim about a part in an assembly needs grounds for its relation to that whole. A claim about what a chart represents can turn on how its values were obtained and interpreted. The two claims can concern the same equipment yet require different checks (§6). E.7 selects the subject, scale and model for each grounding from the rule the reader must apply. The cases make application conditions and the recognition-to-assurance return inspectable. They do not by themselves establish reduced cognitive load, practical effectiveness, or universal applicability.
 
 **Why interpretation and operative use remain explicit.** E.5.2 keeps conceptual meaning portable while allowing an expression to carry reasoning or construction. An illustrative rendering stays informative; an operative expression retains its explained meaning, operation and prerequisites. A proposed substitution must preserve the claims and conditions needed by the use, and must disclose any relevant loss. Readable presentation does not remove the operation or establish equal effort across notations.
 

@@ -6,12 +6,12 @@ section_id: "C.23:4"
 section_title: "Solution — Method‑SoS‑LOG: deductive shells over Eligibility & Evidence"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.23/C.23__005_solution-method-sos-log-deductive-shells-over-eligibility-evidence.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.23 — Use Evidence to Admit a Method Family for a Task (Method‑SoS‑LOG)"
   - "C.23:4 — Solution — Method‑SoS‑LOG: deductive shells over Eligibility & Evidence"
-line_start: 72814
-line_end: 72985
+line_start: 73091
+line_end: 73262
 dependencies:
   - "A.10"
   - "B.3"
@@ -157,7 +157,7 @@ Distinguish these situations for each affected entry:
 
 These descriptions qualify report entries; they do not extend the S2 value sets or the Acceptance verdict domain. An applicable earlier judgement used by the branch is reported as reused, not as unevaluated merely because it was not recomputed. A known result not used by this branch may be cited separately with that limited purpose.
 
-**First use.** A registered family resolves, but the evidence profile required by R0 cannot be recovered. Report `Abstain`, the missing profile and available source basis, the evidence judgement as `not evaluated` when no applicable judgement is available, and Acceptance `not reached after R0`. Leave those values unestablished. If R0 passes but Eligibility evaluates to `false`, report that predicate result and R3 `Abstain`; later Acceptance may remain `not reached after R3`. Keep an earlier finding when its scope fits and this branch uses it.
+**An unavailable basis and a failed test give different reports.** A registered family resolves, but the evidence profile required by R0 cannot be recovered. Report `Abstain`, the missing profile and available source basis, the evidence judgement as `not evaluated` when no applicable judgement is available, and Acceptance `not reached after R0`. Leave those values unestablished. If R0 passes but Eligibility evaluates to `false`, report that predicate result and R3 `Abstain`; later Acceptance may remain `not reached after R3`. Keep an earlier finding when its scope fits and this branch uses it.
 
 `Admit` still requires the complete R1 evidence, Eligibility, and Acceptance basis. A declared `Degrade(mode)` retains the premises that selected its branch and the evidence findings it used. An unmet Acceptance condition stays unmet when its failure behavior permits a narrower use. Use R2 for the changed use. Failure of R0 or an applicable R0.QD, or an Eligibility violation, still requires `Abstain` for the original attempt.
 
@@ -176,7 +176,7 @@ What do you need to know about this method family to admit it for the proposed t
 
 **What can a run settle?** An admissible failure can refute a guarantee. Derive the expected result independently of the procedure under examination. A pass establishes what happened under the observed conditions. To extend it to a class, show why the relevant result carries over to every member or cover the entire class. For independent reproduction, recover what each evaluator repeated and obtained with what assistance. A comparison on community benchmarks can already be established before that repetition. For an F.9 Bridge identify its direction and loss under R4.
 
-**Where could contrary evidence still be found?** Trace the variation at risk from its origin through selection, execution and reporting. Who could supply a missing trial? If the report was lost, check whether the outcome can still be recovered. If a trial was excluded, find out whether its input survives and could pass the filter. If the procedure never produced the input, revise how it is obtained. Check that the same trial can be generated, admitted and observed ([C.40 §4.2.10](https://fpf.tools/C.40:4.2.10)). Distinguish recovering an earlier result from observing a new one after a change. When the procedure itself chooses the order of operations, vary the order of arrival wherever the use allows it. Observe which operation takes effect first and compare the resulting outcome with the independently derived one ([§5](https://fpf.tools/C.23:5)).
+**Where could contrary evidence still be found?** Trace the variation at risk from its origin through selection, execution and reporting. Who could supply a missing trial? If the report was lost, check whether the outcome can still be recovered. If a trial was excluded, find out whether its input survives and could pass the filter. If the procedure never produced the input, revise how it is obtained. Check that the same trial can be generated, admitted and observed ([C.40 §4.2.10](https://fpf.tools/C.40:4.2.10)). Distinguish recovering an earlier result from observing a new one after a change. To find a revealing order test, look for operations whose effects can depend on which takes place first. Check where the procedure has to settle precedence, including ties. Choose permitted inputs that make the competing effects distinguishable. When the procedure itself chooses the order, vary the order of arrival wherever the use allows it. Observe which operation takes effect first and compare the resulting outcome with the independently derived one ([§5](https://fpf.tools/C.23:5)).
 
 Where only a narrower use has support, apply §§4.2 (R2–R3) and 4.4. Report the branch actually reached (§4.2.1).
 

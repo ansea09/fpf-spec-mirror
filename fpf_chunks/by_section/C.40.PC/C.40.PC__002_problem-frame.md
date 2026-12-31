@@ -6,12 +6,12 @@ section_id: "C.40.PC:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.PC/C.40.PC__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.40.PC — Construct a Worthwhile Problem and Proposed Contribution"
   - "C.40.PC:1 — Problem Frame"
-line_start: 106399
-line_end: 106406
+line_start: 106742
+line_end: 106749
 dependencies:
   - "A.15.9"
   - "A.2.3"
@@ -26,7 +26,7 @@ keywords:
 
 ### C.40.PC:1 - Problem Frame
 
-**Use this when** you have a proposal but cannot say whose work would improve, why the change would matter or what you could offer. You may be the eventual user yourself.
+**Use this when** someone reports a difficulty or suggests a change and you still need to establish whose work could improve, why the change would matter or what you could offer. You may be the eventual user yourself.
 
 Identify the result someone is missing, why it matters and what another contribution could change. Show how the recipient would recognise that contribution. You may find a problem worth tackling, a question to put to the recipient or grounds to drop the proposal. Who would have to develop a new ability? That can be someone other than the supplier or the eventual user.
 

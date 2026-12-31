@@ -6,12 +6,12 @@ section_id: "C.16.IR:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.IR/C.16.IR__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.16.IR — Determine What a Measurement Indication Can Resolve"
   - "C.16.IR:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 66891
-line_end: 66901
+line_start: 67164
+line_end: 67174
 dependencies:
   - "A.3.3.PI"
   - "B.5.MPC.R"
@@ -29,8 +29,8 @@ keywords:
 | --- | --- | --- |
 | Use the displayed number as the sought value | Loading or clipping changes the answer. | Interpret the reading through the available relation and target conditions. |
 | Select one root and discard the rest | A sign or other consequential branch disappears. | Test the admitted domain and retain every branch relevant to the conclusion. |
-| Demand every parameter's unique value | Work continues after the requested quantity is determined. | Test agreement on the sought value, as in the zero-voltage case. |
+| Demand every parameter's unique value | Work continues after the requested quantity is determined. | Find a case that fits. Check whether the requested value or verdict holds across all compatible cases (§4.4). Other parameters may remain unknown (§5.1). |
 | Treat a wide computational enclosure as realized ambiguity | Approximation slack is mistaken for attainable alternatives. | Construct feasible witnesses or report the unresolved computation. |
-| Combine readings without their shared-subject condition | An apparent extra equation relates different unknowns. | Recover the time, initialization and subject correspondence before intersection. |
+| Combine readings without their shared-subject condition | An apparent extra equation relates different unknowns. | Identify what stayed fixed and how the other quantities could have changed. Solve the relations together, keeping each shared unknown the same throughout (§§4.2–4.3). |
 | Convert repeated readings into a narrower bound by counting them | A common bias or unrestricted bounded error survives repetition. | Supply the error relation that justifies the proposed reduction. |
 

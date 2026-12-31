@@ -6,12 +6,12 @@ section_id: "A.3.3.CC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.CC/A.3.3.CC__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.3.CC — Construct a Configuration Description under Constraints"
   - "A.3.3.CC:4 — Solution"
-line_start: 14220
-line_end: 14301
+line_start: 14387
+line_end: 14468
 dependencies:
   - "A.17"
   - "A.18"
@@ -37,7 +37,7 @@ Give each variable a meaning and a value range. For a physical position, include
 
 Separate quantities held fixed in the present model from variables to be found. A link length may be a parameter in a rigid-body model and a changing quantity in an elastic model. The distinction follows the modeled use, so a later revision can change it.
 
-Ask whether two arrangements described by the same values can require different answers to the current question. If they can, retain the missing distinction. For example, a pair of queue lengths suffices for occupancy but loses the order of differently treated jobs. State the needed order before attempting the receiving calculation.
+For a required exact answer, ask whether two arrangements described by the same values can require different answers to the current question. If they can, retain the missing distinction. For example, a pair of queue lengths suffices for occupancy but loses the order of differently treated jobs. Retain the order when that calculation needs it. If any one of several actions will do, look for a common action across all arrangements compatible with what the operator will know at the time (§4.3.1).
 
 #### A.3.3.CC:4.2 - Express compatible combinations
 
@@ -103,7 +103,7 @@ Return the participant meanings, chosen variables, constraints and interpretatio
 
 For a later prediction, recover the extra state information and transition rules under A.3.3. A linkage configuration may need velocities; an occupied-buffer configuration may need service or arrival information. An arrangement that fits now gives a starting point for planning, while reaching it from another arrangement needs an allowed-transition account.
 
-When the question or premises change, revisit the affected part. A variable length replaces the fixed-length constraint; arrivals change a stock constraint; a job-order question needs more than counts. B.5.MPC.R coordinates a revision when that change also affects the physical interpretation, calculation or actual execution.
+When the question or premises change, try the old description under the new conditions. Does it exclude an arrangement now allowed, admit one now ruled out or merge arrangements you must distinguish? Trace the difference to the variables and constraints that produced it (§§4.1–4.3, examples in §§5.1–5.2). B.5.MPC.R coordinates a revision when that change also affects the physical interpretation, calculation or actual execution.
 
 Recognition of the Method's result concerns whether the description expresses the selected configurations and supports the receiving operation. Reliance on its physical accuracy uses the subject premises and whatever calibration or uncertainty account that decision needs. C.11.DUA helps decide whether obtaining further information can change the action enough to justify its cost.
 

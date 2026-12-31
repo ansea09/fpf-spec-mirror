@@ -6,12 +6,12 @@ section_id: "C.30:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30/C.30__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.30 — Architecture and Selected-Structure Adequacy"
   - "C.30:5 — Archetypal Grounding"
-line_start: 82250
-line_end: 82319
+line_start: 82548
+line_end: 82617
 dependencies:
   - "A.1"
   - "A.10"
@@ -78,7 +78,7 @@ keywords:
 
 | Tell-Show-Show row | Grounding |
 | --- | --- |
-| Tell | A project team says "architecture" while looking at a diagram, model, generated relation graph, ADR, or module list. C.30 asks which subject relations obtain, which A.22 structure is selected, what is established and what is still a proposal or an open question, how the inspected material is being used, and what architecture move remains admissible. |
+| Tell | Trace a property of the whole to the contributions it needs. Establish which relations among the constituents organize it in the selected A.22 structure, or show how a proposed arrangement would supply those contributions. Check what the inspected material supports, what remains open and what you can do on those grounds. |
 | Show: `U.System` | In §5.1 the payment system’s actual invocation under K establishes the dependency. The proposed replacement still needs its own examination. A maintenance lead can use the station’s module layout to locate the pump to be changed. To decide whether production can continue during that change, the lead establishes how the required supply can be maintained for the duration of the change. A functioning bypass or standby unit might carry the duty. With enough usable stock for a bounded outage, production can also continue while the pump is isolated. |
 | Show: `U.Episteme` | Take the argument in §5.1 itself as the subject. Why does it conclude that checkout depends on the reply? An early reply is compatible with independent checkout. The argument states that the installed code and traces establish that Orchestrator1 calls Scorer1 under K and waits for its reply. Withhold that finding. The timing alone cannot establish the claimed dependency in PaymentStructure1. The finding belongs to the argument. The code and traces it draws on remain outside it. This dependence helps explain how the argument is organised. To establish the operation of the payment system, examine the system itself. An `ArchitectureClaim`, architecture description, model, view, generated relation graph, ADR-like note, safety-case view, or dashboard is an episteme or publication-side object. It can state or describe actual, negative, unresolved, candidate, or expected content and can participate in source or grounding relations, but it does not by itself create the selected structure, `ArchitectureRelation`, evidence sufficiency, gate result, assurance case, or project decision. Check for an act that takes effect under a rule (§4.1). |
 

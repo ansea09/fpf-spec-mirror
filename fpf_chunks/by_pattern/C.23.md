@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.23.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.23 — Use Evidence to Admit a Method Family for a Task (Method‑SoS‑LOG)"
-line_start: 72779
-line_end: 73092
+line_start: 73056
+line_end: 73369
 dependencies:
   - "A.10"
   - "B.3"
@@ -48,7 +48,7 @@ keywords:
 
 ### C.23:1 - Problem frame
 
-**Use this when** you must decide whether a registered method family may be used for a task, may be used only under stated restrictions, or cannot be admitted for the proposed use. Give the G.5 selector the `TaskSignature` and state what work the family would do. Apply the rule to the facts and evidence for that task. Record which branch the rule took and why. G.4 defines any admission threshold in an AcceptanceClause.
+**Use this when** you must decide whether a registered method family may be used for a task, may be used only under stated restrictions, or cannot be admitted for the proposed use. Give the G.5 selector the `TaskSignature` and state what work the family would do. State whether you need a particular member, a way to choose a suitable member in time or the freedom to substitute any of several members. Apply the rule to the facts and evidence for that use. To develop the rule or check what the evidence must cover, start at §4.2. Record which branch the rule took and why. G.4 defines any admission threshold in an AcceptanceClause.
 
 An ordinary application of a sufficient domain Method needs no MethodFamily admission record. Use C.11 for a local choice when no selector-facing family admission is required.
 
@@ -191,7 +191,7 @@ Distinguish these situations for each affected entry:
 
 These descriptions qualify report entries; they do not extend the S2 value sets or the Acceptance verdict domain. An applicable earlier judgement used by the branch is reported as reused, not as unevaluated merely because it was not recomputed. A known result not used by this branch may be cited separately with that limited purpose.
 
-**First use.** A registered family resolves, but the evidence profile required by R0 cannot be recovered. Report `Abstain`, the missing profile and available source basis, the evidence judgement as `not evaluated` when no applicable judgement is available, and Acceptance `not reached after R0`. Leave those values unestablished. If R0 passes but Eligibility evaluates to `false`, report that predicate result and R3 `Abstain`; later Acceptance may remain `not reached after R3`. Keep an earlier finding when its scope fits and this branch uses it.
+**An unavailable basis and a failed test give different reports.** A registered family resolves, but the evidence profile required by R0 cannot be recovered. Report `Abstain`, the missing profile and available source basis, the evidence judgement as `not evaluated` when no applicable judgement is available, and Acceptance `not reached after R0`. Leave those values unestablished. If R0 passes but Eligibility evaluates to `false`, report that predicate result and R3 `Abstain`; later Acceptance may remain `not reached after R3`. Keep an earlier finding when its scope fits and this branch uses it.
 
 `Admit` still requires the complete R1 evidence, Eligibility, and Acceptance basis. A declared `Degrade(mode)` retains the premises that selected its branch and the evidence findings it used. An unmet Acceptance condition stays unmet when its failure behavior permits a narrower use. Use R2 for the changed use. Failure of R0 or an applicable R0.QD, or an Eligibility violation, still requires `Abstain` for the original attempt.
 
@@ -210,7 +210,7 @@ What do you need to know about this method family to admit it for the proposed t
 
 **What can a run settle?** An admissible failure can refute a guarantee. Derive the expected result independently of the procedure under examination. A pass establishes what happened under the observed conditions. To extend it to a class, show why the relevant result carries over to every member or cover the entire class. For independent reproduction, recover what each evaluator repeated and obtained with what assistance. A comparison on community benchmarks can already be established before that repetition. For an F.9 Bridge identify its direction and loss under R4.
 
-**Where could contrary evidence still be found?** Trace the variation at risk from its origin through selection, execution and reporting. Who could supply a missing trial? If the report was lost, check whether the outcome can still be recovered. If a trial was excluded, find out whether its input survives and could pass the filter. If the procedure never produced the input, revise how it is obtained. Check that the same trial can be generated, admitted and observed ([C.40 §4.2.10](https://fpf.tools/C.40:4.2.10)). Distinguish recovering an earlier result from observing a new one after a change. When the procedure itself chooses the order of operations, vary the order of arrival wherever the use allows it. Observe which operation takes effect first and compare the resulting outcome with the independently derived one ([§5](https://fpf.tools/C.23:5)).
+**Where could contrary evidence still be found?** Trace the variation at risk from its origin through selection, execution and reporting. Who could supply a missing trial? If the report was lost, check whether the outcome can still be recovered. If a trial was excluded, find out whether its input survives and could pass the filter. If the procedure never produced the input, revise how it is obtained. Check that the same trial can be generated, admitted and observed ([C.40 §4.2.10](https://fpf.tools/C.40:4.2.10)). Distinguish recovering an earlier result from observing a new one after a change. To find a revealing order test, look for operations whose effects can depend on which takes place first. Check where the procedure has to settle precedence, including ties. Choose permitted inputs that make the competing effects distinguishable. When the procedure itself chooses the order, vary the order of arrival wherever the use allows it. Observe which operation takes effect first and compare the resulting outcome with the independently derived one ([§5](https://fpf.tools/C.23:5)).
 
 Where only a narrower use has support, apply §§4.2 (R2–R3) and 4.4. Report the branch actually reached (§4.2.1).
 
@@ -244,7 +244,7 @@ Include obtaining relation and loss-policy ids only when used, and G.6 path ids 
 
 ### C.23:5 - Archetypal Grounding
 
-**Which price should appear on the bill (§4.3)?** Paying a team for favourable benchmark counts can reward repeating the same easy cases. Suppose a method processes records in timestamp order. Every trial in the report used distinct timestamps. Increasing the count by repeating those trials would still miss a choice the method must make in service. In service a price change and a bill can carry the same time. The change must apply to this bill. Process the bill first and the customer pays the old price. Reverse the order and the customer pays the new price. How does the method settle ties, and what establishes that it applies the price change in time?
+**Which ordering decision did the trials miss (§4.3)?** Suppose a method processes records in timestamp order. Every trial in the report used distinct timestamps. Increasing the count by repeating those trials would still miss a choice the method must make in service. In service a price change and a bill can carry the same time. The change must apply to this bill. Process the bill first and the customer pays the old price. Reverse the order and the customer pays the new price. How does the method settle ties, and what establishes that it applies the price change in time?
 
 Search for tied records before filtering. If the supplier generated only distinct times, removing a filter cannot recover a tie ([C.40 §4.2.10](https://fpf.tools/C.40:4.2.10)). For an authorised replay use different prices and bill one unit. Keep the timestamps equal. Where either record can arrive first, try both orders from the same initial state and observe which price takes effect for the bill.
 
@@ -322,12 +322,12 @@ Evidence established for one family, scope and use can leave suitability for ano
 | **CC‑C23.11** | For an active QD use, **R0.QD MUST** pass: lawful **CharacteristicSpaceRef** (coordinates typed, dimension sufficient for the declared descriptor and comparison rules, planes declared where interpretation or the receiving contract requires them), **ArchiveConfig** (topology, resolution, K, `InsertionPolicyRef`, editioned `DistanceDef`) and **EmitterPolicyRef**. Evidence retention or set-valued selection alone does not activate this gate. | QD requirements apply to the actual QD use. |
 | **CC‑C23.12** | **DominanceRegime** **SHALL** default to `ParetoOnly`; switching to `ParetoPlusIllumination` **MUST** be authorised by **CAL** and cited by id in SCR.                                    | Prevents implicit scalarisation.              |
 | **CC‑C23.13** | Resolve `PortfolioMode` through G.5 `CC-G5.23`. An archive remains a source; G.5 outcomes follow G.5:4.4b–4.4e after the applicable admission result. When illumination telemetry is used, it remains report-only unless CAL authorises its dominance contribution. | Separates retention, QD construction and selector outcome. |
-| **CC‑C23.14** | If `GeneratorIntent` is present, **R7 MUST** verify **EnvironmentValidityRegion** and **TransferRulesRef**. G.5 declares its outcome over **{environment, method}** pairs under G.5:4.4b–4.4e; coverage and regret remain telemetry. | OEE legality and telemetry. |
+| **CC‑C23.14** | If `GeneratorIntent` is present, **R7 MUST** verify **EnvironmentValidityRegion** and **TransferRulesRef**. G.5 declares its outcome over **{environment, method}** pairs under G.5:4.4b–4.4e; coverage and regret remain report-only unless their governing policy promotes them under R6. | OEE legality and telemetry. |
 | **CC‑C23.15** | For the active QD or generator branch, illumination increases or search-archive changes retain the current definitions, actual edition increments and applicable policy ids under R8. Ordinary evidence retention does not activate QD telemetry fields. | Reproducibility and refresh of the actual use. |
 
 ### C.23:8 - Consequences
 
-* **Explainable admission.** Every *Admit/Degrade/Abstain* is backed by **anchored** evidence and explicit unknown handling (selector reports are SCR‑linked).
+* **Explainable admission.** A selector can trace *Admit/Degrade/Abstain* to the rule and the grounds actually used, including a missing prerequisite that stopped evaluation. The report distinguishes a permitted unknown, an unevaluated claim and an established failure (§4.2.1). Selector reports are SCR‑linked.
 * **Run‑safe pluralism.** Multiple families can co‑exist with **policy‑governed** exploration (E/E‑LOG) and evidence requirements specific to each use.
 * **Cross-Tradition reuse.** The account identifies the obtaining relation, its limitations, and any justified assurance penalty under R4.
 

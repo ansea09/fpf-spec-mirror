@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.10.INT.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.10.INT — Recovering What Interest or Curiosity Means Here"
-line_start: 125224
-line_end: 125403
+line_start: 125681
+line_end: 125860
 dependencies:
   - "C.11"
   - "C.16"
@@ -85,7 +85,7 @@ A prospective continuation can be supported by a hunch, a newly available operat
 
 #### E.10.INT:4.2 - Recover the model behind the comparison
 
-For **surprise**, identify the quantity first. For a discrete observation, use its probability under the chosen model. Its surprisal in bits is `-log₂ p(observation)`. If the model assigns that event zero probability, the surprisal is infinite by convention. For a continuous quantity, specify the resolution and use the probability of the observed range, or give the measure and conventions for a density comparison (C.17 §6.1). Bayesian surprise concerns the change from prior to posterior beliefs about chosen variables. Before choosing a query, expected information gain averages what its possible outcomes would tell the agent about the variables of interest, using their probabilities under the model. For progress under given support, compare earlier and later performance on comparable tasks with that support and the same scoring rule. For growing independence, compare how much help is needed for the same result on comparable work. To distinguish help offered from help needed, look for comparable attempts with less help, including what the learner did before the first hint. Gains in prediction or compression can guide practice while leaving unaided performance open. Section 5.1 distinguishes surprisal from information about a relation.
+For **surprise**, identify the quantity first. For a discrete observation, use its probability under the chosen model. Its surprisal in bits is `-log₂ p(observation)`. If the model assigns that event zero probability, the surprisal is infinite by convention. For a continuous quantity, specify the resolution and use the probability of the observed range, or give the measure and conventions for a density comparison (C.17 §6.1). Bayesian surprise concerns the change from prior to posterior beliefs about chosen variables. For expected information gain about a finite set of hypotheses, start with the entropy of their current probabilities, `−Σ p log₂ p` bits, with zero terms contributing zero. For finitely many possible reports, take each report with positive predicted probability in turn. Update the hypothesis probabilities under the model as if that report had arrived. Multiply the resulting entropy by the predicted probability of that report. Subtract the sum of these products from the initial entropy. Include silence if it is observable and possible. For other models, use the corresponding expectation of the information gained about the variables of interest. For progress under given support, compare earlier and later performance on comparable tasks with that support and the same scoring rule. For growing independence, compare how much help is needed for the same result on comparable work. To distinguish help offered from help needed, look for comparable attempts with less help, including what the learner did before the first hint. Gains in prediction or compression can guide practice while leaving unaided performance open. Section 5.1 distinguishes surprisal from information about a relation.
 
 To find a query that will distinguish hypotheses, try allowed inputs and compare what the investigator could observe in time under each hypothesis. A reading identifies the hypothesis if only one remaining hypothesis admits it. To guarantee a result with a single decision, check for each possible state of information at decision time whether a single feasible response works throughout the remaining possibilities, including no reading if that can occur ([C.43 §4.2](https://fpf.tools/C.43:4.2)). Keep the value of information about the hypotheses separate.
 
@@ -137,7 +137,7 @@ These cases permit different choices: improving a known performance measure and 
 
 A workshop needs music for listeners who are familiar with 4/4 and are beginning to work with 7/8. “Choose moderately complex rhythms; they are the most interesting” hides both the response sought and the listeners' preparation.
 
-Ask the facilitator what the material should help these listeners do and whose response matters. Suppose the workshop aims to help them maintain the beat and enjoy moving in 7/8. The facilitator can begin with simpler 7/8 material. Observe whether these listeners keep the beat. For their enjoyment, use their own responses or other grounds that support a claim about that experience. A particular listener’s fresh response is needed if the commission calls for it. A workshop for a skilled drummer’s coordination needs a different basis for choosing the material.
+Ask the facilitator what the material should help these listeners do and whose response matters. Suppose the workshop aims to help them maintain the beat and enjoy moving in 7/8. The facilitator can begin with simpler 7/8 material. Use available evidence of how these listeners keep the beat with that material. If this matters for the choice and is still open, observe them trying it. For their enjoyment, use their own responses or other grounds that support a claim about that experience. A particular listener’s fresh response is needed if the commission calls for it. A workshop for a skilled drummer’s coordination needs a different basis for choosing the material.
 
 Spiech and colleagues found that Western listeners' groove ratings peaked at moderate complexity in 4/4, while simpler rhythms received the highest ratings in the less common meters tested. Here *groove* means the pleasurable urge to move. The study supports adapting the comparison to listener and meter. The workshop's teaching method supplies the exercise.
 

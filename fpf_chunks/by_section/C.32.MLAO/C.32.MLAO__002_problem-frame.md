@@ -6,12 +6,12 @@ section_id: "C.32.MLAO:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MLAO/C.32.MLAO__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.MLAO — Architecture Candidates to Reduce Cross-Scope Residuals"
   - "C.32.MLAO:1 — Problem frame"
-line_start: 90342
-line_end: 90436
+line_start: 90644
+line_end: 90738
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -68,7 +68,7 @@ Typical entry phrases:
 "The graph looks better, but which architecture change reduced the residual?"
 ```
 
-**First question.** Follow a proposed change through a use it would affect. Where would work disappear, be added or pass to someone else? Before extending the answer to all the work in question, check which uses the change would affect differently ([§4](https://fpf.tools/C.32.MLAO:4)). See [§5](https://fpf.tools/C.32.MLAO:5) for qualification across a product family.
+**First question.** What keeps the contributions from working together? If no change has been proposed, check which choices each use would allow. Try separating incompatible choices or changing how a common choice could be supplied. Follow the proposed change through a use it would affect. Where would work disappear, be added or pass to someone else? Before extending the answer to all the work in question, check which uses the change would affect differently ([§4](https://fpf.tools/C.32.MLAO:4)). See [§5](https://fpf.tools/C.32.MLAO:5) for qualification across a product family.
 
 The primary `EntityOfConcern` is a residual-reducing candidate frame for one grounded architecture question. The frame identifies conditions that conflict when the required contributions are combined. Each pair may be compatible while the whole combination exceeds a shared limit. Identify the combination the original question actually requires. A candidate may change how contributions are provided or connected. If it depends on a different use or a revised agreement, say who can choose that change and assess it on that basis. When previous work transferred a burden, follow it to the participant who now bears it. The described holon can be a system, organization-as-system, discipline, AI-agent setup, built asset, episteme, work occurrence, or an instance of another admitted holon kind. Recover source labels such as practice, culture, tradition, style, or method before architecture use. Use `E.10.ROLE` for unresolved `role` wording: it may resolve to a local system-role kind, an assignment occurrence, a participant position in a direct relation, a function claim, an organization or representation position, or ordinary wording. Carry only the recovered object or relation, never a generic role-side structure. Candidate Systems, assignments, Methods, plans, and structures remain modal content until their own facts obtain; a publication family appears only under its applicable pattern. Use `E.24.PUB` for a publication occurrence and audience availability; add `E.17` when a source-backed face and source return are needed. C.32.MLAO is not a universal optimizer, adequacy claim, selector, decision, assurance argument, publication pattern, or software-system-only pattern.
 

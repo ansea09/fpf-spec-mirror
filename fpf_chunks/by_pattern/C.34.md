@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.34.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.34 — Assess Structural Correspondence for Architecture Use (Equivalence and Morphisms)"
-line_start: 93717
-line_end: 93937
+line_start: 94019
+line_end: 94239
 dependencies:
   - "A.22"
   - "A.6.3.NAR"
@@ -147,7 +147,7 @@ Work in this order:
 9. Use `F.9` for cross-context or cross-tradition substitution or claim transport that requires a Bridge. Use `F.15` when the receiving use needs its static or regression conformance tests.
 10. Stop when the supported use and its grounds are clear, with any material limitation and the condition for resolving it. Apply an additional mapping, Bridge or conformance rule when that use requires it.
 
-A route card, a published narrative, a framework or a demonstration may show just one way to proceed. Where the rules require one step before another, check whether the presentation lets the reader reverse them. Check the converse too. Could the example make an optional order look compulsory? Where the rules leave a choice, check which alternatives the reader can recover, when they are allowed and what the reader could do next. Use the sequence test above to see whether a whole route is possible. For this comparison of a constraint-governed unfolding structure (CGUS), state the source and target, how you matched them, which orders and branches agree, what is missing, which way the conclusions travel and the use that supports.
+A route card, a published narrative, a framework or a demonstration may show just one way to proceed. For a question about permitted order, take two steps and derive from the governing rules when each can come first. Repeat with the presentation and the conventions and sources available to its reader. Does this allow a forbidden reversal or rule out a permitted one? Seeing only one order performed can leave the other unsettled. Where the rules leave a choice, establish which alternatives and subsequent moves are recoverable and when. Use the sequence test above to see whether a whole route is possible. For this comparison of a constraint-governed unfolding structure (CGUS), state the source and target, how you matched them, which orders and branches agree, what is missing, which way the conclusions travel and the use that supports.
 
 `A.22.CGUS`, `E.18.3`, `C.32.P2S`, or another structure pattern continues to define or constrain the selected unfolding `U.Structure`; cite a `ClaimGraph` only if that structure claim must travel independently.
 
@@ -155,7 +155,7 @@ A demonstrative slice is a `U.Episteme` that presents one traversal of a qualifi
 
 When that presentation is a narrative, `A.6.3.NAR` defines its source selection, ordering and connective account, preservation/loss, use, and return, not the selected structure.
 
-The C.34 result says only whether the target is same enough for the declared architecture use.
+The C.34 result identifies which inferences the match warrants, in which direction and for what architecture use. Distinguish a demonstrated loss from a match still in doubt.
 
 ### C.34:5 - Archetypal Grounding
 
@@ -182,7 +182,7 @@ Selected source structure and narrative structure case. An architecture narrativ
 | Mapping mode | `correspondence` |
 | Preserved structure | The selected alternative and its connection to the custody condition in the source. |
 | Lost structure | The evaluations of the alternatives that were present in the source. Recover them from that source if comparison among alternatives is commissioned. |
-| Directionality | `selected source structure to narrative only` |
+| Directionality | The source supports the narrative’s account of the choice and stated reason. From this faithful account one can recover those two facts about the source, but the same account fits different evaluations of the alternatives. |
 | Admissible use | Recall the selected option and its stated reason. The headings on their own establish only presentation order. |
 
 The narrative order is not exact equivalence and does not license implementation, evidence, or assurance use without the rule that defines or tests that downstream claim.
@@ -202,7 +202,7 @@ The narrative order is not exact equivalence and does not license implementation
 | Check | Pass condition |
 | --- | --- |
 | `CC-C34-1` | Source and target structures are named before the mapping claim. |
-| `CC-C34-2` | The selected mapping is warranted and sufficient for the declared use; no stronger result is required merely to complete the assessment. |
+| `CC-C34-2` | The account establishes how far the match supports the declared use or identifies which part fails or remains open. A positive claim needs a warranted mapping sufficient for that use. No stronger match is required. |
 | `CC-C34-3` | The account identifies the facts that support the intended inference in the target and the direction in which they carry over. Where independently assigned relations could change the answer, its grounds or the decision, the account establishes them or identifies what remains open. |
 | `CC-C34-4` | Relation-type semantics, observation class, directionality, and scope are present when they affect use. |
 | `CC-C34-5` | Each current mathematical-lens, view, description, Bridge, conformance, candidate-synthesis, measurement, eval, decision, evidence, assurance, gate, release, or work-authorization claim uses the pattern that defines or tests it. |
@@ -215,8 +215,8 @@ The narrative order is not exact equivalence and does not license implementation
 | Edge-isomorphism overread | The same pattern of links can coexist with different responsibilities or directions of control. | Derive properties defined by the preserved links. For a claim about an assigned relation, match the assignments or establish the rule and facts that determine them. |
 | Semantic-loss hiding | A projection or coarsening can look clean because it drops the structure that the next decision needs. | Look for source cases that the mapping makes indistinguishable (§4). Could the next step, the conclusion or the grounds needed to justify it differ? Before comparing, revising a decision or admitting a candidate, state what was lost or remains unverified and when to return to the source. |
 | Exact-equivalence overclaim | Exact equivalence is stronger than most architecture uses need and is often false. | Use a warranted correspondence, projection, abstraction, coarsening, simulation relation or near-sameness when sufficient. Exact equivalence may be retained when independently justified. |
-| Generated graph proof overclaim | A generated graph can match labels or topology while hiding dynamic wiring, confidence, or unexplored regions. | Use C.34 only for the preservation claim; handle generated-carrier admission under `C.35`, and apply the rules that define evidence, assurance, gate, or release claims when those claims are current. |
-| Narrative-order equivalence overclaim | A narrative can preserve a useful path through selected source structure while dropping alternatives, relation semantics, measurements, or directionality. | Record a warranted correspondence sufficient for the use, preserved structure, lost structure, directionality, and non-admissible use; use `A.6.3.NAR` for the narrative rendering relation. |
+| Generated graph proof overclaim | A generated graph can match labels or topology while hiding dynamic wiring, confidence, or unexplored regions. | Take a dependency the change relies on. Could the same graph result if that connection were missing or behaved differently in use? Check what the observations actually cover (§4). Use C.34 only for the preservation claim; handle generated-carrier admission under `C.35`, and apply the rules that define evidence, assurance, gate, or release claims when those claims are current. |
+| Narrative-order equivalence overclaim | A narrative can preserve a useful path through selected source structure while dropping alternatives, relation semantics, measurements, or directionality. | Trace the sequence the reader could infer. At each step carry forward only the configurations actually reachable from the preceding steps (§4). Can the reader still recognise the alternatives the rules allow? State which inferences hold in each direction and where they fail or remain open. Use `A.6.3.NAR` for the narrative rendering relation. |
 | Formal result mistaken for architecture adequacy | A morphism, functor, entropy value, or graph match establishes a result under its mathematical conditions; its architecture use also depends on what the mapping preserves. | Say how you matched the parts and what that permits you to infer about their arrangement or operation. Identify the evidence and the limit of that inference. Look for cases the mathematics leaves indistinguishable (§4). If it fixes the answer, show why the correspondence warrants that inference. Use `C.29` for a remaining mathematical-representation choice, transfer, or reliance question. |
 | Bridge-governance bypass | A cross-context or cross-tradition mapping can preserve local structure while losing local sense. | Use `F.9` for the Bridge. Apply `F.15` when the current or changed use needs its conformance tests; reuse an adequate existing result. |
 

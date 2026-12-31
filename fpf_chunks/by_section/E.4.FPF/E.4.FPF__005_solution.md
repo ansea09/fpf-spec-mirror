@@ -6,12 +6,12 @@ section_id: "E.4.FPF:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.FPF/E.4.FPF__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.4.FPF — FPF Edition Assembly: Publication Forms, Carriers and Access Routes"
   - "E.4.FPF:4 — Solution"
-line_start: 117011
-line_end: 117194
+line_start: 117464
+line_end: 117647
 dependencies:
   - "C.33"
   - "C.34"
@@ -100,7 +100,7 @@ Reopen this choice if the named family becomes such a Method, ceases to concern 
 | `SOTA-PORTFOLIO` | Practical-Use Card |
 | `SYSTEM-DELIMITATION` | Practical-Use Card |
 
-Use this declaration as the sole list of selectable keys and their ordinary-entry or card forms when authoring, assembling, or validating the Readme. The Readme must return a reader whose question fits no example to the Table of Contents, another finding aid, or the direct patterns. Any additional coverage correction follows E.11.PFP:4.3.
+Use this declaration as the sole list of selectable keys and their ordinary-entry or card forms when authoring, assembling, or validating the Readme. Follow each entry to its first result or blocker. Can readers tell which part of their question it answers? For work still open, including a question that fits no entry, the Readme must lead back to the Table of Contents, another finding aid or the direct patterns. Any additional coverage correction follows E.11.PFP:4.3.
 
 Four related questions can be recovered without a separate selectable entry for each. `PRACTICE-ARCHITECTURE` and `IMPROVEMENT` serve `CAPABILITY-DEVELOPMENT`. `OPTION-COMPARISON` serves `COSTLY-ACTION`, and `WORKING-DOCUMENTS` serves `DESCRIPTION-USE`. For `DPF-AUTHORING`, use E.4.DPF to develop the explanations the domain practitioner needs. The `SOTA-PORTFOLIO` entry contributes a comparison when that work depends on choosing among source traditions.
 
@@ -128,7 +128,7 @@ For every card row, keep the card and its practical-use guidance findable by the
 
 These token ceilings are calibrated publication limits for this English FPF, not psychometric thresholds or universal DPF, LPF, or translated-publication limits.
 
-Reopen the smallest affected declaration row and consumer when a cold-reader replay loses a choice-changing distinction, a useful card cannot fit without copying direct-pattern apparatus, or either ceiling can be lowered without losing use value. The optional `@FPFReadme` support records may carry FPF links but do not define shared conformance.
+Trace a choice from the entry to the guidance available before the choice is due. Group the jobs that still look alike to someone with the stated preparation. Within each group, can the reader [take the same first step and still continue on every job](https://fpf.tools/E.11:4.6.3)? Each pair might allow a different step. Reopen the smallest affected declaration row and consumer if a needed distinction is missing, evidence from first use shows it was missed, a useful card cannot fit without copying direct-pattern apparatus, or either ceiling can be lowered without losing use value. The optional `@FPFReadme` support records may carry FPF links but do not define shared conformance.
 
 For a commission to assemble or republish an FPF edition, create the rebuildability record below. When exposing or evaluating an edition that already exists, use its record for the identity, lineage or expression actually needed for the commissioned result.
 

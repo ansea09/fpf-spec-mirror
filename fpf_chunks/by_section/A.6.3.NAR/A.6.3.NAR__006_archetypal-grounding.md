@@ -6,12 +6,12 @@ section_id: "A.6.3.NAR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.NAR/A.6.3.NAR__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.3.NAR — Structure-to-Narrative Rendering"
   - "A.6.3.NAR:5 — Archetypal Grounding"
-line_start: 23991
-line_end: 24080
+line_start: 24254
+line_end: 24343
 dependencies:
   - "A.10"
   - "A.22.CGUS"
@@ -97,7 +97,7 @@ For an exact same-entity continuity account, identify the source episteme descri
 
 #### A.6.3.NAR:5.5 - Homotopy-theory explanation boundary
 
-A lecturer wants students to move a loop from one base point to another in the same path component. Give them a loop at x and the new base point y in that component. If they must devise the connection, let them try before asking how to reach x and get back. To explain the construction, point out that the given loop starts and ends at x. A journey from y that uses this loop still needs a way there and back. The shared path component ensures a path p from y to x. Let the students follow p, traverse the loop and return along p in reverse. They can now locate the beginning and end of the new loop at y. This order gives them a reason for introducing a connecting path before the formal statement about changing base points. One such path suffices to construct an isomorphism between the fundamental groups. When students calculate the image of a particular loop class, specify which path defines the isomorphism. Ask them to carry out the construction if their performance is the question.
+A lecturer wants students to move a loop from one base point to another in the same path component. Give them a loop at x and the new base point y in that component. If they must devise the connection, let them try before asking how to reach x and get back. To explain the construction, point out that the given loop starts and ends at x. A journey from y that uses this loop still needs a way there and back. The shared path component ensures that a path from y to x exists. For the general construction take any such path p. To draw a specific loop, supply a path or show how to find one in the space given. Follow p, traverse the loop and return along p in reverse. They can now locate the beginning and end of the new loop at y. This order gives them a reason for introducing a connecting path before the formal statement about changing base points. One such path suffices to construct an isomorphism between the fundamental groups. When students calculate the image of a particular loop class, specify which path defines the isomorphism. Ask them to carry out the construction if their performance is the question.
 
 When a mathematical use needs exact preservation, identify `HomotopySource-X` and `HomotopyNarrative-Y` about the same mathematical EntityOfConcern and state the construction, ordering and loss. Mathematical-lens, proof, source-use, publication and teaching-evaluation claims retain their applicable tests.
 

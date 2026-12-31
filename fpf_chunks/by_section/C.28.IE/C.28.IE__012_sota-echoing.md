@@ -6,12 +6,12 @@ section_id: "C.28.IE:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.IE/C.28.IE__012_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.28.IE — Intervene and Keep the Evidence Needed Later"
   - "C.28.IE:11 — SoTA-Echoing"
-line_start: 78488
-line_end: 78501
+line_start: 78766
+line_end: 78779
 dependencies:
   - "C.11.DUA"
   - "C.28.CM"
@@ -31,7 +31,7 @@ keywords:
 
 **When does an observation change the comparison?** Adapt [Blackwell and colleagues, §§4.1–4.3](https://doi.org/10.1017/pan.2025.3). Measuring a potential moderator early can prime responses. Measuring it late can classify participants by a result of treatment. Where both risks matter, compare those designs with random placement of the measurement. Even that extra experiment may leave the sign of an interaction open without further assumptions. Sections 4.1 and 4.6 require us to establish the link to the original groups and outcomes. The paper's bounds for its designs do not identify what a particular person would have done. Reopen the comparison when an independent earlier record can replace the prompt.
 
-**Can we reduce the number of entries without trying every assignment?** Adapt [the interval partitioning argument in Kleinberg and Tardos, §4.1](https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pearson/04GreedyAlgorithms-2x2.pdf#page=4). In §4.5 each interval is a range of possible later evidence, each reusable resource a label. Touching closed ranges conflict at the shared reading. Sorting by lower end avoids a search through assignments, but first we have to establish the actual ranges and the freedom to reuse labels. Grouping counts by the thresholds still open and deciding when to stop for an exact count rely on the possible initial and final counts, not on the scheduling problem. If two groups can share an answer or some labels are restricted, return to the evidence and permissions (§5.3).
+**Can we reduce the number of entries without trying every assignment?** Adapt [the interval partitioning argument in Kleinberg and Tardos, §4.1](https://www.cs.princeton.edu/~wayne/kleinberg-tardos/pearson/04GreedyAlgorithms-2x2.pdf#page=4). In §4.5 each interval is a range of possible later evidence, each reusable resource a label. Touching closed ranges conflict at the shared reading. Sorting by lower end avoids a search through assignments, but first we have to establish the actual ranges and the freedom to reuse labels. Grouping counts by the thresholds still open and deciding when to stop for an exact count rely on the possible initial and final counts, not on the scheduling problem. If two groups can share an answer or some labels are restricted, test which labels each writer may use and which answers would work on the evidence left to the reader (§§4.3, 4.5). See §5.3 for a change in the answers required.
 
 **How far should we search?** In [designing tests for a later decision](https://fpf.tools/MMP.16:4.5.1), keeping alternative instructions for that decision can save a test. In §4.4 it can let us wait for a sign without making the eventual evidence ambiguous. Trying every combination can cost far more than checking a known working rule. When the investigator can identify each branch, choose a continuation for each separately under the conditions in §4.4. Reconsider the need to coordinate the choices if an independent observation becomes available or a new test would change what survives.
 

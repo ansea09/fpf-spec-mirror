@@ -6,12 +6,12 @@ section_id: "C.39.SC:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SC/C.39.SC__012_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.SC — Track Structural Coordinates in Reasoning"
   - "C.39.SC:11 — SoTA-Echoing"
-line_start: 98463
-line_end: 98474
+line_start: 98802
+line_end: 98817
 dependencies:
   - "A.17"
   - "A.18"
@@ -26,7 +26,11 @@ keywords:
 
 **What must correspond?** Adapt [Gentner’s systematicity principle](https://groups.psych.northwestern.edu/gentner/papers/Gentner83.2b.pdf#page=3). In §§4.1–3 follow connections among relations even when the same participants appear on both sides. Matching each participant separately costs less and suffices if the claim needs no connection between the matches. A structural analogy suggests what to check. Establish the correspondence in the subject, especially when the rule of comparison changes.
 
-[Sowa and Majumdar, *Analogical Reasoning*, §3, Figs. 3–7](https://www.jfsowa.com/pubs/analog.htm) compare differently organised descriptions by finding transformations that work at several places. Section 4.3 uses that idea to propose a translation. A procedure that works repeatedly can also repeat an omission. Try reconstructing the connections each use requires (§5.1). Use a direct match when the descriptions already supply those connections.
+[Sowa and Majumdar, *Analogical Reasoning*, §3, Figs. 3–7](https://www.jfsowa.com/pubs/analog.htm) compare differently organised descriptions by finding transformations that work at several places. In [Figs. 4–7](https://www.cs.auckland.ac.nz/research/groups/ssg/papers/sowa03analogical.pdf#page=9), one account gives pairs and another identifies the relation and its participants. Section 4.3 uses the transformation to find a match, then asks what each direction preserves. A repeated transformation can repeat an omission. Use a direct match when the descriptions already supply the connections you need.
+
+[Evans, *Domain-Driven Design*, ch. 14, pp. 247–249](https://fabiofumarola.github.io/nosql/readingMaterial/Evans03.pdf#page=247) uses different names in Fig. 14.5 and the code. Apply §4.3 to match the operations by use. One supplies the input to a search. The other needs both its answer and further records.
+
+Section 4.3.1 uses [Nash, Segoufin and Vianu, Proposition 5.1](https://dbucsd.github.io/paperpdfs/2010_3.pdf#page=21) for conjunctive queries without constants. Their Theorem 5.2 shows that reports can determine the answer even when no conjunctive query over them computes it.
 
 **Could the steps hold together?** Adopt the reachable path test of [Clarke and colleagues, §4.3.1](https://cse.usf.edu/~haozheng/lib/verification/abstraction/cegar-smc.pdf#page=21) for a fixed finite sequence. [König and colleagues](https://arxiv.org/abs/2504.08617) use counterexamples to refine predicates for graph transformations. Adapt the return from a failed path to a missing distinction. In §4.3 we choose from distinctions the practitioner can actually establish, paying for a search only when a simpler check fails. Checking adjacent steps separately can admit an impossible path. Neither source determines the intended reasoning or which observations can settle it. Revisit the separation when a newly admitted transition crosses it.
 

@@ -6,12 +6,12 @@ section_id: "C.32.MWA.RL:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.RL/C.32.MWA.RL__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.MWA.RL — Choose Which Changes to Release Together"
   - "C.32.MWA.RL:4 — Solution"
-line_start: 90925
-line_end: 90979
+line_start: 91227
+line_end: 91281
 dependencies:
   - "A.3.1.MI"
   - "C.31.IA"
@@ -29,7 +29,7 @@ Start with the work to be served and the period over which the choice matters. W
 
 If no gain has been identified, take each change in turn. Follow it to a task it could enable or simplify, or to a choice the recipient could make earlier. Try changes together where one supplies what another needs. For each proposed gain find the first occasion when someone could obtain it. Work back to the changes, earlier provisions and actions needed together by then. What has to be delivered, understood, qualified and available for that occasion? Could another contribution supply the same need? Find [sets sufficient for use](https://fpf.tools/C.32.MWA:4.3.1). If a further change is needed before any such use, try including it, supplying the missing contribution temporarily, or delaying the offer.
 
-A release here makes a specified change available on stated terms. Establish when the recipient could take it up and what they could then achieve. Count earlier access itself where it secures a valued choice. Count a gain from use only to the extent that such use is warranted. If the gain is learning what to do next, identify [which observation could still change which decision](https://fpf.tools/C.11.DUA:4.2.2). Would a smaller trial reveal the same difficulty for the people concerned while you can still change the offer? Compare what would go untried or unused if you waited for the result.
+A release here makes a specified change available on stated terms. Establish when the recipient could take it up and what they could then achieve. Count earlier access itself where it secures a valued choice. Count a gain from use only to the extent that such use is warranted. If the gain is learning what to do next, first work out what the offer already supplies. Trace a first use from the recipients’ starting knowledge, instructions and available help. If the choice still turns on an uncertain fact about use or provision, check existing work and identify [which observation could still change which decision](https://fpf.tools/C.11.DUA:4.2.2). Would a smaller trial reveal the same difficulty for the people concerned while you can still change the offer? Compare what would go untried or unused if you waited for the result.
 
 #### C.32.MWA.RL:4.2 - Build the offers and their continuations
 

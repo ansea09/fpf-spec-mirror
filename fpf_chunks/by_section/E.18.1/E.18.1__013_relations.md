@@ -6,12 +6,12 @@ section_id: "E.18.1:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.1/E.18.1__013_relations.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.18.1 — P2W Problem-to-Work Carry-Through"
   - "E.18.1:12 — Relations"
-line_start: 137413
-line_end: 137443
+line_start: 137876
+line_end: 137906
 dependencies:
   - "A.15"
   - "A.15.PROD"
@@ -76,7 +76,7 @@ keywords:
 | Archive or front; retained exploration value; live pool; selector; parity; selected-set declaration; publication | Archive or front -> `C.18`; still-live pool -> `C.19`; selector -> `A.19.SelectorMechanism`; parity -> `G.9`; selected-set declaration -> `G.5`; source-backed publication face -> `E.17`; publication occurrence, form, carrier, audience, bounded use, and availability -> `E.24.PUB`. A pool, selected set, and publication are different results. |
 | Alignment; dated Work; planning; planned filling; appearance-based reliance; work-entry readiness; work-to-change; production; unresolved result wording | Alignment -> `A.15`; Work -> `A.15.1`; planning -> `A.15.2`; planned filling -> `A.15.3`; reliance repair -> `A.15.4`; readiness -> `A.15.5`; work-to-change -> its named subject predicate or the applicable `A.6.RCD` route; production -> `A.15.PROD`; unresolved result, input, or handoff wording -> `A.6.P.WMR`. P2W cites the returned claim or blocker rather than repeating its proof. |
 | Generator autonomy; evidence; assurance; provenance | Generator autonomy -> `E.16`; evidence -> the applicable subject-support grounds and `A.2.4`; implicit or required-replayable source-to-use account -> `A.10`; assurance for a named reliance -> `B.3`; a needed citable or shared provenance path -> `G.6`. An autonomy declaration supplies none of evidence, assurance, permission, or performed Work. |
-| Acceptance record, label, or claimed acceptance | Name the acceptance question and apply the pattern that defines or tests its predicate. Carry its result or blocker. A record or label does not establish acceptance, and `C.25` defines no universal acceptance predicate. |
+| Acceptance record, label, or claimed acceptance | Name the acceptance question and apply the pattern that defines or tests its predicate. Carry its result or blocker. Check what effect the rule gives the record. An authorized entry may itself complete acceptance. A label alone settles nothing without that basis, and `C.25` defines no universal acceptance predicate. |
 | Step validity, regulatory conformance, review or publication | Test any applicable step-internal constraint under `A.20` and compliance under the applicable rule. Evaluate pattern quality under `E.21`. For admission or refresh review and preservation of uses apply `E.19`. Check an actual release against its own conditions and publication under `E.24.PUB`. |
 | Gate decision; permission; release; work-entry readiness; local choice; commitment | Gate decision -> `A.21`; permission, exercise, or conflict -> `A.2.8.PER`; grant or revocation act -> `A.2.9`; obligation or prohibition -> `A.2.8`; release Work -> `A.15.1`; subject-release relation -> the pattern for its named predicate; readiness -> `A.15.5`; local choice -> `C.11`. Ask these separately. |
 | Architecture; architecture description; structural view; problem-to-structure architecturing; reusable structure; residual across scales of a holon or across other scopes | Architecture -> `C.30`; architecture description -> `C.30.AD`; structural view -> `C.30.ASV`; problem-to-structure architecturing -> `C.32.P2S`; reusable structure -> `C.31`; residual across scales of a holon or across other scopes -> `C.30.ILC`. |

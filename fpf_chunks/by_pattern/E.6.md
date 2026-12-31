@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.6.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.6 — Didactic Architecture of the FPF Specification"
-line_start: 120527
-line_end: 120612
+line_start: 120980
+line_end: 121065
 dependencies:
   - "E.2"
 keywords:
@@ -50,7 +50,7 @@ Choose the opening from the reader’s question. If you have only a topic, look 
 
 Keep the main explanatory sequence recoverable:
 
-1. **Readme and Architectural Reference.** The Readme helps the reader find a first useful result. The Architectural Reference shows how to connect contributions when the reader needs a conclusion about a whole arrangement. In FPF.Reference:16.1, a promising result for one review activity leads to a question about the feasibility of the complete review.
+1. **Readme and Architectural Reference.** The Readme helps the reader find a first useful result. The Architectural Reference shows how to connect contributions when the reader needs a conclusion about a whole arrangement. In FPF.Reference:16.1, readers follow a gain in one operation through the work still required. They can then ask whether the whole job is feasible, which omissions might escape detection and what else must change before they can take on more work.
 2. **Part A — Kernel Architecture.** Introduce the holonic ontology and acting-side externalization in A.12.
 3. **Part B — Trans-disciplinary Reasoning.** Explain the reasoning moves and their grounds for the kinds of things each question concerns. Use E.7 to show how the reasoning applies.
 4. **Part C — Kernel Extension Specifications.** Develop the calculi and extension patterns whose questions use those foundations.
@@ -65,7 +65,7 @@ This publication order does not require readers to traverse every Part. Practica
 
 ### E.6:5 - Archetypal Grounding (System / Episteme)
 
-An author preparing a reading route first needs to know what the reader will use the conclusion for. In FPF.Reference:16.1 a team wants to know whether it can rely on a proposed report-review arrangement. The early trial found that engineers selected passages sooner with the local assistant. What work would remain even if selection took no time? The proposal allows three hours a week for selection, eight for source checks and four for final review. No hour serves twice. Of the fifteen hours, twelve would still be needed. The engineer has ten. If the checker must be independent of the extractor, another five hours for the extractor cannot supply that checker. Those relations explain why improving extraction alone cannot settle the team's question.
+An author preparing a reading route first needs to know what the reader will use the conclusion for. In FPF.Reference:16.1 a team wants to know whether it can rely on a proposed report-review arrangement. The early trial found that engineers selected passages sooner with the local assistant. What work would remain even if selection took no time? Under this proposal one engineer needs three hours a week for selection, eight for source checks and four for final review. No hour serves twice. Of the fifteen hours, twelve would still be needed. The engineer has ten. If the checker must be independent of the extractor, another five hours for the extractor cannot supply that checker. Those relations explain why improving extraction alone cannot settle the team's question.
 
 For a question about constituents, choose the definition and application that let the reader reach the needed conclusion.
 

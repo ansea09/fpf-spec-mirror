@@ -6,12 +6,12 @@ section_id: "A.6.9:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.9/A.6.9__001_intro.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.9 — Cross-Context Sameness Disambiguation - Restoring the claim behind \"same\", \"equivalent\", and \"align\" (RPR-XCTX)"
   - "A.6.9:intro — Intro"
-line_start: 29105
-line_end: 29122
+line_start: 29368
+line_end: 29385
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -71,5 +71,5 @@ keywords:
 
 Use this pattern when umbrella sameness wording could hide which local senses, designation, lane, identifier, scope operation, representation transition, structure relation, or proposed use is current. The trigger starts a dispatch; it does not oblige the author to assert a Bridge or complete a card. Keep wording whose object, meaning and use are already clear.
 
-For a question of correspondence across semantic contexts, test whether a Bridge obtains. To judge its use, ask what must survive in the proposed direction under the stated rule and loss tolerance. Affirm or reject that use when the grounds suffice. Otherwise keep the Bridge and say what remains to establish (F.9 §4.2).
+For a question of correspondence across semantic contexts, test whether a Bridge obtains. If the relation is unresolved, say which meaning or fact is missing. To judge the use of an established Bridge, ask what must survive in the proposed direction under the stated rule and loss tolerance. Affirm or reject that use when the grounds suffice. Otherwise keep the Bridge and say what remains to establish (F.9 §4.2).
 

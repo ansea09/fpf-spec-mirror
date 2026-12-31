@@ -6,12 +6,12 @@ section_id: "A.6.3.RT.OE:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT.OE/A.6.3.RT.OE__004_forces.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.3.RT.OE — Construct an Operative Expression"
   - "A.6.3.RT.OE:3 — Forces"
-line_start: 22992
-line_end: 23002
+line_start: 23163
+line_end: 23173
 dependencies:
   - "A.6.3.RT"
   - "B.5.RA"

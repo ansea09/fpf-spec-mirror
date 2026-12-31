@@ -6,12 +6,12 @@ section_id: "A.10.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.10.1/A.10.1__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.10.1 — Revalidate Affected Uses When a Relied-on Source Changes"
   - "A.10.1:5 — Archetypal Grounding"
-line_start: 32110
-line_end: 32161
+line_start: 32375
+line_end: 32426
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -70,7 +70,7 @@ The practitioner applies `STR.2` to the discovery-and-reach statement. That appl
 | Case | A.10.1 response | Direct continuation |
 | --- | --- | --- |
 | The same source appears at a new URL in a new layout. | The claim, applicability, access, integrity and permission to use it remain unchanged. If no further action is due, correct the reference and finish. | When the agreement requires notice and confirmation of access, [complete both](https://fpf.tools/SYSE.19:5.4) even if every conclusion stands. |
-| A bibliography or catalogue mentions the changed source but uses none of its claims. | `mentions only`; no affected reach. Group equivalent mentions and retain a short reason only when the existing result's receiver needs it. | No subject revalidation follows from mention alone. |
+| A bibliography or catalogue mentions the changed source but uses none of its claims. The change affects neither the reference itself nor any condition for using it. | `mentions only`; no affected reach. Group equivalent mentions and retain a short reason only when the existing result's receiver needs it. | No subject revalidation follows from mention alone. |
 | A revised service study widens its estimate of weekly demand from 40–60 hours to 35–65. A maintained report gives the estimate for current planning, and a planning brief uses that range. | Reassess the current range in both documents. Both uses count as `depends`. The staffing rule adds capacity whenever even the lower estimate exceeds 30 hours. Both ranges meet it. | Update the report and brief for current planning. Preserve the earlier report edition with its original basis. Retain the staffing decision on its revised basis. |
 | Candidate content appears to use the claim, but the premise or applicability cannot be recovered. | `unresolved` with the missing fact. | Return the gap now. Complete any agreed inquiry or obtain an authorized change. Seek additional evidence when a needed stronger conclusion warrants the work. |
 | An included repository has a stale index. | Inspect the missing material directly if needed and possible. A complete inspection can settle the question. | If the repository is inaccessible and no other evidence covers it, report the gap. Finish independent branches and leave any effect on unseen uses open. |

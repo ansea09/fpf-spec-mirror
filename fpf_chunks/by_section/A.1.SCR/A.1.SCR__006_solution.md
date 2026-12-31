@@ -6,12 +6,12 @@ section_id: "A.1.SCR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.SCR/A.1.SCR__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.1.SCR — Finding the Acting or Changed System"
   - "A.1.SCR:4 — Solution"
-line_start: 4363
-line_end: 4472
+line_start: 4524
+line_end: 4633
 dependencies:
   - "A.1"
   - "A.1.CSD"
@@ -86,7 +86,7 @@ Then apply the already admitted `U.System` condition: the whole is physically em
 
 `SubjectPatternLocator` locates the cited pattern; in ordinary prose, cite its PatternID. Add exact predicate or defining-content references, including a defining episteme edition or `ClaimGraph`, only when the governing claim or a named receiving use requires them (C.2.1 §4.2.4).
 
-After one candidate bearer is recognized, rejected, or left unresolved, use `A.1.CSD` only when the current question is which other Systems may undergo relevant changes and that discovery can change a named decision or investigation. A.1.SCR does not generate the bearer set or qualify consequence paths; it supplies only the load-bearing recognition result or blocker.
+When the investigation or decision turns on which Systems could be affected, use `A.1.CSD` to follow the possible consequences. You can start from a proposal or observation even before you have identified a bearer. Return here for each candidate whose systemhood matters and remains in doubt.
 
 
  Persist a classification assertion or evaluation-result episteme only when another use must inspect or cite it; C.2.1 is then the pattern for that episteme. `true | false | unknown` describes an evaluation and changes no kind extent.
@@ -103,7 +103,7 @@ Which failure would each reading imply? Follow the work through the change of pr
 
 **Which system must now perform the operation?** Locate the choice or change on which the result depends. If a provider changes, compare what reaches the recipient before and after the change. Which choices will the provider already have made? Which will the recipient have to make from what arrives? To find out who actually made a choice, trace that work (A.15 §4). To decide whether someone else can take over, [check what they can do with the information and time they will have](https://fpf.tools/A.2.2:2.1).
 
-Group the situations the new decision maker cannot distinguish in time. Does each group admit a choice that works throughout it? If even one situation admits no choice, first address that failure. If each allows a choice but the group has none in common, arrange for the missing distinction to reach it in time, keep that choice with a participant who can make it or change the terms of service. Recheck the whole service after the change ([§5.1](https://fpf.tools/A.1.SCR:5.1)).
+For a guaranteed response, group situations by what the new decision maker can tell in time. In each group, can that participant carry out one response that works throughout? If the recipient is entitled to choose among responses, check that each promised choice is still available when needed. If even one situation admits no choice, first address that failure. If each allows a choice but the group has none in common, arrange for enough information to reach the decision maker in time, keep that choice with a participant who can make it or change the terms of service. Recheck the whole service after the change ([§5.1](https://fpf.tools/A.1.SCR:5.1)).
 
 #### A.1.SCR:4.7 - Connect recognition to the project SoI
 

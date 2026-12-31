@@ -3,15 +3,15 @@ chunk_kind: "child"
 pattern_id: "C.39.RP"
 pattern_title: "Organize a Repertoire for Method Development"
 section_id: "C.39.RP:5"
-section_title: "Archetypal Grounding — EC-417 Release-Evidence Repertoire"
+section_title: "Archetypal Grounding — Can we start, and which ways of preparing and checking evidence work together?"
 source_path: "FPF-Spec.md"
-output_path: "by_section/C.39.RP/C.39.RP__007_archetypal-grounding-ec-417-release-evidence-repertoire.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+output_path: "by_section/C.39.RP/C.39.RP__007_archetypal-grounding-can-we-start-and-which-ways-of-preparing-and-checking-evidence-work-together.md"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.RP — Organize a Repertoire for Method Development"
-  - "C.39.RP:5 — Archetypal Grounding — EC-417 Release-Evidence Repertoire"
-line_start: 101824
-line_end: 101871
+  - "C.39.RP:5 — Archetypal Grounding — Can we start, and which ways of preparing and checking evidence work together?"
+line_start: 102167
+line_end: 102214
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"
@@ -22,7 +22,7 @@ dependencies:
 keywords:
 ---
 
-### C.39.RP:5 - Archetypal Grounding — EC-417 Release-Evidence Repertoire
+### C.39.RP:5 - Archetypal Grounding — Can we start, and which ways of preparing and checking evidence work together?
 
 The EC-417 project must compare ways of coordinating evidence for a controller release. Trace the release decision back to what must have been verified, what must have been integrated, whose approval applies, and how conflicting editions are reconciled. For each needed result look for an established way of obtaining it or an account someone proposes to try. A document can lead the search to either.
 
@@ -48,7 +48,7 @@ One heading offering free choice from both lists would allow the number check wi
 
 Suppose instead the supplier has already chosen an extract. The checker has to reserve the means for a check before receiving the extract. Only a timely, reliable message from the supplier can guide that decision. Either check can be reserved in time. To leave the checker every supported choice, the supplier needs three messages. N permits only the number check, F only the file check, and B both. To secure any one suitable check, two messages suffice. Tell the checker to reserve the number check for N or B and the file check for F. N and F have no common check. If the supplier must prepare a single extract before learning which check the recipient will insist on, only B works. These comparisons concern uses of records. They establish no new Method identity.
 
-For a change of layout, check whether users can still recognise the relevant revision and use it in time. If they can and the relied-on claims, configuration, access and use remain the same, retain the repertoire without a new search, trial or renewal record for that change alone. If users can no longer make the comparison in time, reopen the affected use. Any separate duty to test or renew still applies (§4).
+For a change of layout, follow the labels and references from each record to the revision it identifies. With the same access, skills and time, can the checker still find the two revisions, tell which is which and make the comparison? If timing in actual use remains decisive and uncertain, look for records of comparable checks before arranging another. If the comparison remains feasible and the relied-on claims, configuration, access and use remain the same, retain the repertoire without a new search, trial or renewal record for that change alone. If users can no longer make the comparison in time, reopen the affected use. Any separate duty to test or renew still applies (§4).
 
 If `FI-4.8` instead loses coverage for a changed controller or toolchain, or a permission or qualification window ends, reopen or suspend that affected use even before the planned review date.
 

@@ -6,12 +6,12 @@ section_id: "C.41.QC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.QC/C.41.QC__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.41.QC — Qualify Checklist Criteria and Checking Means"
   - "C.41.QC:5 — Archetypal Grounding"
-line_start: 109702
-line_end: 109729
+line_start: 110045
+line_end: 110072
 dependencies:
   - "A.10"
   - "C.41"
@@ -34,17 +34,17 @@ For the three properties in the description, a proposed check reports only that 
 | Two records with the same identifier | The described duplicate report occurs for that input. | Inspect the returned report and its association with the duplicate records. |
 | Malformed input with a known prior catalogue | Parse failure leaves the prior catalogue intact. | Observe the failure and compare the relevant catalogue state immediately before and after the run. Isolate or account for other writers. If the catalogue itself must stay intact throughout, trace every change or establish why none can affect it. If readers must be protected, check what they could read during the run. |
 
-Lookup requires its own observation. Retrieve the item using the earlier order and check which item came back. For storage, an exit code would suffice only if every route to that code ensured the required stored value. For a failed parse, an applicable rollback guarantee can settle what happened to the earlier catalogue even if the comparison tool failed. Without that comparison or other grounds the state remains open. A correct parser can still be part of an import that damaged the catalogue ([C.41.SR §4.2](https://fpf.tools/C.41.SR:4.2)).
+Trace how the earlier order selects an item, including any separate index. Where the rules and known state leave the result open, retrieve the item and check which one comes back. For a past lookup, use evidence from that occasion. For storage, an exit code would suffice only if every route to that code ensured the required stored value. For a failed parse, an applicable rollback guarantee can settle what happened to the earlier catalogue even if the comparison tool failed. Without that comparison or other grounds the state remains open. A correct parser can still be part of an import that damaged the catalogue ([C.41.SR §4.2](https://fpf.tools/C.41.SR:4.2)).
 
-**Did the judge notice a change?** Give a model two identical snapshots and a report headed “Import summary”. Before running the judge, answer “Same contents?” with Yes, “Different contents?” with No and “Do the contents agree?” with Yes. Change only the identifier in the second snapshot from `A17` to `1`. The answers must now be No, Yes and No. A judge that reverses every warranted answer will still change its verdict on every contrast that requires a change (§4.2).
+**Did the judge notice a change?** Consider two identical snapshots and a report headed “Import summary”. From their contents alone, answer “Same contents?” with Yes, “Different contents?” with No and “Do the contents agree?” with Yes. Change only the identifier in the second snapshot from `A17` to `1`. The answers must now be No, Yes and No. A judge that reverses every warranted answer will still change its verdict on every contrast that requires a change (§4.2).
 
-Ask about identity alone and alongside “Is the report headed ‘Import summary’?” In the second arrangement the heading answer should stay Yes throughout. If the judge answers Yes to both questions for both pairs of snapshots, the unchanged pair alone would give no warning. The altered pair exposes the error. Compare with the separate verdicts and check repeatability before attributing the error to grouping.
+Compare the required answers to “Same contents?” alone and alongside “Is the report headed ‘Import summary’?” The heading answer stays Yes. A judge answering Yes to both for both pairs would pass on the unchanged pair and miss the alteration. For a claim about a particular judge, use available verdicts or obtain the missing ones under both arrangements. Check repeatability and other possible causes before attributing an error to grouping.
 
-**What should the checker report?** Keep the requirement to restore both storage and lookup. Suppose both fail because the stored key is wrong. The report says to restore `A17` in the stored item. Give the team the same tools and access at both installations. In one, correcting the field automatically rebuilds the index before the next lookup. In the other, lookup stays broken until someone corrects the separate entry or requests a rebuild. Retry the earlier order as well as reading the stored field. Either way of restoring lookup can pass.
+**What should the checker report?** Keep the requirement to restore both storage and lookup. Suppose both fail because the stored key is wrong. The report says to restore `A17` in the stored item. Suppose the team has the same tools and access at both installations. In one, correcting the field automatically rebuilds the index before the next lookup. In the other, lookup stays broken until someone corrects the separate entry or requests a rebuild. Trace both the stored field and retrieval by the earlier order, retrying the lookup where needed. Either way of restoring lookup can pass.
 
 Must the report say which installation this is? If the team can check lookup after the field correction and still request a rebuild in time, one instruction to restore and verify both can serve. Now suppose they must submit all work at once. Requesting a rebuild is forbidden at the automatic installation and required at the other. If the team has no other way to tell them apart in time, no single request will do. The checker must obtain and convey the missing distinction or the work must change (§4.2).
 
 **What did the second evaluator add?** Two evaluators independently compare the dimensions on the same drawing with the specified tolerance. If they agree, we have two judgements on one drawing. Neither has measured a physical part. If a production check requires measurements from two parts, arrange both observations (§4.2).
 
-**A proxy for readability.** If participants need to read a projection from the back of the room, glare there can hide text that meets a font-size threshold on the technician’s screen. Establish whether the participants can read it under the conditions of use.
+**A proxy for readability.** If participants need to read a projection from the back of the room, glare there can hide text that meets a font-size threshold on the technician’s screen. That possibility defeats a guarantee from font size alone. For actual readability, use evidence from the intended viewing conditions, obtaining observations there if needed.
 

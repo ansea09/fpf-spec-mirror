@@ -6,12 +6,12 @@ section_id: "C.37.MM.IE:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MM.IE/C.37.MM.IE__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.37.MM.IE — Design Independent Edits through Related Views"
   - "C.37.MM.IE:4 — Solution"
-line_start: 95820
-line_end: 95901
+line_start: 96128
+line_end: 96209
 dependencies:
   - "B.5.MR"
   - "C.36.RP"
@@ -37,7 +37,7 @@ Compare any two finite sequences from the **same start** that end at the same se
 
 Use a finite number of choices. Any admitted model can be the start. There is at least one such model. At each turn the users can select any value for any one choice. The editor knows the current model and request. The same rules apply throughout. Nothing else changes between turns. Keep a [history of trials](https://fpf.tools/C.39:4.3.4.3) outside the source if it need not be restored.
 
-Can the settings [combine freely](https://fpf.tools/C.31:4.1.1)? Asking for each in turn must reach any list. A missing combination defeats both promises. A source for every list still leaves the problem of reaching it by permitted edits. What if users need only the freedom to edit again? Under the conditions above, check that every request at every model has a permitted reply with the right settings. This is necessary since any model can be the start. It suffices since each such reply leaves an admitted model where the same test holds. Two paths back to the same settings could still leave different work possible.
+Can the settings [combine freely](https://fpf.tools/C.31:4.1.1)? Asking for each in turn must reach any list. A missing combination defeats both promises. A source for every list still leaves the problem of reaching it by permitted edits. What if users need only the freedom to edit again? Under the conditions above, check that every request at every model has a permitted reply with the right settings. This is necessary since any model can be the start. This suffices to leave a reply possible after any finite sequence of permitted replies. Each leaves an admitted model where the same test holds. To run the editor, show how to find and apply one such reply in time. For a finite list of models and requests with known permissions, choose and store one allowed reply for each pair. Two paths back to the same settings could still leave different work possible.
 
 #### C.37.MM.IE:4.2 - Recover the very same source
 

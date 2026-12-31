@@ -6,12 +6,12 @@ section_id: "C.40.LG:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.LG/C.40.LG__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.40.LG — Establish What Learning Would Add"
   - "C.40.LG:5 — Archetypal Grounding"
-line_start: 108257
-line_end: 108280
+line_start: 108600
+line_end: 108623
 dependencies:
   - "C.40"
   - "C.40.JD"
@@ -34,7 +34,7 @@ A program takes records of the shapes and loads of tested brackets and chooses t
 
 Suppose the program must retest the shape with the lower recorded failure load. There are two shapes and two distinct loads. Keep the starting state and two separately sorted lists fixed. Exchange only the links between shapes and loads. The required choice reverses. A rule seeing only the two lists cannot guarantee both answers: it has no grounds for choosing differently. Two correct guesses would not establish use of the links.
 
-**Would using the links show that the program learnt the relation?** Even a newly received record may be in a table of complete records. To distinguish lookup from inference here, examine the operations used. For transfer, pose a further choice whose answer was not shown. Which change of the demonstrated relation would require a different answer on that new job (§4.3)?
+**Would using the links show that the program learnt the relation?** Even a newly received record may be in a table of complete records. To distinguish lookup from inference here, examine the operations used. For transfer, find a further job whose answer was not shown. Derive how a change in the demonstrated relation would change the required choice there (§4.3). Use existing decisions or, if needed, obtain the program’s response. Even correct choices can agree with a prepared table.
 
 #### C.40.LG:5.3 - What would pay for training?
 

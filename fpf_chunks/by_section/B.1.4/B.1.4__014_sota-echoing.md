@@ -6,12 +6,12 @@ section_id: "B.1.4:8.2"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.4/B.1.4__014_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.1.4 — Specify Order-Sensitive or Temporal Aggregation (Γ_ctx, Γ_time)"
   - "B.1.4:8.2 — SoTA-Echoing"
-line_start: 47797
-line_end: 47806
+line_start: 48066
+line_end: 48075
 dependencies:
   - "A.14"
   - "A.15.1"
@@ -36,7 +36,7 @@ keywords:
 
 ### B.1.4:8.2 - SoTA-Echoing
 
-For Work intervals, A.15.1:9.1 distinguishes union for coverage from convex hull for elapsed span. C.27.TA:0 and :4.2 supply the bearer, time reference and interval. In §5 these yield four and five hours respectively. Likewise a partial order may answer one question while leaving the numerical result of applying the operations open.
+For Work intervals, A.15.1:9.1 distinguishes union for coverage from convex hull for elapsed span. C.27.TA:0 and :4.2 supply the bearer, time reference and interval. With the same total duration of covered time, a longer gap can delay completion past a deadline (§§2.1 and 5). Likewise a partial order may answer one question while leaving the numerical result of applying the operations open.
 
 The gap test in §2.1 uses two established results. A history up to a decision contains every predecessor of each event it includes, the **consistent cut** condition of [Mittal et al., §2](https://users.ece.utexas.edu/~garg/dist/ipdps04.pdf#page=5). The implications can be applied by forward chaining as in [Dowling and Gallier](https://www.sciencedirect.com/science/article/pii/0743106684900141). The extra implication from all prerequisites to withdrawal follows here from **assuming failure**. It would be wrong as a claim about normal operation.
 

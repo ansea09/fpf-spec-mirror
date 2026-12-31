@@ -6,12 +6,12 @@ section_id: "C.34:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.34/C.34__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.34 — Assess Structural Correspondence for Architecture Use (Equivalence and Morphisms)"
   - "C.34:5 — Archetypal Grounding"
-line_start: 93831
-line_end: 93860
+line_start: 94133
+line_end: 94162
 dependencies:
   - "A.22"
   - "A.6.3.NAR"
@@ -69,7 +69,7 @@ Selected source structure and narrative structure case. An architecture narrativ
 | Mapping mode | `correspondence` |
 | Preserved structure | The selected alternative and its connection to the custody condition in the source. |
 | Lost structure | The evaluations of the alternatives that were present in the source. Recover them from that source if comparison among alternatives is commissioned. |
-| Directionality | `selected source structure to narrative only` |
+| Directionality | The source supports the narrative’s account of the choice and stated reason. From this faithful account one can recover those two facts about the source, but the same account fits different evaluations of the alternatives. |
 | Admissible use | Recall the selected option and its stated reason. The headings on their own establish only presentation order. |
 
 The narrative order is not exact equivalence and does not license implementation, evidence, or assurance use without the rule that defines or tests that downstream claim.

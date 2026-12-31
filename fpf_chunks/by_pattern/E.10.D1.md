@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.10.D1.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.10.D1 — Recovering What “Context” Means in Use"
-line_start: 126700
-line_end: 126877
+line_start: 127157
+line_end: 127334
 dependencies:
   - "A.1.1"
   - "A.2.6"
@@ -104,13 +104,13 @@ An F.1 Source-Cut Card is a memory aid for one retained source edition and its a
 
 #### E.10.D1:4.3 - Short working script
 
-Name the meaning, the grounds for this use and what they allow the reader to do. When several conditions must hold together, show how they apply to the same case.
+Start with the answer or action that depends on the word (§4.1). Name the meaning, its grounds and what the reader can conclude or do. If several conditions matter together, trace each to its source. Show which facts must concern the same subject or occasion and which may concern different ones.
 
 ```text
 This phrase uses “context” to mean [identified value, relation, scope, scheme, situation, or use].
-[PatternID] [defines, constrains, tests, or supplies a method for] that content.
+[Where a reference helps, name the pattern and what it defines, constrains, tests or helps establish.]
 [These facts satisfy or defeat the conditions. This question remains open if the missing facts could change the answer.]
-Therefore the reader [takes this action or stops].
+Therefore the reader [can draw this conclusion, take this action or stop here].
 ```
 
 The bracketed words are prompts, not a public schema. Delete them in the final prose.

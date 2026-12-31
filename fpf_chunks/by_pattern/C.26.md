@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.26.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.26 — Quantum-Like Modeling Lens"
-line_start: 73987
-line_end: 74531
+line_start: 74264
+line_end: 74808
 dependencies:
   - "A.10"
   - "A.15"
@@ -58,7 +58,7 @@ keywords:
 
 ### C.26:1 - Problem frame
 
-**What did reversing the questions change?** Perhaps different cases reached the second question, an earlier answer changed a later one, or the report lost the link between them. Start with the ordinary account of the work. For two checks with early stopping use C.26.1 §4.4.1. If the ordinary account already gives the explanation or choice of order you need, use it.
+**Can the observations support the inference you want to draw across settings?** Start with the ordinary account of how each result was obtained. When reversing two questions seems to change the answer, different cases may have reached the second question, an earlier answer may have changed a later one, or the report may have lost the link between them. For two checks with early stopping use C.26.1 §4.4.1. If the ordinary account already gives the explanation or choice of order you need, use it.
 
 Use this pattern to examine a possible **contextual-model obstruction**. Which inference requires a shared value, state or probability law across the different conditions of observation? Does the proposed construction permit it? For example, matching all individual distributions may still leave no joint law (§5.1). A different representation may impose a testable restriction on the next observation (§4.6).
 
@@ -74,7 +74,7 @@ Cite the same obtaining A.13 assignment occurrence, its declared species, and F.
 
 In FPF, `quantum-like` names a detached mathematical and representational lens, not a physical claim about the target. It is comparable in use to probability, calculus, optimization, or state-space modeling. A QL-lite note can supply a small recognition or conditional comparison. Choose additional mathematical or empirical support from what the receiving use needs the claim to establish, following :12b.
 
-An architect, method author, steward or manager can use this test to admit, narrow, replace or further support a particular use of QL mathematics. For a dashboard or API, C.26.1 can tell you whether a read helped create the reported state. For a team, C.26.2 can recover coordination from what the participants did. To protect a function under several constraints, C.26.3 can identify the observations and changes that keep the system viable. Each can answer its own question without QL.
+An architect, method author, steward or manager can use this test to admit, narrow, replace or further support a particular use of QL mathematics. Use C.26.1 to establish which state an observation supports when the inquiry itself could affect the result. Use C.26.2 to establish what the participants’ actions and connections warrant about the collective. To protect a function under several constraints, C.26.3 can identify the observations and changes that keep the system viable. Each can answer its own question without QL.
 
 **Read the terms in the proposed inference.**
 - `quantum-like`: a detached mathematical or representational lens, not a claim about what the target is made of.
@@ -88,7 +88,7 @@ An architect, method author, steward or manager can use this test to admit, narr
 
 A state reading is a claim about that condition. An *instrument* in a model can specify how the interaction yields an outcome and changes the state. In the work itself identify what carried out the operation, including any physical sensor, and what happened to the subject. A claim about a distributed state needs the observations and the organization they support. Any new entity needs its own grounds.
 
-For example, suppose a snapshot recorded checks before publication. Afterwards the team gave priority to the displayed checks. Use the snapshot for the earlier results. Check the release rule in force at the relevant time for anything the snapshot omitted or that changed later. Look for evidence in the work of whether those criteria were met. Trace a change in behavior to the publication before attributing it to the display. Likewise, when market participants and a product team seem to respond to each other, describe the observed responses and test the proposed relation.
+Separate what the observation records from any change the act of reporting it could produce. To attribute a change, trace how the interaction could have brought it about and examine rival explanations (C.26.1 §4.4, C.28 for causal claims). For example, suppose a snapshot recorded checks before publication. Afterwards the team gave priority to the displayed checks. Use the snapshot for the earlier results. Check the release rule in force at the relevant time for anything the snapshot omitted or that changed later. Look for evidence in the work of whether those criteria were met. Trace a change in behavior to the publication before attributing it to the display. Likewise, when market participants and a product team seem to respond to each other, describe the observed responses and test the proposed relation.
 
 ### C.26:2 - Problem
 
@@ -252,7 +252,7 @@ Math reveal sequence:
 
 | Mathematical-formality class | Use | Form |
 | --- | --- | --- |
-| M0 - no math | Everyday FPF use. | Give the QL-lite note in ordinary language. What was observed? Would treating this as a passive reading change the inference? State the supported use and where to stop. Retain a QL-lite conclusion only on the grounds in §4. |
+| M0 - no math | Everyday FPF use. | State which inference is at issue, what it assumes about the observations and what the ordinary account settles. In a QL-lite note explain which construction fails under those assumptions and what follows for the intended use. Retain a QL-lite conclusion only on the grounds in §4. |
 | M1 - structural sketch | A reader needs to see why ordinary comparison or export fails. | Diagram or table: probes, frames, carriers, export loss, unsupported comparison. |
 | M2 - small formal construction | Work a conditional consequence or examine a disputed step on a small model. | A finite-state, matrix or instrument-like construction, with the conclusion and assumptions it establishes. |
 | M3 - decision-bearing formal model | A decision relies on a model's adequacy beyond the small conditional construction. | The assumptions, alternatives and validation needed by that decision, with their failure conditions. |
@@ -345,7 +345,7 @@ Interchanging P and Q leaves it unchanged. Averaging over the same mixture prese
 
 For a proposed common disagreement probability `s`, the missing probability of no then yes in BA must be `s − (b − v)`. Among those answering no to B first, the predicted share answering yes to A is therefore `(s − b + v)/(1 − b)` if `b < 1`. Apply the formula at both ends of the overlap to retain the entire range. When B always receives yes first, BA already supplies its disagreement probability and there is no such group to question.
 
-**Would a respondent give the same answer again?** Two accounts can agree on every pair and on the QQ equality. Keep the same initial preparation, questions and projective update for a third question. Ask ABA and BAB, recording **all** answers even after a no. Let eₐ and eᵦ be the probabilities, over all starts in the respective orders, of changing the answer to the repeated question. For any particular pair of answers let x and y be their probabilities in AB and BA. Match answers **by question** when reversing the order. Under these assumptions,
+**Would a respondent give the same answer again?** Two accounts can agree on every pair and on the QQ equality. Keep the same initial preparation, questions and projective update for a third question. Consider ABA and BAB with **all** answers retained, even after a no. Derive the restrictions on both sequences before deciding whether to ask again. Let eₐ and eᵦ be the probabilities, over all starts in the respective orders, of changing the answer to the repeated question. For any particular pair of answers let x and y be their probabilities in AB and BA. Match answers **by question** when reversing the order. Under these assumptions,
 
     2(√x − √y)² ≤ eₐ = eᵦ ≤ 2s(1 − s) ≤ 1/2.
 
@@ -359,7 +359,7 @@ If only an interval for s is available, use its point closest to 1/2 for the lar
 
 **Choose the next observation.** A bound from a single pair can suffice, even when the other pairs were screened out. A pair whose probability changes on reversal requires some failures to repeat under this projective update. An ordinary rule can use the same tables for the first two answers and simply recall the first when asked again. Decide whether to recover an omitted second answer or to observe a third by comparing what these procedures would distinguish (§5.2). If the third question changes expectations from the outset, first establish which earlier probabilities still apply.
 
-Arrange comparable fresh starts, assign order independently of preparation and complete the chosen sequences when feasible. Check the effects of the announced procedure, nonresponse and sampling uncertainty before comparing the predicted rates with observations. If continuation would itself change the earlier answers, test the new procedure on its own terms. Agreement leaves other mechanisms possible, including classical instruments (§11.1). Use §12b for reliance on the model and C.28 for a claim about the effect of changing the procedure.
+For an empirical comparison, first check existing records for comparable starts, order assigned independently of preparation and the answers the test needs. If a further observation can still change the conclusion, arrange comparable fresh starts, assign order independently of preparation and complete the chosen sequences when feasible. Check the effects of the announced procedure, nonresponse and sampling uncertainty before comparing the predicted rates with observations. If continuation would itself change the earlier answers, test the new procedure on its own terms. Agreement leaves other mechanisms possible, including classical instruments (§11.1). Use §12b for reliance on the model and C.28 for a claim about the effect of changing the procedure.
 
 ### C.26:5 - Archetypal Grounding
 
@@ -378,7 +378,7 @@ A large state-space model is too expensive for triage, so the team uses four typ
 | Dashboard passively shows release readiness. | The dashboard reports the recorded checks. Examine whether publication also changed how the work was performed or recorded. | Use checks that bear on the release decision. If reporting practices changed, establish which readings remain comparable. |
 | Workshop discovered the boundary. | Establish whether the workshop record contains a proposal or a decision by participants authorized to settle the boundary for this use. | An agreement can govern the cases within its scope. To establish earlier use, or the workshop’s effect on practice, examine the relevant work. |
 | Service is healthy because latency is green. | The latency reading meets its bound. The service commitment also covers the currency of information shown to customers. | Check that condition before confirming the joint commitment. A verified breach already settles a decision requiring both. |
-| Summary preserves architecture state. | Trace a connection the next team needs through the original design and the summary. For a handover, could the team tell who, if anyone, must retry a failed payment and under what conditions? | Use it where the retained distinctions support the receiving decision; consult or reconstruct omitted detail when that decision depends on it. |
+| Summary preserves architecture state. | Trace a connection the next team needs through the original design and the summary. For a handover, derive who, if anyone, must retry a failed payment and under what conditions from the summary and the rules available to the team. Compare with the duty in the design for each failure covered (§4.5). | Use it where the retained distinctions support the receiving decision; consult or reconstruct omitted detail when that decision depends on it. |
 
 Did the service meet all release checks at the end of week W? The recorded decision to reprioritize work after publication and the work log showing its enactment during W explain the change of priorities (C.16 and A.15). To decide about release, match the timestamped results to the required checks at the required times. One failure settles this joint rule. Confirm a pass when every required condition is supported. Where both verdicts remain possible, look for evidence of the condition that could change the answer.
 
@@ -427,7 +427,7 @@ Apply §4.6 to **no on A and yes on B**. In AB this has probability zero because
 
 This pattern biases authors toward ordinary FPF patterns before QL vocabulary. That bias prevents prestige use of the word `quantum-like` and keeps the mathematical lens focused on its declared representational payoff.
 
-It also biases authors toward minimal admissible outputs. In ordinary use, the right result is often "apply the neighboring FPF pattern", "do not merge these comparison frames", "mark this dashboard as an instrument", or "return to the source representation if the shortcut fails".
+It also biases authors toward minimal admissible outputs. Give the supported conclusion, or identify the premise still in doubt and what it prevents the reader from concluding. A failed attempt to combine local results can leave each local use intact. A coarser account can still suffice for a choice while leaving its explanation open (§4.5).
 
 The pattern may under-admit some mathematically valid QL models when the author cannot explain the practical payoff. That is acceptable for FPF pattern prose: a model that cannot say what it buys the working reader does not yet support this pattern's practical use.
 
@@ -520,7 +520,7 @@ LLM-mediated work cycles can involve false passive reads, overused summaries, un
 
 ### C.26:9 - Consequences
 
-This pattern gives FPF a single place to define QL-lite and the inherited non-quantum boundary. That reduces repeated disclaimers in child patterns and makes ordinary use lighter.
+The test can rule out a common law even when the local accounts agree on every shared variable (§4). If several laws fit, compare the answers they permit before seeking more data. For an account that specifies how a question changes the state, derive a prediction on which competing accounts can differ (§4.6). This pattern gives FPF a single place to define QL-lite and the inherited non-quantum boundary. That reduces repeated disclaimers in child patterns and makes ordinary use lighter.
 
 The gain is a better-bounded reading: probe-dependent evidence is not treated as a passive copy, comparison uses a shared frame, and export names what the target use may rely on. Where ordinary patterns already carry the claim, their result finishes the question.
 

@@ -6,12 +6,12 @@ section_id: "A.3.1.WT:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.WT/A.3.1.WT__009_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.1.WT — Design and Interpret a Method Work Trial"
   - "A.3.1.WT:7 — Conformance Checklist"
-line_start: 12233
-line_end: 12246
+line_start: 12396
+line_end: 12409
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -32,6 +32,6 @@ keywords:
 - [ ] Each claimed Work occurrence independently satisfies the admission basis in §4.1(7).
 - [ ] Capability, System use, assignment, permission, authority, support, operation binding, and result relations are asserted only from their own bases.
 - [ ] For an occurrence being assessed, the record identifies the conditions, deviations, adaptations, burdens, observations and domain results relevant to the trial question, with any material gaps.
-- [ ] For a design, whoever will interpret the trial can use the observations they are entitled to receive to distinguish the answers the design can support. For an assessment of performed Work, the reader can establish what happened to the extent the sources allow. Each use that depends on a causal explanation has grounds for that inference.
+- [ ] For each report the intended recipient could obtain in time and is entitled to see, derive which answers remain possible with their stated information (§4.4). For performed Work, show what follows about the occurrence from the accessible sources and where the evidence runs out. Each use that depends on a causal explanation has grounds for that inference.
 - [ ] The result separates any selected A.3.1.CC, A.3.1.FT and C.11.MV uses and supplies evidence or gaps without claiming their judgments.
 

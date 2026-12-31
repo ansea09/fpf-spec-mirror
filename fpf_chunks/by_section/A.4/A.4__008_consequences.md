@@ -6,12 +6,12 @@ section_id: "A.4:7"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.4/A.4__008_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.4 — Compare a System's Intended Design with Its Operating Conditions"
   - "A.4:7 — Consequences"
-line_start: 15802
-line_end: 15807
+line_start: 15973
+line_end: 15978
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -30,7 +30,7 @@ keywords:
 
 ### A.4:7 - Consequences
 
-The practitioner can distinguish a changed System, changed knowledge of its operation and a changed design criterion. A discrepancy becomes actionable because it names an unmet condition. A missing comparison basis instead identifies what to recover. Reusing adequate facts and stopping at a sufficient answer keeps a simple comparison small.
+The practitioner can distinguish a changed System, changed knowledge of its operation and a changed design criterion. An observed discrepancy can challenge a prediction even when the System meets its target. When changing the report, the practitioner can work out which distinctions the recipient will need to check that target or a range of future targets (§4.2). A missing comparison basis instead identifies what to recover. Reusing adequate facts and stopping at a sufficient answer keeps a simple comparison small.
 
 The comparison costs the recovery of its account, criterion and relevant actual facts. It cannot supply missing domain law, resolve every uncertainty or decide who may alter a target. When repeated adaptation is warranted, B.4 consumes the result with the independently selected response and continuity rules.
 

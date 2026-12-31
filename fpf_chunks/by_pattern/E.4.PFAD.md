@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.4.PFAD.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.4.PFAD — Principle-Framework Architecture Decision"
-line_start: 117314
-line_end: 117852
+line_start: 117767
+line_end: 118305
 dependencies:
   - "A.15.1"
   - "A.22"
@@ -196,7 +196,7 @@ Identify who pays and who benefits: an aggregate saving can leave the intended u
 
 **When is a synthesis a unit of the architecture?** What could we learn once and use or revise in several methods? Start with a decision in each practice. Suppose we kept all the current instructions and lost the reasoning that connects them. What could we no longer work out when conditions change?
 
-* Try giving each practitioner only the answer they receive today. Could that answer be the same in two circumstances where they must revise their methods differently? To look for such a pair, take a step in the practitioner’s method. Vary a condition it relies on while keeping today’s answer valid. Trace the other inputs or procedures available at that step and try to obtain the result with them. Follow any change back to the premise the practitioner would need to check. Who could notice in time that it needs checking? How could they establish it? For a choice among several acceptable revisions, ask which one works across **all** the circumstances still possible. Each pair might allow a common choice without one working throughout. If one does suffice, the distinction may be dispensable for that use.
+* For each practice, reason from today’s answer and what the practitioner already knows, setting the proposed explanation aside. Could that answer be the same in two circumstances where they must revise their methods differently? To look for such a pair, take a step in the practitioner’s method. Vary a condition it relies on while keeping today’s answer valid. Trace the other inputs or procedures available at that step and try to obtain the result with them. Follow any change back to the premise the practitioner would need to check. Who could notice in time that it needs checking? How could they establish it? For a choice among several acceptable revisions, ask which one works across **all** the circumstances still possible. Each pair might allow a common choice without one working throughout. If one does suffice, the distinction may be dispensable for that use.
 * To look for a shared argument, [trace each conclusion back to the rule and premises that warrant it](https://fpf.tools/C.39.SMS:4.3.2). Where can you use the same inference with different inputs? Check why it holds for both sets of inputs. Work from the proposed argument and each school’s own premises to its methods, in its terms. What new choice can a practitioner now make? Change a local premise. Then change a shared one. Follow each change through the reasoning, including uses in combination. Which conclusions still have [independent grounds](https://fpf.tools/B.5.RR:4.3)?
 * Where the argument does this work across schools, give the **result of the synthesis** a place where it can be used and revised as a whole. Show which objects, relations and operations the schools can describe in a common vocabulary, which distinctions to retain and why. From each application show how to find them and which local grounds to supply. From the argument show which uses to reconsider and why. One method may draw on several such results. Two explanations can overlap without either covering the other.
 
@@ -208,7 +208,7 @@ One field may make another's findings usable as evidence while retaining a diffe
 
 If the reader must invent a consequential connection, retain that construction as a proposed contribution and compare its useful effect and cost. The private invention does not establish that the public explanation supplies the connection. A prospective benefit is a hypothesis that can justify a bounded experiment, not a realized return.
 
-Separate a content-recovery probe from an effectiveness or learning trial. In a teaching claim, assisted performance and later independent performance can require different observations. Complete any assessment owed in its own right. Stop optional inquiry when the available grounds settle the choice and its required justification, or when the attainable improvement no longer warrants the cost. State any uncertainty that still matters.
+For recovery, show how the intended reader could reach the passage and derive the needed step from it with the stated preparation and means. To establish a gap, check other routes available in time. What premise or operation would still be missing? For a claim about actual use, first look for evidence of what the intended users did under those conditions. In a teaching claim, assisted performance and later independent performance can require different observations. Complete any assessment owed in its own right. Stop optional inquiry when the available grounds settle the choice and its required justification, or when the attainable improvement no longer warrants the cost. State any uncertainty that still matters.
 
 Return the selected contribution and arrangement, the useful result, preparation and support on which it relies, material costs and uncertainty, the chosen sharing boundary, and the observation that could reverse the decision. Use these grounds in the :4.2 answer. No separate form is required.
 
@@ -500,7 +500,7 @@ Authors can mistake a table row or reference list for the relation it records. S
 | **Arch** | Favors comparison among framework, existing-framework contribution, adjacent result or service, thinner route, and stop. Counter-risk: every useful result becomes its own framework or product. Select the smallest independently useful boundary and keep carriers, frameworks, services, programmes, and evidence packages distinct. |
 | **Onto-Epist** | Favors direct subject kinds and actual identity, current-state, provision, maintenance, dependency, and publication relations. Counter-risk: the decision becomes an ontology inventory. Use *product* as Plain management wording, name only distinctions that change the answer, and return an unresolved-kind question rather than minting `U.Product`. |
 | **Prag** | Favors representative first use, serious alternatives, evidence limits, omissions, and one next action. Counter-risk: product-line, service-management, bibliographic, or content-management apparatus dominates a small decision. Reuse only the external distinctions that discriminate among the live alternatives. |
-| **Did** | Favors a recognizable working question and filled unlike cases before assurance detail. Counter-risk: compressed labels hide the object boundary, while formal precision hides the decision. State the ordinary alternative first, then explain the exact subject in one direct sentence. |
+| **Did** | Favors a recognizable choice and its grounds. Where readers might apply the same answer under different conditions, show which change would matter (§4.1.1). Counter-risk: compressed labels hide the object boundary, while formal precision hides the decision. State the ordinary alternative first, then explain the exact subject in one direct sentence. |
 
 ### E.4.PFAD:7 - Conformance Checklist
 
@@ -529,7 +529,7 @@ When audience access, whole cost or shared change can alter the architecture ans
 
 | Anti-pattern | What fails | Repair |
 | --- | --- | --- |
-| Carrier-first closure or automatic escalation | Authors treat a role, file, Card, mantra, MethodDescription, count, missing PatternIDs, or broad owner as grounds either to dismiss a possible pattern language before comparison or to force every multipart carrier into PFAD. An action-bearing remainder or cheap exit disappears. | Recover candidate contributions through `E.4.DPF:4` and compare exact actions, first results, returns, and source or refresh duties. Stop when subtraction closes and no later-used consequence remains. Otherwise let the PFAD discriminator open the decision. Use the cue to locate candidates and select the outcome from their exact contributions. |
+| Carrier-first closure or automatic escalation | Authors treat a role, file, Card, mantra, MethodDescription, count, missing PatternIDs, or broad owner as grounds either to dismiss a possible pattern language before comparison or to force every multipart carrier into PFAD. An action-bearing remainder or cheap exit disappears. | Recover candidate contributions through `E.4.DPF:4` and compare exact actions, first results, returns, and source or refresh duties. Even if every method works, vary a premise they may share. Could practitioners work out which methods to revise and why (§4.1.1)? Stop when the available contributions suffice and no later decision depends on settling a boundary. Otherwise let the PFAD discriminator open the decision. Use the cue to locate candidates and select the outcome from their exact contributions. |
 | PFAD as a second decision | Authors reconcile an E.9 answer with another PFAD result. | Keep the decision-maker's one selected answer, recorded in one E.9 DRR. Use PFAD only as the framework-specific profile. |
 | Paperwork on the cheap exit | A curated route, suitable non-framework result or service, existing-framework contribution, or stop triggers a DRR without settling a later-used boundary. | Close the exploration without a DRR. |
 | Programme erased by a result-kind test | A continuing inquiry programme is called no product because it is not an episteme or publication package. | Keep the Plain programme-product boundary when it is useful. Name its admitted direct subject or current programme description and any provider System, maintenance relation, commitment, or admitted service state that independently obtains. Keep bounded Work and evidence-package epistemes separate. |

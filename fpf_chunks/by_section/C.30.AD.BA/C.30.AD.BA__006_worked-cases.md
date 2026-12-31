@@ -6,12 +6,12 @@ section_id: "C.30.AD.BA:3"
 section_title: "Worked Cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.AD.BA/C.30.AD.BA__006_worked-cases.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.30.AD.BA — Built-Asset Architecture Description and Reference Designation"
   - "C.30.AD.BA:3 — Worked Cases"
-line_start: 83090
-line_end: 83121
+line_start: 83388
+line_end: 83419
 dependencies:
   - "A.1"
   - "A.10"
@@ -64,7 +64,7 @@ The IFC publication supplies a source-to-use path for the spatial and equipment 
 
 An air-handling unit has a product-aspect designation and a location-aspect designation. Each designation use names its scheme, selected structure, designated entity, qualification window, and direct relation when one obtains. To find which unit occupied that location on the inspection date, compare installation and replacement records with the identifiers on the inspection record. Establish or cite the correspondence for that time. The same location may house a different unit today. The product structure and the location structure remain distinct.
 
-For each required mode, trace proposed paths across each required compartment boundary. Compare what each proposed control can change on those paths with the separation or flow specified for the mode. Check availability, timing and effect together. To conclude that every admissible arrangement can serve a mode, establish that at least one is admissible and that all meet its requirements. For a common design, check that one arrangement can serve all required modes and that the available signals permit the required control actions in time. To identify the actual mechanism, distinguish the arrangements whose mechanisms differ. For a claim about the installed system’s capability, establish its actual configuration and grounds for its behavior in the required modes. For an account of a past event, establish which mode and paths were involved then. The separate energy comparison retains its own unit, period and measurement basis.
+For each required mode, trace proposed paths across each required compartment boundary. Compare what each proposed control can change on those paths with the separation or flow specified for the mode. Check availability, timing and effect together. To conclude that every admissible arrangement can serve a mode, establish that at least one is admissible and that all meet its requirements. For a common design, check that one arrangement can serve all required modes and that the available signals permit the required control actions in time. To identify the actual mechanism, distinguish the arrangements whose mechanisms differ. For a claim about the installed system’s capability, establish its configuration to the extent needed. If the evidence leaves alternatives, show that they cover the installation and that the capability follows in each, including any common response needed while modes or configurations remain indistinguishable to whoever must act (§2). For an account of a past event, establish which mode and paths were involved then. The separate energy comparison retains its own unit, period and measurement basis.
 
 **What can the energy reading establish?** Live air-handling telemetry and the energy-use view also serve a second commission, a bounded comparison of consumption.
 

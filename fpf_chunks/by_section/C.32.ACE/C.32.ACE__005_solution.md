@@ -6,12 +6,12 @@ section_id: "C.32.ACE:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ACE/C.32.ACE__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.ACE — Architecture Characteristic Eval Programs"
   - "C.32.ACE:4 — Solution"
-line_start: 89696
-line_end: 89728
+line_start: 89998
+line_end: 90030
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -63,7 +63,7 @@ Use these steps for the question still open.
 6. **Derive the evaluation operation from the unresolved difference.** Account for any required test or independent assessment. Reuse sufficient results where allowed. For an unresolved question, work back from the criterion to something the evidence leaves open. Vary it within the conditions of use and work out the result again. Vary the workload as well as the arrangement where either can change. Look for two cases that fit the evidence so far but call for different judgements. Follow the two cases back to where they differ. Ask what trace each would leave, when you could still inspect it or which premise you could establish to rule one case out. If their traces can coincide, try a different input, an earlier observation or a bound that covers both cases. If failure could prevent recording, obtain the starting events from a source that would still register them.
 
    * For a consequence of the structure, trace the action through it. A walkthrough can reveal an obstruction. If the architecture must exclude an interaction, check whether any permitted configuration enables it, even if no run has used it. For a calculated bound give the derivation and premises. To transfer a model or simulation result to an installation, establish the correspondence the conclusion needs.
-   * For actual performance, obtain evidence of that performance. For a comparison, exercise the alternatives under conditions that expose the difference and meet the parity conditions. If the scope of the evidence is doubtful, audit how it was obtained.
+   * For actual performance, obtain evidence of that performance. When a comparison needs trials, exercise the alternatives under conditions that expose the difference and meet the parity conditions. If the scope of the evidence is doubtful, audit how it was obtained.
    * For a requirement on every admissible case, one established violation suffices to refute it. To affirm it, cover the range by evidence or argument. For a share, return to step 5 and [F.12 §6.2](https://fpf.tools/F.12:6.2) if eligibility is uncertain.
 
    **Construct a fitness function.** Specify how to obtain the value of the characteristic on the chosen subject under the stated conditions and how to compare it with the criterion. For a proposed change, do this before implementation. If the system still performs the required operation while this quality deteriorates, [would the evaluation tell the difference?](https://fpf.tools/C.41.QC:4.2) For later comparisons keep the readings and their conditions even on a pass.
@@ -72,7 +72,7 @@ Use these steps for the question still open.
 
    **When should it run?** Test the affected characteristics alongside [behaviour](https://fpf.tools/SYSE.2:4.6) on each relevant change. [Recheck which parts the result depends on](https://fpf.tools/SYSE.36:4.3). If the property can deteriorate between releases, [allow time for observation, reporting and response](https://fpf.tools/C.43:4.5.1). If the loss can disappear between observations, capture the event or limit the claim.
 
-   Use a test for a stated expectation or constraint. For an actual evaluation identify each evaluating System at the claimed scale (A.13) and establish the Work from its history, Method, extent and containing System (A.15.1). Establish any commissioned personal contribution or independent assessment on its own terms. Use `evaluationWorkAttributionRefs` for precise assignment attribution and an operation-application relation only when its predicate applies.
+   Use a test for a stated expectation or constraint. For an actual evaluation identify each evaluating System at the claimed scale (A.13) and establish the Work from its history, Method, extent and containing System (A.15.1). Establish any commissioned personal contribution or independent assessment on its own terms. For a claim of independent judgement or design, distinguish the choices supplied from those the participant had to make. Recover what help they had before each choice and how they justified their decision (§5). Use `evaluationWorkAttributionRefs` for precise assignment attribution and an operation-application relation only when its predicate applies.
 7. Specify what the recipient needs to establish or decide. Establish the reading, range or qualitative finding on its own scale. To rank designs or find a trade-off front, [compare them](https://fpf.tools/A.19.CPM:4) under the applicable preferences. Show where the comparison leaves alternatives incomparable. Compare the reading separately with the [operating limit and the prediction](https://fpf.tools/A.4:4) for this design. A pass can refute a predicted bound. Recheck its premises before relying on it again. For a proposed addition, work back from the limit. What margin must the existing design leave under the same conditions? Which interactions could invalidate simple addition?
 8. Trace a proposed improvement to the parts, people and resources it would change. Follow those changes into their other uses. For each use at risk, check the effects under the same proposed design. Compare them with any prediction and check each applicable limit separately. Retain the grounds for any risk you set aside. Keep all binding conditions in force when ranking eligible designs.
 9. **Which decision should we revisit?** First check whether a change in how we observe or compare could account for the difference. If performance fell short of the limit or prediction, test whether the implementation followed the architectural decision. Where it departed, compare with a conforming implementation under comparable conditions if you can. Account for any other differences that could explain a recovery. Where you cannot make the comparison, distinguish the departure you found from its possible effect. If a compliant implementation still falls short under the assumed conditions, revisit the prediction and the decision. A departure can also mask an inadequate design. If the circumstances have changed, reconsider the intended use and criterion. [Choose a repair](https://fpf.tools/C.32.FAIL:4) on the grounds that survive ([§5](https://fpf.tools/C.32.ACE:5)).

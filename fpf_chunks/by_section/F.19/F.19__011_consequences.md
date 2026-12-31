@@ -6,12 +6,12 @@ section_id: "F.19:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__011_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.19 — Rewrite Technical Prose So Readers Can Use It"
   - "F.19:9 — Consequences"
-line_start: 154235
-line_end: 154242
+line_start: 154698
+line_end: 154705
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -34,7 +34,7 @@ keywords:
 
 ### F.19:9 - Consequences
 
-Readers can trace a claim to the participants it concerns, see which mistake a warning addresses and use a list for the stated purpose. To investigate a change in use, compare what readers do with each version on comparable tasks (§4.5). For a change in reported trust, compare which claims they say they would rely on and why.
+Readers can trace a claim to the participants it concerns, see which mistake a warning addresses and use a list for the stated purpose. For a change in what the instructions permit or enable, compare the actions and grounds each supplies. For a change in actual use, compare what readers do with each version on comparable tasks (§4.5). For a change in reported trust, compare which claims they say they would rely on and why.
 
 A repaired passage can give later authors an example of direct wording. It shows guards and lists where they serve the reader, without presenting defensive denials, false symmetry or exhaustive-looking catalogues as marks of precision.
 

@@ -6,12 +6,12 @@ section_id: "C.39.RO:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RO/C.39.RO__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.RO — Turn a Construction into a Reusable Operation"
   - "C.39.RO:5 — Archetypal Grounding"
-line_start: 100955
-line_end: 101026
+line_start: 101298
+line_end: 101369
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -44,7 +44,7 @@ Now add a marker with offset 48 milliseconds. Keeping 42.5 leaves a residual of 
 
 That pair rules out every constant shift. What if the editing system can change the correction between markers? Keep the marker tolerance. Try using the midpoint rule separately on consecutive groups of markers. The new question is where to divide the sequence.
 
-**Derive the fewest changes at the markers.** For offset x the allowable interval runs from x − T to x + T. Use §4.5.1 with the gaps where the editor can switch. Track the extreme offsets as you add blocks. With any real shift available, the group works exactly while their difference stays within 2T. Use its midpoint. With restricted settings, keep a shift you can apply inside the intersection.
+**Derive the fewest changes at the markers.** For offset x the allowable interval runs from x − T to x + T. Use §4.5.1 with the gaps where the editor can switch. Track the extreme offsets as you add blocks. With any real shift available, the group works exactly while their difference stays within 2T. Use the midpoint of the two extreme offsets. With restricted settings, keep a shift you can apply inside the intersection.
 
 For 40, 42, 45 and 48 ms in order with T = 3 ms and free switching at every gap, the first three admit 42.5 ms. Adding 48 makes the range too wide even though every adjacent pair fits. Use 48 ms for the last marker. One switch suffices.
 
@@ -74,7 +74,7 @@ Now suppose the original conflicts were just AB and CD. The same allocation work
 
 Suppose we expect one new conflict. The recipient will learn which one before selecting a finished allocation, after the time for preparing new ones. First rule out any possible conflict within a component that would close an odd cycle. If one can arise, no stock of two-session allocations covers it. For conflicts between components use §4.6 with one row per component. Join two rows if a possible conflict could force the components to switch differently. For each column, exchange sessions throughout every component marked 1.
 
-**Can the same catalogue meet two demands at once (§4.6)?** In a test procedure a writer and its matching reader can both use absolute values or both use offsets from a known limit. Give four such pairs the rows `00, 01, 10, 11`. Each column specifies one procedure. All pairs start with absolute values. A 1 switches both members of that pair to offsets. Switching just the writer would leave its reader treating an offset as an absolute value. Each two rows differ in some column. If approval instead allows switching just one writer and its reader per procedure, two procedures would leave two rows untouched. Three switches in three separate procedures, one for each of the first three rows, suffice.
+**Can the same catalogue meet two demands at once (§4.6)?** Start with one comparison at a time. In a test procedure a writer and its matching reader can both use absolute values or both use offsets from a known limit. A test calls for different conventions on two specified pairs. We learn which two before selecting the procedure. Give four such pairs the rows `00, 01, 10, 11`. Each column specifies one procedure. All pairs start with absolute values. A 1 switches both members of that pair to offsets. Switching just the writer would leave its reader treating an offset as an absolute value. Each two rows differ in some column. If approval instead allows switching just one writer and its reader per procedure, two procedures would leave two rows untouched. Three switches in three separate procedures, one for each of the first three rows, suffice.
 
 **What if a change can spread in only one direction (§4.6)?** Suppose instead that switching a pair to offsets requires every later pair to use offsets too. Earlier pairs can still use absolute values. The original columns `0011` and `0101` would distinguish all four pairs, but the second violates the rule. Assume all procedures obeying this rule work and can be approved together. The three columns `0111`, `0011` and `0001` are permitted and sufficient. The first alone separates neighbours one and two, the second alone separates two and three, and the third alone separates three and four. No two permitted columns can cover all three comparisons.
 

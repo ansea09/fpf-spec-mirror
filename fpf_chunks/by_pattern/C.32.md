@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32 — Architecture Candidate Synthesis"
-line_start: 87363
-line_end: 87874
+line_start: 87665
+line_end: 88176
 dependencies:
   - "A.10"
   - "A.15"
@@ -114,11 +114,11 @@ Common exits by claim kind:
 - Use `A.19.CPM` for comparison, `A.19.SelectorMechanism` for set-returning selection, `C.18` and `C.19` for archive, front, and current-pool treatment, `G.5` for selected-set result declaration, `C.11` for local choice, and `C.32.PAD` for a project architecture decision. For audience availability, use `E.24.PUB` for the publication occurrence, form, carrier and bounded use, with `E.17` when a source-backed face and return are needed.
 - `C.30.AD`, `E.17`, `E.24.PUB`, `A.10`, and `B.3` govern architecture-description, publication-face, publication-occurrence, evidence, and assurance claims, respectively.
 
-The first useful output is the small candidate palette. An adequate ordinary account can carry it; `CandidateArchitecturePalette@Project` is an optional working record. Its name introduces no new `U.*` kind, and the record does not establish selection, publication, evidence, assurance or decision authority.
+If the current arrangement settles the question, explain why it suffices. When the recipient needs alternatives, give them a small candidate palette. An adequate ordinary account can carry it; `CandidateArchitecturePalette@Project` is an optional working record. Its name introduces no new `U.*` kind, and the record does not establish selection, publication, evidence, assurance or decision authority.
 
 When several wholes are eligible, use one description per whole and group them by the question, the result sought in use and any limits that apply to all of them (§4, step 1). If you use the form below, fill it once for each described holon. Keep its configurations, current relations and proposed changes together under its `describedHolonRef`. Refer to the linked descriptions as one palette. In an ordinary table you can instead name the whole in each row.
 
-For a first pass, identify:
+If you still need a design, work back from the effect in use to what could produce it. To obtain an alternative, try changing how a contribution reaches the next operation or what that operation needs (§4, step 4). For a first pass, identify:
 
 - one synthesis question, the intended use of the palette and the described holon for each configuration;
 - relevant actual and proposed structures and what they contribute;
@@ -442,14 +442,14 @@ With one fixed setting the plant must anticipate the order. Two schedules, each 
 | Arch | One visible structure, source diagram, functional graph, or organizational arrangement is treated as the architecture. | Ground the holon and architecture question, then coordinate only the selected structures and characteristics that change the candidate. |
 | Onto-Epist | A description artifact, claim, model, role-shaped label, or proposed structure is treated as an obtaining architecture relation or world-side structure. | Keep the holon, obtaining relations, selected structures, modal claim content, source artifact, and candidate change distinct; use each direct subject pattern. |
 | Prag | Building a dossier or searching for every possible design displaces the needed comparison. | Retain the alternatives the next use requires and how each arrangement works. Use rows or a fuller record where helpful. |
-| Did | Formal records or software examples obscure the constructive move for another field. | Show how to work back from a use to a connection, change it and trace the consequences for that use. Include gains, losses, constraints and when to return to the source. Keep the richer record optional. Change the subject or the circumstances in the demonstration when this helps readers see what to establish afresh (§5). |
+| Did | Formal records or software examples obscure the constructive move for another field. | Show how to work back from a use to a connection, change it and trace the consequences for that use. Include gains, losses, constraints and when to return to the source. Keep the richer record optional. If the demonstration supplies a fact the next designer will have to establish, vary it and show which inference must be made afresh (§5). |
 
 ### C.32:7 - Conformance Checklist
 
 | ID | Requirement | Purpose |
 |---|---|---|
 | `CC-C32-1` | The use names one synthesis question and intended palette use. For each configuration it identifies the described holon and the current architecture relations and selected structures that matter to this question. Add ClaimScope or a bounded model-use structure when the synthesis depends on it (§1). | Keeps the palette local without a generic context premise. |
-| `CC-C32-2` | Can the recipient recover what each needed structure contributes to each candidate, under which subject rules and how the contributions fit together? | Prevents one-structure optimization from masquerading as synthesis. |
+| `CC-C32-2` | For each candidate, trace how the structures contribute together. Use the account, the rules of the field and any sources the recipient can consult in time (§4, step 5). Which contributions or connections, if any, still have to be established? | Prevents one-structure optimization from masquerading as synthesis. |
 | `CC-C32-3` | Architecture characteristics and any quality bundles are named before candidate comparison. | Keeps functional demand distinct from architecture trade-offs. |
 | `CC-C32-4` | Each candidate configuration names selected structure changes, expected gain, known loss, and constraint fit. | Makes the candidate actionable. |
 | `CC-C32-5` | Compressed, generated or view-derived candidates carry a source-return condition when omitted distinctions change their receiving use. | Keeps dependent source-use or decision claims tied to recoverable grounds. |
@@ -501,7 +501,7 @@ Architecture practice needs a method between a grounded architecture question an
 
 Use C.32 for the constructive middle: building a small set of candidate architecture configurations whose selected structures, allocations, characteristic trade-offs, known losses, source-return conditions, and patterns for the next questions are explicit.
 
-The same middle repeats during improvement. A later criteria-row change, scale-row change, C.16 reading, C.25 or C.31 pressure change, C.31.ASAP scale-preference change, or C.18 or C.19 front, archive, or retained-alternative relation can reopen C.32 when it changes the architecture-characteristic pressure, the selected structures under stress, or the acceptable loss profile. The practitioner then synthesizes another candidate palette; the trigger does not decide the architecture.
+The same middle repeats during improvement. A later criteria-row change, scale-row change, C.16 reading, C.25 or C.31 pressure change, C.31.ASAP scale-preference change, or C.18 or C.19 front, archive, or retained-alternative relation can reopen C.32 when it changes the architecture-characteristic pressure, the selected structures under stress, or the acceptable loss profile. Check which arrangements would still serve the intended uses. Develop alternatives for a shortfall or a choice the recipient still needs. The trigger does not decide the architecture.
 
 The work is to make architecture content available for a later front, comparison, selected-set result declaration, publication, or decision.
 

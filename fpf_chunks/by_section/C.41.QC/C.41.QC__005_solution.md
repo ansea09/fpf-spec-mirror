@@ -6,12 +6,12 @@ section_id: "C.41.QC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.QC/C.41.QC__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.41.QC — Qualify Checklist Criteria and Checking Means"
   - "C.41.QC:4 — Solution"
-line_start: 109638
-line_end: 109701
+line_start: 109981
+line_end: 110044
 dependencies:
   - "A.10"
   - "C.41"
@@ -52,11 +52,11 @@ Now consider the checker. Could someone produce the signal it accepts while bypa
 
 **Would the same verdict leave different work to do?** One sufficient objection can settle whether to return an item. Before reading the findings, establish which conditions the recipient must restore or preserve. Start with a decisive fault and a way to repair it. Add a second fault that would survive that repair. The verdict can stay the same. What else must the recipient now be able to discover and correct? If detection is under test, leave the location and number of faults for the checker to discover.
 
-Keep the visible failures and the recipient’s resources fixed. Vary which failures one correction would remedy. Give the recipient only the report and the means they will actually have. Can they make the repair in time? Try it and recheck every affected use. Accept a different correction if it meets the same obligations. If following the advice leaves a fault, it fails as a complete prescription. Can the recipient still use the report to find and fix the fault with the information and authority available to them?
+Keep the visible failures and the recipient’s resources fixed. Vary which failures one correction would remedy. Starting from the report and the means the recipient will have, derive a timely repair or find where one could fail (next paragraph). Trace the effect on every affected use. For actual repairs, check what was done and recheck those uses. Accept a different correction if it meets the same obligations. If following the advice leaves a fault, it fails as a complete prescription. Can the recipient still use the report to find and fix the fault with the information and authority available to them?
 
 For a single repair decision, find the permitted corrections that work in each case. If any case has none, better reporting alone cannot save it. Otherwise, group the cases the recipient cannot yet distinguish. A guaranteed repair requires at least one correction common to the whole group. A common correction suffices if the recipient can identify and carry it out in time. If none exists, find what the checker could tell them or what they could still learn themselves in time to make the choice. If they can test and revise, find a first action they can take throughout the group, then choose by what they can tell after it. Test the resulting instructions together on every possible course. Reconsider the earlier choice if it closes a necessary option. [When must the report distinguish the cases?](https://fpf.tools/C.41.QC:5)
 
-Distinguish what the checker could inspect, what it identified, what reached the recipient and what the recipient did (A.10 §4.6b). To credit the report for a successful repair, establish what the recipient used and obtain grounds for what they would have done without it (§4.1). Try the same report with a different recipient when the qualification must travel with it.
+Distinguish what the checker could inspect, what it identified, what reached the recipient and what the recipient did (A.10 §4.6b). To credit the report for a successful repair, establish what the recipient used and obtain grounds for what they would have done without it (§4.1). To extend the qualification, repeat the argument for the knowledge, means and authority of the other recipients. Where actual performance matters, use evidence of their work or obtain a further observation if needed.
 
 **Should we group questions or combine answers?** Recover the effect of each answer on the decision. Can an unrelated success hide a decisive failure? For an equally weighted average, replacing one scored item by several gives the group as many votes as there are items, while every unchanged item keeps one. If that division serves presentation alone, aggregate the contributions within the original condition on its own terms and retain its original weight. Check missing answers, duplicate contributions and any condition with a veto.
 
@@ -68,7 +68,7 @@ Use a direct comparison when it settles the question. For interpretation or rela
 
 Broader reliance may call for representative cases, independent judgement, executable observation or a field trial through [A.3.1.WT](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a31wt---design-and-interpret-a-method-work-trial). Recover what must be independent. Trace the judgements to the observations and those observations to their sources. If a conclusion depends on a second observation at the source, a fresh judgement on the first observation leaves that condition unmet. If it depends on independent judgement, establish how each evaluator reached their answer and what they could learn from one another beforehand (§5).
 
-**Could an improved score conceal a loss?** Find what the performer can change to earn a higher score. Trace which of those changes also preserves each result the recipient needs. Look for a permitted substitution that improves the score and removes one such result. Recover evidence of the work beyond the signal used for selection. For repeated tuning, compare earlier and later results on the same basis (§4.1). Use fresh work from the intended setting to test whether the gain carries over. After editing a rubric, apply both versions to the same work. For each changed verdict, check independently whether the result would serve the intended use and whether it meets any applicable agreement or rule. Identify both newly admitted failures and newly excluded successes on each basis.
+**Could an improved score conceal a loss?** Find what the performer can change to earn a higher score. Trace which of those changes also preserves each result the recipient needs. Look for a permitted substitution that improves the score and removes one such result. Recover evidence of the work beyond the signal used for selection. For repeated tuning, compare earlier and later results on the same basis (§4.1). Establish which grounds for the gain still hold in the intended setting. If transfer depends on actual performance, use evidence from work there independent of tuning, obtaining fresh work where needed. After editing a rubric, apply both versions to the same work. For each changed verdict, check independently whether the result would serve the intended use and whether it meets any applicable agreement or rule. Identify both newly admitted failures and newly excluded successes on each basis.
 
 A stronger second model can help investigate disagreement, but its score needs grounds and does not become ground truth by rank.
 

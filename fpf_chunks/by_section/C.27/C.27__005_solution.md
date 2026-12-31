@@ -6,12 +6,12 @@ section_id: "C.27:3"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27/C.27__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.27 — Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change"
   - "C.27:3 — Solution"
-line_start: 75920
-line_end: 76029
+line_start: 76197
+line_end: 76306
 dependencies:
   - "A.10"
   - "A.3.3"
@@ -99,7 +99,7 @@ Identify resistance such as lag, stored work, queue pressure, coordination cost 
 
 #### C.27:3.2 - Readable Actor and Intervention Boundary
 
-Name the acting system in terms the practitioner can recognize. When the wording attributes a change to someone, separate the evidence of what they did from the grounds for attributing that effect to it ([§4.2](https://fpf.tools/C.27:4.2)).
+Use the names in the plan, procedure or work record. Trace the action to whoever would carry it out or, for work already done, to the system that performed it. If a role name fits several performers, distinguish them where the claim depends on which one acts. When the wording attributes a change to someone, separate the evidence of what they did from the grounds for attributing that effect to it ([§4.2](https://fpf.tools/C.27:4.2)).
 
 If the receiving claim relies on performed Work, identify the actual System actor, recover its A.13 core, and independently admit the dated Work under A.15.1. Add F.6 afterward only when the temporal claim also needs precise assignment-bound attribution.
 
@@ -109,7 +109,7 @@ For a non-system input, name its actual direct relation to the temporal behavior
 
 #### C.27:3.3 - Rhythm, Coasting, and Reversibility
 
-Observed cadence can remain Dyn1. Explaining how effort, coordination or recovery changes the rhythm is Dyn2, even when nobody proposes to intervene.
+Observed cadence can remain Dyn1. From the work whose rhythm matters, pick the events to time and the spacing or order to compare (C.27.TA §4.4). To infer independent initiation, establish what prompted those events. A practice schedule can concern different events altogether. Explaining how effort, coordination or recovery changes the rhythm is Dyn2, even when nobody proposes to intervene.
 
 For coasting, find what can keep the work going after the input changes and for how long. Separate what the work could already draw on at the change from what would still arrive afterwards. If each completion consumes one prepared unit, then by any date completions cannot exceed the initial stock plus replenishment less other withdrawals. At the first date the proposed output exceeds that bound, sustaining it requires another supply or a different method. To test whether output could have continued without replenishment, set replenishment to zero and establish which other withdrawals would still occur. Check the bound throughout, in the actual order of use. A shortfall rules out that course. To rule out coasting on the initial stock, exclude every permitted course. If the bound holds, check what else could have limited the work. When practice or skill sustains the rhythm, establish what preserves or erodes it and what would distinguish its contribution from remaining prompts or commitments.
 
@@ -156,7 +156,7 @@ If the marks cover the required period, the limit held. Include both ends. Sort 
 
 **Is reaching the limit itself a failure?** If the error must stay strictly below `B`, use the same two curves. Now each reading with `u < B` covers only the open interval `(s − R, s + R)`. That reading’s upper bound reaches `B` at either end. Check the ends of the required period and every point where two open intervals just meet. Unless another reading covers it, even one uncovered instant admits failure. If the lower curve reaches or exceeds `B` anywhere in the period, failure is certain. Otherwise that curve still gives a possible pass.
 
-Compare two possible histories in [§4.5](https://fpf.tools/C.27:4.5). What extra reading could rule one of them out?
+To distinguish two possible histories, look for a time when they give different values. Would the proposed observation, with its actual precision, separate them? To judge the whole period, check the remaining histories against the limit again. Compare the histories in [§4.5](https://fpf.tools/C.27:4.5). What extra reading could rule one of them out?
 
 **Back to the work.** A later observation can settle what happened earlier. To find out how long the operator could justify continuing at the time, keep only reports usable by the choice and allow for how long it takes to act ([C.27.RTA §4.4.1](https://fpf.tools/C.27.RTA:4.4.1)). Follow the same readings into [the operator’s choice](https://fpf.tools/C.27.RTA:5.2).
 

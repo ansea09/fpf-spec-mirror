@@ -6,12 +6,12 @@ section_id: "C.30.ASV:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.ASV/C.30.ASV__007_bias-annotation.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.30.ASV — Architecture Structural View Adequacy (ASV)"
   - "C.30.ASV:6 — Bias-Annotation"
-line_start: 84515
-line_end: 84528
+line_start: 84815
+line_end: 84828
 dependencies:
   - "A.1"
   - "A.10"
@@ -73,7 +73,7 @@ The following risks concern structural descriptions and their use in architectur
 | Viewpoint-kind conflation | Keep selected structure kind, viewpoint episteme P, catalogue L, local family declaration, `U.ViewpointRef`, candidate description E, and conformance relation separate. |
 | TEVB mutation bias | Reuse only references from a materialized project-local TEVB declaration when their resolved P rules fit; do not treat E.17.2's template or a `VF.TEVB.ENG` spelling as a current family value. |
 | Check-only bias | Every failed conformance check gives a repair action or use of an applicable pattern. |
-| Didactic-thinning risk | The pattern starts with triage and action, not taxonomy alone. |
+| Didactic-thinning risk | Try a change the reader must assess. Can the description distinguish arrangements that warrant different answers (§4.8)? |
 
 This checklist verifies the preceding guidance after the practitioner has chosen the repair action; it is not a required project control form and not a substitute for the card, note, description, conformance relation, or repair guidance above.
 

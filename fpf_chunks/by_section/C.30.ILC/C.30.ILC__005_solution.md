@@ -6,12 +6,12 @@ section_id: "C.30.ILC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.ILC/C.30.ILC__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.30.ILC — Cross-Scope Architecture Residual Triage"
   - "C.30.ILC:4 — Solution"
-line_start: 85091
-line_end: 85230
+line_start: 85391
+line_end: 85530
 dependencies:
   - "A.10"
   - "A.22"
@@ -144,7 +144,7 @@ For a necessary exchange, compare the earliest possible completion with the late
 
 **Multilevel optimization boundary.** Identify what improves for one part or use and what could get worse for another or for the whole. Compare the effects under the same operating conditions. You can discover a conflict before you know which design to prefer or whether one objective will serve all the participants. Trace how the model relates the scales or uses (§2). Check what you can establish for one from results for the other and what remains open. If you group detailed states in a model, compare states in the same group. Vary what the grouping leaves open, keeping to possible combinations. Could the parts still meet their limits together? If the answer differs, look for the missing fact in the arrangement itself. For a shared limit at each instant, recover which contributions could coincide (§5.3). If the answer is the same throughout each group, explain why and show how to obtain it from the grouped data (C.29.1 §4.4). Retain an adequate domain treatment directly. Use C.29 when formulation, transfer or reliance remains unresolved; its `MLU.Description@MultilevelLearningFrustration` form is optional unless the receiving interface requires it.
 
-**Does an earlier constraint still matter?** A choice at one scale can affect which arrangements another part of the system can reach later. Identify what was constrained, when and where the effect could persist. Compare courses with and without that early constraint, starting from comparable conditions. After lifting it, give both the same subsequent opportunities. Compare the later differences with the variation seen when repeating the same treatment. If the paths still differ, find what carries the effect forward and whether the participants can change it. Distinguish a difference that lasts over the observed period from loss of every route to the required result. The latter calls for the argument in [§4](https://fpf.tools/C.30.ILC:4) over all the permitted continuations ([§5.1](https://fpf.tools/C.30.ILC:5.1)).
+**Does an earlier constraint still matter?** A choice at one scale can affect which arrangements another part of the system can reach later. Identify what was constrained, when and where the effect could persist. Compare courses with and without that early constraint, starting from comparable conditions. At release, keep every difference that can affect the next step, including retained settings. Apply the same subsequent rules and external opportunities to each resulting state. Follow the permitted continuations to the outcome in question. If all later possibilities depend only on this state and the subsequent rules and opportunities, equal states give the same possibilities. Different states may still allow the same outcome. For an observed effect, compare the later differences with the variation in records of repetitions under the same treatment. If the paths still differ, find what carries the effect forward and whether the participants can change it. Distinguish a difference that lasts over the observed period from loss of every route to the required result. The latter calls for the argument in [§4](https://fpf.tools/C.30.ILC:4) over all the permitted continuations ([§5.1](https://fpf.tools/C.30.ILC:5.1)).
 
 To represent a conflict in a multilevel model, locate each structure in the work. Specify which part or whole, scope of use, range of scales or step in grouping it concerns. Show how the interaction there enters the terms that connect levels of the mathematical model. Use `C.31.ASAP` when arguing from this analysis that one architecture is preferable at a given scale or over a range of scales. The argument might hinge on the range of scales, an RG or coarse-graining relation, what you can still infer after grouping or what the grouping hides, or the rate at which a loss changes with scale. Use C.29 for any remaining mathematical formulation, transfer or reliance question.
 
@@ -169,7 +169,7 @@ Stop the C.30.ILC use at the residual and first admissible move. If the case is 
 
 `C.30.ILC` handles architecture-specific recognition: whether the conflict or residual is borne by declared composition scales or declared scopes within a selected structure. Such a residual may concern allocation, interfaces, control rates, work reuse, evidence reuse, scale windows, or coarse-graining loss. Structural views may help describe the selected structure and locate the residual. `C.30.ILC` is a triage and architecture-move pattern, not an ethical mediation pattern.
 
-**Which change does the conflict suggest?** Match the connection that limits the result to the first intervention worth investigating ([§5.3](https://fpf.tools/C.30.ILC:5.3)).
+**Which change does the conflict suggest?** Trace each result back to the choices that could still secure it (§4). If a local choice meets all the demands together, consider it first. Otherwise check what the shared connection rules out before proposing to change it ([§5.3](https://fpf.tools/C.30.ILC:5.3)).
 
 | Cue | Admissible architecture move | Non-admissible overread |
 |---|---|---|

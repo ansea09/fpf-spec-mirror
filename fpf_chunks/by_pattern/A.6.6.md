@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.6.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.6 — Base Declaration Discipline: Say What Something Depends On"
-line_start: 28209
-line_end: 28649
+line_start: 28472
+line_end: 28912
 dependencies:
   - "A.10"
   - "A.14"
@@ -45,7 +45,7 @@ keywords:
 
 **Use this pattern when** a sentence says that one thing is calibrated to, based on, attributable to, constrained by, or otherwise usable relative to another, and the relation is still hidden by words such as *anchor*, *support*, *ground*, or *based on*.
 
-**First useful move.** When a broad word hides the relation, check what the passage says about each item and how it connects them (§4.7). For a claim of dependence, name the dependent and base, state the direct relation in an ordinary sentence, and apply that relation's own predicate to the current facts. Stop when this readable assertion answers the receiving question.
+**First useful move.** When a broad word hides the relation, check what the passage says about each item and how it connects them (§4.7). If a conclusion depends on a rule, follow the derivation or the choice of criterion back to the content used (§4.4a). For a direct relation, name the dependent and base, state the relation in an ordinary sentence, and apply its predicate to the current facts. Stop when this readable assertion answers the receiving question.
 
 **What goes wrong if missed.** An umbrella word hides the relation kind or reverses its participants. At the opposite extreme, a simple assertion is expanded into slots, witnesses, editions, and a new record even though no later use needs them.
 
@@ -97,7 +97,7 @@ Typical failure modes this pattern is designed to eliminate:
    Evidence, pins, certificates, or proofs are treated as “the base”, even when they are only witnesses for a base relation (or conversely: a base is treated as a mere witness).
 
 4. **Scope/time collapse.**
-   A time-dependent assertion leaves its interval or temporal rule unclear, so readers cannot tell which case it covers.
+   A time-dependent assertion admits different intervals or temporal rules. Check whether an occasion falls within one and outside another, given the dates and conventions available to the reader.
 
 5. **`Γ_time` used as a proxy for freshness.**
    Authors treat `Γ_time` as “freshness” or “evidence decay”, collapsing TimePolicy with witness-timespan/freshness predicates.
@@ -139,7 +139,7 @@ Name the thing whose interpretation or use is at issue. If the basis is unclear,
 
 > `Thermocouple channel TC-17 was calibrated against CalStd-2025-09 on ITS-90 for rig R3.`
 
-The channel and the reference standard `CalStd-2025-09` are the participants. ITS-90 names the temperature scale. Test `calibratedTo` under the rule for that rig. For a question about the scale alone, establish the calibration on that scale. Stop when the direct result answers the question.
+The channel and the reference standard `CalStd-2025-09` are the participants. ITS-90 names the temperature scale. Test `calibratedTo` under the rule for that rig. If asked only which scale the statement names, you can answer directly. To establish calibration on that scale, check the comparison with the standard and how it yields a measurement result (§5.1). Stop when the direct result answers the question.
 
 Add a qualifier only when it changes the direct assertion or a named receiving use:
 
@@ -213,7 +213,7 @@ A basis-family analysis is a separate, optional C.2.1 episteme opened only for a
 
 #### A.6.6:4.4.1 - Perspective and voice
 
-State both participants and direction. For calibration against a named standard, retain `TC-17 was calibrated against CalStd-2025-09`. Add notation where useful. Wording from the base side can preserve the direction. Any inverse relation needs its own definition.
+State what depends on what, whichever end you mention first. To check a paraphrase, put the participants back into the original predicate in their assigned places. Does it still say the same thing under the same conditions? Add notation where useful. Any inverse relation needs its own definition.
 
 #### A.6.6:4.5 - Lexical discipline
 
@@ -270,7 +270,7 @@ When umbrella wording leaves the relation unclear, start with the action, proper
 | “This description is about X” | **Ordinary aboutness** under A.7/C.2.1 | description episteme and its EntityOfConcern X; aboutness alone does not establish a source-to-receiving construction | the source or describing relation required by the use |
 | “Construct a view of the same entity” | **Viewing arrow** under A.6.3 | separately identified source and receiving epistemes, the same EntityOfConcern, and the construction rule | viewing pins |
 | “Retarget a description to another entity” | **Retargeting arrow** under A.6.4 | separately identified source and receiving epistemes with different EntitiesOfConcern, and the retargeting arrow `r` | `r`; a separate assertion `q` for a named receiving use, and a current-case judgement when that case is evaluated |
-| “Allowed only under policy P” | **Constraint or affirmative permission** (`constrainedBy`, `permittedUnder`) | Identify the proposed use and the condition the rule imposes. For permission, establish which beneficiary may do what, in which scope and when. | the applicable rule and facts that satisfy it, including a current grant or the required party’s assent when the rule calls for it (`A.2.8.PER`) |
+| “Allowed only under policy P” | **Constraint or affirmative permission** (`constrainedBy`, `permittedUnder`) | Identify the proposed use and the condition the rule imposes. “Only under P” makes P necessary. Look for what suffices to grant the permission. For permission, establish which beneficiary may do what, in which scope and when. | the applicable rule and facts that satisfy it, including a current grant or the required party’s assent when the rule calls for it (`A.2.8.PER`) |
 | “Property belongs to object” | **Attribution / aboutness** (`attributedTo`, `aboutEntity`, `characterises`) | dependent: property/abstraction; base: object | observation/derivation witnesses |
 | “This expression means … in this source” | **Source-local meaning lane** (F.0.1; F.17 only when a durable address or basis relation is needed) | local expression and local-sense claim | source passage and, when current, an obtaining basis relation |
 
@@ -300,7 +300,7 @@ If the sentence is not basedness, use the matching ontology:
 | a mathematical representation supports an inference | Match the mathematical objects and operations to the work. Trace the conclusion back to a relation it depends on. Check that the corresponding relation holds in the direction needed. Try changing the situation while keeping the representation fixed. Check which conclusions still follow. Use C.29 for that comparison, C.26 only for its quantum-like/contextual-model case; F.9 only for a separately obtaining correspondence between local sense cells; the direct mathematical pattern for the mathematical object or rule |
 | something enables work | Trace the action back to what the performer could use at the time. Show how it made the action possible. To claim it was indispensable, rule out other ways of performing the action in that situation. |
 | a participant offers or provides help | say whose intended result the offer or contribution serves, what the participant proposes or provides, and what remains with the recipient if they have a choice or work to do. Ordinary wording can convey the whole relation. |
-| a file, section, packet or companion helps a reader | Name the step the reader needs to understand and what the passage shows. An observation or argument in it needs its own grounds (E.7 §4.1). Use E.11 for publication design or E.17 for views. |
+| a file, section, packet or companion helps a reader | Identify the step the reader needs. Derive it with the passage and the assumed preparation. To show the passage is needed, rule out other available ways to obtain that step. For an actual effect on the reader, look first at evidence of their work and the help available. An observation or argument in it needs its own grounds (E.7 §4.1). Use E.11 for publication design or E.17 for views. |
 | a source, model, diagram, or view describes something | A.7, C.2.1, E.17, and the direct describing or source-use relation |
 
 Do not create `SupportRelation`, `SupportBasis`, `SupportRecord`, `validatedBy`, or `verifiedBy` as a fallback. Work, a result episteme, its carrier, provenance, evidence use, and later reliance remain separate.
@@ -339,7 +339,7 @@ Stop with the short evidence-use statement when it answers the question. No `val
 
 #### A.6.6:5.3 - Structural archetype: constructive grounding of a model edge
 
-Suppose the publication agreement applies B.3.5 to the assertion “A componentOf B”. A diagram shows this structural edge as obvious. No reader can recover the construction trace from it. A direct assertion of parthood can suffice for another use. Here the agreement also calls for the trace.
+Suppose the publication agreement applies B.3.5 to the assertion “A componentOf B”. The diagram records just the part, the whole and the edge. Different constructions can give that same edge. Without a rule or a link selecting the actual trace, the diagram alone leaves it open. A direct assertion of parthood can suffice for another use. Here the agreement also calls for the trace.
 
 Follow the assertion about the edge to its `tv:groundedBy` link or search the assembly records for the stated part and whole. Check that the current trace describes their construction in the form required for this assertion (B.3.5 §4, S‑3). If the trace remains unavailable, retain that gap and stop the dependent assurance claim. For illustration, suppose `ComposeCAL#c17` is recovered and the case facts satisfy the grounding predicate for `Edge:componentOf#17`. Here `Edge:componentOf#17` names the assertion. Under B.3.5 link this assertion through `tv:groundedBy` to the current C.2.1 construction account (`sum` or `slice` as applicable) and declare `tv:validationMode=axiomatic`. A short statement can record the link. For a stable edition of the grounding assertion with its qualifiers, a publisher can use the following form.
 
@@ -419,7 +419,7 @@ An A.6.6 use conforms when the checks for its selected branch pass:
 The recurring ambiguity is not “how to attach”, but which direct relation is being asserted between which participants. A readable relation-specific sentence exposes that answer; an optional declaration can then preserve it for a named reuse.
 
 **Why keep the direct relation, assertion, and evidence separate.** The relation's predicate determines whether the world-side fact obtains. A C.2.1 episteme may affirm or deny it under the polarity test, and A.2.4/A.10 may support reliance on that assertion. Conflating these objects lets a record or carrier stand in for truth.
-A base is a participant in the selected direct relation. Evidence or other supporting material justifies an assertion only through its own direct relations. Conflating the two makes both reasoning and audit unreliable.
+In a direct base relation, the base is a participant. In §4.4a the selected rule content is a parameter of a claim about a derivation or evaluation. Showing that the rule warrants the conclusion establishes a possible basis. To say that the author used it, look for evidence of that choice in the argument or records.
 
 **Why add scope and `Gamma_time` conditionally.** They are required when the direct predicate or receiving use changes across extent or time. Adding them everywhere hides the ordinary relation behind a universal qualifier form.
 Recover extent and time from the direct relation and the receiving use. An already clear interval or temporal rule needs no duplicate field; an implicit current or latest that leaves the intended case ambiguous does.

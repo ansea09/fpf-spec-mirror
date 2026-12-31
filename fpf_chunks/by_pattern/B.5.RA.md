@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.RA.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.RA — Recover an Argument for Use"
-line_start: 54352
-line_end: 54740
+line_start: 54621
+line_end: 55009
 dependencies:
   - "B.5"
   - "B.5.MPC"
@@ -154,7 +154,7 @@ The selected structure can be used for criticism. An answer may require changing
 
 Turn the scheme's **critical questions** into questions about this case. For expert opinion, ask about relevant competence, the domain of the claim, the statement made, reliability, disagreement and the underlying evidence. Select questions whose answers could change this use, and add a question exposed by the circumstances even if it is absent from the standard list. Name what answer or evidence would resolve the concern.
 
-Compare the scope of the reported assessment with the configuration now at issue (§5.3). Use a confirmed match, seek evidence for an extension or limit the claim to what was assessed.
+When relying on an assessment, compare what was assessed and under which conditions with what you need to establish here (§5.3). Use a confirmed match, seek evidence for an extension or limit the claim to what was assessed.
 
 To construct a question rather than repeat a catalogue, isolate a consideration carrying the inference and ask both what supports its application here and what could make that application fail. Seek the relevant facts on both sides; do not invent adverse evidence to fill the second answer. Add a contextual consideration when its absence could change the conclusion, such as whether the tested configuration is available. Explain how the answers affect support in this case; they are not votes.
 
@@ -170,7 +170,7 @@ An objection also needs grounds. A question can expose an unsupported premise wi
 
 Return the strongest conclusion the surviving grounds justify for the intended use, with an unresolved condition when necessary. Apply B.5.RR to a changed premise or inference condition and follow its affected dependents. Keep a sufficient alternative that survives. If no adequate route remains, obtain the missing ground, narrow the conclusion or leave it unresolved. A map and a familiar scheme organize this work; the subject reasoning determines what follows.
 
-When this is your own draft, use the exposed gaps to obtain grounds, alter the argument or narrow the conclusion before rewriting the prose. In a joint reading, compare the claims and links on which the participants differ; agreement on the drawing is neither agreement with the conclusion nor evidence that it is true. Ask each reader what in the text supports their interpretation, and revise the account or keep the difference explicit.
+When this is your own draft, use the exposed gaps to obtain grounds, alter the argument or narrow the conclusion before rewriting the prose. In a joint reading, compare the claims and links on which the participants differ; agreement on the drawing is neither agreement with the conclusion nor evidence that it is true. For each disputed reading, show which words and shared premises would support it and work out what follows. If the passage leaves a step open, ask whoever inferred that step what else they relied on. Revise the account or keep the difference explicit.
 
 Learning to do this reliably can require practice with feedback; a completed map or a worked example does not establish that capability.
 
@@ -395,7 +395,7 @@ Treat their term-matching and layout rules as search aids, not universal inferen
 
 **Bounded method choice.** If a reader can restate the conclusion but cannot use it under a changed condition, recover the inference that consumes that condition and what relies on it. Open a supporting lemma when its meaning, conditions or justification matter to this use. A separate request to validate the proof can require checking the lemma even when its application is clear.
 
-Check the entire argument when its correctness is the question. The drawing-recovery case extends the dependency method to a practical inference without treating mathematical proof as the sole form of reasoning. Reconsider this recovery approach if prepared readers repeatedly cannot recover why the decisive inference works, while another explanation or reading method enables the same use with comparable effort.
+Check the entire argument when its correctness is the question. For a practical inference, recover which contributions must be available together and what warrants relying on them for the intended use (§§4.3–4.4). In §5.2 this distinguishes counting copies from establishing that a drawing can be opened. Reconsider this recovery approach if prepared readers repeatedly cannot recover why the decisive inference works, while another explanation or reading method enables the same use with comparable effort.
 
 [Baumtrog's *Designing Critical Questions for Argumentation Schemes* (2021)](https://doi.org/10.1007/s10503-021-09549-z) contributes paired inquiry into support and possible failure. This pattern adopts that practical move without requiring his complete scheme design.
 

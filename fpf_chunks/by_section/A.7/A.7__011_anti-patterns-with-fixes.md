@@ -6,12 +6,12 @@ section_id: "A.7:9"
 section_title: "Anti‑patterns (with fixes)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.7/A.7__011_anti-patterns-with-fixes.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.7 — Distinction: Repair Conflations of FPF Objects (Clarity Lattice)"
   - "A.7:9 — Anti‑patterns (with fixes)"
-line_start: 30395
-line_end: 30437
+line_start: 30658
+line_end: 30700
 dependencies:
   - "A.1"
   - "A.10"
@@ -51,7 +51,7 @@ keywords:
    **Fix:** Name the acting System and direct behaviour or Work first. Add the local kind, assignment, Method, or Capability only when that stronger claim is current; none of them acts.
 
 2. **Episteme‑as‑system** — “the model routed traffic” when “model” denotes an episteme rather than the deployed acting System.
-   **Fix:** Name the System that used the episteme; keep recoverable deployed-System shorthand when that is the intended referent. Add Work, carrier, assignment, evidence, or source details only when the receiving claim uses them.
+   **Fix:** Trace the reported action to its possible performers (§5.4). Attribute it only as far as the facts warrant. Keep recoverable deployed-System shorthand when that is the intended referent. Add Work, carrier, assignment, evidence, or source details only when the receiving claim uses them.
 
 3. **Missing performed-occurrence claim** — a receiving decision needs facts about actual Work but receives only Method, description or Capability claims.
    **Fix:** Admit and state that Work under the basis in :2. An ordinary action sentence or design-time distinction diagram needs no invented Work identity.
@@ -80,7 +80,7 @@ keywords:
     **Fix:** Identify the Description episteme through C.2.1 and keep specification use and publication separate. State any authoring, measurement, observation, model, source-use, representation or refinement relation needed by the claim. An asserted dated build, render or upload Work uses the basis in :2; the publishing System acts on carriers.
 
 12. **Form-first MethodDescription** — “this is an SOP/algorithm/script, therefore it is a MethodDescription.”
-    **Fix:** Identify the C.2.1 episteme, resolve one admitted Method as its EntityOfConcern, and find at least one substantive way-of-doing claim; otherwise retain only the source cue.
+    **Fix:** Identify the C.2.1 episteme, resolve one admitted Method as its EntityOfConcern, and find at least one substantive way-of-doing claim. If the test fails, keep what is established, such as a direct reference to the Method or a claim about its author (§5.3).
 
 13. **Mandatory description hop** — a Method identifier or receiving `methodRef` is forced through a document or description edition.
     **Fix:** Resolve designation and the receiving reference directly to the Method under their effective ReferenceScheme discipline; cite `methodDescriptionRef` separately only when its claims are used.

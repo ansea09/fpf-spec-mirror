@@ -6,12 +6,12 @@ section_id: "E.17:15"
 section_title: "Manager’s one‑page review (copy‑paste)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17/E.17__018_manager-s-one-page-review-copy-paste.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.17 — Multi‑View Publication Kit"
   - "E.17:15 — Manager’s one‑page review (copy‑paste)"
-line_start: 133693
-line_end: 133696
+line_start: 134156
+line_end: 134159
 dependencies:
   - "A.10"
   - "A.15.4"
@@ -47,5 +47,5 @@ keywords:
 
 ### E.17:15 - Manager’s one‑page review (copy‑paste)
 
-> We publish the expressions current readers need, using the selected forms, each tied to the same recoverable source and a separate bounded-use declaration, with material omissions visible and no added claims. A selected episteme exposed through a face is a `U.View` only through E.17.0 conformance; publication occurrence, form, carrier, work, evidence, gate, assurance, and release remain separate. Exact identities and formal witnesses appear only when the receiving use depends on them.
+> We publish the expressions current readers need, using the selected forms, each tied to the same recoverable source and a separate bounded-use declaration, with material omissions visible and no added claims. Before issuing them, try what readers must do, separately or together, with what they can consult in time (§5.6). A selected episteme exposed through a face is a `U.View` only through E.17.0 conformance; publication occurrence, form, carrier, work, evidence, gate, assurance, and release remain separate. Exact identities and formal witnesses appear only when the receiving use depends on them.
 

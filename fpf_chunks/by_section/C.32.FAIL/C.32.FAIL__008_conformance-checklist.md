@@ -6,12 +6,12 @@ section_id: "C.32.FAIL:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.FAIL/C.32.FAIL__008_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.FAIL — Architecture Failure Recognition and Repair"
   - "C.32.FAIL:7 — Conformance Checklist"
-line_start: 92504
-line_end: 92515
+line_start: 92806
+line_end: 92817
 dependencies:
   - "A.10"
   - "A.13"
@@ -70,7 +70,7 @@ keywords:
 | `CC-C32.FAIL-2` | The affected object, described holon, concern, repair use and available observations or unresolved questions are recoverable, with claim, scope or qualification window when material. | Prevents source wording or a generic context field from replacing object recovery. |
 | `CC-C32.FAIL-3` | A mistaken inference is stated when it explains the failure and changes the repair. | Makes the failure precise enough to repair. |
 | `CC-C32.FAIL-4` | The applicable subject definition or test is used when needed; a locator is supplied when the receiving user needs it. | Keeps architecture, lens, work, evidence, assurance, and decision claims distinct. |
-| `CC-C32.FAIL-5` | The repair action changes architecture handling. | Prevents warning-only rows. |
+| `CC-C32.FAIL-5` | The cue identifies what to investigate or change first and why. | Prevents warning-only rows. |
 | `CC-C32.FAIL-6` | The stop condition or pattern for the next question is named. | Keeps the cue lightweight and composable. |
 | `CC-C32.FAIL-7` | New cue rows name the architecture object, first repair action, and stop or pattern for the next question. | Prevents warning-bank inflation. |
 

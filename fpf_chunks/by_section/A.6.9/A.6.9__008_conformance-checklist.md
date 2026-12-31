@@ -6,12 +6,12 @@ section_id: "A.6.9:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.9/A.6.9__008_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.9 — Cross-Context Sameness Disambiguation - Restoring the claim behind \"same\", \"equivalent\", and \"align\" (RPR-XCTX)"
   - "A.6.9:7 — Conformance Checklist"
-line_start: 29377
-line_end: 29400
+line_start: 29640
+line_end: 29663
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -59,7 +59,7 @@ keywords:
 
 A repaired sentence or boundary statement conforms iff:
 
-1. **Concrete action.** The reader can say what object, comparison, substitution, translation, publication, or other action is at issue.
+1. **Concrete action.** Use the wording and available conventions to identify the object and any intended comparison, substitution, translation, publication or other action. If different readings still fit, check what each warrants at the first use (§4).
 2. **Use the applicable subject rule.** Recover only the reference-scheme, scope, grounding, time, project, viewpoint, representation, structure, subject-relation, identifier, system-role or Work claim actually made. A clear ordinary statement does not require all those neighboring objects.
 3. **Endpoints.** Every Bridge candidate uses two F.17 cell addresses resolving values.
 4. **No context proxy.** Semantic bounded context is the Plain local interpretation basis recovered from the endpoint projection; it is not a project situation, model-use structure, scope, grounding, time, viewpoint, identity, or direct relation participant.

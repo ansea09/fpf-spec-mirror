@@ -6,12 +6,12 @@ section_id: "C.16.P:8"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.P/C.16.P__010_bias-annotation.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.16.P — Restore Precision to Characteristic and Scale Wording"
   - "C.16.P:8 — Bias-Annotation"
-line_start: 67385
-line_end: 67392
+line_start: 67658
+line_end: 67665
 dependencies:
   - "A.17"
   - "A.18"
@@ -34,6 +34,6 @@ keywords:
 | Bias | Symptom | Correction |
 | --- | --- | --- |
 | Scalar verdict bias | `strong`, `weak`, `robust`, or `high` is used as a verdict without characteristic, scale, and comparison reference. | Recover the intended construction and its basis, state a supported narrower gain, or leave the characterization unresolved. |
-| Proxy promotion bias | An indicator, metric, score, or benchmark result is treated as the thing indicated. | Name the direct indicator relation, any proxy relation and distortion risk used by the claim, admissible use, and subject pattern for any wider claim. |
-| Gate-by-number bias | A threshold or score is treated as release, readiness, proof, or decision authority. | Recover the threshold rule and cite the gate, assurance, decision, or release pattern that governs the use. |
+| Proxy promotion bias | An indicator, metric, score, or benchmark result is treated as the thing indicated. | Trace how the indicator is obtained and how it bears on the property. Could the same indication support different answers to the intended question? State what the relation warrants, including any risk of distortion. Check any wider claim under its own method. |
+| Gate-by-number bias | A threshold or score is treated as release, readiness, proof, or decision authority. | Establish what the threshold test settles under the applicable rule. Which other grounds or decisions does the claim require? Apply the method for that claim (§6). |
 

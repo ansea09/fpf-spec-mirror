@@ -6,12 +6,12 @@ section_id: "F.12:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.12/F.12__001_intro.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.12 — Evaluate Promise Fulfilment from Work Evidence (Service Acceptance)"
   - "F.12:intro — Intro"
-line_start: 149594
-line_end: 149607
+line_start: 150050
+line_end: 150063
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -51,7 +51,7 @@ keywords:
 
 ## F.12 — Evaluate Promise Fulfilment from Work Evidence (Service Acceptance)
 
-**“Judge a promise from what happened, in a stated window, with evidence that bears on the promised outcome.”**
+**“Use the applicable terms to decide which cases and period count. Check what the evidence establishes about performance or availability. While the recipient had the right to choose, could the provider follow one rule that honoured every permitted choice, given the preparations already made and what it could tell at each step (§4)?”**
 
 **Type:** Architectural pattern.
 

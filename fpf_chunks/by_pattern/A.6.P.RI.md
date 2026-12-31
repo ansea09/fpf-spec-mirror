@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.P.RI.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.P.RI — Recover Agent-Relative References for Action"
-line_start: 25024
-line_end: 25219
+line_start: 25287
+line_end: 25482
 dependencies:
   - "A.6.3.RT"
   - "A.6.4"
@@ -56,7 +56,7 @@ Copied words can refer to a different person, place or occasion for a new recipi
 
 ### A.6.P.RI:4 - Solution
 
-Recover the source reference, establish the receiving purpose, then derive only the interpretation or instruction that those conditions support.
+Try passing the words on unchanged. Where the reading could shift, recover the source reference, establish what the recipient must report, achieve or repeat, then derive only the interpretation or instruction that those conditions support.
 
 #### A.6.P.RI:4.1 - Find the expression whose reference matters
 
@@ -72,7 +72,7 @@ Establish the source participant and only the conditions needed to interpret the
 
 C.2.1 supplies the distinction between the content and the rules used to designate its objects and interpret its expressions. Use the available records, communication setting or the participant's clarification to recover those values. A timestamp or sender field helps only if it identifies the relevant occurrence or speaker.
 
-Keep unknown conditions visible. Where several interpretations permit the same safe continuation, that continuation may proceed without settling every detail. Where they lead to materially different actions, obtain the missing condition or give the conditional alternatives instead of silently selecting one.
+Keep unknown conditions visible. If one safe continuation serves the task under every interpretation still possible, it can proceed without settling every detail. If none does, or the task calls for identifying the referent itself, obtain the missing condition or give the conditional alternatives.
 
 #### A.6.P.RI:4.3 - Find out what the recipient has to report, achieve or repeat
 
@@ -107,11 +107,11 @@ Before acting, check what the recipient is authorised to do under the rules that
 
 #### A.6.P.RI:4.6 - Check the difference that could defeat the transfer
 
-Vary one relevant condition, such as orientation or organization. To separate receiver and time effects, change the receiver on the same date, then change the date for the original receiver. Finally check the actual receiver at the time of use. Would the action still serve its purpose? Use a small safe case if needed.
+Vary a condition the reference depends on, such as orientation or organisation. Where possible, compare recipients on the same occasion and occasions for the same recipient. Check joint changes too. Derive what the instruction directs the actual recipient to do at the time of use. Would that serve the purpose (§§4.3–4.5)? Cover every combination claimed. One mismatch can refute the transfer. A small safe trial may help where existing evidence leaves performance in doubt.
 
 If unchanged wording now directs the recipient to the wrong action, check the reference and purpose. If the recipient understands the action but cannot perform it, look for missing capability or support.
 
-Stop once the recipient can proceed or knows which condition blocks the work. An ordinary clarification can suffice. Keep a written rule when later uses need it.
+For the instruction, stop once you have shown how the recipient can proceed with the available means or identified the condition blocking that use. For a claim that the recipient actually understood or acted, look for evidence in the exchange or work. An ordinary clarification can suffice. Keep a written rule when later uses need it.
 
 ### A.6.P.RI:5 - Archetypal Grounding
 
@@ -199,7 +199,7 @@ The practice question is how an explicit shared account becomes usable by an age
 
 **Adapt the distinction between common descriptions and agent-relative use.** [Partridge and colleagues, Ontology then Agentology (2018)](https://biblio.ugent.be/publication/8547739), §§2–4 and Figure 2, distinguish the reusable form of an account from its agent-dependent content and add a link identifying the system itself. This supports the self-identification required in §§4.2 and 4.5. It is a conceptual source, not evidence about human learning or current robot performance.
 
-Section 4.3 adds a choice that self-identification leaves open. In §5.1, a person moving a crate can follow the direction the speaker indicated or move it to their own left. This pattern develops the test for which task the instruction assigns.
+Section 4.3 adds a choice that self-identification leaves open. Read the assignment for what must stay fixed. If the result is fixed, work back to an action that can achieve it from the new position. If the relative rule is fixed, apply it from there and check what result that would give (§5.1).
 
 **Reuse representation and retargeting methods under their own conditions.** A.6.3.RT is sufficient when the receiving use needs only a representation change under already available bindings. A.6.4 is needed when the independently identified EntitiesOfConcern differ.
 

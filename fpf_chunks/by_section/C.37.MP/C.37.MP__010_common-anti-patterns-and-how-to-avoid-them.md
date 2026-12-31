@@ -6,12 +6,12 @@ section_id: "C.37.MP:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MP/C.37.MP__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.37.MP — Maintain a Method Representation Profile"
   - "C.37.MP:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 95301
-line_end: 95312
+line_start: 95603
+line_end: 95614
 dependencies:
   - "A.10"
   - "A.3.1"
@@ -27,7 +27,7 @@ keywords:
 | Anti-pattern | Repair |
 | --- | --- |
 | “This diagram is the Method.” | Name the Method or candidate account, current description edition, subject result, claim, and use boundary. |
-| “Everyone should use the canonical process map.” | Make another row for every receiver/action pair and expose only its required Method claims and stops. |
+| “Everyone should use the canonical process map.” | Follow each user to a choice or stop. Vary what the map omits and check the effect on the action and its grounds (§4.1, step 3). Keep a shared map where it serves, and supply what any particular use still needs. |
 | “Every project, process, and case account must be a view of one Work.” | Recover each direct subject first. Preserve one admitted Work where the claims concern it; keep unlike subjects and their needed correspondences explicit. |
 | “The current publication proves this row may be used.” | Record publication as an availability fact; establish the required subject and reliance grounds and the receiving rule's conditions on this use. |
 | “The planned trial is already visible as performed process Work.” | Retain a WorkPlan representation until Work exists and satisfies the direct view or Work criterion. |

@@ -6,12 +6,12 @@ section_id: "B.1.1:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.1/B.1.1__011_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.1.1 — Dependency Structure and Relation Grounding"
   - "B.1.1:9 — Consequences"
-line_start: 46911
-line_end: 46914
+line_start: 47180
+line_end: 47183
 dependencies:
   - "A.1"
   - "A.10"
@@ -31,5 +31,5 @@ keywords:
 
 ### B.1.1:9 - Consequences
 
-The same representation can support several checks when users can recover the relation meant in each. To explain what the whole depends on, show these meanings in the diagram or alongside it. The cost may include separate views, a C.29 comparison or investigation of a previously hidden supplier.
+To find out what a change leaves possible, try to build the required results using the remaining inputs and operations (§4.4). Preserving a particular result can be easier than replacing each operation throughout its range. The same representation can support several checks when users can recover the relation meant in each. To explain what the whole depends on, show these meanings in the diagram or alongside it. The cost may include separate views, a C.29 comparison or investigation of a previously hidden supplier.
 

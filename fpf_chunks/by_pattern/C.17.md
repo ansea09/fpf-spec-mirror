@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.17.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.17 — Characterising Generative Novelty and Value"
-line_start: 68270
-line_end: 68678
+line_start: 68543
+line_end: 68951
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -56,7 +56,7 @@ keywords:
 
 ### C.17:0 - Use this when
 
-Use C.17 to judge the novelty, usefulness or eligibility of a design, code change, theory, policy proposal, dated Work occurrence or finite candidate set.
+Use C.17 to judge the novelty, usefulness or eligibility of a design, code change, theory, policy proposal, dated Work occurrence or finite candidate set. To judge surprise, compare the outcome with what the model led you to expect (§4.3). For a collection, check the coverage or spread of its members. For a search, distinguish what was tried from what was kept and when a viable result first became available (§§5.1–5.2).
 
 For *learning progress*, *learned novelty*, or information gain described as *learning*, first resolve any hidden bearer or result through `E.10.LRN` and the direct result owner. Continue here if a question of novelty, use, surprise, creativity or other characterization remains.
 
@@ -150,7 +150,7 @@ When comparing representations or observations, identify the bearers and what wa
 
 Identify the Characteristic and Scale editions, corpus and inclusion rule, source editions, window, Method, model or encoder edition, distance definition, invariances, calibration, uncertainty, ClaimScope, evidence and use. A change to a premise changes the comparison basis or result edition (§8). To reproduce it, who can obtain the inputs and run the Method?
 
-**Can I reuse the old maximum?** With fixed similarities and only withdrawals, a surviving closest match keeps the maximum. If up to `k` suppliers could withdraw their disjoint collections, take each supplier’s maximum over comparable members. Keep the leading `k + 1` such suppliers and values, or all if fewer. At least one of any `k + 1` survives. No omitted value can beat the largest surviving one of those kept. If none survives, apply the empty-corpus rule. When one withdrawal can affect several choices, see C.18 §4.4.5.
+**Can I reuse the old maximum?** With fixed similarities and only withdrawals, a surviving closest match keeps the maximum. Suppose suppliers have disjoint collections. At most `k` of these collections may disappear, each as a whole. All other members stay. Keep the maximum over any fixed comparable members. For each supplier with comparable members take the maximum over those members. Keep the leading `k + 1` such suppliers and values, or all if fewer. At least one of any `k + 1` survives. No omitted value can beat the largest surviving one of those kept. Take the greatest of the surviving maxima, including the fixed one if present. If no comparable member remains, report that limit. Apply the empty-corpus rule if the corpus itself is empty. When one withdrawal can affect several choices, see C.18 §4.4.5.
 
 These extra values serve to recover one maximum. A top-k measure such as a mean over neighbors is a different Method. When a comparison or pool decision depends on Novelty, check sensitivity. For example, examine the nearest matches and distances, vary a plausible corpus or Method, or remove a claimed invariance and report the effect. Claim robustness only to changes the evidence covers.
 
@@ -349,7 +349,7 @@ The corpus, neighbour report, model calibration and derivation evidence support 
 
 ### C.17:10 - Manager quick start
 
-1. Identify the bearer and what the receiver needs to judge. Name the reference for novelty, the objective for usefulness or the applicable condition for eligibility.
+1. Identify the bearer and what the receiver needs to judge. For novelty, ask where an earlier instance would count and compare the closest matches (§1.1). For usefulness, trace what the recipient can achieve. For eligibility, check which limits apply and whether the same arrangement meets them together (§4.4).
 2. State what the evidence establishes and where support ends. Stop if that meets the request and any required checks are complete.
 3. For a coordinate, including an ordered category, select the space and specification. For a measurement, reuse an applicable C.16 result or obtain one. For a non-measurement ascription under C.2.1, state the rule and check its conditions.
 4. For a comparison of profiles, apply the declared eligibility and dominance rules. Preserve open comparisons and established incomparability. For a single collection, report the set reading the question needs. For a change in that reading, identify the collections the change relates and compare them under the declared policy (§5.1).
@@ -388,7 +388,7 @@ The brief presents the configuration and results. Define a reusable transform or
 | `CC-C17-12` | Admit dated overall-assessment Work under A.15.1:4.1 with its Method enactment, extent, containing System and the A.13 basis for each claimed actual performer. Use F.6 when attributing the Work to an exact assignment. Do not infer an A.6.1 operation application from those facts. When an exact application or binding is separately claimed, satisfy the current A.6.1 application account and cite that application. Coordinate-measurement Work remains separate. |
 | `CC-C17-13` | Use C.17 for characteristics and comparisons. Identify the Method that produces candidates when new ones are needed. Use C.18 for the generation account, Archive and Front, C.19 for pool policy, G.5 for selector-facing declarations and C.11 for choices. |
 | `CC-C17-14` | Earlier results retain their original editions and evaluation bases; an edition relation requires recoverable results and a recoverable continuity claim. |
-| `CC-C17-15` | A cold reader can tell what to inspect first, when to stop, and what additional evidence is required for the stronger branch. |
+| `CC-C17-15` | Start with the recipient’s question, prior knowledge and available material, without the proposed answer. Trace which comparison to make first (§1.1), what conclusion its grounds warrant and where that suffices. For any stronger claim, show which additional evidence its rule calls for and why. |
 
 ### C.17:12 - Common failures and repairs
 
@@ -396,14 +396,14 @@ The brief presents the configuration and results. Define a reusable transform or
 | --- | --- |
 | “It is creative.” | Name the bearer, comparison basis, practical criterion, supported difference, consequence, and limit. |
 | Novelty without a fixed corpus and Method | Fix the finite corpus, inclusion rule, model or encoder, Method, Scale, and comparison window before using a coordinate. |
-| Randomness treated as creativity | Pair Novelty or Surprise with Use-Value and ConstraintFit. |
+| Randomness treated as creativity | Distinguish how the result was generated from how unexpected it was under a model and how it differs from earlier work (§§4.1, 4.3). Check usefulness and eligibility on their own grounds when the claim needs them. |
 | Gain without a baseline | Identify the alternative without the candidate and the comparison Method that supports the claimed gain (§4.2); otherwise report supported usefulness rather than gain. |
 | One magic score | Keep primitive coordinates, gates, partial order, incomparability, and sensitivity visible. |
 | Pretty scatterplot called a frontier | State the eligibility and dominance rule and compute the non-dominated set. |
 | Ordinal arithmetic | Use order-safe summaries or justify the model that supports an interval interpretation. |
 | Profile-plan blur | Keep the profile as coordinate-claim payload; put intended Work in a WorkPlan and actuals on dated Work. |
 | Dashboard as evidence or result | Identify the result and evidence independently; treat the dashboard as a representation. |
-| Global or cross-scale novelty | Name the source and receiving bases, mapping, direction, loss, evidence, and use. |
+| Global or cross-scale novelty | Identify the source and receiving comparisons and the mapping between them (§8.1). Could an omitted match or a distinction lost in that direction overturn the claim? State what the evidence supports for this use (§1.1). |
 | Illumination or diversity silently drives selection | Identify the rule that gives the reading a role in this choice. Use C.19 for policy over a live pool, C.11 for a choice among fixed options. |
 | Pattern, model, record, or assignment said to assess | For a claim about performance, identify the actual performer or performers and their contributions. A question about the result can use the assessment already available. |
 
@@ -424,7 +424,7 @@ The brief presents the configuration and results. Define a reusable transform or
 | Judge novelty and usefulness as distinct, context-dependent questions. Harvey and Berry, `Toward a Meta-Theory of Creativity Forms: How Novelty and Usefulness Shape Creativity`, *Academy of Management Review* 48(3):504-529 (2023), DOI `10.5465/amr.2020.0110`; Sen et al., `Automated Creativity Evaluation of Language Models Across Open-Ended Tasks`, ACL 2026, DOI `10.18653/v1/2026.acl-long.1061`. | **Adopt** the separation of creative breadth from task fulfilment and the dependence of usefulness on the practical situation. **Adapt** it by using the named comparison basis, Use-Value, and ConstraintFit already defined here. **Reject** a context-free creativity score and the cited paper's particular semantic-entropy or automated-judge machinery as universal FPF measures. | For a novelty claim, the first move names what the bearer differs from. For a claim of creative value it also identifies the practical objective or must-criterion. A novelty comparison can supply a novelty criterion. A claim about usefulness or eligibility also needs its own grounds. `CC-C17-1`, `CC-C17-5`, and `CC-C17-8` apply these distinctions. |
 | Preserve a collection of different locally strong alternatives when the question needs coverage rather than one winner. Qin et al., `A survey on Quality-Diversity optimization: Approaches, applications, and challenges`, *Swarm and Evolutionary Computation* 100:102240 (2026), DOI `10.1016/j.swevo.2025.102240`. | **Adopt** the quality-diversity and illumination insight that coverage and local quality can matter together. **Adapt** it as `Diversity_P`, Illumination, or another declared retained-set reading. **Reject** MAP-Elites, a QD score, feature descriptor, container, or quota as a default C.17 method or selection rule. | In [Mouret and Clune's MAP-Elites (Fig. 2)](https://arxiv.org/pdf/1504.04909#page=3), a higher-performing candidate can replace the occupant of a cell while the number of occupied cells stays the same. Interpret a set reading under its own rule and evidence. Use `C.18` for Archive and Front maintenance, `C.19` for pool treatment, and `G.5` for selector-facing declarations; `CC-C17-9` and `CC-C17-10` keep these moves separate. |
 | Test whether a result survives reasonable corpus, metric, and representation choices. Lu et al., `Rethinking Creativity Evaluation: A Critical Analysis of Existing Creativity Evaluations`, EACL 2026, DOI `10.18653/v1/2026.eacl-long.297`; Stein et al., `Exposing Flaws of Generative Model Evaluation Metrics and Their Unfair Treatment of Diffusion Models`, NeurIPS 2023, DOI `10.52202/075280-0165`. | **Adopt** sensitivity checking and comparison with evidence suited to the receiving domain. **Adapt** it by making the corpus, inclusion rule, Method, model or encoder, distance, calibration, and uncertainty part of the claim. **Reject** transfer of one metric across domains, minor prompt or implementation stability as validity, and leaderboard standing as evidence of the bearer characteristic. | For a load-bearing value, use a robustness diagnostic suited to the claim, such as neighbour inspection or corpus/Method sensitivity. Reuse an adequate result; run a further probe only when its contribution is needed. If the conclusion changes, report that dependence or incomparability instead of hiding it in one score; `CC-C17-4` and `CC-C17-11` make this visible. |
-| Check whether optimizing a proxy stops improving the result that matters. Gao, Schulman, and Hilton, `Scaling Laws for Reward Model Overoptimization`, ICML 2023, PMLR 202:10835-10866, `https://proceedings.mlr.press/v202/gao23h.html`. | **Adopt** the warning that further proxy optimization can reduce performance under a separate target judgement. **Adapt** it by retaining primitive coordinates, gates, evidence, and held-out or delayed observations and by giving the local result a stop or reopen condition. **Reject** the reward-model setting or its fitted scaling law as a universal degradation model, and reject a rising proxy score as evidence that the bearer improved. | The design and policy cases keep tooling and legal or equity gates visible even when another value improves. Scalarization never erases the primitive coordinates; later target evidence can reopen only the claims that relied on the proxy. |
+| Check whether optimizing a proxy stops improving the result that matters. Gao, Schulman, and Hilton, `Scaling Laws for Reward Model Overoptimization`, ICML 2023, PMLR 202:10835-10866, `https://proceedings.mlr.press/v202/gao23h.html`. | **Adopt** the warning that further proxy optimization can reduce performance under a separate target judgement. **Adapt** it by retaining primitive coordinates, gates, evidence, and held-out or delayed observations and by giving the local result a stop or reopen condition. **Reject** the reward-model setting or its fitted scaling law as a universal degradation model, and reject a rising proxy score as evidence that the bearer improved. | Trace how the rule rewards a choice. Could the score rise while the intended result gets worse? Compare consequences over the claimed period (§8) and check each applicable must-constraint (§4.4). Keep the original coordinates available when using a single score. Reopen the claims that relied on the proxy when later evidence challenges it. |
 | [Bahlous-Boldi et al., *Dominated Novelty Search*, §4.2](https://arxiv.org/pdf/2502.00593#page=5) | Distinguish mean distance to fitter neighbors from difference from the closest match. | In §4.1 preserve the actual neighborhood rule. A replacement maximum alone cannot recover that mean. |
 
 ### C.17:15 - Open questions

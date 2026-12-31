@@ -6,12 +6,12 @@ section_id: "C.29:0"
 section_title: "First mathematical move"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29/C.29__002_first-mathematical-move.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.29 — Mathematical Lens Use"
   - "C.29:0 — First mathematical move"
-line_start: 78531
-line_end: 78538
+line_start: 78809
+line_end: 78816
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -63,7 +63,7 @@ keywords:
 
 ### C.29:0 - First mathematical move
 
-Start with what the recipient needs to understand or do. Try the work in the usual way. Stop where you need a comparison, prediction, explanation or construction that you cannot yet make (§4.1). For a comparison, take the alternatives back to the quantities or relations that would let you tell them apart. For a design, trace the intended effect back to something you could change (§4.2b). Represent those parts of the work, derive a consequence and explain what it tells the recipient. A familiar law may supply the whole argument.
+Start with what the recipient needs to understand or do. Try the work in the usual way. Stop where you need a comparison, prediction, explanation or construction that you cannot yet make (§4.1). If you already have an answer, try the next step. [What did you have to look up again?](https://fpf.tools/C.29:4.2b) For a comparison, take the alternatives back to the quantities or relations that would let you tell them apart. For a design, trace the intended effect back to something you could change (§4.2b). Represent those parts of the work, derive a consequence and explain what it tells the recipient. A familiar law may supply the whole argument.
 
 For waiting work, a queue candidate turns “slow flow” into questions about arrivals, service and waiting. For a proposed dense state array, counting its entries can already rule out an implementation. For a familiar local calculation such as `V = IR` under its accepted conditions, use the equation directly: the calculation does not require a lens-use record.
 

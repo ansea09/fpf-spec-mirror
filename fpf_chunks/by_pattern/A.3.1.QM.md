@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.1.QM.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.1.QM — Qualify a Method for Its Intended Contribution"
-line_start: 11811
-line_end: 12001
+line_start: 11974
+line_end: 12164
 dependencies:
   - "A.3.1"
   - "A.3.1.CC"
@@ -76,7 +76,7 @@ A.3.1 establishes the identity of a Method. Use that result to judge its contrib
 
 **Which outcome counts as doing this job well?** Start with what must be delivered, established or kept available, and when. Include any action required or forbidden while doing the work. If another operation depends on it, work back from there. What would let the next performer proceed, change course or stop in time? Establish what the Method is meant to supply in each case and what the performer would have to recognize to choose correctly. Identify who supplies the facts or resources needed for that choice.
 
-For example, a review can give good grounds for withholding a result that the project hoped to deliver. To rely on the review for both acceptance and refusal, check what lets the reviewer tell a satisfactory result from one with a consequential defect. Try a result that meets the acceptance criteria as well as one with the defect. Otherwise a procedure that always returns a refusal could pass your test. If the sole task is to decide this one disputed case, use the grounds that settle it.
+For example, a review can give good grounds for withholding a result that the project hoped to deliver. To rely on the review for both acceptance and refusal, check what lets the reviewer tell a satisfactory result from one with a consequential defect. For each outcome in scope, work from the criteria to the evidence available at review. Show how the procedure reaches a warranted verdict on those inputs. A procedure that always refuses fails wherever acceptance is due, even if it caught every defect presented. If the sole task is to decide this one disputed case, use the grounds that settle it.
 
 **Who supplied the choices?** A reviewer may correctly judge every proposal that arrives. To find out what that establishes, start from the work that called for a proposal. When did the need arise? Identify those occasions independently of the submissions. Could an occasion pass with nothing to check? Could every proposal be unsuitable even though a suitable answer exists? Follow the first such gap back to whoever was to generate the options or select which ones to show.
 
@@ -92,7 +92,7 @@ Several difficulties can occur together. Follow each finding to the decision it 
 
 #### A.3.1.QM:4.1 - Pattern-Use Unfolding
 
-1. **State the subject and status.** Name the identified Method or candidate account and cite the identity or account basis already available. Reject unlike support facts as qualification subjects.
+1. **State the subject and status.** For individual qualification, name the identified Method or candidate account and cite the identity or account basis already available. For a local connection alone, name what must pass between which operations and use steps 2, 5–7. Check any conditions that connection depends on. Keep support facts separate from the Method.
 2. **Bound the use.** Name the receiving Work or result, the situations and time window, the decision at issue, the applicable criteria, which ones are binding and what variation they allow. Identify what would count as success for this contribution and for the work that relies on it.
 3. **Recover the individual contribution.** Trace one use back to what this Method is expected to supply, on which inputs and on which occasions. Consider an interruption (A.3.1 §4.1). Use the source to identify where the Method applies, how it works and any invariant it relies on, as far as known. Explain a source term when its interpretation changes that answer. Establish which choices come with the input and which the performer must make. Do not credit the subject with another Method's result.
 4. **Check what this contribution depends on.** Determine when the Method can provide the result and at what cost. Check the performer’s capability, support and access, who can decide and who is responsible where these affect use. Identify what the evidence covers and what must carry over from another situation. Distinguish a known obstacle from an unanswered question. When a model supplies the answer, use §4.1.1.
@@ -114,7 +114,7 @@ Include finding the answer, recognizing when to stop and delivering enough of it
 
 | Result position | Required content |
 | --- | --- |
-| subject and status | Method identity or candidate-account reference and the status that remains after qualification. |
+| subject and status | Method identity or candidate-account reference and the status that remains after qualification. For a local connection alone, cite the claim and the items it relates. |
 | bounded use | Receiving result or Work, situation, scope, window, criteria, and consuming decision. |
 | contribution | Inputs, what the performer must deliver, sustain, do or avoid, when each applies, the known procedure and any invariant, applicability and allowed variation. |
 | attributable conditions | Time/burden, capability, support/provider access, authority/responsibility, evidence, and source limits attributable to this subject and relevant to the receiving use. |
@@ -162,10 +162,10 @@ The criterion for an individual contribution determines when to stop. A project 
 
 ### A.3.1.QM:7 - Conformance Checklist
 
-- [ ] Every subject is an identified Method or a candidate Method account and keeps that status.
+- [ ] Each Method or candidate account retains its status. A question confined to a local connection can be settled on its own grounds (step 5).
 - [ ] The qualification names one receiving use, scope, situation, window, and consuming decision.
 - [ ] What outcomes should the Method distinguish for this use? On what grounds can its performers do so? Check contribution, inputs and results, applicability, attributable burden, capability, support, authority, access, evidence and the limits of source claims as applicable.
-- [ ] If a model gave the answer, which permitted actions realize it, how can the performer select them and what effect follows in the work? If only a bound was sought, which direction of inference warrants it?
+- [ ] What follows from the model about the contribution, and in which direction does the inference hold (§4.1.1)? If performance is needed, which permitted actions realize the answer, how can the performer select them and what effect follows in the work?
 - [ ] No subject receives credit for another Method or whole arrangement's result. If the contribution includes finding an answer, what happens on an occasion when nobody proposes one?
 - [ ] Local connection claims are independently testable and bounded.
 - [ ] A candidate-account verdict preserves unresolved `A.3.1` identification conditions.

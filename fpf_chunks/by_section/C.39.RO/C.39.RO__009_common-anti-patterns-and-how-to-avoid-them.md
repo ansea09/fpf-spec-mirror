@@ -6,12 +6,12 @@ section_id: "C.39.RO:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RO/C.39.RO__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.RO — Turn a Construction into a Reusable Operation"
   - "C.39.RO:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 101041
-line_end: 101051
+line_start: 101384
+line_end: 101394
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -31,7 +31,7 @@ keywords:
 | Copy the successful constants | A later input receives the earlier case's answer. | Recover how the constants were chosen. Apply the rule where it still holds. If you cannot recover a suitable rule, start with the property the result must have or what the next operation needs. Work back to the values that would suffice and check which you can use (§§4.2–4.3). |
 | Turn every fixed fact into a parameter | A premise needed by the operation disappears. | State the proposed variation and retain or replace the conditions that support it. |
 | Hide a missing operation behind a name | The next practitioner can request a result but cannot obtain it. | If the step worked elsewhere, trace how it produced the result there (§4.1). If a step is missing, compare what you can supply with what the next operation needs. Try adapting a step that supplies part of it (§§4.2–4.3, C.39.INV §4.1). |
-| Compose matching labels | The next operation needs a different input. For example, the display shows the setting and the operator needs the actual flow. | Compare the intermediate meanings and application conditions. |
-| Extend a physical action from one successful run | A change of apparatus or operating condition defeats the claimed repeatability. | Carry the physical basis and develop the missing relation for the changed use. |
+| Compose matching labels | The next operation needs a different input. For example, the display shows the setting and the operator needs the actual flow. | Trace what the first step actually supplies and what the next needs. If these can differ, establish the missing relation or obtain the needed input independently (§§4.2, 4.5). |
+| Extend a physical action from one successful run | The result may depend on the original apparatus or operating conditions. | Trace the prediction to its physical premises. Check which still hold and how to obtain the missing evidence, or limit the claim (§§4.4–4.5). |
 | Discard a failure witness | The practitioner repeats a search that the result already rules out. | Use the obstruction to change the attainable result, permitted operation or next question. |
 

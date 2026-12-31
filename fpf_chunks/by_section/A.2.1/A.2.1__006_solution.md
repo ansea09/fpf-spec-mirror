@@ -6,12 +6,12 @@ section_id: "A.2.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.1/A.2.1__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.2.1 — U.SystemRoleAssignment - Contextual System-Role Assignment"
   - "A.2.1:4 — Solution"
-line_start: 5923
-line_end: 6028
+line_start: 6086
+line_end: 6191
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -74,7 +74,7 @@ Taxonomy, scheme, `KindSignature`, assertion, interval description, and selected
 
 #### A.2.1:4.4 - One Strong Occurrence, Not a Generic Duplicate
 
-For one species, different values of a required participant distinguish assignments even under one predicate, with the same holder, kind and period. A statement about the holder and kind alone can report that at least one such assignment obtains. It cannot tell us which one or how many. To find out, recover the distinguishing participants and check continuity under §4.3. Keep precise Work attribution to the actual assignment ([§5.5](https://fpf.tools/A.2.1:5.5)).
+For one species, different values of a required participant distinguish assignments even under one predicate, with the same holder, kind and period. A statement about the holder and kind alone can report that at least one such assignment obtains. If several assignments could give that same pair, the pair alone cannot identify one or tell us how many obtain. Use the species rule to check whether the other participants are determined. Recover any missing distinction and check continuity under §4.3. Keep precise Work attribution to the actual assignment ([§5.5](https://fpf.tools/A.2.1:5.5)).
 
 Every admitted species supplies the common projection:
 

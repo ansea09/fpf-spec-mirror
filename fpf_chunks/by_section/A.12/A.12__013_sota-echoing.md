@@ -6,12 +6,12 @@ section_id: "A.12:10"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.12/A.12__013_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.12 — Acting-Side Externalization and Reflexive Split: Identify Who Acts on What"
   - "A.12:10 — SoTA-Echoing"
-line_start: 33008
-line_end: 33016
+line_start: 33273
+line_end: 33281
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -42,7 +42,7 @@ keywords:
 | Source or practice | Contribution to the distinction | FPF use |
 | --- | --- | --- |
 | Control practice | Distinguishing controller, controlled object, feedback and plant structure helps inspect regulation. | Use Reflexive Split for internal regulation when the two-entity-part and one-holon conditions hold. |
-| [Constructor theory: introductory account](https://www.constructortheory.org/what-is-constructor-theory/) | A substrate undergoes a specified possible task; a constructor retains the capacity to perform the task again. | Keep the changed substrate and proposed acting entity distinct. FPF separately requires A.1 for a System claim and A.3.4 for a bounded change claim. |
-| Assurance and evidence practice | A produced result and evidence supporting a claim about it are different objects. | Use A.10 for the claim’s evidence and provenance; use B.3 when an assurance conclusion is requested. |
+| [Constructor theory: introductory account](https://www.constructortheory.org/what-is-constructor-theory/) | A substrate undergoes a specified possible task; a constructor retains the capacity to perform the task again. | Identify the actor and the affected entity. They may coincide at this scale. A Reflexive Split requires distinct parts (§4.2). FPF separately requires A.1 for a System claim and A.3.4 for a bounded change claim. |
+| Assurance and evidence practice | Producing a result leaves open which claims about it the result itself can support. Apply the evidence rule for the particular claim. | Use A.10 for the claim’s evidence and provenance. Use B.3 when an assurance conclusion is requested. |
 | Software and automation practice | An automated-update sentence can hide the distinction between the executing entity, script and changed object. | Identify the acting entity and apply A.1 before calling it a System. Apply A.3.2 before treating the script as a MethodDescription; keep change, Work and evidence claims separate. |
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.0.1.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.0.1 — Source-Local Meaning Recovery"
-line_start: 144590
-line_end: 144840
+line_start: 145046
+line_end: 145296
 dependencies:
   - "E.10"
   - "E.10.D1"
@@ -69,7 +69,7 @@ Requiring a full source survey, durable cell, provenance record, reliance dispos
 1. **Name the question.** What does the reader need to understand or do, and what would reading this expression differently change? The question may concern the wording itself or something the passage describes.
 2. **Identify the source.** Give the exact source and edition. A discipline or shelf label is not enough.
 3. **Locate the passage.** Point to the claim, definition, example, rule, or other passage used.
-4. **Find and test the readings.** If the meaning is uncertain, [find the action or relation in the source](https://fpf.tools/F.2:6.1). Read the sentence with a blank in place of the expression. Use the surrounding words, conditions and examples to propose what could fill it. If the missing expression is itself an action or relation, take its participants and ask what the source says happened, was required or became possible between them. Recover [who or what can play that part](https://fpf.tools/F.3:6.2), when and under what conditions. Does the passage describe what happens, what can happen or what someone must do? Substitute each plausible reading in the passages that rely on it, including any exceptions. For each, what would the passage permit, exclude or require? Check its definitions and statements in context. Preserve the source's distinction between a description and an occurrence. A supplied interpretation supported by the passage can settle the use. For an independent reading, establish what the reader inferred and what help they received.
+4. **Find and test the readings.** If the meaning is uncertain, [find the action or relation in the source](https://fpf.tools/F.2:6.1). Read the sentence with a blank in place of the expression. Use the surrounding words, conditions and examples to propose what could fill it. If the missing expression is itself an action or relation, take its participants and ask what the source says happened, was required or became possible between them. Recover [who or what can play that part](https://fpf.tools/F.3:6.2), when and under what conditions. Does the passage describe what happens, what can happen or what someone must do? Substitute each plausible reading in the passages that rely on it, including any exceptions. For each, what would the passage permit, exclude or require? Check its definitions and statements in context. Preserve the source's distinction between a description and an occurrence. A supplied interpretation supported by the passage can settle the use. For a reading without that interpretation, remove it from the premises. Show how the passage and the conventions available to the reader still support the reading or which alternatives remain. To establish what someone actually inferred independently, use evidence of their reasoning and of the help available to them then.
 5. **Return the meaning to the question.** If the reader asked what the expression means here, give the supported reading. Where several survive, give any conclusion they all support. State what still depends on the reading and what would distinguish the alternatives. If the passage supplies a premise about the subject, use it in the inference the reader needs. To decide whether work followed a described process, for instance, identify which actions the description prescribes, permits or leaves to the performer, then compare those alternatives with evidence of what the performer did (F.11).
 
 The source, edition, expression, passage, and plain meaning are the ordinary minimum. A brief scoped heading may keep an already established source in view; repeated source tags are unnecessary when the reading remains unambiguous.

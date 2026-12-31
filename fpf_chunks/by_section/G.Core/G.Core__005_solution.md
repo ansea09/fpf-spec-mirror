@@ -6,12 +6,12 @@ section_id: "G.Core:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.Core/G.Core__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "G.Core — Discipline SoTA Kit Invariants, Defaults and Refresh Triggers (Part G)"
   - "G.Core:4 — Solution"
-line_start: 154343
-line_end: 154612
+line_start: 154806
+line_end: 155075
 dependencies:
   - "A.15.3"
   - "A.19"
@@ -288,7 +288,7 @@ When moving universal norms out of `G.x` into `G.Core`:
 * such CC items SHALL become **delegation** items that point to the relevant `CC‑GCORE‑…` item(s);
 * each affected `G.x` SHALL put exactly one `CC‑Gx‑CoreRef` first in its CC list, delegating the applicable `CC‑GCORE‑…` conditions.
 
-Cite each checklist item exactly as written in its governing edition. For an earlier citation with a different spelling, look it up in the cited edition. Compare the obligation and the circumstances in which it applied with those at the proposed destination. Try a case covered by one wording that the other might exclude. Keep the original citation. If an edition or the intended rule cannot be identified, say which use still lacks a basis. Deprecated trigger labels (e.g., `G.11:T*`, `G.6:H3:*`) are preserved as aliases and MUST map to canonical trigger kinds.
+Cite each checklist item exactly as written in its governing edition. For an earlier citation with a different spelling, look it up in the cited edition. Compare the obligation and the circumstances in which it applied with those at the proposed destination. Expand all the references that replace that item, with their conditions of use (§4.2). Look in both directions for circumstances in which the duties differ. For a move with no change of meaning, show that the combined clauses impose exactly the former duties throughout the scope of the citation. Where they differ, state the change and the uses affected. Keep the original citation. If an edition or the intended rule cannot be identified, say which use still lacks a basis. Deprecated trigger labels (e.g., `G.11:T*`, `G.6:H3:*`) are preserved as aliases and MUST map to canonical trigger kinds.
 
 The same Δ-discipline applies to every non-CC public identifier, including `UTSRowId` and `RSCRTriggerAliasId`. Publications MUST preserve earlier ids. Use aliases, deprecation notices and edition changes to express drift (see `F.17 (UTS)`). When downstream use may be affected, emit the applicable canonical trigger kinds (`RSCRTriggerKindId.TokenizationOrNameChange`, `RSCRTriggerKindId.EditionPinChange`).
 

@@ -6,12 +6,12 @@ section_id: "E.17:9"
 section_title: "Conformance Checklist (normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17/E.17__011_conformance-checklist-normative.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.17 — Multi‑View Publication Kit"
   - "E.17:9 — Conformance Checklist (normative)"
-line_start: 133586
-line_end: 133629
+line_start: 134049
+line_end: 134092
 dependencies:
   - "A.10"
   - "A.15.4"
@@ -55,7 +55,7 @@ Keep the checks required by the commission or profile. For any additional check,
 
 | ID | Requirement | Practical test |
 | --- | --- | --- |
-| **CC-MVPK-1 (Source, reader, and use visible)** | Each ordinary publication form points to the current source account and states the bounded reader/use it serves. | A cold reader can find the source, identify the purpose and recognize material omissions. For a claimed decision, check that the recipient can recover the rule and establish what it permits or requires with the information the recipient may and can obtain in time (§5.6). |
+| **CC-MVPK-1 (Source, reader, and use visible)** | Each ordinary publication form points to the current source account and states the bounded reader/use it serves. | Start without the author’s pointers beyond those supplied to a new reader. Follow the source reference with the access available and show how the wording identifies the purpose and the material omissions. For a claimed decision, check that the recipient can recover the rule and establish what it permits or requires with the information the recipient may and can obtain in time (§5.6). |
 | **CC-MVPK-1b (`U.View` claim conditional)** | Resolve `publicationViewpointRef` for a `U.View` claim or a formal operation depending on the viewpoint. For membership also cite the obtaining E.17.0 conformance relation. | A form label, layout, or packaged reference alone is rejected as membership evidence. |
 | **CC-MVPK-1a (Publication relations explicit when load-bearing)** | When availability, recurrence, dispute, external exchange, or reliance depends on publication identity, name the selected edition, audience, bounded use, expression, selected form, carrier, expression relation, bearing relation, and publication occurrence. | The identified values resolve only for that stronger use; an ordinary face is not rejected for lacking an unused identity dossier. |
 | **CC‑MVPK‑3 (No content extension)** | `PlainView`, `TechCard`, and `InteropCard` add **no new claims** beyond the underlying source epistemes, including those admitted for specification use. | Compare the claims, conditions and strength of the face with the source. A faithful paraphrase, a supported consequence or an attributed quotation can preserve them. Recover a ground for each decision-changing assertion. |
@@ -82,10 +82,10 @@ Keep the checks required by the commission or profile. For any additional check,
 | **CC‑MVPK‑4i (Crossing references)** | A semantic crossing cites its F.9 Bridge and separate bounded-use claim; a plane-dependent value cites its selected `ReferencePlane` and applicable rule. A B.3 `CL`/`Φ(CL)` reference appears only when the current assurance use consumes that integration relation. | F.9 and plane references resolve; any B.3 penalty belongs to the assurance-bearing integration relation, not to the face. |
 | **CC‑MVPK‑4k (Subset‑of underlier)** | A face selecting `E` retains each applicable `ClaimScope` bound. If it presents a qualified holder-ability claim `C` about holder System `H` for work admission, also require `PublicationScope ⊆ WorkScope(C)`; use the intersection when both bounds apply. Reindexing **does not widen** publication scope. | The capability description has EntityOfConcern `H`; `C` designates its work-condition basis. All applicable subset witnesses pass; promotion diff shows no widening. |
 | **CC‑MVPK‑6 (Γ‑separation)** | Publication morphisms do not consume cost, time, or data resources. | Any published resource claim retains its accounting subject and measured, estimated or derived basis. A claim about performed Work retains that independently admitted occurrence and its actual resource-use grounds. |
-| **CC‑MVPK‑7 (Reindexing monotone)** | For `s ⪯ t`, check that a reader or interface can recover from `Emit_t(x)` what it requires from `Emit_s(x)` under the same conditions. | For `TechCard` ≤ `InteropCard`, try recovering the required values and claims after the added typing. Check for excluded inputs or merged values that change a required answer (§10, item 5). |
+| **CC‑MVPK‑7 (Reindexing monotone)** | For `s ⪯ t`, check that a reader or interface can recover from `Emit_t(x)` what it requires from `Emit_s(x)` under the same conditions. | For `TechCard` ≤ `InteropCard`, trace how to recover each required value and claim from the typed card with the same resources. If two permitted inputs give the same typed information but require different answers, the card alone cannot distinguish them (§10, item 5). Even a natural promotion (§6) can merge them. Where the use permits other information, follow the available route to it. If the inputs still look alike to the recipient when the answer is due, recovery fails (§5.6). Check for excluded inputs too. |
 | **CC‑MVPK‑8 (`publication-face kind` discipline)** | Only literal `publication-face kind` values **publication face/form** or **interop publication form** are used; base face names before any `-Lite` suffix end in **...View**, **...Card**, or **...Lane**. | Token scan; no “rendering” or “presentation” as `publication-face kind` values. |
 | **CC‑MVPK‑9 (Reindexing naturality)** | Each required `PromoteFace[s->t]` component is total in the selected formal substrate and its naturality square commutes for every arrow of the claimed domain. | Compare the two composites in one category (§6). Check what equality there warrants in the original use. For a family also check identity and intermediate promotions. A domain-wide derivation, complete finite check or sufficient check on generators supports naturality. One square supports the local promotion claim for that arrow. |
-| **CC‑MVPK‑10 (Iso‑preservation)** | Isomorphisms in `U` remain isomorphisms under each selected `Emit_s`. | Cards show mapped inverses or an iso‑witness. |
+| **CC‑MVPK‑10 (Iso‑preservation)** | Isomorphisms in the declared source category remain isomorphisms under each selected `Emit_s`. | Map the two inverse equations using §6. Preservation of composition and identities makes the mapped inverse work in both orders. For a local claim show both composites are identities. |
 | **CC‑MVPK‑11 (Typing & totality)** | Ill-typed composites are rejected at `FaceObj_s` rather than weakening the selected conceptual-form rules. | Type-check fails early; no best-effort composition claim appears on cards. |
 | **CC‑MVPK‑12 (Crossing distinctions)** | A cross-context semantic face keeps the F.9 Bridge, bounded-use claim, and reliance result distinct; a ReferencePlane-dependent face keeps its characteristic, plane, and transfer or comparison rule distinct. Optional F.9 `CL` and B.3 integration `CL` remain in their own uses. | The face exposes only the references consumed by its bounded use and grants no crossing, reliance, or assurance by display. |
 

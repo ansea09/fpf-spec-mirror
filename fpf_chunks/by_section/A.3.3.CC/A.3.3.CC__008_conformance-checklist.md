@@ -6,12 +6,12 @@ section_id: "A.3.3.CC:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.CC/A.3.3.CC__008_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.3.CC — Construct a Configuration Description under Constraints"
   - "A.3.3.CC:7 — Conformance Checklist"
-line_start: 14366
-line_end: 14377
+line_start: 14533
+line_end: 14544
 dependencies:
   - "A.17"
   - "A.18"
@@ -28,7 +28,7 @@ keywords:
 ### A.3.3.CC:7 - Conformance Checklist
 
 - Does the description name the arrangement question, participants and differences that can change its answer?
-- Can the reader interpret each variable, its value range and any quantity held fixed?
+- Do the definitions and conventions available for this use identify each variable, its range and what is held fixed (§4.1)?
 - Do the constraints state which combinations are admitted and why those conditions apply to this model or use?
 - If a parametrization or reduced description is used, does it cover the required cases and preserve the distinctions used in the answer?
 - Can the receiving operation obtain its required tuple, set, range or conditional impossibility from the description? Is an unfinished search reported as unfinished?

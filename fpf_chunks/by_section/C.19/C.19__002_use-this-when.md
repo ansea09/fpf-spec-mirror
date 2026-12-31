@@ -6,12 +6,12 @@ section_id: "C.19:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19/C.19__002_use-this-when.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.19 — Explore-Exploit Live-Pool Governor"
   - "C.19:0 — Use this when"
-line_start: 69465
-line_end: 69501
+line_start: 69738
+line_end: 69774
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -69,7 +69,7 @@ If a proposed pool policy depends on *learning progress*, information gain, nove
 
 - Which live pool, frontier segment, or family region is under governance?
 - Which lens or policy state is governing it?
-- Is the next admissible pool treatment to widen, keep the frontier, narrow to a subset, or sunset a line?
+- What could the next effort on each line make possible, and what would it displace (§4.0)? On those grounds, should we widen exploration, keep the frontier, narrow to a subset or sunset a line?
 - If the question concerns none of those treatments, which subject pattern applies, and why is it no longer pool policy?
 - What justifies active exploration or cheaper retention now, and what change would end that justification? Readiness for exploitation is a separate question.
 

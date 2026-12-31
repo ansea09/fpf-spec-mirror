@@ -2,11 +2,11 @@
 
 Source: `FPF-Spec.md`
 
-Commit SHA: `4434196b18f2b8cd50da334ec143d8f2ce0be2ed`
+Commit SHA: `fe60ff6cc53f5f90b645efe78f2f8301315f85d7`
 
 Chunking method: `pattern-aware`
 
-Patterns: `445`
+Patterns: `446`
 
 ## Patterns
 
@@ -335,6 +335,7 @@ Patterns: `445`
 - [C.44.BR — Decide What Can Wait Until You Return](by_pattern/C.44.BR.md)
 - [C.45 — Design How Signs Guide Thought and Action](by_pattern/C.45.md)
 - [C.46 — Choose and Revise Help by What It Makes Possible](by_pattern/C.46.md)
+- [C.47 — Explain a Mathematical Method in Natural Language](by_pattern/C.47.md)
 - [C.36.P — Clarify Cultural-Evolution Wording for a Claim or Action](by_pattern/C.36.P.md)
 - [C.36.RP — Sustain and Renew Shared Ways of Working](by_pattern/C.36.RP.md)
 - [C.36.MC — Qualify and Develop a Method Culture](by_pattern/C.36.MC.md)

@@ -6,12 +6,12 @@ section_id: "C.3.3:8"
 section_title: "Authoring, Review & Rating Guidance (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.3/C.3.3__009_authoring-review-rating-guidance-informative.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.3.3 — KindBridge and CL^k — Correspondence between Distinct Kinds"
   - "C.3.3:8 — Authoring, Review & Rating Guidance (informative)"
-line_start: 63071
-line_end: 63094
+line_start: 63344
+line_end: 63367
 dependencies:
   - "A.2.6"
   - "A.6.REL"
@@ -37,7 +37,7 @@ keywords:
 1. **Identity checked first?** Same kind reused without a bridge, or two distinct kinds and the obtaining correspondence shown? Add Scope or F.9 relations only when the receiving use consumes them.
 2. **Check the order claims.** Any `⊑` inversions? Collapses disclosed?
 3. **Is the `CL^k` rating supported?** When rated, can you recover it from the anchors and the stated losses (§8.3)?
-4. **Loss consequences clear?** Do they change the justified inference, require more basis or leave the intended use adequate?
+4. **Loss consequences clear?** Could two cases need different answers and give the same information after transfer (§6.4)? Could a required case be missing altogether (§7.2)? Do the losses change the justified inference, require more grounds or leave the intended use adequate?
 5. **Definedness area clear?** Outside it, does the guard decline this bridge use while preserving the independent classification result?
 6. **Reliance consequence justified?** Any numerical change to R needs its receiving model; F and G remain unchanged.
 

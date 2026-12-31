@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.41.OF.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.41.OF — Fit a Checklist to Its Occasion of Use"
-line_start: 109076
-line_end: 109253
+line_start: 109419
+line_end: 109596
 dependencies:
   - "A.15.8"
   - "C.41"
@@ -108,7 +108,7 @@ For an AI agent, put the relevant instructions, criteria, observations and worki
 
 #### C.41.OF:4.3 - Try the arrangement and repair the obstruction
 
-Start from the fitting question and reuse observations that already answer it under the relevant user and work conditions. Use [A.15.8.MS](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a158ms---configure-methodological-support-for-work) for an unresolved support arrangement.
+Trace the check through the proposed arrangement (§§4.1–2). If the evidence cannot reach anyone authorised to act in time, that already locates an obstruction. For questions about actual use, first reuse observations that answer them under the relevant user and work conditions. Use [A.15.8.MS](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a158ms---configure-methodological-support-for-work) for an unresolved support arrangement.
 
 When a new observation of representative work is needed, use [A.3.1.WT](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a31wt---design-and-interpret-a-method-work-trial). Observe whether the user encounters the aid, interprets the question, obtains the grounds and chooses a useful continuation. In shared use, observe who contributes, whether another participant understands and responds, and whether a raised concern changes the work where it matters. Examine the intended interaction and the aid's contribution separately: opening the form, reading its items and obtaining a useful conversation are different observations. Include a negative or unresolved case when the response to it can change the intended reliance. Where the available time or an interruption could defeat the check, try it under those conditions. After the interruption, can the participant recover which judgements are still due and whether the evidence still holds?
 
@@ -126,7 +126,7 @@ The seminar organizer originally emails a spreadsheet a day before delivery. The
 
 The repaired arrangement puts the three questions and the v2 description in the preparation workspace. The packer counts and inspects during assembly; the facilitator compares wording where instructional interpretation is needed. Before closing the box, the organizer confirms the set and unresolved questions.
 
-Another reminder email would leave the missing access and late occasion unchanged. The organizer joins one initial use to inspect access and interpretation. To decide whether the new arrangement can be used routinely, the organizer can draw on a comparable ordinary use under the revised conditions. If the available evidence covers only the assisted use and the independent decision still matters, observe that decision at an ordinary packing occasion. Continued help or a second observer is worth arranging when it addresses a difficulty still present.
+Another reminder email would leave the missing access and late occasion unchanged. The organizer traces access from the packer’s workspace to v2 and compares what the questions mean under the agreed criteria. What the packer will actually notice remains uncertain, so the organizer joins an initial use. To decide whether the new arrangement can be used routinely, the organizer can draw on a comparable ordinary use under the revised conditions. If the available evidence covers only the assisted use and the independent decision still matters, observe that decision at an ordinary packing occasion. Continued help or a second observer is worth arranging when it addresses a difficulty still present.
 
 On first use, “readable” turns out to be interpreted differently by two people. They inspect the cards under the intended display conditions and ask the facilitator what the exercise needs. Repair that interpretation in the criterion and nearby help before asking the packer to answer again.
 
@@ -150,7 +150,7 @@ When a trial is needed, include the affected participants and the tools whose us
 
 ### C.41.OF:7 - Conformance Checklist
 
-Inspect the arrangement at an actual or representative occasion:
+Apply §§4.1–2 to the arrangement for the occasion in question. For a particular use, check evidence from that occasion. For routine use, look for comparable work (§4.3).
 
 - Do the questions reach the people who can act while the choices are still open? During planning, which consequence could lead them to revise the first proposal? Could a successful local correction invalidate that plan before the next report could help?
 - Which answer can be grounded now and which needs evidence of execution? Will the participants have the means to obtain, interpret and act on each answer in time? Will the evidence still serve when each correction takes effect?
@@ -162,7 +162,7 @@ Inspect the arrangement at an actual or representative occasion:
 
 | Failure | Repair |
 | --- | --- |
-| Training is repeated while the description or tool remains inaccessible. | Supply the missing access. If the question also concerns use, draw on a matching observation. Arrange a trial when the grounds are insufficient or a new trial is commissioned. |
+| Training is repeated while the description or tool remains inaccessible. | Supply the missing access. If the question also concerns use, draw on a matching observation. Arrange a trial when commissioned or when it could resolve a remaining question about use that matters. |
 | An early entry passes for confirmation of work or discussion still due. | Retain valid preparatory observations. Act on a forecast while the plan can change. Leave the judgement still due to those entrusted with it and confirm what they did from evidence of performance. |
 | A new dashboard creates a neglected second workplace. | Use the existing work environment or supply a worthwhile, maintained connection. |
 | AI uncertainty is addressed only with stronger prompting. | Inspect criteria, tools, observations and retained context; repair the missing contribution. |
@@ -181,7 +181,7 @@ The alternative of uniform mandatory completion may simplify reporting, but it c
 
 Which support and observation arrangement makes truthful checking attainable at worthwhile cost? **Adapt** situated design, assisted trial and subsequent ordinary use, drawing on Atul Gawande's historical pause-and-redesign cases in *The Checklist Manifesto* (2009) and [Anthropic's long-running-agent arrangements](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents). The alternatives are an additional reminder using existing support, integration into the working environment, and continued assisted or directly observed use. Choose by the missing input: a cue for an unnoticed but attainable check, access or tooling for an unobtainable observation, and assistance for an interpretation or capability difficulty.
 
-**Adapt** Anatoly Levenchuk’s *Methodology* (R7, ch. 5, instructions for putting a checklist into use) and *Systems Management* (R10, ch. 9, visual management). Put the questions in the performer's own tools and make results available to those who need them. In §§4.2–3 and §5, try a first entry together when that can expose an obstacle. A nearby reminder cannot remedy missing access. Anthropic's agents could pass component tests yet miss a failure visible in actual use. Apply the same question about access to the needed observation after a restart. This demonstration leaves comparative effectiveness open.
+**Adapt** Anatoly Levenchuk’s *Methodology* (R7, ch. 5, instructions for putting a checklist into use) and *Systems Management* (R10, ch. 9, visual management). Put the questions in the performer's own tools and make results available to those who need them. In §§4.2–3 and §5, first trace what the user can reach, infer and report in time. Try an entry together if the interaction could reveal a difficulty that still matters. A nearby reminder cannot remedy missing access. Anthropic's agents could pass component tests yet miss a failure visible in actual use. Apply the same question about access to the needed observation after a restart. This demonstration leaves comparative effectiveness open.
 
 R7 also calls for supervision to catch omissions concealed by filling in the list after the fact. **Adapt** that advice in §4.3. Follow the check through to the decision it should affect. A supervisor who sees only the finished record may miss the same omission. Keep required supervision available and judge the need for further observation by the difference it could reveal and the chance to act on it.
 

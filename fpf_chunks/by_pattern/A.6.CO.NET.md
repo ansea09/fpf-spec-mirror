@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.CO.NET.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.CO.NET — Design an Offer Through a Group or Intermediary"
-line_start: 18484
-line_end: 18602
+line_start: 18655
+line_end: 18773
 dependencies:
   - "A.6.C"
   - "A.6.CO"
@@ -62,7 +62,7 @@ Find the earliest choice that depends on knowing who is available, acceptable an
 * If someone else can choose, have that intermediary accept the request, obtain the member's acceptance and follow the result to the end. Is the intermediary promising a result, a choice of supplier, a faithful transfer or only an attempt? Follow the reply and any correction separately. The party able to forward a request may have no means to get a reply back.
 * If members can recognise the work locally, let the request reach several of them or let them [find it in the work](https://fpf.tools/A.6.CO.ST:4). Which members might start without knowing another has already acted?
 
-Combine these arrangements if needed. At each transfer establish who can start [without waiting for the result they must help produce](https://fpf.tools/A.6.CO:4.2.1). What does each acknowledgement establish? Where one party translates the order, can the next [act correctly on every meaning still possible](https://fpf.tools/F.9:4.2)? Test what the final recipient will accept from the actual performer and what it will accept only under the name or assurance of another party.
+Combine these arrangements if needed. At each transfer establish who can start [without waiting for the result they must help produce](https://fpf.tools/A.6.CO:4.2.1). What does each acknowledgement establish? Where one party translates the order, can the next [act correctly on every meaning still possible](https://fpf.tools/F.9:4.2)? Apply the final recipient's acceptance terms to the actual performer and to any assurance another party could supply. For a claim about what the recipient actually accepted, check the decision or conduct that counts under those terms.
 
 #### A.6.CO.NET:4.3 - One effect, one performer or a choice?
 
@@ -90,7 +90,7 @@ When several requests may arrive together, [test assignments together](https://f
 
 #### A.6.CO.NET:4.5 - What if we replace a member?
 
-Try the replacement through every connection the other members need. Ask each affected recipient which offer it uses and which unused option it retains. Can it still choose, verify and obtain the same result? Try the reverse substitution too before claiming interchangeability. A change of internal assignment can leave the result intact while invalidating an assurance about who produced it.
+Try the replacement through every connection the other members need. For each affected recipient, use the terms to identify the options owed, including unused ones. Trace actual reliance in the work. Consult the recipient where its answer could settle a remaining question about use or plans. Can it still choose, verify and obtain the same result? Try the reverse substitution too before claiming interchangeability. A change of internal assignment can leave the result intact while invalidating an assurance about who produced it.
 
 Protect the transition as well. Find what the departing member alone can recognise, complete, withdraw or correct. Follow [old requests through the mixed arrangements](https://fpf.tools/C.31.IA:4.1). Can the newcomer rely on the old acceptance or does someone have to agree again? Who remains responsible for earlier work? If the first member sends a result after the second has taken over, establish who can still act on it and what they can recognise about the work already done. Recover an unfinished case [without the former member](https://fpf.tools/C.32.MWA.TR:4.5). If no arrangement works, consider an overlap, completion by the former member, a narrower future offer or new terms. Before others build on a feature unique to the replacement, check which [later changes that would rule out](https://fpf.tools/C.32.MWA.RL:4.2).
 
@@ -108,7 +108,7 @@ With a fourth workshop D and still any two on call, agree on the lists AB and AC
 
 #### A.6.CO.NET:5.2 - A new laboratory can make the same measurement
 
-A cooperative supplies a reading which the recipient accepts only with the signature of a laboratory it has approved. The replacement can measure to the same accuracy and use the same messages. Changing the address alone leaves the reading unusable. Can the recipient approve the new laboratory before the first measurement? For a sample already consumed, find who can still attest to the original measurement. Approval for new work alone does not settle that question.
+A cooperative supplies a reading which the recipient accepts only with the signature of a laboratory it has approved. Suppose the new laboratory has no such approval yet and only the laboratory that measures can sign. The replacement can measure to the same accuracy and use the same messages. Changing the address alone leaves the reading unusable. Can the recipient approve the new laboratory before the first measurement? For a sample already consumed, find who can still attest to the original measurement. Approval for new work alone does not settle that question.
 
 ### A.6.CO.NET:6 - Bias-Annotation
 

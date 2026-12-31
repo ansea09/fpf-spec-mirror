@@ -6,12 +6,12 @@ section_id: "A.6.RSIG:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.RSIG/A.6.RSIG__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.RSIG — Recognition Signatures: Find the Defining Episteme for a Description"
   - "A.6.RSIG:5 — Archetypal Grounding"
-line_start: 16732
-line_end: 16837
+line_start: 16903
+line_end: 17008
 dependencies:
   - "A.6"
   - "A.6.P"
@@ -124,5 +124,5 @@ Suppose the next line reads “The fields can stay the same. Could the reviewer 
 
 A new reference can help you now. To say which account you actually used, [recover its connection to the note](https://fpf.tools/A.6.RSIG:4.2.2). You might have devised the comparison before reading any of these accounts.
 
-**When repairing a cue**, supply enough of the question to identify the operation. If you are assessing whether someone would choose that operation unaided, preserve their first attempt before supplying the repaired cue. Return to [§4.2.2](https://fpf.tools/A.6.RSIG:4.2.2) to separate a useful pointer from evidence of an earlier choice.
+**When repairing a cue**, supply enough of the question to identify the operation. For a question about someone’s unaided choice, look for a record of what they tried with the original cue and what other help they had. If their first attempt is still to come and matters to the assessment, preserve it before supplying the repair. Return to [§4.2.2](https://fpf.tools/A.6.RSIG:4.2.2) to separate a useful pointer from evidence of an earlier choice.
 

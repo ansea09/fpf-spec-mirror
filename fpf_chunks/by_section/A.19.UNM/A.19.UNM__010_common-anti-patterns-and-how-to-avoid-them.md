@@ -6,12 +6,12 @@ section_id: "A.19.UNM:8"
 section_title: "Common Anti‑Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.UNM/A.19.UNM__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19.UNM — Normalize Coordinate Values under Declared Invariants"
   - "A.19.UNM:8 — Common Anti‑Patterns and How to Avoid Them"
-line_start: 43363
-line_end: 43388
+line_start: 43632
+line_end: 43657
 dependencies:
 keywords:
   - "CV→NCV"
@@ -28,7 +28,7 @@ keywords:
 ### A.19.UNM:8 - Common Anti‑Patterns and How to Avoid Them
 
 1) **Hidden normalization inside scoring or selection**
-   Avoid this by using `CN_Spec.comparability.mode` and applying UNM.
+   Use `CN_Spec.comparability.mode` to determine how to compare. Make any normalization explicit as a separate operation (§4.1, Applicability).
 
 2) **“NCV ⇒ indicator” shortcut**
    Avoid by treating indicatorization as UINDM policy, not a byproduct of normalization.

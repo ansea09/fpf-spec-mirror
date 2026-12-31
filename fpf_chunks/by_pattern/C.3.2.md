@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.3.2.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.3.2 — Kind Intent, Membership Judgment, and Extension"
-line_start: 62667
-line_end: 62926
+line_start: 62940
+line_end: 63199
 dependencies:
   - "A.14"
   - "A.2.6"
@@ -225,7 +225,7 @@ A kind may classify an already identified W. A kind symbol, work label, plan, or
 
 ### C.3.2:12 - Authoring Rhythm
 
-1. Start with one readable classification sentence and its practical use.
+1. State in ordinary words what the classification must settle. If you must devise the distinction, use §5. For a declaration alone specify the domain and criterion there and check any proposed reuse under step 3. For a particular judgement continue with step 2. For a list or count start with §7 and check individual candidates as needed.
 2. Recover the candidate and the governed criterion conditions before discussing support.
 3. Reuse an existing signature edition only when it governs candidate ValueKind, criterion, applicability, scheme, and dependencies.
 4. Check admissibility. Stop with `not-applicable` when candidate or slice lies outside the declaration. Resolve uncertainty about applicability before judging.
@@ -247,7 +247,7 @@ A kind may classify an already identified W. A kind symbol, work label, plan, or
 | `CC-C32-8` | Subkind checks compare admissible judgments and use C.3.1's criterion-entailment or exhaustive closed-domain branch; a sample can expose a counterexample but cannot prove inclusion beyond the cases covered. |
 | `CC-C32-9` | Locality change triggers kind-definition comparison. Only independently identified distinct kinds with an obtaining correspondence use C.3.3; establish receiving membership under the target definition for the candidate and slice, using an applicable prior judgement when it settles that question. |
 | `CC-C32-10` | The kind carries no scope; the slice is an evaluation input and declaration/assertion scopes stay on their epistemes. |
-| `CC-C32-11` | Physical, episteme/publication, value, schema, unavailable-support, not-applicable, registration-status, and Work cases respect the same architecture. |
+| `CC-C32-11` | In the physical, episteme/publication, value, schema, unavailable-support, not-applicable, registration-status and Work cases, check what the criterion classifies and whether it applies before deciding what the evidence establishes (§§6, 9–11). Apply the same test to other candidates. |
 | `CC-C32-12` | Ordinary use stays readable, and declarations or extensions appear only for named receiving uses. |
 
 ### C.3.2:14 - Common Anti-Patterns and Remedies
@@ -276,7 +276,7 @@ An old classification can remain sound even when it no longer answers the questi
 
 ### C.3.2:17 - SoTA-Echoing
 
-Refusal can settle the guard decision. For further action, distinguish an unsuitable request, an undecided case and a known failure (§6). For a complete selection, check whether the available sources cover the question. [Corman, Nutt and Savković](https://arxiv.org/abs/2407.20932) study complete approximations to conjunctive queries. A complete answer about the day shift alone leaves the night shift open.
+Refusal can settle the guard decision. For further action, distinguish an unsuitable request, an undecided case and a known failure (§6). For a complete selection, check whether the available sources cover the question. [Corman, Nutt and Savković](https://arxiv.org/abs/2407.20932) study complete approximations to conjunctive queries. Trace how cases entered the records. Could a qualifying case fall outside the time or population they cover (§7)? Section 9.1 shows what a survey limited to one shift can miss.
 
 ### C.3.2:18 - Relations
 

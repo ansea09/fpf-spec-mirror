@@ -6,12 +6,12 @@ section_id: "C.34:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.34/C.34__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.34 — Assess Structural Correspondence for Architecture Use (Equivalence and Morphisms)"
   - "C.34:4 — Solution"
-line_start: 93794
-line_end: 93830
+line_start: 94096
+line_end: 94132
 dependencies:
   - "A.22"
   - "A.6.3.NAR"
@@ -71,7 +71,7 @@ Work in this order:
 9. Use `F.9` for cross-context or cross-tradition substitution or claim transport that requires a Bridge. Use `F.15` when the receiving use needs its static or regression conformance tests.
 10. Stop when the supported use and its grounds are clear, with any material limitation and the condition for resolving it. Apply an additional mapping, Bridge or conformance rule when that use requires it.
 
-A route card, a published narrative, a framework or a demonstration may show just one way to proceed. Where the rules require one step before another, check whether the presentation lets the reader reverse them. Check the converse too. Could the example make an optional order look compulsory? Where the rules leave a choice, check which alternatives the reader can recover, when they are allowed and what the reader could do next. Use the sequence test above to see whether a whole route is possible. For this comparison of a constraint-governed unfolding structure (CGUS), state the source and target, how you matched them, which orders and branches agree, what is missing, which way the conclusions travel and the use that supports.
+A route card, a published narrative, a framework or a demonstration may show just one way to proceed. For a question about permitted order, take two steps and derive from the governing rules when each can come first. Repeat with the presentation and the conventions and sources available to its reader. Does this allow a forbidden reversal or rule out a permitted one? Seeing only one order performed can leave the other unsettled. Where the rules leave a choice, establish which alternatives and subsequent moves are recoverable and when. Use the sequence test above to see whether a whole route is possible. For this comparison of a constraint-governed unfolding structure (CGUS), state the source and target, how you matched them, which orders and branches agree, what is missing, which way the conclusions travel and the use that supports.
 
 `A.22.CGUS`, `E.18.3`, `C.32.P2S`, or another structure pattern continues to define or constrain the selected unfolding `U.Structure`; cite a `ClaimGraph` only if that structure claim must travel independently.
 
@@ -79,5 +79,5 @@ A demonstrative slice is a `U.Episteme` that presents one traversal of a qualifi
 
 When that presentation is a narrative, `A.6.3.NAR` defines its source selection, ordering and connective account, preservation/loss, use, and return, not the selected structure.
 
-The C.34 result says only whether the target is same enough for the declared architecture use.
+The C.34 result identifies which inferences the match warrants, in which direction and for what architecture use. Distinguish a demonstrated loss from a match still in doubt.
 

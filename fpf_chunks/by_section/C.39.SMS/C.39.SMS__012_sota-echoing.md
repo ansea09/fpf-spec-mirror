@@ -6,12 +6,12 @@ section_id: "C.39.SMS:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__012_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:11 — SoTA-Echoing"
-line_start: 99242
-line_end: 99295
+line_start: 99585
+line_end: 99638
 dependencies:
   - "B.5.MR"
   - "C.36"
@@ -26,7 +26,7 @@ keywords:
 
 ### C.39.SMS:11 - SoTA-Echoing
 
-**Comparing two jobs (§4.3).** [Loewenstein, Thompson and Gentner (2003), Results](https://groups.psych.northwestern.edu/gentner/papers/LoewensteinThompsonGentner03.pdf) compared training on the same two cases with instructions to compare them or to analyse them separately. In a subsequent negotiation simulation the groups instructed to compare obtained higher mean joint expected value. The direct contrast in use of contingent contracts was uncertain (24/60 versus 8/37, reported p = .06). Adapt the comparison in §§4.3 and 4.6.1. Let practitioners compare the two jobs rather than encounter them separately when the correspondence itself needs teaching. To assess discovery, withhold the pairing until after the attempt. Try the contrast again if the jobs or the intended use change. The proposal to recover a missing operation from a second practice needs its own evidence of effectiveness.
+**Comparing two jobs (§4.3).** [Loewenstein, Thompson and Gentner (2003), Results](https://groups.psych.northwestern.edu/gentner/papers/LoewensteinThompsonGentner03.pdf) compared training on the same two cases with instructions to compare them or to analyse them separately. In a subsequent negotiation simulation the groups instructed to compare obtained higher mean joint expected value. The direct contrast in use of contingent contracts was uncertain (24/60 versus 8/37, reported p = .06). Adapt the comparison in §§4.3 and 4.6.1. Let practitioners compare the two jobs rather than encounter them separately when the correspondence itself needs teaching. For evidence of discovery, look for work before the pairing was supplied. If you need to observe a new attempt, withhold the pairing until afterwards. When the jobs or use change, derive again what the comparison can reveal (§4.3). The proposal to recover a missing operation from a second practice needs its own evidence of effectiveness.
 
 **Which quantity goes into a familiar formula (§§4.2, 4.6.1)?** In [Bassok, Wu and Olseth, Experiment 2, Table 2 and Appendix B](https://link.springer.com/content/pdf/10.3758/BF03197236.pdf#page=10), the authors report results for the 69 of 81 participants who failed to write a correct equation for the training problem before instruction. The training question concerned the first three golfers in order. For each, the manager drew a caddy at random from those remaining. The formula used the number of caddies. On transfer the students received the formula and had to supply the value of `n`. The authors combined results across versions with the set sizes reversed. With carts assigned at random to caddies in order, 94% of 18 students supplied the right value. With caddies assigned at random to carts in order, 24% of 21 did. A learner who simply took `n` to mean the size of the caddy list again, using the count in the new problem, would have succeeded in the second direction, where fewer students answered correctly. One student described the recipients as doing the choosing. The authors could not establish how often that happened. We adapt the assignment problem in §5.3 to distinguish using a formula from finding what to put in it. Whether rehearsing the first draw improves transfer to other work needs its own test.
 

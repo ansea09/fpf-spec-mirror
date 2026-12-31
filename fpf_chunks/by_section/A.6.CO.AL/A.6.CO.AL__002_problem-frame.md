@@ -6,12 +6,12 @@ section_id: "A.6.CO.AL:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO.AL/A.6.CO.AL__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.CO.AL — Align What Participants Can Conclude About an Undertaking"
   - "A.6.CO.AL:1 — Problem frame"
-line_start: 18608
-line_end: 18611
+line_start: 18779
+line_end: 18782
 dependencies:
   - "A.2.8"
   - "A.6.CO"

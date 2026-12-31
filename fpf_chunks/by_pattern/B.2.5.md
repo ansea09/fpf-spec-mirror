@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.2.5.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.2.5 — Supervisor-Subholon Feedback Relation"
-line_start: 50432
-line_end: 50678
+line_start: 50701
+line_end: 50947
 dependencies:
   - "A.1"
   - "A.10"
@@ -56,7 +56,7 @@ What do you need to establish about a specified exchange, supervision of each me
 
 **What goes wrong if missed.** A control diagram, policy note, dashboard, publication channel, or supervisor word starts carrying part-whole, agency, safety, assurance, timing, gate, or architecture claims that belong elsewhere.
 
-**What this buys.** A compound claim about the participants can support a control description. Each observation, influence and coupling retains its own grounds.
+**What this buys.** To establish feedback or locate a break, trace an observation into the supervisor’s choice and the resulting influence back to the observed holon. For a proposed policy, check which situations the supervisor must distinguish in time to act (§4.4). Each observation, influence and coupling needs its own grounds.
 
 **Not this pattern when.**
 
@@ -157,13 +157,13 @@ Supervision and parthood are different relations. The supervising System can act
 
 The supervising participant is an admitted acting system. When local classification matters, A.2 supplies the supervisor system-role kind and A.2.1 supplies the obtaining assignment. Distinguish that system from an episteme it uses, such as a policy or report. A Method can structure the work. Use `A.12` for the acting side, `A.3.4` for transformation and `A.15.1` for Work.
 
-#### B.2.5:4.4 - Control-Structure View Boundary
+#### B.2.5:4.4 - What the Control View Shows and How to Design Both Directions of Feedback
 
 When feedback is drawn as planner, controller, observer, plant and supervisor structure, B.2.5 states the compound claim and `C.30.LCA` governs the control-structure view. The view can cite both the assertion and the independently obtaining base relations. Its arrows alone establish neither their obtaining nor the coupling.
 
 **Design both directions together.** Start with the time by which the response must take effect. Work back through delivery and action to a decision that can still secure the result. If the effect must precede the limit, allow for that strict deadline even when there is no last possible decision (C.43.CT §4.5). Which commitments could close that opportunity while the work is still being planned? [Work back through the delays](https://fpf.tools/C.43:4.5.1) from that point, then follow what each participant could know and do in time.
 
-Group the situations by what the supervisor can tell when a response is due. Include a missing or late report wherever possible and use the other evidence then available. What would have to change in each situation to secure the result? Work back from that change to what the supervisor can adjust or ask someone else to do. Trace the effect of each proposed response. Can those who must act bring about that change in time with the means and authority they have? For a promised proportion or chance of success, test one policy against that promise across the cases it covers, including any guarantees to individuals ([B.1.2 §4.3](https://fpf.tools/B.1.2:4.3)). For a guarantee in every case, retain only responses that secure the result throughout the group. A bound on their effects can settle this without enumerating situations. If one situation admits no response even when identified, change the means, timing or authority, or limit the promise.
+Group the situations by what the supervisor can tell when a response is due. Include a missing or late report wherever possible and use the other evidence then available. What would have to change in each situation to secure the result? Work back from that change to what the supervisor can adjust or ask someone else to do. Trace the effect of each proposed response. Can those who must act bring about that change in time with the means and authority they have? For a promised proportion or chance of success, test one policy against that promise across the cases it covers, including any guarantees to individuals ([B.1.2 §4.3](https://fpf.tools/B.1.2:4.3)). For a guarantee in every case, retain only responses that secure the result throughout the group. A bound on their effects can settle this without enumerating situations. For a guarantee in every case, one situation with no successful response even when identified rules out the arrangement. For a proportion or probability, bound success by the share or probability of the remaining situations after excluding all such failures from possible successes. If that bound falls short, change the means, timing or authority, or revise the promise.
 
 If every case requires success and each admits a response but the group has none in common, take a response that works in one case. Compare it with a case in the group where that response fails. Follow the same response in both cases. Where the effects first differ, compare what reaches each participant and what they can do with it. If the effects match, check what counts as success in each case. Look for a sign of that difference in the work and for someone who could report it. If it cannot be observed in time, try another sign, another response or a change to the arrangement. Allow for reporting time and check which failures each possible report would exclude. Try the resulting distinctions on every group the revised report can leave open. A decision about the whole may need only a total. Directing a particular member may require knowing which contribution is missing. Use [C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4) when evidence or decisions are divided, and C.40:4.2.4 when several findings could trigger the same revision to a selection rule.
 
@@ -248,11 +248,11 @@ Gate passage uses `A.21`; `A.6.M` restores interface wording before the commitme
 | --- | --- | --- |
 | Unspecified supervision | The team is said to have received feedback. | Name the supervisor, the observed holon, the medium and the coupled return. Check their scope under §4. |
 | Functional layer as component | A diagram places planning above tracking and the groupings are taken to be two physical parts of the installation. | Identify the responsibilities actually assigned or those proposed by the designer. Establish which devices perform them; one device can perform both. A grouping made for the analysis has its own stated purpose. Use `C.30.LCA` for the structural view. |
-| Perfect communication | State access is assumed instant, complete, or lossless. | Name medium or publication limits; use `C.27`, `A.3.3`, or evidence-use patterns for timing and information claims. |
+| Perfect communication | State access is assumed instant, complete, or lossless. | Check the limits of the medium or publication. Could the same information arrive too late to choose a response? For design, group situations by what the supervisor could still tell in time (§4.4). Use `C.27`, `A.3.3` or the evidence-use patterns for timing and information claims. |
 | Episteme acts | A claim-bearing episteme is assigned sensing, judging, planning, or adaptation that a system performs. | Name the acting System and distinguish it from the episteme it uses. If the account asserts a dated Work, recover the acting System through A.13 and let A.15.1 independently admit that Work. Add F.6 only when the account consumes precise assignment-bound attribution through the obtaining A.13 assignment; F.6 identifies neither assignment nor performer; missing or failed attribution alone leaves independently admitted Work intact. If the same finding invalidates an A.13 or A.15.1 premise used for admission, recheck that premise and the conclusions that depend on it. A short sentence may omit an unused assignment identifier. Name the Method or review practice structuring the Work when relevant, and any publication or source-use relation. This Work rule does not make assignment or system-role classification a condition of the feedback claim itself. |
 | Relation certifies safety | The feedback relation is treated as evidence, assurance, gate, or safety result. | Keep the relation and use the pattern for the stronger claim. |
 
-A signed as-built diagram may be evidence of a particular connection. An operator following a displayed diagram, or a controller interpreting an executable configuration, may use that representation in actual control. For the actual exchange use :4.1 with the applicable edition of the rule. To report a speed reduction, compare the measured speeds across the command interval. To attribute the reduction to the supervisor when a local limiter could have produced it, inspect the drive’s source selection and the response to the command it accepted.
+A signed as-built diagram may be evidence of a particular connection. An operator following a displayed diagram, or a controller interpreting an executable configuration, may use that representation in actual control. For the actual exchange use :4.1 with the applicable edition of the rule. To attribute a change to supervision, check how the returned influence could have produced it and what else might account for it (C.28). For example, to report a speed reduction, compare the measured speeds across the command interval. To attribute the reduction to the supervisor when a local limiter could have produced it, inspect the drive’s source selection and the response to the command it accepted.
 
 ### B.2.5:8 - Consequences
 
@@ -272,7 +272,7 @@ The compound assertion supplies the description use. A reusable feedback predica
 
 The [STPA Handbook, MIT-STAMP-001, March 2018, Chapter 2, pp. 22–25 and 45–48](https://psas.scripts.mit.edu/home/get_file.php?name=STPA_Handbook.pdf) supplies the control-structure comparator and failure analysis. It distinguishes a functional structure of possible information flow from physical structure, and examines missing, delayed or incorrectly used feedback.
 
-**Adopt** those distinctions for §4.4 and the interruptions in §5.1. A functional description can settle a design question. At ticks 10–14 the diagram can stay unchanged through an unrelated broadcast, an absent command and a broken link. §4.1 and `CC-B2.5-2–3` add the cost of checking the relevant observation and return against the rule. When the trace runs out, a claim about one tick may remain unresolved even after another tick rules out uninterrupted feedback.
+**Adopt** those distinctions for §4.4. A functional description can settle a design question. To establish actual feedback, trace what was observed, which rule used it and whether the resulting influence reached the same participant (§4.1, `CC-B2.5-2–3`). A scheduled response can look right even if it ignored the observation. One established break refutes uninterrupted feedback even when the evidence leaves another occasion open (§5.1).
 
 Use a dynamics model or STPA analysis for the further questions that call for one. The exchange alone cannot certify safety.
 

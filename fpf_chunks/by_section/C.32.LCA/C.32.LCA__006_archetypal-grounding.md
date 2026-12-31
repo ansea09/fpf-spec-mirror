@@ -6,12 +6,12 @@ section_id: "C.32.LCA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.LCA/C.32.LCA__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
   - "C.32.LCA:5 — Archetypal Grounding"
-line_start: 88284
-line_end: 88455
+line_start: 88586
+line_end: 88757
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"
@@ -89,7 +89,7 @@ A forecast of a likely change can allow reversible preparation before approval. 
 
 The installer checks the panel in place and reports completion or a problem to the coordinator. The table bounds physical installation. If the venue also needs confirmation by 16:00, include time for this check and report or establish that the approved release already covers them. If the report is missing, examine any other evidence of installation. Receipt of a confirmation is a separate result when the venue has commissioned it. One person may perform several contributions when the demands still fit. Their number does not determine a management hierarchy.
 
-The timing implication is mathematical under its premises. The premises about people, authority, resources and duration need organizational support and observation; they are not supplied by the equation. In actual use, distinguish a committed service bound, an empirical estimate and a planning assumption.
+The timing implication is mathematical under its premises. Check any grant of authority against the act that made it effective and the event it covers. For a claim about actual work, use evidence of who acted, with what means and how long it took. A guarantee needs grounds for the bounds throughout the promised range (§§4.6–4.8). In actual use, distinguish a committed service bound, an empirical estimate and a planning assumption.
 
 The same hour-long bound can cover another panel presented on its own if the path from the content change to physical installation includes all its work and waiting, with the same upper bounds, authority and available capacity. An added wait for material to set can break the bound even if the four operations take the same time. A promise to confirm completion needs a bound through confirmation. To promise two installations with overlapping windows, account for the shared editor and printer across both. One approval can serve both panels only when it covers both and arrives in time for each. Place the shared work and the remaining work on the joint schedule.
 
@@ -159,7 +159,7 @@ Now let the second technician freely choose either setting after seeing the loca
 
 No two rows can share a message. Pick a column in which they differ. On that reading, the first technician would need different settings on identical information. Four messages suffice by sending the row. If the second technician sends the message before making a free choice, even a longer message cannot reveal that later choice.
 
-The extra messages buy the second technician the right to decide. If a prior agreement is acceptable, go back to the two replies that carry just the reading. Section 4.4.1 gives both comparisons.
+If the second technician may choose either setting, four possible messages suffice. The second technician must have chosen by the time of sending and the message must reach the first technician in time to set the other end. If the technicians can agree in advance that the second will always use 0, two possible messages reporting just the reading suffice. Section 4.4.1 gives both comparisons.
 
 #### C.32.LCA:5.7 - Can the laboratory commit before the reading?
 

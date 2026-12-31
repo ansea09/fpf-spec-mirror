@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.5.4.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.5.4 — Cross‑Disciplinary Bias Audit"
-line_start: 120456
-line_end: 120526
+line_start: 120909
+line_end: 120979
 dependencies:
   - "E.3"
   - "E.5"
@@ -32,7 +32,7 @@ Bias in wording, examples, unit choices or principle weighting can make a rule a
 
 | Force | Tension |
 |-------|---------|
-| **Shared meaning** | How can an example be familiar to readers in its domain while keeping the pattern’s meaning clear to readers in other domains? |
+| **Shared meaning** | Which assumptions can practitioners establish in each discipline, and where would a familiar illustration hide a difference that matters? |
 | **Conciseness** | Audit guidance must be brief and must cover several types of bias. |
 | **Longevity** | Guidance must remain usable as new domains emerge. |
 

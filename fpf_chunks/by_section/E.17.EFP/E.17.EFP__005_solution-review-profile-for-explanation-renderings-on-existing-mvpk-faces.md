@@ -6,12 +6,12 @@ section_id: "E.17.EFP:4"
 section_title: "Solution — review profile for explanation renderings on existing MVPK faces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.EFP/E.17.EFP__005_solution-review-profile-for-explanation-renderings-on-existing-mvpk-faces.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.17.EFP — ExplanationFaithfulnessProfile — explanation-use discipline over existing MVPK faces"
   - "E.17.EFP:4 — Solution — review profile for explanation renderings on existing MVPK faces"
-line_start: 133802
-line_end: 134067
+line_start: 134265
+line_end: 134530
 dependencies:
   - "A.10"
   - "A.15"
@@ -218,7 +218,7 @@ Do not keep one narrower-use target with declared source-loss mode inside explan
 
 #### E.17.EFP:4.3.b - Entailed connective and `addedLinkPolicy`
 
-Harmless connective wording adds no proposition: conjunction markers, pronoun recovery, and sentence order can make an already explicit source statement readable. No `addedLinkPolicy` is needed for that case.
+To decide whether a conjunction, pronoun or change of order merely clarifies the source, put back the full names and the conditions on each claim. Check which occurrences must refer to the same subject and occasion. If the source already states those connections and the wording adds no proposition, it simply clarifies the source. No `addedLinkPolicy` is needed for that case.
 
 `SourceLinkedExplanationReconstruction` applies to a less obvious connective only when one of two bases is recoverable:
 
@@ -259,7 +259,7 @@ Source-pinned explanation on `AssuranceLane`-facing publication is exceptional. 
 
 When an analogy or scaffold sits beside technical content, make its role visibly distinct. For a method explanation, keep the reader’s starting material, including any answer they must check. Set the worked solution aside. Can the reader recover the required step and its grounds (§4.2.b)? If an argument needed for that step occurs only in the illustration, expose it or point directly to it and state where its premises hold. If it supports only that instance, retain the limit. A visual cue establishes neither episteme identity nor a source relation.
 
-To return to a source or decision, a locator resolving that exact source or decision suffices. Publish exact claim IDs, pins, trace paths, provenance details, or an A.10 evidence relation only when a named claim, dispute, derivative transformation, or receiving reliance consumes them. A reopenable locator does not by itself establish an evidence path.
+To identify the source or decision, a locator resolving it suffices. If the reader must consult it, follow that route with the rights, equipment and time available. Publish exact claim IDs, pins, trace paths, provenance details, or an A.10 evidence relation only when a named claim, dispute, derivative transformation, or receiving reliance consumes them. A reopenable locator does not by itself establish an evidence path.
 
 When a reader-fit difference changes the bounded or blocked use, state only the relevant audience, interaction, question, use, or overread distinction. Do not publish or inherit all five reader-model fields for ordinary reader help.
 

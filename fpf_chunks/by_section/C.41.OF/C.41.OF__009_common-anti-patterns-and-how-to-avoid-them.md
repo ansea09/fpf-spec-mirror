@@ -6,12 +6,12 @@ section_id: "C.41.OF:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.OF/C.41.OF__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.41.OF — Fit a Checklist to Its Occasion of Use"
   - "C.41.OF:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 109215
-line_end: 109223
+line_start: 109558
+line_end: 109566
 dependencies:
   - "A.15.8"
   - "C.41"
@@ -24,7 +24,7 @@ keywords:
 
 | Failure | Repair |
 | --- | --- |
-| Training is repeated while the description or tool remains inaccessible. | Supply the missing access. If the question also concerns use, draw on a matching observation. Arrange a trial when the grounds are insufficient or a new trial is commissioned. |
+| Training is repeated while the description or tool remains inaccessible. | Supply the missing access. If the question also concerns use, draw on a matching observation. Arrange a trial when commissioned or when it could resolve a remaining question about use that matters. |
 | An early entry passes for confirmation of work or discussion still due. | Retain valid preparatory observations. Act on a forecast while the plan can change. Leave the judgement still due to those entrusted with it and confirm what they did from evidence of performance. |
 | A new dashboard creates a neglected second workplace. | Use the existing work environment or supply a worthwhile, maintained connection. |
 | AI uncertainty is addressed only with stronger prompting. | Inspect criteria, tools, observations and retained context; repair the missing contribution. |

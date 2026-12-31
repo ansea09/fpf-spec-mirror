@@ -6,12 +6,12 @@ section_id: "C.22.1:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.1/C.22.1__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.22.1 — Task-family adaptation signature"
   - "C.22.1:1 — Problem frame"
-line_start: 71525
-line_end: 71528
+line_start: 71800
+line_end: 71803
 dependencies:
   - "A.15"
   - "C.19.1"
@@ -39,5 +39,5 @@ keywords:
 
 ### C.22.1:1 - Problem frame
 
-Two teams reach the same score. Which could change the search if the customer changed the order? Use §7.1 when the successor must do that work. Section 9 shows how to distinguish the cost to the first observed pass from a change in what the team can do.
+The same performance today can follow very different amounts of preparation and help. Compare what each holder could already do with what they can now do on the same task family (§7). When a successor must adapt the method, establish which later changes one preparation must cover and who can make the necessary choices (§7.1). Section 9 distinguishes the cost to the first observed pass from evidence of acquisition.
 

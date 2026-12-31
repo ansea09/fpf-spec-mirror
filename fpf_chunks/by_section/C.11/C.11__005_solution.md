@@ -6,12 +6,12 @@ section_id: "C.11:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11/C.11__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.11 — Decision Theory (Decsn-CAL)"
   - "C.11:4 — Solution"
-line_start: 64103
-line_end: 64477
+line_start: 64376
+line_end: 64750
 dependencies:
   - "A.10"
   - "A.13"
@@ -115,7 +115,7 @@ An interesting observation, information-gain estimate, capability result, object
 
 An objective, reward, preference, or loss enters as the `EvaluativeMeasure`, `PreferenceOrder`, or `ChoiceRule` input it actually supplies and is not evidence by numerical form. When an `A.16.1` cue pack remains current as a source or provenance episteme, preserve that source identity and route the separately articulated endpoint result through its direct claim owner. A `C.17` novelty, surprise, use, or creativity characterization remains a characterization and does not license a move by itself.
 
-No separate premise-qualification result sits between those owners and `C.11`. Use the qualified inputs in the live option/probe comparison and return only the existing `ChoiceResult`. When the missing comparison basis is specifically what a finite candidate contributes relative to the current configuration, use `C.11.CRC` to construct that ordinary comparison claim and return here. If every premise and the finite comparison are already explicit, proceed directly.
+No separate premise-qualification result sits between those owners and `C.11`. Use the qualified inputs to compare the options and any proposed inquiry. Return a `ChoiceResult` when justified. Otherwise give the comparison so far and say what remains open and who can settle it (§4.2.4). When the missing comparison basis is specifically what a finite candidate contributes relative to the current configuration, use `C.11.CRC` to construct that ordinary comparison claim and return here. If every premise and the finite comparison are already explicit, proceed directly.
 
 When a later outcome must first be compared with an earlier decision's actual relied-on basis, use `C.11.DBR` to localize the material difference and preserve unaffected uses. Return here when the current chooser, finite `OptionSet` and comparison basis are available. This prepares a particular reconsideration; it adds no qualification layer for otherwise ready premises.
 
@@ -175,7 +175,7 @@ Establish which options the rule retains and why. When the recipient requires on
 * Group the possible outcomes by everything the **chooser** could distinguish in time, including a missing report if possible. Seek one response the chooser could select and carry out in every case in the group. For a guarantee it must also secure the result in every case. If even a fully informed chooser could fail for lack of a suitable action, change the means or the probe if that guarantee is required. For a promised chance of success, keep every case that can arise and check the chances under one rule below. If the difficulty arises only on grouping, try conveying the missing distinction or moving the choice ([C.43:4.2–4.3](https://fpf.tools/C.43:4.2)).
 * For an optional next probe, require a feasible inquiry within `ProbeBudget`, a plausible finding that could change qualification, preference, a tie, rejection, warranted use or the question itself, and an expected improvement worth the full `CostToProbe`. Count delay and displaced work once. If only the intervention helps, compare it as an action. Estimate the value of information or computation at the precision the choice needs. Uncertainty alone gives no reason to probe. If neither a choice nor a further probe is justified, identify the missing grounds (§4.2.4).
 
-**How much could the test and its report cost us?** Suppose one chooser minimizes expected loss. For the following calculation take a finite set of readings and responses. Give each possible reading under full reporting one row `r`, with probability $p_r > 0$. Here a reading includes everything else the chooser can distinguish then. In each row mark the available responses $A_r$. For each, enter the expected loss $L_r(a)$ from taking action `a` given that reading. Allow for what the test itself changes. Use §4.1a for claims about effects. For an action that may fail, include the consequences of failure. An unavailable response has no entry. Check separately any admitted events of probability zero where performance is still required.
+**How much could the test and its report cost us?** Suppose one chooser minimizes expected loss. For the following calculation take a finite set of readings and responses. Give each possible reading under full reporting one row `r`, with probability $p_r \ge 0$. Here a reading includes everything else the chooser can distinguish then. In each row mark the available responses $A_r$. Use all rows for feasibility and for intersections of response sets. Only rows with $p_r > 0$ enter the sums below. In those rows enter the expected loss $L_r(a)$ from each available action `a` given that reading. Allow for what the test itself changes. Use §4.1a for claims about effects. For an action that may fail, include the consequences of failure. An unavailable response has no entry. If performance is required even in admitted circumstances assigned probability zero, restrict the responses to those meeting that duty wherever the chooser cannot tell those circumstances apart from others. For a distinct reading of probability zero, keep its permitted responses as a constraint on each proposed commitment, group and message below. All those responses tie for the expected-loss calculation. The reading adds no term to the sum.
 
 Check for empty rows first. Include stopping if permitted. If any row still lacks a response, this test leaves no feasible rule. Can the chooser combine any available response in one row with any of the available responses in the others? A promise about success over several readings can constrain that combination. Begin with the case of free combination. With a separate test cost `c` in the same units, the least expected loss is
 
@@ -197,7 +197,7 @@ $$
 D(G)=\min_{a\in\bigcap_{r\in G}A_r}\sum_{r\in G} p_r\big(L_r(a)-m_r\big).
 $$
 
-Sum these extra losses over the disjoint groups. One group covering all rows represents a withheld report when the chooser has no other clues. Each term is nonnegative, so **a summary preserves the minimum exactly when every group has a common minimizing response**. Keep all ties when looking for that response. Check a secondary criterion separately. If the shorter report also saves a fixed fee, how much must it save? At least the sum of the extra losses to break even.
+Sum these extra losses over the disjoint groups. One group covering all rows represents a withheld report when the chooser has no other clues. Each term is nonnegative and each row in the sum has positive weight. So **a summary preserves the minimum exactly when every group has an available response minimizing loss in every positive-weight row of the group**. That response must also meet any duties on readings of zero weight in the group. Keep all ties when looking for that response. Check a secondary criterion separately. If the shorter report also saves a fixed fee, how much must it save? At least the sum of the extra losses to break even.
 
 **A report worth receiving can come from a test worth declining.** Before ordering a test, compare three attainable courses from the same starting point, including costs. Let their least expected losses be `N` without testing, `H` after testing with the result withheld, and `R` after testing with the result reported. The gain from ordering the test with its report is `N − R = (H − R) − (H − N)`. The gain from arranging disclosure, `H − R`, can be outweighed by the cost of testing and the opportunities it removes (§5.1). If the test has already taken place, use what is known now and compare the remaining choices. If one course is impossible, compare the feasible alternatives directly.
 

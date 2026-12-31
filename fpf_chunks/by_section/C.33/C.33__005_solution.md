@@ -6,12 +6,12 @@ section_id: "C.33:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.33/C.33__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.33 — Assess Structural Information for Architecture Use"
   - "C.33:4 — Solution"
-line_start: 93594
-line_end: 93620
+line_start: 93896
+line_end: 93922
 dependencies:
   - "A.22"
   - "A.6.3.NAR"
@@ -52,7 +52,7 @@ keywords:
 
 ### C.33:4 - Solution
 
-Start with the question the reader must answer or the decision this work must support. To find what to look for, try answering it. If you would rely on one part supplying another, trace the supply from production through any intermediaries to use. If you would need a permission, trace it from the relevant rule or grant to the action it covers. Try changing a connection or constraint on its own where possible. Also vary combinations that can change together, respecting the conditions of the question. Follow the effect on the answer and its grounds. Compare what the answer depends on with what the view records. If you have only a drawing and are looking for a use, take a part, connection or operation it shows. Check the notation. What could someone tell from it or rely on when doing the work? Check the proposed use with the people concerned or the terms of their work. A confirmed entry can establish that one connection exists within the stated scope. To infer from an empty result that there is no such connection, establish that the source covered the relevant entities, relation and period and that its selection and display would have exposed a match. A filtered view can be complete for that particular inquiry.
+Start with the question the reader must answer or the decision this work must support. To find what to look for, try answering it. If you would rely on one part supplying another, trace the supply from production through any intermediaries to use. If you would need a permission, trace it from the relevant rule or grant to the action it covers. Try changing a connection or constraint on its own where possible. Also vary combinations that can change together, respecting the conditions of the question. Follow the effect on the answer and its grounds. Compare what the answer depends on with what the view records. If you have only a drawing and are looking for a use, take a part, connection or operation it shows. Check the notation. Apply the notation to that feature. Compare what follows with what a step in the proposed work needs. To establish whether this is work the users actually have to do, check its terms and existing records. Ask those concerned if a gap there matters to the conclusion. A confirmed entry can establish that one connection exists within the stated scope. To infer from an empty result that there is no such connection, establish that the source covered the relevant entities, relation and period and that its selection and display would have exposed a match. A filtered view can be complete for that particular inquiry.
 
 Check that the entries you rely on could all be true together, including their dates, versions and circumstances. If they conflict, compare how the entries were made and look for independent evidence about the point in dispute. A claim established on other grounds can stand. When the record leaves several arrangements possible, check what follows across them, using a common argument where it suffices. Try the work in particular arrangements to expose a difference. For a choice due now, look for an action justified across all the arrangements you cannot yet distinguish. You may instead need to report what was installed, list every permitted option or explain the outcome. Trace the differences that matter to that particular question. The same action can be right for different reasons. Seek the assignment, rule or observation that would settle the issue. It may already be in the record.
 

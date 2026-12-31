@@ -6,12 +6,12 @@ section_id: "C.28:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28/C.28__007_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.28 — CausalUse-CAL: Causal-Use Questions, Identification, and Realizability"
   - "C.28:5 — Archetypal Grounding"
-line_start: 77473
-line_end: 77588
+line_start: 77750
+line_end: 77865
 dependencies:
   - "A.10"
   - "A.15"
@@ -56,7 +56,7 @@ keywords:
 
 **Counterfactual fairness.** For this claim after a policy change, recover the rung, estimand and extra identification assumptions. If using an estimate, check consistency too. Missing grounds reduce support even with more data. D.5 makes the audit judgement in `BiasAuditReport@Context`.
 
-**Policy.** For a new rule evaluated on logs use :4.6 and :4.16. State the horizon, changed endpoints, estimate, uncertainty and limits on optimality. C.11 or the policy owner makes the choice.
+**Policy.** For a new rule evaluated on logs use :4.6 and :4.16. State the horizon, changed endpoints, estimate, uncertainty and limits on optimality. Whoever is authorised to choose can use C.11 to compare the alternatives (§4.9).
 
 **Causal RL.** An online learner combines logs, interventions and a proposed counterfactual source. Can it obtain samples? Did it? What do they establish? Replay reward alone cannot settle optimality.
 
@@ -132,7 +132,7 @@ An independent fair coin might choose between following and always using 0. A ch
 
 In the rule that moves one place forward, route A gets probability one after one of the other proposals and zero after the other. That is the column that fails the test. With uniform switching every route gets probability one half whenever another is proposed. Here each `cₐ = 1/2` and `d = −1/2`. Subtracting half the ordinary mean from half the sum of the three fixed means recovers one half. Suppose the alternative rule instead gives equal chances to moving forward and to following the proposal. The gain of moving forward over this alternative would be half the unknown gain over following. In each column the two remaining groups have coefficients ½ and 0. Each can hold all the successes in that column. Filling the higher coefficient first gives a gain of ½ across the three columns, and filling the lower first gives zero. To compare two rules whose difference *is* determined, keep the same chance of moving forward in both and spend the remaining chance on following in one and on always using A in the other. With equal chances, the first minus the second gives `(n − m_A)/2 = −1/6` in both accounts.
 
-**Unequal weights (§4.10.2).** Jobs weigh 1, 2, 3 and 4. The proposal groups A, B and C weigh 3, 3 and 4. Ordinary routing and fixed routes A and B have no successes. Fixed C succeeds on weight 1. Moving only group A to C gains 1/10 if A contains the first job and zero otherwise. Ask which route the dispatcher proposed for that job.
+**Unequal weights (§4.10.2).** Jobs weigh 1, 2, 3 and 4. The proposal groups A, B and C weigh 3, 3 and 4. Ordinary routing and fixed routes A and B have no successes. Fixed C succeeds on weight 1. Moving only group A to C gains 1/10 if A contains the first job and zero otherwise. Look for that job’s original proposal in the dispatch record. If it is still missing and the alternatives still matter, ask for evidence of what was proposed then.
 
 * Change just the weight of successes under B to 1. Only the lightest job can supply either success. Its proposal cannot be B or C since all ordinary outcomes were failures. It must be A. The extra margin settles the gain without asking the dispatcher.
 * Instead keep B at zero and let fixed C succeed on weight 3. Even knowing A contains the first two jobs leaves gains of both 3/10 and zero possible. The successes could be the first pair or the job weighing 3. Evidence of success or failure under C on any of those three would distinguish the accounts. A new trial supplies it only if its result transfers to that job.
@@ -158,11 +158,11 @@ To switch A to C the dispatcher need only know whether B was proposed. Both othe
 | Case | Result |
 | --- | --- |
 | “Users who received X improved, so X works.” | Comparable before and after observations permit within-group change. Comparing by receipt requires variation in receipt. Attribution also needs a warranted alternative. |
-| “We changed X once, so the policy works everywhere.” | Separate the action, what followed and what would otherwise have happened. For transfer, justify the target conditions. |
+| “We changed X once, so the policy works everywhere.” | Separate the action, what followed and what would otherwise have happened. For transfer, follow each changed condition in the new setting to the inference that relied on the old one (§4.6). |
 | “The simulator shows what would have happened.” | Exit to model reporting or supply the validation, assumptions and limits in :0 and :4.13. |
 | “The trial was randomized, therefore the estimate is valid.” | What was assigned? Check the intended contrast, interference, attrition, measurement, adherence and analysis (§4.4). |
 | “The observational estimand is identified.” | For `identified` give the expression or derivation, for `bounded` the bound, for `nonidentified` the obstruction or witness. |
 | “The fairness metric improved, therefore the intervention is fair.” | Report the metric. For counterfactual fairness apply :4.6 before D.5. |
-| “Logged replay says this policy is optimal.” | Limit support by both policies, overlap, confounding, transport and uncertainty. |
+| “Logged replay says this policy is optimal.” | Follow the new rule to histories it could reach. Check what the logs support there (§4.6). Allow for confounding, transfer and uncertainty. Optimality still needs a comparison with the alternatives. |
 | “Method A beats Method B causally.” | Compare rungs, estimands, support components, endpoints and windows in G.9. Apply :4.13 to mismatches. |
 

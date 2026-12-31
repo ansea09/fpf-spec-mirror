@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.11.DSG.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.11.DSG — Architectural Reference"
-line_start: 129894
-line_end: 130235
+line_start: 130355
+line_end: 130696
 dependencies:
   - "C.2.1"
   - "C.2.P"
@@ -148,7 +148,7 @@ Distinguish a domain architectural Method used by the language's practitioners f
 
 A record explaining why this language selects one architecture is not automatically a new pattern; E.9 and the applicable architecture and authoring patterns supply the development Methods.
 
-First test the account for its user's work. From the account and its reachable suppliers, can the reader recognize when the language is useful, select and connect its contributions, and explain why a relevant architectural condition changes that use? If the reader can only repeat the arrangement or guess why it was chosen, develop the missing explanation.
+First derive a way to use the language from the public account, its reachable sources and the preparation it assumes. Starting with the practitioner’s question, show what calls for this language, how to select and connect its contributions and why a change in a relevant architectural condition could alter that use. Where the choice would need an unstated premise, supply its grounds or state the limit.
 
 An informed change proposal supplies an additional test of that understanding. A user who questions the arrangement should be able to identify the decision, the challenged premise, a meaningful alternative, its expected gain and the connections it could affect. This requires neither private authoring history nor a mandatory issue form. It does not replace the account's user-facing purpose with a Method for changing the framework.
 
@@ -158,7 +158,7 @@ Make the account noticeable from the ordinary entrance to the explained language
 
 Place that choice where readers first choose how to enter, alongside the route to a known Method. A link buried among filenames or offered only as an extra worked example does not communicate that purpose.
 
-Test this entrance from the reader's starting situation, without supplying the Reference's name or destination as the answer. Can the reader notice that the explanation exists, tell what question it answers, and choose it when the arrangement is unclear? Can someone with a familiar sufficient Method still proceed directly? Successful filename search or link resolution answers a different question.
+Start at the first choice of route with the practitioner’s question and preparation. Which words there identify the whole, the question about its arrangement and the way to its explanation without prior knowledge of the Reference title? Follow those directions. Show also how to reach a familiar Method directly. If the claim concerns what people actually noticed, look first for records of their choices before anyone supplied the title or destination.
 
 
 Make the facts needed to identify and use the architectural reference recoverable before the reader chooses an entry. An embedded account can use the containing publication's identifying information and ToC. A separately carried unit exposes the necessary information at its own entrance:
@@ -268,7 +268,7 @@ If the decision is safety-critical or legally constrained, add the exact source 
 
 #### E.11.DSG:5.2 - External suppliers and a translated Reference
 
-A lesson planner wants learners to notice a change of narrator and repair an ambiguous attribution. For a capability-development entry, start with `HCD.6` §4.3. The planner needs an external basis for judging the reading (`HCD.Reference:14`). Use `NSTD.4` §4.1 to distinguish who speaks from who observes. Compare the possible speakers against the words on each side (`NSTD.9` §§4.2–4.4). If the passage also supports an unchanged narrator, keep both readings open. To test recognition of a definite switch, use material that lets learners distinguish the speakers without being told where the change occurs. Use `HCD.11` §§4.1–4.3 to judge what the learner did. Leave them the passage with its original cues. Observe their first reading and proposed attribution before pointing out a switch or asking who took over the narration. Look for evidence in their first account of how they placed the words on either side of the change. If it fits both readings, leave unaided recognition open. Check how they repair the attribution and what help they used. Adding names throughout can clear up the reading even if they missed the switch. The narrative judgement supplies the criterion here. Its use in the lesson does not make narrative studies a constituent of Human Capability Engineering.
+A lesson planner wants learners to notice a change of narrator and repair an ambiguous attribution. For a capability-development entry, start with `HCD.6` §4.3. The planner needs an external basis for judging the reading (`HCD.Reference:14`). Use `NSTD.4` §4.1 to distinguish who speaks from who observes. Compare the possible speakers against the words on each side (`NSTD.9` §§4.2–4.4). If the passage also supports an unchanged narrator, keep both readings open. To test recognition of a definite switch, use material that lets learners distinguish the speakers without being told where the change occurs. Use `HCD.11` §§4.1–4.3 to judge what the learner did. Use an adequate record of their first reading and proposed attribution before any such hint if available. When a fresh attempt is needed, leave them the passage with its original cues and observe their attribution before pointing out a switch or asking who took over the narration. Look for evidence in their first account of how they placed the words on either side of the change. If it fits both readings, leave unaided recognition open. Check how they repair the attribution and what help they used. Adding names throughout can clear up the reading even if they missed the switch. The narrative judgement supplies the criterion here. Its use in the lesson does not make narrative studies a constituent of Human Capability Engineering.
 
 For one working combination, establish that these contributions together suffice. If the planner needs to omit resources, test the proposed omissions, using the criterion in §4.4 for a claim about every proper subset. Retain the alternatives still available.
 
@@ -316,7 +316,7 @@ In both cases the author first explains an arrangement that the user needs to ap
 
 | ID | Passing condition |
 | --- | --- |
-| `CC-DSG.1` Useful entrance | From the ordinary entrance, a cold reader who was not given the Reference title can notice that an architectural explanation exists, identify the explained whole and its purpose, and choose that route. A familiar sufficient Method remains directly usable. Each problem-led entry exposes the working situation, practical question, useful answer or blocker, exact contributions, and stop or return before internal apparatus. |
+| `CC-DSG.1` Useful entrance | The ordinary entrance identifies the whole, the purpose of the architectural explanation and how to reach it from the reader’s question without knowing its title (§4.2). A familiar sufficient Method remains directly usable. Each problem-led entry exposes the working situation, practical question, useful answer or blocker, exact contributions, and stop or return before internal apparatus. |
 | `CC-DSG.2` Whole and source return | The architectural reference identifies its subject and edition, supplies the whole's architecture and returns to the full supplying Methods or evidence. For a Suite, constituent frameworks and external suppliers remain distinct. Edition detail appears when the receiving use needs it. |
 | `CC-DSG.3` Different subjects and boundaries | Discipline, Suite edition, constituent DPFs, external frameworks, supporting Reference, available results, MethodDescriptions, lookup Work, answer, publication and access remain distinct. The Reference's product boundary follows its actual use and change needs. |
 | `CC-DSG.4` Progressive detail | Date, status, author, evidence, relation, product-series state, warning, and reopen detail appears when it changes identification, reader action, truth, or named reliance. |
@@ -324,7 +324,7 @@ In both cases the author first explains an arrangement that the user needs to ap
 | `CC-DSG.6` Sufficiency and stronger claims | A sufficient combination meets the result and its criterion inside the stated candidate boundary. A deletion test settles that deletion. Minimality under inclusion covers every proper subset, by comparison or argument. A smallest-size claim covers the other eligible combinations as well. Retain a demonstrated sufficient result and state any open condition when it affects the choice. |
 | `CC-DSG.7` Change and return honesty | A changed supplying contribution reopens the affected answer. Moves and splits return to complete current explanations without losing required Methods or importing public migration history. Unsupported composition claims are corrected. Unavailability limits the claimed route or coverage without erasing the discipline or forbidding a sufficient direct DPF use. |
 | `CC-DSG.8` Derivative boundary | Expression, translation or other derivative, an established edition-continuity relation, language-specific product, and carrier are distinguished by their actual identity, source, scheme, reader-use, and maintenance facts. |
-| `CC-DSG.9` Plain-language whole passage | The complete changed passage can be read by its intended readers without reconstructing ontology notation; exact triples and relation terms appear only where they change identification or a stronger claim. |
+| `CC-DSG.9` Plain-language whole passage | Recover the subjects, relations and warranted next step from the full passage in the language of the work, using the stated preparation without having to reconstruct ontology notation. Keep exact triples and relation terms only where they change identification or a stronger claim. |
 | `CC-DSG.10` Current problem-led entry fit | Each problem-led entry starts from a real working question, supports necessary branches or justified stops, lets a prepared reader consult the grounds without working through a lesson, and reflects the intended readers' information need, presentation, availability, and any separately established maintenance fact that changes use. |
 | `CC-DSG.11` Addressable complete answers | Every substantive heading has a unit-local stable section address and is reachable through the contents. Heading levels and addresses agree with the actual answer containment. Complete returns include the selected section and its children; necessary surrounding explanation remains reachable. Earlier saved returns still resolve or have a declared replacement. |
 | `CC-DSG.12` Public architecture retained | The account's author, intended user, explained language and reader action are recoverable. The account explains operative decisions, connections, shared conditions, alternatives and source grounds so that users can understand its usefulness and apply its contributions without internal development records. An informed challenge is an additional use of that understanding, not a shift to normative framework-development instructions. Required content does not impose one section template. An included or returned architectural pattern serves the language's users and retains its full E.8 body and explicit owner. The account identifies the language it explains and its constituents and preserves direct pattern entry. Embedded or separate carriage does not by itself create a product series or disciplinary membership. |
@@ -333,7 +333,7 @@ In both cases the author first explains an arrangement that the user needs to ap
 
 | Misuse | Why it fails | Repair |
 | --- | --- | --- |
-| Unnoticed architectural account | The file and its links work, but the entrance never tells readers that the language’s arrangement is explained or why that explanation matters. | Offer the architectural question and its direct answer at the point of choosing a reading route; test recognition from that entrance, not only retrieval by a supplied title. |
+| Unnoticed architectural account | The file and its links work, but the entrance never tells readers that the language’s arrangement is explained or why that explanation matters. | Offer the architectural question and its direct answer at the first choice of route. Trace the choice from the available cues before the title is known (§4.2). |
 | DPF list as Reference answer | Titles do not say whether an entry returns an available result, a MethodDescription, source evidence, or a missing result, nor what it contributes. | State the question, classify each return, name its direct contribution or blocker, and stop or return. |
 | Reference hides an unwritten Method | A short answer or application supplies a Solution but leaves readers to infer a needed construction, its conditions or the problem it solves from a particular outcome alone. | Use E.4.CM §4.5 to complete an existing account or develop a distinct pattern. Keep the shared reasoning and a direct return to the Method here. |
 | Reference performs lookup | Publication content is mistaken for dated Work or an operation application. | When a direct claim needs lookup Work, use A.13 to identify its actual performer and A.15.1 to admit the dated occurrence independently. If the claim must also identify the assignment under which the lookup was performed, check that relation separately through F.6. Keep the Method and any A.6.1 application bindings separate. |

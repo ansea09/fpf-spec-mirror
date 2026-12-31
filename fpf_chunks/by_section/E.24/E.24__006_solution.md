@@ -6,12 +6,12 @@ section_id: "E.24:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.24/E.24__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.24 — U.Ontic and Ontic Introduction Discipline"
   - "E.24:4 — Solution"
-line_start: 142543
-line_end: 143036
+line_start: 142999
+line_end: 143492
 dependencies:
   - "A.19.ECS"
   - "A.6.0"
@@ -46,7 +46,7 @@ The `ClaimGraph` at E.24 defines `U.Ontic` as the FPF kind for a connected actio
 
 For a dependent use requiring an adopted unit, establish the decision or applicable rule that made its introduction effective. The introduction decision states its primary subject kind, exact identity, constitution, or recognition rule, a minimal exact relation set needed by dependent use, any identity-bearing direct relation selected by an exact identity assertion, any reusable RelationSignature declarations, rule-content locators, named dependent-use reliance, and non-use boundary.
 
-**Which relations belong?** To build a first set, follow each use back from the intended result. For each inference or action, trace which participants must be related and how the user can establish that relation. Try the rules together. Supply any missing connection on which the work depends (§4.1). For each relation, what inference, identification or operation would they lose without it? Remove dispensable relations and check what still works. A minimal set has no sufficient proper subset. Tests of single removals establish this when enlargement within the set preserves sufficiency (E.11.DSG). Otherwise joint removal may work where a single removal fails. Least cost requires grounds against alternatives under the stated cost measure. If only sufficiency is established, keep minimality open.
+**Which relations belong?** To build a first set, follow each use back from the intended result. For each inference or action, trace which participants must be related and how the user can establish that relation. Try the rules together. Supply any missing connection on which the work depends (§4.1). For each relation, what inference, identification or operation would they lose without it? Starting from a sufficient set, remove a relation only if the rest still suffice. Test each further removal on what remains. A minimal set has no sufficient proper subset. Tests of single removals establish this when enlargement within the set preserves sufficiency (E.11.DSG). Otherwise joint removal may work where a single removal fails. For a small finite set, try proper subsets in order of increasing size until you find a sufficient one or exhaust them. Least cost requires grounds against alternatives under the stated cost measure. If only sufficiency is established, keep minimality open.
 
 `Connected` is an admission condition. State why each independently defined relation belongs. Identify an identity-bearing relation only when an exact identity assertion selects it.
 
@@ -54,7 +54,7 @@ For a dependent use requiring an adopted unit, establish the decision or applica
 
 A kind’s membership rule alone supplies no further ontology unit. Where direct rules suffice, use them or constitute the bounded account needed (§4.5). Adding an unused relation cannot establish connected coordination.
 
-**When two rules lead to different decisions**, recover the question each was designed to answer. Apply both to the same proposed action with the information available to the practitioner. Which cases would one rule group together that the other would distinguish? Work out whether the proposed action would still achieve its purpose in those cases. Preserve a distinction where losing it would change what the practitioner could safely do or infer. If the two rules serve different purposes, show when to use each. If they make conflicting claims for the same use, compare their grounds with how the subject works (B.5.TC). Correct an unsound rule where it is defined and reconsider the conclusions that used it. While the dispute is open, keep the conclusions that hold on either account and state what would settle the rest.
+**When two rules lead to different decisions**, recover the question each was designed to answer. Apply both to the same proposed action with the information available to the practitioner. Which cases would one rule group together that the other would distinguish? Work out whether the proposed action would still achieve its purpose in those cases. Preserve a distinction where losing it would change what the practitioner could safely do or infer. If the two rules serve different purposes, show when to use each. If they make conflicting claims for the same use, compare their grounds with how the subject works (B.5.TC). Correct an unsound rule where it is defined and reconsider the conclusions that used it. While the dispute is open, give unconditionally only what follows on both accounts. State what each would support separately and what could settle the dispute.
 
 Keep two layers explicit:
 
@@ -231,7 +231,7 @@ E24FamilySettlementDecision:
 
 When the E.24 ontology-disposition question is current, fill exactly one branch field inside `OntologyDispositionResult`; the decision EntityOfConcern remains fixed and the selected payload stays in that field. A changed result changes the decision's ClaimGraph and therefore identifies another decision episteme under C.2.1; state any edition continuity explicitly.
 
-In `ontic-only`, cite the already accepted U-kind result consumed by the ontology-disposition decision and omit a new `UKindAdmissionResult`. A direct-use or bounded-coordination conclusion returns no new `OnticSettlementResult`.
+In `ontic-only`, cite any already accepted U-kind result on which the disposition relies and omit a new `UKindAdmissionResult`. A direct-use or bounded-coordination conclusion returns no new `OnticSettlementResult`.
 
 In `U-kind-only`, either cite an accepted ontic settlement needed by the use, or explicitly conclude that no additional durable ontic is needed and record the sufficient direct-use or bounded-local-episteme disposition. The positive admission still requires every E.24.UK membership, extent, witness, need, non-duplication and branch-specific condition. Its result does not require creating a sibling ontic.
 
@@ -446,7 +446,7 @@ OnticIntroductionDecision:
     BranchSpecificResultRefIfRequired: the exact membership, dependence, reused-kind, local-declaration, or recovered-object result required by that disposition.
     LocalGainCostAndDuplicateOntologyRisk: the decision-changing rationale; not another disposition or decision form.
   MinimalGovernedRelationSet:
-    InstanceLayer: for every included direct relation, its actual participants and independent identity rules, participant meanings, required kind conditions, predicate, occurrence identity, direct governor, and named receiving use.
+    InstanceLayer: for every included direct relation, how to identify its participants independently, their identities for any occurrence asserted, participant meanings, required kind conditions, predicate, occurrence identity, direct governor, and named receiving use.
     OntologyDeclarationLayer: the exact decision claims that include each kind, relation rule, declaration, or pattern and state each dependent reliance; an actual declaration-side relation is named only when independently governed.
   IdentityBearingDirectRelationIfSelected:
     DirectRelationKind:

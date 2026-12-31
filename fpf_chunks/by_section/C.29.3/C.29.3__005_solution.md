@@ -6,12 +6,12 @@ section_id: "C.29.3:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.3/C.29.3__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.29.3 — Computational Realization"
   - "C.29.3:4 — Solution"
-line_start: 80880
-line_end: 80974
+line_start: 81178
+line_end: 81272
 dependencies:
   - "A.3.3"
   - "A.6.1"
@@ -60,7 +60,7 @@ If the input cannot be set, try another encoding, apparatus or computation. A na
 Start with one available action. From the states the preparation can produce, derive which states the action can leave. Compare each with what the next step needs. If something is missing, trace it back to an earlier control or try another sequence (A.3.3, A.6.1 §4.6).
 
 * **Several actions.** Mark the last state before commitment and the first one with the intended effect. Between them, what else can happen? Include intermediate states whenever another action can use, interrupt or depend on them.
-* **Shared state.** To enforce a fixed capacity, issue at most one exclusive claim per unit. Require a distinct claim for each unit in use and release it only after use ends or the reservation is cancelled before use. Issue claims one at a time from a common stock or allocate disjoint stocks. At any instant, units in use are bounded by claims outstanding, including those reserved or awaiting release. To establish service as well as this bound, show how the next user can obtain a claim in time.
+* **Shared state.** For each action, find what it reads and what it can change before another action finishes. Try interleavings that change what a participant can observe or do. Check the required property across the permitted interleavings (§4.5). For instance, to enforce a fixed capacity, issue at most one exclusive claim per unit. Require a distinct claim for each unit in use and release it only after use ends or the reservation is cancelled before use. Issue claims one at a time from a common stock or allocate disjoint stocks. At any instant, units in use are bounded by claims outstanding, including those reserved or awaiting release. To establish service as well as this bound, show how the next user can obtain a claim in time.
 * **Repetition.** Compose the actual state changes in order. For an additive effect the completed increments sum. An operation that sets a target can leave it unchanged on repetition. Check interruption, completion and reset before substituting a sequence for one operation.
 * **Physical evolution.** Choose preparation, controls, interval, readout and, where needed, a temporal model. A sampler may need stationarity, an estimator a transient.
 

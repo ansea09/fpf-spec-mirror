@@ -6,12 +6,12 @@ section_id: "E.8.ECSPF:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.8.ECSPF/E.8.ECSPF__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.8.ECSPF — Author an FPF Pattern from an Accepted Evaluation CharacteristicSpace Specification"
   - "E.8.ECSPF:5 — Archetypal Grounding"
-line_start: 122246
-line_end: 122291
+line_start: 122701
+line_end: 122746
 dependencies:
   - "A.19.ECS"
   - "C.25"
@@ -30,7 +30,7 @@ keywords:
 
 Guidance based on an evaluation `CharacteristicSpace` becomes reusable in FPF only when a practitioner can recognize the evaluated object and use before reading the coordinate table. The publication form must teach practitioners how to carry out the evaluation. A list of values alone is insufficient. The following slice shows the author's move from an accepted specification to practitioner-facing content.
 
-**Accepted specification.** An author has an accepted `EvaluationCharacteristicSpaceSpec` for one version of a field-service handover instruction.
+**Accepted specification.** An author has an accepted `EvaluationCharacteristicSpaceSpec` for recurring evaluations of field-service handover instructions across projects. It has been selected for durable FPF publication. Each evaluation concerns one version of one instruction. For each revision, check that the specification still applies and establish the values for that version.
 
 | Accepted value | Selected content |
 |---|---|
@@ -39,22 +39,22 @@ Guidance based on an evaluation `CharacteristicSpace` becomes reusable in FPF on
 | Discriminating cases | A usable handover instruction; an instruction of the same kind that hides its stop condition; and a spare-parts catalogue, which is outside the evaluated object kind. Before invoking the evaluation, redirect an item of another kind to the appropriate evaluation. If the instruction evaluation has already been invoked for that item, identify the mismatch and mark both instruction coordinates inapplicable. |
 | `FirstMoveRecoverability` | `0` when the lead cannot identify the first move in the trial. `1` when it is identifiable but the lead needs help beyond the instruction to state or perform it, or can complete only part of that task. `2` when the lead states and carries out the first move from the instruction without needing further help with that task. Keep the required supervision. If someone supplies the answer before the lead can try, that observation alone cannot establish whether the lead needed help. |
 | `HazardBoundaryVisibility` | Judge the instruction and the guidance it cites and makes available for this use. `0` when no usable stop or escalation condition is recoverable from these materials. `1` when it can be recovered only from that cited guidance or from a passage placed after the first move. `2` when the instruction itself gives the applicable condition before the first move and says when to stop or escalate. |
-| Evidence and missingness | Observe one cold-reader trial and cite the instruction locus used for each value. Use a configuration in which the supervised first move can be observed under the applicable safety conditions. If the move may not be attempted, record the execution evidence as missing. An observed difficulty can warrant a low value. An unobserved required performance leaves the judgement dependent on it open. |
+| Evidence and missingness | For visibility, locate the applicable condition in the instruction and available cited guidance and compare its position with the first move. For first-move performance, observe one cold-reader trial. Cite the passages used for each value and any relevant trial evidence. Use a configuration in which the supervised first move can be observed under the applicable safety conditions. If the move may not be attempted, record the execution evidence as missing. An observed difficulty can warrant a low value. An unobserved required performance leaves the judgement dependent on it open. |
 | Result and trade-off | Each row contains coordinate, value, adjacent-value rationale, evidence locus, and missingness. Improving first-move wording must not hide or weaken the hazard boundary. |
-| Status and stop | Return `ready for supervised use` when current observations establish `2` on both coordinates. A demonstrated value below `2` warrants `repair`, including when the other value is missing. If the available evidence establishes no value below `2` and a required observation is missing, withhold the readiness decision until admissible evidence is available. Reopen after an equipment-configuration or safety-procedure change. |
+| Status and stop | Return `ready for supervised use` when the current text establishes `2` for visibility and the required trial establishes `2` for first-move performance. A demonstrated value below `2` warrants `repair`, including when the other value is missing. If the available evidence establishes no value below `2` and a required observation is missing, withhold the readiness decision until admissible evidence is available. Reopen after an equipment-configuration or safety-procedure change. |
 
 **Corresponding recognition lines in the authored pattern.**
 
-> Use this pattern when you must decide whether a field-service handover instruction is ready for a supervised first use by a maintenance lead who did not write it. Use it only for the named equipment configuration and safety-procedure edition. Give that reader the current instruction. If unprompted recognition is also at issue, first observe what the reader notices and chooses before you mention the move or the stop condition. Keep the required supervision throughout. If you have to intervene, say what remains unknown about independent recognition. Ask the reader to identify the first move and the condition for stopping or escalation. Observe performance only when the conditions permit. Record any help, what the reader identified and where they found it. Check where the instruction or the cited guidance makes the condition visible. A spare-parts catalogue is outside this evaluation.
+> Use this pattern when you must decide whether a field-service handover instruction is ready for a supervised first use by a maintenance lead who did not write it. Use it only for the named equipment configuration and safety-procedure edition. Locate the applicable stop or escalation condition. If the instruction itself fails to say before the first move when to stop or escalate, it already needs repair. For the performance assessment, give the lead the current instruction under the required supervision. If unprompted recognition is also at issue, observe what the lead notices and chooses before mentioning the move or condition. If you have to intervene, say what remains unknown about independent recognition. Ask the lead to identify the first move. Ask about the stop condition separately if assessing its recognition. Observe performance only when permitted. Record help, what the lead identified and where they found it. A spare-parts catalogue is outside this evaluation.
 
 These lines carry the selected object kind, use, reader, qualification window, first move, and wrong-kind boundary. The citation “see `A.19.ECS`” alone would not convey them.
 
-**Minimal Solution and result form.** The pattern then tells the practitioner to use the current instruction version, observe the cold-reader trial, judge both coordinates from their stated value meanings, and record both coordinate results. For example:
+**Minimal Solution and result form.** The pattern then tells the practitioner to use the current instruction version, derive visibility from the text, judge first-move performance from the required cold-reader trial, and record both results or the missing evidence. A visibility value below `2` settles the need for repair even when performance is still unknown. For example:
 
 | Coordinate | Value | Adjacent-value rationale | Evidence locus | Missingness |
 |---|---:|---|---|---|
 | `FirstMoveRecoverability` | `2` | Under supervision, the lead both named and carried out the move from the instruction without further help. A need for help with either would lower the value. | Opening instruction and both observations in the supervised trial. | checked |
-| `HazardBoundaryVisibility` | `1` | The lead had to consult a separate cited source for the condition. | The instruction points to the safety reference after the first action. Only that reference states the boundary. | checked |
+| `HazardBoundaryVisibility` | `1` | The condition can be recovered only from the cited guidance, which is available for this use. | The instruction points to the safety reference after the first action. Only that reference states the boundary. | checked |
 
 The result is `repair` because one coordinate is below the declared ready value. The revised instruction puts the stop condition before the first move and states when to stop or escalate. In a cold supervised trial, a lead who did not write the instruction states the first move from it, identifies why the condition permits proceeding and carries out that move without help beyond the required supervision. The instruction establishes visibility at `2`. The lead’s performance establishes first-move recoverability at `2`. This meets the stated readiness rule. Record recognition of the stop separately. A lead can miss a visible warning. If recognising it is required for readiness, revise the specification under A.19.ECS before relying on that verdict.
 

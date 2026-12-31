@@ -6,12 +6,12 @@ section_id: "E.18:1"
 section_title: "Intent"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18/E.18__002_intent.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.18 — Transformation Flow Structure"
   - "E.18:1 — Intent"
-line_start: 136007
-line_end: 136057
+line_start: 136470
+line_end: 136520
 dependencies:
   - "A.15.1"
   - "A.15.PROD"
@@ -86,5 +86,5 @@ When production-work participation, entity-identity inception, or production com
 
 **What goes wrong.** A practitioner may treat a reference flow, a wording-use cue such as `transition`, or a tool pipeline as a new graph kind or a hidden prescribed procedure, then lose comparability and crossing evidence and lose track of which uses the change reopens and which it leaves unaffected.
 
-**Practical gain.** E.18 keeps selected structure, publication pins, crossings, the separation of internal constraint results from GateFit results, and refresh locality in one structure pattern. This avoids turning every path into its own flow doctrine or every mathematical graph description into the selected structure.
+**Practical gain.** Trace a result to what produced it and to the operations that used it. When a premise changes, follow every branch that relied on it through their joins to the decisions and publications they support. Preserve independent uses. At a governed crossing, distinguish a check on the operation from the gate’s decision about proceeding. The same structure can support several assessments while the selected participants, relations and other grounds for its identity hold.
 

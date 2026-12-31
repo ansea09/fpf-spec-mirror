@@ -6,12 +6,12 @@ section_id: "C.26.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.1/C.26.1__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.26.1 — Probe-Coupled Boundary Interaction"
   - "C.26.1:4 — Solution"
-line_start: 74577
-line_end: 74744
+line_start: 74854
+line_end: 75021
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -45,7 +45,7 @@ Examine how the interaction produced the output and whether its effects matter t
 
 A probe-coupled interaction may be useful and intentionally state-shaping. Its output may still report a pre-probe quantity accurately. The relevant question is which quantity was read, at what point in the interaction, and how the result is used.
 
-*What did I need to know, about which subject and at what time? → How did this interaction produce the answer? → What could it have changed by the time of each reading? → Which other histories could leave this same record? → What can I still conclude, what should I change and what would I have to recover first?*
+*Identify the subject and the time the claim concerns. Reconstruct the interaction from its first possible effect through sampling to delivery. Keep the histories that could produce the observed record. Use what holds across them and seek a distinguishing trace for any further conclusion (§4.4).*
 
 Start from the ordinary boundary, bridge, work, measurement or viability account. Identify the boundary or interface and any direct relation crossed or queried under its own pattern. Use §4.6 for the observable, procedure, instrument, channel, output and evidence carrier.
 
@@ -78,7 +78,7 @@ Give the supported interpretation or the gap. A change of procedure or further i
 | Apply `A.15` | The question concerns work enactment rather than probe-coupled reading. |
 | Apply `C.26.3` | Viability-envelope regulation is primary. |
 
-#### C.26.1:4.3 - Probe-coupled context-cut worked use slice
+#### C.26.1:4.3 - What did the inquiry change about the division of work?
 
 Use the [workshop in §5](https://fpf.tools/C.26.1:5) to see why an accurate final map can leave a question about earlier practice open.
 
@@ -184,7 +184,7 @@ Use this guide when a draft says that a boundary, system, team, or service is "c
 
 Use the direct relation pattern when the relation and participants are known, `A.6.P` when their meaning remains unclear, and `F.18` when the settled relation needs a reusable name.
 
-#### C.26.1:4.8 - Positive examples and near misses
+#### C.26.1:4.8 - How using an output can change later observations and the choice of predictor
 
 **Did using the output change what we next observe?** To decide whether a probe changed the reported state, look for changes in the work, starting when the probe could first be anticipated (§4.4). Locate any change relative to the probe and receipt of its output. Trace possible responses to what the participants could know then, and check whether the operation itself changed the subject. Compare this account with changes in reporting alone and with independent causes of a change in the work. Recover the evidence that would tell them apart. Compare the interventions and near misses in §5.1.
 

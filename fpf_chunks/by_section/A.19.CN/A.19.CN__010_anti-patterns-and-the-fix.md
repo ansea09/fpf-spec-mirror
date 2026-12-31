@@ -6,12 +6,12 @@ section_id: "A.19.CN:9"
 section_title: "Anti‑patterns (and the fix)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CN/A.19.CN__010_anti-patterns-and-the-fix.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19.CN — CN-frame: Specify and Maintain Comparability and Normalization"
   - "A.19.CN:9 — Anti‑patterns (and the fix)"
-line_start: 42318
-line_end: 42328
+line_start: 42587
+line_end: 42597
 dependencies:
   - "A.10"
   - "A.19"
@@ -42,8 +42,8 @@ keywords:
 
 | Anti‑pattern            | Symptom                                   | Why it hurts                 | Fix (CN‑Spec slot)                           |
 | ----------------------- | ----------------------------------------- | ---------------------------- | --------------------------------------- |
-| **Chartless number**    | “Latency = 120”                           | No unit/vantage → untestable | Trace the events timed, the clock and unit used and, for a percentile, the requests and calculation behind it (§8.2). Fill `cs_basis` and `chart` from that evidence or leave the comparison open.                          |
-| **Normalization smuggling**     | Quiet “per‑unit” normalisation mid‑stream | Trend reversal               | Declare UNM normalization references (`NormalizationMethodId` / `NormalizationMethodInstanceId`) + named invariants (see A.19.UNM)        |
+| **Chartless number**    | “Latency = 120”                           | No unit/vantage → untestable | Recover the subject and the procedure or assessment rule that produced the value (§4.1). For latency, trace the events timed, clock, unit and, for a percentile, the requests and calculation (§8.2). Fill `cs_basis` and `chart` from that evidence or leave the comparison open.                          |
+| **Normalization smuggling**     | Quiet “per‑unit” normalisation mid‑stream | An apparent trend can reflect a change of basis | Identify the normalization (`NormalizationMethodId` / `NormalizationMethodInstanceId`) and what it preserves (A.19.UNM). Check whether the earlier readings still establish the trend (§4.1).        |
 | **Bridge-by-name** | Reusing equal labels under different schemes | False comparability | Test the needed F.9 predicate; cite a Bridge only when it obtains, then ground the separate receiving-use claim and reliance. An unsupported required correspondence blocks that use. |
 | **Free-hand averaging** | An arithmetic mean is used without a model for the intended risk result | The number can answer the wrong question | Use A.9 to select a justified law, bound or separate-input result; declare a `Γ_fold` only for the selected fold |
 | **CN‑frame sprawl** | Overlapping definitions obscure which comparison basis to use | Avoidable reconstruction and maintenance | Reuse a sufficient basis and retain differences that change the use. A registry supports maintained editions; use E.9 when a consequential decision needs a DRR. |

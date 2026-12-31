@@ -6,12 +6,12 @@ section_id: "A.15.PROD:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.PROD/A.15.PROD__001_intro.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.PROD — Production Work, Entity-Identity Inception, and Production Completion Recovery"
   - "A.15.PROD:intro — Intro"
-line_start: 38389
-line_end: 38402
+line_start: 38656
+line_end: 38669
 dependencies:
   - "A.1"
   - "A.10"
@@ -43,7 +43,7 @@ keywords:
 
 **Name.** Separate production work, when this entity first exists, and when production was completed.
 
-**At a glance.** A build may produce an identifiable binary before the runner finishes. A store history can show when it appeared even if the record of who wrote it is lost. Decide which of these claims you need before rejecting a history as incomplete.
+**At a glance.** Establish which work constituted production or formed part of it. To date first existence, find when the applicable identity rule was first met. To say which work brought that about, trace its effects. To date completion, check when the product met the completion criterion and what else, if anything, the rule for closing the work required. Ask only the questions you need. A history can establish a date or bound even when attribution remains open (§§4.3–4.6, §5.9).
 
 Call one specification or criterion an edition of another only when their C.2.1 `EpistemeEditionRelation` obtains.
 

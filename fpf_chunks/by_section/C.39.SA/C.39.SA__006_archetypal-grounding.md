@@ -6,12 +6,12 @@ section_id: "C.39.SA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SA/C.39.SA__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.SA — Choose Which Parts and Wholes Matter and What the Model Must Distinguish"
   - "C.39.SA:5 — Archetypal Grounding"
-line_start: 100726
-line_end: 100775
+line_start: 101069
+line_end: 101118
 dependencies:
   - "B.1"
   - "B.5.MR"
@@ -54,7 +54,7 @@ What did the crew actually fit? Consult the record for that installation and dat
 
 In one acceptance decision the team may rely on an earlier report. Establish which samples were taken for this job and which findings were reused. The decision may enact the acceptance method without any new sampling. Does the new report state the earlier finding as a premise in its own argument? Does it instead direct the reader to the earlier report for an assessment the decision requires? A study can also appear in the references without contributing to the argument. What could you still establish if you lost access to the earlier report? What shows which findings the team actually used for acceptance?
 
-**Can the shop replace the finishing operation?** A pump shaft must turn under load without binding. The replaceable bushing in its support helps locate the shaft. How much clearance will the finished surfaces allow under load? The shop drills the bore and leaves material for reaming. Choose the reamer and feed for that material and the required finish. How much can this operation remove? If a new finishing operation needs a different allowance, revise the diameter after drilling. Then work forward from the finished bore. Do the existing tests and the verified relation between clearance and shaft position still establish that the pump will turn freely under load? Repeat the assembly test if that inference fails or acceptance requires a new run ([§4.3](https://fpf.tools/C.39.SA:4.3)).
+**Can the shop replace the finishing operation?** A pump shaft must turn under load without binding. The replaceable bushing in its support helps locate the shaft. How much clearance will the finished surfaces allow under load? The shop drills the bore and leaves material for reaming. Choose the reamer and feed for that material and the required finish. How much can this operation remove? If a new finishing operation needs a different allowance, revise the diameter after drilling. Then work forward from the finished bore. Do the existing tests and the verified relation between clearance and shaft position still establish that the pump will turn freely under load? If the inference fails, establish what evidence could settle the remaining question (§4.3.1). Arrange a new assembly test if needed for that evidence or required for acceptance ([§4.3](https://fpf.tools/C.39.SA:4.3)).
 
 **Try the range test in [§4.3](https://fpf.tools/C.39.SA:4.3).** A machinist applying an interchangeability rule might reason, “Our shop permits replacement inserts from 1.9 to 2.1 mm thick. The bearing seat accepts 1.8–2.2 mm. Every conforming insert therefore satisfies the thickness condition for this seat.” Widening the permitted range to 1.7–2.3 mm removes the guarantee, although an insert measured at 2.0 mm with an error of at most 0.1 mm still fits as far as thickness is concerned. For both conclusions assume the thickness stays the same in transit. To judge overall fit, establish that the other criteria hold under the conditions of use as well. In that argument, what the shop may supply gives the first set. What the seat accepts gives the second. Checking all permitted thicknesses settles interchangeability on these terms. Measuring one insert can settle whether to use that insert.
 

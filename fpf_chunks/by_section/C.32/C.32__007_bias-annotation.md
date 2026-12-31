@@ -6,12 +6,12 @@ section_id: "C.32:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32/C.32__007_bias-annotation.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32 — Architecture Candidate Synthesis"
   - "C.32:6 — Bias-Annotation"
-line_start: 87735
-line_end: 87746
+line_start: 88037
+line_end: 88048
 dependencies:
   - "A.10"
   - "A.15"
@@ -71,5 +71,5 @@ keywords:
 | Arch | One visible structure, source diagram, functional graph, or organizational arrangement is treated as the architecture. | Ground the holon and architecture question, then coordinate only the selected structures and characteristics that change the candidate. |
 | Onto-Epist | A description artifact, claim, model, role-shaped label, or proposed structure is treated as an obtaining architecture relation or world-side structure. | Keep the holon, obtaining relations, selected structures, modal claim content, source artifact, and candidate change distinct; use each direct subject pattern. |
 | Prag | Building a dossier or searching for every possible design displaces the needed comparison. | Retain the alternatives the next use requires and how each arrangement works. Use rows or a fuller record where helpful. |
-| Did | Formal records or software examples obscure the constructive move for another field. | Show how to work back from a use to a connection, change it and trace the consequences for that use. Include gains, losses, constraints and when to return to the source. Keep the richer record optional. Change the subject or the circumstances in the demonstration when this helps readers see what to establish afresh (§5). |
+| Did | Formal records or software examples obscure the constructive move for another field. | Show how to work back from a use to a connection, change it and trace the consequences for that use. Include gains, losses, constraints and when to return to the source. Keep the richer record optional. If the demonstration supplies a fact the next designer will have to establish, vary it and show which inference must be made afresh (§5). |
 

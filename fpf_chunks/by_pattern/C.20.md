@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.20.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.20 — Composition of U.Discipline (Discipline-CAL)"
-line_start: 70328
-line_end: 70763
+line_start: 70601
+line_end: 71036
 dependencies:
   - "A.1"
   - "A.14"
@@ -324,7 +324,7 @@ The reidentification rule permits a compatible canon revision or replacement Met
 
 For A.1's larger-assembly test, suppose `EngineeringFieldAssemblyRule-v3` describes a possible engineering assembly with a place for a safety discipline. Its design and verification practices can use stable hazard constraints and analysis results and return their findings for incident review. Suppose the rule admits any safety discipline that sustains those exchanges with the agreed meanings while retaining its identity. `SafetyEngineering-SE` supplies the constraints and results, accepts the findings through its incident-learning practice and can maintain those connections under its reidentification rule. This establishes a possible fit. The rule episteme alone supplies no such facts and we have not established an actual `disciplinePartOf(SafetyEngineering-SE, Engineering-E)` occurrence.
 
-Consider a verification team that uses the incident reports. Its safety argument now depends on whether an intervention preceded an incident. Sites that transmit reports in batches have been recording when each report arrived. Trace when the source creates each time stamp, using its recording procedure or asking an investigator. For receipt times, check whether known bounds on the delays already fix the order of events. If event times are comparable and only one order fits their resolution and uncertainty, the verification team can recover the order without changing the investigation Method. If only receipt times survive and either order is possible, the earlier case remains unresolved. For subsequent cases, the two practices can agree which events must be distinguishable, arrange observations with sufficient timing resolution and test whether investigators can recover the order. The hazard guidance must say which comparisons the results support, and verification teams must be able to apply that guidance to the next case. If the timing is still too coarse, the field now has grounds to limit its inference. A verification team can make use of this improvement as an external customer.
+Consider a verification team that uses incident reports. Its safety argument depends on whether an intervention preceded an incident. Sites that transmit reports in batches have been recording when each report arrived. Trace when the source creates each time stamp through its recording procedure and records. Ask an investigator if that fact remains in doubt and matters. From a receipt time subtract the possible delays to find when the event could have occurred. Allow for clock differences and resolution. Keep pairs of times possible together. If no pair fits, recheck the records, clock offsets and delay bounds before inferring an order. Otherwise the answer is yes if every pair puts the intervention first and no if none does, even if simultaneity remains possible. When the available evidence settles the question, use it directly. If both answers fit the evidence, the earlier case remains unresolved. For future reports, agree which comparisons the two practices need. Could the proposed procedure give investigators the same records for events requiring opposite answers? If so, arrange observations that resolve the difference where possible, or limit the inference. The hazard guidance must tell verification teams which comparisons the records support and how to make them. Use evidence of their work if actual performance is at issue. A verification team can make use of this improvement as an external customer.
 
 A stronger conclusion is possible if a verification discipline actually incorporates the safety field. Suppose its operative assembly requires the safety field to maintain the hazard assumptions used across design comparisons, and its verification findings feed the safety field's incident-learning practice. Establish that the assembly admits the identified safety discipline in that role, that both connections operate in the interval being examined and that the field's continuity rule retains this contribution. Those facts can warrant the particular inclusion under §4.2. A contract for individual reports establishes only the contribution the contract specifies.
 
@@ -357,14 +357,14 @@ These questions expose different ways a field account can acquire unsupported me
 | **Governance** | Are field names, classification claims, revision rationales, source “steward” or “owner” wording, any separately obtaining kind or assignment, responsibility, authority, ownership, governance, publication Work, and publication availability kept with their subject patterns, or has a name, card, registry, title, or publisher acquired force it does not have? |
 | **Architecture** | Are construction, Characteristic/Scale, comparison or aggregation, evidence/assurance, health, publication, and selection still separate branches, or is a CAL/CHR-style record being treated as a discipline constructor? |
 | **Onto/Epist** | Are the discipline, domain designation, semantic locality, system, episteme, description, representation, and evidence claim distinct, with each claim returning to an exact EntityOfConcern and ReferenceScheme? |
-| **Pragmatic** | Can ordinary authoring and edition work stop at exact parts, couplings, assembly, and reidentification, while only the receiving comparison, assurance, publication, or decision opens deeper apparatus? |
-| **Didactic** | Do twin labels, the System/Episteme contrast, cards, columns, diagrams, and examples aid recognition without supplying hidden parts, relations, kinds, identity, or truth? |
+| **Pragmatic** | Can the current writing or revision use the established findings directly? For recognition, do they cover all six conditions together (§4.1)? What additional work does the intended comparison, assurance, publication or decision call for? |
+| **Didactic** | For each distinction made visible by twin labels, the System/Episteme contrast, cards, columns, diagrams or examples, which feature helps identify it? Derive the corresponding claim about parts, relations, kinds, identity or truth from the field facts and the applicable rule without inferring it from the presentation alone. For a claim about actual recognition, check how practitioners used the distinction. |
 
 **Scope.** Every use is bounded by exact field candidates, semantic localities, scopes, editions, and receiving work. There is no context-free or global discipline established by name, popularity, institutional reach, or a shared vocabulary.
 
 | Bias risk | Failure | Counter-move |
 | --- | --- | --- |
-| **Label realism** | A familiar field name is treated as the whole. | Recover candidate, parts, direct occurrences, assembly, identity, and whole characteristic. |
+| **Label realism** | A familiar field name is treated as the whole. | Trace how knowledge guides the work and how findings can lead to revising that knowledge (§4.3). Test all six conditions together, including fit in a possible larger field (§4.1). |
 | **Institutionalism** | The largest organization carrying the work is treated as the discipline. | Keep the system, system-role kind and assignment, and Work direct; test parthood separately. |
 | **Canon or method monocentrism** | One document set or method family stands for both knowledge and practice. | Require independently identified contributions on both sides and exact coupling claims. |
 | **Schema completion** | Five filled positions or heterogeneous fields are treated as grounds for construction. | Use the two-participant direct relation and ordinary whole-forming claims; treat cards as descriptions. |
@@ -404,7 +404,7 @@ These questions expose different ways a field account can acquire unsupported me
 | "The department is the discipline." | Keep the organization as an exact system; apply A.15.1 to any claimed Work and establish any discipline part relation independently. |
 | "Every canonical paper and standard is a discipline part." | Identify each episteme and apply the C.20 predicate; citation, canonical status, or publication is insufficient. |
 | "Every method used in the field is a part." | Identify the Method under A.3.1 and test whether the current assembly makes its contribution constitutive; registry membership and use alone are insufficient. |
-| "The Bridge set assembles a transdiscipline." | Keep each Bridge and bounded-use proposition direct; apply a declared breadth criterion or rerun the full construction test for a new candidate. |
+| "The Bridge set assembles a transdiscipline." | Keep each Bridge and its bounded use distinct. For a transdisciplinary claim, show how the same relation or operation applies in each field under the stated criterion (§4.8). To recognise a new discipline, also test its construction (§4.1). |
 | "The selected model-use structure is the discipline context." | Keep the optional A.22 Structure attached only to the named use; it is neither whole nor part by selection. |
 | "Three viewpoints make the field multidisciplinary." | State a project-local breadth predicate over exact disciplines and contributions; viewpoint or structure count does not establish that classification. |
 | "The journal, card, or dashboard carries the discipline." | Separate discipline, description episteme, publication occurrence, form, carrier, and health reading. |
@@ -413,7 +413,7 @@ These questions expose different ways a field account can acquire unsupported me
 
 ### C.20:8 - Consequences
 
-**Benefits.** The construction account distinguishes constituent replacement from reidentification without freezing a universal canon or Method repertoire. It preserves rival traditions through their explicit contributions and admissible directed uses. Comparison, selection and publication can use that account and their own characteristic, evidence or authority grounds; they do not supply missing construction facts.
+**Benefits.** The construction account distinguishes constituent replacement from reidentification without freezing a universal canon or Method repertoire. It preserves rival traditions through their explicit contributions and admissible directed uses. When a finding fails to change practice, you can trace where it stopped, who can revise the guidance and what practitioners would need to act on the revision (§4.4). Comparison, selection and publication can use that account and their own characteristic, evidence or authority grounds; they do not supply missing construction facts.
 
 **Costs and trade-offs.** A positive discipline claim needs exact parts, direct relation intervals, whole-forming claims, an assembly, a reidentification rule, one whole characteristic, and a larger-assembly compatibility account. Ordinary use can state these in readable sentences. A comparison adds its comparison basis and lawful operation; a selected CG-Spec adds that interface's declarations. Cross-local use that relies on an obtaining semantic Bridge adds its bounded-use claim and reliance grounds. Trace, publication, health, selector or assurance apparatus is added for the receiving use that needs it.
 

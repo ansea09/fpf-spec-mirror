@@ -6,12 +6,12 @@ section_id: "B.5.TU:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.TU/B.5.TU__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.TU — Construct a Use of an Unfamiliar Theory"
   - "B.5.TU:5 — Archetypal Grounding"
-line_start: 55571
-line_end: 55621
+line_start: 55840
+line_end: 55890
 dependencies:
   - "A.15.9"
   - "A.6.3.RT"
@@ -41,7 +41,7 @@ If free to design the reading, assign one mark to each distinct pair of answers.
 
 Before committing the only specimen to a destructive assay, establish whether the assay can deliver the required distinctions. If the order requires both assays themselves, the tables cannot replace them. Dividing the specimen may supply both inputs if the assays admit the resulting portions.
 
-The common method discovers the needed theory operation and returns its consequence to use. The cartesian construction and its contrast with tensor composition come from [Baez and Stay, §2.3](https://arxiv.org/html/0903.0340v3); the input-count argument makes the stated restricted case inspectable.
+Trace each use of a shared input. Check whether the theory permits the required reuse and whether the practitioner can supply it. When only the answers are due, test what can be recovered from a result that can be shared (§4.3). The cartesian construction and its contrast with tensor composition come from [Baez and Stay, §2.3](https://arxiv.org/html/0903.0340v3); the input-count argument makes the stated restricted case inspectable.
 
 #### B.5.TU:5.2 - Use variational mechanics to answer a motion question
 

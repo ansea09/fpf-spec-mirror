@@ -6,12 +6,12 @@ section_id: "A.13:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.13/A.13__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.13 — The Agential Role & Agency Spectrum"
   - "A.13:4 — Solution"
-line_start: 33067
-line_end: 33152
+line_start: 33334
+line_end: 33419
 dependencies:
   - "A.10"
   - "A.12"
@@ -61,7 +61,7 @@ An ordinary-language **"agent"** is not a fundamental FPF type. When a precise a
 
 **Will a successor keep every such guarantee?** Check known undertakings directly. For a wider comparison, allow any set of acceptable outcomes drawn from the possibilities. Suppose the participant knows that set before choosing how to act. Keep the same starting conditions and outcome descriptions. Include the initial situation in each outcome if acceptability can depend on it.
 
-Take one course the predecessor could follow. Mark every possible outcome of that course, including any failure to act or finish. Can the successor choose a course that stays within that set? If so, any set that includes every marked outcome includes every possible outcome of that new course. If no such course exists, take just the marked outcomes as acceptable. The predecessor could guarantee an acceptable outcome and the successor cannot. Repeat for every old course or prove the inclusion for all at once. For a finite list you can skip any old set that contains another already covered. A replacement that stays in the smaller set stays in both. Include the Method used if its selection matters.
+Take one course the predecessor could follow. Mark every possible outcome of that course, including any failure to act or finish. Can the successor choose a course that stays within that set? If so, any set that includes every marked outcome includes every possible outcome of that new course. If no such course exists, take just the marked outcomes as acceptable. The predecessor could guarantee an acceptable outcome and the successor cannot. Repeat for every old course or prove the inclusion for all at once. For a finite list you can skip any old set that contains another already covered. A replacement that stays in the smaller set stays in both. Include the Method used if its selection matters. To act on a known objective with a finite table of courses and outcomes, keep a successor course whose entire row meets that objective. You need not be told the predecessor’s choice. If the table is unavailable, establish how the successor can find and adopt a suitable course in time before relying on the comparison for that task.
 
 **Can we leave the choice open until later?** Separate plans for different requests can depend on incompatible preparations. [Find one preparation](https://fpf.tools/C.32.LCA:4.4.2) before the requests can be distinguished. Keep it only if the successor can still meet each possible request from every situation it can leave, using the information then available. Include how the successor will [notice the need to revise](https://fpf.tools/C.43:4.6) if nobody will ask.
 
@@ -122,5 +122,5 @@ The Grade 0 label summarizes a profile; it does not settle the separate local-ki
 
 The profile states characteristic claims and their supporting evidence; the Grade is a pedagogical summary. An actual Grade claim needs a supported profile and a stated mapping from its values to the label, including thresholds when the mapping uses them. Without that basis, leave the Grade unresolved. CC-A13.3 governs that support; CC-A13.4 excludes the Grade as a normative premise.
 
-A local mapping may cover only the profiles needed for its communication use. State non-overlapping conditions for the labels it assigns and leave other cases unclassified. When a supported value is a range, check the permitted values against those conditions. One label is supported only when all consequential admissible values select it; otherwise retain the uncertainty or alternatives allowed by the mapping. Preserve the characteristic results that the label does not summarize.
+A local mapping may cover only the profiles needed for its communication use. State non-overlapping conditions for the labels it assigns and leave other cases unclassified. When values are uncertain, apply those conditions to the combinations the evidence permits together. One label is supported only when every such combination selects it; otherwise retain the uncertainty or alternatives allowed by the mapping. Preserve the characteristic results that the label does not summarize.
 

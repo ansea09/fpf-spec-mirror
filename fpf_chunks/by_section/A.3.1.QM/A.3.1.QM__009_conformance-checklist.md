@@ -6,12 +6,12 @@ section_id: "A.3.1.QM:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.QM/A.3.1.QM__009_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.1.QM — Qualify a Method for Its Intended Contribution"
   - "A.3.1.QM:7 — Conformance Checklist"
-line_start: 11949
-line_end: 11960
+line_start: 12112
+line_end: 12123
 dependencies:
   - "A.3.1"
   - "A.3.1.CC"
@@ -25,10 +25,10 @@ keywords:
 
 ### A.3.1.QM:7 - Conformance Checklist
 
-- [ ] Every subject is an identified Method or a candidate Method account and keeps that status.
+- [ ] Each Method or candidate account retains its status. A question confined to a local connection can be settled on its own grounds (step 5).
 - [ ] The qualification names one receiving use, scope, situation, window, and consuming decision.
 - [ ] What outcomes should the Method distinguish for this use? On what grounds can its performers do so? Check contribution, inputs and results, applicability, attributable burden, capability, support, authority, access, evidence and the limits of source claims as applicable.
-- [ ] If a model gave the answer, which permitted actions realize it, how can the performer select them and what effect follows in the work? If only a bound was sought, which direction of inference warrants it?
+- [ ] What follows from the model about the contribution, and in which direction does the inference hold (§4.1.1)? If performance is needed, which permitted actions realize the answer, how can the performer select them and what effect follows in the work?
 - [ ] No subject receives credit for another Method or whole arrangement's result. If the contribution includes finding an answer, what happens on an occasion when nobody proposes one?
 - [ ] Local connection claims are independently testable and bounded.
 - [ ] A candidate-account verdict preserves unresolved `A.3.1` identification conditions.

@@ -6,12 +6,12 @@ section_id: "A.6.5:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.5/A.6.5__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.5 — Relation-Declaration Slot Discipline - SlotKind, ValueKind, RefKind, and participant-designation discipline"
   - "A.6.5:1 — Problem frame"
-line_start: 27852
-line_end: 27885
+line_start: 28115
+line_end: 28148
 dependencies:
   - "A.15.3"
   - "A.6.0"
@@ -38,7 +38,7 @@ keywords:
 
 **First useful move.** Write the readable relation sentence, identify the relation kind and relation-participant meanings, and name where its predicate, applicability and occurrence-identity rule are defined. For every relation-participant meaning whose reusable typed declaration is current, add one SlotSpec to the `RelationSignature`, using the compact declaration notation `SlotSpec = <SlotKind, ValueKind, refMode>`. `refMode` states how an assertion or relation-occurrence description episteme carrying a relation-participant designation denotes the entity named under that meaning. When refMode is a RefKind, the reference retains that RefKind and its referent retains the declared ValueKind; the SlotSpec remains declaration content. If the direct relation or its relation obtaining predicate is still unclear, stop and use `A.6.P` or `A.6.RSIR`; declaration notation cannot recover a missing ontology.
 
-**First-minute result.** Suppose a shift planner needs a declaration for inspecting assignments the planner will receive. The independent `InspectionShiftAssignment` species under `U.SystemRoleAssignment` gives two participant meanings. For the system that holds the assignment, declare `HolderSystemSlot` with `ValueKind = U.System` and entity-reference mode. For the assigned system-role kind, declare `AssignedSystemRoleKindSlot` with value domain `InspectorSystemRoleKindDomain` and `ByValue` designation mode. These meanings determine the declaration before a robot is assigned. To assess the later claim `Robot_7 is assigned to InspectorSystemRole for this inspection shift`, use the species predicate and the facts for that shift. Its `assignmentInterval` is stated separately. Section 5.1 shows the assertion and what happens when the proposed holder changes.
+**First-minute result.** The declaration tells a reader what each participant contributes to the predicate, what kind of entity is eligible there and how to tell which entity a later claim designates. Test a proposed replacement against that declaration (§4.2). Even one that fits can make the claim false (§4.3). In §§4.7 and 5.1 you can follow this distinction from a declaration for inspection assignments through a change of proposed holder.
 
 **What goes wrong if missed.** In the readable sentence `Robot_7 is assigned to InspectorSystemRole`, the holder system, the system-role kind, each declaration-local SlotKind, and each participant designation carried by an assertion episteme can collapse into one word such as *role* or *holder*. A later claim then cannot tell what may be substituted, what retains identity, or whether it refers to a system, a system-role kind, an assignment occurrence, an assignment-state relation, or an assertion about either occurrence.
 

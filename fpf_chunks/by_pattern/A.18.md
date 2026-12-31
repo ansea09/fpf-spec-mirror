@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.18.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.18 — CSLC in Kernel (Characteristic ⟷ Scale ⟷ Level ⟷ Coordinate) (A.CSLC‑KERNEL)"
-line_start: 40087
-line_end: 40261
+line_start: 40354
+line_end: 40530
 dependencies:
   - "A.17"
   - "A.19"
@@ -110,6 +110,8 @@ A mathematical relation can combine quantities into another quantity, as a measu
 
 An evaluation across characteristics can compare alternatives on each characteristic in its own Scale. Under a Pareto rule, an alternative that costs less but has lower reliability can be incomparable with the other. That result answers a dominance question directly. If the evaluation instead calls for a combined Score, the ScoringMethod declares how the inputs determine it, its Scale and its output range. Specify finite bounds when the method or receiving use requires boundedness (A.19.USCM).
 
+**Could recoding ranks reverse a comparison of averages?** For two nonempty groups of ratings on the same finite ordinal Scale, compare the fractions above each cut between successive ranks. Each coded mean equals the lowest code on the Scale plus the sum of the gaps between consecutive codes, each multiplied by the fraction above its cut. If different groups lead at different cuts, widen the gap at either such cut until the group leading there has the higher mean. Every rank stays in order. If one group matches or exceeds the other at every cut, no strictly increasing coding can put its mean below the other. The comparison can thus have an ordinal basis even when the numerical difference does not.
+
 **Would the conclusion survive a change of units or origin?** Write the rule in the new values. Under one conversion `y = ax + b`, with `a > 0`, a weighted sum becomes `Σ wᵢ yᵢ = a Σ wᵢ xᵢ + b Σ wᵢ`. For a difference the shift cancels. A mean with weights summing to one converts like a single reading. Two weighted sums with the same total weight keep their order. With different totals, the shift can change it. A ratio of readings generally changes with the origin. Use these facts where the quantity and operation are defined. For a score tied to particular numbers, [convert its inputs back or adapt the rule](https://fpf.tools/C.16:5.6).
 
 On the Celsius scale, 30 °C exceeds 20 °C by 10 °C. In kelvins the difference is 10 K. The numerical ratio changes from 30/20 to 303.15/293.15 because the Celsius zero is conventional. A reference to temperature in conversation can concern the quantity or its value. Name the scale when the allowable calculation depends on it. For a partially ordered set of values, say which pairs can be compared. C.29.PO distinguishes a pair known to be incomparable from a comparison still open. An interval or band can contain values that matter differently to the user. Part–whole relations can also order assemblies without measuring them.
@@ -199,7 +201,7 @@ Defining a measurement template makes the aspect, Scale and value meaning availa
 
 - **Used by C.16 and A.19:** C.16 supplies measurement methods, models, conditions and uncertainty; A.19 and A.19.CHR use Characteristic and Scale meanings in spaces and characterization templates. CSLC is the shared value structure, not a storage or computation implementation.
 
-- **Supports dynamic reasoning:** A.3.3 uses Characteristics and Scales to specify state variables. Linking a five-level performance rating to a probability needs a justified model or correspondence between their meanings. A ScoringMethod is appropriate when the result is an evaluative Score.
+- **Supports dynamic reasoning:** To decide which measured differences must enter a state description, compare the continuations possible at the same reported values under the same inputs (A.3.3 §4.4.1). If the prediction needs a distinction the readings omit, recover it or retain the alternatives. A probability inferred from a performance rating needs a model or a justified correspondence. An evaluative Score needs a ScoringMethod (§4.2).
 
 - **Coordinates with assurance patterns:** A receiving assurance or trust claim may use measurements or Scores whose Characteristic, Scale, model conditions and uncertainty are recoverable. CSLC conformance does not establish comparability merely because values share a 0–1 or percentage encoding. Apply B.3 to the named assurance claim; a cross-domain comparison, normalization or aggregation additionally needs its own declared rule and applicable evidence.
 

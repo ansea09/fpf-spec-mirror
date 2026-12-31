@@ -6,12 +6,12 @@ section_id: "C.39.RO:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RO/C.39.RO__013_relations.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.RO — Turn a Construction into a Reusable Operation"
   - "C.39.RO:12 — Relations"
-line_start: 101076
-line_end: 101086
+line_start: 101419
+line_end: 101429
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -32,6 +32,6 @@ keywords:
 - **A.3.1.MR** recovers candidate Methods from Work sources. **A.3.1 and A.3.2** govern Method and MethodDescription claims.
 - **A.6.3.RT and A.6.3.RT.OE** change how content is represented and construct expressions usable for the selected operation.
 - **C.29.2 and C.29.3** construct computational formulations and their physical realizations.
-- **C.40** examines variations and useful continuations. **C.38** compares obtaining ways when that choice is needed.
+- **C.40** examines variations and useful continuations. **C.38** compares ways to obtain the same result, including the work each would leave to the recipient.
 - **C.11.DUA** selects worthwhile information work for the receiving use.
 

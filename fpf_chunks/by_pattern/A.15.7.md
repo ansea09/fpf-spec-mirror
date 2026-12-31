@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.7.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.7 — Situation-Responsive Work Steering and Next-Action Selection"
-line_start: 36633
-line_end: 36904
+line_start: 36900
+line_end: 37171
 dependencies:
   - "A.10"
   - "A.13"
@@ -65,7 +65,7 @@ For a reversible local choice, ordinary project language is enough. When a use n
 - When ongoing Work is blocked because a performer, support, or continuation-state relation is missing or unsupported—not because known candidates need choosing—use the actual-Work branch of `A.15.8` to repair that configuration or stop, then return here.
 - For a settled short procedure with no material branch, use the applicable domain Method; consult its `A.3.2` MethodDescription when a description is needed.
 - For a choice outside current Work when the chooser and `OptionSet` are already known, use `C.11`.
-- For missing action candidates, use a subject-specific generation Method; use `C.18` for the account of what was tried or retained, or for a front.
+- If you lack candidates, compare what the next step needs with what you can supply now (§4.3, C.39.INV §4.4.1). Use a generation Method for the problem and `C.18` for the account of what was tried or retained, or for a front.
 - After the action is fixed, use `C.24` if calls to tools or services must be planned. An already prescribed action can enter C.24 before Work begins; it needs no A.15.7 decision.
 - For intended-work content or plan revision before or during Work, use `A.15.2`; return here when current facts require a next-action choice.
 - For retrospective Method recovery, use `A.3.1.MR`.
@@ -94,7 +94,7 @@ Without a steering Method, teams oscillate between two errors. They follow an ob
 
 What must the work accomplish or preserve? What could go wrong before I could correct it? What can I tell in time? What does the Method require or leave open? Who can still act, and when should we reconsider?
 
-Keep the answer as small as the current decision permits. Stop as soon as you have a supported next action or can identify what prevents one.
+Keep the answer as small as its use permits. Once you can justify a next action or identify what prevents one, you can stop looking for actions. Complete any explanation or report due with that decision.
 
 #### A.15.7:4.1 - Keep the two Method positions distinct
 
@@ -113,7 +113,7 @@ To claim that the domain Method includes this steering Method, establish both id
    For attribution under a particular assignment apply F.6 separately. It presupposes both performer and assignment. If attribution fails, retain independently established Work. Recheck any challenged admission premise and its consequences.
 
    If the Work in question has yet to begin, stop here. If the work is still to be chosen, [work back from the result to the operations and possible performers](https://fpf.tools/A.15:4). If the way to obtain the result is missing, [find or develop one](https://fpf.tools/C.39:4). Where the division of a method differs from that of its performance and support, [trace how they fit together](https://fpf.tools/C.32.MWA:4). Use A.15.2 to plan, A.15.5 to assess readiness or C.11 for a known chooser comparing a formed `OptionSet`. After completion identify any later Work separately (A.15.6:4.6).
-2. **Use only action-guiding information about current facts.** Name the relevant observation, participant response, available material, resource or safety limit, commitment, case fact, or time pressure. Recover the source and time conditions that can change its use. A missing timestamp or the age of a record alone does not defeat applicable information.
+2. **Use the facts needed for the action, its grounds and any required report.** Name the relevant observation, participant response, available material, resource or safety limit, commitment, case fact, or time pressure. Recover the source and time conditions that can change its use. A missing timestamp or the age of a record alone does not defeat applicable information.
 
    Check what the current action needs to succeed and when the Method requires a stop. Try changing one condition or a combination the current cue could miss. Keep the other known facts and dependencies intact. Even when the action would work, the cue may reveal an opportunity. Compare what the proposed continuation could achieve with what the current one would deliver. Trace what else could reveal it and when. [Work back from when a correction must take effect](https://fpf.tools/C.41.OF:4.1) to choose what to ask or observe now. A cue can be accurate about a condition that no longer holds (§§5.3–5.4).
 
@@ -125,7 +125,7 @@ To claim that the domain Method includes this steering Method, establish both id
 
    **Could the list itself guide the choice?** Before dropping an unused offer, ask how it got on the list. Could two cases that led to different actions now give the chooser the same list?
 
-   Suppose one decision settles the matter. Group the cases by the revised list and everything else the chooser can tell in time (§5.5). To reproduce the old choices, apply the old rule to the original inputs. For every case in a group the old rule must select the same action, and that action must still be available (C.29.1:4.4). To guarantee a result, any action that works throughout the group will do. Check every group. Where no action covers the group, locate the condition that defeats each available response. Can you change that condition before acting? Otherwise [derive what an additional action must achieve](https://fpf.tools/C.39.INV:4.4.1) or divide the group so each part admits a common response and signal the part in time.
+   Suppose one decision settles the matter. Group the cases by the revised list and everything else the chooser can tell in time (§5.5). Apply the rule in use to the revised inputs. Where it leaves the choice open or gives no response, identify what would settle the choice before predicting it. To reproduce a particular old choice for each case, use the old rule on the original inputs if it determines that choice. For a choice someone actually made, trace the evidence of what they chose. Within each group the required choice must be the same and must remain available (C.29.1:4.4). For a guarantee of the result alone, look for an action that works throughout each group. In either task, if you can set and use the responses independently in time, choose one per group. Otherwise show how one permitted rule can meet the task across all groups in time. Where no action covers the group, locate the condition that defeats each available response. Can you change that condition before acting? Otherwise [derive what an additional action must achieve](https://fpf.tools/C.39.INV:4.4.1) or divide the group so each part admits a common response and signal the part in time.
 
    **How many different messages will we need?** Ask what the recipient must still be able to report as well as do. For finitely many possible cases and actions, use complete lists of feasible actions that would secure the result in each case. An empty list rules out a guarantee. Suppose the sender knows the case and can choose and reliably send any agreed value before the choice. The recipient knows when to act and can apply any agreed rule in time. With no other clues, find the fewest actions that together cover all cases. A feasible cover gives an upper bound. Cases with pairwise disjoint lists give a lower bound. If the bounds meet, stop. Otherwise, for a small list, start at the lower bound. For each candidate set start with the full list of cases and cross off those served by at least one action in that set. If none remain, stop. If all sets of that size fail, increase the size by one. The first successful size is minimal. Each message value can select only one action. Conversely, the sender can name a suitable action from that cover (C.39:4.3.4).
 
@@ -138,7 +138,7 @@ To claim that the domain Method includes this steering Method, establish both id
 
    **What if the sender knows less?** Give the same message to situations the sender cannot distinguish. For each message and each set of clues at the recipient, try one action and any required report that work throughout the remaining cases. Try other assignments of messages where this fails ([C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4)). Check against the actual means of signalling. What will the rule in use choose, and will it work in time?
 
-   When further candidate development is needed to make a supported choice, use a subject-specific generation Method; use `C.18` if you need a generation account, an archive or a front.
+   When further candidate development is needed to make a supported choice, start with the gap between what you can supply now and what you need next (§4.3). Use a generation Method for that problem and `C.18` if you need a generation account, an archive or a front.
 
    When the obstacle is a known constraint or missing required ground, resolve that question under its rule or stop; see step 6 and section 4.3. Do not hide invention inside choice.
 5. **Use the lightest choice mode.** State the cue, comparison, quick forecast, value concern, or mandatory criterion that can change the answer. A familiar response fits when the cue reliably identifies conditions for that response and the expected consequences serve the recipient’s purpose and meet any mandatory criterion. A claim that it is better than alternatives additionally needs the comparison rule and basis that establish that claim.
@@ -148,7 +148,7 @@ To claim that the domain Method includes this steering Method, establish both id
    When several live alternatives require comparison, pass the chooser, current `OptionSet` and comparison basis to `C.11`. Include an inquiry question only when it is live under C.11's conditions; an already supported choice needs no invented probe or omission account.
 6. **Keep choosing, authority, and acting separate.** Identify who makes the decision. For the selected action, establish any constraints on who may or can perform it. A decision can appoint a performer, authorize joint performance or leave allocation to a later choice. If timely availability is part of the promise, give grounds that such an allocation can work in time. If the choice depends on permission, responsibility, commitment, capability, or authority, establish that relation instead of inferring it from a system-role label or recommendation score.
 
-   **By when must someone know who will act?** When could the action still start in time? [Would finishing exactly at the deadline suffice](https://fpf.tools/C.45:4.2)? Match what the task needs to what a person or team could supply. Work back from when the result is needed. Allow for getting the job to each participant, preparation, execution and delivery of the result. Check for an earlier booking deadline and verify authority and access. Compare when the chooser can expect the information needed to assign the job with the opportunities to commit in time. Allow for late or missing answers. If the choice must cover several possibilities still open then, find an allocation that works across them (C.39:4.3.4). For support needed before the demand is known, [check what must already be reserved](https://fpf.tools/A.15.8.MS:4.1). If acting together is allowed, check that the participants can make their contributions together in time. Where one workable allocation suffices, you can stop looking once you establish one. If someone is entitled to choose later, cover every option you must leave open (steps 4–5).
+   **By when must someone know who will act?** When could the action still start in time? [Would finishing exactly at the deadline suffice](https://fpf.tools/C.45:4.2)? Match what the task needs to what the possible performers could supply. Work back from when the result is needed. Allow for getting the job to each participant, preparation, execution and delivery of the result. Check for an earlier booking deadline and verify authority and access. Compare when the chooser can expect the information needed to assign the job with the opportunities to commit in time. Allow for late or missing answers. If the choice must cover several possibilities still open then, find an allocation that works across them (C.39:4.3.4). For support needed before the demand is known, [check what must already be reserved](https://fpf.tools/A.15.8.MS:4.1). If acting together is allowed, check that the participants can make their contributions together in time. Where one workable allocation suffices, you can stop looking once you establish one. If someone is entitled to choose later, cover every option you must leave open (steps 4–5).
 
    If no single reservation will do, check when the chooser can learn what distinguishes the needs. Can the choice wait, can notice arrive earlier or can you reserve more than one performer? Even a reservation for each possibility leaves the task of getting the work to the right performer and completing it in time (§5.6).
 
@@ -249,13 +249,13 @@ A disputed reading came from one of two labs. Only the originating lab’s revie
 
 - **CC-A15.7-1 — Current Work.** Is ongoing Work identified, or did the user stop and take the remaining question to the appropriate method in §4.2, step 1?
 - **CC-A15.7-2 — Method limits.** Is the applicable domain Method and the relevant allowance or stop explicit?
-- **CC-A15.7-3 — Action-guiding information.** Does every stated fact matter to the action, and is the observation, report, recommendation, or other information current enough when that matters?
+- **CC-A15.7-3 — Action-guiding information.** Does every stated fact matter to the action, its grounds or a required report, and is the observation, report, recommendation, or other information current enough when that matters?
 - **CC-A15.7-4 — Method relation.** Are domain and steering Methods distinct, with co-enactment or composition asserted only from its own basis?
 - **CC-A15.7-5 — Available actions.** Are mandatory action, recognition, comparison, generation, and tool-planning branches kept separate? If the list of actions changes, what can the chooser still infer? How will the rule in use respond?
 - **CC-A15.7-6 — Chooser and performer.** Does the account identify the deciding System and distinguish a named performer, a jointly allocated action or an authorized later choice according to what was decided? Do any claimed authority and capability have their own grounds?
 - **CC-A15.7-7 — First result.** Does the answer state the supported continuation or blocker and its grounds, with any stop or feedback condition needed for its use?
 - **CC-A15.7-8 — History and corrected claims.** Are later observations, plan changes, performed actions and Method changes kept at their actual times, with any refuted earlier claim corrected and its dependents rechecked?
-- **CC-A15.7-9 — Plain use.** Can a cold practitioner understand what to do before meeting the formal distinctions?
+- **CC-A15.7-9 — Plain use.** From the plain answer and the practitioner’s knowledge of the work, derive what to do or why to stop. Can you tell who may act or how to assign the work, and when to reconsider, without using later definitions?
 
 ### A.15.7:8 - Common Anti-Patterns and How to Avoid Them
 

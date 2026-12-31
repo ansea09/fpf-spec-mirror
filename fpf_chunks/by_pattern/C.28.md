@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.28.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.28 — CausalUse-CAL: Causal-Use Questions, Identification, and Realizability"
-line_start: 76792
-line_end: 77678
+line_start: 77069
+line_end: 77956
 dependencies:
   - "A.10"
   - "A.15"
@@ -80,7 +80,7 @@ Use C.28 when an explanation or decision depends on **what caused an outcome or 
 
 #### C.28:0.2 - What This Buys
 
-A supported answer, its limits and the next useful step. Add a specialist result (:4.0) only when the question needs it.
+Find which claims survive across the accounts compatible with the evidence. A range can settle a choice even when the exact effect is unknown (§§4.4, 4.13). If the answer remains open, identify what could settle it. Add a specialist result (:4.0) only when the question needs it.
 
 #### C.28:0.3 - First-Minute Questions
 
@@ -94,7 +94,7 @@ Assessing the evidence may finish a review. An explanation also needs a mechanis
 
 #### C.28:0.4 - First Output
 
-**Ordinary first result.** State the comparison the evidence warrants and what else could account for it. To find another explanation, follow the cases from before the first possible difference to the outcomes recorded. Could a change in which cases were included or how the outcome was measured account for the comparison (§4.3)? Which difference in the explanations would matter to the recipient? What observation or argument would settle it (§5.1)?
+**Ordinary first result.** State the comparison the evidence warrants and what else could account for it. To find another explanation, follow the cases from before the first possible difference to the outcomes recorded. Could a change in which cases were included or how the outcome was measured account for the comparison (§4.3)? Follow the rival explanations to the consequence in question. Where they disagree, look for an observable difference and check what each account predicts we could record (C.28.CM §§4.5–4.6). A bound may already settle the question (§4.4, illustrated in §5.1).
 
 That answer can stand alone. For separate references use:
 
@@ -668,7 +668,7 @@ To design **one** rule we can evaluate, use its actual chances again. When d is 
 
 **Bound the gain of one rule g over another h.** Keep the single-choice conditions above. Use one way of obtaining the proposal throughout. Take the ordinary choice N or the reply R under one specified request, available before the choice of rule can influence it. Use that same procedure for the proposal shares, the means n and mₐ and the gains Δ below. Equal frequencies of N and R can conceal different outcomes from following them ([C.28.CM §5.3](https://fpf.tools/C.28.CM:5.3)). For binary success, let pᵢ be the share proposing i and dᵢ the share proposing i **and** succeeding when that proposal is followed, both out of all jobs. Picture one row per proposal i and one column per action a. For equal weights, count jobs in row i that would succeed under a and divide by the number of jobs in the whole population. Enter that fraction in the cell. For unequal weights use the corresponding joint share. Its capacity is pᵢ. Each column totals mₐ and its diagonal cell is dₐ.
 
-Use shares throughout. For B equally weighted jobs, multiply all margins and capacities by B, including B(1 − pₐ) outside the diagonal. Require integer counts with row counts summing to B. Keep the coefficients below unchanged, allocate whole jobs and divide the final difference by B. For probabilities only the stated margins constrain allocations. For fixed unequal job weights use the whole-job calculation below.
+Use shares throughout. For B equally weighted jobs, convert the shares to whole-job counts. The proposal groups have sizes Bpᵢ summing to B. In column a the capacity outside the diagonal is B(1 − pₐ). A job can succeed under several actions or none, so the cells of a row need not sum to its group size. Keep the coefficients below unchanged, allocate whole jobs and divide the final difference by B. For probabilities only the stated margins constrain allocations. For fixed unequal job weights use the whole-job calculation below.
 
 1. In column a subtract the chance of choosing a under h from the chance under g for each proposal row. Use that signed difference as the row coefficient. Under deterministic rules the coefficient is +1 if only g sends the row to a, −1 if only h does and 0 otherwise. For draws, keep the independence condition above. Multiplying each cell by its coefficient and summing over rows and columns gives the difference in expected success rates.
 2. Count the diagonal with its coefficient. The remaining success share `mₐ − dₐ` must lie between 0 and `1 − pₐ`. Also check `0 ≤ dₐ ≤ pₐ` and that the pᵢ form a distribution. If n is given, check that the dᵢ sum to n. Resolve inconsistent inputs before using the bounds.
@@ -736,7 +736,7 @@ Distinguish an obstacle to the offered justification from evidence against the c
 
 **Counterfactual fairness.** For this claim after a policy change, recover the rung, estimand and extra identification assumptions. If using an estimate, check consistency too. Missing grounds reduce support even with more data. D.5 makes the audit judgement in `BiasAuditReport@Context`.
 
-**Policy.** For a new rule evaluated on logs use :4.6 and :4.16. State the horizon, changed endpoints, estimate, uncertainty and limits on optimality. C.11 or the policy owner makes the choice.
+**Policy.** For a new rule evaluated on logs use :4.6 and :4.16. State the horizon, changed endpoints, estimate, uncertainty and limits on optimality. Whoever is authorised to choose can use C.11 to compare the alternatives (§4.9).
 
 **Causal RL.** An online learner combines logs, interventions and a proposed counterfactual source. Can it obtain samples? Did it? What do they establish? Replay reward alone cannot settle optimality.
 
@@ -812,7 +812,7 @@ An independent fair coin might choose between following and always using 0. A ch
 
 In the rule that moves one place forward, route A gets probability one after one of the other proposals and zero after the other. That is the column that fails the test. With uniform switching every route gets probability one half whenever another is proposed. Here each `cₐ = 1/2` and `d = −1/2`. Subtracting half the ordinary mean from half the sum of the three fixed means recovers one half. Suppose the alternative rule instead gives equal chances to moving forward and to following the proposal. The gain of moving forward over this alternative would be half the unknown gain over following. In each column the two remaining groups have coefficients ½ and 0. Each can hold all the successes in that column. Filling the higher coefficient first gives a gain of ½ across the three columns, and filling the lower first gives zero. To compare two rules whose difference *is* determined, keep the same chance of moving forward in both and spend the remaining chance on following in one and on always using A in the other. With equal chances, the first minus the second gives `(n − m_A)/2 = −1/6` in both accounts.
 
-**Unequal weights (§4.10.2).** Jobs weigh 1, 2, 3 and 4. The proposal groups A, B and C weigh 3, 3 and 4. Ordinary routing and fixed routes A and B have no successes. Fixed C succeeds on weight 1. Moving only group A to C gains 1/10 if A contains the first job and zero otherwise. Ask which route the dispatcher proposed for that job.
+**Unequal weights (§4.10.2).** Jobs weigh 1, 2, 3 and 4. The proposal groups A, B and C weigh 3, 3 and 4. Ordinary routing and fixed routes A and B have no successes. Fixed C succeeds on weight 1. Moving only group A to C gains 1/10 if A contains the first job and zero otherwise. Look for that job’s original proposal in the dispatch record. If it is still missing and the alternatives still matter, ask for evidence of what was proposed then.
 
 * Change just the weight of successes under B to 1. Only the lightest job can supply either success. Its proposal cannot be B or C since all ordinary outcomes were failures. It must be A. The extra margin settles the gain without asking the dispatcher.
 * Instead keep B at zero and let fixed C succeed on weight 3. Even knowing A contains the first two jobs leaves gains of both 3/10 and zero possible. The successes could be the first pair or the job weighing 3. Evidence of success or failure under C on any of those three would distinguish the accounts. A new trial supplies it only if its result transfers to that job.
@@ -838,12 +838,12 @@ To switch A to C the dispatcher need only know whether B was proposed. Both othe
 | Case | Result |
 | --- | --- |
 | “Users who received X improved, so X works.” | Comparable before and after observations permit within-group change. Comparing by receipt requires variation in receipt. Attribution also needs a warranted alternative. |
-| “We changed X once, so the policy works everywhere.” | Separate the action, what followed and what would otherwise have happened. For transfer, justify the target conditions. |
+| “We changed X once, so the policy works everywhere.” | Separate the action, what followed and what would otherwise have happened. For transfer, follow each changed condition in the new setting to the inference that relied on the old one (§4.6). |
 | “The simulator shows what would have happened.” | Exit to model reporting or supply the validation, assumptions and limits in :0 and :4.13. |
 | “The trial was randomized, therefore the estimate is valid.” | What was assigned? Check the intended contrast, interference, attrition, measurement, adherence and analysis (§4.4). |
 | “The observational estimand is identified.” | For `identified` give the expression or derivation, for `bounded` the bound, for `nonidentified` the obstruction or witness. |
 | “The fairness metric improved, therefore the intervention is fair.” | Report the metric. For counterfactual fairness apply :4.6 before D.5. |
-| “Logged replay says this policy is optimal.” | Limit support by both policies, overlap, confounding, transport and uncertainty. |
+| “Logged replay says this policy is optimal.” | Follow the new rule to histories it could reach. Check what the logs support there (§4.6). Allow for confounding, transfer and uncertainty. Optimality still needs a comparison with the alternatives. |
 | “Method A beats Method B causally.” | Compare rungs, estimands, support components, endpoints and windows in G.9. Apply :4.13 to mismatches. |
 
 ### C.28:6 - Bias-Annotation
@@ -871,7 +871,7 @@ Recover the question, support components, live threats, supported statement, uns
 15. Every specialist field changes support, a downstream decision basis, evidence work, or a reopen condition.
 16. A target-trial mapping result identifies the observational source and every protocol-to-data mapping, gap, residual-confounding assessment, and sensitivity mapping needed for its bounded use.
 17. Every retained specialist result that can independently change support can enter `CausalSupportComponentRefs`; when it shapes further evidence, the evidence-design record can cite the same result without copying it.
-18. The whole pattern remains understandable to a practitioner without requiring the formal graph vocabulary on the ordinary path.
+18. From the reported comparison, trace the cases included, how they reached each alternative and what was recorded (§§0.4, 4.3). Derive the ordinary finding and its limits from those facts and stated assumptions in the terms of the work. Identify any stronger step that needs a graph or another specialist result (§§4.4, 4.7).
 
 ### C.28:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -903,7 +903,7 @@ Temporal change, a better metric, a persuasive graph or simulation may leave the
 
 **Which question does the available model answer?** In §5.2, applying §4.4 to the observed alarm distribution gives `P(H=1 | S=0)=0.1`, while replacing the alarm mechanism gives `P(H=1 | do(S=0))=0.5` under the stipulated no-feedback model. Reusing the observational answer is cheaper but answers the wrong question when the user proposes to set the output. Mechanism replacement, as explained in [Pearl, Glymour and Jewell's corrected primer, p.55](https://bayes.cs.ucla.edu/PRIMER/mueller-edits-questions-pearl-etal-2016-primer-errata-pages-august2019.pdf), supplies the operation used in the second derivation.
 
-Use the observation directly when it suffices. For intervention, give the mechanism and derivation. If the alarm starts cooling, reconsider the later load in time order.
+Use the observation directly when it suffices. To derive an intervention result from a model, change how the selected output is produced and trace what now depends on it (C.28.MR). If the alarm starts cooling, this includes the later load.
 
 **What supports a counterfactual-fairness conclusion?** The analysis by [Ma, Melnychuk, Frauen and Feuerriegel, 2026](https://proceedings.mlr.press/v323/ma26a.html) identifies two failures in counterfactual-fairness baselines: missing counterfactual-identifiability assumptions and inconsistent counterfactual estimation. Their analysis uses identification up to a measure-preserving indeterminacy and a compatible consistency condition. More of the same data does not generally supply either missing condition.
 
@@ -917,6 +917,7 @@ For disparity alone, stop at association. For the stronger guarantee :4.6 requir
 
 - **C.28.CM** constructs and challenges causal models when the mechanism relations or material alternatives are still missing; the returned model retains its assumptions and evidential limits.
 - **C.28.MR** derives an intervention consequence within a supplied causal model, with the replacement, retained conditions and solution needed by that query.
+- **C.28.IE** finds how to act in time while keeping the evidence a later inquiry will need, or where those obligations conflict.
 
 - `C.16` keeps measurements and scales; `C.27` keeps temporal-claim adequacy.
 - `A.10` keeps evidence paths and provenance and may cite C.28 support components and result.

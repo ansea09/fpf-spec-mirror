@@ -6,12 +6,12 @@ section_id: "C.32.PAD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.PAD/C.32.PAD__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.PAD — Project Architecture Decision After Candidate Synthesis"
   - "C.32.PAD:4 — Solution"
-line_start: 92716
-line_end: 92787
+line_start: 93018
+line_end: 93089
 dependencies:
   - "A.1.STM"
   - "A.10"
@@ -91,7 +91,7 @@ If one project question uses an E.18.NET network, first establish under A.22 and
 
 #### C.32.PAD:4.1 - Decision readiness
 
-You can develop a proposal while writing. To draft a decision for adoption, identify the composite project `U.Work`, the candidate basis or the condition that fixes the design, one affected selected structure, one architecture-characteristic trade-off or declared reason for no live trade-off, one expected work consequence, one reopen condition, and any triggered `holonTransitionOrBOSCTriggerRefs?` or `structuralInformationLensUseRefs?` needed to preserve source return. When system-of-interest local-kind, separate System-classification, assignment, architecture-influence, or network fields are present, the applicable A.15.6, A.2 and A.2.1, C.32.CONWAY, E.18.NET, and C.30.TFS-REL preconditions must already be satisfied or the reference remains absent.
+You can develop a proposal while writing. To draft a decision for adoption, identify the composite project `U.Work`, the candidate basis or the condition that fixes the design, the affected selected structures, the trade-offs that matter or why none is at issue, the expected consequences for the work, the conditions for reopening the choice (§4.3), and any triggered `holonTransitionOrBOSCTriggerRefs?` or `structuralInformationLensUseRefs?` needed to preserve source return. When system-of-interest local-kind, separate System-classification, assignment, architecture-influence, or network fields are present, the applicable A.15.6, A.2 and A.2.1, C.32.CONWAY, E.18.NET, and C.30.TFS-REL preconditions must already be satisfied or the reference remains absent.
 
 If a contract already fixes the interface, establish which interface it requires, whether the design can satisfy it and which choices remain with the project. If the interface clause rules out every feasible implementation, establish who could revise it and put the conflict to them. The existing terms govern until a change takes effect. One option you can implement on those terms can settle feasibility. Before calling it the only option or the best, define the range covered by that claim. Could a different division of the system have escaped review because [the designers had no way to develop it together](https://fpf.tools/C.32.CONWAY:4.1.1)? Check whether the comparison or its supporting argument covers the omitted alternatives. For uniqueness, identify what an option must satisfy to count and show why each rival fails on at least one of those grounds. For a unique feasible implementation, include the actual limits on what the project can build as well as the constraints it must respect. For a claim of superiority or equality to every admissible rival, establish that comparison under the agreed rule. An option that none outranks can still be incomparable with some. If the grounds fall short, narrow the claim or reopen the search. Use C.32 to construct alternatives when the decision can still turn on their differences. If the decision lacks adequate architecture criteria, use `C.32.ACS` or `C.25`; a separate new row is unnecessary when the needed criterion is already recoverable. If the decision only says "the metric is best", recover the affected structure, criterion, loss and comparison basis through the applicable `C.32.ACE`, `C.16` or `A.19.CPM` contribution. If a required work Method is unclear, use its subject pattern and `A.15` for the relevant work claim. If an existing system, role assignment, project-network judgment, network selection, architecture use, or influence pair is unresolved, require its subject pattern and keep only the designation, modal claim, candidate frame, or explicit stop in PAD.
 
@@ -104,7 +104,7 @@ Some decisions tell a team how to build, change or maintain an arrangement. Foll
 A plan can name a prospective performer or leave the choice open. To report a current assignment, a permission or a commitment, find the act or rule and the facts that establish it. For the prescribed work identify the following:
 
 - which parts need to work together and how, which interactions the decision rules out and under what conditions. Include requirements on the arrangement of the parts themselves. For a connection that must continue, cite the actual architecture relation and selected structure. For a proposed arrangement, cite the `ArchitectureClaim` that specifies it and say whether the project requires, permits or expects it;
-- the method description, architectural style, pattern use, or work practice to be used;
+- any method description, architectural style, pattern use or work practice the decision prescribes, and what the team can choose;
 - the intended System when known; an optional local kind and an independently optional System-classification judgment; any current assignment through separate species and obtaining-occurrence refs whose holder is that System; and any merely intended assignment as plan, policy, or decision content rather than an occurrence;
 - any responsibility or authority claim under its direct predicate, with the required participants, applicability and identity. An obtaining claim needs satisfying case facts; a prospective allocation states its intended participants and conditions without asserting a current occurrence. Use A.6.RCD for a missing predicate, and distinguish that from unknown facts or a failed applicable test;
 - the expected structure effect on the described or transformed-side holon, kept modal until its direct C.30 architecture predicate obtains;

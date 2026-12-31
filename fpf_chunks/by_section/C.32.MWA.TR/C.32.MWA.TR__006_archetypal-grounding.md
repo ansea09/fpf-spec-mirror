@@ -6,12 +6,12 @@ section_id: "C.32.MWA.TR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.TR/C.32.MWA.TR__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.MWA.TR — Choose What to Hand Over and Keep the Means to Intervene"
   - "C.32.MWA.TR:5 — Archetypal Grounding"
-line_start: 92234
-line_end: 92278
+line_start: 92536
+line_end: 92580
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.JD"
@@ -46,7 +46,7 @@ If the same omission could also hide the withdrawal of approval, the second arra
 
 The profiles are stable and the specialist has time for either early job during the current contract. Preparing them now leaves three hours for the open orders and three for the proofs. Copying the open orders now instead will not save three hours if the team would have to reconstruct the changes. If the shop can show it can secure and update the copy in one hour, it has a second way: one hour for the update and two for profiles. Under the second arrangement the shop must retain access to amendments. Have the incoming specialist reconcile a copy against the dated changes, including any accepted during the move. Without an agreed source of those changes and a timely check, strike the saving from copying. Change one condition. Suppose the supplier can confirm the profile settings only at notice, so that the two hours cannot be moved. If keeping that local copy is the only other way to save two hours, the shop must keep it. Client approval alone was enough for the earlier promise.
 
-**Before relying on the preparation times**, test what must pass between the teams. A specialist who can already load and verify a press profile may just need the current file and permission to use it. Several presses may share the last plate maker on shift. Can the specialist find who can move a booking when a proof is rejected? A client’s usual shorthand for approval may need interpreting even on a job with no competing booking. Ask the specialist and supplier separately what that reply permits. If their answers differ and a changed approval can also displace another order, try the change with the client desk and the scheduler. Who will release the plate maker, who must hear of the withdrawal, and when may another run start? Have the shop handle a fresh change before the supplier leaves. If this adds work after notice, recalculate the six-hour return.
+**Before relying on the preparation times**, test what must pass between the teams. A specialist who can already load and verify a press profile may just need the current file and permission to use it. Several presses may share the last plate maker on shift. Can the specialist find who can move a booking when a proof is rejected? A client’s usual shorthand for approval may need interpreting even on a job with no competing booking. Apply the agreed terms to that reply. Does it cover this proof after the amendment? If the terms leave this open, obtain clarification from the client. If actual interpretations still matter, check prior work or ask the specialist and supplier separately. Where a change in approval could displace another order, trace the effect on both bookings with the client desk and the scheduler. Who will release the plate maker, who must hear of the withdrawal, and when may another run start? If the shop's ability to handle the change still needs testing, have it handle a fresh one before the supplier leaves. If this adds work after notice, recalculate the six-hour return.
 
 #### C.32.MWA.TR:5.3 - When must the provider commit?
 
@@ -56,7 +56,7 @@ Now the station must be set up before the provider chooses. No time remains for 
 
 #### C.32.MWA.TR:5.4 - How would the reviewer find a reason to object?
 
-A supplier recommends a procedure after reviewing a changing body of research. The recommendation relies on a reduction in delivery time. The newer study counts from dispatch. A second specialist knows how to challenge the comparison if an earlier study counted from receipt of the order. If the supplier also decides which studies to forward, how will the specialist find a conflict involving a study it omitted (§4.2)? Instead, send the specialist the ordinary stream of notices from an independent search, including work that leaves the recommendation intact. Check the search against material known to matter. An alert selected for this conflict would already reveal a reason to look. Let the specialist try the next assignment with the unfiltered notices from that search, before anyone selects a study for them. Can they recognise the conflict in unfamiliar terms, show it to the decision maker and get the decision reopened in time? None of this requires recomputing every estimate.
+A supplier recommends a procedure after reviewing a changing body of research. The recommendation relies on a reduction in delivery time. The newer study counts from dispatch. A second specialist knows how to challenge the comparison if an earlier study counted from receipt of the order. If the supplier also decides which studies to forward, how will the specialist find a conflict involving a study it omitted (§4.2)? Instead, send the specialist the ordinary stream of notices from an independent search, including work that leaves the recommendation intact. Check the search against material known to matter. An alert selected for this conflict would already reveal a reason to look. Trace what the notices disclose about the starting event and how the specialist could recover it from the studies in time. For evidence of independent recognition, look for reviews with that access. If the question remains material and open, let the specialist try the next assignment with the unfiltered notices from that search, before anyone selects a study for them. Can they recognise the conflict in unfamiliar terms, show it to the decision maker and get the decision reopened in time? None of this requires recomputing every estimate.
 
 If the conflict warrants reopening the decision but nobody does so in time, trace the failure (§§4.3, 4.6). Was the study outside the search? Did the alert arrive but go unnoticed while the specialist was examining another claim? After finding the study, could the specialist think of comparing the two definitions? Could the specialist spot the difference once both definitions were in view? Did the objection reach someone able to change the recommendation? Widening the search helps with the first difficulty. It may worsen the second. To distinguish learning when to compare from learning how, [change what the task itself supplies](https://fpf.tools/C.32.MWA.PP:5.7.2).
 

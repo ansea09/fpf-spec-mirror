@@ -6,12 +6,12 @@ section_id: "B.5.QD:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.QD/B.5.QD__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.QD — Develop a Question from a Result or Construction"
   - "B.5.QD:1 — Problem frame"
-line_start: 55907
-line_end: 55916
+line_start: 56176
+line_end: 56185
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"
@@ -25,7 +25,7 @@ keywords:
 
 ### B.5.QD:1 - Problem frame
 
-**Use this when** a result opens an inquiry but you cannot yet say what to ask. If a claim fails, could the failed step help you find either a construction or an obstruction ([§5.1](https://fpf.tools/B.5.QD:5.1))?
+**Use this when** a result opens an inquiry but you cannot yet say what to ask. On failure, locate the step that breaks. What would make it work? If you need a construction, could that step reveal an obstacle every solution would have to overcome (§§4.1–4.3, [worked argument in §5.1](https://fpf.tools/B.5.QD:5.1))?
 
 **On success**, what can you do now? Even before you know what to look for, combine an operation with a question you can already answer ([§4.2.2](https://fpf.tools/B.5.QD:4.2.2)).
 

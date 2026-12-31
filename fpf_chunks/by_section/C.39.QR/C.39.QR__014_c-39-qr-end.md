@@ -6,12 +6,12 @@ section_id: "C.39.QR:End"
 section_title: "C.39.QR:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.QR/C.39.QR__014_c-39-qr-end.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.QR — Return Results to the Original Question"
   - "C.39.QR:End — C.39.QR:End"
-line_start: 100173
-line_end: 100174
+line_start: 100516
+line_end: 100517
 dependencies:
   - "C.11.DUA"
   - "C.39"

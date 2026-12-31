@@ -6,12 +6,12 @@ section_id: "F.4:12"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.4/F.4__014_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.4 — SystemRoleKindDescription — Describing an Exact System-Role Kind"
   - "F.4:12 — Conformance Checklist"
-line_start: 146703
-line_end: 146719
+line_start: 147159
+line_end: 147175
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -53,7 +53,7 @@ keywords:
 | `CC-F4-02` | Are the candidate domain, operative membership condition, intended member/non-member boundary, continuity rule, current `KindSignature`, and effective scheme recoverable, with source or practice provenance used only to locate or compare definitions? |
 | `CC-F4-02a` | Are the description episteme, local kind, `KindSignature`, effective scheme, optional F.17 cell and basis relation, and candidate-classification judgment kept separate, with optional values added only when the receiving use needs them? |
 | `CC-F4-03` | Is the description separate from the kind, classification judgment, NameCard, public row, publication form, and carrier? |
-| `CC-F4-04` | Does first entry preserve the kind's operative candidate domain and clarify the A.1 meaning of System where the intended reader could otherwise narrow it incorrectly? |
+| `CC-F4-04` | Under the conventions available at first entry, do the stated candidates match the declared domain? If a narrower reading of *System* would exclude eligible candidates, does the entry clarify the A.1 meaning? |
 | `CC-F4-05` | Are classification and assignment handled separately under C.3.2 and A.2.1? |
 | `CC-F4-06` | Are capability claims handled under A.2.2? |
 | `CC-F4-07` | Are Method, plan, and Work claims handled under A.3, A.15, and their direct neighbors? |

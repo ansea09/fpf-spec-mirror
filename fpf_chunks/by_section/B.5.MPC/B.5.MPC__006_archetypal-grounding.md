@@ -6,12 +6,12 @@ section_id: "B.5.MPC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC/B.5.MPC__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.MPC — Connect Physical, Mathematical and Computational Reasoning"
   - "B.5.MPC:5 — Archetypal Grounding"
-line_start: 53311
-line_end: 53479
+line_start: 53580
+line_end: 53748
 dependencies:
   - "A.15.9"
   - "A.3.3"
@@ -125,7 +125,7 @@ Obtain either a colouring or a witness of failure by the following procedure.
 3. For a coloured neighbour, compare colours. If they agree, use that edge and the two parent paths to construct the odd-cycle witness explained below, and return it.
 4. Continue until the list is empty. Start another root if an uncoloured vertex remains. If every edge joins different colours, return the colouring.
 
-Each vertex enters the queue once at most. Parent paths reach a root because depth decreases. The procedure terminates on a finite graph. With adjacency lists and constant-cost vertex records and queue operations, the work is at most linear in vertices plus edges, including recovery of a witness. A contradiction may stop it early. That count starts with a contact list. It does not pay for discovering the meshes. Ask the designer who identified them to check the physical contacts on any cycle the computation returns.
+Each vertex enters the queue once at most. Parent paths reach a root because depth decreases. The procedure terminates on a finite graph. With adjacency lists and constant-cost vertex records and queue operations, the work is at most linear in vertices plus edges, including recovery of a witness. A contradiction may stop it early. That count starts with a contact list. It does not pay for discovering the meshes. For a claim about the mechanism, check each edge of the returned cycle against the stated contact rule and the evidence of engagement. Ask the designer about a missing contact fact if needed.
 
 Work a square contact cycle with gears A, B, C and D and contacts AB, BC, CD and DA. Starting at A gives A colour 0; B and D colour 1; and C colour 0. Every contact joins opposite colours. The groups {A,C} and {B,D} therefore give compatible direction choices. Reversing both groups gives the other choice.
 

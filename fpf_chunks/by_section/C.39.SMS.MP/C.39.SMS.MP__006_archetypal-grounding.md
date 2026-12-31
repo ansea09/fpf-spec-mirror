@@ -6,12 +6,12 @@ section_id: "C.39.SMS.MP:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS.MP/C.39.SMS.MP__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.SMS.MP — Decide Which Models to Supply and Whom to Teach"
   - "C.39.SMS.MP:5 — Archetypal Grounding"
-line_start: 99412
-line_end: 99451
+line_start: 99755
+line_end: 99794
 dependencies:
   - "C.22.1"
   - "C.3.3"
@@ -35,9 +35,9 @@ Use new routes in the exercise, including trips with no need to revise. Let the 
 
 **How much must the office still supply (§4.2)?** Leave the rule in place but withhold the rate. In two trials the crews see the same length of queue and the same time penalty for a detour. Nothing they can learn before the turn distinguishes the trials. Yet waiting is faster in one and slower in the other. A single choice cannot minimise travel time in both.
 
-Suppose the delay differs because the queues clear at different rates. Repeat the comparison on comparable first attempts, now giving the crews the rate before the turn but no route recommendation. Suppose the trained crews use it to choose and take the faster route in time at both rates. Keep the training, access to the rule and the timely rate for these journeys. We can drop the recommendation here if the crews can repeat the choice whenever either traffic pattern recurs and no recommendation is due in its own right. Before dropping the rate too, establish how the crews could still choose in time and whether the office is free to discontinue that supply.
+Suppose the delay differs because the queues clear at different rates. Using the rule and each rate in turn, compare the predicted wait with the extra travel time on the detour. If all waits allowed by that information favour the same route for that rate, the crew has grounds to choose it. For actual performance, look for comparable first attempts with the rate available before the turn but no route recommendation. If necessary, arrange that comparison. Suppose the trained crews use the rate to choose and take the faster route in time at both rates. Keep the training, access to the rule and the timely rate for these journeys. We can drop the recommendation here if the crews can repeat the choice whenever either traffic pattern recurs and no recommendation is due in its own right. Before dropping the rate too, establish how the crews could still choose in time and whether the office is free to discontinue that supply.
 
-**Has the question changed (§4.6)?** Asking earlier about the same queue might just give more time to act. Suppose both crews have learnt to estimate when they would reach a bridge on the detour. Only one vehicle can cross at a time. Before turning, one crew asks unprompted whether sending **both** across would make the second late. Neither asked this on comparable earlier journeys. Put the question to the other crew. Suppose it can work out the wait from the arrival times and the time to clear the bridge. Can the crews exchange estimates and obtain the crossing time before either turns? Two separate route recommendations can now leave a question unanswered. Price the extra work, even if the office still answers every old request.
+**Has the question changed (§4.6)?** Asking earlier about the same queue might just give more time to act. Suppose both crews have learnt to estimate when they would reach a bridge on the detour. Only one vehicle can cross at a time. Before turning, one crew asks unprompted whether sending **both** across would make the second late. Neither asked this on comparable earlier journeys. Suppose the other crew, once asked, can work out the wait from the arrival times and the time to clear the bridge. If the first vehicle enters on arrival and nothing else intervenes, compare its exit time with the second vehicle’s arrival. Only a later exit makes the second wait. Can the crews exchange estimates and obtain the crossing time before either turns? Two separate route recommendations can now leave a question unanswered. Price the extra work, even if the office still answers every old request.
 
 #### C.39.SMS.MP:5.2 - Same head counts, different courses to run
 

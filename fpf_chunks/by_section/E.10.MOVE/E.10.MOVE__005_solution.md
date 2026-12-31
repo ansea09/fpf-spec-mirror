@@ -6,12 +6,12 @@ section_id: "E.10.MOVE:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.MOVE/E.10.MOVE__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.10.MOVE — Clarify Wording About Moves, Readiness and Trajectories"
   - "E.10.MOVE:4 — Solution"
-line_start: 125677
-line_end: 125826
+line_start: 126134
+line_end: 126283
 dependencies:
   - "A.1.STM"
   - "A.10"
@@ -72,7 +72,7 @@ Restore the governed target before choosing replacement wording:
    For a Plain long mantra, recover the intended connected reasoning and the particular question now at issue. State the answer or blocker, the subject pattern that supplies it, and the other answers whose use depends on its conditions. A whole-account question may require comparing those answers rather than finding one final result or one missing map location. Do not invent a demonstrated row, collapse the long map into one pattern's Solution, or treat any branch as Work order.
 4. When `move`, `movement`, `direction`, or similar wording predicts a later evaluation result, recover the coordinate-and-scale-qualified prediction, its proposal basis, and protected tradeoffs under `E.23`. Use `ExpectedEvaluationResultChange@Context` only when E.23's conditional account is needed for the receiving use. The prediction is not an operation, transition, movement, work occurrence, or proof of improvement.
 5. For every other governed use, name the exact recovered value or relation, its kind, and its subject pattern. For a relation that obtains, name its admitted direct predicate and actual participants at the stated scope. For a proposed assignment, identify the work, the proposed responsibilities and any known participants. For coverage said to be necessary, trace which work would be left undone or which rule or agreement would be breached without it. State who, if anyone, is already specified. The position may still be unfilled. Add a `RelationSignature` reference only when an admitted reusable typed declaration is current and the receiving use needs that declaration. If the governed value is already clear, use its pattern directly.
-6. Distinguish the governed claims carried by one phrase and retain the connection the reader needs. For readiness to work together, identify the performances to be combined and the conditions they must satisfy together. Two crews can each be ready for a lift while their simultaneous lifts require the only available crane, which can serve just one lift at a time. For permission alone, check coverage of the proposed joint operation.
+6. Distinguish the governed claims carried by one phrase and retain the connection the reader needs. For readiness to work together, identify the performances to be combined. Apply the agreed criterion where there is one. To find what they need together, [work back from each promised result](https://fpf.tools/A.15.5:4.2) to what must be available and when. Can one arrangement meet those needs together, allowing for the choices still open to others? Two crews can each be ready for a lift while their simultaneous lifts require the only available crane, which can serve just one lift at a time. For permission alone, check coverage of the proposed joint operation.
 7. Preserve `RemainingReaderUse`: the repair is complete only when a practitioner can still tell what can be inspected, selected, evaluated, planned, performed, or returned to next.
 
 #### E.10.MOVE:4.1 - MoveAndReadinessWordingRepairNote

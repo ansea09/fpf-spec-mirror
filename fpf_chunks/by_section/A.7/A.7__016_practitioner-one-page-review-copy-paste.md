@@ -6,12 +6,12 @@ section_id: "A.7:14"
 section_title: "Practitioner one-page review (copy-paste)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.7/A.7__016_practitioner-one-page-review-copy-paste.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.7 — Distinction: Repair Conflations of FPF Objects (Clarity Lattice)"
   - "A.7:14 — Practitioner one-page review (copy-paste)"
-line_start: 30477
-line_end: 30503
+line_start: 30740
+line_end: 30768
 dependencies:
   - "A.1"
   - "A.10"
@@ -49,6 +49,8 @@ keywords:
 
 **Ordinary repair account**
 
+What do you need to establish? Try the possible readings of the wording in that claim. Where would they give different answers or grounds? Trace the difference to the source or the work (§0). Use what holds across the supported readings (§5.8b). For example, when the action, the description and its carrier are all at issue, you might write the following.
+
 > `Engineer Dana repaired pump P-12. MaintenanceNote-e4 describes the repair. Carrier C bears publication form F.`
 
 Keep the sentence this short when the receiving use needs no stronger distinction. Contribution nouns such as *engineer*, *reviewer*, *pump*, *team*, or *service* are acceptable when the underlying System and contribution are recoverable and no decision, attribution, admission, or reliance depends on a hidden kind or assignment identity.
@@ -59,7 +61,7 @@ Keep the sentence this short when the receiving use needs no stronger distinctio
 
 **Six checks**
 
-1. **Acting subject:** For a reported action, check whether it took place. Establish which System or Systems acted and what each contributed (§5.4). The author of the report may only have observed it. If assignment identity is not used, do not invent it.
+1. **Acting subject:** If the question concerns only what the report says, state its claim. To establish the action, check what produced the report. If it could arise without the action, seek independent grounds. Identify the System or Systems that acted and what each contributed as far as the evidence warrants (§5.4). The author may only have observed the action. Establish assignment identity when the claim depends on it.
 2. **Current distinctions:** Are Method, Capability, Work, assignment, local kind, and MethodDescription named only for claims that use them?
 3. **Description boundary:** Is each Description episteme independently identified by claim content, EntityOfConcern, and effective scheme, with any authoring, measurement, source-use, representation, or refinement relation stated separately?
 4. **Method and Work:** Use B.1.5 to identify the constituent ways of doing. For a performed job use B.1.5.EW and A.15.1 to identify the performances that constituted it. B.1.4 combines their temporal relations where required and B.1.6 accounts for resource use.

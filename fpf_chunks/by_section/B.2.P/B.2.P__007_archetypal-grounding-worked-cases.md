@@ -6,12 +6,12 @@ section_id: "B.2.P:5"
 section_title: "Archetypal Grounding (Worked Cases)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.P/B.2.P__007_archetypal-grounding-worked-cases.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.2.P — Clarify Emergence and Meta-Holon Transition (MHT) Claims"
   - "B.2.P:5 — Archetypal Grounding (Worked Cases)"
-line_start: 49673
-line_end: 49724
+line_start: 49942
+line_end: 49993
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -75,7 +75,7 @@ What changed in the function, the functional view, the method or its performance
 
 Two teams report “Together we generated a method neither team could produce alone.” Which team supplied operations? Who knew which combinations to try? The reported success leaves the separate alternatives open (§4.1).
 
-If a supplier chose the parts, assembly alone leaves selection untested. For combinations of two methods, test whether the available information permits joint selection (C.40 §4.11.3). To see whether the teams devised a rule themselves, recover the attempt before anyone showed them one. Can they devise one? Give them a fresh combination problem with the usual means of working together. Check whether the task or the available help already supplies the choice in question. Observe the attempt while that choice is still open. Check whether their rule works on another combination.
+If a supplier chose the parts, assembly alone leaves selection untested. For combinations of two methods, test whether the available information permits joint selection (C.40 §4.11.3). To see whether the teams devised a rule themselves, recover the attempt before anyone showed them one. Can they devise one? Look first at their work on other combinations with the usual means of working together. Did the task or the help already supply the choice? If the answer about their ability still matters and remains open, observe them on a fresh problem while that choice is theirs. To assess the rule itself, apply it to the choices allowed on each order it is meant to cover. One incompatible combination it can produce defeats a guarantee.
 
 Return to the claim about functioning. Use A.6.F, A.2.2, C.16, A.3.4, C.30.TFS-REL, A.15 or the relevant architecture pattern. Use B.2.4 only if the change raises a question about which whole to identify.
 

@@ -6,12 +6,12 @@ section_id: "E.17.2:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.2/E.17.2__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.17.2 — TEVB - Project-local Typical Engineering Viewpoint Bundle Template for Holons"
   - "E.17.2:1 — Problem frame"
-line_start: 132727
-line_end: 132737
+line_start: 133188
+line_end: 133198
 dependencies:
   - "A.22"
   - "A.6.3"
@@ -38,5 +38,5 @@ Engineering descriptions repeatedly ask four different questions about one holon
 3. **Allocation-responsibility:** which Systems are involved in the proposed or actual work, and how does each relate to the holon? Distinguish intended, possible and actual action where it matters. Which local system-role kinds, current C.3.2 judgments, obtaining assignments, capabilities, transformations and separately governed responsibility relations or selected structures apply? Each such C.3.2 judgment says that one System counts under a kind for one `KindSignature` edition and context slice.
 4. **Module-interface:** what constituent holons, interfaces, dependency structures, substitutability conditions, and change rules characterize its construction?
 
-The questions recur across hardware, software, organizations, and mixed systems. Their answers may appear as prose, models, diagrams, cards, or publications, but those forms do not identify the viewpoints or make an episteme a view.
+The questions recur across hardware, software, organizations, and mixed systems. The holon may itself be a method or an episteme. Then distinguish what its operations or claims contribute from what the systems using it can do (§4.3). Their answers may appear as prose, models, diagrams, cards, or publications, but those forms do not identify the viewpoints or make an episteme a view.
 

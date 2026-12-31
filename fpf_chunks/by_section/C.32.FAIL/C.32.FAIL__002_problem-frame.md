@@ -6,12 +6,12 @@ section_id: "C.32.FAIL:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.FAIL/C.32.FAIL__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.FAIL — Architecture Failure Recognition and Repair"
   - "C.32.FAIL:1 — Problem frame"
-line_start: 92339
-line_end: 92404
+line_start: 92641
+line_end: 92706
 dependencies:
   - "A.10"
   - "A.13"
@@ -88,9 +88,9 @@ A practitioner can convert a vague failure signal into one typed repair action, 
 
 Take the work that prompted the warning. Follow it back to the first part or connection that might account for the difficulty. Explain the symptom, identify what to examine or change first and say what would settle the question or call for another step. Name a mistaken inference when it explains the failure.
 
-After using C.32.FAIL, the reader can identify the affected architecture object, the first repair action and its stop or continuation condition.
+If the object or remedy is still uncertain, identify what would distinguish the possible explanations (§4, step 2).
 
-Use another pattern when the current work is only lexical cleanup, evidence sufficiency, release, architecture description, MVPK publication face, comparison, selection, archive, front, selected-set result declaration, actual publication, local choice, or final architecture decision. Use C.32.FAIL only when the failure cue changes the first architecture repair action.
+Use another pattern when the current work is only lexical cleanup, evidence sufficiency, release, architecture description, MVPK publication face, comparison, selection, archive, front, selected-set result declaration, actual publication, local choice, or final architecture decision. Use C.32.FAIL to find or justify the first step when a warning raises a doubt about the arrangement.
 
 Common exits by claim kind:
 

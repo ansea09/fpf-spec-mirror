@@ -6,12 +6,12 @@ section_id: "E.10.ARCH:3"
 section_title: "Shared recovery algorithm"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.ARCH/E.10.ARCH__009_shared-recovery-algorithm.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.10.ARCH — Architecture for Recovering Ontological Meaning in Wording"
   - "E.10.ARCH:3 — Shared recovery algorithm"
-line_start: 126186
-line_end: 126231
+line_start: 126643
+line_end: 126688
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -75,7 +75,7 @@ Use this five-step object-preserving order only for the ontology question that r
 4. **Add only receiver-needed apparatus.** Add a reusable `RelationSignature` and A.6.5 `SlotSpec` values, relation-occurrence identity, participant designations, designators, references, publication forms, or C.29 representation elements only when a named later use needs that additional object. Keep each item under the rule that defines its identity or use, and cite the pattern containing that rule. Use an E.24 `onticSlotRelation` only after durable ontic settlement makes that exact relation current.
 
    If the same entity participates in several direct relations, is designated in several assertion or occurrence-description epistemes, or corresponds to several representation elements, keep those uses distinct under their separate predicates. Shared entity identity does not merge the relations, epistemes, designations, or representation correspondences.
-5. **Write the shortest usable sentence.** State the governed object, direct relation or claim, and admissible action-facing use so the working reader need not consult the applicability row. Add a guard only when the `F.19` plausible-intended-reader test warrants it. Try the repaired sentence in the receiving work. Where several premises must apply together, establish what has to match across them and how the reader can tell. Try the shortened account with the information the reader may use in time. For a guarantee, consider each decision. Which situations can the decision maker not yet tell apart? Can one response with the required grounds still allow completion as promised in all of them? Follow each possible outcome to the next choice (§9). Keep any unresolved dependency visible.
+5. **Write the shortest usable sentence.** State the governed object, direct relation or claim, and admissible action-facing use so the working reader need not consult the applicability row. Add a guard only when the `F.19` plausible-intended-reader test warrants it. Try the repaired sentence in the receiving work. Where several premises must apply together, establish what has to match across them and how the reader can tell. Try the shortened account with the information the reader may use in time. For a guarantee, consider each decision. Which situations can the decision maker not yet tell apart? Can one response with the required grounds still allow completion as promised in all of them? Follow each possible outcome to the next choice (§9). If responsibility passes between readers, find instructions they can follow together (C.45 §4.2). A reader who cannot tell which earlier choice was made must be able to act without that knowledge, even across branches the author considered separately. Keep any unresolved dependency visible.
 
 Perform a terminology-source audit only when source ontology can change the governed object, direct relation kind, participant meaning, actual participant kind, declaration-local `SlotSpec`, assertion-side participant designation, exact use, admissible use, or the defining or testing rule selected for the claim. Stable ordinary prose remains ordinary. A source tuple or argument place remains representation-side until an explicit correspondence to a declared `SlotSpec` is current.
 
@@ -91,7 +91,7 @@ Do not name a new recovery object. Recover each current value and claim separate
 
 When wording concerns a relation among methods or method families, recover the relation itself—for example, serial or parallel composition, guarded choice, iteration, refinement, substitution, decomposition, parameterization, family membership, selection, or fallback. Use `A.3.1`, `G.5`, or the rule that defines or constrains that relation. If a named use depends on how several such relations are organized, use A.22's criterion to select the structure and call it `MethodRelationStructure` locally; that name creates neither a U-kind nor another relation.
 
-A graph, algebra, tuple, or other notation may represent those relations or their selected structure. Match each sign you rely on to the methods and relation it represents (§3). What does the method’s construction rule allow or require? If the two operations are ordered, does the second need what the first produces, or does it merely come later? For a claim about one performance, follow the actual result to its use. Use C.29 for a separate mathematical representation or transfer question.
+A graph, algebra, tuple, or other notation may represent those relations or their selected structure. Match each sign you rely on to the methods and relation it represents (§3). What does the method’s construction rule allow or require? When putting a formula into words, identify the results it admits for a given input. Which choices must hold across inputs and which may vary with them? Read the sentence back for what it promises. Existence, a way to obtain a result and freedom to choose among results each need their own grounds (E.10 §7.4). If two operations are ordered, does the second need what the first produces, or does it merely come later? For a claim about one performance, follow the actual result to its use. Use C.29 for a separate mathematical representation or transfer question.
 
 A claim-bearing episteme that describes the relation remains separate from it. `U.MethodDescription` still means an episteme that describes one Method. Do not classify one value as both `U.Method` and `U.Mechanism` unless the defining rules for those two kinds independently admit both claims.
 
@@ -103,9 +103,9 @@ Use `C.29` only for a separate question about choosing, transferring or relying 
 
 If the exact method/work-boundary relation is still hidden after generic relation recovery, apply `A.6.P.WMR`. Its result remains exactly one family: a positive or governed-negative direct subject-relation claim; an exact `A.6.1` operation-application binding; an exact local `A.15.PROD` or `A.6.RCD` claim; or reason-specific non-assertability under `A.6.P.WMR:4.3`.
 
-A failed known predicate such as `EpistemeUsedByReviewWorkAsReference` is `factually unsupported`; an unavailable ETL receiving-use fact under a known rule is `missing-information`; an absent relation kind and defining ClaimGraph or declaration for the health-effect claim between `Patient_8472` and `HE-8472` is `missing-governor`.
+If the attempted claim cannot be made, look first for the rule that would settle it. A missing predicate, applicability condition or occurrence rule can leave you with `missing-governor`. If a needed fact about applicability or the test is unavailable, report `missing-information`. Use `factually unsupported` when the rule applies and the facts suffice to show that the attempted claim fails its test.
 
-In these three examples, only the missing subject rule identifies a future relation rule or declaration need. Known inapplicability and missing constructor semantics retain the other continuations defined in A.6.P.WMR:4.3. Classification, a generic result label, a type-correct designation, planned use, or inferred opposite polarity does not close the branch.
+Of these three reasons, only a missing rule can point to a need for a new relation definition or declaration. Known inapplicability and missing constructor semantics retain the other continuations defined in A.6.P.WMR:4.3. Classification, a generic result label, a type-correct designation, planned use, or inferred opposite polarity does not close the branch.
 
 Durable naming follows the governed value. `F.18` may name a performed Work occurrence only after its A.15.1 occurrence basis is established, and it names neighboring production, measurement, evaluation, delivery, and acceptance results separately. If a proposed `U.*` name merely repeats a declaration-local `SlotSpec` label or a participant meaning stated in a direct-relation rule, keep it local unless E.24 supplies durable identity, action-facing gain, and the exact relation involved. If repeated Method, Work, or process material is proposed as durable ontology, its E.24 ontic decision and, for any public `U.*` kind, `E.24.UK` admission plus the pattern containing the kind's defining rule must precede current citation.
 

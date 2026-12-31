@@ -6,12 +6,12 @@ section_id: "A.6.9:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.9/A.6.9__003_problem.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.9 — Cross-Context Sameness Disambiguation - Restoring the claim behind \"same\", \"equivalent\", and \"align\" (RPR-XCTX)"
   - "A.6.9:2 — Problem"
-line_start: 29142
-line_end: 29155
+line_start: 29405
+line_end: 29418
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -57,7 +57,7 @@ keywords:
 
 ### A.6.9:2 - Problem
 
-When an umbrella predicate is used as if it were a complete answer, readers silently choose defaults:
+When an umbrella predicate is offered as a complete answer, check what the context and the applicable rules actually warrant. These further inferences can fail:
 
 * **Symmetry hallucination:** “equivalent” is read as symmetric even when the intended relation is narrower or broader.
 * **Relation-to-use jump:** a true correspondence is treated as sufficient for the requested comparison or substitution.

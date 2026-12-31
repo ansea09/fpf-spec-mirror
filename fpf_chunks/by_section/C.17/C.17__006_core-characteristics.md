@@ -6,12 +6,12 @@ section_id: "C.17:4"
 section_title: "Core characteristics"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.17/C.17__006_core-characteristics.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.17 — Characterising Generative Novelty and Value"
   - "C.17:4 — Core characteristics"
-line_start: 68356
-line_end: 68407
+line_start: 68629
+line_end: 68680
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -65,7 +65,7 @@ When comparing representations or observations, identify the bearers and what wa
 
 Identify the Characteristic and Scale editions, corpus and inclusion rule, source editions, window, Method, model or encoder edition, distance definition, invariances, calibration, uncertainty, ClaimScope, evidence and use. A change to a premise changes the comparison basis or result edition (§8). To reproduce it, who can obtain the inputs and run the Method?
 
-**Can I reuse the old maximum?** With fixed similarities and only withdrawals, a surviving closest match keeps the maximum. If up to `k` suppliers could withdraw their disjoint collections, take each supplier’s maximum over comparable members. Keep the leading `k + 1` such suppliers and values, or all if fewer. At least one of any `k + 1` survives. No omitted value can beat the largest surviving one of those kept. If none survives, apply the empty-corpus rule. When one withdrawal can affect several choices, see C.18 §4.4.5.
+**Can I reuse the old maximum?** With fixed similarities and only withdrawals, a surviving closest match keeps the maximum. Suppose suppliers have disjoint collections. At most `k` of these collections may disappear, each as a whole. All other members stay. Keep the maximum over any fixed comparable members. For each supplier with comparable members take the maximum over those members. Keep the leading `k + 1` such suppliers and values, or all if fewer. At least one of any `k + 1` survives. No omitted value can beat the largest surviving one of those kept. Take the greatest of the surviving maxima, including the fixed one if present. If no comparable member remains, report that limit. Apply the empty-corpus rule if the corpus itself is empty. When one withdrawal can affect several choices, see C.18 §4.4.5.
 
 These extra values serve to recover one maximum. A top-k measure such as a mean over neighbors is a different Method. When a comparison or pool decision depends on Novelty, check sensitivity. For example, examine the nearest matches and distances, vary a plausible corpus or Method, or remove a claimed invariance and report the effect. Claim robustness only to changes the evidence covers.
 

@@ -6,12 +6,12 @@ section_id: "B.5.RR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RR/B.5.RR__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.RR — Revise Reasoning After a Premise or Question Changes"
   - "B.5.RR:4 — Solution"
-line_start: 54774
-line_end: 54875
+line_start: 55043
+line_end: 55144
 dependencies:
   - "B.5"
   - "B.5.MPC.R"
@@ -63,7 +63,7 @@ To show that a particular observation is necessary on the accepted result, find 
 
 **What must survive in a report?** If the sender can establish a single fixed yes or no verdict and the recipient needs just that verdict, one bit suffices. Suppose the report will be the only clue and any of the same questions can be asked later about every result. Group the possible results by their answers to all those questions. Two groups must have different reports. Otherwise the question on which they differ would receive the same answer. Conversely, with an agreed interpretation, naming the group suffices.
 
-For a finite number `N ≥ 1` of attainable groups, a fixed length of `b` bits gives `2ᵇ` messages. Take the least `b` with `2ᵇ ≥ N` if the report is the only clue, communication is reliable, and the sender can determine the group and use any message. With `m` yes or no questions, proving a need for `m` bits by showing all `2ᵐ` answer combinations are possible requires a construction for an arbitrary combination (§5.1). Count only attainable combinations. A shorter report can cost the same observations. If a question or message itself changes the work, [reconstruct the histories](https://fpf.tools/B.5.MPC.R:4.3) before combining any answers.
+For a finite number `N ≥ 1` of attainable groups, a fixed length of `b` bits gives `2ᵇ` messages. Take the least `b` with `2ᵇ ≥ N` if the report is the only clue, communication is reliable, and the sender can determine the group and use any message. For `m ≥ 1` yes or no questions, more than `2ᵐ⁻¹` attainable answer combinations rule out every shorter fixed-length report. One way to establish all `2ᵐ` is to take any proposed answer combination and construct a result that gives it (§5.1). Count only attainable combinations. A shorter report can cost the same observations. If a question or message itself changes the work, [reconstruct the histories](https://fpf.tools/B.5.MPC.R:4.3) before combining any answers.
 
 ##### B.5.RR:4.3.1 - Which losses would remove every ground for a conclusion?
 

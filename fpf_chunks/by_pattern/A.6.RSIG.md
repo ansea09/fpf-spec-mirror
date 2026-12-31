@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.RSIG.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.RSIG — Recognition Signatures: Find the Defining Episteme for a Description"
-line_start: 16559
-line_end: 16912
+line_start: 16730
+line_end: 17083
 dependencies:
   - "A.6"
   - "A.6.P"
@@ -137,7 +137,7 @@ Use this sequence when authoring or reviewing one recognition-signature repair:
    lexical repair, or cross-pattern comparison, apply the appropriate neighboring pattern instead of
    stretching `A.6.RSIG`.
 
-Try the short cue in the intended setting. Which passage would the reader inspect first, and what support would they find there for each condition the cue asserts? Check both directions. The cue may accurately quote the passage yet leave out a restriction the reader needs to choose. A cue can name all the right restrictions and cite a passage that establishes only some of them. Correct the cue or the reference and try again. To learn what readers actually recognize without help, observe their first choice before revealing the passage.
+From the short cue, its available surroundings and the conventions the reader knows, derive which passages fit the question. If different first inspections remain possible, check what would justify choosing among them (§4.2.2). Which conditions in the cue does the cited passage establish? Check both directions. The cue may accurately quote the passage yet leave out a restriction the reader needs to choose. A cue can name all the right restrictions and cite a passage that establishes only some of them. Correct the cue or the reference and try again. For a question about actual unaided recognition, look first for records of the initial choice and help available then. Observe a new choice before revealing the passage only if that evidence is needed and the new occasion can answer the question.
 
 ##### A.6.RSIG:4.2.2 - Which account does a fragment point to?
 
@@ -149,7 +149,7 @@ A phrase can fit several descriptions, even in notes you wrote yourself. If you 
 
 #### A.6.RSIG:4.3 - Common uses
 
-Compare the recognition needed for a [boundary condition](https://fpf.tools/A.6.RSIG:5.1), an [interface](https://fpf.tools/A.6.RSIG:5.2) and a [method](https://fpf.tools/A.6.RSIG:5.3). In each setting, recover the question before turning to the description.
+Compare the recognition needed for a [boundary condition](https://fpf.tools/A.6.RSIG:5.1), an [interface](https://fpf.tools/A.6.RSIG:5.2) and a [method](https://fpf.tools/A.6.RSIG:5.3). In each setting, recover the question before turning to the description. For each use below, follow §4.1 with just the words, conventions and references available at first contact. Derive what they identify and which alternatives they leave open.
 
 - **boundary-description recognition**: can one reader recover what one
   boundary-presented description is for before the reader needs to classify its
@@ -296,7 +296,7 @@ Suppose the next line reads “The fields can stay the same. Could the reviewer 
 
 A new reference can help you now. To say which account you actually used, [recover its connection to the note](https://fpf.tools/A.6.RSIG:4.2.2). You might have devised the comparison before reading any of these accounts.
 
-**When repairing a cue**, supply enough of the question to identify the operation. If you are assessing whether someone would choose that operation unaided, preserve their first attempt before supplying the repaired cue. Return to [§4.2.2](https://fpf.tools/A.6.RSIG:4.2.2) to separate a useful pointer from evidence of an earlier choice.
+**When repairing a cue**, supply enough of the question to identify the operation. For a question about someone’s unaided choice, look for a record of what they tried with the original cue and what other help they had. If their first attempt is still to come and matters to the assessment, preserve it before supplying the repair. Return to [§4.2.2](https://fpf.tools/A.6.RSIG:4.2.2) to separate a useful pointer from evidence of an earlier choice.
 
 ### A.6.RSIG:6 - Bias-Annotation
 
@@ -353,7 +353,7 @@ The same construction works for a boundary clause, an interface description or a
 
 ### A.6.RSIG:11 - SoTA-Echoing
 
-How little can we say and still direct a reader to the right account? Try removing a detail. Could the remaining words and surroundings send the reader elsewhere, leave them with no reason to look or conceal a condition they need before relying on what they find? Check proposed omissions together. Among the versions tried, keep the shortest shown to lead the intended reader to the right account in that setting (§4.2.1). Recheck when the task, context, reader's preparation or available editions change.
+How little can we say and still direct a reader to the right account? Try removing a detail. Could the remaining words and surroundings send the reader elsewhere, leave them with no reason to look or conceal a condition they need before relying on what they find? Check proposed omissions together. Among the versions tried, keep the shortest from which the intended reader, with the stated preparation and context, can still identify and justify the first inspection (§4.2.1). Recheck when the task, context, reader's preparation or available editions change.
 
 | Recognition question | Source contribution | Connection to this pattern | Use and limits |
 | --- | --- | --- | --- |
@@ -362,7 +362,7 @@ How little can we say and still direct a reader to the right account? Try removi
 | What can the reader expect? | Amershi et al. (2019), *Guidelines for Human-AI Interaction*, G1 and G2. | **Adapt** in §§4.1–2. State the use the description supports and the consequential limit. | Guidance for human interaction does not establish recognition by an automated reader. |
 | Which edition supplies the operation? | GitHub publishes [descriptions by product and version](https://docs.github.com/en/rest/about-the-rest-api/about-the-openapi-description-for-the-rest-api) and [uses its description in contract tests](https://github.com/github/rest-api-description#contributing). | **Adapt** in §§4.2.2 and 5.2. Recover the edition in force for the call. A change in publication format alone may leave the operation intact. | The extra lookup matters when two editions make different claims. Even an applicable description cannot tell us what happened in a particular run. |
 | Did the reference settle the question? | Lewis et al. (2020), [retrieval for generation](https://arxiv.org/abs/2005.11401), [Liu, Zhang and Liang](https://arxiv.org/abs/2304.09848) (2023) on citation recall and precision, [Gao et al.](https://aclanthology.org/2023.emnlp-main.398/) (2023) on citation quality. | **Adapt** in §4.2.1. Check what each cited passage supports and which assertions still lack grounds. §4.2.2 distinguishes support now from evidence of earlier use. | **Reject** retrieval alone as proof of either. Check also for a condition lost from the cue, which checking only its assertions can miss. |
-| Did readers find the right account? | Alexander on user testing in Lippell, ed., *Taxonomies* (2022), ch. 6, and Riehle, Harutyunyan and Barcomb, [Pattern Discovery and Validation](https://arxiv.org/abs/2107.06065) (2021). | **Adapt** in §§4.2.1 and 5.3. Keep distinguishing terms stable and observe the choice they support. Use §4.4 for a naming change. | A successful reconstruction can justify a wording repair. Claims about ease or frequency need observations of the intended readers. |
+| Did readers find the right account? | Alexander on user testing in Lippell, ed., *Taxonomies* (2022), ch. 6, and Riehle, Harutyunyan and Barcomb, [Pattern Discovery and Validation](https://arxiv.org/abs/2107.06065) (2021). | **Adapt** in §§4.2.1 and 5.3. Keep distinguishing terms stable. Check records of the choice and the cues available at the time before deciding whether a new observation could resolve a remaining question. Use §4.4 for a naming change. | A successful reconstruction can justify a wording repair. Claims about ease or frequency need observations of the intended readers. |
 
 ### A.6.RSIG:12 - Relations
 

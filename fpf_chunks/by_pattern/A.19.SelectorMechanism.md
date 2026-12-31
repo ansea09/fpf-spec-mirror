@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.SelectorMechanism.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19.SelectorMechanism — Selection Kernel"
-line_start: 44611
-line_end: 44991
+line_start: 44880
+line_end: 45260
 dependencies:
   - "A.19.CHR"
   - "A.19.CN"
@@ -234,7 +234,7 @@ Two selections may use the same comparison return (A.19.CPM §5.1). For each sel
 
    **Are we choosing one member or a combination?** When the result depends on several members, derive eligible combinations before selection. Trace each required use to the contributions it needs. Try a member or group that supplies one and add partners to cover what remains. Check shared resources, compatibility and the means to recognise the occasion and call on the members in time. If you must reserve a resource before you can tell which use will arise, look for one reservation that permits completion in every case still possible. At each later choice check again with what the person or system deciding then can know. Failure of one combination leaves the others open. A better member in isolation can duplicate a contribution already available. To discard a member from every combination on grounds of substitution, show how to replace it in every relevant combination while preserving eligibility and the required comparison. Must we preserve the best value, a way to attain it or [every winning combination by identity](https://fpf.tools/C.18:4.4.3)? [Compare the resulting alternatives](https://fpf.tools/C.18:4.4.1) on that basis.
 
-   **Do the results settle the selection?** For the full nondominated set among eligible candidates, first apply the independent eligibility rules. A survivor needs every possible dominator ruled out. Each candidate excluded for dominance must have a dominator. With uncertainty, establish the same front throughout the jointly possible outcomes supported by the comparisons. Require at least one such outcome. The dominator of an excluded candidate can vary (C.18 §4.4). Use the relations that the policy and comparison results warrant. If a remaining uncertainty could change the selection, restrict the use as §4.1 permits or abstain.
+   **Do the results settle the selection?** If any one eligible nondominated candidate will do, look for one whose eligibility and freedom from dominance you can establish in every jointly possible outcome. The set of such outcomes must be nonempty. To return just one through `Select`, the declared criteria must also determine which one (§4.1, Law 1). For the full nondominated set among eligible candidates, first apply the independent eligibility rules. A survivor needs every possible dominator ruled out. Each candidate excluded for dominance must have a dominator. With uncertainty, establish the same front throughout the jointly possible outcomes supported by the comparisons. Require at least one such outcome. The dominator of an excluded candidate can vary (C.18 §4.4). Use the relations that the policy and comparison results warrant. If a remaining uncertainty could change the selection, restrict the use as §4.1 permits or abstain.
 
 2. **Threshold discipline (acceptance is not selection).** Acceptance and admission thresholds are not selection criteria: they remain in their governing declarations and are applied only through `SelectEligibility`. Selection-level tie-breakers, `PortfolioMode`, and selected-set constraints may exist, but they MUST be explicit in current criteria or policy refs and bound by the selection application, never hidden as unnamed constants.
 
@@ -261,7 +261,7 @@ Two selections may use the same comparison return (A.19.CPM §5.1). For each sel
 
 For each required pair recover the eligibility result and the relations established. An abstention by `CompareEligibility` supplies no comparison. Check whether another admitted application already supplies the comparison for that pair. If a required comparison is missing, stop on this basis. Include any replacement in the basis for a new assessment. For `degrade` apply the permitted restriction, even where the candidate set stays the same. Resolve any choice between restrictions with the responsible party and bind it in the criteria or policy.
 
-In §5.2 the policy excludes C for lack of an attestation. Empty outputs for the pairs involving C could never establish its inferiority. In §5.3, actual dominance results justify both exclusions. Compare the different grounds under §4.2.
+Trace each exclusion to the rule that warrants it (§4.2). A policy may exclude a candidate for missing evidence even when the comparisons establish no disadvantage (§5.2). For exclusion by dominance, show that a rival dominates in each relevant outcome. The rival can vary (§4.2). See §5.3 for established comparisons.
 
 Use `SelectEligibility` to check admission, acceptance, evidence and coverage under those declarations (§4.1). If selection can proceed, apply the declared criteria to the justified results. Keep the full selected set. Return a single candidate only when the criteria determine one. To replay a selection, keep the criteria, policies and actual comparison results used for it. To put an option into service, establish who can authorize that work and what decision has been made.
 
@@ -352,7 +352,7 @@ A team under pressure may demand one winner or treat a diversity report as a cho
 | A summary score decides. | Obtain scores upstream. Compare under the declared rule. Use the returned relations for selection. Keep other summaries as reports. |
 | A missing value passes. | Apply the declared restricted use or abstain. |
 | Select computes comparisons, or one binary result stands for a batch. | Recover the upstream pair and producing application for every required result. Check coverage against the criteria. |
-| A token union survives a change to the basis, pair, eligibility, predicate, scope, slices, plane, window or conditions. | Establish a fresh selection. Recompute affected comparisons. |
+| A token union survives a change to the basis, pair, eligibility, predicate, scope, slices, plane, window or conditions. | For a new `Select` application, recheck the required pairs and their coverage. Reuse comparisons that still qualify. Obtain any missing required comparison or abstain (§4.1). |
 | SelectionSlot includes replay data or telemetry. | Bind use conditions on the application. Preserve the selected set alone in the result. Govern publication and telemetry separately. |
 
 ---
@@ -410,7 +410,7 @@ Selector-family SoTA packages are cited through their current Part G pack or cla
   * `E.18` when this declaration is used by transformation-flow nodes. A.15.3 governs planned refs only for independently declared receiving positions; operation bindings and any dated selection Work retain their rules.
 * **Coordinates with**
 
-  * `CPM` and other admissible comparison stages as producers of the result bindings whose justified-token union fills the Selector's `ComparisonResultSlot` argument.
+  * `CPM` supplies the binary comparison returns whose justified tokens fill the Selector’s `ComparisonResultSlot` argument. For any other comparison method, check how the required CPM applications use it (§4.1).
   * `ULSAM` and other admissible aggregation stages that must remain explicit rather than hidden inside selection.
   * `E.20` for governing-pattern discipline; `F.18` when a reusable name or alias needs to be chosen. An F.9 semantic Bridge requires its own predicate, not merely a source term.
 

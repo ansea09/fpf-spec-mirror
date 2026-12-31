@@ -6,12 +6,12 @@ section_id: "A.3.4:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.4/A.3.4__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.4 — U.Transformation: Actual Bounded Change Under Conditions"
   - "A.3.4:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 15340
-line_end: 15353
+line_start: 15511
+line_end: 15524
 dependencies:
   - "A.1"
   - "A.10"
@@ -59,7 +59,7 @@ keywords:
 | Method name as change | "This method transforms X" is treated as an actual occurrence. | Name the continuing changed subject, boundary, and before/during/after facts; keep the method under A.3.1. |
 | Process diagram as work | A workflow diagram is treated as enacted work. | Recover what the workflow diagram represents; use `E.18` for a claimed transformation-flow structure or `A.3.2` for a MethodDescription claim, and `A.15.1` to establish any claimed dated Work independently. |
 | Dynamics model as permission | A transition law is used to approve action. | Keep `A.3.3` for the model. Determine whether the action is permitted under the applicable rule; obtain evidence or assurance when that rule or the decision requires it. |
-| Temporal trend as intervention | A rate or rhythm trend is treated as proof of changed behavior under an intervention. | Use `C.27.TA` for the temporal aspect and `C.27` when an unresolved adequacy question changes the receiving action. Establish any actual transformation independently. For a link to intervention Work, apply §4.2.4. To judge what difference the intervention made, compare with the alternative action or inaction (C.28.CM §4.1). |
+| Temporal trend as intervention | A rate or rhythm trend is treated as proof of changed behavior under an intervention. | Use `C.27.TA` for the temporal aspect and `C.27` when the adequacy of a temporal claim matters to an explanation or a choice. Establish any actual transformation independently. For a link to intervention Work, apply §4.2.4. To judge what difference the intervention made, compare with the alternative action or inaction (C.28.CM §4.1). |
 | Formal construction as work | A morphism or proof construction is treated as work performed in a project-world object. | Use `C.29` or the direct formal pattern for the mathematical relation; name realization and work separately. |
 | Publication as transformation | A dashboard or report is treated as the changed state. | Use publication or source patterns for that artifact; identify the changed subject separately. |
 | Sliced trajectory as composition | Samples, subintervals, method steps, work parts, concurrent changes, or flow nodes are declared components of one transformation by containment or proximity. | Identify each actual transformation independently and require the governing rule and derivation basis in 4.2.1 for a positive composition claim. Sampling or subdivision also supplies no evidence of indivisibility. |

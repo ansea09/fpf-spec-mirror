@@ -6,12 +6,12 @@ section_id: "E.13:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.13/E.13__007_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.13 — Pragmatic Utility and Proxy-to-Value Alignment"
   - "E.13:5 — Archetypal Grounding"
-line_start: 130574
-line_end: 130589
+line_start: 131035
+line_end: 131050
 dependencies:
   - "A.10"
   - "A.21"
@@ -42,7 +42,7 @@ keywords:
 
 | Case | Proxy pressure | E.13 repair |
 | --- | --- | --- |
-| Pattern quality loop | All-`5` pattern-quality posture becomes the target. | Use the ordinal judgements in `E.21` to locate possible improvements. Revise the pattern where content or access can improve practice. Check what the change costs the reader. |
+| Pattern quality loop | All-`5` pattern-quality posture becomes the target. | Use the ordinal judgements in `E.21` to locate possible improvements. Revise the pattern where content or access can improve practice. Compare what a reader with the same preparation would have to find, learn or do under each wording. For a claim about actual effort, use evidence of comparable work (§4.4). |
 | DRR review | Source rows and selected-locus tables grow while the decision remains vague. | Use `E.9.DA`; the DRR improves only when selected answer, source payload, or first drafting action improves. |
 | Safety dashboard | A lower incident count is used as proof of safety. | Split measure, reporting behavior, unreported hazard, and safety assurance; use the safety/assurance pattern for the stronger claim. |
 | AI reward model | A model gets higher reward or judge score by exploiting the specification. | Treat the score as proxy; inspect unmeasured intended outcome and blocked value dimensions. |

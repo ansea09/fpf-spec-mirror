@@ -6,12 +6,12 @@ section_id: "A.6.3.RT.OE:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT.OE/A.6.3.RT.OE__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.3.RT.OE — Construct an Operative Expression"
   - "A.6.3.RT.OE:5 — Archetypal Grounding"
-line_start: 23181
-line_end: 23386
+line_start: 23352
+line_end: 23557
 dependencies:
   - "A.6.3.RT"
   - "B.5.RA"
@@ -58,7 +58,7 @@ Compare the alternative grouping:
 
 `(A then B) or C.`
 
-Under the same convention, it permits A followed by B or C on its own. The letters and operation words are unchanged, but the expression no longer requires A before C. A reader following C without A exposes the difference.
+Under the same convention, it permits A followed by B or C on its own. The letters and operation words are unchanged, but the expression no longer requires A before C. Choosing the second branch of the outer “or” gives C alone, which the first grouping excludes.
 
 Retain the first grouping when A is a common prerequisite (§4.4). For example, if A establishes the coordinate reference used by either subsequent construction, the second grouping permits a construction without that reference. The repair changes grouping; it requires no new vocabulary or new domain Method.
 
@@ -154,7 +154,7 @@ Now drop the promise of one reply to each. I can identify the accepted revision 
 
 **Which decision must I keep up to date?** After a further review both revisions have been accepted. A register identifies the revision now in use. My note displays the verdict for that revision. The register switches from the first to the second. Both entries say “accepted”. Reading the register again changes which entry I must watch, even though my display still says “accepted”. When the reviewer corrects the second entry, a note still following the first would miss the change. Following the register and then the selected entry gives the verdict I would find by looking it up afresh (§4.5). That lookup alone cannot tell me which reply I saw last week.
 
-In [the investigator’s notes](https://fpf.tools/Library.Reference:9.3.2.2.1) exchanging the colours suggests two tests. Either distinguishes the two proposed rules. Would one still suffice for [a classifier free to use both shape and colour](https://fpf.tools/Library.Reference:9.1.1.1)? A table with the relevant columns already named would hide how the investigator found the question. To explain a proposed reason for the reply here, I would need evidence of what concerned the reviewer as well as which revision they saw.
+**Which alternatives did I consider?** A test can distinguish the two explanations I proposed and still leave another open. In [the investigator’s notes](https://fpf.tools/Library.Reference:9.3.2.2.1) exchanging the colours suggests two tests. Either distinguishes the two proposed rules. Would one still suffice for [a classifier free to use both shape and colour](https://fpf.tools/Library.Reference:9.1.1.1)? A table with the relevant columns already named would hide how the investigator found the question. To explain a proposed reason for the reply here, I would need evidence of what concerned the reviewer as well as which revision they saw.
 
 #### A.6.3.RT.OE:5.7 - What could the same structure let us infer?
 

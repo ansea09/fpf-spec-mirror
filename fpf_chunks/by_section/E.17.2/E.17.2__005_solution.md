@@ -6,12 +6,12 @@ section_id: "E.17.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.2/E.17.2__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.17.2 — TEVB - Project-local Typical Engineering Viewpoint Bundle Template for Holons"
   - "E.17.2:4 — Solution"
-line_start: 132763
-line_end: 132947
+line_start: 133224
+line_end: 133408
 dependencies:
   - "A.22"
   - "A.6.3"
@@ -31,7 +31,7 @@ keywords:
 
 ### E.17.2:4 - Solution
 
-**Local mantra.** To materialize a local instance, obtain four admitted P targets and their collection, then constitute L with `f_eng` and the four references. To use an admitted instance, resolve L, its declaration, and only the needed reference. Then identify the holon-centered candidate E and test its conformance under E.17.0. For any additional engineering or publication claim, keep its objects and relations distinct and use the applicable pattern.
+**Local mantra.** To materialize a local instance, use the recurring questions to select or develop four viewpoints (§§4.2–4.3). Obtain the four admitted P targets and their collection, then constitute L with `f_eng` and the four references. To use an admitted instance, resolve L, its declaration, and the references needed to answer the question. Then identify the holon-centered candidate E and test its conformance under E.17.0. For any additional engineering or publication claim, keep its objects and relations distinct and use the applicable pattern.
 
 Use the mantra to recall the procedure. The rules below specify the positions, how to materialize a local family, how to use the conformance test and when to stop. Their variables do not denote repository-shipped values.
 
@@ -164,7 +164,7 @@ TEVB keeps two subjects explicit:
 | viewpoint episteme P | admitted target kind in the self-contained branch, or selected viewpoint-convention structure S only in a triggered structured branch | states the target-kind criterion, concerns, admitted episteme kinds, semantic-form, coverage, consistency, completeness, omission, and describing-use rules |
 | candidate or view episteme E | one holon H admitted by P's target criterion | states claims about H. Whenever it relates H to another engineering object, it names the predicate, participants, and obtaining test |
 
-`EpistemeViewpointConformanceRelation(E,P)` must obtain under the fixed E.17.0 predicate. Only then is the same episteme E a `U.View`. Direct authoring, query execution, A.6.3 construction, a reader-facing label, declaration membership, or publication does not establish that membership. A reader-facing system-role label also establishes neither the local kind nor a C.3.2 classification judgment or assignment.
+`EpistemeViewpointConformanceRelation(E,P)` must obtain under the fixed E.17.0 predicate. Only then does E qualify as a `U.View` under this P. It may independently conform to a different viewpoint (§5.2). Direct authoring, query execution, A.6.3 construction, a reader-facing label, declaration membership, or publication does not establish that membership. A reader-facing system-role label also establishes neither the local kind nor a C.3.2 classification judgment or assignment.
 
 For each selection in a describing use, including each of several used together, carry one `viewpointRef : U.ViewpointRef` resolving P under the effective reference scheme. Any reader-facing viewpoint name is only P's ordinary designator. The use qualification, designator, reference, and P remain distinct. An account can satisfy two viewpoints even when only one was selected for use. Selection identifies neither E nor H, establishes no conformance, and adds no conformance participant or episteme-identity field.
 

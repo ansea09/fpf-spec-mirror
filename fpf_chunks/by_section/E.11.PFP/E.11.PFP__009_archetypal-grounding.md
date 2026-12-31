@@ -6,12 +6,12 @@ section_id: "E.11.PFP:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.PFP/E.11.PFP__009_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.11.PFP — Framework Publication Form Profile for Markdown"
   - "E.11.PFP:5 — Archetypal Grounding"
-line_start: 129771
-line_end: 129792
+line_start: 130232
+line_end: 130253
 dependencies:
   - "A.3.2"
   - "C.29"
@@ -48,7 +48,7 @@ keywords:
 
 **Condition of a whole combination.** Three proposed activities each need seven observer-hours that cannot be shared. Eighteen observer-hours are available. Any pair fits this hours constraint. All three need twenty-one hours, so obtaining at least three more is necessary for the whole. To commit to a subset, a coordinator also needs authority to allocate the time and qualified observers available when the activities take place. The whole account can state the shared constraint once.
 
-**Inquiry and direct use.** Check the route from `FPF.Reference:16.1` to `A.3.1.MR` §§4.2–4.3. Can a reader asked only to compare candidate accounts with the available records stop with several accounts still possible? Can a reader who must distinguish them find when to seek further evidence and what it could rule out? Preserve both routes. The comparison in `A.3.1.MR` §§5.1 and 5.4 shows why the same records can suffice for the first use.
+**Inquiry and direct use.** Check the route from `FPF.Reference:16.1` to `A.3.1.MR` §§4.2–4.3. For comparison alone, §4.3 lets you retain the competing accounts the records still support, with their limits. If you must distinguish them, use §4.2, steps 3 and 8. Find where the accounts predict different actions or grounds, then identify evidence that could exclude one. Show where each instruction can be reached. The comparison in `A.3.1.MR` §§5.1 and 5.4 shows why the same records can suffice for the first use.
 
 **Shared profile.** A Russian-language profile supports both a guide and a slidement. It inherits `F.19` for recovering a sentence's claim, participants, and useful action, and adds Russian agreement checks. For example, English “the team are checking the result” can take plural agreement in British usage. Russian «группа проверяет результат» takes singular agreement when «группа» is the subject here. The named team performs the work in both versions. The translator can correct the verb without changing who acts. Read the repaired sentence under F.19; reuse that matching result when the unchanged sentence appears in both formats. The guide and slidement retain their own format and use conditions. The profile's public account explains this shared contribution and language-specific delta once, with returns from both uses.
 

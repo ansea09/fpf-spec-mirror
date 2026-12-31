@@ -6,12 +6,12 @@ section_id: "E.9.DA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.9.DA/E.9.DA__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.9.DA — Evaluate a DRR for Its Declared Authoring Use (Decision-Adequacy CharacteristicSpace)"
   - "E.9.DA:4 — Solution"
-line_start: 122800
-line_end: 123099
+line_start: 123255
+line_end: 123554
 dependencies:
   - "A.19.ECS"
   - "E.10"
@@ -49,7 +49,7 @@ Before assigning coordinates, make one bounded search for an important question 
 
 In either branch, distinguish the checked DRR, evaluation specification, action or Work, application, result, record, evidence use, status use, authority, and later repair. A compact result can omit identities its receiving use does not need. A claim that asserts Work must still establish the facts required for that Work.
 
-For a broad language or ontology rule, use the predecessor and proposed versions of the actual host to judge `DraftingActionability`, `LexicalAndNamingClosure`, and precision restoration. A promise in the DRR, complete table, test in another lane, or invented fact pack cannot establish how a practitioner can use that host. Require both formal precision and plain comprehensibility. Try drafting the affected passage from the DRR. Then try the practitioner’s job with each version of the passage, setting aside any private explanation of what the author meant. What would the reader actually inspect or change? If your reading would work, which words, conventions or available evidence lead the reader to it? For a claim about other uses, establish why differences in the objects, the reader's work or the alternatives leave the claimed conclusion warranted.
+For a broad language or ontology rule, use the predecessor and proposed versions of the actual host to judge `DraftingActionability`, `LexicalAndNamingClosure`, and precision restoration. A promise in the DRR, complete table, test in another lane, or invented fact pack cannot establish how a practitioner can use that host. Require both formal precision and plain comprehensibility. Try drafting the affected passage from the DRR. Then try the practitioner’s job with each version of the passage, setting aside any private explanation of what the author meant. For each version, derive what the practitioner can inspect or change from the wording, shared conventions and evidence available at that step. Keep the same preparation. Could a reading those grounds allow now justify a wrong action? Could every way to perform a required step have disappeared? For a claim about other uses, establish why differences in the objects, the reader's work or the alternatives leave the claimed conclusion warranted.
 
 #### E.9.DA:4.1 - Local names and kind settlement
 

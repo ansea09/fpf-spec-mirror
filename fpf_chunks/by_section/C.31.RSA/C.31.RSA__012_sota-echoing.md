@@ -6,12 +6,12 @@ section_id: "C.31.RSA:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31.RSA/C.31.RSA__012_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.31.RSA — Reusable Structure Accounting"
   - "C.31.RSA:11 — SoTA-Echoing"
-line_start: 86724
-line_end: 86741
+line_start: 87026
+line_end: 87043
 dependencies:
   - "A.10"
   - "A.19"
@@ -47,7 +47,7 @@ keywords:
 | Which substitutions does the common interface support? | [MOSA](https://www.cto.mil/sea/mosa/) [guide §§2.1, 3.2.3, Table D-1](https://www.cto.mil/wp-content/uploads/2025/03/MOSA-Implementation-Guidebook-27Feb2025-Cleared.pdf) and Android’s [Generic Kernel Image](https://source.android.com/docs/core/architecture/kernel/generic-kernel-image) | Take conformance checks from MOSA. Android separates the common kernel from vendor modules and [limits the interface guarantee](https://source.android.com/docs/core/architecture/kernel/stable-kmi) by branch and supported symbols. Apply those two questions together in §§4.0 and 4.5. | [Compatible releases](https://source.android.com/docs/core/architecture/kernel/gki-versioning) can differ as binaries. Counting interfaces as reused binaries overstates reuse. An open interface alone establishes no choice of supplier. | When the version or actual dependency changes, check substitution with A.6.M and retest affected uses. G.5 covers the supplier set and C.11 the purchase. |
 | Does a repeated cluster represent reuse? | Eppinger and Browning, *Design Structure Matrix Methods and Applications*, product architecture | Trace typed dependencies through actual instances (§4.0). | Equal counts or similar partitions can come from independent implementations. | If the relation changes, revisit the modularity claim with C.31 and the count with C.16, A.18 and C.29. |
 | Should we optimize the share? | Goodhart’s and Campbell’s warnings about targets | Compare gains with work displaced into integration (§§4.5, 5.2). | Rewarding the count alone can reward moving cost out of view. | When incentives change, check the work behind the reported count again. |
-| Is the old boundary still useful? | Parnas’s information-hiding criterion as applied in C.31 §4.1.1 | Ask which change the boundary was meant to hide and trace actual dependencies (§4.7). | The public interface can stay fixed while a local workaround creates a new dependence. | Reopen affected uses when that dependence changes. |
+| Is the old boundary still useful? | Parnas’s information-hiding criterion as applied in C.31 §4.1.1 | Ask which change the boundary was meant to hide and trace actual dependencies (§§4.0, 4.5). Reconsider the result when they change (§4.7). | The public interface can stay fixed while a local workaround creates a new dependence. | Reopen affected uses when that dependence changes. |
 | Should we share a design, a version or only the procedure? | Bachmann and Clements, [*Variability in Software Product Lines*, §§4–5](https://www.sei.cmu.edu/documents/753/2005_005_001_14600.pdf) | Adopt the distinction between the cost of providing variation and that of exercising it. For a family, recover when the variation can be chosen and with what information (§4.0). | Providing a choice per delivery fails if production commits earlier (§5.1). | Revisit the split when the assortment or the point of commitment changes. Use C.32 for redesign and C.31.ASAP for scale preference. |
 | Can the evidence travel with the argument? | [GSN v3](https://scsc.uk/gsn) and [OntoGSN](https://arxiv.org/abs/2506.11023) | Follow the links from the claim to its evidence and context. Recheck coverage at the new site (§§4.5, 5.1). | Reusing a queryable argument can reproduce an expired premise. | Use A.10 and G.6 for replay and provenance and B.3 for assurance when the claim, context or validity period changes. |
 | What survives replacement of a block? | GonzoML’s vocabulary of architecture operations, applied in §5.3 | Resolve what the names denote. Trace the topology, flows, memory placement and evaluation procedure separately (§4.0). | Repeated names and a better benchmark can hide a changed dependency. | Resolve changed meanings through C.30.STRAT, changed flows through C.30.TFS-REL, and causal attribution through C.28. |

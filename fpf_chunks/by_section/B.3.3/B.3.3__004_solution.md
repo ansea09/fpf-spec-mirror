@@ -6,12 +6,12 @@ section_id: "B.3.3:3"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.3.3/B.3.3__004_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.3.3 — Assurance Subtypes & Levels"
   - "B.3.3:3 — Solution"
-line_start: 51052
-line_end: 51093
+line_start: 51321
+line_end: 51362
 dependencies:
   - "A.10"
   - "B.3"
@@ -59,7 +59,7 @@ When proposing or reviewing a safeguard, trace what could go wrong without it an
 
 State structural claims as readable Working-Model relations. Where a rule, agreement or commission prescribes CT2R-LOG for an assertion or an authorised participant selects it (B.3.5 §4), use the grounding specified for that relation. Structural parthood uses the applicable C.13 `sum` or `slice` construction trace. Collection belonging uses the collection's `set` trace. These elected branches declare `validationMode=axiomatic`. Other permitted relation claims retain their applicable logical or empirical support. A level label alone does not elect this profile. A grounding account and the author's `validationMode` are inputs to inspect. Neither creates the relation, makes an empirical premise true, nor decides its currentness. Assurance publications remain downstream of the Working-Model surface under E.14.
 
-#### B.3.3:3.4 - Worked case: a useful empirical result and an irrelevant fresh test
+#### B.3.3:3.4 - When could a fresh test settle the question?
 
-Can the available instrument distinguish two explanations that both pass the old test (§3.3)? [Which available input and which form of report could distinguish the explanations?](#b339---archetypal-grounding)
+Compare the reports the recipient could obtain under each explanation. A test can settle the question in one step if every report it could yield allows only one answer, even when it leaves several explanations open (§3.3). [Which available input and which form of report could distinguish the explanations?](#b339---archetypal-grounding)
 

@@ -6,12 +6,12 @@ section_id: "C.23:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.23/C.23__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.23 — Use Evidence to Admit a Method Family for a Task (Method‑SoS‑LOG)"
   - "C.23:1 — Problem frame"
-line_start: 72790
-line_end: 72795
+line_start: 73067
+line_end: 73072
 dependencies:
   - "A.10"
   - "B.3"
@@ -38,7 +38,7 @@ keywords:
 
 ### C.23:1 - Problem frame
 
-**Use this when** you must decide whether a registered method family may be used for a task, may be used only under stated restrictions, or cannot be admitted for the proposed use. Give the G.5 selector the `TaskSignature` and state what work the family would do. Apply the rule to the facts and evidence for that task. Record which branch the rule took and why. G.4 defines any admission threshold in an AcceptanceClause.
+**Use this when** you must decide whether a registered method family may be used for a task, may be used only under stated restrictions, or cannot be admitted for the proposed use. Give the G.5 selector the `TaskSignature` and state what work the family would do. State whether you need a particular member, a way to choose a suitable member in time or the freedom to substitute any of several members. Apply the rule to the facts and evidence for that use. To develop the rule or check what the evidence must cover, start at §4.2. Record which branch the rule took and why. G.4 defines any admission threshold in an AcceptanceClause.
 
 An ordinary application of a sufficient domain Method needs no MethodFamily admission record. Use C.11 for a local choice when no selector-facing family admission is required.
 

@@ -6,12 +6,12 @@ section_id: "F.9.1:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9.1/F.9.1__001_intro.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.9.1 — Bridge Stance Note — Clarify a Bounded Use"
   - "F.9.1:intro — Intro"
-line_start: 148797
-line_end: 148818
+line_start: 149253
+line_end: 149274
 dependencies:
   - "A.10"
   - "A.6.3.CSC"
@@ -48,7 +48,7 @@ keywords:
 
 **Start here when.** You already have the Bridge and its bounded-use claim, but a reader may still overread a phrase such as “operationalizes”, “projection”, or “roughly analogous”.
 
-**First useful move.** Locate the reader’s difficulty. If a gloss would resolve it, point to the exact bounded-use claim and say in ordinary words what that claim supports or rules out for the reader. Add a rejected overread only when it has an independent local ground and changes the intended reader's interpretation, as F.19 requires. Choose a stance word only if it makes the sentence shorter and clearer.
+**First useful move.** Start with what the reader needs to infer or do. Check what the phrase conveys with the knowledge they can use there (§4.1). If a gloss would supply a missing connection or avert a mistaken inference, point to the exact bounded-use claim and say in ordinary words what that claim supports or rules out for the reader. Add a rejected overread only when it has an independent local ground and would change what the reader concludes or does, as F.19 requires. Choose a stance word only if it makes the sentence shorter and clearer.
 
 **What goes wrong if missed.** An interpretive gloss is treated as proof of equivalence, permission to substitute, or evidence that a use happened. Authors can also build a second bridge taxonomy where one warranted use needs a gloss.
 

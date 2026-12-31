@@ -6,12 +6,12 @@ section_id: "E.11.PUR:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.PUR/E.11.PUR__011_rationale.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.11.PUR — Pattern-Use Applicability, Recommendation, and Coordination"
   - "E.11.PUR:10 — Rationale"
-line_start: 129403
-line_end: 129414
+line_start: 129864
+line_end: 129875
 dependencies:
   - "A.10"
   - "A.15"
@@ -34,7 +34,7 @@ keywords:
 
 ### E.11.PUR:10 - Rationale
 
-Applicability, recommendation, and coordination answer different questions. Applicability asks whether a candidate's conditions hold. Recommendation asks which applicable use best serves the current concern. Coordination asks how several candidate uses belong together. Keeping the questions separate prevents a familiar label or score from becoming an unexamined decision.
+Applicability, recommendation, and coordination answer different questions. Applicability asks whether a candidate can do its part under the conditions of the work (§4.1). Recommendation compares the gains and burdens of applying one pattern, combining uses or continuing without a new use (§4.2). Coordination asks how several candidate uses belong together. Keeping the questions separate prevents a familiar label or score from becoming an unexamined decision.
 
 A set of candidate pattern uses can be unordered, partially ordered, or totally ordered. Only an applicable directed constraint justifies an edge.
 

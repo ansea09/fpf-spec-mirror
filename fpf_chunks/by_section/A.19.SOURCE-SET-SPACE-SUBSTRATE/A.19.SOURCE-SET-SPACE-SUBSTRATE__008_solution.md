@@ -6,12 +6,12 @@ section_id: "A.19.SOURCE-SET-SPACE-SUBSTRATE:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SOURCE-SET-SPACE-SUBSTRATE/A.19.SOURCE-SET-SPACE-SUBSTRATE__008_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19.SOURCE-SET-SPACE-SUBSTRATE — Source-Set and Search/Outcome-Space Substrate"
   - "A.19.SOURCE-SET-SPACE-SUBSTRATE:4 — Solution"
-line_start: 41305
-line_end: 41475
+line_start: 41574
+line_end: 41744
 dependencies:
   - "A.0"
   - "A.15.7"
@@ -131,8 +131,8 @@ When declaring one substrate-bearing line, proceed in this order:
    When joining several views, match entries through the underlying participants and how each entry was derived. Respect shared sources and restrictions on reuse. If the correspondence was lost, retain every jointly possible matching. If no consistent matching exists, recheck the assumptions and data before drawing a conclusion. A conclusion shared by all surviving matchings can settle the use even when the pairing is unknown.
 2. **Recover the space refs.** Point `SearchSpaceRef` and `OutcomeSpaceRef` to the declared spaces for the choices or descriptors used in search and the results used in judgement. If either declaration is missing, construct it first (A.19 §0). For §1, the order of tests can be varied while the durations on two workloads are the results to compare.
 3. **Choose the ref-to-ref relation kind.** Declare `sameDeclaredSpaceAs` when both references resolve to the same A.19 space by value, and `distinctDeclaredSpaceFrom` when their defining contents establish distinct values. If that identity question is unresolved, retain the uncertainty rather than inferring difference from two declarations.
-4. **State the source-to-outcome relation.** Follow the calculation, simulation or trial from the chosen inputs to the reported outcome. For a proposal, construct that step from the observations or predictions the comparison needs. Match outcomes to their sources and conditions. For durations, identify the start and finish events on each workload. To attribute a difference to the procedure, compare the same workloads under comparable conditions or justify how you account for other influences. Without that basis, report what happened in each run. For incomplete observations establish what is still bounded. Evidence that the work was unfinished at a known cutoff gives a lower bound on its duration. A missing reply alone can also reflect a delivery failure. Distinguish a prediction from an observation of the same quantity. Give direction, mode, and carrier. If one named `OutcomeMapRef` or another declared interpretive qualifier carries the relation, cite that qualifier. Otherwise state the relation definition or supplying operation in prose.
-5. **State the qualifications.** Identify the loss, model or metric dependence, transition dependence, uncertainty, adaptation or refresh limit that affects the use. A transparency claim needs a basis. Retain every material condition; use a primary token when useful for indexing or required by a selected interface.
+4. **State the source-to-outcome relation.** Follow the calculation, simulation or trial from the chosen inputs to the reported outcome. For a proposal, construct that step from the observations or predictions the comparison needs. Match outcomes to their sources and conditions. To attribute a difference to the choice under study, trace what else could affect the outcome. Compare under conditions that keep those influences the same or justify how you account for them. Otherwise limit the claim to what the observations establish. For a duration comparison, identify the start and finish events and check which procedures ran on the same workloads. For incomplete observations establish what is still bounded. Evidence that the work was unfinished at a known cutoff gives a lower bound on its duration. A missing reply alone can also reflect a delivery failure. Distinguish a prediction from an observation of the same quantity. Give direction, mode, and carrier. If one named `OutcomeMapRef` or another declared interpretive qualifier carries the relation, cite that qualifier. Otherwise state the relation definition or supplying operation in prose.
+5. **State the qualifications.** Identify the loss, model or metric dependence, transition dependence, uncertainty, adaptation or refresh limit that affects the use. For a claim of transparency, hold the reported outcomes fixed. Could a different source assignment, model or allowed error change the conclusion the recipient draws from them? Establish why the conclusion survives the possibilities left open, or state the limitation. Retain every material condition; use a primary token when useful for indexing or required by a selected interface.
 6. **Add only needed fields.** Add composition, derived-view, base-palette, metric, transition, or bridge qualifiers only when the case depends on them.
 7. **Run the boundary check.** If the line starts deciding publication metadata, shortlist identity, live candidate policy, enactment policy, or interpretive-view organization, stop and apply the pattern that governs that question.
 

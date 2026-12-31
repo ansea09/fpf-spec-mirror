@@ -6,12 +6,12 @@ section_id: "B.5.PI:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.PI/B.5.PI__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.PI — Initiate Inquiry from Work"
   - "B.5.PI:4 — Solution"
-line_start: 57549
-line_end: 57632
+line_start: 57818
+line_end: 57901
 dependencies:
   - "A.1.STM"
   - "A.15.11"
@@ -31,7 +31,7 @@ keywords:
 
 #### B.5.PI:4.1 - Give the work an occasion to become a question
 
-**Where would I get a reason to look?** Take a step whose result someone will use, even if nobody recalls making a choice. On paper, vary the result or leave out one part. Try the next operation with what remains. Before the answer, what would I take for granted? Try carrying the result into its next use. What might someone have to add, undo or decide afresh? Ask the recipient to show you. You can try this alone, even on a drawing.
+**Where would I get a reason to look?** Take a step whose result someone will use, even if nobody recalls making a choice. On paper, vary the result or leave out one part. Try the next operation with what remains. Before the answer, what would I take for granted? Try carrying the result into its next use. What might someone have to add, undo or decide afresh? Compare what the operation calls for with what the recipient can use then. A drawing can suffice. If their actual adjustment matters and the work leaves it unclear, ask them to show you.
 
 **Could I go on being wrong without finding out?** Imagine I had misunderstood what was wanted. What else might I set out to achieve? Work from each aim to the first thing I would do differently. Now follow my usual actions. Whom would I ask? What would I never see? If both aims fit everything I would encounter, even perfect work along that route can leave the mistake undiscovered.
 
@@ -57,9 +57,9 @@ An **anomaly** is a difference worth investigating. Compared with what? A predic
 
 An explanation of a Method, or of several connected Methods, shows which answers belong together and why their conditions matter. A **long mantra** recalls those connections in a short form. Applying it to ordinary work can reveal an unanswered consequential question before anyone experiences a failure. The reminder supplies a place to look; subject knowledge and comparison determine what the apparent gap means.
 
-Follow the result to its first intended use. Imagine leaving out one contribution, or several together if they can replace one another (§4.1). Follow the result far enough to reach the choice or finding that depends on them. Use that choice or finding and the missing contribution to find the method that explains the connection (§4.4). If it has a mantra, use it with that method. For the relation between the use of a system and its construction, [A.1.STM](https://fpf.tools/A.1.STM:4) starts at the proposed boundary. For a physical conclusion that relies on computation, [B.5.MPC](https://fpf.tools/B.5.MPC:4) takes you from the physical question through its interpretation and the mathematical and computational work and back to the physical claim ([§5.4](https://fpf.tools/B.5.PI:5.4)).
+Follow the result to its first intended use. Imagine leaving out one contribution, or several together if they can replace one another (§4.1). Follow the result far enough to reach the choice or finding that depends on them. Use that choice or finding and the missing contribution to find the method that explains the connection (§4.4). If it has a mantra, use it with that method. For the relation between the use of a system and its construction, [A.1.STM](https://fpf.tools/A.1.STM:4) starts with what the system must make possible in use, for whom and when. For a physical conclusion that relies on computation, [B.5.MPC](https://fpf.tools/B.5.MPC:4) takes you from the physical question through its interpretation and the mathematical and computational work and back to the physical claim ([§5.4](https://fpf.tools/B.5.PI:5.4)).
 
-Recover the supplying Method's purpose, applicability, dependencies and order of justification. From the proposed system boundary, A.1.STM examines the larger whole and the joint functioning of its parts to derive the system's contribution before turning to construction and creation. Another Method can connect different subjects and require a different order. If the working question is answered by a sufficient contribution, use that answer instead of adding a traversal.
+Recover the supplying Method's purpose, applicability, dependencies and order of justification. In A.1.STM, trace the result to its use and identify or propose a boundary for the system in operation. Where that use depends on the system functioning as part of a larger whole, derive its contribution from what the parts must do together. Refine the boundary as needed before turning to construction and creation. Another Method can connect different subjects and require a different order. If the working question is answered by a sufficient contribution, use that answer instead of adding a traversal.
 
 Apply the questions to an episode of the work or a possible case relevant to it. An existing explanation, drawing, calculation or demonstration may supply enough material. Follow the connections the recipient relies on. What must each answer mean? What does the next operation need from it? Under which conditions can the answers be used together? Use the mantra's logical direction while admitting supported answers at their appropriate places and returning when a later condition changes an earlier premise. When a short phrase cannot explain the connection, obtain the developed Method or the missing subject knowledge.
 
@@ -105,7 +105,7 @@ Trace a concern from the person who could notice it to someone able to act in ti
 
 What did the occasion bring to light? What did it cost to notice and act? Move a disruptive question, replace one nobody could answer or drop a ritual. Use [C.41](https://fpf.tools/C.41:4.2) for known checks. Keep a way to find what they omit.
 
-**Who opened the question?** Work back from the first proposal to look again. Who noticed the occasion, who suggested the comparison and who chose to act on it? Recover the instructions, conversation and [help already available before each choice](https://fpf.tools/C.40:4.2.6). Leave open what the record cannot settle. A person who received the question may still have invented the comparison. To learn what they can initiate now, leave that choice open in [another piece of work](https://fpf.tools/C.39.RQ:4.1.1) before giving a hint. [What could the hint itself make impossible to observe?](https://fpf.tools/B.5.PI:5.1)
+**Who opened the question?** Work back from the first proposal to look again. Who noticed the occasion, who suggested the comparison and who chose to act on it? Recover the instructions, conversation and [help already available before each choice](https://fpf.tools/C.40:4.2.6). Leave open what the record cannot settle. A person who received the question may still have invented the comparison. For a claim about what they can initiate now, look for comparable work in which the choice was theirs. If this still matters and remains open, leave that choice open in [another piece of work](https://fpf.tools/C.39.RQ:4.1.1) before giving a hint. [What could the hint itself make impossible to observe?](https://fpf.tools/B.5.PI:5.1)
 
 A single action can deliver a result, preserve it and help the performer learn. Does the Method call for that inquiry (B.1.5)? What part did it play on this occasion (B.1.5.EW)? Establish changes in human skill or in an AI system’s behaviour on comparable work with the help and access each had.
 

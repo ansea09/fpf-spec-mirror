@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.27.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.27 — Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change"
-line_start: 75875
-line_end: 76256
+line_start: 76152
+line_end: 76533
 dependencies:
   - "A.10"
   - "A.3.3"
@@ -143,7 +143,7 @@ Identify resistance such as lag, stored work, queue pressure, coordination cost 
 
 #### C.27:3.2 - Readable Actor and Intervention Boundary
 
-Name the acting system in terms the practitioner can recognize. When the wording attributes a change to someone, separate the evidence of what they did from the grounds for attributing that effect to it ([§4.2](https://fpf.tools/C.27:4.2)).
+Use the names in the plan, procedure or work record. Trace the action to whoever would carry it out or, for work already done, to the system that performed it. If a role name fits several performers, distinguish them where the claim depends on which one acts. When the wording attributes a change to someone, separate the evidence of what they did from the grounds for attributing that effect to it ([§4.2](https://fpf.tools/C.27:4.2)).
 
 If the receiving claim relies on performed Work, identify the actual System actor, recover its A.13 core, and independently admit the dated Work under A.15.1. Add F.6 afterward only when the temporal claim also needs precise assignment-bound attribution.
 
@@ -153,7 +153,7 @@ For a non-system input, name its actual direct relation to the temporal behavior
 
 #### C.27:3.3 - Rhythm, Coasting, and Reversibility
 
-Observed cadence can remain Dyn1. Explaining how effort, coordination or recovery changes the rhythm is Dyn2, even when nobody proposes to intervene.
+Observed cadence can remain Dyn1. From the work whose rhythm matters, pick the events to time and the spacing or order to compare (C.27.TA §4.4). To infer independent initiation, establish what prompted those events. A practice schedule can concern different events altogether. Explaining how effort, coordination or recovery changes the rhythm is Dyn2, even when nobody proposes to intervene.
 
 For coasting, find what can keep the work going after the input changes and for how long. Separate what the work could already draw on at the change from what would still arrive afterwards. If each completion consumes one prepared unit, then by any date completions cannot exceed the initial stock plus replenishment less other withdrawals. At the first date the proposed output exceeds that bound, sustaining it requires another supply or a different method. To test whether output could have continued without replenishment, set replenishment to zero and establish which other withdrawals would still occur. Check the bound throughout, in the actual order of use. A shortfall rules out that course. To rule out coasting on the initial stock, exclude every permitted course. If the bound holds, check what else could have limited the work. When practice or skill sustains the rhythm, establish what preserves or erodes it and what would distinguish its contribution from remaining prompts or commitments.
 
@@ -200,7 +200,7 @@ If the marks cover the required period, the limit held. Include both ends. Sort 
 
 **Is reaching the limit itself a failure?** If the error must stay strictly below `B`, use the same two curves. Now each reading with `u < B` covers only the open interval `(s − R, s + R)`. That reading’s upper bound reaches `B` at either end. Check the ends of the required period and every point where two open intervals just meet. Unless another reading covers it, even one uncovered instant admits failure. If the lower curve reaches or exceeds `B` anywhere in the period, failure is certain. Otherwise that curve still gives a possible pass.
 
-Compare two possible histories in [§4.5](https://fpf.tools/C.27:4.5). What extra reading could rule one of them out?
+To distinguish two possible histories, look for a time when they give different values. Would the proposed observation, with its actual precision, separate them? To judge the whole period, check the remaining histories against the limit again. Compare the histories in [§4.5](https://fpf.tools/C.27:4.5). What extra reading could rule one of them out?
 
 **Back to the work.** A later observation can settle what happened earlier. To find out how long the operator could justify continuing at the time, keep only reports usable by the choice and allow for how long it takes to act ([C.27.RTA §4.4.1](https://fpf.tools/C.27.RTA:4.4.1)). Follow the same readings into [the operator’s choice](https://fpf.tools/C.27.RTA:5.2).
 
@@ -266,12 +266,12 @@ Comparable records before and during the scheduled period can establish a change
 | Question or claim | Where the inference turns | Use |
 | --- | --- | --- |
 | “120 items today.” “Down 20 a week.” | Dyn0 state or Dyn1 rate. Stop if sufficient. | C.16 for measurement |
-| Two reviews take at most two days each. Will the applicant hear back within two days? | Successive reviews can take four days plus handover. For overlap check starts and when both results can be used. | C.27.TA §5.4 |
+| Two reviews take at most two days each. Will the applicant hear back within two days? | Successive reviews can take four days plus handover. For overlap check starts and when both results can be used. | C.27.TA §4.4 for the whole interval and §5.4 for the reviews |
 | Will more calls speed debugging? | Who uses which answer, with what resistance? What improves, when do we replan and what would show better reasoning? | C.24 for planning calls after a choice, A.13 and A.15.1 for performed Work, F.6 for attribution to an assignment, C.28 for causal effects and the applicable evaluation for reasoning quality |
 | Does A improve faster than B? | Separate trend and intervention, match baselines, effort and windows. Check hidden costs before generalizing. | G.9, C.16, C.28 for cause |
 | Equal final scores | How long to adapt, at what cost in effort, rework, recovery and validity? | G.9 |
 | Velocity rose after becoming the target | Separate changed work, gaming, selection and proxy divergence. | C.16, E.13, C.28 for cause |
-| Does higher team throughput imply organizational agility? | Take a change the organisation needs to handle, such as switching products. Trace an actual or proposed request through the teams. Who can change course, what else must move with them and when can the organisation deliver? Check which work and teams entered each total and how it was formed (§5). Every team can raise output yet be unable to switch products. | C.18.1 for a scale variable |
+| Does higher team throughput imply organizational agility? | Take a change the organisation needs to handle, such as switching products. Trace an actual or proposed request through the teams. Who can change course, what else must move with them and when can the organisation deliver? Check which work and teams entered each total and how it was formed (§5). Every team can raise output yet be unable to switch products. | §5 on cross-scale transfer. Use C.18.1 if varying a resource or capacity. |
 | Adoption after incentives stop | Identify what sustains it, how long and what would defeat it. | §3.3 |
 | Transfer a recovery policy | Where do the old and proposed policies overlap? Which responses remain untried? | Evaluation or control |
 | Faster processing of orders, invoices, shipments and tickets | Trace interactions and queues before combining rates. | Object-centric evidence |
@@ -282,7 +282,7 @@ Comparable records before and during the scheduled period can establish a change
 | More releases but worse recovery and higher demand | Check hidden cost and whether to brake. | C.26.3, C.25, harm and safety |
 | Can we halve review time for a regulated release? | Check whether the shorter review can still establish each ground for release in time. | Applicable legal provisions, quality and safety criteria, and the release rule |
 | “The process is agile.” | Recover the local meaning before asking about braking or redirection. | A.6.P |
-| “This chapter accelerates orientation.” | Stop at ordinary prose unless used to explain a change, decide, compare, promise or intervene. | §0 |
+| “This chapter accelerates orientation.” | If the claim matters, fix what the reader must locate and the starting knowledge and access. Compare the routes the two texts provide. Fewer necessary steps alone leave actual time open. For a speed claim use comparable timings where available and justify any attribution to the chapter. Otherwise ordinary prose may suffice. | §§0, 3 |
 | Dashboards, probes, tokens or active sensing | Start with measurement, planning, evidence and control. | C.26 for a residual QL question |
 
 #### C.27:4.5 - Did the alignment hold between checks?
@@ -372,7 +372,7 @@ Unknown resistance can support a diagnosis. Before relying on a trend to interve
 | Rate change after effort becomes causal proof | Keep causal use unsupported or cite the exact C.28 result. |
 | Rhythm lacks a bearer or timing | State the bearer, recurrence and timing reference; add coupling and exact claim references when the receiving use depends on them. |
 | Metric improvement becomes System improvement | Split measure, target, Work change, gaming or selection, causal claim, and proxy distortion. |
-| Local speed becomes aggregate agility | Name both bearers, aggregation, continuity, mix shift, and transfer boundary. |
+| Local speed becomes aggregate agility | Identify both bearers. Trace the response the whole must make through the work and handovers it needs. Check what the aggregate measures, continuity of the bearers, any change of mix and how far the result transfers. |
 | Faster becomes better | Reopen value, harm, quality, promise, safety, legal, ethical, or assurance claims through their direct patterns. |
 | Every temporal word gets a profile | Use practical-use relevance, not keyword matching. |
 | Influence on the situation is treated as sufficient to identify an actor | Name the actual System actor or the non-system object's direct relation. |

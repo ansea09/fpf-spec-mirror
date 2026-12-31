@@ -6,12 +6,12 @@ section_id: "C.46:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.46/C.46__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.46 — Choose and Revise Help by What It Makes Possible"
   - "C.46:4 — Solution"
-line_start: 112488
-line_end: 112595
+line_start: 112831
+line_end: 112938
 dependencies:
   - "C.28"
   - "C.32.MWA.PP"
@@ -104,7 +104,7 @@ How far can we establish that the person would have acted the same way under eit
 
 If we stepped in earlier, two courses without the visit may fit the same record. The person might have asked later while there was still time or never asked at all. Where both remain possible, count the timely request as unknown (§4.4), even if we know the job succeeded.
 
-**Can we wait to find out?** When could the helper tell that no timely request was made? Allow for a request already on its way. Could we still [give any help we owe](https://fpf.tools/D.7:4.2) then? If waiting would cost the result, try preparing earlier. What might the person learn from [seeing us get ready](https://fpf.tools/C.45:4.6)? Give help when due. If we still need to know who could recognise the occasion, look for [another opportunity to observe that choice](https://fpf.tools/HCD.12:4.3).
+**Can we wait to find out?** When could the helper tell that no timely request was made? Allow for a request already on its way. Could we still [give any help we owe](https://fpf.tools/D.7:4.2) then? If waiting would cost the result, try preparing earlier. What might the person learn from [seeing us get ready](https://fpf.tools/C.45:4.6)? Give help when due. To tell who could recognise the need unaided, work out what each person could distinguish before the offer (§4.5). For evidence of their skill, seek earlier independent work or [another opportunity to observe that choice](https://fpf.tools/HCD.12:4.3). A later choice cannot establish what they noticed this time.
 
 **Can you make the choice possible instead of predicting it?** Work back from each continuation worth keeping. What would the person have to recognise, know and still be free to do at the point where the actions must differ? Establish who can tell the situations apart, who may act on that difference and how late they can do so.
 

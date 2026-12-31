@@ -6,12 +6,12 @@ section_id: "E.8:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.8/E.8__007_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.8 — FPF Authoring Conventions & Style Guide"
   - "E.8:5 — Archetypal Grounding"
-line_start: 121574
-line_end: 121713
+line_start: 122029
+line_end: 122168
 dependencies:
   - "E.10"
   - "E.10.MOVE"
@@ -113,7 +113,7 @@ The unchanged raw characters and different results remain adjacent. The table ex
 
 `Source` designates the supplier for this row; the interpretation is an input to conversion derived from that supplier's guarantee, not a newly observed property of the date. Neither the interpretation nor the output must be manually recopied by every user.
 
-A separate card for each row would make this small comparison harder to inspect together without supplying a needed rearrangement. A dependency diagram can explain the same selection when its connections become the difficult part, but adds no needed distinction to these two rows. The table and its short explanation therefore serve this example.
+The table puts both rows in view together. Separate cards would need a way to display the two rows together for that comparison, and this task requires no rearrangement. A dependency diagram can explain the same selection when its connections become the difficult part, but adds no needed distinction to these two rows. The table and its short explanation therefore serve this example.
 
 For experienced users, “use the applicable source order; do not infer it from an ambiguous date” is a recall cue with a return to the explanation. It does not replace that explanation for someone learning the selection.
 
@@ -127,7 +127,7 @@ In a different change, South starts using mixed orders and supplies no row-level
 
 For that row obtain trustworthy information about the order or a verified date. Where at least one interpretation fits and all that fit give the same date, the date can be settled even if a separate request for the source order remains open.
 
-The raw/result prototype, the source-qualified comparison and the reduced single-source view expose why different forms support the same conversion in different conditions. They illustrate the choices. To check for a gain, compare what readers with similar preparation and help can do with each form on comparable work. To credit the form, check what else might account for the difference.
+The raw/result prototype, the source-qualified comparison and the reduced single-source view expose why different forms support the same conversion in different conditions. They illustrate the choices. With the two original guarantees, 03/04/2026 by itself admits two different days. Knowing which supplier issued the row settles the date. In the North session the configuration already supplies that distinction. For a claim about actual performance, compare evidence from similar work with comparable preparation and help, allowing for other causes of a difference.
 
 **When does the clock start?** A request to “choose a suitable measure” can leave exactly as much work unexplained as “Which measure would you choose?” To measure one customer’s wait for service, follow that person from joining the queue until service begins. Look for a record of each event for that person. Before using the printed time, find out which event sets it. Check the instructions for the machine as configured or follow the recording process. If the event is still unclear because the customer joined the queue just as the ticket was issued, compare the printed time with both events on an occasion when they were far enough apart to tell. Compare times on a common clock or allow for differences between clocks and for recording error. If issue followed entry, a lower bound on the interval from issue to service is also a lower bound on the wait. For the full wait, look for evidence of when this customer joined. This move from the activity to the record can be the very thing a new reader needs to learn. For a check on how long service itself took, the same customer’s wait will not do. Find when service began and ended.
 
@@ -147,7 +147,7 @@ A reminder to reuse an earlier evaluation needs to tell the reader when it still
 
 A guide can return to that judgement later. Could a pump test establish delivery at the outlet? To assess a promise, compare the flow at the agreed delivery point with what was promised. For the user’s question, work back from where the flow is needed to where it was measured. Check that the test covers the proposed operating point. Trace any inflow, diversion or accumulation between the two points. What does the balance establish where the user needs the flow? The same question about an attendance total leads the reader from the advertised session back to an entrance serving several sessions. Local arrangements determine what evidence is needed. Credit learners for the links they find themselves.
 
-**How can we select a revealing comparison?** Consider how to choose a case that lets an analyst see why equal weight per person and equal weight per group can give different overall means. Take two nonempty groups partitioning the people, with sizes $n,m$ and group means $a,b$. Equal weight per person gives $(na+mb)/(n+m)$. Equal weight per group gives $(a+b)/2$. Subtracting the second from the first gives $(n-m)(a-b)/(2(n+m))$. The means differ exactly when both the sizes and the group means differ. The explanation designer can now choose a case that makes the difference visible, or use the derivation itself for an audience that can read it. If the analyst must choose the weighting in a new commission, they still need to decide whether the receiving question gives one vote to each person or one to each group. When teaching how to choose between rules, give the reader the grounds for the choice as well as a case in which the results differ.
+**How can we select a revealing comparison?** Consider how to choose a case that lets an analyst see why equal weight per person and equal weight per group can give different overall means. Take two nonempty groups partitioning the people, with sizes $n,m$ and group means $a,b$. Equal weight per person gives $(na+mb)/(n+m)$. Equal weight per group gives $(a+b)/2$. Subtracting the second from the first gives $(n-m)(a-b)/(2(n+m))$. The means differ exactly when both the sizes and the group means differ. The explanation designer can now choose a case that makes the difference visible, or use the derivation itself for an audience that can read it. To choose the weighting, recover whose mean is wanted. For the mean over all people, each group contributes its total, obtained by multiplying its mean by its size. For the mean of the two groups’ means, each contributes its mean once. If the commission leaves that unit open, give both readings or settle the intended use before choosing. When teaching how to choose between rules, give the reader the grounds for the choice as well as a case in which the results differ.
 
 **When would the next step change?** One strength test can destroy the only specimen. To explain what two analyses can share, distinguish that specimen from a record of its dimensions. Both analyses can use the record if it applies to the material and conditions each concerns. To ask whether the second analysis can still proceed, the author keeps the first test in the story and asks what the second analysis actually requires.
 
@@ -191,8 +191,8 @@ If missed, runtime behavior, governance, and evidence are treated as one undiffe
 
 Do not use this pattern merely because the text mentions an API or boundary description. For an unstable cue, keep the passage or observation that prompted the concern. Use B.5.EA when the participant cannot yet express the distinction needed to continue; use A.16.1 when preserving the cue itself is the first useful publication.
 
-Could the report be delivered while the service fails? Where they can come apart, separate the service commitment from the evidence claim.
+Start with what the reader has to decide. Find the clauses that bear on it. For each, ask what would settle it. Separate a definition, a condition for proceeding, a duty and a report of what happened wherever they require different grounds (A.6.B §4.4). For example, delivering evidence can fulfil a reporting duty while the service itself falls short.
 
-First admissible action-guiding result: one `A.6.B`-governed atomic claim set or one Claim Register whose claim/use questions are explicit enough for a reader to inspect using the pattern content that defines or constrains the claim, or a named project-side FPF kind and reference.
+The reader can now tell which claims need checking and where to find their grounds. Keep material dependencies explicit by claim ID or canonical location (A.6.B §6.1). Use a Claim Register when reuse, a decision, audit or citation across presentations requires one.
 ```
 

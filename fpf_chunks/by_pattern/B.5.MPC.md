@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.MPC.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.MPC — Connect Physical, Mathematical and Computational Reasoning"
-line_start: 53114
-line_end: 53641
+line_start: 53383
+line_end: 53910
 dependencies:
   - "A.15.9"
   - "A.3.3"
@@ -127,7 +127,7 @@ If none works, check whether a target value or limit is open to revision. If it 
 
 An equality constrains quantities. A program assignment changes a stored value. Check the dimensions, scale, sign and range of each expression, then choose how to compute the required result (C.29.2).
 
-**Let the notation reveal a missing operation.** Which distinctions must we see together? Which relation must we follow through the calculation? Try the operation on a compound expression. Read the result back in terms of the physical participants. If the notation hides a difference, can we give another value to a feature that already carries meaning? Check whether old expressions would acquire a second reading. If the feature is already in use for another distinction, try one the notation leaves free. Can the intended user still distinguish it after combining, transforming and transmitting the expressions? See §5.1 for a change of notation that preserves an earlier convention.
+**Let the notation reveal a missing operation.** Which distinctions must we see together? Which relation must we follow through the calculation? Try the operation on a compound expression. Read the result back in terms of the physical participants. If the notation hides a difference, can we give another value to a feature that already carries meaning? Check whether old expressions would acquire a second reading. If the feature is already in use for another distinction, try one the notation leaves free. After combining, transforming and transmitting the expressions, recover each participant and event needed for the calculation under the user’s conventions. Could two assignments give that same expression and require different operations or answers? See §5.1 for a change of notation that preserves an earlier convention.
 
 Choose a different representation or develop one if the operation remains hard to express. To follow a chain of interactions back to its starting point, represent the participants and their connections (§5.2). To check that every change takes an item from one state to another, lay out the mutually exclusive possibilities side by side (§5.3).
 
@@ -229,7 +229,7 @@ Follow one result into action. Who proposed the rule, who chose it and on what g
 
 **What could the developer still change without the supplier?** Try changing the effect the recipient needs, the operating conditions or what the recipient needs to establish about the effect. Trace which result would have to be obtained anew. Start from the relations and means that would remain. Can the developer recognise when to redo the operation, supply its inputs and obtain the new result in time? Where the supplier made a choice, recover what distinguished the alternatives. This can expose a need for an observation, a skill or the right to change a procedure while it is still possible to arrange it ([HCE.Reference §4.3](https://fpf.tools/HCE.Reference:4.3)).
 
-To assess an agent's preparation for that work, try such a changed job with the assistance the agent will have. If recognizing the need to reformulate is part of the task, examine the first attempt before suggesting a new unknown or supplying an equation. Whose capability did we undertake to change? It can be a [third party’s](https://fpf.tools/C.40.PC:4.1), even when the supplier and recipient already know how to do the work. Trace an instruction from the helper back to [who chose its content](https://fpf.tools/C.40.DC:4.2). The helper may be returning a choice the performer made earlier. Following that advice shows neither that the helper made the choice nor that the performer can make a new one (§5.1).
+Derive the preparation needed by tracing the revised calculation back to its inputs and the operations the remaining help leaves to the agent. For the agent’s actual ability, use evidence from comparable work. If doubt still affects the assignment, try such a changed job with the assistance the agent will have. If recognizing the need to reformulate is part of the task, examine the first attempt before suggesting a new unknown or supplying an equation. Whose capability did we undertake to change? It can be a [third party’s](https://fpf.tools/C.40.PC:4.1), even when the supplier and recipient already know how to do the work. Trace an instruction from the helper back to [who chose its content](https://fpf.tools/C.40.DC:4.2). The helper may be returning a choice the performer made earlier. Following that advice shows neither that the helper made the choice nor that the performer can make a new one (§5.1).
 
 ### B.5.MPC:5 - Archetypal Grounding
 
@@ -321,7 +321,7 @@ Obtain either a colouring or a witness of failure by the following procedure.
 3. For a coloured neighbour, compare colours. If they agree, use that edge and the two parent paths to construct the odd-cycle witness explained below, and return it.
 4. Continue until the list is empty. Start another root if an uncoloured vertex remains. If every edge joins different colours, return the colouring.
 
-Each vertex enters the queue once at most. Parent paths reach a root because depth decreases. The procedure terminates on a finite graph. With adjacency lists and constant-cost vertex records and queue operations, the work is at most linear in vertices plus edges, including recovery of a witness. A contradiction may stop it early. That count starts with a contact list. It does not pay for discovering the meshes. Ask the designer who identified them to check the physical contacts on any cycle the computation returns.
+Each vertex enters the queue once at most. Parent paths reach a root because depth decreases. The procedure terminates on a finite graph. With adjacency lists and constant-cost vertex records and queue operations, the work is at most linear in vertices plus edges, including recovery of a witness. A contradiction may stop it early. That count starts with a contact list. It does not pay for discovering the meshes. For a claim about the mechanism, check each edge of the returned cycle against the stated contact rule and the evidence of engagement. Ask the designer about a missing contact fact if needed.
 
 Work a square contact cycle with gears A, B, C and D and contacts AB, BC, CD and DA. Starting at A gives A colour 0; B and D colour 1; and C colour 0. Every contact joins opposite colours. The groups {A,C} and {B,D} therefore give compatible direction choices. Reversing both groups gives the other choice.
 
@@ -405,7 +405,7 @@ The stock and transfer rules let attendants execute a finite-state admission pro
 | Likely bias | Consequence for this work | Corrective action |
 | --- | --- | --- |
 | Familiar equations dominate the physical account | A calculable proxy hides a difference the user needs. | Hold the proxy fixed. Can the requested quantity change? For action, does any one command still produce the intended physical effect within limits across all remaining possibilities? |
-| Successful computation dominates interpretation | A number or certificate is accepted without its meaning in the physical arrangement. | Interpret the decisive count, edge or token transfer and recover the premise connecting it to the receiving action. |
+| Successful computation dominates interpretation | A number or certificate is accepted without its meaning in the physical arrangement. | Take the result back to the physical arrangement. Which observations or actions correspond to the operations the calculation relies on? Establish the connection the proposed use needs (§§4.3–5). |
 | Diagram familiarity hides physical assumptions | A graph edge is treated as a real contact, or its meaning changes across an example. | Construct the contact or interaction list from the subject account and label the relation that each edge represents. |
 | Digital implementation is treated as the default | Material or manual realizations are overlooked even when they answer the question. | Compare their input preparation, permitted operations and result interpretation with the computational need. |
 | A precise answer hides an uncertain premise | Small numerical error is reported while model or measurement uncertainty can dominate the result. | Carry the uncertain physical premise into the returned consequence or obtain the measurement that can settle it. |
@@ -437,10 +437,10 @@ A short sufficient calculation can satisfy these questions without separate reco
 | --- | --- | --- |
 | Substitute the right number into the wrong command | A count of relative motor increments is treated as an absolute wheel-position target. | Recover the interface's counted participant, unit and initial-state use; construct the input it accepts. |
 | Check only the middle calculation | The robot arithmetic is correct while rolling or successful completion remains unsupported for an actual-travel claim. | Add the physical and observation contributions consumed by that stronger claim, or return the conditional design. |
-| Treat a sufficient abstraction as complete physical design | A gear colouring is taken to establish torque or mechanical compatibility. | State the bounded direction consequence and obtain the missing mechanical account when the decision requires it. |
-| Repair the drawing while leaving the arrangement unchanged | An odd-cycle edge is deleted from the contact graph but the gears remain meshed. | Change the contact or revise the contact rule with its physical basis, then reconstruct the graph consequence. |
-| Count reservations as occupants | Three cards outside the free pool are reported as three visitors inside during handover. | Retain Reserved and Awaiting-return states, or report the resulting occupancy bound. |
-| Preserve local rules while duplicating a shared resource | Each entrance has its own three-card stock and both are used for one room. | Use one total stock or a partition of it; transfer existing free cards when balancing entrances. |
+| Treat a sufficient abstraction as complete physical design | A gear colouring is taken to establish torque or mechanical compatibility. | State which property the construction establishes. Could the design fail with that property unchanged? For gears, what else would have to hold for compatible directions to give motion under load (§5.2)? Obtain the missing mechanical grounds. |
+| Repair the drawing while leaving the arrangement unchanged | An odd-cycle edge is deleted from the contact graph but the gears remain meshed. | Trace the obstruction to the interactions the drawing represents. Check both the contacts shown and the rule applied to each. Correct a mistaken drawing or rule on physical grounds. If the obstruction holds and the requested motion is still needed, work out which interactions to change. Derive the result again from the supported relations (§5.2). |
+| Count reservations as occupants | Three cards outside the free pool are reported as three visitors inside during handover. | Follow each transfer. When can the resource be unavailable without the place being occupied? Account for those states, here Reserved and Awaiting return, or give the bound that still holds (§5.3). |
+| Preserve local rules while duplicating a shared resource | Each entrance has its own three-card stock and both are used for one room. | Trace what each entrance can issue to the same limited stock. Share or divide the stock so no unit can be issued twice at once. When transferring a free unit, withdraw it from one allocation before adding it to another (§5.3). |
 | Traverse every contribution before using a sufficient result | A proof excludes a design, yet simulation and implementation continue as compulsory stages. | Return the proved physical obstruction under its assumptions. Revise the design question if the work calls for another option. |
 | Ask a contributor for an unexplained answer | The receiver gets a count, proof or program whose needed meaning cannot be recovered. | Request the interpretation, decisive argument or operating condition required by the next use. |
 

@@ -6,12 +6,12 @@ section_id: "A.2.2:12"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.2/A.2.2__013_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.2.2 — System Capability: Conditions, Measures and Fit"
   - "A.2.2:12 — SoTA-Echoing"
-line_start: 6568
-line_end: 6581
+line_start: 6731
+line_end: 6744
 dependencies:
   - "A.1"
   - "A.15"
@@ -40,7 +40,7 @@ For repeatable production, use the NIST/SEMATECH *e-Handbook of Statistical Meth
 
 Adopt the distinction between potential after centering and fit at the actual mean. The width test alone can pass while one margin is too small. With the same measurements, §3 works back to the adjustments that could suffice. Recheck stability and spread after making one (§6.1).
 
-The operating question can concern a joint service. [Waymo’s outage account](https://waymo.com/blog/2025/12/autonomously-navigating-the-real-world/) reports a surge of confirmation requests and response delays. [Amazon’s analysis of queue recovery](https://aws.amazon.com/builders-library/avoiding-insurmountable-queue-backlogs/) includes work left waiting when service resumes. Adapt both in §3. Test the joint demand and the return to ordinary work where isolated trials could miss a failure. That trial costs more and does not measure how often the disturbance will occur.
+The operating question can concern a joint service. [Waymo’s outage account](https://waymo.com/blog/2025/12/autonomously-navigating-the-real-world/) reports a surge of confirmation requests and response delays. [Amazon’s analysis of queue recovery](https://aws.amazon.com/builders-library/avoiding-insurmountable-queue-backlogs/) includes work left waiting when service resumes. Adapt both in §3. Compare the work due together and the backlog with the service available through recovery (§3). If actual performance remains in doubt, check the records before commissioning a joint trial. Such a trial alone does not establish how often the disturbance will occur.
 
 Separate attained performance, the grounds for relying on it and fit to the job (§7). Keep the production indices for processes meeting their assumptions. A change in demand can instead require a [new service analysis](https://fpf.tools/OPS.10.1:4.3).
 

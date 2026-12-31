@@ -6,12 +6,12 @@ section_id: "A.1.CSD:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.CSD/A.1.CSD__001_intro.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.1.CSD — Discovering Systems That May Bear Consequences"
   - "A.1.CSD:intro — Intro"
-line_start: 4588
-line_end: 4599
+line_start: 4751
+line_end: 4762
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -45,7 +45,7 @@ keywords:
 
 **Plain name.** Find other Systems that may change.
 
-**Governed branch.** The broad head is `U.System` recognition under A.1. This narrower branch examines concrete change-producing possibilities for one current focus, discovers actual Systems or intended System referents that may change under those possibilities, and returns qualified claims for one named receiver. The focus governs the account's aboutness; it is not thereby the world-side changer. Any obtaining change-producing occurrence and any causal claim remain separately governed. The pattern does not recognize every candidate, establish causality, evaluate the changes, or make the receiving decision.
+**What this pattern establishes.** Starting from a proposed or observed focus, find actual Systems or intended System referents that could undergo a relevant change. Trace what could reach them and how you could learn of it. Justify how far the answer reaches for the receiving decision or investigation. The focus identifies what the account concerns. Establish separately what produced any actual change. Use A.1 for a needed judgement of systemhood. Causal explanation, evaluation of the consequences and the receiving decision each need their own grounds.
 
 **Primary EntityOfConcern.** One exact proposed or observed focus entity whose possible or observed consequences are being investigated. The receiving decision or investigation is a neighboring use of the result. Candidate bearers remain participants in its claims.
 

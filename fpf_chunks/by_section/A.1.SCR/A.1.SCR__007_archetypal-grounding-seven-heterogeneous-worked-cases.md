@@ -6,12 +6,12 @@ section_id: "A.1.SCR:5"
 section_title: "Archetypal Grounding — Seven Heterogeneous Worked Cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.SCR/A.1.SCR__007_archetypal-grounding-seven-heterogeneous-worked-cases.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.1.SCR — Finding the Acting or Changed System"
   - "A.1.SCR:5 — Archetypal Grounding — Seven Heterogeneous Worked Cases"
-line_start: 4473
-line_end: 4512
+line_start: 4634
+line_end: 4675
 dependencies:
   - "A.1"
   - "A.1.CSD"
@@ -46,7 +46,9 @@ Use the six A.1 components and acting eligibility (§4.3). `true` indicates join
 
 | `U.Entity` evaluated under `U.System` | Result under the case inputs | Case-specific fact or next use |
 | --- | --- | --- |
-| `Pump #37` | `true` by reference to A.1:5.1: constituents, assembly, reidentification, pumping characteristics of the assembly, larger-system compatibility, and acting eligibility pass. |  |
+| `Pump #37` | `true` by reference to A.1:5.1: constituents, assembly, reidentification, pumping characteristics of the assembly, larger-system compatibility, and acting eligibility pass. | The pump remains the subject of the repair through seal replacement. Use the isolation rule and the actual connections to decide whether the larger assembly must be isolated too. |
+| `PumpKit-37` as a pump | `false`. The parts match those of the pump but lack the connections needed for pumping and installation as that pump. | The collection and its description remain available for inspection. |
+| `WorkshopController-9` | `unknown`. The box is visible. Its internal assembly, identity through changes and operating boundary remain unknown. | Obtain those facts before relying on this device as an acting controller. |
 | `Raven-17` | `true`: its skeletal, muscular, respiratory, nervous, wing, and feather constituents stand in obtaining biological part and organization relations; continuity of the same living raven through ordinary material turnover reidentifies it; flight and homeostasis are characteristics of the whole. Here `Aviary-3` is the stocked bird-care installation, whose enclosure, perches and resident birds are constituents. Its stocking rule admits a living raven if it can pass the gate, use the perch within its 5 kg load limit and remain the same individual through entry and exit. The keeper observed this 1.1 kg raven entering and leaving through the gate and perching there. Those observations identify a permitted assembly with this bird in it. Its physical organization is acting-eligible. |  |
 | `Engineer-4` | `true`: the embodied person has nervous, sensorimotor, metabolic, and musculoskeletal constituents under obtaining organism relations; continuity of the same living person through ordinary cellular turnover and changes of job, clothing, or tools reidentifies `Engineer-4`, while replacement by another person does not; coordinated perception, movement, and self-regulation are characteristics of the whole. `BridgeInspectionTeam-2026` requires use of `Channel-BR4` for speech and `Harness-H2` without loss of personal identity. This person can use both and remains the same through clothing and equipment changes. Their physical organization permits action. |  |
 | runtime whole `DispatchAgent-12` | `true` for this runtime whole: one runtime process, authoritative state carrier, control loop, and tool adapters stand in obtaining control, data, and tool-link relations; continuity of the declared process boundary and authoritative-state lineage reidentifies the same running instance, while a separately initialized lineage does not; dispatch behaviour belongs to the whole. `DispatchPlatform-DP4` requires `DispatchInput-v3`, `ToolPort-v2` and a reconnect that preserves authoritative-state lineage. The process input and adapters match, and the instance reconnects with that lineage intact. Its running organization permits action. Code or a model file is another object. | To decide what this instance can still do after reconnecting, use §4.6. |

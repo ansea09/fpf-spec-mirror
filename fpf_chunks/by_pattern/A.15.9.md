@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.9.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.9 — Use or Request a Bounded Result from Another Practice"
-line_start: 37665
-line_end: 37904
+line_start: 37932
+line_end: 38171
 dependencies:
   - "A.10"
   - "A.13"
@@ -140,9 +140,9 @@ For each failure set B of size at most k, let n count candidates with that set a
 
 Keeping fewer leaves an omission short of substitutes even if we keep all d. Process groups by increasing set size. If all d were kept, the count suffices. Otherwise a previous omission among them already has f + 1 substitutes. All work here too.
 
-**Which losses can occur together?** If we cannot drop exactly B(x) or cannot lose its substitutes together, the necessity argument can fail (§5.1, [A.16 §5.2](https://fpf.tools/A.16:5.2)). For each permitted combination of changes, list the original candidates that would still qualify and survive. Where the list is nonempty, keep at least one of its members. This suffices if the recipient can identify and use one in time. For finite lists, meeting every inclusion-minimal list meets them all. Try different representatives together. The same candidate can serve several lists (C.18 §4.4.3). Use C.18 §4.4.1 for changes to the front after withdrawals.
+**Which losses can occur together?** If we cannot drop exactly B(x) or cannot lose its substitutes together, the necessity argument can fail (§5.1, [A.16 §5.2](https://fpf.tools/A.16:5.2)). For each permitted combination of changes, list the original candidates that would still qualify and survive. Where the list is nonempty, keep at least one of its members. This suffices if the recipient can identify and use one in time. If the recipient must name a survivor, first check what they will know (next paragraph). For coverage alone, consider just the nonempty lists. When each is finite, meeting every inclusion-minimal one meets them all. Try different representatives together. The same candidate can serve several lists (C.18 §4.4.3). Use C.18 §4.4.1 for changes to the front after withdrawals.
 
-**Who will know what changed?** If the recipient has to name one candidate, group the changes by everything the recipient can tell at that decision. Intersect the lists within each group where a choice is required. A candidate in the intersection serves throughout. Without one, even keeping every candidate fails to guarantee a choice. If a verdict of “none” is also due, distinguish an empty list from a nonempty one. Could the supplier name a qualifying survivor on the information available to them, or pass on the missing distinction (§5.1)? Choosing the best, preserving every answer or constructing new ones can require more (C.18 §4.4.3).
+**Who will know what changed?** If the recipient has to name one candidate, group the changes by everything the recipient can tell at that decision. Before pruning lists or choosing representatives, intersect the original lists for the changes in each group that require a candidate. Skip groups with no such demand. An empty intersection defeats the guarantee even with all candidates. Otherwise retain at least one member of each resulting intersection. If a verdict of “none” is also due, or naming a candidate when none qualifies is forbidden, the recipient must also be able to tell an empty list from a nonempty one. Could the supplier name a qualifying survivor on the information available to them, or pass on the missing distinction (§5.1)? Choosing the best, preserving every answer or constructing new ones can require more (C.18 §4.4.3).
 
 #### A.15.9:4.4 - Separate recognition from assurance
 
@@ -226,7 +226,7 @@ A use conforms only when the checks needed by its claimed result pass:
 9. A supported result, bounded objection, and blocker are all usable returns; an approval-looking label cannot erase a blocker.
 10. What changes, alone or together, would reopen the decision? Check omissions against the original range. Which substitutes could disappear together?
 
-**Recognition check.** Give a reader a request that mentions only a department, document, approval or tool. Can the reader establish what the result will be used for or identify what is still missing? Let the reader consult the relevant records. Keep the available answer, likely benefit and cost the same across two cases. In one the agreement requires a new examination. In the other a further inquiry is optional. Can the reader tell who may decide, what remains due and whether the optional inquiry is worthwhile? To observe independent recognition, leave the reader to discover the difference from the records before you point it out.
+**Recognition check.** When a request names only a department, document, approval or tool, trace it through the records to the work it serves or identify the missing link. Hold the available answer, expected benefit and cost fixed. Under an agreement requiring a new examination, identify who owes it and who can change the agreement. If it is optional, identify who may decide and weigh the gain against the full burden (§4.1, step 3). To establish whether someone noticed that distinction unaided, look for their use of the records before a hint. If a fresh observation is needed, leave the distinction for them to find.
 
 **Assurance check.** For consequential reliance, ask which domain Method, evidence, source edition, independence or conflict condition, authority, acceptance rule, applicability window, and stop are required. Missing assurance narrows or blocks reliance; it does not erase a separately identified source or result.
 

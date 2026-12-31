@@ -6,12 +6,12 @@ section_id: "A.6.B:11"
 section_title: "Common Anti‑Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.B/A.6.B__013_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.B — Boundary Norm Square (Laws / Admissibility / Deontics / Work‑Effects)"
   - "A.6.B:11 — Common Anti‑Patterns and How to Avoid Them"
-line_start: 17714
-line_end: 17724
+line_start: 17885
+line_end: 17895
 dependencies:
   - "A.10"
   - "A.2.3"
@@ -58,6 +58,7 @@ keywords:
   - "conflict claims"
   - "direct obtaining conditions"
   - "entry predicates"
+  - "establish the separate relation under §5.3"
   - "evaluated findings"
   - "finding"
   - "individual institution"
@@ -66,7 +67,7 @@ keywords:
   - "observable effects and evidence"
   - "observed condition or support relation it reports"
   - "or (iii) assert evidence existence or measurement outcomes (those are E-*)"
-  - "or (iii) assign responsibility or enforcement (that is D-*)"
+  - "or (iii) impose a duty to enforce the gate (that is D-*). For responsibility"
   - "or MAY) as operators inside the law or definition itself"
   - "responsibility"
   - "then establish the E result under its own predicate"
@@ -79,7 +80,7 @@ keywords:
 
 | Anti‑pattern                 | Symptom                                            | Why it fails                                                | Repair (square‑consistent)                                                                  |
 | ---------------------------- | -------------------------------------------------- | ----------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| **Gate‑as‑law**              | Preconditions written as “laws”                    | Confuses law and admission condition; breaks substitution | Move to `A-*` in the canonical source of the admission rule (`Mechanism.AdmissibilityConditions` for a mechanism); reference `L-*` terms.                  |
+| **Gate‑as‑law**              | An admission rule presented as a law                    | Confuses law and admission condition; breaks substitution | Use §5.2 to distinguish the scope of a declaration from an entry condition. Put the entry condition in `A-*` in the canonical source of the admission rule (`Mechanism.AdmissibilityConditions` for a mechanism). Reference `L-*` terms.                  |
 | **Deontics in predicates**   | “MUST” inside definitions or gates                 | Confuses governance with truth or admissibility                | Rewrite the definition or gate as `L-*`/`A-*`; add a generic `D-*` prescription or an independently established individual-duty claim when current. |
 | **Unresolved duty bearer** | “The API promises” is used for an individual duty without its actual bearer and commitment | The institutional claim cannot be settled from the interface wording | Recover the policy and generic prescription, or the actual bearer and separately obtaining `U.Commitment` when an individual duty is claimed. Keep measured property (`E-*`) and metric definition (`L-*`) separate; use `A.6.C` when ambiguity changes interpretation or use. |
 | **Unestablished operational-result guarantees** | An asserted p95 result lacks its actual evaluation | The operational-result claim lacks the basis needed to settle it | Use `A.6.C:4.3` when the guarantee's meaning is ambiguous. For an operational result, state the actual Work, evaluation, or observation, predicate and object, scope/window, and result; if that basis is absent, leave the result unestablished. Add A.10 support and a `D-* → E-*` link only when the receiving reliance and duty claims need them. A carrier-existence observation alone does not complete the measured claim. |

@@ -6,12 +6,12 @@ section_id: "C.2.2a:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.2a/C.2.2a__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.2.2a — Language-State Chart over U.CharacteristicSpace"
   - "C.2.2a:4 — Solution"
-line_start: 60042
-line_end: 60106
+line_start: 60313
+line_end: 60377
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -88,7 +88,7 @@ Identify the edition, relevant readings and grounds (§0). Mark a consequential 
 A formality profile contributes one slot per selected Characteristic. A justified local summary can supply a single slot (C.2.3). Name any further reading the action uses. Formality alone settles neither closure nor routing. Assess source and use relations independently of the publication face, and representation factors independently of articulation.
 
 #### C.2.2a:4.7 - Position versus publication form
-Identify the expression or component whose properties supplied each reading, and the expression in which the assessor reports it. Reformatting the assessment table can preserve every reading about the earlier alert. Rewriting the alert can change its articulation even if the assessor uses the same table. Check the affected facet on the changed expression. The table can follow a reusable publication form, including an MVPK face, and its carrier can be identified under E.24.PUB. A subsequent publication has to satisfy the conditions of its receiving pattern.
+Identify the expression or component whose properties supplied each reading, and the expression in which the assessor reports it. Reformatting the assessment can leave its subject and all readings unchanged. Rewriting the assessed expression can change how explicitly it states its claims even if the assessor uses the same table (§13.2). Check the affected facet on the changed expression. The table can follow a reusable publication form, including an MVPK face, and its carrier can be identified under E.24.PUB. A subsequent publication has to satisfy the conditions of its receiving pattern.
 
 #### C.2.2a:4.8 - Threshold publication discipline
 For a move or endpoint entry, state each chart condition on its slots. Who selected the properties, who set the threshold, who implemented the comparison and who relied on its result? Trace each choice that matters to the change (A.15 §4). A service may have applied a rule its operator cannot change.
@@ -105,7 +105,7 @@ Apply the receiving rule. Does the position meet the threshold, fail it or leave
 
 **If all I have is “ready”, what can I still decide?** Ask who issued that verdict. Look for the instructions or program in use then, the cases they covered and any exceptions the issuer could make. For each possible rule, work back from the verdict. Could it indicate the chart test alone, a decision also requiring permission, or a default when information was missing? Include each way the issuer could have produced this verdict. Hold that report fixed. Which positions and use conditions could have produced it? Establish that some admissible position and conditions fit the report. For a new question, see whether one answer or action, with the required grounds, works throughout that range (C.39 §4.3.4).
 
-Keep the expression and its assessment conditions fixed. A pass under a stronger condition settles a weaker one. Failing the weaker rules out a pass under the stronger. Does a pass carry over in the other direction? Try satisfying the earlier condition while leaving the new one unmet. If you can, the earlier pass alone cannot settle the new test. To know which explanations remain open, recover the alternatives and what settled them (C.2.5 §4.5). Permission to reopen depends on the governing rule.
+Keep the expression and its assessment conditions fixed. A pass under a stronger condition settles a weaker one. Failing the weaker rules out a pass under the stronger. Does a pass carry over in the other direction? Try satisfying the earlier condition while leaving the new one unmet. Such a case rules out inferring a new pass from the earlier pass alone. Could the earlier pass also occur with the new condition met? If both outcomes fit the evidence, the new verdict is open. If no such joint pass is possible, the new test fails. To know which explanations remain open, recover the alternatives and what settled them (C.2.5 §4.5). Permission to reopen depends on the governing rule.
 
 **What should I ask for while the assessor is available?** For reports on sets of mandatory properties, use C.29.PO §4.2.4 to find which properties still need checking. Seek a distinction the assessor can actually supply. If even the full profile leaves the same difficulty, try holding it fixed and varying access to evidence, tools or an opportunity to act (C.2.6 §4.1.1). To change how the next variant is built and checked, continue with C.2.3 §4.5.
 

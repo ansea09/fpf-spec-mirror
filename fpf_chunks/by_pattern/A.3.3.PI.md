@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.3.PI.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.3.PI — Retain the Information Needed for Prediction"
-line_start: 14728
-line_end: 15017
+line_start: 14897
+line_end: 15186
 dependencies:
   - "A.3.3"
   - "A.3.3.CC"
@@ -74,7 +74,7 @@ State what the proposed description retains: present readings, model coordinates
 
 #### A.3.3.PI:4.2 - Compare situations merged by the description
 
-If you have yet to choose a summary, try retaining just the quantities or readings the immediate question names. Trace how those values are obtained, timed and combined in this or any proposed summary. Try changing something the summary leaves out, such as where the parcels announced early arrived (§5.4), while keeping the summary and all known conditions fixed. Look for two admitted states or histories with the same retained description. Keep the rule, input conditions and future question fixed. Derive their relevant continuations. Different answers defeat exact recovery. With absolute error at most ε, intersect the intervals from each possible answer minus ε to that answer plus ε. Any admissible estimate in the intersection works throughout. For a real quantity take the supremum of the lower endpoints and the infimum of the upper ones, or use bounds that settle the choice.
+If you have yet to choose a summary, try retaining just the quantities or readings the immediate question names. Trace how those values are obtained, timed and combined in this or any proposed summary. Trace the requested result back through the rule of change. Try varying a quantity used in that calculation whose value the summary leaves open, keeping the summary and all known conditions fixed. Look for two admitted states or histories with the same retained description. Keep the rule, input conditions and future question fixed. Derive their relevant continuations. Different answers defeat exact recovery. If the law itself is in doubt, compare the predictions of the admissible models separately. They can agree on the frequency of every report but differ on what happens when a controller responds to it (§4.2.1, §5.4). With absolute error at most ε, intersect the intervals from each possible answer minus ε to that answer plus ε. Any admissible estimate in the intersection works throughout. For a real quantity take the supremum of the lower endpoints and the infimum of the upper ones, or use bounds that settle the choice.
 
 For a deterministic discrete model, let x be its state, u its input, F(x,u) the next state and z = r(x) the retained description. For a given z and u, take the admitted states x with r(x) = z that allow u. With none, the model has no such transition. Otherwise the update z' = G(z,u) is well-defined if r(F(x,u)) has the same value for every state in that group. Before choosing that input from z alone, check that it is available in every case still possible. To compute G, recover any compatible x that admits u, apply F and retain r of the result, or derive the update directly in z and u. Check whether the available inputs and resources permit that calculation. C.29.1 supplies the general comparison of operations under a representation change.
 
@@ -144,7 +144,7 @@ A learned predictor offers another construction. Train or select it for the outp
 
 Work a case through to the requested future result. Include a pair merged by the simpler description when one motivated the repair. Identify which retained information now changes the calculation.
 
-When readings are imperfect, propagate their stated uncertainty far enough to determine whether it changes the result. A reconstruction can amplify observation error even when the underlying equations have a unique solution. Parameter and input uncertainty require their own treatment; changing a sampling interval can change the update rule.
+When readings are imperfect, propagate their stated uncertainty far enough to determine whether it changes the result. For bounded errors, keep the values jointly compatible with the readings, error limits and law. Bound the requested output over those possibilities (§4.4). Even if the hidden values vary widely, the output may be precise enough (§5.1). A reconstruction can amplify observation error even when the underlying equations have a unique solution. Parameter and input uncertainty require their own treatment; changing a sampling interval can change the update rule.
 
 Check repeated use at its claimed horizon. A universally valid closed update can be iterated while its domain and input assumptions hold. A good fit over one observed step does not provide that result for an approximate predictor. Check the errors or bounds relevant to its use and shorten the horizon or change the account when needed.
 

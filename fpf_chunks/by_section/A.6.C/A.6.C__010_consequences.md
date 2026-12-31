@@ -6,12 +6,12 @@ section_id: "A.6.C:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.C/A.6.C__010_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.C — Contract Unpacking for Boundaries"
   - "A.6.C:9 — Consequences"
-line_start: 18298
-line_end: 18310
+line_start: 18469
+line_end: 18481
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -64,5 +64,5 @@ keywords:
 **Trade-offs and mitigations**
 
 * Unpacking and connecting claims takes time. For a wording repair, stop when the wording is clear for its use. For an order, settle the questions asked, including any separately requested facts or grounds, or identify what still prevents an answer. Keep a Claim Register entry when stable reuse, decision, audit, dispute or cross-face projection calls for it.
-* Some stakeholders prefer “one sentence contract”; mitigated by MVPK faces that present curated projections while keeping the underlying claim set coherent.
+* For a one-sentence account, use §4.4 to check which claims and choices the reader can still recover. Use an MVPK face when a separate presentation helps preserve the governing claims.
 

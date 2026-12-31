@@ -6,12 +6,12 @@ section_id: "C.36.P:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.P/C.36.P__002_use-this-when.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.36.P — Clarify Cultural-Evolution Wording for a Claim or Action"
   - "C.36.P:0 — Use This When"
-line_start: 112684
-line_end: 112726
+line_start: 113137
+line_end: 113179
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -70,7 +70,7 @@ The repair becomes a synonym swap. `Style` becomes `method`, `platform regime` b
 
 #### C.36.P:0.2 - What This Buys
 
-The first result is a short ordinary statement: what the expression means in this use and which pattern supplies the next needed definition or test. For example: `Here “platform” refers to the short-video recommendation System and to the visibility and recognition relations around it. The claim is that changes in those relations altered which dance variants were copied; use C.36 for the cultural-evolution case and C.18 only if archive retention is the next question.`
+State in ordinary words what the expression means here and what would settle the claim under that reading. If several readings fit, identify where they would give different answers (§4). For instance, a claim that a recommender changed which variants were visible calls for evidence about visibility. A claim that this changed what people copied also calls for evidence about transmission (C.36) and a causal comparison (C.28). See §5.1.
 
 Use C.36 for a cultural-evolution case. For a Method, Work, discipline, bridge, archive, pool, selected-set result declaration, publication, architecture, dynamics, measurement, choice, or refresh claim, use the pattern that defines or tests that claim.
 

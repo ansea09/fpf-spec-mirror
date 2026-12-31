@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.4.PFR.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.4.PFR — Pattern-Framework Relation and Edition Discipline"
-line_start: 119181
-line_end: 119657
+line_start: 119634
+line_end: 120110
 dependencies:
   - "A.10"
   - "A.6.0"
@@ -58,7 +58,7 @@ keywords:
 
 **Begin with the assertion.** With only two passages, try using each for the same job. Trace a step in that job to what it needs. Compare what each passage supplies with the rule for accepting it (§§3.1, 3.3, A.6.P §4.1). State the subject assertion in ordinary C.2.1 form. Name the subject or claim, identify the relation function and the ClaimGraph that defines or constrains it, and give the polarity and current fact or condition. If two passages appear to set the same rule, compare their contributions (§3.1). Stop there if the assertion answers the question. A maintainer or tool may need a standard record (§3.2). For a question about the premise or criterion actually used, establish the use under §3.5 even if nobody needs a record. For a requested family of bases see §3.6.
 
-**Primary object.** One already identified subject assertion, optionally represented by one `PatternFrameworkRelationRecord@Context` for a named framework-maintenance use.
+**Primary object.** A subject assertion to establish or reuse, optionally represented by one `PatternFrameworkRelationRecord@Context` for a named framework-maintenance use.
 
 The assertion, relation row, pattern description, relation kind or occurrence, framework edition, publication occurrence, form, carrier, access route, source use, Work, evidence, assurance, and currentness result remain distinct.
 
@@ -100,7 +100,7 @@ Calling two patterns “related” can hide which rule an author would have to r
 
 ### E.4.PFR:3 - Solution
 
-Select the lightest lane that changes the named receiver's next action. Extra structure alone does not make a representation better.
+Select the lightest form that answers the receiver’s question or supports the next action. Use §3.1 to establish the assertion, §3.5 to identify a premise or criterion actually used, and §3.6 for the specified questions about possible bases.
 
 #### E.4.PFR:3.1 - Lane 1: ordinary subject assertion
 
@@ -112,7 +112,7 @@ A pattern identifier, heading, field, file or other carrier may help locate that
 
 If both still appear to set the rule for this use, suppose the passages diverge (E.9 §4.1). Under each proposal, which passage would guide a correction to the other? Where could a change to the rule originate? When would it take effect and which cases would a maintainer have to reconsider? If the two claims about what determines the rule cannot both hold, resolve that conflict in the architecture decision. Today's answers can agree while that dispute remains open. Defer only the change that depends on its resolution. If the rules themselves could require incompatible answers in an application, use A.7.2 §4.1.
 
-If no actual formal-premise use or criterion selection is claimed, omit Lane 3. In that case, stop after the subject assertion unless a named maintenance receiver needs Lane 2.
+Use Lane 3 (§3.5) for a claim about actual use of a formal premise or selection of a criterion. A request to establish which bases could suffice (§3.6) can stand on its own. When neither question arises, stop after the subject assertion unless a maintenance task needs a record (§3.2).
 
 Create no PFR row, actual-use predicate assertion, candidate universe, basis analysis, scope/time placeholder, edition pin, witness wrapper, evidence or assurance result, accepted-use record, or relation occurrence merely to make the sentence look complete.
 
@@ -332,7 +332,7 @@ A direct C.2.1 assertion always precedes optional PFR representation. The select
 
 Neither representation can provide circular evidence for its own semantics.
 
-After each assertion, ask which named next action consumes more structure. If none, stop. At a stop there is no pattern for the next question. When reconsideration is needed, state the condition or question and name a candidate pattern whose entry accepts it. Do not model the pattern as receiver or destination.
+After each assertion, check whether the question is answered, including any separate inquiry under §§3.5–3.6. Stop once it is answered and no further form is needed for the named use. At a stop there is no pattern for the next question. When reconsideration is needed, state the condition or question and name a candidate pattern whose entry accepts it. Do not model the pattern as receiver or destination.
 
 ### E.4.PFR:4 - Archetypal Grounding
 
@@ -485,7 +485,7 @@ The fourth drift is to mistake definition, citation, evidence, or later sufficie
 | Generated graph as authority | A search or graph artifact decides relation meaning. | Apply C.35 when the exact generated or discovered result is to inform architecture work, and test the exact subject predicate independently. |
 | Callable route as dependency | A skill, endpoint, or assistant integration is treated as framework dependency, method order, permission, or Work. | State only the exact bounded access relation. Keep runtime/tool/work/currentness claims separate. |
 | Source prose as basis truth | "supports" is read as formal-premise use, evidence, or sufficiency. | Separate the source contribution and its bounded use from actual-use predicates, evidence, and candidate evaluation. For a contribution from a SoTA pack, use its G.2 source-use account. |
-| Silent conflict winner | One sufficient base overwrites another in the same cell. | Preserve both and record pairwise conflict. Return `established-conflict` and open bounded E.9. |
+| Silent conflict winner | One established basis displaces another in the same cell without checking their consequences. | Retain both. For a required overlapping pair, identify what follows from each for the same use. Where the consequences are demonstrably incompatible, return `established-conflict` and open the bounded E.9 question. Otherwise use §3.6, including its provision for unresolved pairs. |
 | Analysis as permission | A compatible or established family is treated as authorization or reliance. | Use the separate A.10/B.3 and authority/permission claims required by the attempted use. |
 
 ### E.4.PFR:8 - Consequences

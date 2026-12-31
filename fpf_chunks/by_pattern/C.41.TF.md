@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.41.TF.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.41.TF — Construct a Checklist Template That Preserves Its Questions"
-line_start: 108902
-line_end: 109075
+line_start: 109245
+line_end: 109418
 dependencies:
   - "C.37"
   - "C.41"
@@ -57,7 +57,7 @@ C.37 selects a representation for one receiving use. Here the construction binds
 
 Take the selected questions and coverage from C.41 or another adequate source. Which subjects, criteria and references do several questions share? State each shared condition where users can see which entries it governs. Keep other conditions with their questions.
 
-Adapt the subjects, conditions and questions to the work as well as using the words its practitioners know. Which things do they follow? What change in each would call for action, and by whom? A local distinction can require splitting a question. A change in what counts as satisfactory calls for reconsidering the criterion before carrying an answer across. Where the meaning remains uncertain, try the question with its intended recipient and ask what they take the answer to establish and what, if anything, they would do with it. Where interpretations differ, trace each back to the work. Show which observation or rule warrants the intended reading and how to find it. If that takes a longer explanation, put the relevant instruction within reach of the user.
+Adapt the subjects, conditions and questions to the work as well as using the words its practitioners know. Which things do they follow? What change in each would call for action, and by whom? A local distinction can require splitting a question. A change in what counts as satisfactory calls for reconsidering the criterion before carrying an answer across. For each plausible reading, derive what the same answer would establish and what, if anything, the recipient could do with it. Trace any consequential difference back to the work. If the recipient’s own interpretation matters and remains unknown, ask them. Show which observation or rule warrants the intended reading and how to find it. If that takes a longer explanation, put the relevant instruction within reach of the user.
 
 **Resolve a heading from the decision it serves.** What relation to the work does the recipient need to know? For a participant, distinguish who may act, who was assigned, who can perform and who actually did the work. If the form requests a name, say which relation that name is meant to establish (§5). For a document, distinguish an input to the work from a basis for judging its result. Recover the intended relation from the governing terms and the work. Where those leave it open, consult a knowledgeable participant. If one person’s interpretation matters, obtain it from that person. If the participants must agree what to follow and who will act, obtain that agreement. Being able to predict their answers does not settle whether they agreed. If the assignment itself must change, return to the practice that can change it.
 
@@ -99,7 +99,7 @@ Before combining actions in one control, find out what entering an answer does i
 
 One answer can contribute to several decisions. Follow each use from the answer to what the recipient must do. Where an outline would hide one connection, expose it with a cross-reference or relation table.
 
-Where interpretation of the answer forms is in doubt, replay answers that could change what the recipient can conclude, explain or do, including a supported negative or an unresolved answer where users need them. If the intended recipient's interpretation remains uncertain, ask someone who will use the form in those conditions to recover the question, say what the answer establishes and decide what, if anything, to do next. Use that response to locate the missing explanation. Compare the repair's benefit with preparation, answering and maintenance effort. Return a missing answer distinction to the template, a question that asks about the wrong condition to selection, and an inaccessible observation to C.41.OF. To find where the difficulty arose, fill one entry together during the work. Did the difficulty come from the rule for doing the job, the way the form expresses it or the way the user has to reach it? Correct the part responsible. If the user had help with that entry, try another without that help before concluding that the user can work alone.
+Where the answer form is in doubt, follow the permitted entries through the transformation above. Include a supported negative and an unresolved answer where needed. What may the recipient conclude, explain or do from each? Trace any difficulty back to the rule for the job, the way the form expresses it or how users reach it. Return a missing answer distinction to the template, a question about the wrong condition to selection, and an inaccessible observation to C.41.OF. If actual interpretation matters, use evidence from comparable work. Where a difficulty remains unexplained, ask an intended user to recover the question and explain any next action from the entry. Filling an entry together can reveal a missing instruction. To judge unaided use, look for work before help or, if needed, a further independent attempt. Compare the repair’s benefit with preparation, answering and maintenance effort.
 
 When transfer changes the speaker or recipient, recover relative references through [FPF A.6.P.RI](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a6pri---recover-agent-relative-references-for-action). What will each term refer to for the next user? Check the question's associations after the change even when its words are unchanged (§5).
 
@@ -133,7 +133,7 @@ If entries are recorded at 10:12, that time describes the recording. A split vie
 
 **Did assembly finish in time (§4.2)?** It was planned for 10:06. A courier needs to know if the set was assembled by 10:08, inclusive. The packer saw it still loose at 10:05 and assembled at 10:10. Assume it started loose and stayed assembled once packed. The packer enters both observations at 10:12. Assembly at 10:07 and assembly at 10:09 fit the same entries and call for different answers. Keep “assembled at inspection” and “assembled by the deadline” separate. If a dated seal record establishes that packing finished at 10:07, it settles the second question too. Now allow reopening. The seal record can still settle whether the set was ever assembled by the deadline. Check separately whether it was ready at collection.
 
-An assembly row copied from the wording row could still show all three positive verdicts. For a fresh test, leave the set unpacked while the wording still matches. A truthful view now shows a positive wording comparison and a negative assembly observation. The packer assembles the set if assembly is due. A request for its current state may require only the report. This contrast tests one copying error. Apply §4.3 to the rest of the permitted entries.
+An assembly row copied from the wording row could still show all three positive verdicts. Consider a permitted entry for a set still unpacked although the wording matches. A truthful view now shows a positive wording comparison and a negative assembly observation. The packer assembles the set if assembly is due. A request for its current state may require only the report. This contrast tests one copying error. Apply §4.3 to the rest of the permitted entries.
 
 Suppose a mark in the app also notifies the printer and releases the file. A truthful “matches v3” answer does not, by its meaning alone, select distribution of v3. Give the authorised person a separate release control when the decision remains theirs (§4.3).
 
@@ -142,7 +142,7 @@ For an AI-assisted importer, a template can ask for an observed catalogue before
 
 ### C.41.TF:6 - Bias-Annotation
 
-A form convenient for its author may be difficult on a phone, inaccessible to a participant or opaque to an AI tool. Colour can supplement but cannot carry the only answer distinction. Specialist abbreviations and apparently obvious dates deserve testing with intended users.
+A form convenient for its author may be difficult on a phone, inaccessible to a participant or opaque to an AI tool. Colour can supplement but cannot carry the only answer distinction. Expand abbreviations by the conventions available to the recipient. Match each date to the event it concerns. Where two readings fit and change the action, supply the missing distinction (§§4.1–4.3).
 
 Recorded evidence privileges what can be captured. Allow a relevant conversation or observation to contribute. An empty attachment field does not invalidate that contribution.
 
@@ -177,7 +177,7 @@ Editable text and tables are useful when people adapt, transpose or split the ai
 
 ### C.41.TF:11 - SoTA-Echoing
 
-When is a local form worth maintaining alongside a shared checklist? **Adapt** Anatoly Levenchuk’s *Methodology* (R7, ch. 5, on transposing tables and tracking work). A heading can supply the common question, a row its answers for one subject. When the time of reaching a state matters, preserve it or the best supported bounds on it. In §§4.1–3 combine this with *Systems Management* (R10, ch. 7 on designing cases with practitioners, ch. 9 on making answers available to colleagues). Identify the local change of state and the action it calls for. Agree who follows it. Try a first entry together. Retain shared meanings and give recipients another view where their work requires one.
+When is a local form worth maintaining alongside a shared checklist? **Adapt** Anatoly Levenchuk’s *Methodology* (R7, ch. 5, on transposing tables and tracking work). A heading can supply the common question, a row its answers for one subject. When the time of reaching a state matters, preserve it or the best supported bounds on it. In §§4.1–3 combine this with *Systems Management* (R10, ch. 7 on designing cases with practitioners, ch. 9 on making answers available to colleagues). Identify the local change of state and the action it calls for. Agree who follows it. Trace what a first entry would establish for each participant. Work through it together where local knowledge or coordination is still needed. Retain shared meanings and give recipients another view where their work requires one.
 
 Keep one master form when it already serves everyone and costs less to maintain. Independent copies can be cheaper for a single occasion. For a reusable view, §4.3 follows the transformation across all permitted entries. In §5 transposition brings subject and answer together on a small screen. Deriving several frequently updated views from one source can justify setup costs that a single occasional copy would never recover.
 

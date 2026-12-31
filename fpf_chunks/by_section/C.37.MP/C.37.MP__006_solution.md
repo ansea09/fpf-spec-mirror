@@ -6,12 +6,12 @@ section_id: "C.37.MP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MP/C.37.MP__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.37.MP — Maintain a Method Representation Profile"
   - "C.37.MP:4 — Solution"
-line_start: 95140
-line_end: 95206
+line_start: 95442
+line_end: 95508
 dependencies:
   - "A.10"
   - "A.3.1"
@@ -28,7 +28,7 @@ C.37 completes representation selection for one receiver and action. Use that co
 
 To build the profile, start with the current MethodDescription or candidate account. Follow who prepares, performs, supports, assesses or changes the work. Look for an earlier decision whose result another participant or that same person will need later. Compare the ways the result can reach them and the grounds they will need at that point. For each receiver/action pair, recover its subject results and complete the applicable `C.37` selection. Then relate the uses through shared source claims, unlike omissions, edition relations, correspondences and keep-separate decisions.
 
-Existing claims and matching observations can suffice; carry out any commissioned trial. For an additional trial, weigh what it could establish for these uses against the effort and displaced work (§4.1, step 8). Retain the complete basis where later profile use needs it, without a second C.37 copy.
+First establish what follows from each account with its user’s stated preparation (§4.4). Carry out any commissioned trial. For a question about actual use, check existing work before weighing the benefit of another observation against its cost (§4.1, step 8). Retain the complete basis where later profile use needs it, without a second C.37 copy.
 
 **Local mantra.** *What must each user establish, decide or do? Which claims do their tasks share? What can each leave out? When one instruction changes, which results can the others still use?*
 
@@ -43,9 +43,9 @@ Existing claims and matching observations can suffice; carry out any commissione
 7. **Recover supporting subjects before relating their accounts.** Preserve WorkPlan, Work, Method, result, and other subject statuses. Use `A.15.6` when project, process, or case wording leaves the subject unclear. Accounts of one independently admitted Work retain that same subject; accounts of different subjects remain separate epistemes with only the needed correspondence relations.
 
     Each claimed view needs its own `E.17.0` conformance result. Either arrangement may inform the same action under `C.37`; common subject identity alone neither permits co-use nor creates a multi-view family. Another action belongs in another row.
-8. **Resolve the live user-action question.** Direct inspection or an applicable earlier observation can settle the profile question. Carry out any separately commissioned user trial under its specified conditions. When deciding whether to add a trial, weigh the uncertainty it can resolve about use, interpretation or information loss against its design, participant time, interpretation and the work it would displace.
+8. **Resolve the live user-action question.** With the rules, knowledge and help available for each use, show how to obtain the required result and grounds, including when to stop. Compare the permitted choices under each account (§4.4). If the same available information fits cases requiring incompatible moves, identify the missing distinction. A correct response on one case leaves that loss possible.
 
-    For a commissioned trial, use the participant, task and conditions it specifies. For an additional probe, choose a participant and a task that can settle the open use question. Have the participant retrieve the claim, interpret a distinction, perform an action or apply a stop as relevant, with the support expected in use. Report what that participant did under those conditions. A representative reader can expose a lost distinction. To assess a designated receiver's own performance, establish what that receiver can do. Return a defect to A.3.2.DE, C.37, the direct subject or receiving-result owner, A.15.8.MS, or the owning Method decision.
+    For a commissioned trial, use the participant, task and conditions it specifies. For a question about actual performance, look for earlier work under matching conditions. Add a trial only if it can resolve a remaining question that matters enough to justify design, participant time, interpretation and displaced work. Have the relevant participant retrieve the claim, interpret a distinction, act or stop with the support expected in use. Report what that participant did. If a mistake suggests a missing distinction, check it against the account in step 8. For a designated receiver’s performance, use evidence about that receiver. Return a defect to A.3.2.DE, C.37, the direct subject or receiving-result owner, A.15.8.MS, or the owning Method decision.
 
 #### C.37.MP:4.2 - Record the Result
 
@@ -60,7 +60,7 @@ Use this shape when a later use needs the profile retained. Its applicable disti
 | use claim | The claim this action would carry from that result. |
 | evidence and reliance | Optional A.2.4 first-use classification; source, support and direct use relation required for reliance. Reuse or obtain A.10's path and disposition when its account is needed, retaining any currentness or stop condition material to that use. |
 | receiving conditions and result | Conditions that the receiving rule imposes on the stated contribution, including any required gate, permission or authorization; the eventual choice, acceptance, task or domain result when it is asserted or consumed by the next action. |
-| exposure and loss | What stands out, which instructions, observations, distinctions and reasons each recipient can recover and the consequences for that use of anything omitted, withheld, changed or uncertain. |
+| exposure and loss | What the presentation highlights directly, which instructions, observations, distinctions and reasons each recipient can recover and the consequences for that use of anything omitted, withheld, changed or uncertain. |
 | row disposition | `select`, `decline`, or `unresolved` for this action, with any narrowed use. |
 | status boundary | Method, candidate account, MethodDescription, WorkPlan, Work, representation, view, publication, structure, reliance, and receiving-result statuses preserved. |
 | return | Supported current result and basis, failure owner and correction target where needed, and reconsideration trigger; user-action observations only when obtained, with their limits. |
@@ -68,7 +68,7 @@ Use this shape when a later use needs the profile retained. Its applicable disti
 
 #### C.37.MP:4.3 - What Changes in Practice
 
-Practitioners stop asking one artifact to be the Method for every user and stop treating a profile as authority by colocation. A performer can receive an action-and-stop representation, an assessor an evidence-and-limit representation, and a method engineer a comparison or variation representation. Each row shows its own direct basis and permitted use, while the Method profile shows how those unlike selections return to one current source account.
+Practitioners stop asking one artifact to be the Method for every user and stop treating a profile as authority by colocation. Two readers can reach the same conclusion while only one needs to know how to recover after a stop. Compare the steps each must take before deciding what can be left out (§4.4). A performer can receive an action-and-stop representation, an assessor an evidence-and-limit representation, and a method engineer a comparison or variation representation. Each row shows its own direct basis and permitted use, while the Method profile shows how those unlike selections return to one current source account.
 
 #### C.37.MP:4.4 - Build the correspondence that a receiving use needs
 

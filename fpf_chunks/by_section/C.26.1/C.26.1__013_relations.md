@@ -6,12 +6,12 @@ section_id: "C.26.1:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.1/C.26.1__013_relations.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.26.1 — Probe-Coupled Boundary Interaction"
   - "C.26.1:12 — Relations"
-line_start: 74865
-line_end: 74870
+line_start: 75142
+line_end: 75147
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -43,5 +43,5 @@ keywords:
 
 - Builds on: `C.26`, `A.6`, `A.6.B`, `A.6.P`, `F.9`, `A.15`, `C.16`, `A.10`, `B.3`, `C.25`, `A.1.1`.
 - Coordinates with: `C.26.2` when the interpreted output contributes evidence about how parts of a collective acted together; `C.26.3` when the boundary interaction changes a viability envelope.
-- Use §4.3 to recover the earlier division of work. In §5 the workshop changes how incidents are handled and §5.1 compares the resulting evidence with reports that record existing practice.
+- Use §4.3 to recover the earlier division of work. For the interpretation of a reading use §4.4. Check whether selection alone can explain different results in different orders (§4.4.1). When a prediction guides action, distinguish stability on the resulting data from performance under another deployment (§4.8). See §5 for the limits of a new agreement as evidence of prior practice, and §§5.1–5.2 for applications of these comparisons.
 

@@ -6,12 +6,12 @@ section_id: "A.6.CO.ST:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO.ST/A.6.CO.ST__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.CO.ST — Coordinate Through the Work Itself"
   - "A.6.CO.ST:4 — Solution"
-line_start: 18726
-line_end: 18757
+line_start: 18897
+line_end: 18928
 dependencies:
   - "A.3.3.TR"
   - "A.6.CO"
@@ -47,13 +47,13 @@ Now try to finish using only the resulting local rules. A move may have looked s
 
 #### A.6.CO.ST:4.3 - What if several respond, or nobody finishes?
 
-Let several contributors notice the same opportunity before anyone acts. Try the possible orders and overlaps. Can their contributions stand together? Does acting twice still give an acceptable result? If not, divide the work differently or [make checking and taking the remaining opportunity indivisible](https://fpf.tools/A.3.3.TR:4.1). Clearing a mark cannot recall a response already under way. Check what can still take effect, including after someone else takes over.
+Suppose several contributors notice the same opportunity before anyone acts. Try the possible orders and overlaps. Can their contributions stand together? Does acting twice still give an acceptable result? If not, divide the work differently or [make checking and taking the remaining opportunity indivisible](https://fpf.tools/A.3.3.TR:4.1). Clearing a mark cannot recall a response already under way. Check what can still take effect, including after someone else takes over.
 
-Interrupt the work just after someone takes it. How could another contributor now find the unfinished part and resume it without undoing what matters? A claim that hides unfinished work needs a way to lapse or be released, with protection against late action by its former holder.
+Suppose the work stops just after someone takes it. Trace what remains visible and available to a successor. How could another contributor now find the unfinished part and resume it without undoing what matters? A claim that hides unfinished work needs a way to lapse or be released, with protection against late action by its former holder.
 
 For the finite job each addition reduces the number still required. To conclude that it finishes, establish also that in every unfinished situation a further allowed addition will actually occur. Account for who visits, what they can do and what may keep them waiting. For work that can be undone, [test the repeated corrections together](https://fpf.tools/A.6.CO.FIX:4). For continuing work ask instead which opportunity must keep recurring, and what restores it.
 
 #### A.6.CO.ST:4.4 - Determine what made the difference
 
-To improve coordination, distinguish making the next act possible from making it more likely to be noticed. Where feasible, change what can be noticed while keeping the act available, then change access while retaining the cue. Compare encounters, attempts and completions, including unattended work. If the two cannot be varied separately, test feasible combinations. [Establish what was actually used](https://fpf.tools/C.26.2:4.3.1) before attributing a response to the trace.
+To improve coordination, distinguish making the next act possible from making it more likely to be noticed. From the approach, the timing and the local rules, derive what a contributor could notice and do (§4.2). For an effect on actual behaviour, first look for records of encounters, attempts and completions, including unattended work. Compare differences in visibility at fixed access and in access with the cue retained, or feasible combinations if the two cannot vary separately. Seek new observations only where the remaining question matters and the comparison could resolve it. [Establish what was actually used](https://fpf.tools/C.26.2:4.3.1) before attributing a response to the trace.
 

@@ -6,12 +6,12 @@ section_id: "A.16.1:14"
 section_title: "Authoring and Practitioner Checks"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.16.1/A.16.1__015_authoring-and-practitioner-checks.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.16.1 — PreArticulationCuePack: Preserve an Early Cue Before Choosing Its Use"
   - "A.16.1:14 — Authoring and Practitioner Checks"
-line_start: 39686
-line_end: 39706
+line_start: 39953
+line_end: 39973
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -39,7 +39,7 @@ keywords:
 ### A.16.1:14 - Authoring and Practitioner Checks
 
 #### A.16.1:14.1 - Author prompt
-Try to show another person what stood out, using the material they will have. Remove one observation and try again. If the recipient can no longer recover the contrast, its grounds or a distinction that matters to the inquiry, keep the observation or a usable way to recover it. Check proposed omissions together (§19.2). A cue pack should answer four questions:
+Use the observations, references and ways of comparing them that the recipient will have. Derive what stands out and why it is worth keeping. Set one observation aside. Could the same remaining material support different accounts of the contrast or its grounds (§4.1)? If that changes what the inquiry needs, retain the distinguishing evidence or a usable way to recover it. Check proposed omissions together (§19.2). A cue pack should answer four questions:
 
 - what is being preserved?
 - why is it worth preserving now rather than losing it?

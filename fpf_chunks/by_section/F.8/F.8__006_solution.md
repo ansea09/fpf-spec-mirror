@@ -6,12 +6,12 @@ section_id: "F.8:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.8/F.8__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.8 — Mint-or-Reuse Decision for a Name"
   - "F.8:4 — Solution"
-line_start: 147751
-line_end: 147940
+line_start: 148207
+line_end: 148396
 dependencies:
   - "A.11"
   - "A.15"
@@ -69,7 +69,7 @@ Treat mint-or-reuse as a decision about an already recovered subject, not a vote
 3. the subject pattern that defines or tests that value or relation; and
 4. the proposed naming use.
 
-If the expression or use is missing, look at the instruction or citation the name must serve, or ask the requester for their proposed wording and use. When the wording is yours to devise, form a candidate from the distinction the reader needs in that sentence (F.18 §4.3). For an unsettled subject, use §0. To find the pattern that defines or tests it, use E.11.FIND. Try even a single candidate in the instructions and citations the readers will use. Can they still identify the right subject, distinguish its uses and find the grounds they need? Retain only treatments that preserve those distinctions. A local phrase may suffice.
+If the expression or use is missing, look at the instruction or citation the name must serve, or ask the requester for their proposed wording and use. When the wording is yours to devise, form a candidate from the distinction the reader needs in that sentence (F.18 §4.3). For an unsettled subject, use §0. To find the pattern that defines or tests it, use E.11.FIND. Try even a single candidate in the instructions and citations the readers will use. Using the conventions and references available there, follow each supported reading to the subject, the use and the grounds for it. Could a different subject or use still fit where the instruction requires a distinction? Retain only treatments that preserve those distinctions. A local phrase may suffice.
 
 **When is a maintained name worth the work?** Compare the same expected uses over the same period. Count the work of settling the name once, learning it for each new reader who needs it, resolving ambiguity at each use, and finding and revising affected uses at each change. Include the cost of moving existing users to a different name. A shared definition can spare many explanations while adding work to keep its references current.
 

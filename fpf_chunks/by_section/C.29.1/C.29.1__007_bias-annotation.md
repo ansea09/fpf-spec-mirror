@@ -6,12 +6,12 @@ section_id: "C.29.1:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.1/C.29.1__007_bias-annotation.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.29.1 — Mathematical Result Transfer"
   - "C.29.1:6 — Bias-Annotation"
-line_start: 80313
-line_end: 80323
+line_start: 80611
+line_end: 80621
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -29,6 +29,6 @@ keywords:
 
 **Bias toward exact answers.** Insisting on reconstruction of every source detail can hide a cheaper sufficient answer. Derive a bound over the compatible cases and compare it with the decision threshold. If the bound crosses the threshold, a tighter argument may still settle it. Establish which threshold outcomes the compatible cases can actually attain before claiming that both are possible.
 
-**Bias from machine-generated fluency.** An AI can produce a plausible mapping and a correct algebraic simplification while omitting the premise that connects them. Have the contributor perform one step in both accounts and justify the comparison over its claimed domain. Trace the result back to the original task. Try a counterexample by changing something the new account leaves out. Use subject expertise to assess an unfamiliar proof; a persuasive explanation does not settle its premises.
+**Bias from machine-generated fluency.** An AI can produce a plausible mapping and a correct algebraic simplification while omitting the premise that connects them. Take the operation the claim uses. Derive the result in both orders in §4.3 for an arbitrary allowed input, checking where each operation is defined. If a premise is missing, ask the contributor for its grounds. Trace the result back to the original task. Try a counterexample by changing something the new account leaves out. Use subject expertise to assess an unfamiliar proof; a persuasive explanation does not settle its premises.
 
 

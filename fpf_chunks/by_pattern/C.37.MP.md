@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.37.MP.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.37.MP — Maintain a Method Representation Profile"
-line_start: 95088
-line_end: 95346
+line_start: 95390
+line_end: 95648
 dependencies:
   - "A.10"
   - "A.3.1"
@@ -32,7 +32,7 @@ keywords:
 
 Use this pattern when a person, team or other system needs to work out whether one or more accounts of a Method or proposed method can serve several uses. One person may need a reminder while doing the work and a full explanation when learning to vary it. What must each be able to do with the material available at the time? Follow one step in their work back to the instruction, example or observation they would need (§4.1).
 
-The first useful result is one complete use selection in a Method representation profile. Name the Method or candidate status and source edition, receiver, action, needed Method claims, direct basis, applicable reliance and receiving conditions, material loss, disposition and return. Retain the complete C.37 group in its owning profile row when a later use needs it; an immediate sufficient selection needs no new record or standalone duplicate.
+Start with one complete use selection. To see what carries over, take a claim it uses and trace what another user, or the same user at a different step, needs from that claim (§4.4). Name the Method or candidate status and source edition, receiver, action, needed Method claims, direct basis, applicable reliance and receiving conditions, material loss, disposition and return. Retain the complete C.37 group in its owning profile row when a later use needs it; an immediate sufficient selection needs no new record or standalone duplicate.
 
 Use `C.37` or the applicable direct pattern and stop when only one action is current and no Method-specific cross-use profile is needed. Do not use C.37.MP to select representations for an arbitrary entity, format unchanged content, establish publication or access, or create a collection or selected structure. C.37.MP begins only when the missing result is the Method-specific organization of independently governed, use-bounded selections around one MethodDescription or candidate account.
 
@@ -79,7 +79,7 @@ C.37 completes representation selection for one receiver and action. Use that co
 
 To build the profile, start with the current MethodDescription or candidate account. Follow who prepares, performs, supports, assesses or changes the work. Look for an earlier decision whose result another participant or that same person will need later. Compare the ways the result can reach them and the grounds they will need at that point. For each receiver/action pair, recover its subject results and complete the applicable `C.37` selection. Then relate the uses through shared source claims, unlike omissions, edition relations, correspondences and keep-separate decisions.
 
-Existing claims and matching observations can suffice; carry out any commissioned trial. For an additional trial, weigh what it could establish for these uses against the effort and displaced work (§4.1, step 8). Retain the complete basis where later profile use needs it, without a second C.37 copy.
+First establish what follows from each account with its user’s stated preparation (§4.4). Carry out any commissioned trial. For a question about actual use, check existing work before weighing the benefit of another observation against its cost (§4.1, step 8). Retain the complete basis where later profile use needs it, without a second C.37 copy.
 
 **Local mantra.** *What must each user establish, decide or do? Which claims do their tasks share? What can each leave out? When one instruction changes, which results can the others still use?*
 
@@ -94,9 +94,9 @@ Existing claims and matching observations can suffice; carry out any commissione
 7. **Recover supporting subjects before relating their accounts.** Preserve WorkPlan, Work, Method, result, and other subject statuses. Use `A.15.6` when project, process, or case wording leaves the subject unclear. Accounts of one independently admitted Work retain that same subject; accounts of different subjects remain separate epistemes with only the needed correspondence relations.
 
     Each claimed view needs its own `E.17.0` conformance result. Either arrangement may inform the same action under `C.37`; common subject identity alone neither permits co-use nor creates a multi-view family. Another action belongs in another row.
-8. **Resolve the live user-action question.** Direct inspection or an applicable earlier observation can settle the profile question. Carry out any separately commissioned user trial under its specified conditions. When deciding whether to add a trial, weigh the uncertainty it can resolve about use, interpretation or information loss against its design, participant time, interpretation and the work it would displace.
+8. **Resolve the live user-action question.** With the rules, knowledge and help available for each use, show how to obtain the required result and grounds, including when to stop. Compare the permitted choices under each account (§4.4). If the same available information fits cases requiring incompatible moves, identify the missing distinction. A correct response on one case leaves that loss possible.
 
-    For a commissioned trial, use the participant, task and conditions it specifies. For an additional probe, choose a participant and a task that can settle the open use question. Have the participant retrieve the claim, interpret a distinction, perform an action or apply a stop as relevant, with the support expected in use. Report what that participant did under those conditions. A representative reader can expose a lost distinction. To assess a designated receiver's own performance, establish what that receiver can do. Return a defect to A.3.2.DE, C.37, the direct subject or receiving-result owner, A.15.8.MS, or the owning Method decision.
+    For a commissioned trial, use the participant, task and conditions it specifies. For a question about actual performance, look for earlier work under matching conditions. Add a trial only if it can resolve a remaining question that matters enough to justify design, participant time, interpretation and displaced work. Have the relevant participant retrieve the claim, interpret a distinction, act or stop with the support expected in use. Report what that participant did. If a mistake suggests a missing distinction, check it against the account in step 8. For a designated receiver’s performance, use evidence about that receiver. Return a defect to A.3.2.DE, C.37, the direct subject or receiving-result owner, A.15.8.MS, or the owning Method decision.
 
 #### C.37.MP:4.2 - Record the Result
 
@@ -111,7 +111,7 @@ Use this shape when a later use needs the profile retained. Its applicable disti
 | use claim | The claim this action would carry from that result. |
 | evidence and reliance | Optional A.2.4 first-use classification; source, support and direct use relation required for reliance. Reuse or obtain A.10's path and disposition when its account is needed, retaining any currentness or stop condition material to that use. |
 | receiving conditions and result | Conditions that the receiving rule imposes on the stated contribution, including any required gate, permission or authorization; the eventual choice, acceptance, task or domain result when it is asserted or consumed by the next action. |
-| exposure and loss | What stands out, which instructions, observations, distinctions and reasons each recipient can recover and the consequences for that use of anything omitted, withheld, changed or uncertain. |
+| exposure and loss | What the presentation highlights directly, which instructions, observations, distinctions and reasons each recipient can recover and the consequences for that use of anything omitted, withheld, changed or uncertain. |
 | row disposition | `select`, `decline`, or `unresolved` for this action, with any narrowed use. |
 | status boundary | Method, candidate account, MethodDescription, WorkPlan, Work, representation, view, publication, structure, reliance, and receiving-result statuses preserved. |
 | return | Supported current result and basis, failure owner and correction target where needed, and reconsideration trigger; user-action observations only when obtained, with their limits. |
@@ -119,7 +119,7 @@ Use this shape when a later use needs the profile retained. Its applicable disti
 
 #### C.37.MP:4.3 - What Changes in Practice
 
-Practitioners stop asking one artifact to be the Method for every user and stop treating a profile as authority by colocation. A performer can receive an action-and-stop representation, an assessor an evidence-and-limit representation, and a method engineer a comparison or variation representation. Each row shows its own direct basis and permitted use, while the Method profile shows how those unlike selections return to one current source account.
+Practitioners stop asking one artifact to be the Method for every user and stop treating a profile as authority by colocation. Two readers can reach the same conclusion while only one needs to know how to recover after a stop. Compare the steps each must take before deciding what can be left out (§4.4). A performer can receive an action-and-stop representation, an assessor an evidence-and-limit representation, and a method engineer a comparison or variation representation. Each row shows its own direct basis and permitted use, while the Method profile shows how those unlike selections return to one current source account.
 
 #### C.37.MP:4.4 - Build the correspondence that a receiving use needs
 
@@ -174,7 +174,7 @@ The fourth row asks about one completed trial, so its three proposed readings co
 
 In a constructed unchanged-use case, a method engineer relates an existing action-and-stop description for preparation to an evidence-and-limit description for assessment. Their results, source claims, receiving uses and earlier matching observations remain adequate. Inspection establishes the needed shared-source correspondence and shows that each omission is irrelevant to the other action's permitted contribution. The profile and choice are complete without scheduling a user study. Retain the basis only if the receiving use needs later reconstruction.
 
-Now a proposed shorter preparation representation omits an uncommon stop. First check whether another available instruction supplies that stop in time. Suppose it does not and a fresh user’s wrong action would materially change the choice. Suppose a capable receiver, permitted material and a protected preparation window make the discriminating task worth its whole burden: select that task and obtain the receiver's answer before claiming observed usability. If the receiving use requires that stop in this text, the omission alone calls for repair. Observing behavior is a separate question.
+Now a shorter preparation account omits an uncommon stop. If it must state that stop, restore it. Otherwise trace the stop to any applicable rule the preparer can use in time. If the instructions and job facts available at that point fit both a case that requires stopping and one that requires continuing, the preparer needs a way to distinguish them. A successful attempt in one case cannot repair that gap. Suppose instead that another timely instruction settles the choice, but whether a new user notices it in time matters and earlier work cannot tell us. A protected preparation task with the permitted material can then be worth its cost (§4.1, step 8).
 
 #### C.37.MP:5.2 - One decision with accounts of different subjects
 
@@ -213,7 +213,7 @@ If the glossary had instead said only “current means valid”, with no recover
 | Recurring bias | Likely drift | Repair |
 | --- | --- | --- |
 | artifact-as-Method bias | A diagram or playbook becomes the Method itself. | Return every row to the admitted Method or candidate account and current description edition. |
-| use-boundary collapse | One selection is reused for another action because the user, carrier, or Method is unchanged. | Give every receiver/action pair one complete embedded C.37 claim group and another row for another action. |
+| use-boundary collapse | One selection is reused for another action because the user, carrier, or Method is unchanged. | Reconsider the claims, grounds and losses affected by the new action (§4.1). Keep the complete C.37 basis for each use distinct. Embed it once per use when a later task needs the record. |
 | Grounds used for the wrong claim | Publication, provenance, evidence classification, or profile membership is treated as reliance or permission. | Keep the subject result, optional A.2.4 classification, reliance basis and any needed A.10 account, receiving conditions and actual action result separately recoverable. |
 | viewpoint reification | A management label creates a Work or forces different direct subjects into one Work. | Recover each subject under A.15.6; apply each claimed view's conformance separately and complete the same-action selection under C.37. |
 | plan-as-work bias | A representation of intended enactment is reported as performed Work. | Preserve WorkPlan status and return the failed or absent Work-dependent result. |
@@ -232,14 +232,14 @@ If the glossary had instead said only “current means valid”, with no recover
 - [ ] Project, process, and case accounts retain their recovered direct subjects; co-use for one action has its own complete C.37 basis, and every claimed view has its own conformance result.
 - [ ] A mathematical-use claim states the formal object, correspondence, intended use, and loss boundary under the applicable domain result; `C.29` addresses a remaining representation, transfer, or reliance question.
 - [ ] When grounds for one conclusion are missing or fail, the account says what can still be established, what is missing or refuted and whether a separately supported finding can supply what this use still needs.
-- [ ] Current adequacy may be established by direct inspection or matching prior observations. A separately commissioned user trial is carried out under its stated conditions. An additional probe is chosen for an attainable use question worth its full cost; a claimed observed success or failure has supporting evidence and no wider capability, enactment, fit, transfer, worth or authority claim.
+- [ ] The account and what is available to each user support the stated inferences and actions, or the profile identifies a limit or unresolved use. A separately commissioned trial follows its terms. Actual performance claims stay within the evidence about the participants and conditions covered. Establish any further claim about capability, enactment, fit, transfer, worth or authority on its own grounds. An additional trial addresses a remaining question about performance worth its full cost (§4.1, step 8).
 
 ### C.37.MP:8 - Common Anti-Patterns and How to Avoid Them
 
 | Anti-pattern | Repair |
 | --- | --- |
 | “This diagram is the Method.” | Name the Method or candidate account, current description edition, subject result, claim, and use boundary. |
-| “Everyone should use the canonical process map.” | Make another row for every receiver/action pair and expose only its required Method claims and stops. |
+| “Everyone should use the canonical process map.” | Follow each user to a choice or stop. Vary what the map omits and check the effect on the action and its grounds (§4.1, step 3). Keep a shared map where it serves, and supply what any particular use still needs. |
 | “Every project, process, and case account must be a view of one Work.” | Recover each direct subject first. Preserve one admitted Work where the claims concern it; keep unlike subjects and their needed correspondences explicit. |
 | “The current publication proves this row may be used.” | Record publication as an availability fact; establish the required subject and reliance grounds and the receiving rule's conditions on this use. |
 | “The planned trial is already visible as performed process Work.” | Retain a WorkPlan representation until Work exists and satisfies the direct view or Work criterion. |
@@ -250,7 +250,7 @@ If the glossary had instead said only “current means valid”, with no recover
 
 Method material becomes usable for unlike actions without multiplying Methods or hiding the source edition. A practitioner can recover why each row is selected, declined, or unresolved, what claim it carries, what it omits, and which change requires return. The profile adds the Method-specific cross-use account without copying the common representation-selection move.
 
-The cost is maintaining the rows and profile relations needed by later use. For example, a sketch may suggest how to arrange a trial even though its use as a conforming view remains unestablished. Check each claim about the view, model, publication, reliance on a source, structure or resulting decision on its own grounds. Another action has another selection boundary, not automatically another stored record. A changed Method claim may reopen A.3.2.DE or its source edition instead of being patched independently in several representations.
+The cost is maintaining the rows and profile relations needed by later use. When a shared instruction changes, check where an earlier answer still suffices and where the recipient needs the underlying facts (§4.4). Check each claim about the view, model, publication, reliance on a source, structure or resulting decision on its own grounds. Another action has another selection boundary, not automatically another stored record. A changed Method claim may reopen A.3.2.DE or its source edition instead of being patched independently in several representations.
 
 ### C.37.MP:10 - Rationale
 
@@ -266,7 +266,7 @@ Project, process and case management can raise questions about one Method-relate
 | Daalhuizen and Cash, [Method content theory](https://doi.org/10.1016/j.destud.2021.101018) | Adapt the separation of Method content from the forms through which users encounter it. | Method-content roles guide the profile; no single content form is made canonical. |
 | Gericke, Eckert, and Stacey, [Elements of a design method](https://doi.org/10.1017/dsj.2022.23) | Adopt representation, intended use, tool, and adaptation as distinct Method questions. | A tool or representation does not become the Method or evidence of enactment. The EC-417 profile keeps these claims separate. |
 
-Reopen when a representative Method user cannot perform the named action without hidden reconstruction; when a Method-content role or MethodDescription practice changes the profile action; when a supporting account's direct subject or needed correspondence changes; when a row no longer carries the complete current C.37 claim group; or when a changed supplier result affects the consumed representation selection.
+Reopen when an action depends on a distinction or operation missing from the account and the user’s available means, or when actual use reveals an unexplained difficulty; when a Method-content role or MethodDescription practice changes the profile action; when a supporting account's direct subject or needed correspondence changes; when a row no longer carries the complete current C.37 claim group; or when a changed supplier result affects the consumed representation selection.
 
 ### C.37.MP:12 - Relations
 

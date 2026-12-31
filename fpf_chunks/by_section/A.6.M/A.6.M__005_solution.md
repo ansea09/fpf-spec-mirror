@@ -6,12 +6,12 @@ section_id: "A.6.M:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.M/A.6.M__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.M — Module and Interface Claim Repair"
   - "A.6.M:4 — Solution"
-line_start: 27522
-line_end: 27732
+line_start: 27785
+line_end: 27995
 dependencies:
   - "A.10"
   - "A.20"
@@ -140,7 +140,7 @@ InterfaceSpecification claim content:
 
 A signature declares vocabulary, laws, and applicability. Use A.6.5 only for `SlotSpec` positions in a `RelationSignature`, A.6.1 for operation arguments and results, and the representation convention for field positions. Resolve variation points through their platform grammar. A protocol or schema constrains interaction. A mechanism reference can substantiate a realization relation. Evidence relations, source relations, reliance relations, and conformance expectations substantiate reliance only when the corresponding evidence, source-use, assurance, or conformance claim is being made. A referenced specification may contain all the conditions needed for a simple interface; its citation alone does not establish that a candidate satisfies them. Any explanatory `nonAdmissibleUse` or `unsupportedModuleInference` is optional: retain it only when an independently grounded, plausible misreading changes truth or use under F.19:4.
 
-**What must the rest of the whole be able to rely on?** For a proposed substitution, trace each dependency across the boundary in both directions. Check what the rest supplies against the assumptions of the replacement, and what the replacement provides against every use the rest makes of it. Check the dependencies together under the changes that the policy permits. If different versions can be used together during the change, check each permitted combination against the uses it must still support. Include earlier commitments and unfinished work that depend on the previous version. If a constituent is an episteme, identify the premises it draws on and the conclusions or grounds other parts need from it. Check that the inferences still hold with the meanings in use. A change can preserve a conclusion and lose a required justification. Recover the substitution policy before claiming that the change is admissible.
+**What must the rest of the whole be able to rely on?** For a proposed substitution, trace each dependency across the boundary in both directions. Check what the rest supplies against the assumptions of the replacement, and what the replacement provides against every use the rest makes of it. Check the dependencies together under the changes that the policy permits. If different versions can be used together during the change, check each permitted combination against the uses it must still support. Include earlier commitments and unfinished work that depend on the previous version. If a constituent is an episteme, identify the premises it draws on and the conclusions or grounds other parts need from it. Check that the inferences still hold with the meanings in use. If others must be able to make the inference themselves, derive it from what they can use by then, with the preparation they could rely on before the change (A.6.3.RT.OE.LR §4.5). A change can preserve a conclusion and lose a required justification. Recover the substitution policy before claiming that the change is admissible.
 
 **For interacting systems, will the parts work together under those terms?** To check a proposed guarantee, start from the allowed initial combinations of states and versions. At each reachable stage, what can one side send or do, and what can the other accept then, with what meaning and effect? Compare in each required direction. Include allowed timings and failures. For requests drawing on a common supply, check each permitted order and overlap. Subtract what each use consumes and count what becomes available again by the next use. Check concurrent use against the sharing rule. Follow the resulting joint states, accounting once for each shared limit. A mismatch rules out the guarantee if the interaction can actually occur. A missing response can also violate a duty even if every exchange that occurs is acceptable.
 

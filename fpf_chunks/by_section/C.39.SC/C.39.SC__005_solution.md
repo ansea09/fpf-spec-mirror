@@ -6,12 +6,12 @@ section_id: "C.39.SC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SC/C.39.SC__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.SC — Track Structural Coordinates in Reasoning"
   - "C.39.SC:4 — Solution"
-line_start: 98350
-line_end: 98407
+line_start: 98664
+line_end: 98742
 dependencies:
   - "A.17"
   - "A.18"
@@ -54,13 +54,34 @@ Did you change the bearer, its value under the same rule, or the rule? For a cha
 
 Before using a result again, say what would have to be the same. Does one participant have to satisfy all the conditions? Follow the very same participant through the checks. Where the match could be one to many, try each correspondence with the constraints on the **whole** match. A separate match at each step can join incompatible branches (§5.2).
 
-**When the accounts look different.** Start with a step you can identify in one account. In the other, look for what would make that step possible or show its effect. It may take several entries together. Try translating another step the same way. Compare what you can now establish with what each original supports. If the translation splits one assertion into several, try recombining its parts with those of another assertion. Trace how the original identifies what belongs together. For instance, while the link is known, give the separated entries a common reference that distinguishes this association from the others. Check whether you can reconstruct the original associations without adding others. Report any lost or spurious connections. To establish what actually happened, seek evidence from the work itself (§5.1).
+**Where is this step in the other account?** Trace an operation you recognise to the first use of its result. If you went back to a source, what did you obtain there? For a new task, start with the claim or action required. In the other account work back from that use. Several operations may supply what one supplies here. Try the match at another use (§5.1). Where practices need different terms, keep them. [Show how the result established in one supplies the premise needed in the other](https://fpf.tools/F.9:4.2). Check the reverse direction if you need it.
+
+One model may list pairs of participants. Another may identify each occurrence of the relation and give its participants by role. From each occurrence recover the pairs those roles warrant. Could the same pairs come from one occurrence or several? Where the inference needs a shared occurrence, preserve what identifies it.
+
+When splitting an entry, try recombining its parts with those of another. While the link is known, you can give the parts a reference unique to that entry (§5.1). Check for lost and spurious connections. For a particular question, try [working directly from the reports](https://fpf.tools/C.39:4.3.4.4) (§4.3.1 for matching rows). For what actually happened, seek evidence from the work itself.
 
 **Can I get here by one line of reasoning?** Begin with all starting positions consistent with what you know. From each, follow the permitted operation and keep the results consistent with the next observation or claim. Keep an earlier choice as long as it can constrain a later one. Retain the predecessor when you need to exhibit the path. At each step every survivor has a way to reach it, since you extended only reachable positions. Every possible path also survives if you included all the starts and allowed extensions. This supplies the test for any finite sequence; the sets themselves may require an argument rather than enumeration.
 
 **Find the missing distinction at the break.** Suppose you could justify each adjacent step separately, but now no position survives. Compare the positions you actually reached just before the break with those from which the rejected step could have followed. They must be disjoint. What made the two sets look alike? Find a property true throughout the first set and false throughout the second. For finite lists, take each pair across the sets. Which of the available distinctions separate its two members? Choose enough distinctions to separate **every** such pair (§5.1).
 
 You can build that choice by taking an unseparated pair, trying each distinction that separates it and removing every pair that distinction settles. Each successful choice must include one of those alternatives. For finite lists of positions and distinctions that you can establish together, retaining a shortest successful branch gives a smallest selection from that list. Otherwise check which observations you could obtain together and in what order. Recompute the positions if observing changes what is possible. If no distinction separates a pair, recover what constrained the earlier choice or [trace the difference to an operation that would reveal it](https://fpf.tools/C.39.INV:4.3.1). A different explanation may call for a different separation. Repeat the reasoning with the selected distinctions: this break need not be the only one.
+
+##### C.39.SC:4.3.1 - Can I get the answer by matching rows in shorter reports?
+
+Take a question you could answer from the original records. Can you express it and each report definition as a *conjunctive query* (§5.1)? Sketch the rows you need in each table, using only variables. Repeat a variable where values must agree. Find all assignments that make those rows occur in their tables. Different variables may take the same value. For every match return the requested variables’ values, ignoring duplicates. With no values requested, one empty row means yes, no rows means no. An empty pattern always matches.
+
+Each report gives the exact result of its query on the same source. We want one such query on the reports giving exactly the original answers on **all finite sets of source rows**.
+
+1. Make a trial source from just the rows in the question. Give each variable its own mark, repeated at every use. Note the answer these marks give.
+2. Produce the reports. Take all their rows together as a new query pattern. Read the marks as variables again. Return the variables noted in step 1, in order. If an answer mark is absent, no query returning matched values can supply it here.
+3. Build a second source. For each reported row copy the rows its definition requires. Keep the visible marks. Give each hidden variable a fresh mark repeated at every use within this copy. Start afresh for the next reported row.
+4. Run the original query on the second source. If the marked answer still appears, use the query from step 2. Otherwise no conjunctive query on the reports suffices.
+
+**Why?** Substitute any original match for the trial marks. This supplies every reported row needed in step 2. Conversely, take the source facts behind each row of a match in the reports. They supply values for the fresh marks in step 3. A successful match in step 4 therefore carries over to those facts.
+
+If step 4 fails, the second source lacks that answer. Its reports still contain every row reported from the first. Any conjunctive query giving the required answer on the first reports would repeat it wrongly on the second because adding rows preserves a match.
+
+A rule such as uniqueness by record number may exclude either source. Account for it before ruling out a method. Other calculations may still work. To exclude **every** way of getting an exact answer from the reports alone, look for admissible sources with identical reports and different answers (§4.1).
 
 #### C.39.SC:4.4 - Return with what the branches warrant
 

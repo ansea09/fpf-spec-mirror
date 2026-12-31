@@ -6,12 +6,12 @@ section_id: "A.2.6:17"
 section_title: "Governance Hooks & Audits"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.6/A.2.6__018_governance-hooks-audits.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.2.6 — Unified Scope Mechanism (USM): Test Scope Membership and Combine Scopes"
   - "A.2.6:17 — Governance Hooks & Audits"
-line_start: 8608
-line_end: 8643
+line_start: 8771
+line_end: 8806
 dependencies:
   - "A.1.1"
   - "A.15.1"
@@ -48,7 +48,7 @@ When a scope-aware decision needs durable audit evidence, its C.2.1 result epist
 
 The following descriptions identify different uses; select the one needed by the receiving task.
 
-* **USM-Ready.** Exact scope and slice values are declared; editors can distinguish membership from evaluation, evidence, representation, and structure.
+* **USM-Ready.** Exact scope and slice values are declared; use the declarations to determine what belongs. Identify any claim about an evaluation, its evidence, the representation or a selected structure from the additional facts it needs (§6.3).
 * **USM-Guarded.** Guards evaluate exact Claim scope or Work scope membership, including `gammaTime` in the scope predicate only when time changes membership. Measures, qualification, and freshness remain separate checks.
 * **USM-Auditable.** Durable result epistemes identify the exact scope, slice, and evaluation result. When translation was triggered, they cite the obtaining F.9 Bridge, separate bounded-use claim, and current A.10 or B.3 reliance.
 * **USM‑Composed.** Serial intersection and SpanUnion are implemented in composition tooling.

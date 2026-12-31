@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.10.ROLE.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.10.ROLE — Recover What “Role” Means in This Claim"
-line_start: 126477
-line_end: 126666
+line_start: 126934
+line_end: 127123
 dependencies:
   - "A.2"
   - "A.2.1"
@@ -48,7 +48,7 @@ Use this pattern when a sentence uses *role* to make a claim but leaves the obje
 
 A **system-role assignment** is one exact occurrence under `U.SystemRoleAssignment`. The bare word *role* identifies neither object.
 
-**First useful result.** Rewrite the ordinary domain sentence so that its recognizable object and action or relation are explicit. Select the pattern for that object or relation. Stop there unless the receiving claim needs a technical designation, exact occurrence, predicate, assertion, or reference.
+**First useful result.** Follow the expression to what someone is trying to establish or do. Try stating that without the word *role*. What must hold for that conclusion or action? Use §4 to distinguish any readings that would change it. Rewrite the ordinary domain sentence so that its recognizable object and action or relation are explicit. Select the pattern for that object or relation. Stop there unless the receiving claim needs a technical designation, exact occurrence, predicate, assertion, or reference.
 
 For example:
 
@@ -91,7 +91,7 @@ If the text answers neither question, a fluent rewrite can preserve the word whi
 Use the sentence's intended claim, not the trigger word, to select the result.
 
 1. Quote or locate the bounded phrase only when its source identity matters.
-2. Write the ordinary sentence the reader should understand, naming the recognizable object and action or relation. When the wording still [allows several readings](https://fpf.tools/F.0.1:4.1), state what follows on each. Use their common consequence if it settles the question. Otherwise identify the fact or passage needed to distinguish them.
+2. Trace the claim to what the reader wants to find out or do. Try the readings in the table that fit the context. Keep what the sentence actually says fixed and vary what it leaves open, such as who did the work if you know only who was appointed. Write the ordinary sentence naming the object and action or relation the intended use requires. When the wording still [allows several readings](https://fpf.tools/F.0.1:4.1), state what follows on each. Use their common consequence if it settles the question. Otherwise identify the fact or passage needed to distinguish them.
 3. Select one branch below from that recovered claim. The examples are non-exhaustive; they illustrate result families and do not define a new role taxonomy.
 4. Apply the selected pattern only as far as the receiving claim needs. Add a Tech designation, occurrence identity, predicate, assertion, reference, evidence, or assurance only when omitting it would change truth, action, reuse, or reliance.
 5. For one recovered claim, stop when you have selected its particular object or relation and the applicable pattern. Otherwise identify the claim that lacks a governing rule (`missing-governor`), state what information is missing, or return the quote-only or ordinary-non-use result.
@@ -190,7 +190,7 @@ The pattern favors Onto/Epist precision, which can tempt an author to expand eve
 
 **Costs.** A claim-bearing ambiguous sentence needs one bounded interpretation before it can be reused. Some old compact Tech names must be retired or made explicitly historical.
 
-Reopen this pattern only when an actual bare-*role* use cannot reach one exact object, relation, ordinary non-use, or missing governor without duplicating `A.6.RSIR`, or when repeated cold readers still infer system admission, assignment, agency, capability, participation, or Work from `SystemRole` morphology.
+Reopen this pattern only when an actual bare-*role* use cannot reach one exact object, relation, ordinary non-use, or missing governor without duplicating `A.6.RSIR`, or when the rule lets the ending `SystemRole` alone establish system admission, assignment, agency, capability, participation or Work. Keep the name fixed and look for a missing premise under §4. Reopen also if records of first use show readers repeatedly making that inference despite the distinction.
 
 ### E.10.ROLE:10 - Rationale
 

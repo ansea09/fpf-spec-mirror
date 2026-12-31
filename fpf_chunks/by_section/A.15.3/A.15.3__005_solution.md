@@ -6,12 +6,12 @@ section_id: "A.15.3:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.3/A.15.3__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.3 — SlotFillingsPlanItem: Plan a Value for an Existing Declaration Member"
   - "A.15.3:4 — Solution"
-line_start: 35224
-line_end: 35349
+line_start: 35491
+line_end: 35616
 dependencies:
   - "A.15.1"
   - "A.15.2"
@@ -47,7 +47,7 @@ keywords:
 
 C.2.1 and A.15.2 identify the WorkPlan episteme. Changing an identity-bearing row creates different WorkPlan claim content and therefore another WorkPlan episteme. The two are historical editions only if an `EpistemeEditionRelation` predicate obtains between them; a shared file, label, carrier, or revision order does not supply that continuity. A reference may point to the WorkPlan and this content component, but it gives the PlanItem no separate identity or edition rule.
 
-A **planned-filling claim** says: for this intended future performance and under these conditions, use this value or designation for this declared member. A.15.2 and A.15.3 state that intention. The member's own pattern still defines what the participant, argument, or result means and what must hold for its later actual use.
+In a **planned-filling claim** for this intended performance and under these conditions, name the planned participant or input, or state which result you expect the operation to return. A.15.2 and A.15.3 state that intention. The member's own pattern still defines what the participant, argument, or result means and what must hold for its later actual use.
 
 A **planned filling** states the intended designation. Establish later relation participation or an operation binding under the selected member's actual-use predicate. A later claim that the plan was fulfilled, missed, or changed belongs to A.15.2, A.6.RCD, or the applicable comparison pattern.
 
@@ -55,7 +55,7 @@ A planned-filling row states a positive intention. To prohibit or exclude a valu
 
 #### A.15.3:4.1 - Use only members that a declaration already defines
 
-Each row points to one member in one declaration episteme selected for the intended future use. First choose what is being planned; then open the pattern that defines that member and the rule for its actual use:
+Each row points to one member in one declaration episteme selected for the intended future use. Start with what the plan must settle for the later work. Locate the relation that would have to hold or the operation that would use or return the value. Match the intended part of that claim to the participant, argument or result by what it contributes. For any proposed member, open the declaration and check what its pattern counts as actual use.
 
 | Planned choice | Existing declaration member | What remains defined elsewhere |
 | --- | --- | --- |
@@ -66,7 +66,7 @@ Each row points to one member in one declaration episteme selected for the inten
 
 A `U.MethodDescription` is not a target merely because it mentions inputs, effects, parameters, bounds, or acceptance conditions. A table or form exposes an A.6.5 SlotSpec only when a cited `RelationSignature` contains that SlotSpec. Operation arguments and results stay in A.6.1 declarations; planning them does not turn them into A.6.5 SlotSpecs.
 
-One item may contain several rows when they serve the same intended performance, baseline policy, and rule for revising the plan. Each row still resolves to its own declared member. Split the item when those three controls differ. The WorkPlan's present EntityOfConcern remains its C.2.1 identity discriminator; a merely possible future performance does not replace it.
+One item may contain several rows when they serve the same intended performance, baseline policy, and rule for revising the plan. Each row still resolves to its own declared member. Split the item if any of those three differs. The WorkPlan's present EntityOfConcern remains its C.2.1 identity discriminator; a merely possible future performance does not replace it.
 
 #### A.15.3:4.2 - State one planned-filling row
 
@@ -108,7 +108,7 @@ Omitting a row leaves that planned filling unstated by this item. It does not sa
 
 **Could I use a different value under the same plan?** Start with the alternatives and constraints in the [WorkPlan](https://fpf.tools/A.15.2:4.4). Follow the selection rule up to the point when the value is due. For a proposed substitution, hold the plan fixed. Try the substitute with the other choices still available under the plan. Establish who can choose it, by when and under which rule. Work back from its use to the last chance to secure each prerequisite and check what earlier commitments still permit. If both robots qualify but one needed a booking yesterday for use today, permission to choose today can leave only one available. If the rule already determines the value, uncertainty about the facts gives no discretion. For the alternatives that must remain open, [derive the entry conditions](https://fpf.tools/A.15.5:4.2) if necessary. [Apply the criterion to the particular plan item](https://fpf.tools/A.15.5:4.1) to find out which substitutions meet it ([§5.1](https://fpf.tools/A.15.3:5.1)).
 
-Use `planningConditions` only for conditions that can change whether the row applies or which value is selected. Establish each under its own rule. If the choice depends on readiness, state that condition and cite its independently established result.
+Use `planningConditions` only for conditions that can change whether the row applies or which value is selected. If the choice depends on readiness, state that condition. Specify how and when to establish each condition under its own rule. Cite the independently established results when relying on them to make or explain the choice.
 
 When a baseline or comparison policy selects a planned value or judges a match, identify its kind, defining pattern, applicable episteme, conditions and reference scheme. A generic `PolicyRef` or shared label supplies no policy. Pin a declaration or value when another resolution could change the planned meaning, and make the reference and pin agree. Such a pin identifies the selected episteme; it asserts historical continuity only when the C.2.1 `EpistemeEditionRelation` is separately established.
 
@@ -141,7 +141,7 @@ For each difference that matters, identify what would reveal it. [Check which fa
 
 Establish actual participation under the relation’s predicate or the operation binding under [A.6.1 §4.5](https://fpf.tools/A.6.1:4.5). What event does the record describe? Distinguish supplying an input, using it in the declared position and returning a result. An operation can be cancelled before it uses the input.
 
-**Can I recover an argument from the result?** Check what produced the record. Trace it to a completed return from the operation, looking for any default, cached result or later edit. A displayed tie could be the interface’s way of reporting that it cannot rank the alternatives. Check how the operation distinguishes that case from equal scores (§5.4). If there might have been no such application, keep that possibility open. For each possible application, use its declaration to find the bindings consistent with the return and the other facts. Include departures from the plan and, for an optional argument, possible absence.
+**Can I recover an argument from the result?** Check what produced the record. Trace it to a completed return from the operation, looking for any default, cached result or later edit. Check which different returns the display could represent. For example, a displayed tie could be the interface’s way of reporting that it cannot rank the alternatives. Check how the operation and the display distinguish that case from equal scores (§5.4). If there might have been no such application, keep that possibility open. For each possible application, use its declaration to find the bindings consistent with the return and the other facts. Include departures from the plan and, for an optional argument, possible absence.
 
 If nothing fits, resolve the discrepancy. You can recover the value if every remaining possibility requires that argument with the same value. Other inputs and even the identity of the invocation may still be unknown. Where the possibilities differ on this argument, seek evidence of how it was used ([§5.4](https://fpf.tools/A.15.3:5.4)). To attribute a binding to one particular application, identify that application.
 

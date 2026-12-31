@@ -6,12 +6,12 @@ section_id: "A.3.3.CC:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.CC/A.3.3.CC__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.3.CC — Construct a Configuration Description under Constraints"
   - "A.3.3.CC:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 14378
-line_end: 14388
+line_start: 14545
+line_end: 14557
 dependencies:
   - "A.17"
   - "A.18"
@@ -26,6 +26,8 @@ keywords:
 ---
 
 ### A.3.3.CC:8 - Common Anti-Patterns and How to Avoid Them
+
+To trace a failure back to the description, compare what the subject permits with what the representation admits (§§4.1–4.4). Check both directions and ask what the reader can still recover. For a choice made from readings, keep the combinations that can reach the operator together and test the whole group of cases left open by each (§4.3.1).
 
 | Observed or example-demonstrated failure | Repair |
 | --- | --- |

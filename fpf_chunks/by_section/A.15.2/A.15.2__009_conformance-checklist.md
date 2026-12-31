@@ -6,12 +6,12 @@ section_id: "A.15.2:7a"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.2/A.15.2__009_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.2 — U.WorkPlan: Plan Content for Coordinating Future Work"
   - "A.15.2:7a — Conformance Checklist"
-line_start: 35065
-line_end: 35081
+line_start: 35332
+line_end: 35348
 dependencies:
   - "A.10"
   - "A.15"
@@ -68,7 +68,7 @@ keywords:
 | CC-A15.2-4 | Claims about a System intended to perform the Work, its local system-role-kind conditions, and A.2.2 capability requirements remain planned. Cite an assignment occurrence and its declared species only when that assignment already obtains; the plan supplies no capability-fit result. | Publishing a proposed holder-and-kind pair or threshold creates neither assignment, capability, nor fit for the later Work interval. |
 | CC-A15.2-5 | A desired participant, argument, or result uses A.15.3 only after one declaration member supplies its reusable meaning and later actual-use predicate. | The plan states the intended choice; it does not turn method-description wording, a broad field label, a compatible ValueKind, or a planned reference into participation. Keep ordinary plan content when typed reuse is unnecessary; otherwise return `missing-governor`. |
 | CC-A15.2-6 | An expected change, result, entity, delivery, acceptance, or outcome names its intended subject and target and remains a plan claim. | No `output`, `result`, `outcome`, `deliverable`, or `handoff` field is treated as a universal kind or as proof that the object exists or the effect occurred. |
-| CC-A15.2-7 | `PlanItem` organization names local predicates and conditions but does not admit relation kinds or force the same shape on performed Work. | For a claim about delivering several results, the chosen organization must support their actual dependencies and common constraints throughout the promised conditions. At each decision, require one feasible response for the situations still indistinguishable to that performer. Graph order alone establishes no world-side fact. |
+| CC-A15.2-7 | `PlanItem` organization names local predicates and conditions but does not admit relation kinds or force the same shape on performed Work. | For a claim about delivering several results, the chosen organization must support their actual dependencies and common constraints throughout the promised conditions. For a guarantee, check the responses together through every permitted continuation. Each performer must be able and authorised to give the same response wherever the situations still look alike to them at that decision (Ordinary path, step 3). For a risk limit, check the risk of the proposed course under the agreed rule. Graph order alone establishes no world-side fact. |
 | CC-A15.2-8 | For a local compound answer use A.6.RCD disposition 2 with P, I, F and the independent facts F requires. Distinguish failure of W from absence of any qualifying performance by closure (§4.5). | Shared labels or links cannot close the claim. Negative polarity needs an applicable explicit criterion and case facts; unavailable facts return `missing-information`, absent predicate or policy authority returns `missing-governor`. Repeated semantics may use a predicate-definition episteme; only an occurrence-facing receiver can open relation-kind admission. |
 | CC-A15.2-9 | A variance question compares the planned value or permitted set with the established actual value or its supported bounds through one local comparison assertion or the measurement, temporal, resource, evaluation, or acceptance pattern that defines the comparison. A firm bound can settle compliance if every value it permits meets the limit. Report the exact variance only when the evidence determines it. | Comparison method, scale, qualification window, and result are explicit; no universal variance relation or intrinsic Work field is inferred. |
 | CC-A15.2-10 | When cross-context plan use depends on semantic correspondence between differing local interpretation bases, apply the separate Bridge/use/reliance branch in §5, item 7. | F.9 is cited only for an exact `SchemeSenseCell` Bridge; the separate C.2.1 use claim and A.10 reliance result with B.3 when required decide whether the attempted use proceeds, narrows, or stops. Run target conversion, commitment, acceptance, and verdict reuse under the pattern that defines each claim; the Bridge establishes none of them. |

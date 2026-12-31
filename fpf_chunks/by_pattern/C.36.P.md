@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.36.P.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.36.P — Clarify Cultural-Evolution Wording for a Claim or Action"
-line_start: 112673
-line_end: 112847
+line_start: 113126
+line_end: 113300
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -80,7 +80,7 @@ The repair becomes a synonym swap. `Style` becomes `method`, `platform regime` b
 
 #### C.36.P:0.2 - What This Buys
 
-The first result is a short ordinary statement: what the expression means in this use and which pattern supplies the next needed definition or test. For example: `Here “platform” refers to the short-video recommendation System and to the visibility and recognition relations around it. The claim is that changes in those relations altered which dance variants were copied; use C.36 for the cultural-evolution case and C.18 only if archive retention is the next question.`
+State in ordinary words what the expression means here and what would settle the claim under that reading. If several readings fit, identify where they would give different answers (§4). For instance, a claim that a recommender changed which variants were visible calls for evidence about visibility. A claim that this changed what people copied also calls for evidence about transmission (C.36) and a causal comparison (C.28). See §5.1.
 
 Use C.36 for a cultural-evolution case. For a Method, Work, discipline, bridge, archive, pool, selected-set result declaration, publication, architecture, dynamics, measurement, choice, or refresh claim, use the pattern that defines or tests that claim.
 
@@ -139,7 +139,7 @@ The repair must keep useful local labels while stopping them from carrying unear
 
 ### C.36.P:4 - Solution
 
-What does the expression mean for the question or decision at hand? Write it so that a colleague can tell what observation or rule would settle it. Saying that a method was “adopted” might report an authorized decision to begin using it, a first use by named practitioners or continued use across a set of teams. Look at what the author describes, compares or counts. Try naming each plausible object, event or relation in place of the expression. Look for a possible case that counts under one reading and not the other. If they turn on successive events, try a history that stops after the first. A team may have approved a method and never used it. Check how the source treats such a case or ask the author what would count. A decision made in answering now may settle future usage while leaving the earlier meaning open. State the supported meaning or leave the alternatives open (§0.3). If the record supports a narrower assertion, state what it permits someone to conclude or do. Qualifying the words identifies the claim to examine. Use C.36 or the governing discipline to establish whether it holds.
+What does the expression mean for the question or decision at hand? Write it so that a colleague can tell what observation or rule would settle it. Saying that a method was “adopted” might report an authorized decision to begin using it, a first use by named practitioners or continued use across a set of teams. Look at what the author describes, compares or counts. Try naming each plausible object, event or relation in place of the expression. Look for a possible case that counts under one reading and not the other. If they turn on successive events, try a history that stops after the first. A team may have approved a method and never used it. Apply the source’s definitions and counting rule to that case. If the usage remains open, look for how the source treats it or ask the author what counted at the time. A decision made in answering now may settle future usage while leaving the earlier meaning open. State the supported meaning or leave the alternatives open (§0.3). If the record supports a narrower assertion, state what it permits someone to conclude or do. Qualifying the words identifies the claim to examine. Use C.36 or the governing discipline to establish whether it holds.
 
 Before these cultural routes, send unresolved generic development or evolution wording to `E.10.DEV`. Return here only when its repaired claim has a cultural-evolution subject and a cultural wording question remains; preserve its ordinary non-use, missing-information result, non-cultural population or lineage architecture gap, and one-pass stop otherwise.
 

@@ -6,12 +6,12 @@ section_id: "C.30.AD:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.AD/C.30.AD__002_use-this-when.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.30.AD — Architecture Description Adequacy"
   - "C.30.AD:0 — Use this when"
-line_start: 82420
-line_end: 82487
+line_start: 82718
+line_end: 82785
 dependencies:
   - "A.1"
   - "A.10"
@@ -89,7 +89,7 @@ Use it to answer:
 
 **What goes wrong if missed.** A diagram, documentation set, generated relation graph, model card, ADR publication set, file, or architecture model is treated as architecture, selected structure, `U.View`, proof, gate, assurance, decision, work authorization, or release authorization merely because it presents those claims.
 
-**What this buys.** A reader can tell what each description is about, how its views correspond, where reused material came from, how fresh it is, what it may be used for, and which other claims need their own patterns.
+**What this buys.** Try to answer the working question from the description. Where different arrangements still fit, this can tell you which conclusion they support together and which distinction you need to recover (§4.3). You can establish what each description is about, how its views correspond, where reused material came from, how fresh it is, what it may be used for, and which other claims need their own patterns.
 
 **First useful description-use output.** For a new description, take a question the audience must answer or an action they must perform. Trace the connections it depends on (C.30 §4.5). Identify the subject and describe the structures that show those connections. Try using the description for that task. Could arrangements that fit this account call for different answers, explanations or actions? Add the needed distinction where the evidence permits, or show what remains open (§4.3). For an existing description, say what it describes, which reference scheme gives its terms meaning, why it is being used, which structure matters, what use is allowed, and whether this answers the question or leaves an architecture move to make. If you call it a `U.View`, also name the viewpoint and the conformance relation that holds. Stop if this answers the question. Ordinary wording can also be retained, compared, or handed on. Use `ArchitectureDescriptionUseCard@Project` when its organized fields help the receiving work:
 

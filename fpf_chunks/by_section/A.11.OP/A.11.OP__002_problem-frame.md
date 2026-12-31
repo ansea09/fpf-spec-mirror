@@ -6,12 +6,12 @@ section_id: "A.11.OP:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.11.OP/A.11.OP__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.11.OP — Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory"
   - "A.11.OP:1 — Problem frame"
-line_start: 32426
-line_end: 32457
+line_start: 32691
+line_end: 32722
 dependencies:
   - "A.10"
   - "A.11"
@@ -38,7 +38,7 @@ keywords:
 
 **Use this when.** Someone proposes making a new or existing step compulsory. Who would lose which result, basis for a decision or means of recovery if the step were omitted? Would they lose it on every occasion or only in circumstances the performer can recognize in time?
 
-The `EntityOfConcern` is the proposal to make the step mandatory in a particular use. Start with the work the rule would affect. Identify the nearest decision, result, assurance or recovery that depends on the step. This sets the horizon for judging its contribution. A rule about repeating work also calls for a look at what is already available.
+The `EntityOfConcern` is the proposal to make the step mandatory in a particular use. Start with the work the rule would affect. Trace each contribution to the first decision, result, assurance or recovery it serves. Include later uses where you can identify who relies on it and when (§4.1). Before requiring repetition, check what is already available.
 
 **First useful result.** Say where the step contributes and what that contribution warrants.
 

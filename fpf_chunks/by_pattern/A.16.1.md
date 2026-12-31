@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.16.1.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.16.1 — PreArticulationCuePack: Preserve an Early Cue Before Choosing Its Use"
-line_start: 39535
-line_end: 39756
+line_start: 39802
+line_end: 40023
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -189,7 +189,7 @@ It is invalid to publish a cue pack and then cite it as if it were already an an
 ### A.16.1:14 - Authoring and Practitioner Checks
 
 #### A.16.1:14.1 - Author prompt
-Try to show another person what stood out, using the material they will have. Remove one observation and try again. If the recipient can no longer recover the contrast, its grounds or a distinction that matters to the inquiry, keep the observation or a usable way to recover it. Check proposed omissions together (§19.2). A cue pack should answer four questions:
+Use the observations, references and ways of comparing them that the recipient will have. Derive what stands out and why it is worth keeping. Set one observation aside. Could the same remaining material support different accounts of the contrast or its grounds (§4.1)? If that changes what the inquiry needs, retain the distinguishing evidence or a usable way to recover it. Check proposed omissions together (§19.2). A cue pack should answer four questions:
 
 - what is being preserved?
 - why is it worth preserving now rather than losing it?
@@ -228,7 +228,7 @@ One cue pack may later split into several route-bearing continuations if its pre
 ### A.16.1:18 - Worked Cue Complexes and Practitioner Tests
 
 #### A.16.1:18.2 - Practitioner test for under-specified packs
-A practitioner may ask whether the intended recipient can name the cue nucleus and understand its preservation rationale from the account and the referenced material they can access and interpret. If the required meaning remains unclear, revise the account to supply it, retire the pack, or postpone publication while protecting the witnesses still needed.
+From the account and the sources the recipient can reach and interpret, identify what stood out and why it mattered (§14.1). Can the same material leave a different cue or reason open that would change the inquiry? If the required meaning remains unclear, revise the account to supply it, retire the pack, or postpone publication while protecting the witnesses still needed.
 
 #### A.16.1:18.3 - Practitioner test for covert endpoint capture
 Check any proposed inference from the cue pack to an endpoint result, publication availability or authority. Apply the pattern that establishes the required claim; if its grounds are missing, retain the supported observation and withhold that additional conclusion. Preserve any independently established facts needed to understand the cue.
@@ -239,7 +239,7 @@ Check any proposed inference from the cue pack to an endpoint result, publicatio
 A cue pack should make visible which continuations apply: keeping the cue open, later route publication, a split or merge of cue packs, or retirement of the cue, publication, or branch.
 
 #### A.16.1:19.2 - Preservation worthiness test
-Try using just the later record. Can the recipient still recover the cue, its grounds and the alternatives needed to reconsider the choice? Before dropping several records, check what would remain accessible without all of them together. Keep earlier material where its loss would remove or distort something still needed. Vary §13.1. Suppose the trainee noticed the contrast first. A later note can preserve it while losing the only evidence of that earlier contribution. Keep access to that evidence if the contribution matters. It may already be available elsewhere.
+Starting with the later record, follow its usable references. Show how the remaining evidence supports the cue, its grounds and each alternative needed to reconsider the choice (§14.1). Before dropping several records, check what would remain accessible without all of them together. Keep earlier material where its loss would remove or distort something still needed. Vary §13.1. Suppose the trainee noticed the contrast first. A later note can preserve it while losing the only evidence of that earlier contribution. Keep access to that evidence if the contribution matters. It may already be available elsewhere.
 
 #### A.16.1:19.3 - Comparative preservation rule
 Compare cue packs for a named preservation use and criterion, recovering their nuclei and the grounds that criterion needs. Felt intensity or urgency may explain the need for attention; neither by itself establishes stronger warrant or endpoint admission.

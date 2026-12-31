@@ -6,12 +6,12 @@ section_id: "F.9.1:9"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.9.1/F.9.1__010_rationale.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.9.1 — Bridge Stance Note — Clarify a Bounded Use"
   - "F.9.1:9 — Rationale"
-line_start: 148971
-line_end: 148976
+line_start: 149427
+line_end: 149432
 dependencies:
   - "A.10"
   - "A.6.3.CSC"
@@ -38,5 +38,5 @@ keywords:
 
 The stance vocabulary is useful because practitioners already write short interpretive glosses. The ontology stays small by treating each gloss as ordinary claim-bearing content rather than a new relation kind or universal classification. Making the bounded-use claim the EntityOfConcern also keeps a Card as optional publication packaging rather than the subject or source of the relation and use claims.
 
-One primary stance per claim is a readability default, not a new cardinality law. The criterion is whether the note makes the claim easier to understand without hiding a materially different reading; when one ordinary sentence does that better, use the sentence.
+One primary stance per claim is a readability default, not a new cardinality law. Read the passage with and without the note. Compare what each reading suggests with what the claim supports (§4.1). Prefer a plain sentence when it resolves the same difficulty more directly and preserves the warranted readings. To judge actual ease of use, start with evidence from comparable reading or work.
 

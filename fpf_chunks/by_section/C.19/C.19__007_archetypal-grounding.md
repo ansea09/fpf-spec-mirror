@@ -6,12 +6,12 @@ section_id: "C.19:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19/C.19__007_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.19 — Explore-Exploit Live-Pool Governor"
   - "C.19:5 — Archetypal Grounding"
-line_start: 69740
-line_end: 69848
+line_start: 70013
+line_end: 70121
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -131,7 +131,7 @@ whyNotLocalChoice = this decision ends the live commitment to beta without itsel
 
 Following the producer code shows that its projection after sorting omits the identifier. To use the scores the analyst needs to know which event each belongs to. Can the producer carry that link through the sort? The capture still contains the identifiers, and the replay Method works on that saved capture. Try carrying each identifier with its event through the sort and including it with the corresponding score in the output. Before using the shared setup, look in the capture for two events whose order the sort reverses. Replay the revised procedure on that material. Check each pairing against an independent trace or independently established, distinct scores for the two events. A successful join alone could miss transposed identifiers. If the capture offers no such check, say what further evidence you need.
 
-Ask the receiving team which comparison would consume the joined data and read the corresponding protocol. That use supplies the reason to investigate the mapping; the diagnostic value of beta's scores remains to be established by the comparison.
+Follow the joined data into the receiving analysis. Which comparison uses the pairing of a score with an equipment event? Check the comparison protocol. If the records leave the intended use open and it matters to continuation, ask the receiving team. That use supplies the reason to investigate the mapping. The comparison still has to establish the diagnostic value of beta’s scores.
 
 Recover the remaining replay work from its Method and compare its demands with the actual allocations. If replay fits available analysis time while the shared setup is committed to alpha, compare the limited beta inquiry with cheap retention; a full beta trial remains conditional on obtaining a suitable window. If no receiving comparison is yet established, retain that specific question and use the bounded examination in §4.0 when it is worth its burden.
 

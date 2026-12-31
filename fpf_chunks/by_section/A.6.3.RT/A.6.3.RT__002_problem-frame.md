@@ -6,12 +6,12 @@ section_id: "A.6.3.RT:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT/A.6.3.RT__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.3.RT — Representation Transition: Change Representation of the Same EntityOfConcern"
   - "A.6.3.RT:1 — Problem frame"
-line_start: 22444
-line_end: 22477
+line_start: 22615
+line_end: 22648
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -67,7 +67,7 @@ Plain starting vocabulary:
 | `use and return` | What the target supports, what it does not support, and when and where to return to source material. |
 | `representation worker` | The person, team or system doing the conversion. A dated Work claim follows A.13 and independent A.15.1 admission; use F.6 only when precise assignment-bound attribution matters. Doing the conversion grants no authority over the represented claims. |
 
-**First useful move.** Work back from the answer or action the user needs to what they must do with the source material (§4.1). Which distinctions must survive? Use the supplied representation or arrange the required inputs in a form the user can read. Where a trial can settle its usefulness, try the operation with those inputs under the intended conditions and check what the user can establish or do.
+**First useful move.** Work back from the answer or action the user needs to what they must do with the source material (§4.1). Which distinctions must survive? Use the supplied representation or arrange the required inputs in a form the user can read. From the conventions and skills available to the user, show how to perform the operation and what follows. For a question about actual use, check existing evidence first (§4.1).
 
 **What can go wrong.** A neat row or edge can hide uncertainty, shift attention to a different subject or suggest a relation the source never established.
 

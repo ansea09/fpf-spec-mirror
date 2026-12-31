@@ -6,12 +6,12 @@ section_id: "A.1.1:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.1/A.1.1__007_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.1.1 — Bounded Model-Use Structure: Applicability, Use and Expression Coherence (DDD Bounded Context)"
   - "A.1.1:5 — Archetypal Grounding"
-line_start: 4105
-line_end: 4221
+line_start: 4266
+line_end: 4382
 dependencies:
   - "A.1"
   - "A.14"
@@ -41,7 +41,7 @@ keywords:
 
 #### A.1.1:5.1 - Detailed control-model case
 
-Section 0 introduces the press-control case. Suppose someone reports that the press was operated according to the model. Which part of that report is at issue? The model may apply to this press even if nobody used it on that shift. An operator may have consulted the model even if the controller code omitted a required response. Start with the claim that matters, then use the corresponding evidence below: the scope of the model, the history of the work, or the behaviour specified by the two descriptions. Any claim of authority over the Work needs its own governing basis.
+A press-control team must decide whether a controller change needs more than a local code review. In `PressControlReleaseFrame`, `PlantReleaseRule-3` calls for joint review when applicability, actual use and agreement of the code with the model all matter. Compare the baseline with the proposed revision. Suppose someone reports that the press was operated according to the model. Which part of that report is at issue? The model may apply to this press even if nobody used it on that shift. An operator may have consulted the model even if the controller code omitted a required response. Start with the claim that matters, then use the corresponding evidence below: the scope of the model, the history of the work, or the behaviour specified by the two descriptions. Any claim of authority over the Work needs its own governing basis.
 
 1. **Applicability decision.** `ModelApplicabilityRelation` obtains among model episteme `PressControlModel-5`, system `Press-3`, and claim scope `SafetyControlClaimScope`. C.2.1 fixes `PlantControlReferenceScheme` as the model episteme's effective scheme, so it supplies the interpretation basis without becoming a fourth participant. The derived `ModelApplicabilityInterval` remains open while the model's declared applicability conditions hold for `Press-3` over the exact `U.ContextSlice` values admitted by `member(slice, SafetyControlClaimScope)` under that scheme.
 2. **Actual-use decision.** A.13 first recovers `Operator-12 : U.System` as the performer through obtaining `OperatorAssignment-8`, and A.15.1 independently admits `PressOperationWork-91 : U.Work`. The shift order assigns this operation under Assignment-8, and the work log ties Work-91 to that order during the assignment. On those grounds F.6 `performedUnderAssignment(PressOperationWork-91, OperatorAssignment-8)` then obtains. How did the operator classify a command before feedback arrived? In this case the operator used the rule in `PressControlModel-5` to compare the command and feedback records for `Press-3` and marked the command as pending. The case supplies this use separately from the shift order. If a service had filled in “pending” after an empty response, the same final entry would leave the operator’s use open. Check the original response and the source of the correction. Those four relation participants plus the derived maximal continuous `ModelUseInterval` reidentify one `ModelUseRelation` occurrence.
@@ -62,7 +62,7 @@ Section 0 introduces the press-control case. Suppose someone reports that the pr
 - Its exact constituents are model episteme `PressControlModel-5` and use-locus system `Press-3`.
 - Its selected occurrences are `ModelApplicabilityRelation(PressControlModel-5, Press-3, SafetyControlClaimScope)`, `ModelUseRelation(OperatorAssignment-8, PressControlModel-5, PressOperationWork-91, Press-3)`, and `ModelExpressionCoherenceRelation(PressControlModel-5, PressControllerCode-17, ControllerImplementsControlModelPredicate, PlantControlReferenceScheme)` as established in steps 1–4. `OperatorAssignment-8` and `PressOperationWork-91` remain actual participants used to establish the selected `ModelUseRelation`; they are not copied into the constituent plurality.
 - Its exact applied constraint claims are `PressSafetyScopeUseConstraintClaim`, whose proposition says that every target slice used in the release judgment satisfies `member(targetSlice, SafetyControlClaimScope)`; `PressCommandFeedbackConstraintClaim`, which requires the revised code to preserve the model’s command and feedback distinctions and their prescribed meanings; and `PlantJointReviewConstraintClaim`, whose proposition says that, under independently governed `PlantReleaseRule-3`, all three selected occurrences are required inputs to the release review when each is material. `SafetyControlClaimScope`, any membership outcome, boundary rendering, and the claim carriers enter no discriminator by themselves.
-- Its fourth discriminator is `PressControlReleaseFrame` from section 0: ask whether the change is code-only or jointly model/use/coherence-relevant; provide that joint subject matter to the release review; return to the three direct relations if `PlantReleaseRule-3` is absent or does not require their joint review.
+- Its fourth discriminator is `PressControlReleaseFrame` introduced at the start of §5.1: ask whether the change is code-only or jointly model/use/coherence-relevant; provide that joint subject matter to the release review; return to the three direct relations if `PlantReleaseRule-3` is absent or does not require their joint review.
 
 Apply step 4 to `PressControllerCode-18`. A mismatch defeats the revised selection. An unsettled comparison leaves coherence open. Only a positive result supplies the new pair’s coherence relation. Recheck the scope and use required for this release. The original findings still describe `Press-3` and `PressOperationWork-91` on their stated basis. The release rule determines the next action. Suppose the operator used the rule to wait for feedback without writing an entry. Waiting can still show use if we establish what guided that choice. The absence of an entry alone leaves this open (§4.2).
 

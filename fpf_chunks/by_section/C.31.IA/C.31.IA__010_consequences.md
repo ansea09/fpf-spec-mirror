@@ -6,12 +6,12 @@ section_id: "C.31.IA:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31.IA/C.31.IA__010_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.31.IA — Group Changes for Independent Adoption"
   - "C.31.IA:9 — Consequences"
-line_start: 86941
-line_end: 86944
+line_start: 87243
+line_end: 87246
 dependencies:
   - "C.31"
   - "C.32"
@@ -24,5 +24,5 @@ keywords:
 
 ### C.31.IA:9 - Consequences
 
-A team can take up its part of a change without waiting for every other team. People who share a decision still have to agree on it. A new use, a change to a promise or the loss of a supplier can invalidate this division. Find which offers or acceptable mixtures change, then ask whether those you can now select still work. If the same arrangements are promised and the same switches possible, making more mixtures acceptable preserves every working division. To find all the freedoms now possible, revisit the failures that ruled out other divisions. Which relied on the restriction just lifted? A division ruled out by a failure that still holds needs no further search.
+A workable division shows which teams can proceed without waiting for the others. It may take a joint switch or a managed order to preserve service (§§4.2, 4.5). Establish who can make each shared decision and whose agreement it requires. A new use, a change to a promise or the loss of a supplier can invalidate this division. Find which offers or acceptable mixtures change, then ask whether those you can now select still work. If the same arrangements are promised and the same switches possible, making more mixtures acceptable preserves every working division. To find all the freedoms now possible, revisit the failures that ruled out other divisions. Which relied on the restriction just lifted? A division ruled out by a failure that still holds needs no further search.
 

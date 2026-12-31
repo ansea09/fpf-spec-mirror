@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.31.RSA.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.31.RSA — Reusable Structure Accounting"
-line_start: 86327
-line_end: 86759
+line_start: 86629
+line_end: 87061
 dependencies:
   - "A.10"
   - "A.19"
@@ -215,11 +215,11 @@ RSA is useful because it points to relocation and repair actions:
 | Situation | Repair direction |
 | --- | --- |
 | Repeated delivery work contains structure that is not explicit in the work or method description being used. | Identify who could reuse the rule and the work saved. Compare that gain with the cost of making it explicit, maintaining it and handling variations before changing a `MethodDescription` or work arrangement. |
-| Repeated interface exceptions are handled one by one. | Trace what the two sides exchange in the affected installation. Try the exchange without the adapter to find what would fail. Check any rules governing the connection. Keep a local adapter when it resolves the mismatch economically and its use is allowed. Consider a shared interface change when it would serve the affected configurations and its migration and conformance costs are justified. A.6.M governs the module-interface relation. |
+| Repeated interface exceptions are handled one by one. | Trace what the two sides exchange in the affected installation. Identify what makes this exchange possible despite the mismatch. Trace what would fail without that local change, such as an adapter. Check any rules governing the connection. Keep a local adapter when it resolves the mismatch economically and its use is allowed. Consider a shared interface change when it would serve the affected configurations and its migration and conformance costs are justified. A.6.M governs the module-interface relation. |
 | An undocumented dependency crosses module or view boundaries. | Try varying one choice. Trace which other parts or uses would then need a different choice, a fresh check or a change of work. Make the dependence explicit, move the boundary, relate the two descriptions or say when to return to the source. |
-| Evidence is recreated for each instance. | Identify which claim, configuration and conditions the earlier evidence covers. Reuse the result where it still answers the question. For an uncovered condition, the same procedure may generate new evidence. |
+| Evidence is recreated for each instance. | Identify which claim, configuration and conditions the earlier evidence covers. Reuse the result where it still answers the question. Check separately which observations or trials are due for this instance. The same procedure may serve for these or for conditions the old evidence did not cover. |
 | Regulatory or safety-case residue remains one-off. | Split reusable argument structure from context-specific exception; apply B.3 to the assurance claim, including a claim about safety-case support, and G.6 when a citable provenance path is needed. |
-| Compression hides needed distinctions. | Take what the recipient has to establish or decide. Vary what the summary omits about the deliveries while keeping that summary fixed. Where the answers or their grounds differ, include the missing information or show how to retrieve it in time. Use C.29 when choosing or transferring the mathematical representation, or relying on its result, leaves an unresolved question. |
+| Compression hides needed distinctions. | Take what the recipient has to establish or decide. Vary what the summary omits about the deliveries while keeping that summary fixed. If one choice suffices, look for a choice and justification that work across the remaining possibilities (§4.0). If the recipient needs the exact differences, or no such common choice will do, include the missing information or show how to retrieve it in time. Use C.29 when choosing or transferring the mathematical representation, or relying on its result, leaves an unresolved question. |
 | Bespoke residue protects necessary local variation. | Keep it as a bounded exception with its use conditions and the limits on relying on it. |
 
 Where would the work of accommodating a variation move, who would do it and what would that change for the recipient?
@@ -387,7 +387,7 @@ Report what crossed from the previous design into this one. For example, if the 
 
 | ID | Check |
 | --- | --- |
-| `CC-C31.RSA-1` | The account identifies reusable and bespoke loci and the intended use. Reuse an adequate account; triage and full-description forms are optional. |
+| `CC-C31.RSA-1` | The account identifies reusable and bespoke loci and the intended use. For a past delivery, establish what it drew on. For a proposed reuse, check which versions can serve the intended deliveries and whether the required choices can still be made in time (§4.0). Reuse an adequate account; triage and full-description forms are optional. |
 | `CC-C31.RSA-2` | An accounting description identifies its structures, aspects, accounting rule, reuse, residue and relevant uncertainty. It states the bounded use and what the figures or other evidence leave open. Numeric shares retain the counting and scale basis in section 4.3. |
 | `CC-C31.RSA-3` | Report-only shares are marked report-only unless every outside-RSA use being made and named in the claim-use boundary meets the conditions defined by its applicable pattern. |
 | `CC-C31.RSA-4` | No text treats RSA as proof of modularity, quality, or any outside-RSA use named in the claim-use boundary. |
@@ -409,14 +409,14 @@ Report what crossed from the previous design into this one. For example, if the 
 | `HeterogeneousPseudoSum` | Templates, interface variants, work items, evidence packages, and exceptions are summed as if they shared one unit. | Establish additivity, recover overlap or keep the contributions separate (§4.4). |
 | `EvidenceReuseAsAssurance` | Evidence reuse share is treated as assurance. | Establish what the reused evidence covers here. For replay, citation or assurance use the relevant rule in CC-C31.RSA-7. |
 | `RSAAsC31Duplicate` | RSA repeats every modularity characteristic. | Keep RSA to reusable loci, bespoke residue, residual uncertainty, report-only shares, and source-return conditions. |
-| `NoSourceReturn` | Accounting hides source distinctions used by downstream action. | Add `sourceReturnCondition` or narrow admissible use. |
+| `NoSourceReturn` | Accounting hides source distinctions used by downstream action. | Vary what the account leaves open (§4.5). Where that changes the action or its grounds, restore the distinction, arrange a timely return to the source (`sourceReturnCondition`) or narrow the use. |
 
 ### C.31.RSA:9 - Consequences
 
 Benefits:
 
 - Reusable structure and bespoke residue become visible without a false architecture amount.
-- Practitioners get a cheap triage before accounting.
+- Comparing what each delivery used with what the next one needs can reveal the remaining local work before anyone counts a share (§4.0).
 - Report-only shares can guide repair without becoming proof.
 - Evidence reuse, work repeatability, interface grammar, and bounded exceptions can be separated instead of averaged.
 
@@ -432,7 +432,7 @@ C.31.RSA is separate from C.31 because accounting over reusable structure answer
 
 C.30 distinguishes an architecture relation from its selected structure. RSA does not define `StructureAmount`. An accounting description can still report shares, but only under declared structure refs, structural aspects, and an accounting basis.
 
-The pattern also keeps residue ethically and practically neutral until interpreted. Bespoke residue can be a defect, a local necessity, a safety boundary, a regulatory constraint, or a deliberately accepted exception. The repair is to name which one.
+The pattern also keeps residue ethically and practically neutral until interpreted. Bespoke residue can be a defect, a local necessity, a safety boundary, a regulatory constraint, or a deliberately accepted exception. Trace that work to the local need or obligation it serves. Test what would be lost if the shared arrangement replaced it and what work would move elsewhere (§4.5).
 
 ### C.31.RSA:11 - SoTA-Echoing
 
@@ -443,7 +443,7 @@ The pattern also keeps residue ethically and practically neutral until interpret
 | Which substitutions does the common interface support? | [MOSA](https://www.cto.mil/sea/mosa/) [guide §§2.1, 3.2.3, Table D-1](https://www.cto.mil/wp-content/uploads/2025/03/MOSA-Implementation-Guidebook-27Feb2025-Cleared.pdf) and Android’s [Generic Kernel Image](https://source.android.com/docs/core/architecture/kernel/generic-kernel-image) | Take conformance checks from MOSA. Android separates the common kernel from vendor modules and [limits the interface guarantee](https://source.android.com/docs/core/architecture/kernel/stable-kmi) by branch and supported symbols. Apply those two questions together in §§4.0 and 4.5. | [Compatible releases](https://source.android.com/docs/core/architecture/kernel/gki-versioning) can differ as binaries. Counting interfaces as reused binaries overstates reuse. An open interface alone establishes no choice of supplier. | When the version or actual dependency changes, check substitution with A.6.M and retest affected uses. G.5 covers the supplier set and C.11 the purchase. |
 | Does a repeated cluster represent reuse? | Eppinger and Browning, *Design Structure Matrix Methods and Applications*, product architecture | Trace typed dependencies through actual instances (§4.0). | Equal counts or similar partitions can come from independent implementations. | If the relation changes, revisit the modularity claim with C.31 and the count with C.16, A.18 and C.29. |
 | Should we optimize the share? | Goodhart’s and Campbell’s warnings about targets | Compare gains with work displaced into integration (§§4.5, 5.2). | Rewarding the count alone can reward moving cost out of view. | When incentives change, check the work behind the reported count again. |
-| Is the old boundary still useful? | Parnas’s information-hiding criterion as applied in C.31 §4.1.1 | Ask which change the boundary was meant to hide and trace actual dependencies (§4.7). | The public interface can stay fixed while a local workaround creates a new dependence. | Reopen affected uses when that dependence changes. |
+| Is the old boundary still useful? | Parnas’s information-hiding criterion as applied in C.31 §4.1.1 | Ask which change the boundary was meant to hide and trace actual dependencies (§§4.0, 4.5). Reconsider the result when they change (§4.7). | The public interface can stay fixed while a local workaround creates a new dependence. | Reopen affected uses when that dependence changes. |
 | Should we share a design, a version or only the procedure? | Bachmann and Clements, [*Variability in Software Product Lines*, §§4–5](https://www.sei.cmu.edu/documents/753/2005_005_001_14600.pdf) | Adopt the distinction between the cost of providing variation and that of exercising it. For a family, recover when the variation can be chosen and with what information (§4.0). | Providing a choice per delivery fails if production commits earlier (§5.1). | Revisit the split when the assortment or the point of commitment changes. Use C.32 for redesign and C.31.ASAP for scale preference. |
 | Can the evidence travel with the argument? | [GSN v3](https://scsc.uk/gsn) and [OntoGSN](https://arxiv.org/abs/2506.11023) | Follow the links from the claim to its evidence and context. Recheck coverage at the new site (§§4.5, 5.1). | Reusing a queryable argument can reproduce an expired premise. | Use A.10 and G.6 for replay and provenance and B.3 for assurance when the claim, context or validity period changes. |
 | What survives replacement of a block? | GonzoML’s vocabulary of architecture operations, applied in §5.3 | Resolve what the names denote. Trace the topology, flows, memory placement and evaluation procedure separately (§4.0). | Repeated names and a better benchmark can hide a changed dependency. | Resolve changed meanings through C.30.STRAT, changed flows through C.30.TFS-REL, and causal attribution through C.28. |

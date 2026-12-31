@@ -6,12 +6,12 @@ section_id: "C.39:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__008_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:7 — Conformance Checklist"
-line_start: 97659
-line_end: 97676
+line_start: 97971
+line_end: 97988
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -33,7 +33,7 @@ keywords:
 
 ### C.39:7 - Conformance Checklist
 
-- The sought local result and a distinction between attainment and failure are recoverable.
+- From the account, available sources and the preparation specified for this use (§4.5), derive what the practitioner can establish or do at each choice below. Start with the local result and how to distinguish attainment from failure.
 - An adequate existing Method or result can finish the use without invented alternatives.
 - Source operations and target differences are inspected before transfer is asserted.
 - When the way depends on a choice during use, the performer can obtain the grounds for choosing in time. A claim about a family of methods explains what can be built, how to obtain a method for each task the construction is meant to cover and where the argument stops. When taking a construction as one move, what makes its choices travel together, and which of them must a later user still be able to change?

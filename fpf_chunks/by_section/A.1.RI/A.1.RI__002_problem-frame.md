@@ -6,12 +6,12 @@ section_id: "A.1.RI:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.RI/A.1.RI__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.1.RI — Reidentifying an Object across Observations"
   - "A.1.RI:1 — Problem frame"
-line_start: 3572
-line_end: 3583
+line_start: 3733
+line_end: 3744
 dependencies:
   - "A.1"
   - "A.3.3.PI"
@@ -32,7 +32,7 @@ Use this pattern when a finding, calculation or action depends on whether observ
 
 The subject practice supplies what counts as continuation of that object: permitted motion, a process lifetime, a material continuity rule or another applicable criterion. The Method constructs and compares the connections that the observations and those rules allow.
 
-**First useful move.** Name the object whose continuation matters and the use that depends on it. Then examine one available observation for a feature that distinguishes continuation from a live competing account. For a process run, different start times on a common clock can settle a question that an unchanged process number leaves open.
+**First useful move.** Name the object whose continuation matters and the use that depends on it. Take one observation. What earlier or later observations could belong to that object under its continuation rule? Try each possible connection alongside the others that would have to hold (§§4.2–4.4). A feature of one observation may already rule a connection out. For a process run, different start times on a common clock can settle a question that an unchanged process number leaves open.
 
 The result is an identification or exclusion supported by the available premises, or the remaining alternatives relevant to the next use. It can be conditional on a stated motion or observation account. An adequate existing identification can be used directly.
 

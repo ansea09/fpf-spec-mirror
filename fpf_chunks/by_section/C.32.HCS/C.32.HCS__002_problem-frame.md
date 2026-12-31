@@ -6,12 +6,12 @@ section_id: "C.32.HCS:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.HCS/C.32.HCS__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.HCS — Architecture-Bearing Family Characteristic Starter Packs"
   - "C.32.HCS:1 — Problem frame"
-line_start: 89086
-line_end: 89145
+line_start: 89388
+line_end: 89447
 dependencies:
   - "A.19"
   - "C.11"
@@ -38,7 +38,7 @@ keywords:
 
 ### C.32.HCS:1 - Problem frame
 
-Use this pattern when a catalogue offers many possible qualities and you need to choose the first questions to ask about a particular architecture. Begin with what is being organized and for whose use. Changing the structure of a review method, changing the people available for reviews and investigating one completed review can each call for different characteristics.
+Use this pattern to choose the first characteristics to investigate in an architecture. You may be narrowing a long catalogue or looking for a property that no one has named yet. Begin with what is being organized and for whose use. Changing the structure of a review method, changing the people available for reviews and investigating one completed review can each call for different characteristics.
 
 Primary working reader: an architect or architecture-responsible practitioner choosing a small first set of architecture-characteristic heads for an admitted holon family or another recovered architecture-bearing family, after naming the described holon or source-bearing episteme or publication context and any recovery patterns used.
 
@@ -50,7 +50,7 @@ Typical entry phrases:
 "A system-role assignment, organization, built asset, or evidence workflow has reliability-like pressure, but the bearer and scale are unclear."
 ```
 
-**First question.** If a source calls the subject a “review practice”, follow the change in question. Could the order of operations change with the same staff, or staffing change while the Method stays the same? For a completed job, establish what was done on that occasion. Use §4.1 to propose a characteristic for each subject that matters. See §5 for the review.
+**First question.** Which change in the arrangement could affect the work? Try varying one connection or shared limit and follow the effect to the recipient. Use §4.1 to propose a characteristic of what made the difference. Section 5 shows how to distinguish the order of a review, staffing and what happened on one occasion.
 
 The primary `EntityOfConcern` is one architecture-bearing family starter pack for beginning to turn broad architecture-characteristic names into project criteria rows. A starter head is only a possible characteristic head before project bearer, scale, use class, proxy risk, and protected counter-characteristics are bound. Carry admitted starter heads to ACS. Keep Q-Bundles, measurements, eval programs, candidate palettes, comparison rules, G.5 result declarations, actual publications, and architecture decisions as separate objects handled by their applicable patterns.
 

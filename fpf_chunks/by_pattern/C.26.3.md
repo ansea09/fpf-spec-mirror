@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.26.3.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.26.3 — Viability-Envelope Boundary Regulation"
-line_start: 75232
-line_end: 75646
+line_start: 75509
+line_end: 75923
 dependencies:
   - "A.10"
   - "A.15"
@@ -163,7 +163,7 @@ Identify an envelope account under `C.2.1` when its claim-bearing identity is us
 
 Keep the object of a proposal clear. A setting or policy proposal may be part of that account's claims; mentioning it does not require another episteme. A separately identified proposal, `U.WorkPlan`, Method, description or relation retains the identity supplied by its direct pattern. In particular, a modal F.9 proposal designates possible endpoints and a profile; it does not establish an obtaining Bridge.
 
-The first useful move is to replace a one-scalar stability account with a check of the conditions that must hold together (§4.2).
+Start with the function to protect. Trace how the disturbance could prevent its use and which conditions must therefore hold together. A favourable reading on one measure can leave another failure undetected (§4.2).
 
 Envelope-regulation sequence:
 
@@ -272,7 +272,7 @@ Use the minimal reading that carries the case:
 
 **Can we get back in time?** Identify the last service event that may rely on the temporary arrangement. What has to be ready before its protection ends? Follow the return through the first event that must use the successor. Check which resources and permissions both arrangements will need during the handover. What would tell us it is safe to withdraw the temporary protection? If that evidence might arrive late, secure a longer overlap, provide another way to cover the interval or rule out this transition. Recheck the limits for work already accepted and for obligations that run beyond the disturbance (§5.2).
 
-#### C.26.3:4.9 - Case bank and near misses
+#### C.26.3:4.9 - Check what the remedy could put at risk
 
 **Does the proposed remedy protect the whole function?** Follow what each changed operation supplies to the work that uses it. Trace what would change elsewhere, including in work competing for the same resources. Check each affected limit (§4.5). Across the operating situations and disturbances the function must withstand, try to find a case where one measure improves while another goes outside its bounds. Trace what the participants could observe before they lose the chance to change course. To conclude that the other bounds hold, show what keeps them intact across the stated conditions. Identify any effect still unknown. If the work concerns only one variable, an assignment, a correspondence of meanings or the evidence for a claim, use its own method. Return here when those findings bear together on preserving the function. Compare the [cases in §5.1](https://fpf.tools/C.26.3:5.1).
 
@@ -379,7 +379,7 @@ For a quality claim that needs several contributors together, C.25 can suffice. 
 
 | Anti-pattern | Symptom | Repair |
 | --- | --- | --- |
-| One metric as viability | Availability, latency, or score stands for the whole envelope. | Add the viability bearer and the pattern used to identify it, protected promise, other dimensions, and failure mode. |
+| One metric as viability | Availability, latency, or score stands for the whole envelope. | Identify the bearer under its subject pattern. Trace where the protected function or promise could fail despite that reading, derive the other limits and check which hold together (§4.5). |
 | Fixed setpoint thinking | Stability means one variable must never move. | Ask whether allostasis preserves function by changing settings, environment, boundary, or regime. |
 | Passive sensor assumption | A dashboard is treated as neutral even after it changes behavior. | Use `C.26.1` if a possible effect matters to the finding or the decision; use evidence patterns for its support. |
 | Candidate intervention without a recovered object, predicate, or applicable authority | The text recommends a change without recovering its proposal-side Method, description, setting proposal, WorkPlan, access or permission claim, or Bridge proposal or description; fails to identify separately any dated Work, actual transformation, obtaining relation occurrence, or resulting state on which it relies; or claims Work no system can perform in time. | Recover the proposal-side object first; identify every actuality separately under its subject pattern; state authority and latency only for the applicable Work, change, or relation. |
@@ -406,7 +406,7 @@ For a quality claim that needs several contributors together, C.25 can suffice. 
 
 ### C.26.3:9 - Consequences
 
-The envelope account makes trade-offs visible: preserving one characteristic can violate a constraint supplied by another claim. It supports a diagnosis, or comparison of independently identified proposals, while the direct subject patterns continue to govern the proposed objects and any actual changes.
+The envelope account makes trade-offs visible: preserving one characteristic can violate a constraint supplied by another claim. It supports diagnosis and comparison of proposals. To devise a response, trace a threatened operation to what a participant can change (§4.5). Check whether the warning leaves time and means to act while the other limits still hold (§4.5.1). The direct subject patterns continue to govern the proposed objects and any actual changes.
 
 An envelope account requires more detail than an account based on one metric. That detail is warranted when the metric hides another envelope dimension, an intervention cost, a boundary condition, or a failure mode.
 

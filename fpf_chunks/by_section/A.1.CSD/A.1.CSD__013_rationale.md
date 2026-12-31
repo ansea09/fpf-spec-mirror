@@ -6,12 +6,12 @@ section_id: "A.1.CSD:11"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.CSD/A.1.CSD__013_rationale.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.1.CSD — Discovering Systems That May Bear Consequences"
   - "A.1.CSD:11 — Rationale"
-line_start: 4867
-line_end: 4874
+line_start: 5030
+line_end: 5037
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -39,9 +39,9 @@ keywords:
 
 ### A.1.CSD:11 - Rationale
 
-A.1.SCR answers whether one proposed entity is a System. A.1.CSD begins after a focus is current and asks which other Systems may undergo relevant changes. Merging the two would burden every systemhood check with an open-ended consequence search and would confuse candidate generation with recognition.
+A.1.SCR helps decide whether the claim depends on systemhood and, if so, whether the proposed entity qualifies. A.1.CSD asks which Systems could undergo relevant changes and how far the finding reaches. You may need to discover a candidate before you can test it. A systemhood check alone gives no reason to undertake an open-ended consequence search.
 
-A.1.STM locates an unsupported answer across a long dependency; C.28 qualifies a causal-use claim; C.11.CRC constructs a finite comparison. A.1.CSD constructs the bounded bearer/path/change account for these receiving uses, leaving their stronger claims to the respective patterns.
+A.1.STM connects product use to construction and provision across a project. It can also locate a missing dependency. C.28 qualifies a causal-use claim; C.11.CRC constructs a finite comparison. A.1.CSD constructs the bounded bearer/path/change account for these receiving uses, leaving their stronger claims to the respective patterns.
 
 The result remains an ordinary C.2.1 episteme because the recurring need is a reusable set of qualified claims, not a new world-side kind or relation. One focus fixes the account's EntityOfConcern within its C.2.1 identity triple; claims about several bearers give it content.
 

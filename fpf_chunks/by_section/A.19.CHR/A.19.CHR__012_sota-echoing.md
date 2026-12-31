@@ -6,12 +6,12 @@ section_id: "A.19.CHR:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CHR/A.19.CHR__012_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19.CHR — Shared Rules for Characterization and Selection"
   - "A.19.CHR:11 — SoTA-Echoing"
-line_start: 42940
-line_end: 42955
+line_start: 43209
+line_end: 43224
 dependencies:
   - "A.15.2"
   - "A.15.3"
@@ -59,7 +59,7 @@ That pipeline's executable composition alone, however, does not state the case's
 
 **Adopt** method/specification resolution and **reject** a stage-name-only chain as sufficient justification. The suite accepts the extra reference cost to expose these conditions before choosing implementations. This is a trade-off in explanation and reuse, not a claimed runtime benefit or measured authoring saving. If a single existing pipeline already exposes every condition needed by the receiving use, reuse its account; creating another suite copy adds no gain.
 
-The effect is in §§4.0, 4.5 and 4.8.1: choose each contract before using a stage, retain every transformation's basis through the comparison, and stop the normalization-based path when its selected validity window fails. The final {A,B} remains a set even though the five stages could be packaged behind one callable interface. That packaging cannot add a singleton preference or purchase approval.
+**What carries through the chain?** Choose the contract for each stage before using it. Check that each transformation preserves what the comparison needs (§§4.0, 4.5, 4.5.1). If a required normalization expires, stop that path. Other evidence may still settle the comparison without discharging a separate commission to run the protocol (§4.3.2). In §4.8.1 the original comparison finds the offers incomparable. The rule to keep every unbeaten offer retains both. Packaging the stages behind one call supplies neither a preference between them nor permission to buy.
 
 The two primary specifications are source models and a comparator; the choice for CHR is a local architectural inference. They establish no empirical superiority of this pattern. Reopen the comparison if the receiving task becomes one fully self-contained executable pipeline, if its account already makes the same conditions cheaper to recover, or if a changed member contract makes the common baseline insufficient.
 

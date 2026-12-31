@@ -6,19 +6,23 @@ section_id: "B.1:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1/B.1__014_relations.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.1 — Holon Aggregation and Part-Whole Construction"
   - "B.1:12 — Relations"
-line_start: 46723
-line_end: 46728
+line_start: 46992
+line_end: 46997
 dependencies:
   - "A.1"
   - "A.14"
   - "A.15"
   - "A.15.1"
+  - "A.15.2"
   - "A.2.7"
   - "A.22"
+  - "B.1.3"
+  - "B.1.5"
+  - "B.1.5.CM"
   - "B.2"
   - "B.3.5"
   - "C.13"
@@ -32,6 +36,6 @@ keywords:
 ### B.1:12 - Relations
 
 - **Builds on:** `A.1` for holon recognition, `A.14` for relation vocabulary, and `C.13` for constructional grounding. Use `B.3.5` for Working-Model assurance grounding when that profile is prescribed for the claim or someone entitled to choose it has done so.
-- **Coordinates with:** `A.15` and `A.15.1` for method and work, `A.22` and `C.30` for selected structure and architecture, `C.16` for characteristics of the whole, `C.29` for mathematical lenses, and `B.2` for whole reidentification.
+- **Coordinates with:** `B.1.3` for a joint inference from claims and sources, `B.1.5` for deciding which Methods constitute a whole and `B.1.5.CM` for devising it, `A.15`, `A.15.1` and `A.15.2` for enactment, performed work and plans, `A.22` and `C.30` for selected structure and architecture, `C.16` for characteristics of the whole, `C.29` for mathematical lenses, and `B.2` for whole reidentification.
 - **Refined by:** `B.1.1`, `B.1.2`, `B.1.4`, and `B.1.6` for selected dependency, system aggregation, contextual-temporal aggregation, and work-resource aggregation cases.
 

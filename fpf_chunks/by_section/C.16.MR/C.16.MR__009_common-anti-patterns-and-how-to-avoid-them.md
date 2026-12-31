@@ -6,12 +6,12 @@ section_id: "C.16.MR:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.MR/C.16.MR__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.16.MR — Construct a Measurement Relation"
   - "C.16.MR:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 66634
-line_end: 66644
+line_start: 66907
+line_end: 66917
 dependencies:
   - "A.3.3"
   - "B.5.FM"
@@ -34,5 +34,5 @@ keywords:
 | Fill an unknown influence with zero | A numerical answer hides unresolved alternatives. | Keep the influence unknown and use available bounds or a justified distribution. |
 | Treat expected response as an error-free observed proportion | The inferred population property loses sampling uncertainty. | Keep the response model and sampling inference distinct. |
 | Repeat measurements to remove structural ambiguity | The same indication can still fit different sought values. | If the difference matters, find a constraint or observation that distinguishes the values (C.16.RM §4). |
-| Continue modeling an influence once its contribution has been shown to be negligible for the intended use | The work expands without changing the result. | Test the consequence of the influence for the intended use and stop with an adequate result. |
+| Continue modeling an influence once its contribution has been shown to be negligible for the intended use | The work expands without changing the result. | Bound the combined effect of the omissions, including their interactions (§4.3). With the remaining uncertainty included, check each requested conclusion and any accuracy required of the estimate. Stop when these needs are met. |
 

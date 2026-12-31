@@ -6,12 +6,12 @@ section_id: "C.28.IE:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.IE/C.28.IE__007_bias-annotation.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.28.IE — Intervene and Keep the Evidence Needed Later"
   - "C.28.IE:6 — Bias-Annotation"
-line_start: 78460
-line_end: 78463
+line_start: 78738
+line_end: 78741
 dependencies:
   - "C.11.DUA"
   - "C.28.CM"

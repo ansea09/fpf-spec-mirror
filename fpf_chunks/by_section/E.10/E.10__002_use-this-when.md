@@ -6,12 +6,12 @@ section_id: "E.10:0"
 section_title: "Use this when"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10/E.10__002_use-this-when.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
   - "E.10:0 — Use this when"
-line_start: 123231
-line_end: 124004
+line_start: 123686
+line_end: 124461
 dependencies:
   - "A.10"
   - "A.15"
@@ -138,7 +138,7 @@ If the applicable pattern and the current object, direct relation and participan
 | One durable reusable name is needed after its value and use are settled | `F.18`; one-off wording remains local. |
 | Meaning cannot yet be recovered | Leave a plain blocker or retain bounded quote-only or source-only wording. |
 
-Keep the original wording if it works. Otherwise give the repaired wording, the concrete result of the selected pattern or the issue you cannot yet resolve. If one reading settles the matter, there is no need to catalogue other interpretations or routes or devise a field schema.
+Keep the original wording if it works. Otherwise give the repaired wording, the concrete result of the selected pattern or the issue you cannot yet resolve. If the grounds select one reading or all supported readings give the answer the task needs, there is no need to catalogue other interpretations or routes or devise a field schema.
 
 #### E.10:0.2b - Optional trigger index
 
@@ -190,7 +190,7 @@ Portal, access, traversal, service-access, protocol, and agreement-like words do
 
 Use `A.6.P:4.11a` only when a relied-on service or access phrase hides its concrete subject or direct relation; use `A.6.C` only when recovered service-term, SLA, protocol, or agreement-like wording bundles promise, utterance or publication, governance, Work or consequence, or evidence claims; use general `A.6.P` only for another under-specified direct relation.
 
-For an unfamiliar edge, inspect the rule or examples by which the source draws it. If it marks a possible transfer, follow a particular item from dispatch to receipt before reporting that it arrived. For graph, RDF, node, edge, or traversal expression claims, use the pattern for the recovered subject, representation, source or publication relation; `A.22`, `C.30.ASV`, `C.30.AD`, and `E.17` retain their questions, and `C.29` applies when mathematical correspondence or returned inference is claimed; use `A.6.B` only for L, A, D, or E statement classification inside a boundary package.
+For an unfamiliar edge, recover what licenses drawing it. If all you have are examples, try keeping the edge and varying the fact you need to infer (§0.2c.14). A possible transfer can be drawn even if the item never arrived. To report arrival, find evidence of receipt for that item. Trace it from dispatch if its identity is in doubt. For graph, RDF, node, edge, or traversal expression claims, use the pattern for the recovered subject, representation, source or publication relation; `A.22`, `C.30.ASV`, `C.30.AD`, and `E.17` retain their questions, and `C.29` applies when mathematical correspondence or returned inference is claimed; use `A.6.B` only for L, A, D, or E statement classification inside a boundary package.
 
 W3C Community Group Holon Graph Architecture (HGA) vocabulary is retained as a source-finding cue or comparison term only after the recovered FPF object is named and differences from FPF are explicit. Do not mint source-class U-kinds such as `U.AgentHolon`, `U.DataHolon`, `U.ProcessHolon`, `U.Portal`, `U.Projection`, `U.Envelope`, or `U.Payload`; do not turn semantic-web class names or graph-expression vocabulary into FPF ontology.
 
@@ -443,7 +443,7 @@ Use `C.2.P` when a source or publication use remains hidden, `A.6.P` when a dire
 
 ##### E.10:0.2c.13a - `contribution`, `contributes`, `what it adds`
 
-Use these words when the sentence makes clear **what participates or is used, in which action or claim, and what is asserted about it**. When that meaning is missing, restore the concrete statement before relying on the phrase. *Contribution* can remain an ordinary summary; the word supplies no common object kind or generic `contributesTo` relation.
+Use these words when the sentence makes clear **what participates or is used, in which action or claim, and what is asserted about it**. When that meaning is missing, trace a step in the work to what it uses and where that came from. Check what the source supplied, what the practitioner did with it and which of these facts you can establish. The statements below illustrate possible findings. *Contribution* can remain an ordinary summary; the word supplies no common object kind or generic `contributesTo` relation.
 
 | Ambiguous wording | A concrete statement the reader can use |
 | --- | --- |
@@ -525,7 +525,7 @@ Use strength wording only when the sentence makes the comparison dimension clear
 - For the content of a claim, would establishing one establish the other under the same assumptions? Check both directions. A guarantee of the same result over a wider range of operating circumstances can entail the earlier guarantee without the converse.
 - For the evidence, specify the support class, need for world contact or authority, or threshold for admission. Raising the threshold can leave the claim unchanged.
 
-When comparing renderings, identify any `source-loss mode` (`A.6.3.CSC`) and its effect on what a reader can recover. For a substitution, hold the subject, assumptions and use fixed. Begin with what the reader has before choosing. Try constructing the action or deriving the claim from each account. If the reader has to devise the answer, set aside the worked solution. If the task is to judge a supplied answer, keep that answer and compare what each account lets the reader check. Look for a conclusion or action supported by just one account. Check in both directions, including conditions for abstaining or reopening the decision. If the original entails the revision but the revision leaves an earlier conclusion open, name what the reader can still infer and where to find the omitted grounds. A promise to preserve meaning also requires the same referents and interpretation (§6.2.2).
+When comparing renderings, identify any `source-loss mode` (`A.6.3.CSC`) and its effect on what a reader can recover. For a substitution, hold the subject, assumptions and use fixed. Begin with what the reader has before choosing. Try constructing the action or deriving the claim from each account. If the reader has to devise the answer, set aside the worked solution. If the task is to judge a supplied answer, keep that answer and compare what each account lets the reader check. Compare both ways, including abstention and reopening. With the same preparation, what can the reader now justify that the original ruled out? If any suitable method will do, a lost route matters when no such method remains available. If the reader is to choose later, stop just before that choice. Can one course of action keep all the promised options open together until then (A.6.3.RT.OE.LR §4.5)? If the original entails the revision but the revision leaves an earlier conclusion open, name what the reader can still infer and where to find the omitted grounds. A promise to preserve meaning also requires the same referents and interpretation (§6.2.2).
 
 Treat `support` as a cue to write the concrete subject, predicate, object, and use. If that sentence states a clear direct relation, use the pattern that defines or constrains it. If the predicate or a participant remains unclear, use `A.6.P`; if both are clear and no current pattern supplies the rule, use `A.6.RCD`. Use `A.6.6` when the claim concerns basedness.
 
@@ -573,7 +573,7 @@ A reusable name for a Work kind can be established under `F.18` before the first
 
 | Ordinary wording | Meaning to preserve in the explanation |
 | --- | --- |
-| “Our review practice starts from a worked case.” | The reusable review method can be called a practice. The two words need not denote two objects. |
+| “Our review practice starts from a worked case.” | Does this describe a way of reviewing, what the group usually does, or both? Call the way a method. Retain the claim about actual use when intended. To explain that method, state what the reviewer is to establish from the case. |
 | “Use this workflow to calibrate the instrument.” | If this names the reusable way, explain it as a calibration method. “Today's calibration took twenty minutes” concerns performed Work instead. |
 | “Our engineering culture uses small reversible experiments.” | When the claim describes how people work, name and explain that method. A claim about shared expectations, transmission or a community needs its own subject and relations. |
 | “A community of practice maintains this method.” | Retain the established expression. The community and the maintained method are distinct because of what the sentence asserts, not because *practice* is a different Method kind. |
@@ -595,7 +595,7 @@ Do not perform a global string replacement. Use search only to locate candidates
 
 ##### E.10:0.2c.23 - `case`, `scenario`, `example`, `pilot`, `anti-case`
 
-To see what the explanation supplies, start with what the reader will have. Set aside the solution they must devise. When they must judge a supplied solution, keep it and withhold the judgement they must make ([§0.2c.18](https://fpf.tools/E.10:0.2c.18)). Use `F.19` to ask which step each illustration helps the reader follow. Usually give the proposition first. If a case introduces the question, return to the question with an argument the reader can follow without the illustration ([E.7 §4.1](https://fpf.tools/E.7:4.1)). Give the grounds for choosing among cases when the practitioner must choose. If a list could pass for a complete classification, justify its coverage or mark it as open.
+To see what the explanation supplies, start with what the reader will have. Set aside the solution they must devise. When they must judge a supplied solution, keep it and withhold the judgement they must make ([§0.2c.18](https://fpf.tools/E.10:0.2c.18)). Use `F.19` to ask which step each illustration helps the reader follow. Usually give the proposition first. If a case introduces the question, return to the question with an argument the reader can follow without the illustration ([E.7 §4.1](https://fpf.tools/E.7:4.1)). Try the heading or summary on its own. Could someone who needs that operation for different material tell when to turn here and what the method would let them do? Give the grounds for choosing among cases when the practitioner must choose. If a list could pass for a complete classification, justify its coverage or mark it as open.
 
 Give the material its actual role in the sentence. Did the author observe the event, propose a way to proceed, or construct a comparison to explain a choice? Where the role has a precise FPF meaning, apply the corresponding pattern.
 
@@ -616,7 +616,7 @@ If a basis changes what may be done, state the admissible use. State a relation 
 
 A bilingual alias is not a Bridge by itself and does not create equivalence, substitution, UTS admission, or a cross-local naming relation.
 
-When translated wording has FPF-governed use, recover the FPF kind named by value, local head, publication construction, source relation, and admissible use before accepting the translation. Operative claims in a translated explanation retain the source-to-use grounds needed for reliance. Use `E.17.EFP` when an explanation-class or source-rendering ambiguity changes that use, and `A.10` when its evidence/provenance account needs recovery or replay. A translated `PublicationUnit` may preserve form while shifting its primary subject or carried publication move; apply `E.17.AUD` or `E.17.AUD.OOTD` when that shift is being claimed. Local translated heads may use `E.17.AUD.LHR` or `C.2.P` without full `F.18` unless durable cross-local naming, a UTS row, a Core-facing term, or a reusable FPF head is intended.
+When translated wording has FPF-governed use, recover the FPF kind named by value, local head, publication construction, source relation, and admissible use before accepting the translation. Operative claims in a translated explanation retain the source-to-use grounds needed for reliance. Compare the reasoning in both directions (§0.2c.18). Where the source permits a fresh choice for each use, try requiring the same choice throughout, and conversely. If the result changes, make the dependence explicit in the translation. Use `E.17.EFP` when an explanation-class or source-rendering ambiguity changes that use, and `A.10` when its evidence/provenance account needs recovery or replay. A translated `PublicationUnit` may preserve form while shifting its primary subject or carried publication move; apply `E.17.AUD` or `E.17.AUD.OOTD` when that shift is being claimed. Local translated heads may use `E.17.AUD.LHR` or `C.2.P` without full `F.18` unless durable cross-local naming, a UTS row, a Core-facing term, or a reusable FPF head is intended.
 
 ##### E.10:0.2c.25 - `state`, `status`, `posture`, `readiness`
 
@@ -640,7 +640,7 @@ Deleting `live` or replacing it with another status word is useful only when the
 ##### E.10:0.2c.26 - `claim`, `evidence`, `witness`, `ground`, `proof`
 
 `Claim` is not a synonym for sentence or prose.
-`Evidence` is not a synonym for source, proof, approval, or confidence.
+`Evidence` is not a synonym for source, proof, approval, or confidence. For a proof, recover the assumptions and the steps that establish the claim. When a witness is offered, check what its properties establish. One admissible instance can prove existence or refute a universal claim. To extend a positive result to every instance, show why the reasoning covers the whole range.
 
 For `claim`, recover:
 - claim-bearing episteme;
@@ -797,7 +797,9 @@ During normal reading, keep the compact cue surface available rather than loadin
 
 For a document or corpus, the selected review or editing method defines coverage and manages attention. Search may group likely candidates, but each accepted change comes from reading its natural span and produces repaired text or a blocker; E.10 adds no separate coverage or progress inventory.
 
-Compare recurring FPF-governed heads across the bounded object, especially a selected name, heading, table column, schema field, coordinate name, status value, or reusable authoring term. Also compare a head that carries the local architecture across substantive claims, replaces another broad head, or carries a finding or accepted basis into the final wording. If the repeated head conceals different governed objects or relations, split or rename those uses and reread the affected spans. Ordinary polysemy remains acceptable when each local meaning is clear; repetition alone is not a defect. Check the replacement head as well, so that a new umbrella does not merely preserve the old ambiguity.
+When an explanation has several entries, follow the same claim or instruction across them even where the words change. At each entry, try the task with the choices and information the reader still has there (§0.2c.18, §0.2c.23).
+
+Then compare recurring FPF-governed heads across the bounded object, especially a selected name, heading, table column, schema field, coordinate name, status value, or reusable authoring term. Also compare a head that carries the local architecture across substantive claims, replaces another broad head, or carries a finding or accepted basis into the final wording. If the repeated head conceals different governed objects or relations, split or rename those uses and reread the affected spans. Ordinary polysemy remains acceptable when each local meaning is clear; repetition alone is not a defect. Check the replacement head as well, so that a new umbrella does not merely preserve the old ambiguity.
 
 If the declared scope is the whole document or corpus, representative examples do not establish coverage. That coverage obligation belongs to the review or campaign that selected the scope; it does not turn E.10 into an inventory format.
 

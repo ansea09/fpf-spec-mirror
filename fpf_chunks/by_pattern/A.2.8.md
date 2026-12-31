@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.2.8.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.2.8 — U.Commitment — Individual Duties to Act or Refrain"
-line_start: 9374
-line_end: 9716
+line_start: 9537
+line_end: 9879
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -103,7 +103,7 @@ One `U.Commitment` occurrence has:
 
 - exactly one actual duty bearer, expressed by either `dutyBearerSystemRef : U.EntityRef constrained to an admitted U.System` or a separately governed local `dutyBearerPartyRef : PartyRef`;
 - a non-empty exact set of duty referents stating the action, avoidance, outcome, promise content, claim, or other governed object to which the duty applies; and
-- optional actual counterparties or beneficiaries when the duty is owed to someone.
+- where the duty is owed to someone, the actual counterparty or counterparties. Identify any beneficiaries the terms specify. To tell who can insist on performance, establish to whom the bearer owes it (A.2.8.RT §4.1).
 
 Exactly one duty-bearer branch is filled. A system-role kind, classification judgment, assignment occurrence, organizational-position label, publication, policy, or claim record is not the bearer.
 
@@ -132,7 +132,7 @@ For proposed occurrence `C`, the direct predicate `C : U.Commitment` obtains onl
 
 For the A.2.9 path, establish the act or combination of acts that the current rule recognizes. One representative can act for several parties within a mandate. A joint declaration can have several performers. Separate approvals may together institute one bearer’s duty. For each act, establish the contributions, representation and any assignment-bound attribution on which institution depends. Another actual basis, including a condition under an applicable rule, is usable when the pattern for that subject gives its obtaining conditions.
 
-A failed necessary condition rules out this occurrence. If deciding evidence is still missing, reliance on the unresolved assertion is `unknown`. If the corpus lacks the constitutive rule or the required instituting predicate, return `missing-governor[individual commitment institution]`. Neither gap rules out a duty under another prescription.
+A failed necessary condition rules out this occurrence. If the rule allows alternative grounds, failure of one rules out only that route. To exclude the duty, rule out every sufficient route under each applicable prescription. If deciding evidence is still missing, reliance on the unresolved assertion is `unknown`. If the corpus lacks the constitutive rule or the required instituting predicate, return `missing-governor[individual commitment institution]`. Neither gap rules out a duty under another prescription.
 
 #### A.2.8:4.3 - Occurrence Identity and Continuity
 
@@ -151,7 +151,7 @@ A compatible policy edition, new record, or later instituting act preserves the 
 
 When a rule makes a duty end with a system-role assignment, an assignment boundary ends that commitment. When the rule makes the duty persist for the same actual system across a replacement assignment, state that continuity explicitly. A duty for a different actual bearer, if it obtains under §4.2, has another occurrence identity.
 
-**Who still owes a response at a handover?** Start with the events the prescription covers, including any for which nobody sent a notice. If receipt itself starts the duty, establish receipt. For each open case, recover the original bearer, what would fulfil the duty and when it falls due. Apply the rule for ending or continuing that duty. Then test the incoming bearer's duty under §4.2. Does it cover cases already open? Which event starts its clock? The two duties can overlap or leave a gap. Look separately for work that satisfies each duty (§§4.5–4.6). When testing a promise to a recipient, follow each covered case through the change, even if neither assignment log mentions it (A.2.3, F.12 §6.1).
+**Who still owes a response at a handover?** Start with the events the prescription covers, including any for which nobody sent a notice. If receipt itself starts the duty, establish receipt. For each open case, recover the original bearer, what would fulfil the duty and when it falls due. Apply the rule for ending or continuing that duty. Then test the incoming bearer's duty under §4.2. Does it cover cases already open? Which event starts its clock? The two duties can overlap or leave a gap. For each duty establish the required outcome or conduct, including any required abstention (§§4.5–4.6). When testing a promise to a recipient, follow each covered case through the change, even if neither assignment log mentions it (A.2.3, F.12 §6.1).
 
 #### A.2.8:4.4 - Generic Prescriptions and Assignment-Mediated Rules
 
@@ -165,7 +165,7 @@ An exact `systemRoleAssignmentRef : U.RelationRef constrained to U.SystemRoleAss
 current policy or prescription
 + exact constitutive rule
 + actual admitted system
-+ obtaining exact system-role assignment or other rule-required facts
++ all applicable conditions in §4.2, including an obtaining assignment when required and continued validity without defeat
 + actual instituting basis required by that rule
 -> one separately identified U.Commitment whose duty bearer is that actual system
 ```
@@ -181,7 +181,7 @@ CommitmentAssertion:
   entityOfConcernRef: U.RelationRef constrained to one exact U.Commitment occurrence
   dutyBearerSystemRef? | dutyBearerPartyRef?: the actual bearer stated by the relation
   dutyReferentRefs: non-empty exact set
-  counterpartyRefs?: actual counterparties or beneficiaries
+  counterpartyRefs?: identify for each party whether performance is owed to it, it benefits under the terms, or both
   modality: normalized by-value token
   scopeRef:
   validityWindowRef:
@@ -261,7 +261,7 @@ A policy-recognized speech act can also institute `ShutdownNoticeCommitment-7` d
 
 `IncidentResponseCommitment-2026` can obtain while no incident-ownership responsibility relation exists. Conversely, an admitted `MaintenanceActionResponsibilityRelation@Plant` can obtain while no `U.Commitment` obtains. Both can obtain for the same system and interval only as separately identified relations with separate predicates, participants, bases, and occurrence identities.
 
-If the required act did not occur, this proposed `IncidentResponseCommitment-2026` fails §4.2. Another policy could still oblige the team to respond. Use §4.2 for missing rules or evidence.
+If the cited act did not occur, this route to `IncidentResponseCommitment-2026` fails §4.2. Check any alternative route allowed by the same rule and any other policy that could oblige the team to respond. Use §4.2 for missing rules or evidence.
 
 #### A.2.8:5.2 - Protocol Rule
 

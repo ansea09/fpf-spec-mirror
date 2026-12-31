@@ -6,12 +6,12 @@ section_id: "D.7:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.7/D.7__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "D.7 — Design a Service That Protects Those at Risk"
   - "D.7:4 — Solution"
-line_start: 115111
-line_end: 115233
+line_start: 115564
+line_end: 115686
 dependencies:
   - "C.32.LCA"
   - "C.43"
@@ -142,7 +142,7 @@ For each observer apply every test their protection requires. When certain answe
 
 #### D.7:4.6 - Return the new burden to the decision
 
-Compare an ordinary day before and after the change. Trace each new task to whoever must maintain the list, keep time free, disclose a fact, accept a delay or challenge a mistake. Repeat for a day when several people need the remedy together. Check capacity and the grounds for asking them to do it. If the service relies on a person noticing a loss, try the changed service from before the first notice. Ask how they would recognise what is missing, bring in fresh evidence and reach someone able to change the outcome. Try a case in which the person entitled to a hearing is mistaken. If a hearing is owed even when the decision stands, how will they get it?
+Compare an ordinary day before and after the change. Trace each new task to whoever must maintain the list, keep time free, disclose a fact, accept a delay or challenge a mistake. Repeat for a day when several people need the remedy together. Check capacity and the grounds for asking them to do it. If protection depends on a person noticing a loss, start before the first notice. Could they receive the same information in time if nothing had gone wrong? If so, they cannot tell from that information alone whether the loss occurred. Trace how they could obtain further evidence and reach someone able to change the outcome (§4.2). Use evidence of their work to judge whether they actually noticed. Try a case in which the person entitled to a hearing is mistaken. If a hearing is owed even when the decision stands, how will they get it?
 
 Follow those affected into the evidence you will use. Changes in who can object can alter the evidence about losses. A reduction in recorded objections alone cannot establish a reduction in harm. [Who could be missing from the count?](https://fpf.tools/D.5:2.1) If the way to object has disappeared, you may already know that the promise of a hearing was broken even when you cannot tell how many decisions were wrong. If you need the effect of offering protection, [start before the offer or its preparation could make a difference](https://fpf.tools/C.46:4.2). Compare with what would have happened without it. Contact alone can help or expose someone even if they decline. Comparing only those who accept with those who decline misses that effect and can mix it up with differences that influenced their decisions.
 

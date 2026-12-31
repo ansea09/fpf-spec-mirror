@@ -6,12 +6,12 @@ section_id: "E.15:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.15/E.15__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.15 — Pattern Change, Edition Continuity, and Impact Analysis"
   - "E.15:5 — Archetypal Grounding"
-line_start: 131253
-line_end: 131278
+line_start: 131714
+line_end: 131739
 dependencies:
   - "C.18"
   - "C.19"
@@ -42,7 +42,7 @@ An identifier is spelled correctly everywhere except one explanatory sentence. T
 
 A relation passage is ontologically exact but has grown into two pages of qualifications that hide the first action. The candidate restores one readable explanation and keeps the exact relation test in the assurance section.
 
-Because a substantial rewrite can lose ideas, the author independently inventories the predecessor's entry, action, grounds, conditions, examples, and prohibitions, then reads the whole candidate for what an intended user can recover from its public explanation. To see whether the split works, try the first choice without the full test. Can the reader recognise when the test is needed and reach it before committing? If every semantic function remains, the result may be Δ-1 or Δ-2 depending on whether a normative clarification also occurred; the word count does not decide.
+Because a substantial rewrite can lose ideas, the author independently inventories the predecessor's entry, action, grounds, conditions, examples, and prohibitions, then reads the whole candidate for what an intended user can recover from its public explanation. For every case that needs the full test, identify what in the short account would direct the practitioner to it before committing. Follow that route using the stated prerequisites. Check also that the short account lets the practitioner stop when it suffices. If every semantic function remains, the result may be Δ-1 or Δ-2 depending on whether a normative clarification also occurred; the word count does not decide.
 
 #### E.15:5.3 - One-word semantic change with dependent consumers
 

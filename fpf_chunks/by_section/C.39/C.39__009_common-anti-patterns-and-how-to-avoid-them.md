@@ -6,12 +6,12 @@ section_id: "C.39:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 97677
-line_end: 97688
+line_start: 97989
+line_end: 98000
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -35,7 +35,7 @@ keywords:
 
 | Misuse | Repair |
 | --- | --- |
-| “Use AI” leaves the division of work open. | What must the AI do on this material and where could it fail? Follow its answer into the next decision. Who supplied the distinction that made the answer useful? If the recipient must make it next time, what will let them do so? |
+| “Use AI” leaves the division of work open. | What must the AI do on this material and where could it fail? Follow its answer into the next decision. Trace the choice back to the first instruction, input or inference that distinguished the alternatives. If the recipient must make that distinction next time, show how to make it with what they will have then (§4.5). |
 | Finding a similar case is treated as applicability. | Find what made the action possible there. Check what would supply the same help here and why it would work. |
 | A decomposition tree stands in for explanation. | Trace how the operations achieve the result together. Which missing contributions would make it attainable (§4.4)? |
 | A sufficient way is kept open until a second rival appears. | Finish this search; enter same-result comparison only when that question is live. |

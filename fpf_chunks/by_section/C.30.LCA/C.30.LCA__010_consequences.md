@@ -6,12 +6,12 @@ section_id: "C.30.LCA:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.LCA/C.30.LCA__010_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.30.LCA — Control Structure View Adequacy (LCA)"
   - "C.30.LCA:9 — Consequences"
-line_start: 84948
-line_end: 84953
+line_start: 85248
+line_end: 85253
 dependencies:
   - "A.10"
   - "A.20"
@@ -47,7 +47,7 @@ keywords:
 
 ### C.30.LCA:9 - Consequences
 
-The gain is a small control-structure output that preserves common architecture language while blocking structure, view, and proof overread. Practitioners can still say `controller`, `plant`, `supervisor`, `feedback`, and `control layer`, but the record shows the selected structure, the boundary between description and view, and the direct relations those words carry; generic stratification labels use `C.30.STRAT` first.
+Trace a signal to a choice and follow the resulting command to the controlled process. Check whether a response can return in time to influence a later choice. This distinguishes feedback from one-way control and shows where the evidence leaves the distinction open (§§1, 4.1). Practitioners can still say `controller`, `plant`, `supervisor`, `feedback`, and `control layer`, but a full account identifies the selected structure, the boundary between description and view, and the direct relations those words carry; generic stratification labels use `C.30.STRAT` first.
 
 The cost is recovering missing control facts or checking the conformance or property on which the use depends. Reuse an adequate existing account. Recognition can finish with an ordinary sentence; view membership, safety, stability, evidence, assurance or gate passage requires its own basis.
 

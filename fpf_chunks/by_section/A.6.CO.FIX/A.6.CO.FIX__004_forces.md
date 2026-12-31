@@ -6,12 +6,12 @@ section_id: "A.6.CO.FIX:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO.FIX/A.6.CO.FIX__004_forces.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.CO.FIX — Make Local Corrections Work Together"
   - "A.6.CO.FIX:3 — Forces"
-line_start: 18819
-line_end: 18822
+line_start: 18990
+line_end: 18993
 dependencies:
   - "A.3.3.TR"
   - "A.6.CO"

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.10.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.10 — Resume Work"
-line_start: 37905
-line_end: 38103
+line_start: 38172
+line_end: 38370
 dependencies:
   - "A.15"
   - "A.15.5"
@@ -113,7 +113,7 @@ Update the result in its usual place. Correct or retire a cue that could mislead
 
 #### A.15.10:4.6 - Transfer the contribution to another performer
 
-Supply the purpose, governing method, results, unfinished work, relevant conditions and permitted access to their sources. Have the recipient use them. A brief explanation or a small continuation can expose a costly misunderstanding. Ordinary performance may already show enough.
+Supply the purpose, governing method, results, unfinished work, relevant conditions and permitted access to their sources. Trace a continuation under §4.1 using what the recipient can reach, interpret and do. If a task has to be resumed, carry it forward under §4.5. Where a possible misunderstanding could change the work, check what ordinary performance already shows. If still needed, a brief explanation or a small continuation can reveal the difficulty.
 
 **Whose choice must remain open?** If a particular participant must judge or learn, preserve their part in the work. To find out what they would try, keep their first attempt before offering a suggestion (A.15.9 §4.1). For an unprompted judgement, wait for that judgement too. If the suggestion has already been seen, establish what remained to choose. Even when working alone, rereading your own plan can remind you of a comparison you had already selected. Recovering it leaves open whether you would have spotted the need afresh.
 
@@ -181,7 +181,7 @@ External support is sometimes helpful and sometimes costly. Confidence that one 
 | Retain everything in a separate report | Preparation, reading and synchronization displace the work. | Keep only the threatened contributions in existing working material. |
 | Trust the old account as present state | A changed input, tool or physical condition invalidates continuation. | Inspect the dependencies that can change the next use. |
 | Restart all work after any doubt | Valid results and effort are discarded. | Return to the last reliable point and revise the affected part. |
-| Equate delivery with a usable handoff | The receiver lacks a rule, access or capability needed to act. | Restore that contribution and test understanding through useful continuation when needed. |
+| Equate delivery with a usable handoff | The receiver lacks a rule, access or capability needed to act. | Restore what is missing and derive the next step from what the recipient will have (§4.6). Use actual continuation to check understanding when needed. |
 
 ### A.15.10:9 - Consequences
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.5.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.2.5 — Language-State Closure Degree — How Fixed Is the Current Candidate Space?"
-line_start: 61042
-line_end: 61250
+line_start: 61315
+line_end: 61523
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -163,7 +163,7 @@ Suppose the supervisor withdraws Mira’s assignment and leaves the choice open 
 To assign `CD`, ask:
 
 - which choice is being assessed, which alternatives does the account leave open for it, and what sets the bounds of that field?
-- is one route merely preferred, or fixed?
+- what, if anything, narrowed the field (§4.5)? Does the account favour an option, select it subject to routine reconsideration, or restrict how that selection can change (§4.2)?
 - if the closure is binding, what applicable guard, `governingPatternRef`, or `authoritySourceRef` makes it so?
 - what would count as an admissible reopen trigger?
 

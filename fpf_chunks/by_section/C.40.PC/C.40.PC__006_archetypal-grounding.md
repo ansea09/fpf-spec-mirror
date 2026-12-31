@@ -6,12 +6,12 @@ section_id: "C.40.PC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.PC/C.40.PC__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.40.PC — Construct a Worthwhile Problem and Proposed Contribution"
   - "C.40.PC:5 — Archetypal Grounding"
-line_start: 106491
-line_end: 106520
+line_start: 106834
+line_end: 106863
 dependencies:
   - "A.15.9"
   - "A.2.3"
@@ -36,7 +36,7 @@ Suppose the reviewer can follow a claim only when they have both the test number
 
 Suppose the approver came at once. The reviewer would still lack the report. Supply both the index and access instead. An absent approver could still delay the decision, even after a sound review. Check when the last missing evidence reached the reviewer and when someone with authority could act. If approval must also come sooner, find which wait could still defeat that aim. Authority to grant approval remains a separate matter.
 
-During a trial, the next shift uses the index to pick up an unfinished case. Does the next reviewer need to reconstruct the grounds after the link expires? Ask before commissioning faster retrieval. If reconstruction is required, try the manual index again with a stable reference and authorised later access (§4.5). If the unit also wants its reviewers to spot omissions themselves, a supplier who flags every gap may satisfy the immediate request. To test the additional claim, let a reviewer try a fresh package with the usual records before anyone points out a gap (§4.1).
+During a trial, the next shift uses the index to pick up an unfinished case. Does the next reviewer need to reconstruct the grounds after the link expires? Ask before commissioning faster retrieval. If reconstruction is required, follow the stable reference in the manual index to what the reviewer could retrieve with authorised later access. Does that material still identify the report and support the inference (§4.5)? A supplier who flags every gap can meet the immediate request even if the reviewers cannot spot omissions themselves. For that separate ability, check earlier reviews with the usual records before any hints. If a consequential doubt remains, observe how a reviewer tackles a fresh package under those conditions (§4.1).
 
 No result yet establishes faster approval or representative model accuracy. Using the model still calls for access and evaluation for this purpose. If the data owner permits only public, non-representative samples, a narrow demonstration remains possible. The original representative-use claim remains unsupported.
 

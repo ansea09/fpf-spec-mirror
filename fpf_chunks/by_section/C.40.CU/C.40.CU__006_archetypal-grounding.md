@@ -6,12 +6,12 @@ section_id: "C.40.CU:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.CU/C.40.CU__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.40.CU — Develop a Useful and Reproducible Use of a Construct"
   - "C.40.CU:5 — Archetypal Grounding"
-line_start: 105209
-line_end: 105260
+line_start: 105552
+line_end: 105603
 dependencies:
   - "B.1.5.EW"
   - "B.1.5.RS"
@@ -72,7 +72,7 @@ With setup unchanged, a 20 MB request separates those accounts. Here setup time 
 
 Suppose the 20 MB request takes four seconds. The environment supports the throughput threshold under the tested conditions. A proposed use must transfer 30 MB within six seconds. The relation predicts 2 + 30/10 = 5 seconds, so it supplies a conditional application result. It does not establish the same service during contention or in another environment.
 
-Reproduction requires the receiver to know the payload and time meanings, use fresh requests under the shared-condition rule, and recognize when that rule no longer applies. The receiver can obtain the algebra from a tool; understanding why a cached response is unsuitable remains necessary somewhere in the arrangement. A changed-condition attempt with caching exposes that gap more directly than another identical demonstration.
+Reproduction requires the receiver to know the payload and time meanings, use fresh requests under the shared-condition rule, and recognize when that rule no longer applies. The receiver can obtain the algebra from a tool; understanding why a cached response is unsuitable remains necessary somewhere in the arrangement. A cached reply can omit the transfer whose time the calculation needs. To assess the receiver’s own recognition of this change, look for work in which they had to distinguish the two sources of a reply (§4.6).
 
 Now suppose the application requires the same 30 MB within four seconds. Reaching 8 MB/s alone cannot guarantee that result. Reducing setup from two seconds to one would give four seconds at the same throughput. Increasing throughput to fifteen MB/s would also give four seconds at the old setup. These are candidate ways requiring their own feasible realization, costs and evidence. The problem has moved from interpreting a response to [constructing an adequate arrangement](https://fpf.tools/C.40.CU:4.4).
 

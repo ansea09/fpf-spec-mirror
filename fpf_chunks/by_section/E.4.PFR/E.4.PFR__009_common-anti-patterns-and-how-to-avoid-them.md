@@ -6,12 +6,12 @@ section_id: "E.4.PFR:7"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.PFR/E.4.PFR__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.4.PFR — Pattern-Framework Relation and Edition Discipline"
   - "E.4.PFR:7 — Common Anti-Patterns and How to Avoid Them"
-line_start: 119605
-line_end: 119620
+line_start: 120058
+line_end: 120073
 dependencies:
   - "A.10"
   - "A.6.0"
@@ -62,6 +62,6 @@ keywords:
 | Generated graph as authority | A search or graph artifact decides relation meaning. | Apply C.35 when the exact generated or discovered result is to inform architecture work, and test the exact subject predicate independently. |
 | Callable route as dependency | A skill, endpoint, or assistant integration is treated as framework dependency, method order, permission, or Work. | State only the exact bounded access relation. Keep runtime/tool/work/currentness claims separate. |
 | Source prose as basis truth | "supports" is read as formal-premise use, evidence, or sufficiency. | Separate the source contribution and its bounded use from actual-use predicates, evidence, and candidate evaluation. For a contribution from a SoTA pack, use its G.2 source-use account. |
-| Silent conflict winner | One sufficient base overwrites another in the same cell. | Preserve both and record pairwise conflict. Return `established-conflict` and open bounded E.9. |
+| Silent conflict winner | One established basis displaces another in the same cell without checking their consequences. | Retain both. For a required overlapping pair, identify what follows from each for the same use. Where the consequences are demonstrably incompatible, return `established-conflict` and open the bounded E.9 question. Otherwise use §3.6, including its provision for unresolved pairs. |
 | Analysis as permission | A compatible or established family is treated as authorization or reliance. | Use the separate A.10/B.3 and authority/permission claims required by the attempted use. |
 

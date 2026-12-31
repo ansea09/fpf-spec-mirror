@@ -6,12 +6,12 @@ section_id: "C.40.CU:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.CU/C.40.CU__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.40.CU — Develop a Useful and Reproducible Use of a Construct"
   - "C.40.CU:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 105279
-line_end: 105291
+line_start: 105622
+line_end: 105634
 dependencies:
   - "B.1.5.EW"
   - "B.1.5.RS"
@@ -39,5 +39,5 @@ keywords:
 | The environment is a single agent | Identify the contributing systems and relations needed by the claim. |
 | Two valid endpoints guarantee a valid transition | Examine trigger detection, changeover and transient result conditions. |
 | Repeat the successful demonstration with its expert | Use evidence for the receiver’s actual conditions and permitted support. Obtain a new performance when it is owed or needed to establish the claim. |
-| Matching words prove shared meaning | For a shared criterion, compare judgements on the same facts and question. Roles can call for different actions. |
+| Matching words prove shared meaning | For the same question, check whether either rule accepts facts the other rejects (§4.6). To establish what people actually decided, compare their judgements on the same facts. Roles can call for different actions. |
 

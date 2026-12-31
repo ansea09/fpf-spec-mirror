@@ -6,12 +6,12 @@ section_id: "A.15.9:7"
 section_title: "Conformance and practical checks"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.9/A.15.9__008_conformance-and-practical-checks.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.9 — Use or Request a Bounded Result from Another Practice"
   - "A.15.9:7 — Conformance and practical checks"
-line_start: 37846
-line_end: 37864
+line_start: 38113
+line_end: 38131
 dependencies:
   - "A.10"
   - "A.13"
@@ -46,7 +46,7 @@ A use conforms only when the checks needed by its claimed result pass:
 9. A supported result, bounded objection, and blocker are all usable returns; an approval-looking label cannot erase a blocker.
 10. What changes, alone or together, would reopen the decision? Check omissions against the original range. Which substitutes could disappear together?
 
-**Recognition check.** Give a reader a request that mentions only a department, document, approval or tool. Can the reader establish what the result will be used for or identify what is still missing? Let the reader consult the relevant records. Keep the available answer, likely benefit and cost the same across two cases. In one the agreement requires a new examination. In the other a further inquiry is optional. Can the reader tell who may decide, what remains due and whether the optional inquiry is worthwhile? To observe independent recognition, leave the reader to discover the difference from the records before you point it out.
+**Recognition check.** When a request names only a department, document, approval or tool, trace it through the records to the work it serves or identify the missing link. Hold the available answer, expected benefit and cost fixed. Under an agreement requiring a new examination, identify who owes it and who can change the agreement. If it is optional, identify who may decide and weigh the gain against the full burden (§4.1, step 3). To establish whether someone noticed that distinction unaided, look for their use of the records before a hint. If a fresh observation is needed, leave the distinction for them to find.
 
 **Assurance check.** For consequential reliance, ask which domain Method, evidence, source edition, independence or conflict condition, authority, acceptance rule, applicability window, and stop are required. Missing assurance narrows or blocks reliance; it does not erase a separately identified source or result.
 

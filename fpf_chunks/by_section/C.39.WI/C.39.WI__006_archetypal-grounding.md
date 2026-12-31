@@ -6,12 +6,12 @@ section_id: "C.39.WI:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WI/C.39.WI__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
   - "C.39.WI:5 — Archetypal Grounding"
-line_start: 101504
-line_end: 101622
+line_start: 101847
+line_end: 101965
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"
@@ -63,7 +63,7 @@ The earlier saving supplies resources and a changed starting position; it does n
 
 **Could we make the decision sooner (§4.3)?** One package needs an answer within seven hours. From notice of a discrepancy the analysis takes six hours, then the decision takes two. An independent check starts at the notice and takes eight hours. Both results are required and can be used immediately. Saving two hours on the analysis still leaves an eight-hour wait. Even bringing the decision down to zero would leave that wait. Saving an hour on each path suffices if the two changes can be made together. If policy allows the answer without the independent check for this class of package, saving an hour on the analysis now suffices on its own.
 
-#### C.39.WI:5.2 - A costly goal cycle exposes a methodology question
+#### C.39.WI:5.2 - How much work can the change reach and what could we lose by cutting it?
 
 A framework maintainer receives repeated reports that goal preparation and review occupy substantial time. An hour spent reviewing goals, coordinating work and coaching the team counts once in the total. Model a workforce of 100 over 40 weeks. Assume that the following activities take separate time. The two columns describe alternative schedules, with person-hours calculated from the number of participants, the number of occasions and the hours per participant on each occasion, except where a total is supplied directly.
 
@@ -98,13 +98,13 @@ If only an improvement in goal choice could warrant the effort, trace a disputed
 
 The same burden can warrant developing an operation, explaining one already known or making time to use it. That depends on where the practitioners lose the choice.
 
-#### C.39.WI:5.3 - Less agent activity, better development work
+#### C.39.WI:5.3 - When to stop an optional search and what still needs investigation
 
 An AI-assisted author repeatedly starts new source searches after it already has a supported answer to a bounded question. The search and subsequent reconciliation consume time and context, delaying an assigned explanation. A proposed remedy shortens the instruction to “do less research.”
 
-The decision trace instead shows that each returned source was treated as opening an unbounded obligation to inspect every related topic. The needed change preserves the original source scope while linking each optional additional inquiry to an attainable result that could change the receiving conclusion. A binding source-recovery assignment remains binding. An unsupported field-wide conclusion needs its missing basis. If the agent recovered the right stop rule but was also instructed to keep looking on every return, repairing retrieval alone would leave that instruction intact (§4.4).
+Suppose the agent’s written plan adds every related topic to the required search whenever a source arrives, and the subsequent searches follow that plan. The needed change preserves the original source scope while linking each optional additional inquiry to an attainable result that could change the receiving conclusion. A binding source-recovery assignment remains binding. An unsupported field-wide conclusion needs its missing basis. If the agent recovered the right stop rule but was also instructed to keep looking on every return, repairing retrieval alone would leave that instruction intact (§4.4).
 
-On the next ordinary task, observe what the agent does. Does it cover the assigned scope, use adequate existing evidence and stop optional inquiry when no attainable answer could improve the required finding, decision or grounds enough to justify its cost? Saying “I applied DUA” establishes none of this. Check what a shorter turn left out.
+First follow the revised instruction under the circumstances in §5.3. If a new source adds no obligation and no worthwhile inquiry, does any instruction still direct the agent to keep searching? For evidence of actual use, examine comparable work under the revised instructions. If a consequential question remains, observe what the agent does on the next ordinary task. Does it cover the assigned scope, use adequate existing evidence and stop optional inquiry when no attainable answer could improve the required finding, decision or grounds enough to justify its cost? Saying “I applied DUA” establishes none of this. Check what a shorter turn left out.
 
 This is a proposed mechanism and observation design. Actual traces and receiving results are needed before claiming reduced recurrence or a measured saving. If the failure instead arises because the agent cannot recover its instruction after a context change, retention and re-entry are different necessary remedies.
 

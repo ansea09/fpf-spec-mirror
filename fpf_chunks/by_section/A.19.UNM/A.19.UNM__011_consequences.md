@@ -6,12 +6,12 @@ section_id: "A.19.UNM:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.UNM/A.19.UNM__011_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19.UNM — Normalize Coordinate Values under Declared Invariants"
   - "A.19.UNM:9 — Consequences"
-line_start: 43389
-line_end: 43400
+line_start: 43658
+line_end: 43669
 dependencies:
 keywords:
   - "CV→NCV"
@@ -34,6 +34,6 @@ keywords:
 - Makes known admission failures explicit through the declared guard result; correctness still depends on the grounds used by the evaluation.
 
 **Costs**
-- Requires declarations (method instance, invariants, validity window, evidence pins).
+- Requires declarations of the method instance, invariants, validity window and any evidence pins the use calls for.
 - Class-level use requires compatibility/query arguments; ordinary transformed-value use need not construct a quotient or fix.
 

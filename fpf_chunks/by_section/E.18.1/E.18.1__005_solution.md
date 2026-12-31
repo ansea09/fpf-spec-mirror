@@ -6,12 +6,12 @@ section_id: "E.18.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.1/E.18.1__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.18.1 — P2W Problem-to-Work Carry-Through"
   - "E.18.1:4 — Solution"
-line_start: 136884
-line_end: 137192
+line_start: 137347
+line_end: 137655
 dependencies:
   - "A.15"
   - "A.15.PROD"
@@ -65,7 +65,7 @@ For each phrase of the mantra, find what would change in the work if the distinc
 | What work does the problem require? | Who needs the result, and what does the accepted problem require of it? If you need to find a distinction, keep the stated conditions and known facts fixed and vary what they leave open (§4.2). Could the recipient have to give a different answer, justify it differently or act differently? | The claim, its source and the conclusion or choice that depends on it. |
 | Which question can advance that work? | When a diagram, phrase or familiar name leaves a question open, name the participants and the relation in question. Locate a source or method that could settle it. | A question about that relation whose answer could change the conclusion, the choice or its grounds. |
 | What already settles it? | Check any available result for this use. [Work out what is missing](https://fpf.tools/E.18.1:4.2) and obtain it under the conditions required by the subject method. | A supported answer, including one that rules something out, or the reason the question remains open. |
-| What follows for the original problem? | Keep each answer with its question. If several bear on one conclusion or decision, check that their conditions can hold together in the same case. | What they jointly justify, any restriction on use and what still needs an answer. Stop where the answer suffices or a missing basis prevents that step. |
+| What follows for the original problem? | Keep each answer with its question. For a joint conclusion check that the answers apply together and establish the connection that supports it (§4.6). If several situations still fit, check what follows across them (§4.2). | What they jointly justify, any restriction on use and what still needs an answer. Stop where the answer suffices or a missing basis prevents that step. |
 | What needs reconsideration? | When a claim, measurement, source, result or condition of use changes, [follow its effects](https://fpf.tools/E.18.1:4.5) to each conclusion and decision that relied on it, including those that needed several answers together. | Which conclusions still hold under the applicable rule and why, and which need new grounds. |
 
 If a selected CGUS already exists, an A.22 demonstrative slice may include this display in its ClaimContent for a declared use. The table itself admits no structure, continuation-row kind, relation occurrence, MethodDescription, plan or Work.
@@ -74,7 +74,7 @@ Here and elsewhere in this pattern, *move* is Plain wording for the current use 
 
 Use the decision aid below to choose how much of the reasoning to record.
 
-Choose the first of these three levels that lets the current reader act and, when later use requires replay, lets that reader recover the path to the result or stop:
+Start with the action due now and any result or stop a later recipient must reconstruct. Work back to the grounds each needs. Choose the first level below that makes those grounds available in time for each use.
 
 1. **Ordinary conversational use.** State the question and its participants, reuse or obtain the answer and bring that answer back to the receiving work. An answer about one relation can finish a commission confined to it. Write no P2W note when feedback is fast, the use is local and nobody later needs to replay the path.
 2. **Reliance-bearing use.** Add the compact episteme in `4.1` when transfer, audit, delayed feedback, expensive reversal, automation, or durable reuse depends on recovering the accepted claim and direct continuation.
@@ -99,7 +99,7 @@ No conditional extension may add a mandatory input to ordinary P2W use, change t
 
 For a stop use, check that no result was fabricated and that the cue and stop are stated. In both positive and stopped uses, the episteme is about the accepted ProblemCard under C.2.1, not a P2W relation occurrence or `RelationSignature`.
 
-For practitioner guidance or conformance, verify that a practitioner applying the guidance can obtain the required result or the reason to stop. None of these checks adds Work, transformation, evidence, gate, MethodDescription membership or downstream subject facts.
+For practitioner guidance or conformance, start with the accepted claim. Show how the guidance leads to the result or a justified stop using the facts, access and skills available at each step. Where the practitioner must make a choice, show how to find and justify an option while keeping the alternatives the task leaves open. None of these checks adds Work, transformation, evidence, gate, MethodDescription membership or downstream subject facts.
 
 #### E.18.1:4.0 - P2W result without a new relation species
 
@@ -129,7 +129,7 @@ The conversational move, optional positive note, and stop description therefore 
 
 If a later use asks whether a P2W relation occurrence persists, recurs, ceases, or participates in another relation, reopen `A.6.RCD` and obtain the direct subject settlement and admission before declaring or instantiating such a kind.
 
-A positive carry-through means the question is answered on the applicable grounds, even when the answer rules something out. Verify that the accepted distinction still holds for this use and that readers can recover how it affects the answer. A prior note helps replay the reasoning. Continuity or a supporting relation needs its own basis. Reconsider a failed premise and any affected conclusion.
+A positive carry-through means the question is answered on the applicable grounds, even when the answer rules something out. Check that the distinction still applies. From the material available to the recipient, trace it to the premise or step it changes and derive the answer on that basis. A prior note helps replay the reasoning. Continuity or a supporting relation needs its own basis. Reconsider a failed premise and any affected conclusion.
 
 #### E.18.1:4.0a - P2W Declarative Carry-Through Structure
 
@@ -258,7 +258,7 @@ Reopen only what the change affects: a changed practice or practitioner use reop
 
 **What must we find out?** Start with the finding or decision the work calls for. In P2W take it and the conditions that matter from [§4.0](https://fpf.tools/E.18.1:4.0). Identify a difference that would change the answer, the permitted action or the grounds we owe. For a proposed system express its intended behaviour in use as a [test programme](https://fpf.tools/A.1.STM:4.1). If one exists, check that it still covers this use. What part of the question could it settle? A model, a trial and a measurement can each answer part of that question. Where a choice depends on a characteristic, establish how to observe or bound it and how precise the answer must be before choosing the method.
 
-Hold the available result fixed. What situations still fit it and the other evidence? For a total, try increasing one contribution while another offsets it. Check that both changes can occur together. If nothing fits, investigate the conflict. For an exact answer, establish that it is defined and the same throughout. Group the possibilities by what the chooser can tell in time. For a guarantee, find one action in each group that works throughout it. The grounds may differ. For a [choice under risk](https://fpf.tools/C.11:4.2.2), compare feasible responses under the agreed criterion. A risk worth taking may still leave a possibility of failure. [Check what has to hold in common](https://fpf.tools/A.1.STM:4.3.1).
+Hold the available result fixed. What situations still fit it and the other evidence? For a total, try increasing one contribution while another offsets it. Check that both changes can occur together. If nothing fits, investigate the conflict. For an exact answer, establish that it is defined and the same throughout. Group the possibilities by what the chooser can tell in time. To guarantee a successful choice, find one feasible action in each group that works throughout it. Show how to select such an action from what the chooser can establish by the deadline. The grounds may differ. For a [choice under risk](https://fpf.tools/C.11:4.2.2), compare feasible responses under the agreed criterion. A risk worth taking may still leave a possibility of failure. [Check what has to hold in common](https://fpf.tools/A.1.STM:4.3.1).
 
 If the question remains open, what could be observed or tried in time? For a proposed check, follow each live account to what the observer could learn (C.29 §4.2b). Include variation, error and other available evidence. Where different answers remain possible on the same information, that information cannot guarantee the distinction. A common response may still work (§5.0). Include any possibility of a late or missing report. Allow for the effects of making the observation. Try one preparation across the cases still indistinguishable when it must start. At each later choice, ask again what that participant can tell and do. Check the choices together, including every later choice that must remain open. Select work that can settle the question in time. Where doubt could remain, plan a further inquiry or a response justified on the remaining evidence. If neither is possible, state what remains unresolved and which decisions, if any, must wait or change.
 

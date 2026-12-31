@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.13.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.13 — Constructional Mereology (Compose‑CAL)"
-line_start: 65789
-line_end: 66073
+line_start: 66062
+line_end: 66346
 dependencies:
   - "A.1"
   - "A.14"
@@ -202,7 +202,7 @@ The same three forms work across mechanical, biological, informational, Method, 
 | Bias | Symptom | Counter-move |
 | --- | --- | --- |
 | **Constructor-centrism** | The trace is treated as the real structure and the direct relation as decorative. | Recover the entities and obtaining direct relations first; use the trace only as their construction account. |
-| **Declaration-centrism** | A readable part edge is accepted without identifying the assembly, collection rule, facet, or identity conditions. | Name the object and the facts needed by its construction account, then add the shortest truthful trace. |
+| **Declaration-centrism** | A readable part edge is accepted without identifying the assembly, collection rule, facet, or identity conditions. | Check the relation under its own rule. When the recipient needs a construction account, give the shortest one that explains the assembly, membership, aspect or portion and identifies what would preserve it (§4.1). Meet any separate obligation to supply a trace (§4.2, C13-N7). |
 | **Collection mistaken for composition** | A belongs-to statement or `set` trace is used to infer an integrated assembly or acting system. | Keep collection identity and belonging separate; use `sum` only with independently obtaining constructive part relations and an assembly. The same candidate may have both accounts when both claims pass. |
 | **Snapshot extensionalism** | Any constituent replacement is taken to end the whole, or the same input set is taken to guarantee the same whole. | Apply the candidate's direct identity and reidentification rule; include assembly relations and conditions. |
 | **Temporal leakage** | Sequence, phase, or work order is encoded as structural construction. | Keep order and time with their direct method and temporal patterns. |
@@ -236,7 +236,7 @@ The following regulate a C.13 use.
 * **Item in a collection treated as a component.** A `set` construction is used to infer integrated assembly structure. Keep collection belonging distinct; use `sum` only after constructive part relations and assembly independently obtain.
 * **Same parts, same whole.** Two assemblies with the same component names are treated as one whole. Compare their obtaining relations, assembly rules, boundaries, and identity conditions.
 * **Temporal constructor drift.** A phase, schedule, or assembly order is modeled as a Compose-CAL constructor. Keep temporal and method claims in their own planes.
-* **Method or work shortcut.** Recipe steps, plan items, or WBS rows are called parts of an actual method or work occurrence. Use the direct method- or work-composition owner first.
+* **Method or work shortcut.** Recipe steps, plan items, or WBS rows are called parts of an actual method or work occurrence. For a Method, establish which operations it incorporates (B.1.5). For performed Work, find which operations actually took place as part of it (A.15.1 §4.1a, B.1.5.EW §4). A permitted alternative may have gone unused.
 * **Transformation shortcut.** Changes of constituents are called parts of one transformation because the entity was assembled. State which transformation-composition governor is missing and retain the separately identified changes.
 
 ### C.13:8 - Consequences
@@ -256,7 +256,7 @@ The following regulate a C.13 use.
 - A world-side construction can obtain before anyone writes a trace, and its direct relation claim can remain usable without an assurance profile. When an authorised party chooses B.3.5 for that claim or an applicable rule, agreement or commission prescribes the profile for it, materialize the required trace and validation mode without treating publication as the cause of construction.
 - The same inputs can support different assemblies, and one whole can survive permitted replacements. Always carry the direct reidentification rule.
 
-> **One-line takeaway.** `sum`, `set`, and `slice` explain identified construction facts in a form another reader can inspect.
+> **One-line takeaway.** Show how the parts form a whole (`sum`), what makes an item belong to a collection (`set`), or how a facet picks out an aspect or a boundary delimits a measured portion (`slice`). Give the facts and rule behind the notation.
 
 ### C.13:9 - Rationale (informative)
 

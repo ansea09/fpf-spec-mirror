@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.UINDM.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19.UINDM — Indicatorization: Select Indicators Under a Declared Policy"
-line_start: 43445
-line_end: 43736
+line_start: 43714
+line_end: 44005
 dependencies:
 keywords:
   - "CHR suite stage indicatorize"
@@ -27,7 +27,7 @@ keywords:
 > **Status:** Stable
 > **Normativity:** Normative (unless marked informative)
 
-**Use this when** a receiving comparison, score or dashboard needs a declared choice of indicator positions from an existing CharacteristicSpace. Start with that receiving question and the selection policy, then resolve its chosen positions and Scales. Reuse an already adequate selection while its basis and intended use remain applicable; a measurement alone need not introduce indicatorization.
+**Use this when** a receiving comparison, score or dashboard needs a declared choice of indicator positions from an existing CharacteristicSpace. Start with the receiving question. If a policy is still needed, trace each answer or report entry to the observations that could justify it (§4). Once a policy is declared, resolve its choices to positions and Scales. Reuse an already adequate selection while its basis and intended use remain applicable; a measurement alone need not introduce indicatorization.
 
 ### A.19.UINDM:0 - At a glance (didactic, informative)
 
@@ -180,7 +180,7 @@ When attribution matters, trace the policy choice to the instruction, setting or
 
 Resolve the policy for this use against the declared basis (§4.1). The result identifies positions. A projection to those positions retains their values and Scale meanings.
 
-If attribution matters, distinguish who chose the policy for this use, who approved it if approval was needed, and who applied it. Trace the choice to the plan, settings or act that selected the policy. Compare these and any approval with the edition and arguments actually used (§4.1, Audit). The calculation record alone may leave the choice unattributed. A manager may specify the weekly report and a program may select its columns. Before passing on just the projection, vary omitted values together over admissible profiles that agree on the projection. Would it change which method you develop next (A.19.CHR:4.5.1)? Check that the two profiles are possible. In §5.4, for instance, the two temperatures describe the same reading in different units.
+If attribution matters, distinguish who chose the policy for this use, who approved it if approval was needed, and who applied it. Trace the choice to the plan, settings or act that selected the policy. Compare these and any approval with the edition and arguments actually used (§4.1, Audit). The calculation record alone may leave the choice unattributed. A manager may specify the weekly report and a program may select its columns. Before passing on just the projection, vary omitted values together over admissible profiles that agree on the projection. Could that change what the recipient can conclude, justify or report (§4.2)? If so, use A.19.CHR:4.5.1 to locate where that distinction disappears. Check that the profiles really are possible. In §5.4, for instance, the two temperatures describe the same reading in different units.
 
 #### A.19.UINDM:5.2 - Show (U.System) — cross‑unit engineering dashboard
 
@@ -292,7 +292,7 @@ The European Commission JRC's [10 Step Guide, steps 1–2](https://knowledge4pol
 
 The [scikit-learn SelectKBest documentation](https://scikit-learn.org/stable/modules/generated/sklearn.feature_selection.SelectKBest.html) supplies the statistical alternative: choose k features using a declared scoring function; equal scores can be resolved in an unspecified way. **Adopt** statistical selection when the intended use chooses that criterion, with the data, scoring rule and treatment of ties declared in the policy. **Reject** substituting a top-k result for an undeclared semantic choice. The documentation establishes the selector's behavior, not the meaning or fitness of the selected indicators.
 
-The two Temperature positions in §5.4 expose the distinction. Suppose the Celsius and kelvin columns receive equal statistical scores and k=1. Either could be retained under an unspecified tie rule, while the downstream Celsius scoring method accepts only the Celsius position. At comparable effort, the Celsius policy resolves the required input; when prediction is the objective, the statistical policy can instead choose a position and bind its Scale to an appropriate receiving method. This changes checklist items 3–4 in §7: retain the selected position, and resolve any tie that changes the returned set by the policy or return its unresolved result. A promise that both columns concern Temperature is insufficient.
+The two Temperature positions in §5.4 expose the distinction. Suppose the Celsius and kelvin columns receive equal statistical scores and k=1. Either could be retained under an unspecified tie rule, while the downstream Celsius scoring method accepts only the Celsius position. At comparable effort, the Celsius policy resolves the required input; when prediction is the objective, the statistical policy can instead choose a position and bind its Scale to an appropriate receiving method. Retain the selected position (§7, items 3–4). If a tie can change the returned set, use the policy to resolve it or return its unresolved result (§4.1, Law 4). A promise that both columns concern Temperature is insufficient.
 
 The trade-off: a purpose-led policy makes the required indicator meaning inspectable, but it does not by itself optimize prediction. A statistical policy needs data and a justified score, and its selected subset can vary with them. Neither approach permits UINDM to rescale values. Reopen the comparison when the receiving question changes, evidence shows that the selected indicators fail that question, or a rival policy preserves the needed meaning with better usefulness at comparable effort.
 

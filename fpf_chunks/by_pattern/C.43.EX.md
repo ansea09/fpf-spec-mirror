@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.43.EX.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.43.EX — Explain a Control Response"
-line_start: 111114
-line_end: 111301
+line_start: 111457
+line_end: 111644
 dependencies:
   - "C.28.CM"
   - "C.28.MR"
@@ -55,7 +55,7 @@ If the question is [how the parts are connected](https://fpf.tools/C.30.LCA), an
 
 Choose the contrast to explain. Is it the start of a correction, its direction, the cancellation of a planned action, a return to range or a failure to respond? Set the interval from the earliest relevant preparation through the effect in question. Find out which change someone may have to make on the strength of the explanation. For a forecast, specify which responses we must predict and under which conditions. Predicting what a controller will request can suffice without knowing how it arrives at the request. To remove a feedback path, establish what relies on it and what could still work without it.
 
-Separate the process being controlled, its influences and the controller for this inquiry. What quantity might the controller be trying to keep in range or make follow a reference? Recover candidate references from instructions, settings, prior actions and the departures that prompt correction. Look for other quantities that would move with this one under the observed conditions. Where would keeping one of them in range require letting another depart? The quantity that stayed constant need not have been the one under control. An instruction need not specify the reference the performer actually maintains. Infer it for each performer under the conditions in question and test it on fresh disturbances. If it can change during tracking, account for the changes before attributing errors to poor correction.
+Separate the process being controlled, its influences and the controller for this inquiry. What quantity might the controller be trying to keep in range or make follow a reference? Recover candidate references from instructions, settings, prior actions and the departures that prompt correction. Look for other quantities that would move with this one under the observed conditions. Where would keeping one of them in range require letting another depart? The quantity that stayed constant need not have been the one under control. An instruction need not specify the reference the performer actually maintains. For each performer derive the responses that the proposed references allow under those conditions (§4.4). Look for a difference in the records that could rule one out. Seek evidence from a further disturbance only if it could resolve a difference that matters. If the reference can change during tracking, account for the changes before attributing errors to poor correction.
 
 Work back from the effect. What input could have produced it, with the process state, disturbances and delays then possible? Recover what the actuator applied, what was commanded and when each took effect. Look for commands that were limited, superseded or still pending. If you have only the output, retain the different combinations of input, disturbance and prior state that could have produced it. Include passive recovery and effects of earlier commands before attributing the change to a new decision.
 

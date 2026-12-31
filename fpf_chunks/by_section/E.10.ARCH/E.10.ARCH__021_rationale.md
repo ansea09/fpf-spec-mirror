@@ -6,12 +6,12 @@ section_id: "E.10.ARCH:13"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.ARCH/E.10.ARCH__021_rationale.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.10.ARCH — Architecture for Recovering Ontological Meaning in Wording"
   - "E.10.ARCH:13 — Rationale"
-line_start: 126414
-line_end: 126447
+line_start: 126871
+line_end: 126904
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -82,7 +82,7 @@ The workable split is whole-span repair in `F.19`, compact recognition and routi
 
 **Bounded comparison and accepted trade-off.** The explicit interpretation of the argument in §0 settles that use under either arrangement. Retain C.29 for a separate mathematical representation or transfer question.
 
-For the disputed choice, take recurring passages that still leave the interpretation open. For each passage, give readers the same starting material and task under both arrangements. Try reaching the rule and acting on it with a local cue and the shared entry. Compare with keeping the rule beside each passage. Which differences in the questions, participants or grounds would a common instruction erase? What separate copies of the same decision would need to change together?
+For the disputed choice, take recurring passages that still leave the interpretation open. For each passage, hold the task, preparation and access fixed. With only the local cue and what it lets the reader reach in time, derive how to select the shared rule, recover the participants and apply it (§3). Compare with the rule beside the passage. Where the local rule settles the question, can the shared one settle it on the same grounds without allowing a conflicting reading? Which differences in the questions, participants or grounds would a common instruction erase? What separate copies of the same decision would need to change together?
 
 For an unresolved recurrence, a local table offers a nearby lookup; the shared entry may require a cross-reference. In return, the shared distribution keeps the recognition and recovery rule in one maintained place, while copied tables require their copies to be kept consistent.
 

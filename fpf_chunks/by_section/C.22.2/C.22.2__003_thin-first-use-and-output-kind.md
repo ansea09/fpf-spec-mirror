@@ -6,12 +6,12 @@ section_id: "C.22.2:2"
 section_title: "Thin First Use and Output Kind"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.2/C.22.2__003_thin-first-use-and-output-kind.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.22.2 — ProblemCard"
   - "C.22.2:2 — Thin First Use and Output Kind"
-line_start: 72178
-line_end: 72336
+line_start: 72455
+line_end: 72613
 dependencies:
   - "A.10"
   - "A.15"
@@ -104,11 +104,11 @@ When a downstream reader asks whether intended Work can enter a work boundary, t
 
 Use the Thin form (§2.1) to turn the signal into one C.2.1 episteme with a next use. When two accounts disagree, what would distinguish the conclusions they support? If they give different conditions for acting, try a permitted case in which only one condition holds. Follow the consequences. Establish what grants the right or creates the obligation, or who can settle the question. When both rules have the same effect throughout the intended work, a wording difference alone leaves the source of the difficulty open ([the support example](#c222201a---compact-p2w-ready-disposition-slice)).
 
-Trace the signal to the work affected and what its recipients need to do. If their difficulty arises where two contributions meet, identify the hand-off, whole or other relation that gives the claims a common subject. An account of each contribution can leave their interaction unresolved. State the joint EntityOfConcern and effective ReferenceScheme. Identify each claim’s scope and family. For a card about how to investigate whether two sightings concern the same body, identify the inquiry by the observations you need to connect. Identify each record by its source, time and observing station, adding whatever distinguishes it from other records there. You can identify that task without presuming the answer. Where the claims have independently identified subjects and no common one for this work, make separate cards.
+Trace the signal to the work affected and what its recipients need to do. If their difficulty arises where two contributions meet, identify the hand-off, whole or other relation that gives the claims a common subject. An account of each contribution can leave their interaction unresolved. State the joint EntityOfConcern and effective ReferenceScheme. Identify each claim’s scope and family. When the identity of a subject is in doubt, the inquiry itself can be the joint concern. Identify it by the question and the material to be related. For a card about how to investigate whether two sightings concern the same body, identify the inquiry by the observations you need to connect. Identify each record by its source, time and observing station, adding whatever distinguishes it from other records there. You can identify that task without presuming the answer. Where the claims have independently identified subjects and no common one for this work, make separate cards.
 
 Distinguish detection, actual adversity, an anticipated condition, an improvement check, a proposed acceptance criterion, available methods, monitored risk and possible distortion by a proxy. Add only the distinctions on which the next use depends. If the concern, meaning, scope or use changes (§13), establish the representation transition, retargeting or structural reinterpretation needed for reuse. Apply F.9 when the correspondence needs a Bridge. Ordinary wording cleanup can preserve the previous decision about use.
 
-**The order was filled. Who still has a problem?** Find out what the next assignment could call for. Check what the work depends on, what the rules prescribe and what anyone has promised (§2.1). For a previous order, check who chose the preparation and what they knew then. At each point where someone must commit, group the possible assignments by what that participant can tell in time. Try the same commitment throughout each group, even if someone else has already chosen the assignment. Work back from each result and its deadline to what must be ready at each earlier choice ([C.22.1 §7.1](https://fpf.tools/C.22.1:7.1)). If each assignment is feasible but there is no common preparation, compare the early choices still possible for each assignment and find which combinations cannot be made together. A combination of choices can be at issue even when each alone could stay the same. Find out when the participants could learn which assignment they will get. Who could arrange earlier notice, delay the choice or make other means available? After each proposed change, check what the preparation would support and whether that covers any offer or commitment. If the work, a rule or a promise calls for readiness now, apply [C.22.PFR §4.6](https://fpf.tools/C.22.PFR:4.6).
+**Does success on one assignment leave readiness for others in doubt?** Find out what the next assignment could call for. Check what the work depends on, what the rules prescribe and what anyone has promised (§2.1). For a previous order, check who chose the preparation and what they knew then. At each point where someone must commit, group the possible assignments by what that participant can tell in time. Try the same commitment throughout each group, even if someone else has already chosen the assignment. Work back from each result and its deadline to what must be ready at each earlier choice ([C.22.1 §7.1](https://fpf.tools/C.22.1:7.1)). If each assignment is feasible but there is no common preparation, compare the early choices still possible for each assignment and find which combinations cannot be made together. A combination of choices can be at issue even when each alone could stay the same. Find out when the participants could learn which assignment they will get. Who could arrange earlier notice, delay the choice or make other means available? After each proposed change, check what the preparation would support and whether that covers any offer or commitment. If the work, a rule or a promise calls for readiness now, apply [C.22.PFR §4.6](https://fpf.tools/C.22.PFR:4.6).
 
 If an adequate preparation is feasible, what shows that this performer can devise it with the promised help? For a claim of loss, establish earlier availability for the same holder under comparable demands. Losing access to a record can hide a capability that remains intact.
 
@@ -188,9 +188,9 @@ A generated description can itself serve as the card when it satisfies the same 
 
 #### C.22.2:2.6 - Anti-Pattern Checks and Worked Slices
 
-Try the Thin form (§2.1) against the worked cases in §20. Use only the relevant case.
+Check the formulation against the concern that prompted it, using §2.1. To see what a proposed solution, a shared label or a score can hide, compare the relevant work in §20.
 
-* Can the reader find the concern without accepting the proposed solution? A request, a reference to evidence or an assertion of authority cannot replace any required item. Leave method choice, planning and actual work with their own decisions.
+* Set aside any assumption that the proposed remedy will work. From the signal and the use it affects, recover what matters and why (§2.1). Keep any obligation to deliver that remedy (§18). A request, a reference to evidence or an assertion of authority cannot replace any required item. Leave method choice, planning and actual work with their own decisions.
 * Drop fields that serve no next use. To claim `P2W-ready`, keep an improvement check or acceptance probe. For a claim outside the card, identify its kind and pattern (§2.3).
 * If a readiness score replaces a set, order, indicator, Goldilocks, NQD, OEE or stepping-stone judgement, recover the distinctions it hides. For a mathematical argument, trace the result back to the operations or conditions it relates. With the inputs to the calculation fixed, try varying conditions it leaves open. Could the conclusion about the subject change? If so, look for what would settle it or make finding that out part of the task (§10). Explain the gain, any follow-up and when to stop.
 

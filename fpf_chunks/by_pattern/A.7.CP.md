@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.7.CP.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.7.CP — Constructive-Premise Compact and Reasoning-Basis Use"
-line_start: 30929
-line_end: 31139
+line_start: 31194
+line_end: 31404
 dependencies:
   - "A.7"
   - "A.7.1"
@@ -42,7 +42,7 @@ The primary reader is an author or reviewer who must make one load-bearing const
 
 ### A.7.CP:1 - Problem frame
 
-Dated work applying an FPF method can rely on broad claims such as “a publication does not create world-side obtaining” or “a MethodDescription episteme does not perform Work”. A `U.MethodDescription` episteme may state or cite one of those claims as a declared premise or branch condition for its described `U.Method`.
+Dated work applying an FPF method can rely on broad claims such as “a publication does not make a relation hold merely by reporting it” or “a MethodDescription episteme does not perform Work”. A `U.MethodDescription` episteme may state or cite one of those claims as a declared premise or branch condition for its described `U.Method`.
 
 `ClaimUsedAsReasoningBasisRelation@Context` obtains only when one inference, comparison, or choice in dated Work relies on that claim for the receiving result.
 
@@ -156,11 +156,11 @@ The same claim can have different postures in different Work or for different re
 #### A.7.CP:4.4 - Use the cheapest truthful path
 
 1. Name the reasoning work and each receiving claim, decision, comparison, or other claim-bearing result it is forming.
-2. For each result, find the steps that support it. Which claims did the performer use to justify those steps? For earlier work, check the argument as made at the time or ask the performer how they reached that result. Match the premises used to the compact claims in the applicable edition. Cite a claim’s ID only if you can establish that the performer relied on that claim for this result. Leave uncertain uses open even if the same claims could justify the result now.
+2. For each result, find the steps that support it. Which claims did the performer use to justify those steps? For earlier work, trace the inference in the argument as made at the time. If the evidence still allows different accounts of a use you need to establish, ask the performer about that step and compare the reply with the earlier work. Match the premises used to the compact claims in the applicable edition. Cite a claim’s ID only if you can establish that the performer relied on that claim for this result. Leave uncertain uses open even if the same claims could justify the result now.
 3. For the same Work, distinguish uses by basis claim and receiving result (including editions), posture, any difference in use scope and maximal continuous interval of reliance.
 4. Name `reasoningUseScope` wherever the scope differs from the receiving claim’s. Add `modelUseStructureRef` only for an independently selected structure that changes interpretation.
 5. Keep evidence, currentness, source use, kind admission, subject construction, work method, and result governance with their subject patterns.
-6. Stop when every load-bearing receiving result points to its premise-use occurrences. If the history cannot be recovered, say which use remains in doubt and what that prevents you from claiming (§4.2). Do not inspect unused compact entries.
+6. Stop when every load-bearing receiving result points to its premise-use occurrences. If the history cannot be recovered, say which use remains in doubt and what that prevents you from claiming (§4.2). While matching a premise, compare candidate entries by what the inference draws from them. Stop once the reliance is clear or the available evidence gives out. No further survey of the compact is needed.
 
 ### A.7.CP:5 - Archetypal Grounding
 
@@ -207,7 +207,7 @@ The main biases are foundation maximalism, premise-kind inflation, and trace-by-
 
 ### A.7.CP:9 - Consequences
 
-The compact makes consequential constructive reliance recoverable from one claim source. Ordinary use requires no traversal of unused claims. For a load-bearing use that another reader must recover, identify the basis claim, Work, receiving result and posture. That account supports reconsidering only results that depend on a changed ground.
+The compact makes consequential constructive reliance recoverable from one claim source. Ordinary use requires no traversal of unused claims. For a load-bearing use that another reader must recover, identify the basis claim, Work, receiving result and posture. To distinguish uses that share all four, compare their scope and the intervals of reliance (§4.2). That account supports reconsidering only results that depend on a changed ground.
 
 ### A.7.CP:10 - Rationale
 

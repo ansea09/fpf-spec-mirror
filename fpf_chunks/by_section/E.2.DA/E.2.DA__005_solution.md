@@ -6,12 +6,12 @@ section_id: "E.2.DA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.2.DA/E.2.DA__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.2.DA — Evaluate How FPF Realizes Its Pillars (Pillar-Adequacy CharacteristicSpace)"
   - "E.2.DA:4 — Solution"
-line_start: 115620
-line_end: 115757
+line_start: 116073
+line_end: 116210
 dependencies:
   - "A.19.ECS"
   - "E.10"
@@ -86,7 +86,7 @@ The values are ordinal content evaluations. They are not an aggregate scalar sco
 | Pillar coordinate | Evaluation question | Good state |
 |---|---|---|
 | `P1CognitiveEleganceAdequacy` | Does the object expose decisive structure without ornamental formalism? | The reader can see the essential facts and connections without having to sort through inessential detail. Try leaving out a proposed detail. What could the reader then miss, assume or have to work out again? Try proposed omissions together. |
-| `P2DidacticPrimacyAdequacy` | Does human comprehension stay ahead of formal, tooling, or review purity? | The working situation, reason for acting, first move and payoff are intelligible to the intended human reader. A claim about what readers can do draws on their work with the support available in that use. |
+| `P2DidacticPrimacyAdequacy` | Does human comprehension stay ahead of formal, tooling, or review purity? | The working situation, reason for acting, first move and payoff are intelligible to the intended human reader. Derive the first move from what the entry supplies and what the reader is expected to know (§4.5). For a claim about how people actually understand or apply it, use evidence of their work with the support available in that use. |
 | `P3ScalableFormalityAdequacy` | Can formality strengthen as the use requires while preserving meaning and grounds, with an explicit rewrite or branch when meaning changes? | At each rewrite, identify what the rules for reading or using the expression now settle. Try both accounts on the same question or job. Can the practitioner still recover and justify the same conclusions, recognise when to act, obtain the inputs and make the same choices? Where the answer changes, identify which rule or assertion changed the meaning and reconsider the affected uses (C.2.3, B.5.MR). |
 | `P4OpenEndedKernelAdequacy` | Do kernel concepts stay meta-level while domain knowledge stays in patterns? | New content extends FPF without smuggling domain doctrine into the kernel. |
 | `P5FPFLayeringAdequacy` | Do modular pattern layering and neighbour authority stay intact? | Patterns can be added, replaced, or removed without shadow authority. |
@@ -99,7 +99,7 @@ The values are ordinal content evaluations. They are not an aggregate scalar sco
 
 #### E.2.DA:4.5 - Evidence and coordinate separation
 
-Follow the practitioner’s work from its ordinary entry to the result requested. Which expression told the practitioner what to inspect or do? What did you have to supply from experience? If another reading fits, try it and check the grounds for choosing between them. Follow the result into any further decision or explanation the task calls for. Establish what each contribution supplies and whether the receiving work can use it directly or with a warranted transfer to its own conditions. One argument can cover the declared range. If a permitted difference could change the conclusion, examine it or bound its effect. A single source can support several coordinates when the grounds for each value are clear. The following distinctions carry most repairs:
+Follow the practitioner’s work from its ordinary entry to the result requested. Using the stated preparation, trace each needed inference to the wording, a source available then or an operation the practitioner already knows. Exclude the very move the passage undertakes to teach from that preparation. Where did you have to supply it from experience? If another reading fits, try it and check the grounds for choosing between them. Follow the result into any further decision or explanation the task calls for. Establish what each contribution supplies and whether the receiving work can use it directly or with a warranted transfer to its own conditions. One argument can cover the declared range. If a permitted difference could change the conclusion, examine it or bound its effect. A single source can support several coordinates when the grounds for each value are clear. The following distinctions carry most repairs:
 
 | Distinction | Use |
 |---|---|
@@ -107,7 +107,7 @@ Follow the practitioner’s work from its ordinary entry to the result requested
 | `P2` vs `P6` | usable recognition text vs recoverable register mapping. |
 | `P5` vs `P7` | placement of the content that defines, constrains, or tests the claim vs useful change in action. |
 | `P7` vs `P11` | practical payoff vs current source contribution. |
-| `P8` vs `P9` | cross-scale invariant vs state, transition, edition, and currentness. |
+| `P8` vs `P9` | what composition preserves or loses for the kinds concerned vs state, transition, edition, and currentness. |
 | `P10` vs `E.23` | evolvability of the FPF object vs repeated improvement method. |
 
 When a distinction is missing, identify what readers lose and the first repair. Reassess the affected coordinates against their anchors. Record the loss even if it falls within one band.
@@ -144,7 +144,7 @@ Common calibration points:
 | `holdForArchitectureDecision` | The defect requires pattern split, object-under-improvement, source-use, projection-use, or naming architecture decision. |
 | `refreshNeeded` | Changed grounds invalidate an earlier evaluation. Mark it for refresh. A new result still needs eleven justified values. |
 
-The stop condition states the declared floor, values, smallest reopen locus, and first repair when the declared use is not yet admissible. Add a non-use boundary only when an independently grounded reading by a plausible intended reader changes a named use.
+The stop condition states the declared floor, values, smallest reopen locus, and first repair when the declared use is not yet admissible. Add a non-use boundary only when a reading supported by the wording and the intended reader’s background changes a named use. Show which inference or action would change.
 
 #### E.2.DA:4.7 - Compact result form
 

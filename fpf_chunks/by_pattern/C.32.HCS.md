@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.HCS.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.HCS — Architecture-Bearing Family Characteristic Starter Packs"
-line_start: 89080
-line_end: 89291
+line_start: 89382
+line_end: 89593
 dependencies:
   - "A.19"
   - "C.11"
@@ -43,7 +43,7 @@ keywords:
 
 ### C.32.HCS:1 - Problem frame
 
-Use this pattern when a catalogue offers many possible qualities and you need to choose the first questions to ask about a particular architecture. Begin with what is being organized and for whose use. Changing the structure of a review method, changing the people available for reviews and investigating one completed review can each call for different characteristics.
+Use this pattern to choose the first characteristics to investigate in an architecture. You may be narrowing a long catalogue or looking for a property that no one has named yet. Begin with what is being organized and for whose use. Changing the structure of a review method, changing the people available for reviews and investigating one completed review can each call for different characteristics.
 
 Primary working reader: an architect or architecture-responsible practitioner choosing a small first set of architecture-characteristic heads for an admitted holon family or another recovered architecture-bearing family, after naming the described holon or source-bearing episteme or publication context and any recovery patterns used.
 
@@ -55,7 +55,7 @@ Typical entry phrases:
 "A system-role assignment, organization, built asset, or evidence workflow has reliability-like pressure, but the bearer and scale are unclear."
 ```
 
-**First question.** If a source calls the subject a “review practice”, follow the change in question. Could the order of operations change with the same staff, or staffing change while the Method stays the same? For a completed job, establish what was done on that occasion. Use §4.1 to propose a characteristic for each subject that matters. See §5 for the review.
+**First question.** Which change in the arrangement could affect the work? Try varying one connection or shared limit and follow the effect to the recipient. Use §4.1 to propose a characteristic of what made the difference. Section 5 shows how to distinguish the order of a review, staffing and what happened on one occasion.
 
 The primary `EntityOfConcern` is one architecture-bearing family starter pack for beginning to turn broad architecture-characteristic names into project criteria rows. A starter head is only a possible characteristic head before project bearer, scale, use class, proxy risk, and protected counter-characteristics are bound. Carry admitted starter heads to ACS. Keep Q-Bundles, measurements, eval programs, candidate palettes, comparison rules, G.5 result declarations, actual publications, and architecture decisions as separate objects handled by their applicable patterns.
 
@@ -189,7 +189,7 @@ For example, a correct architecture diagram may reproduce the solution included 
 
 ### C.32.HCS:6 - Receiving-Claim Boundary
 
-Use C.32.HCS only to build architecture-bearing family starter packs. For work beyond starter-pack construction, use the exits in §1. C.32.HCS neither establishes a source-labelled object as `U.Method`, nor turns a local system-role kind into a holon, nor admits practice, culture, tradition, or style as holon kinds.
+Use C.32.HCS to build or use a starter pack for an architecture-bearing family. For work beyond proposing characteristics and first project questions, use the exits in §1. C.32.HCS neither establishes a source-labelled object as `U.Method`, nor turns a local system-role kind into a holon, nor admits practice, culture, tradition, or style as holon kinds.
 
 ### C.32.HCS:7 - Conformance checklist
 
@@ -222,7 +222,7 @@ Use C.32.HCS only to build architecture-bearing family starter packs. For work b
 
 ### C.32.HCS:10 - Rationale
 
-The 300-to-3 problem needs a middle step. A project cannot optimize from a catalogue, but it also should not invent criteria from scratch. Architecture-bearing starter packs give a small, recognizable entry.
+A familiar quality name can suggest where to look. What makes a characteristic worth examining is how the arrangement could affect the work or what the project must establish. Use that connection to narrow a long list or to propose a question the list omits (§4.1).
 
 ### C.32.HCS:11 - SoTA-Echoing
 

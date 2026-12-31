@@ -6,12 +6,12 @@ section_id: "A.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2/A.2__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.2 — System-Role Kinds and Assignments"
   - "A.2:4 — Solution"
-line_start: 5485
-line_end: 5625
+line_start: 5648
+line_end: 5788
 dependencies:
   - "A.1"
   - "A.15"
@@ -72,7 +72,7 @@ J(candidateSystem, systemRoleKind, kindSignatureEdition, contextSlice)
 
 An assignment may be one feature only when the local `KindSignature` explicitly uses that independently obtaining assignment predicate. There is no family-wide rule that assignment means membership. The judgment being computed, a broader-kind judgment, an extension row, or the proposed `U.SubkindOf` occurrence cannot be a premise of the same judgment.
 
-First check applicability (C.3.2). Outside it return `not-applicable` without forming `J`. Otherwise evaluate the membership condition. A failed requirement settles a conjunction as `false` even if another requirement is untested. Return `unknown` only where the available facts leave membership open. Evidence can support a claim about a feature. Whether the evidence itself is required depends on the signature.
+First check applicability (C.3.2). Outside it return `not-applicable` without forming `J`. If applicability remains open, withhold `J` (C.3.2 §4). Evaluate membership only after establishing applicability. A failed requirement settles a conjunction as `false` even if another requirement is untested. Return `unknown` only where the available facts leave membership open. Evidence can support a claim about a feature. Whether the evidence itself is required depends on the signature.
 
 For a `U.SubkindOf` proposal, recover the two aligned membership criteria independently. Establish under C.3.1 that satisfying the narrower criterion entails satisfying the broader one. For a claim restricted to a closed finite domain, sufficient evidence covering that domain can establish inclusion there. The edge records an already established implication; it never produces either classification judgment.
 
@@ -88,7 +88,7 @@ Use `A.1.1` before citing that structure. Select `BoundedModelUseStructure` only
 
 #### A.2:4.4 - Admit Only Exact System-Role-Kind Domains
 
-`U.Kind` is too broad as the assigned-kind participant domain of an assignment species. Each bounded system-role vocabulary declares one local domain whose candidates are local kinds satisfying the recognition conditions above. For example:
+`U.Kind` is too broad as the assigned-kind participant domain of an assignment species. Each bounded system-role vocabulary declares one local domain whose candidates are local kinds satisfying the recognition conditions above. Use the assignments the practice allows to identify the range of contributions. Try a kind that meets the system-role conditions but supplies a different contribution. Check whether the practice admits it here. A journal might restrict appointments as follows.
 
 ```text
 JournalReviewSystemRoleKindDomain : U.Kind
@@ -115,7 +115,7 @@ A simple species can declare only the holder and assigned-kind participant meani
 
 Use the rule for that appointment, commission or installation to establish when it took effect. Count one assignment for the full time it remains in force without a break for the same participants. The occurrence ends when a participant changes or the rule no longer applies that assignment to those participants. Reinstatement after a break begins another, even with the same participants (A.2.1 §4.3). A taxonomy episteme, reference scheme, `KindSignature`, assertion, or interval description can interpret or describe the claim without becoming another world-side participant.
 
-Assignment does not prove classification unless the kind's signature uses that independently obtaining relation as a feature. Classification does not create an assignment. Neither one proves capability, agency, responsibility, authority, commitment, permission, functioning, method enactment, or performed Work.
+Classification does not create an assignment. Count an independently established assignment toward membership only as the local `KindSignature` specifies. Check whether it suffices. For any inference about capability, agency, responsibility, authority, commitment, permission, functioning, method enactment or performed Work, use what the assignment rule or membership criterion entails for this case and establish any further conditions under the relevant pattern.
 
 #### A.2:4.6 - Relations around the Kind and Assignment
 

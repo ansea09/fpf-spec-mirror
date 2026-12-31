@@ -6,12 +6,12 @@ section_id: "A.6.3.RT.OE.LR:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT.OE.LR/A.6.3.RT.OE.LR__003_problem.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.3.RT.OE.LR — Express and Reconstruct a Line of Reasoning"
   - "A.6.3.RT.OE.LR:2 — Problem"
-line_start: 23492
-line_end: 23495
+line_start: 23663
+line_end: 23666
 dependencies:
   - "A.6.3.NAR"
   - "A.6.3.RT.OE"

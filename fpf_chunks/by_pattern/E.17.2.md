@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.17.2.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.17.2 — TEVB - Project-local Typical Engineering Viewpoint Bundle Template for Holons"
-line_start: 132690
-line_end: 133083
+line_start: 133151
+line_end: 133544
 dependencies:
   - "A.22"
   - "A.6.3"
@@ -38,7 +38,7 @@ keywords:
 
 **What this buys.** TEVB supplies a four-position authoring template. Once a project has constituted its own catalogue L and bound four local references to four viewpoint epistemes, that project can reuse the resulting local family while keeping candidate episteme, described holon, conformance, cross-view relations, and publication separate. One use may select just one bound member.
 
-**First action.** Resolve the already admitted project-local catalogue edition L and the local declaration designated by `f_eng`, then use the engineering question to choose which member references to resolve (§4.3). If the declaration or L is disputed, verify it under E.17.1:4.2. To start a new family, first obtain the admitted viewpoints (E.17.0) and their collection, then constitute `<G_L, K_L, R_L>` with its declaration and reference mapping.
+**First action.** Resolve the already admitted project-local catalogue edition L and the local declaration designated by `f_eng`, then use the engineering question to choose which member references to resolve (§4.3). If the declaration or L is disputed, verify it under E.17.1:4.2. To start a new family, try answering the recurring questions for each position. Use the distinctions those answers depend on to choose or develop the viewpoints (§§4.2–4.3). Obtain the admitted viewpoints (E.17.0) and their collection, then constitute `<G_L, K_L, R_L>` with its declaration and reference mapping.
 
 Reuse those results while the catalogue edition, effective scheme, declaration, and relied-on premises remain unchanged.
 
@@ -74,7 +74,7 @@ Engineering descriptions repeatedly ask four different questions about one holon
 3. **Allocation-responsibility:** which Systems are involved in the proposed or actual work, and how does each relate to the holon? Distinguish intended, possible and actual action where it matters. Which local system-role kinds, current C.3.2 judgments, obtaining assignments, capabilities, transformations and separately governed responsibility relations or selected structures apply? Each such C.3.2 judgment says that one System counts under a kind for one `KindSignature` edition and context slice.
 4. **Module-interface:** what constituent holons, interfaces, dependency structures, substitutability conditions, and change rules characterize its construction?
 
-The questions recur across hardware, software, organizations, and mixed systems. Their answers may appear as prose, models, diagrams, cards, or publications, but those forms do not identify the viewpoints or make an episteme a view.
+The questions recur across hardware, software, organizations, and mixed systems. The holon may itself be a method or an episteme. Then distinguish what its operations or claims contribute from what the systems using it can do (§4.3). Their answers may appear as prose, models, diagrams, cards, or publications, but those forms do not identify the viewpoints or make an episteme a view.
 
 ### E.17.2:2 - Problem
 
@@ -103,7 +103,7 @@ Without that separation, a label such as `functional view` can stand for a conce
 
 ### E.17.2:4 - Solution
 
-**Local mantra.** To materialize a local instance, obtain four admitted P targets and their collection, then constitute L with `f_eng` and the four references. To use an admitted instance, resolve L, its declaration, and only the needed reference. Then identify the holon-centered candidate E and test its conformance under E.17.0. For any additional engineering or publication claim, keep its objects and relations distinct and use the applicable pattern.
+**Local mantra.** To materialize a local instance, use the recurring questions to select or develop four viewpoints (§§4.2–4.3). Obtain the four admitted P targets and their collection, then constitute L with `f_eng` and the four references. To use an admitted instance, resolve L, its declaration, and the references needed to answer the question. Then identify the holon-centered candidate E and test its conformance under E.17.0. For any additional engineering or publication claim, keep its objects and relations distinct and use the applicable pattern.
 
 Use the mantra to recall the procedure. The rules below specify the positions, how to materialize a local family, how to use the conformance test and when to stop. Their variables do not denote repository-shipped values.
 
@@ -236,7 +236,7 @@ TEVB keeps two subjects explicit:
 | viewpoint episteme P | admitted target kind in the self-contained branch, or selected viewpoint-convention structure S only in a triggered structured branch | states the target-kind criterion, concerns, admitted episteme kinds, semantic-form, coverage, consistency, completeness, omission, and describing-use rules |
 | candidate or view episteme E | one holon H admitted by P's target criterion | states claims about H. Whenever it relates H to another engineering object, it names the predicate, participants, and obtaining test |
 
-`EpistemeViewpointConformanceRelation(E,P)` must obtain under the fixed E.17.0 predicate. Only then is the same episteme E a `U.View`. Direct authoring, query execution, A.6.3 construction, a reader-facing label, declaration membership, or publication does not establish that membership. A reader-facing system-role label also establishes neither the local kind nor a C.3.2 classification judgment or assignment.
+`EpistemeViewpointConformanceRelation(E,P)` must obtain under the fixed E.17.0 predicate. Only then does E qualify as a `U.View` under this P. It may independently conform to a different viewpoint (§5.2). Direct authoring, query execution, A.6.3 construction, a reader-facing label, declaration membership, or publication does not establish that membership. A reader-facing system-role label also establishes neither the local kind nor a C.3.2 classification judgment or assignment.
 
 For each selection in a describing use, including each of several used together, carry one `viewpointRef : U.ViewpointRef` resolving P under the effective reference scheme. Any reader-facing viewpoint name is only P's ordinary designator. The use qualification, designator, reference, and P remain distinct. An account can satisfy two viewpoints even when only one was selected for use. Selection identifies neither E nor H, establishes no conformance, and adds no conformance participant or episteme-identity field.
 
@@ -373,7 +373,7 @@ The four TEVB positions are a provisional local choice for authoring routine hol
 | functional | What does H contribute or need to contribute under the stated conditions of use? Which effects, transformations, capabilities and input/output boundaries bear on that claim (§4.3)? | Module structure does not determine function; procedure does not establish capability or effect; responsibility does not supply transformation semantics. |
 | procedural | What methods, order, state, concurrency, failure, and recovery characterize how relevant behaviour unfolds? | Functional possibility does not determine order or recovery; a method mention does not make the holon-centred view a MethodDescription or performed Work. |
 | module-interface | Which constituent holons, dependencies, interfaces, compatibility conditions, substitutability rules, and change boundaries characterize construction? | Similar function does not identify the same module organization, and a diagram or port label makes no module/interface relation obtain. |
-| allocation-responsibility | Which Systems, local system-role kinds, current C.3.2 classification judgments, obtaining assignments, capabilities, transformations, and separately governed responsibility relations or structures are related to the behaviour? | Neither function nor procedure says which System counts under which kind for which signature edition and slice, is assigned, has capability, participates in the transformation, or bears responsibility. The view establishes none of those relations or judgments. |
+| allocation-responsibility | Which Systems, local system-role kinds, current C.3.2 classification judgments, obtaining assignments, capabilities, transformations, and separately governed responsibility relations or structures are related to the behaviour? | An effect or order of operations alone can leave open who is able, assigned, acting or responsible. Check each claim against its own grounds (§4.3), including the signature edition and slice for a classification. One account can supply several of these grounds. |
 
 The template uses four positions to keep this family small and makes no claim to completeness. The table identifies important concerns outside the four:
 
@@ -389,7 +389,7 @@ The template uses four positions to keep this family small and makes no claim to
 
 Responsibility/allocation is retained because it changes the practical question and avoids a recurrent function/actor collapse.
 
-**Reopen.** Re-run source selection and a bounded actual-use comparison when a current problem-solving source or exercised project result supplies a better reusable family, when routine project replay repeatedly needs one omitted branch at the same frequency and action impact as the four, when two retained positions cease to change different actions, or when the four-position template produces more selection work than it saves. Until such evidence exists, call the cut provisional local rationale and never a computed frontier.
+**Reopen.** Re-run source selection when a current source or project result offers a better reusable family, when an omitted concern recurs as often and matters as much as the four, when two positions cease to change different actions, or when selection costs more work than it saves. Compare what the coverage rules let a project establish (§4.3). Can the same answers and grounds be recovered after combining two positions or leaving one out? For actual frequency, missed decisions or effort, compare existing project uses first. Seek further observations only if the choice still depends on these facts. Keep the cut provisional unless warranted otherwise. A local rationale alone supplies no computed frontier.
 
 ### E.17.2:8 - Pattern contributions and boundaries
 

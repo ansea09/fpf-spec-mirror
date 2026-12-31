@@ -6,12 +6,12 @@ section_id: "A.2.6:16"
 section_title: "Playbooks (Informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.6/A.2.6__017_playbooks-informative.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.2.6 — Unified Scope Mechanism (USM): Test Scope Membership and Combine Scopes"
   - "A.2.6:16 — Playbooks (Informative)"
-line_start: 8554
-line_end: 8607
+line_start: 8717
+line_end: 8770
 dependencies:
   - "A.1.1"
   - "A.15.1"
@@ -36,7 +36,7 @@ keywords:
 #### A.2.6:16.1 - Using a scope
 
 1. **Name the claim and exact scope.** If you have only a label or table, follow it back to the rule that put a job there (§14). Find the claim and its stated limits before judging coverage. If those limits are missing, distinguish any proposed scope from what the author actually claimed.
-2. **Name the target slice.** Bind the full independently identified slice as `targetSlice`; put the selector resolutions and translation inputs needed by this evaluation in `interpretationBasis`.
+2. **Identify the possible target slices.** For an uncertain target, establish what holds across the possibilities (§7.1). Identify the actual slice when needed. For each application of `evaluateMembership`, bind one full independently identified slice as `targetSlice` and put the selector resolutions and translation inputs needed by this evaluation in `interpretationBasis`.
 3. **Translate only when needed.** Use ordinary designation resolution first. If the membership predicate needs translation between exact local senses, name the obtaining F.9 Bridge and the separate affirmative C.2.1 claim for this translation's direction, rule, and tolerance. Derive the scope for the target reference scheme and establish its A.10 or B.3 reliance branch before using the returned scope.
 4. **Evaluate membership.** Use the returned translated scope when step 3 derived one; otherwise use the named scope. True admits the scope condition; false stops it; unknown calls for abstention, obtaining the missing input, or narrowing the attempted use.
 5. **Keep other checks separate.** Evaluate any required freshness, formality, time-currentness and assurance conditions separately, along with capability measures and qualification when required. The gate decision remains under A.21.
@@ -46,7 +46,7 @@ keywords:
 
 * **Make membership conditions explicit.** Start with the claim or use you want to cover. Trace the proposed or observed work, the argument for the claim or the intended publication back to the conditions each requires. Include restrictions on who may use the publication (§6.5). Vary conditions together where necessary. Recheck any premise that could fail. Supply other grounds there or limit the claim. Name the parameters, ranges and standard editions that affect membership. Ordinary prose can express the predicate when its meaning is recoverable; name `gammaTime` only when time affects membership.
 * **Factor common conditions.** Use Refit to normalize units and factor shared predicates while preserving membership.
-* **Partition support lines.** If you plan a **SpanUnion**, document independence up front.
+* **Combine scopes for the claim you need.** Intersect conditions on the same original slice. Where one stage feeds another, trace reachable outputs and check completion for a promised delivery (§7.2). To cover cases, justify the same conclusion in each, retaining any common premises. For a **SpanUnion** also establish and document independence (§7.3).
 * **Publish supported scope.** Identify lost uses and justify every added slice (ΔG+), including in a revision that also removes slices.
 * **Prepare needed translations.** When the receiving use needs a translation, establish the F.9 Bridge, then state the proposed use with its direction, mapping rule, tolerated loss and evidence plan. Establish the §7.5 reliance condition before using the mapping.
 

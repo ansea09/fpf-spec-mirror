@@ -6,12 +6,12 @@ section_id: "D.5:3"
 section_title: "Bias and Fairness Recognition"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.5/D.5__006_bias-and-fairness-recognition.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "D.5 — Bias Audit and Ethical Assurance"
   - "D.5:3 — Bias and Fairness Recognition"
-line_start: 114696
-line_end: 114744
+line_start: 115149
+line_end: 115197
 dependencies:
   - "A.10"
   - "B.3"
@@ -75,5 +75,5 @@ When exposure, repetition, automation, publication or a change of population aff
 | MET | Measurement and comparison. | What does the metric count, hide, compare, or turn into a pass or fail claim? |
 | LNG | Language, naming, category, definition, group label, or claim wording. | Which words change what can be asserted, counted, blamed, or done? |
 
-One incident can suggest several inquiries. For a change of wording (LNG), trace a case through each definition. If someone disappears from a count, check whose treatment the comparison still covers (REP, MET). If the count stays the same, try using each name to decide who is entitled to the service. A name suggesting that an application was refused can hide the fact that the person could never submit it. Check what the reader is shown (VIS) and what the rule actually does (ALG). The codes help locate a concern. Identify the audited object, affected parties, intended use, evidence and any mitigation or accepted risk separately.
+One incident can suggest several inquiries. For a change of wording (LNG), trace a case through each definition. If someone disappears from a count, check whose treatment the comparison still covers (REP, MET). Even if the count stays the same, trace what a reader could conclude or do under each name. For a service, would the reader recognise the same entitlement? A name suggesting that an application was refused can hide the fact that the person could never submit it. Check what the reader is shown (VIS) and what the rule actually does (ALG). The codes help locate a concern. Identify the audited object, affected parties, intended use, evidence and any mitigation or accepted risk separately.
 

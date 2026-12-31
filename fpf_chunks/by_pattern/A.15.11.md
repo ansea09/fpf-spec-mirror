@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.11.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.11 — Make Methods Noticeable in Work"
-line_start: 38104
-line_end: 38388
+line_start: 38371
+line_end: 38655
 dependencies:
   - "A.15"
   - "A.15.7"
@@ -254,7 +254,7 @@ Use the questions that can change the judgement about this arrangement.
 
 **Publishing without arranging an encounter.** An unused method receives a clearer title and another index entry, but the intended practitioner never reaches either. Improve the occasion and route into the work.
 
-**Matching a topic while missing a condition.** A cue for comparing optional additions is shown when the task is to fulfil a binding reporting obligation. Retain the obligation and compare permissible ways to meet it.
+**Matching a topic while missing a condition.** Find out when the suggested method would fail on the same topic. Put the distinguishing check where the recipient can still act (§4.2). If the suggestion asks whether to do work already owed, redirect it to the choice of how to fulfil the obligation (§5.1).
 
 **Repeating a cue after recognition succeeds.** A learner or agent can identify the need but lacks a constituent capability. Obtain the missing contribution; repetition does not resolve that failure.
 

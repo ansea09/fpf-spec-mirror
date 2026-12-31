@@ -6,12 +6,12 @@ section_id: "C.40.DC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.DC/C.40.DC__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.40.DC — Construct Directions with Support Configurations"
   - "C.40.DC:5 — Archetypal Grounding"
-line_start: 106708
-line_end: 106771
+line_start: 107051
+line_end: 107114
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -38,13 +38,13 @@ Where does a review stall? Mira may know what she needs and lack access to it. S
 | First result | A supported answer and its limit, a specific request for work due or worth adding, or an obstacle that prevents the review from proceeding. |
 | Stop/non-use | A qualified answer can finish the reviewer's inquiry. Check separately for an outstanding commitment. Use the specialist Method directly if the substantive specialist question is the whole task. |
 
-Suppose Mira correctly questions whether a test covers the proposed release. If a colleague has paired two reports whose only visible difference is the software version, the colleague has already singled out a difference to investigate. Mira may still have judged its significance. To find out which differences she would investigate herself, give her the release question and the ordinary permitted sources on a fresh case. Obtain her reasons before offering a selection. If she has already identified the needed test but cannot retrieve it, try providing access without selecting the evidence for her.
+Suppose Mira correctly questions whether a test covers the proposed release. If a colleague has paired two reports whose only visible difference is the software version, the colleague has already singled out a difference to investigate. Mira may still have judged its significance. For evidence of which differences she would investigate herself, look for a review in which she chose what to compare without a selection or hint from someone else. If that leaves an important question open, give her the release question and the ordinary permitted sources on a fresh case. Obtain her reasons before offering a selection. If she has already identified the needed test but cannot retrieve it, try providing access without selecting the evidence for her.
 
 Now suppose exactly the same pair appears on Mira’s screen through a saved search. Who set it up? Her earlier request for these versions, made before anyone suggested the comparison, could establish that she had already chosen it. A search prepared by a colleague could leave her only the judgement about coverage. The display by itself tells us neither. In the first case, can she still run her search after the index changes? In the second, would she think of checking the version if the index stopped drawing her attention to it (§4.2)?
 
 What if Mira must also devise a check (§4.3)? All her comparisons so far have used reports that name the tested version. Now suppose a supplier omits it. The old comparison has lost an input. What did that input establish? The release decision needs a connection between the test run and the build offered for release. Could Mira follow the run number back to the lab’s build record and compare it with the release record? Check whether she can obtain both records, whether the run uniquely identifies a build and whether the build identity covers what matters for this review.
 
-Giving her that question leaves her to check the records. To find out whether she would devise the comparison herself, leave the choice of evidence open on another review. If the index always supplies the link, she may do excellent reviews without ever having to find another way. If the evidence is available but she stalls, offer the run number without suggesting a comparison. If she now works it out, the next practice can leave her to find the clue as well. Use the applicable capability and review practices to establish what carries to later work (§4.2).
+Giving her that question leaves her to check the records. Her success with that question would still be consistent with relying on someone else to devise the comparison. Look for a review in which she had to choose the evidence and devise the comparison. If you still need evidence of her present ability, leave both choices open on another review. If the index always supplies the link, she may do excellent reviews without ever having to find another way. If the evidence is available but she stalls, offer the run number without suggesting a comparison. If she now works it out, the next practice can leave her to find the clue as well. Use the applicable capability and review practices to establish what carries to later work (§4.2).
 
 Two directions now differ materially:
 

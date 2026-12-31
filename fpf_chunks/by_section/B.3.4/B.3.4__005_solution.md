@@ -6,12 +6,12 @@ section_id: "B.3.4:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.3.4/B.3.4__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.3.4 — Can Earlier Evidence Still Support This Use? — Evidence Decay and Epistemic Debt"
   - "B.3.4:4 — Solution"
-line_start: 51177
-line_end: 51246
+line_start: 51446
+line_end: 51515
 dependencies:
   - "A.10"
   - "B.3"
@@ -90,5 +90,5 @@ Distinguish a review due, a defeated premise and a restricted use. Assess advers
 
 #### B.3.4:4.6 - Worked cases: the same age, different decisions
 
-[When does an assessment still support a crossing, and when must the team reconsider it?](#b3410---archetypal-grounding)
+[Can different assessments cover successive periods, or must one cover the entire use? Which reviews remain due even if support continues?](#b3410---archetypal-grounding) The crossing in §10 shows what turns on the rule for changing assessments during use.
 

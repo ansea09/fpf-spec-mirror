@@ -6,12 +6,12 @@ section_id: "A.2:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2/A.2__002_use-this-when.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.2 — System-Role Kinds and Assignments"
   - "A.2:0 — Use This When"
-line_start: 5412
-line_end: 5450
+line_start: 5575
+line_end: 5613
 dependencies:
   - "A.1"
   - "A.15"
@@ -58,9 +58,9 @@ Typical moments:
 
 **Working reader.** A practitioner who must tell which system qualifies for a role and which one holds the assignment, even if the same system changes jobs.
 
-**First useful move.** A system can qualify for a role before anyone assigns it the job. Start with the ordinary claim to be tested, such as “Alice counts as a reviewer for this submission” or “PumpUnit-3 is assigned as cooling circulator for this operating episode.” For classification, name the local system-role kind and evaluate the candidate with one `KindSignature` under C.3.2. Add a `U.SystemRoleAssignment` occurrence only when holding or assignment identity is claimed.
+**First useful move.** What contribution does the work call for? To find who qualifies, compare the candidate's features with the criterion for that local system-role kind in the applicable `KindSignature` (C.3.2). If the criterion is still to be devised, vary a feature and trace the difference it makes to the contribution (§4). To find which `U.SystemRoleAssignment` holds, establish what put the selection into effect and whether it still held at the time in question (§4.5). A system can qualify before selection.
 
-**What goes wrong if missed.** One label absorbs kind identity, classification, holder, assignment, capability, responsibility, and Work. Or every contribution is forced into a system role even when the real claim concerns evidence use, a relation participant, a declaration slot, or ordinary wording. In both cases readers cannot tell what exists, what merely describes it, and what actually happened.
+**What goes wrong if missed.** One label absorbs kind identity, classification, holder, assignment, capability, responsibility, and Work. Or every contribution is forced into a system role even when the real claim concerns evidence use, a relation participant, a declaration slot, or ordinary wording. The same label can fit a qualifying candidate, an appointed holder and a report about one of them. To establish what happened, trace the appointment or the work itself (§§4.5–4.7).
 
 **What this buys.** Systems retain their identities while work-facing classifications and assignments change. Membership is testable from the system features named by the membership rule rather than labels or circular hierarchy edges. Practices and sources may reuse one kind or define different kinds; comparing their distinctions decides which. Ordinary contribution wording can stay readable without manufacturing an ontology.
 

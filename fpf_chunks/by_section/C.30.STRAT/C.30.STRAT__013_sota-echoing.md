@@ -6,12 +6,12 @@ section_id: "C.30.STRAT:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.STRAT/C.30.STRAT__013_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.30.STRAT — Clarify Stratification and Architecture Source Labels"
   - "C.30.STRAT:11 — SoTA-Echoing"
-line_start: 83648
-line_end: 83660
+line_start: 83948
+line_end: 83960
 dependencies:
   - "A.10"
   - "A.15"
@@ -73,5 +73,5 @@ The sources below contribute designation discipline, the architecture-descriptio
 | [ASD-STE100 Issue 9 (2025), *Simplified Technical English*](https://www.asd-ste100.org/) and its [scope explanation](https://www.asd-ste100.org/about_STE.html) | Controlled natural language checked 2026-08-22. **Adapt:** use short direct sentences and disambiguate a word when misunderstanding changes action; preserve subject-specific nouns and verbs. **Reject:** applying its controlled dictionary as a universal FPF vocabulary or deleting clear domain terms by lexical rule. | Keep the cheap exit and shortest repair; split compressed claims; preserve an already clear source-local technical term. | Controlled-language conformance cannot choose ontology and is not needed for every prose use. Applied in recovery steps 2 and 6, CC-C30STRAT-8/12, and the controlled-language-purge anti-pattern. |
 | FPF `E.10`, `E.10.ARCH`, `F.18`, `F.19`, and the subject patterns | Internal contributions. **Adopt:** use F.19 to start with what the reader needs to do. Use E.10 to notice ambiguous wording. Identify the things and relationships the work depends on before choosing terms. Keep the local meaning and return to the pattern that defines or tests the claim. | One short repair states the recovered meaning and useful conclusion, with any needed action, return condition or blocked overread justified through F.19. | The combined use preserves a sufficient early exit and directs unresolved claims to their subject rules. Reconsider it when those rules change the needed repair. |
 
-Reopen only the affected cue, worked case, check, or pointer when a source changes. Reopen the wider pattern when a current approach demonstrates a meaning-recovery method that is more reliable at comparable reader effort, or when repeated use shows that the present cue table either misses consequential readings or sends clear ordinary language through unnecessary formal repair.
+Reopen only the affected cue, worked case, check, or pointer when a source changes. Reopen the wider pattern when a current approach demonstrates a meaning-recovery method that is more reliable at comparable reader effort, or when the present method misses a consequential reading or would send clear ordinary language through unnecessary formal repair. To establish such a failure, follow the source convention and the steps in §4.1 to the first conclusion or repair they would license. For a claim about how often readers actually err or how much effort they spend, use comparable work records.
 

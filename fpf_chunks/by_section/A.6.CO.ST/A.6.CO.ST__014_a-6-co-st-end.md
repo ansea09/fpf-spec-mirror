@@ -6,12 +6,12 @@ section_id: "A.6.CO.ST:End"
 section_title: "A.6.CO.ST:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO.ST/A.6.CO.ST__014_a-6-co-st-end.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.CO.ST — Coordinate Through the Work Itself"
   - "A.6.CO.ST:End — A.6.CO.ST:End"
-line_start: 18804
-line_end: 18805
+line_start: 18975
+line_end: 18976
 dependencies:
   - "A.3.3.TR"
   - "A.6.CO"

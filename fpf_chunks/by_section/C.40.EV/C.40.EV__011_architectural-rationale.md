@@ -6,12 +6,12 @@ section_id: "C.40.EV:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.EV/C.40.EV__011_architectural-rationale.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.40.EV — Explain and Shape Evolvability"
   - "C.40.EV:10 — Architectural Rationale"
-line_start: 108499
-line_end: 108502
+line_start: 108842
+line_end: 108845
 dependencies:
   - "C.18"
   - "C.19"

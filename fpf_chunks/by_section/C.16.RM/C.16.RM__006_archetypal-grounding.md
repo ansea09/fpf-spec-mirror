@@ -6,12 +6,12 @@ section_id: "C.16.RM:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.RM/C.16.RM__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.16.RM — Repair a Measurement Model or Arrangement"
   - "C.16.RM:5 — Archetypal Grounding"
-line_start: 67090
-line_end: 67176
+line_start: 67363
+line_end: 67449
 dependencies:
   - "B.5.MPC.R"
   - "B.5.RR"
@@ -109,5 +109,5 @@ Four messages suffice and are necessary (§4.3). Number the rows from the bottom
 
 If the first inspection was missed, a wash that erases every trace of dirt leaves the same parts clean however many arrived dirty. A replacement part needs a separate basis for any claim about this shipment. If the recipient may need to locate the dirt or change the threshold, reconsider what to keep before washing.
 
-Suppose the recipient can choose any threshold later. With both sealed parts dirty, even seven and eight early passes give opposite verdicts at eight. By the same argument every one of the nine counts from zero through eight needs a different message. We must inspect all eight. What if the inspector will instead see the original group again after some results may have changed? In [the class of four](https://fpf.tools/C.28.IE:5.3), the later count can save both a message distinction and an inspection.
+Suppose the recipient can choose any threshold later. With both sealed parts dirty, even seven and eight early passes give opposite verdicts at eight. By the same argument every one of the nine counts from zero through eight needs a different message. We must inspect all eight. What if the inspector will instead see the original group again after some results may have changed? Compare the later counts possible for the original totals still in doubt. If those ranges are disjoint, the recipient can distinguish the totals even with the same message. Check whether one message will work if we stop inspecting now ([C.28.IE §4.5](https://fpf.tools/C.28.IE:4.5), [the class of four](https://fpf.tools/C.28.IE:5.3)).
 

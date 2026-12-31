@@ -6,12 +6,12 @@ section_id: "A.6.0:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.0/A.6.0__010_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.0 — U.Signature - Reusable Law-Governed Declaration Episteme"
   - "A.6.0:9 — Consequences"
-line_start: 20247
-line_end: 20265
+line_start: 20418
+line_end: 20436
 dependencies:
   - "A.15.1"
   - "A.17"
@@ -56,7 +56,7 @@ keywords:
 
 - Before choosing a form, determine which result the receiving use needs: a direct assertion, a shared declaration, a count or identification of a particular occurrence. One consumer may need a reusable declaration. A single occurrence may already need to be identified.
 - Authors must recover the declared subject and effective reference scheme; a familiar label is not enough.
-- A `RelationSignature` case also requires an already admitted relation kind, direct governor and predicate, participant meanings, Applicability, occurrence-identity rule, and an ordinary assertion. Without that settlement, the author keeps a local claim, predicate definition, or missing-governor blocker instead of inventing SlotSpecs.
+- A `RelationSignature` requires an already admitted relation kind, direct governor and predicate, participant meanings, Applicability and an occurrence-identity rule. Include an ordinary assertion when illustrating its use (§7, item 6). Without that settlement, the author keeps a local claim, predicate definition, or missing-governor blocker instead of inventing SlotSpecs.
 - Typed reuse adds authoring effort for A.6.5 relation SlotSpecs or A.6.1 operation declarations, plus A.6.0 dependency declarations only when another signature relies on named terms or laws.
 - A change to claim content, EntityOfConcern, or effective reference scheme identifies another episteme even when the publication looks identical; authors must separately judge `U.Signature` membership and any claimed edition, refinement, or supersession relation.
 

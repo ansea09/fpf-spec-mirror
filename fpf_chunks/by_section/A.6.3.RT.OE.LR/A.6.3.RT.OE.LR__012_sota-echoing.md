@@ -6,12 +6,12 @@ section_id: "A.6.3.RT.OE.LR:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT.OE.LR/A.6.3.RT.OE.LR__012_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.3.RT.OE.LR — Express and Reconstruct a Line of Reasoning"
   - "A.6.3.RT.OE.LR:11 — SoTA-Echoing"
-line_start: 23685
-line_end: 23702
+line_start: 23936
+line_end: 23965
 dependencies:
   - "A.6.3.NAR"
   - "A.6.3.RT.OE"
@@ -22,6 +22,18 @@ keywords:
 ---
 
 ### A.6.3.RT.OE.LR:11 - SoTA-Echoing
+
+**What can we decide from the text?** Adopt the question of which referents remain available across clauses from [Discourse Representation Theory §4](https://plato.stanford.edu/entries/discourse-representation-theory/). [Naproche](https://naproche.github.io/) generates proof obligations for a controlled mathematical language. For ordinary prose we have to justify the readings and the shared conventions ourselves. [Halpern and Pucella](https://www.cs.cornell.edu/info/people/halpern/papers/pragmatics.pdf) examine the gap between logical consequence and a reasoner's knowledge. [Peñaloza](https://rpenalozan.github.io/papers/Pena-FB19.pdf#page=5) distinguishes one justification from all minimal justifications. In §4.5.1 we use the distinction for the operations a practitioner must know. A claim that an explanation presupposes a skill calls for ruling out other ways through it. A claim that someone used that skill calls for evidence about the occasion.
+
+**What does a reader have to supply?** [Duval](https://link.springer.com/article/10.1007/s10649-006-0400-z) distinguishes working within a register of representation from converting between registers. [Sfard](https://www.fisme.science.uu.nl/publicaties/literatuur/1991_sfard_DualNature.pdf) examines how a process can come to be conceived as an object. [Morante-Rodríguez and colleagues](https://link.springer.com/article/10.1007/s10649-026-10549-7) connect work on actions, processes and objects with work on representation. In §4.4.1 we use both directions. Start from a comparison, form a predicate and reason about substitutions. Then recover how someone in the practice could make the comparison. A reader who can manipulate the predicate may still need help in either direction.
+
+**Can a command express a premise?** [Tanswell and Inglis](https://mjinglis.github.io/files/LanguageOfProofs.pdf) study imperatives in mathematical proofs. [Morgan's refinement calculus](https://www.cs.ox.ac.uk/files/3391/PRG70.pdf#page=5) allows specifications and executable constructs in one language. Take these as reasons to look past the verb and the notation. In §4.4.1 we try performing the instruction with what the reader has. If we can only assume a suitable result, a procedure may have to be developed. If the reader is following a conditional proof, making that assumption may already be the appropriate step.
+
+**What does “all” attach to?** [A study of the grammar of multiply quantified statements](https://doi.org/10.1016/j.jmathb.2022.100992) describes a collective reading of a universal quantifier that can lead students to seek one witness for the whole collection. In §4.4.1 we change one argument of the predicate and ask whether the choice made for it may change too. That comparison reveals a difference between the claims even where we have no evidence about which reading a particular person adopted.
+
+**How can a condition yield a procedure?** [Dijkstra, §3.1, Example 3](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html) gives the composition rule for weakest preconditions. [Program Verification, Table 2.6](https://pv.cmath.eu/01-overview.html) gives the calculation for assignments and sequences. In §4.4.1 we use the backward direction to find what an earlier step must supply. For a human decision, also establish who can make it and which states that person can tell apart at the time. A separate solution in each fully described state can leave the person without a way to act.
+
+**When does the subject enter the mathematics?** [Kuo and colleagues](https://arxiv.org/abs/1102.3453) examine how physical reasoning can guide the manipulation of equations. In §4.4.1 look for the first inference that draws on the subject and teach the connection there. Compare [Sowa and Majumdar](https://jfsowa.com/pubs/analog.htm) on finding structural analogies. Adapt the search for a similar relation to suggest another reading. Require grounds for carrying the particular inference across (§4.2).
 
 **What does a successful return establish?** Adopt the [RDF distinction between the graph and its serializations](https://www.w3.org/TR/rdf11-concepts/#section-rdf-documents) for §4.4. The order of statements in the document need not change the graph. Adapt the two directions of [Rendel and Ostermann’s syntax descriptions, §3](https://doi.org/10.1145/1863523.1863525). Prepare the expression and work back to what a reading must recover. Ordinary discourse can admit several readings even under a shared convention.
 

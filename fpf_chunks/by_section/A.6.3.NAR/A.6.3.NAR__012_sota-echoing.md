@@ -6,12 +6,12 @@ section_id: "A.6.3.NAR:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.NAR/A.6.3.NAR__012_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.3.NAR — Structure-to-Narrative Rendering"
   - "A.6.3.NAR:11 — SoTA-Echoing"
-line_start: 24160
-line_end: 24173
+line_start: 24423
+line_end: 24436
 dependencies:
   - "A.10"
   - "A.22.CGUS"
@@ -51,7 +51,7 @@ keywords:
 | Albert Gatt and Emiel Krahmer, “Survey of the State of the Art in Natural Language Generation” (2018); Amal Alabdulkarim, Siyan Li, and Xiangyu Peng, “Automatic Story Generation: Challenges and Attempts” (2021); Rogelio E. Cardona-Rivera, Arnav Jhala, Julie Porteous, and R. Michael Young, “The Story So Far on Narrative Planning” (2024); Vikram Kumaran, Jonathan Rowe, Bradford Mott, and James Lester, “SceneCraft: Automating Interactive Narrative Scene Generation in Digital Games with Large Language Models” (2023), DOI `10.1609/aiide.v19i1.27504`; Yuan Ma, Richard Susilo, Patrik Haslum, and Hanna Suominen, “Text-to-Text Automatic Story Generation: A Survey” (2026); Aynigar Rahman, Aihe Yu, and Kyungeun Cho, “Game Knowledge Management System: Schema-Governed LLM Pipeline for Executable Narrative Generation in RPGs” (2026) | Adopt content and narrative planning, grounding, controllability, schema constraints, repair, and evaluation limits for automated cases. | Grounds the generated event-graph case, generated-fluency boundary, source comparison, and conditional C.35 architecture-use exit. | The 2018/2021 surveys are historical anchors; the 2024/2026 planning, survey and schema-governed work supplies the later sources used here. |
 | Melanie C. Green and Timothy C. Brock, “The Role of Transportation in the Persuasiveness of Public Narratives” (2000); Michael F. Dahlstrom and Shirley S. Ho, “Ethical Considerations of Using Narrative to Communicate Science” (2012); Hanna Meretoja, “Narrative and Human Existence: Ontology, Epistemology, and Ethics” (2014, background only); FPF `D.1` through `D.5` | Adapt engagement as an effect with a bounded-use and ethical boundary. | Grounds the engagement check and the anti-pattern against treating engagement as evidence or permission. | Historical/background anchors. Current evidence, assurance, ethics, and policy claims still require their own sources and FPF patterns. |
 | Zeldes and colleagues, [eRST](https://aclanthology.org/2025.cl-1.3/) (2025), and Ainsworth, [DeFT](https://doi.org/10.1016/j.learninstruc.2006.03.001) (2006) | Concurrent discourse relations can have different signals. Readers may have to relate several representations. | In §4.3.1 test the contribution of each link separately and show how to identify the same subject in a second view. A single signal may preserve only one of the links. | Discourse analysis and display design leave the grounds for the subject inference to the practice concerned. |
-| Haisjackl and colleagues, [Understanding Declare models](https://link.springer.com/article/10.1007/s10270-014-0435-z) | Readers in these studies had difficulty with combinations of constraints even when individual constraints were understandable. | In §§4.3.1 and 5.7 find the orders a reader could infer after a withdrawal. Listing the possible orders once loses independent grounds for them. | The studies concern Declare models. Test comprehension of the proposed narrative separately. |
+| Haisjackl and colleagues, [Understanding Declare models](https://link.springer.com/article/10.1007/s10270-014-0435-z) | Readers in these studies had difficulty with combinations of constraints even when individual constraints were understandable. | In §§4.3.1 and 5.7 find the orders a reader could infer after a withdrawal. Listing the possible orders once loses independent grounds for them. | The studies concern Declare models. Derive the available orders from the proposed narrative (§4.3.1). Evidence of how its readers actually reasoned is needed for a claim about their comprehension. |
 
 **When is a different telling worth the work?** Keep a direct account if readers can already follow and revise the relevant inference. When the same account leaves a choice looking compulsory or puts a later fact in a participant’s hands too soon, reconstruct the choice under the conditions then available. This costs more than checking successive sentences. Reopen the comparison when the task, source, viewpoint or disclosure order changes.
 

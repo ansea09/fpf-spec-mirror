@@ -6,12 +6,12 @@ section_id: "E.8.ML:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.8.ML/E.8.ML__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.8.ML — Construct a Pattern Language for Connected Methods"
   - "E.8.ML:1 — Problem frame"
-line_start: 121899
-line_end: 121908
+line_start: 122354
+line_end: 122363
 dependencies:
   - "A.3.2.DE"
   - "B.1.5"
@@ -32,5 +32,5 @@ The working reader is a Method engineer or domain-framework author. Start with a
 
 The first useful result is a brief account of how to organize the language. State the problem that brings the user to the language, each needed contribution and what it concerns, the relation between contributions that matters for this use, and where to stop or return.
 
-One direct MethodDescription can be the correct answer. Use A.3.2.DE without a language when it already serves the use. Use E.11.PFP alone when only public arrangement or navigation is missing.
+One direct MethodDescription can be the correct answer. For a mathematical method, first try [expressing the reasoning in the language of the work](https://fpf.tools/C.47). Use A.3.2.DE without a language when it already serves the use. Use E.11.PFP alone when only public arrangement or navigation is missing.
 

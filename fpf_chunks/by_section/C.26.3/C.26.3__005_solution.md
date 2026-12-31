@@ -6,12 +6,12 @@ section_id: "C.26.3:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.3/C.26.3__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.26.3 — Viability-Envelope Boundary Regulation"
   - "C.26.3:4 — Solution"
-line_start: 75300
-line_end: 75482
+line_start: 75577
+line_end: 75759
 dependencies:
   - "A.10"
   - "A.15"
@@ -96,7 +96,7 @@ Identify an envelope account under `C.2.1` when its claim-bearing identity is us
 
 Keep the object of a proposal clear. A setting or policy proposal may be part of that account's claims; mentioning it does not require another episteme. A separately identified proposal, `U.WorkPlan`, Method, description or relation retains the identity supplied by its direct pattern. In particular, a modal F.9 proposal designates possible endpoints and a profile; it does not establish an obtaining Bridge.
 
-The first useful move is to replace a one-scalar stability account with a check of the conditions that must hold together (§4.2).
+Start with the function to protect. Trace how the disturbance could prevent its use and which conditions must therefore hold together. A favourable reading on one measure can leave another failure undetected (§4.2).
 
 Envelope-regulation sequence:
 
@@ -205,7 +205,7 @@ Use the minimal reading that carries the case:
 
 **Can we get back in time?** Identify the last service event that may rely on the temporary arrangement. What has to be ready before its protection ends? Follow the return through the first event that must use the successor. Check which resources and permissions both arrangements will need during the handover. What would tell us it is safe to withdraw the temporary protection? If that evidence might arrive late, secure a longer overlap, provide another way to cover the interval or rule out this transition. Recheck the limits for work already accepted and for obligations that run beyond the disturbance (§5.2).
 
-#### C.26.3:4.9 - Case bank and near misses
+#### C.26.3:4.9 - Check what the remedy could put at risk
 
 **Does the proposed remedy protect the whole function?** Follow what each changed operation supplies to the work that uses it. Trace what would change elsewhere, including in work competing for the same resources. Check each affected limit (§4.5). Across the operating situations and disturbances the function must withstand, try to find a case where one measure improves while another goes outside its bounds. Trace what the participants could observe before they lose the chance to change course. To conclude that the other bounds hold, show what keeps them intact across the stated conditions. Identify any effect still unknown. If the work concerns only one variable, an assignment, a correspondence of meanings or the evidence for a claim, use its own method. Return here when those findings bear together on preserving the function. Compare the [cases in §5.1](https://fpf.tools/C.26.3:5.1).
 

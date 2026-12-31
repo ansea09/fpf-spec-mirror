@@ -6,12 +6,12 @@ section_id: "C.25:16"
 section_title: "Authoring and Review Guidance"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__017_authoring-and-review-guidance.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:16 — Authoring and Review Guidance"
-line_start: 73858
-line_end: 73872
+line_start: 74135
+line_end: 74149
 dependencies:
   - "A.15"
   - "A.18"
@@ -48,5 +48,5 @@ Hold the supplied claim true. Can the recipient still fail? Look for different c
 
 #### C.25:16.3 - For gate designers and assurance leads
 
-For *resilience must be high*, trace whose work might fail under a disturbance and what they must still be able to do (§16.1). Use that to propose limits and check which limits govern acceptance here (§19.2). Leave unused slots out.
+Recover what the gate decides and which conditions are already in force (§19.2). To propose a missing limit, trace what the recipient must be able to do and where the proposed quality could fall short (§16.1). For *resilience must be high*, establish what work must continue or resume under which disturbance. Leave unused slots out.
 

@@ -6,12 +6,12 @@ section_id: "A.15.1:12"
 section_title: "Existing work-log repair applications"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.1/A.15.1__014_existing-work-log-repair-applications.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.1 — U.Work: Dated Performed Work Occurrence"
   - "A.15.1:12 — Existing work-log repair applications"
-line_start: 34747
-line_end: 34758
+line_start: 35014
+line_end: 35025
 dependencies:
   - "A.1"
   - "A.10"
@@ -56,7 +56,7 @@ keywords:
 
 ### A.15.1:12 - Existing work-log repair applications
 
-1. **Recover the performances.** For a claim about an individual Work occurrence, apply §§4.0–4.1 to that candidate action (A.1:4.2). Establish the actual performers, enacted Method, extent and containment from facts about the performance. Compare histories across entries (§5.4). [Check which performances could have escaped the records](https://fpf.tools/A.6:4.1.1). If only the number is needed, a coverage rule established for the actual performances may suffice without identifying each one. Count the same report–performance pairs from both sides. Suppose `n` reports cover the inspections in question. Each covers `p` distinct inspections and each inspection appears in `q > 0` reports. Counting these pairs both ways gives `n × p / q` inspections. To revisit one, find which reports cover it.
+1. **Recover the performances.** For a claim about an individual Work occurrence, apply §§4.0–4.1 to that candidate action (A.1:4.2). Establish the actual performers, enacted Method, extent and containment from facts about the performance. Compare histories across entries (§5.4). [Check which performances could have escaped the records](https://fpf.tools/A.6:4.1.1). If only the number is needed, a coverage rule established for the actual performances may suffice without identifying each one. One way is to count the same report–performance pairs from both sides. If each of `n` reports covers `p` distinct performances in scope and each performance in scope appears in `q > 0` of those reports, both counts equal `n × p`, so there are `n × p / q` performances. To revisit a particular performance, trace the reports to its history (§5.4).
 2. **What did each order require?** Identify the result or performance owed under each order. [Fit the proposed matches together](https://fpf.tools/A.15.2:4.5) before counting fulfilled orders. For example, two clients may each accept the result of one inspection (§4.6, A.6.C:4.1). If the orders require separate inspections, find both performances. For a claim of performance under an assignment, establish the F.6 attribution separately for each pairing.
 3. **Resolve ambiguous boundaries.** When several segmentations remain defensible, recover the applicable `workContinuityPolicyRef` and its criterion for this use, reference scheme, scope and window (§4.2 item 8, §§5.4–5.5). Leave the grouping open if the criterion or its applicability is missing.
 4. **What kind of part?** Keep a time interval or aspect with its subject or C.27.TA. Test each proposed Work part for admission in its own right. Then apply the §4.1a tests for a proper temporal sub-occurrence (`TemporalPartOf_work`), an event-bounded episode (`EpisodeOf_work`) or a performed constituent (`OperationalPartOf_work`). Recover Method factors separately.

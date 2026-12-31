@@ -6,12 +6,12 @@ section_id: "E.11.PFP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.PFP/E.11.PFP__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.11.PFP — Framework Publication Form Profile for Markdown"
   - "E.11.PFP:4 — Solution"
-line_start: 129477
-line_end: 129567
+line_start: 129938
+line_end: 130028
 dependencies:
   - "A.3.2"
   - "C.29"
@@ -107,9 +107,9 @@ Ordinary relation, source-return, maintenance, and reference tables may cite Pat
 
 #### E.11.PFP:4.3 - Choose the form of a practical entry
 
-When the Readme offers selectable examples, start its body with `## Practical entries`. Use one product declaration. Assign each example key one form and one occurrence, H3 for an ordinary entry or H4 for a Practical-Use Card. Compact locators help readers find material. Where locators or direct answers suffice, the section can be omitted.
+A practical entry gives readers a way to approach a recurring question. Such entries are selectable examples of how to use the publication. They can work without telling a story or solving a particular case. When the Readme offers them, start its body with `## Practical entries`. Use one product declaration. Assign each entry key one form and one occurrence, H3 for an ordinary entry or H4 for a Practical-Use Card. Compact locators help readers find material. Where locators or direct answers suffice, the section can be omitted.
 
-The Readme explains what its selected examples help the reader do. In the opening, invite the reader to start from the work and question they bring. Apply E.11:4.1 when showing how to use an entry, including one that sounds familiar but answers only part of the question. Keep the index, direct patterns or another finding aid available. Use F.19:4.4 when the reader also needs help interpreting the scope of the catalogue.
+The Readme explains what each entry helps the reader decide, establish or do and where to find the grounds for it. In the opening, invite the reader to start from the work and question they bring. Apply E.11:4.1 when showing how to use an entry, including one that sounds familiar but answers only part of the question. Keep the index, direct patterns or another finding aid available. Use F.19:4.4 when the reader also needs help interpreting the scope of the catalogue.
 
 Tell readers that they can ask an assisting agent for an explanation or comments in ordinary language. For example, a reader commissioning a method could ask, “I need to decide who will design this way of working. Explain how the method helps me make that decision and how to make any choices the worked case has already made for me.” Adapt the wording to the reader’s own question and work under F.19.
 

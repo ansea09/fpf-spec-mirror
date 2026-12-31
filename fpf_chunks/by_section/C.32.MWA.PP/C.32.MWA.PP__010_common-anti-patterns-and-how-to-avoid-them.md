@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 91957
-line_end: 91982
+line_start: 92259
+line_end: 92284
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -25,7 +25,7 @@ keywords:
 
 | Anti-pattern | Repair |
 | --- | --- |
-| “All methods are layers in one stack.” | Select and name the Method, Work, allocation, support, description, and cultural structures. |
+| “All methods are layers in one stack.” | Trace one needed contribution. Which operation supplies it, who can perform it with what support, and what do the descriptions establish? Separate the relations that bear on the question, including how the practice spreads when that matters (§§4.1–4.3). |
 | “These two diagrams are alternatives.” | Compare the underlying relation sets; if they are the same, keep them as views. |
 | “Work overlaps, so the Methods compose.” | State Work overlap and require independent Method identity and composition evidence. |
 | Time saved by one role is credited to the whole arrangement. | Locate the work removed, the work transferred and the new work required. Charge each to the role and interval that bears it, then recalculate the joint schedule and cost (§4.7). |

@@ -6,12 +6,12 @@ section_id: "E.23.CAE:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.23.CAE/E.23.CAE__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.23.CAE — Capability Access and Expression Differential Probe"
   - "E.23.CAE:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 142390
-line_end: 142402
+line_start: 142846
+line_end: 142858
 dependencies:
   - "A.15.7"
   - "A.15.8"
@@ -31,7 +31,7 @@ keywords:
 | “It failed, so the capability is gone.” | Envelope, support, applicability, access, adaptation, and enactment remain untested. | Bind the claim and compare sufficient matching observations; obtain the smallest safe differential contrast still needed. |
 | “It returned, so nothing changed.” | Reference recovery is mistaken for transfer or whole-envelope capability. | State the tested condition and continue with the distinctions the requested finding or decision still needs. Keep a separately commissioned observation. |
 | “The organization remembered.” | Roles, records, rules, tools, authority, and actual performance collapse into a human-memory metaphor. | Name the organizational relations and actual Work; retain organization-specific explanation. |
-| “The model catastrophically forgot.” | Benchmark failure is treated as parameter overwrite without routing or activation probes. | Hold update fixed and test qualified task/context activation before making a model-specific change claim. |
+| “The model catastrophically forgot.” | Benchmark failure is treated as parameter overwrite without accounting for routing or activation. | Compare the claimed change with the model’s update history and known routing. Where activation remains a rival, use comparable evidence under fixed parameters or test a distinguishing condition (§5.3). |
 | Cue theater | A visible label is varied while the decision-bearing state, uncertainty, order, or transition statistics remain unchanged. | Vary the condition that distinguishes the live rivals and state what was held fixed. |
 | Probe that teaches | Repeated trials, prompts, correction, or fine-tuning alter the holder while being called measurement. | Record the intervention, narrow the claim, redesign the contrast, or return unresolved. |
 | Disposition as decision | A candidate route is written as selected development, authorization, or performed Work. | Pass the result to `A.15.7`, `C.11`, or the direct owner under its own entry conditions. |

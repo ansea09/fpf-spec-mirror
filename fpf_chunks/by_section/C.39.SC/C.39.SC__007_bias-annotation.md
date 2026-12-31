@@ -6,12 +6,12 @@ section_id: "C.39.SC:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SC/C.39.SC__007_bias-annotation.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.SC — Track Structural Coordinates in Reasoning"
   - "C.39.SC:6 — Bias-Annotation"
-line_start: 98436
-line_end: 98439
+line_start: 98775
+line_end: 98778
 dependencies:
   - "A.17"
   - "A.18"
@@ -24,5 +24,5 @@ keywords:
 
 ### C.39.SC:6 - Bias-Annotation
 
-A specialist can supply a transition so readily that everyone appears to have taken it. If recognising the turn matters, let each participant try to continue before asking about a relation. Before supplying the transition, ask which relation, if any, they followed and what would let them continue. A missing account can reflect what the questioner asked them to report.
+A specialist can supply a transition so readily that everyone appears to have taken it. Start just before the turn. From the account and the relations the participants already know, derive what warrants the next step (§§4.2–4.4). Which connection did the specialist supply? To find out who actually recognised it, look at their work before the hint. If that still matters and remains open, let each participant try to continue before suggesting a relation. Ask which relation, if any, they followed and what would let them continue. A missing account can reflect what the questioner asked them to report.
 

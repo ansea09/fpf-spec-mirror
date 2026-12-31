@@ -6,12 +6,12 @@ section_id: "G.6:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.6/G.6__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "G.6 — Evidence Graph and Provenance Ledger: Citable Evidence-Provenance Paths"
   - "G.6:5 — Archetypal Grounding"
-line_start: 158088
-line_end: 158125
+line_start: 158551
+line_end: 158588
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -78,7 +78,7 @@ G.6 may give this chain one `PathId` only after the measurement, work, binding, 
 
 To trace a total, establish which contributions it uses and how it treats overlaps. Suppose two run totals include the same warm-up. Follow both to the warm-up measurement. If they used the same occurrence, trace how the aggregation counted it once under the applicable allocation rule. Identify the inputs and their uncertainty, the work and overlap, the policy edition, the aggregation Work, its result and the statement reporting it, with their sources and references (§4.1). Time labels alone leave that overlap open. An emissions verdict remains separate.
 
-For alternative sufficient sets (§4.3), suppose the rule requires at least two of three signatures. Check both signatures within each pair and accept any complete pair. Losing one signature leaves the other pair. Losing two leaves no complete pair.
+For alternative sufficient sets (§4.3), suppose the rule requires at least two of three signatures. Check both signatures within each pair and accept any complete pair. Starting with all three valid signatures, losing one leaves the other pair. Starting with just two, losing one leaves no complete pair.
 
 #### G.6:5.3 - Produced model and benchmark use
 

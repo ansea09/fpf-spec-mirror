@@ -6,12 +6,12 @@ section_id: "C.39.INV:8"
 section_title: "Common Anti‑Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.INV/C.39.INV__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.INV — Invent a Method"
   - "C.39.INV:8 — Common Anti‑Patterns and How to Avoid Them"
-line_start: 98067
-line_end: 98074
+line_start: 98379
+line_end: 98386
 dependencies:
   - "B.5.2"
   - "B.5.2.1"
@@ -35,7 +35,7 @@ keywords:
 
 **Invent by renaming the wish.** “Add early detection.” Take a later operation that already responds to the difference. Could you bring forward just the part that does so (§4.3.1)?
 
-**Copy the visible step.** A copied meeting can leave out the person who used to select cases for discussion. Start from a case with no invitation. Follow what could put it before the participants.
+**Copy the visible step.** Withhold the help that used to accompany the step. Where would the recipient first get stuck (§4.1)? For instance, copying a meeting can omit the person who selected cases for discussion. Start from a case with no invitation. Follow what could put it before the participants.
 
-**Test on the cases the new method selected.** Every team offered help finished on time. Use a source independent of the offers to check which teams the method could have missed.
+**Test on the cases the new method selected.** Find where the need could arise without triggering the method. Seek evidence of those occasions independent of the trigger (§4.3). For example, even if every team offered help finished on time, look for teams that might have needed help but received no offer. Try the original commitments if they were recorded independently (§5).
 

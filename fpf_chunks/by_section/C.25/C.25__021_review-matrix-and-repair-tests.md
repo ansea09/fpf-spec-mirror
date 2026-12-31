@@ -6,12 +6,12 @@ section_id: "C.25:20"
 section_title: "Review Matrix and Repair Tests"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__021_review-matrix-and-repair-tests.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:20 — Review Matrix and Repair Tests"
-line_start: 73959
-line_end: 73966
+line_start: 74236
+line_end: 74243
 dependencies:
   - "A.15"
   - "A.18"
@@ -40,6 +40,6 @@ keywords:
 1. Could one Characteristic settle this use? Could a different case with the same figure change the answer or its required justification?
 2. Have scope, mechanisms, status and measures kept their distinct roles?
 3. Do the needed contributors hold together on the right bearer and occasions? What does the source leave open?
-4. Can the reader apply the gate without the family label or a report-only proxy?
+4. Set the family label and any report-only proxy aside. Apply the governing rule to the supported conditions (§19.2). What follows, and which conditions, if any, still need evidence?
 5. If the comparison needs a semantic correspondence across different interpretation bases, have you tested the F.9 Bridge predicate and checked the proposed use separately (§18.3)?
 

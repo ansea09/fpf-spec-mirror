@@ -6,12 +6,12 @@ section_id: "A.2.3:8"
 section_title: "Promise-content use, delivery, evaluation, and evidence"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.3/A.2.3__011_promise-content-use-delivery-evaluation-and-evidence.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.2.3 — U.PromiseContent — Promised Outcomes and Acceptance Criteria"
   - "A.2.3:8 — Promise-content use, delivery, evaluation, and evidence"
-line_start: 7012
-line_end: 7084
+line_start: 7175
+line_end: 7247
 dependencies:
   - "A.2.2"
   - "A.2.8"
@@ -84,7 +84,7 @@ Expose a relation-occurrence reference only when a downstream relation or claim 
 
 #### A.2.3:8.2 - Promise-content delivery measures
 
-Read the promise before choosing what to count. Does it cover each performed job, each eligible request or recipient, or provision throughout a period? Apply the eligibility rule and the promised time boundary to that unit. For a measure of performed jobs, let `W(SC, T)` be the delivery-work occurrences for which `PromiseContentUse` obtains with `SC` during interval `T`, and `W✓(SC, T)` its subset for which `PromiseContentFulfilmentRelation` obtains. For a measure of requests, identify the eligible requests, match each to any qualifying delivery by its deadline, and retain eligible requests without qualifying Work in the population. One request can generate several jobs. A readiness promise can apply even during an interval without requests.
+Read the promise before choosing what to count. Does it cover each performed job, each eligible request or recipient, or provision throughout a period? Apply the eligibility rule and the promised time boundary to that unit. For a measure of performed jobs, let `W(SC, T)` be the delivery-work occurrences for which `PromiseContentUse` obtains with `SC` during interval `T`, and `W✓(SC, T)` its subset for which `PromiseContentFulfilmentRelation` obtains. For a measure of requests, identify the eligible requests, use the terms for each request to establish what was due and what counted by its deadline. Check the matches together where deliveries cannot be reused (§4.1.2). Keep requests without qualifying delivery in the population. One request can generate several jobs. A readiness promise can apply even during an interval without requests.
 
 With incomplete records, trace where eligible requests or deliveries might have gone unrecorded. Check how requests were matched to deliveries. Vary missing cases and uncertain matches together within the available constraints. For each possible account recompute the number due and the number satisfied, or bound the rate. Apply the agreed rule to any possibility of an empty population. A bound that settles the agreed threshold can support that decision while the exact rate remains open.
 
@@ -93,7 +93,7 @@ For example, suppose the complete request register shows ten eligible requests d
 **When the provider changes its admission check**, find the event that makes a response due. Does it occur before the check, on admission or later? If an attempted submission counts, trace it from the sender’s side through the check. If the promise covers only admitted requests, establish which were admitted and check any separate undertaking to keep access open. To evaluate a change using the records you can obtain, see F.12 §6.1.
 
 * **Accepted units:** Compute `delivered(SC, T)` for the units and period selected under §4.1.2. With delivery Work as the unit and the default rule, `delivered(SC, T) = |W✓(SC, T)|`. Suppose instead that an agreement counts each of three rooms available at 18:00. If two were available and the third was closed, the count is two, even on a day with no delivery Work. Two observations of one room still establish one room under this rule.
-* **Nonfulfilment among performed jobs:** for nonempty `W(SC,T)`, `rejectRate(SC, T) = 1 − |W✓(SC,T)| / |W(SC,T)|` for a binary criterion when both counts are known. If `partial` is possible, state how it counts. A missing judgment about a job leaves its individual outcome open. A complete tally may still establish the aggregate. When `W(SC,T)` is empty, declare a reporting rule before returning a value; this formula has a zero denominator.
+* **Nonfulfilment among performed jobs:** for nonempty `W(SC,T)`, `rejectRate(SC, T) = 1 − |W✓(SC,T)| / |W(SC,T)|` for a binary criterion when both counts are known. If `partial` is possible, state how it counts. For a job without a recorded judgment apply the criterion to the available facts (§4.3). Leave its outcome open if they do not settle it. A complete tally may still establish the aggregate. When `W(SC,T)` is empty, declare a reporting rule before returning a value; this formula has a zero denominator.
 * **Lead time:** declare the characteristic definition and aggregation separately. The definition may use work duration or request-to-completion delta; the aggregation may use an average or named percentile.
 * **Availability and uptime claims:** select one declared characteristic instead of treating the labels as synonyms. Use observations that cover the required hours and service conditions, applying the C.16 measurement template, `Gamma_time` policy and relevant evidence relations. Work records contribute when they establish a fact the measure uses. Identify any measurement Method that changes the interpretation; cite a `U.MethodDescription` only when this claim uses that edition's claims.
 * **Cost to serve:** sum `Γ_work` per resource category over the work the cost question includes (A.15.1). Use `W✓` for cost of fulfilled jobs alone. A total operating cost can also include failed attempts and standby work.

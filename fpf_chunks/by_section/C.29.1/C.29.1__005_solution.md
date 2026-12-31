@@ -6,12 +6,12 @@ section_id: "C.29.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29.1/C.29.1__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.29.1 — Mathematical Result Transfer"
   - "C.29.1:4 — Solution"
-line_start: 79564
-line_end: 80083
+line_start: 79848
+line_end: 80381
 dependencies:
   - "A.3.3"
   - "A.6.3.RT"
@@ -122,7 +122,9 @@ Both answers must equal g of the same value. Conversely, define g(y) by taking t
 
 Express q in the retained variables. If the others drop out, you have g. Two allowed cases with the same summary and different answers rule it out. Proving no such pair exists establishes existence. An unsuccessful partial search leaves the question open.
 
-**Before keeping more, ask when the distinction matters.** If the question comes later, group by the answers the mark must support. If a message or test could settle a conflict, first check which one you can choose on the retained information, within the available means. The mark and that procedure must work together for all the questions promised. For a later report, compare cases that could yield the same report. When overwriting the mark, check that you can construct its successor. If any one action will do, look for an action that still works across the group (§4.4.3).
+**Before keeping more, ask when the distinction matters.** Suppose the same questions can arise for every input and the recipient gets only a mark representing the input and the question to answer. Associate each input with the function giving its exact answer to each question. Include “unavailable” when the recipient must report it. For this purpose alone, two inputs can share a mark exactly when their functions agree. Otherwise some question distinguishes them. If they agree, either function supplies every answer.
+
+If a message or test could settle a conflict, first check which one you can choose on the retained information, within the available means. The mark and that procedure must work together for all the questions promised. For a later report, compare cases that could yield the same report. When overwriting the mark, check that you can construct its successor. If any one action will do, look for an action that still works across the group (§4.4.3).
 
 **What extra information would suffice?** Within each summary value separate cases giving different answers. If you know which question to answer and still have the inputs, try keeping the answer itself. A yes or no needs at most two marks. What could you actually learn before recording it?
 
@@ -132,7 +134,7 @@ With only traces left, reconstruct one history that fits. Try changing the event
 
 **What if the recipient chooses the test later?** Suppose the recipient gets only your mark and a request for any one of `m` yes or no answers. Think of one row of answers per possible input, one column per test. You need as many marks as distinct rows. Different rows disagree on some test. A row identifier and a shared rule for reading it suffice.
 
-Try deriving that rule without building the table. What would change at least one answer? See the applications to [predictions compatible with a measurement](https://fpf.tools/B.5.2:15.1) and [conflicts after a change of equipment](https://fpf.tools/B.5.4:5.2). For `n` items each given the shortest fixed width for its codebook, replacing `N` possible inputs by `S` distinct rows saves `n(⌈log₂ N⌉ − ⌈log₂ S⌉)` bits before paying for any extra shared code or table. Can the sender find the mark and the recipient use it with the means each will have?
+Try deriving that rule without building the table. Vary the input to find what can change at least one answer. To find out what every mark must preserve, try recovering a property of the input by choosing a succession of permitted tests. Then check whether the properties you found suffice to answer every test (§4.4.1.3). See the applications to [predictions compatible with a measurement](https://fpf.tools/B.5.2:15.1) and [conflicts after a change of equipment](https://fpf.tools/B.5.4:5.2). For `n` items each given the shortest fixed width for its codebook, replacing `N` possible inputs by `S` distinct rows saves `n(⌈log₂ N⌉ − ⌈log₂ S⌉)` bits before paying for any extra shared code or table. Can the sender find the mark and the recipient use it with the means each will have?
 
 **One reading, a later choice of interval.** Suppose each of `m ≥ 1` agreed tests asks whether a reading lies in a specified closed interval with finite endpoints. Both sides know the intervals. To answer any one test later, at most `2m` marks suffice without storing a table of answer rows.
 
@@ -148,7 +150,11 @@ Start at the lowest reading. Extend the band as far as that test allows. At the 
 
 **Why this takes the fewest bands.** Any part of a working band can reuse its responses. Start with any working partition. Stretch its first band to the end we found. This can only remove whole later bands or shorten one at the front. Repeat on the rest. The count never increases. This assumes fixed observations, freedom to cut between successive entries and independent choices for different bands. If changing a boundary changes the work, [derive the possible responses again](https://fpf.tools/C.43:4.2).
 
-**How do I discover what to represent?** Imagine I could already answer every permitted question from the same mark. What could I measure by choosing which question to ask next? Whatever I recover this way must be determined by the mark. Equal marks give identical answers, hence the same next question at every step. Now reverse the argument. Can I answer every question from just those measurements? Try this before listing the rows (§4.4.1.3).
+**How do I discover what to represent?** Imagine I could answer every permitted question from the same mark. Keep the input fixed and try varying one term in the question. If two answers include the same additive contribution, try subtracting them to cancel it. If a yes persists as a limit rises, search a finite increasing list of limits for the first yes, if any.
+
+Whatever I recover this way must be determined by the mark. Equal marks give identical answers, hence the same next question under the same rule. The argument may compare answers about mutually exclusive continuations. If I need both readings in one run, I must check whether taking the first still allows a valid second reading.
+
+Now reverse the argument. Find how to obtain the property while the input is available. Can I answer every question from what I keep? Try this [before listing the rows](https://fpf.tools/C.29.1:4.4.1.3).
 
 **Can I ask once more later?** Suppose the first `b` bits must settle every present question. Later the author still has the original and can send `r` more bits. Neither message depends on which question the recipient asks. There is no other information channel. Both sides know the codes. Group originals by identical present answers. In group `c` count the distinct vectors of future answers, `n_c`. With freedom to assign both codes, exact recovery is possible just when
 
@@ -204,6 +210,14 @@ For a supplement that depends on which source is still available see [NOT.5 §4.
 
 If you have to decide whether the next operation is allowed, a difference in availability matters. If you only record the effects of operations already performed, it may be harmless. [MATH.2 §4.3.1](https://fpf.tools/MATH.2:4.3.1) shows how to find the smallest number of groups of states you need to distinguish for the following task. You learn the starting state, which can be any state in the model. From then on you learn only the names of the operations performed. **At the start and after every step**, you must answer the specified questions exactly and report which operations are available. The sets of states and operations are finite. Each available operation takes the current state to a single next state.
 
+**Can I combine summaries?** Try computing the summary of the whole from the summaries of its parts. At the first missing input, trace what each part could supply. Try returning that too. Derive how to obtain it for the whole so you can combine again ([CMP.2 §4.3](https://fpf.tools/CMP.2:4.3)).
+
+Extend the finite task above to operations taking several inputs. Suppose any combination of the specified kinds can be supplied, including results of earlier operations. Group objects of each kind by their answers. Hold all but one argument fixed. Split a group if substituting its members changes availability or, where defined, the result group. Repeat for all positions, settings and operations until no group splits.
+
+There can be at most as many groups as objects. Each split is necessary. Availability matters directly. A question or earlier split already distinguishes results in different groups. Now use any representative from each input group. Replacing them one at a time preserves availability and, where defined, the result group. This gives the operation on groups.
+
+If only certain combinations can be supplied, compare admissible combinations with the same summaries directly. Replacing just one argument may be impossible.
+
 **Can I write the next note from the one I kept?** I may be working alone, replacing a note each time I learn something. If I design each note from the full history, my second design can require something I have already erased.
 
 Ask what you must still be able to do after erasing the earlier note. Imagine making a table with one row for each possible beginning and a column for each way the input could continue. Enter the required final answer in each cell. With a complete table, a row is an instruction for answering from the remaining inputs. Give identical rows the same mark. When the next input arrives, keep only the columns starting with it. Drop that input from the column headings. The answers that remain form a row in the next table. Use the mark for that row. You need never recover the earlier inputs.
@@ -228,7 +242,7 @@ For one break this recovers the colouring test. Within each colour, fill the bla
 
 **What if you can choose any one acceptable action?** For a reachable summary y, intersect the sets of feasible, sufficient actions over all compatible sources. One common action suffices if the recipient can use it. The sets may differ. Even if every pair intersects, the whole intersection may be empty. [How many recommendations should you ask for](https://fpf.tools/C.29.1:4.4.3)? If each source x gave one old summary F(x), retaining every exact answer includes retaining a way to recover F(x). You can use it to make any old choice under unchanged conditions. If x could give different reports, [can you lose a choice while keeping every exact answer you could guarantee?](https://fpf.tools/C.39:4.3.5) [Section 5.12 of C.39](https://fpf.tools/C.39:5.12) illustrates the loss. If you can wait for further evidence, use what the decision maker can know and do then (MMP.8:4.2–4.3). A proof of existence can suffice for a mathematical existence question.
 
-**Has the question changed?** An aggregate over a merged class can be well defined even when the value for one unspecified member varies within it. What do the users need to know about that member? Can they choose which member to use ([§5.2](https://fpf.tools/C.29.1:5.2))?
+**Has the question changed?** An aggregate over a merged class can be well defined even when the value for one unspecified member varies within it. If the member is fixed but unknown, compare its possible answers. If the task is to select a member, show how to obtain one that meets the stated aim (§4.5). Compare these tasks in [§5.2](https://fpf.tools/C.29.1:5.2).
 
 ##### C.29.1:4.4.1 - Which groups should we count to test a later threshold?
 
@@ -290,7 +304,7 @@ Keep the same finite cases. Each passes or fails once, in any combination. Group
 * Wherever only one link remains at a point, its result is the remaining count there. Subtract and remove again. Keep a queue of such points. With lists of incident links the work is linear in points and links.
 * This recovers every answer for every possible report exactly when the unread links contain **no cycle**. Every finite forest with a link has a leaf. Conversely, on a cycle let alternate links pass. Swap passes and failures around it, leaving everything else fixed. Each point sees the same total because the cycle alternates rows and columns and has even length. Two parallel links already make a cycle.
 
-Build a spanning forest of links to leave unread, one tree per component. Keep all other results. With `m` links, `v` points and `c` connected components including isolated points, the minimum number of readings is `m − v + c`. Each tree with `t` points leaves `t − 1` links unread. To minimize a sum of nonnegative prices, put the most expensive links **in** the forest. First insert all inaccessible links. If they form a cycle the guarantee is impossible. Then try the rest in decreasing price, adding a link unless it closes a cycle. This is Kruskal's algorithm with the required forest already joined. If a best completion lacks the next link, adding it creates a cycle. Remove another link on that cycle joining two current components. It cannot cost more, so the saving cannot fall. To preserve just one name, break every cycle through its link. Without such a cycle, no exchange below can change it.
+Build a spanning forest of links to leave unread, one tree per component. Keep all other results. With `m` links, `v` points and `c` connected components including isolated points, the minimum number of readings is `m − v + c`. Each tree with `t` points leaves `t − 1` links unread. To minimize a sum of nonnegative prices, put the most expensive links **in** the forest. First insert all inaccessible links. If they form a cycle the guarantee is impossible. Then try the rest in decreasing price, adding a link unless it closes a cycle. This is Kruskal's algorithm with the required forest already joined. If a best completion lacks the next link, adding it creates a cycle. Remove another link on that cycle joining two current components. It cannot cost more, so the saving cannot fall. To guarantee the pass or fail result for one named case, break every cycle through its link. Without such a cycle, no exchange below can change that result.
 
 **Must I recover every answer?** Suppose you need only the count in a new group of known cases. Mark its links 1 and the rest 0. Work on the unread links. Can you write each mark as the sum of two numbers, one at each end?
 
@@ -309,7 +323,7 @@ A cycle with unequal counts supplies an exchange in §4.4.1. Conversely, take an
 **For totals already received**, even a cycle may allow only one assignment. A zero row settles all its links. After subtracting known passes, check that each count lies between zero and the remaining number of links and that both overall counts agree. Give the rows these supplies and the columns these demands. Send one unit per pass, at most one per unread link. The integral flows meeting these totals are exactly the possible assignments.
 
 * **Find one assignment.** Start empty. Follow unused links from rows to columns and used links back. From a row still owing a unit, seek a path to a column still short. Flip usage along it. Repeat. If stuck, check the reports. A complete assignment would supply such a path through the links on which the two assignments differ.
-* **Which names are certain?** Keep those directions. An unread result can change exactly when you can get back from the far end of its link to the near end. Flip that cycle. Conversely, any alternative differs by directed cycles. For many names at once find the strongly connected components. Only links within a component can change.
+* **Which individual results are certain?** Keep those directions. An unread result can change exactly when you can get back from the far end of its link to the near end. Flip that cycle. Conversely, any alternative differs by directed cycles. For many names at once find the strongly connected components. Only links within a component can change.
 * **How many in my group passed?** Minimize flow cost with link costs equal to the marks. Repeat with costs `1 − mark` and subtract this minimum from the remaining passes to obtain the maximum. Add known target passes to both bounds. A threshold remains open exactly when the lower bound falls short and the upper reaches it.
 
 An integer minimum-cost flow solver accepts this graph. For a small graph, flip directed cycles of negative cost, counting reversed links with opposite cost. Each improvement saves at least one, so at most `m` suffice. Without such a cycle no alternative can save anything. Allow up to `m` path searches and `m + 1` cycle tests per bound. For the latter use Bellman–Ford from an extra point with zero-cost links to every point, at most `v + 1` scans of the enlarged link list per test. For further restrictions on which cases can pass together, bounds still enclose the answer. Check attainability under the actual restrictions (§4.4.1).

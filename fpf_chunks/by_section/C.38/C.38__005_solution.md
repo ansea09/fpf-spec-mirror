@@ -6,12 +6,12 @@ section_id: "C.38:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.38/C.38__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.38 — Construct Comparable Ways to Obtain One Result"
   - "C.38:4 — Solution"
-line_start: 96020
-line_end: 96094
+line_start: 96328
+line_end: 96402
 dependencies:
   - "A.10"
   - "A.15.9"
@@ -37,10 +37,10 @@ Compare what each proposed way could supply for the same use. Check any restrict
 
 #### C.38:4.1 - Follow the seven-step same-result sequence
 
-1. **Establish what to compare the alternatives on.** Identify the recipient, the intended use and the period covered. Check any terms already set for accepting the result. To work out what would serve, start with what the recipient must be able to establish or do. Work back to the information or means they would need for it. Follow how the recipient could use what you propose to supply. Imagine a late or incomplete delivery. Follow the delay or omission to the step it could disrupt. Try using what would still arrive in time. Use what you learn to propose a criterion for the comparison. Check what meeting it would let the recipient do. Involve them in that check where possible. Where a test would help establish that, describe what would count as passing. If acceptance depends on an agreed test, identify who can adopt it and whether they have done so. If the commission ends with an answer or delivery, use its terms without assuming a further commitment to act. Identify who can commit to a way when that authority affects feasibility or a commitment is due. Separate unlike ends. If the commission covers both delivery now and the receiving team’s ability to do a later job under changed conditions, assess each alternative on both counts. State what will count as an acceptable delivery and, separately, what the team must decide or perform on the later job and what help it may use.
+1. **Establish what to compare the alternatives on.** Identify the recipient, the intended use and the period covered. Check any terms already set for accepting the result. To work out what would serve, start with what the recipient must be able to establish or do. Work back to the information or means they would need for it. Follow how the recipient could use what you propose to supply. Imagine a late or incomplete delivery. Follow the delay or omission to the step it could disrupt. Try using what would still arrive in time. Use what you learn to propose a criterion for the comparison. Starting with a delivery that meets the criterion, show how the recipient could do the work with the means they would then have. If the answer depends on an unstated use or limit, ask the recipient to settle it where possible. Where a test would help establish fitness for that use, describe what would count as passing. If acceptance depends on an agreed test, identify who can adopt it and whether they have done so. If the commission ends with an answer or delivery, use its terms without assuming a further commitment to act. Identify who can commit to a way when that authority affects feasibility or a commitment is due. Separate unlike ends. If the commission covers both delivery now and the receiving team’s ability to do a later job under changed conditions, assess each alternative on both counts. State what will count as an acceptable delivery and, separately, what the team must decide or perform on the later job and what help it may use.
 
     When the recipient must establish a fact, try changing it while keeping everything the recipient could otherwise know fixed. Could the same material reach them in both cases? If so, trace the difference to an observation or record they could use in time and include access to it in the comparison (§5.2).
-2. **Find what is already available and what is missing.** Follow a recent job or a planned one from what prompted it to the point where the recipient can use the result. Include any request and acceptance procedure that shape the work. Look for operations the recipient could already perform and contributions they can obtain from others. Check access, terms and capacity for the work in question. Use earlier work when its conditions still apply. Prior independent performance can establish the team’s capability if it covers the change in question. When the team must exercise independent judgement, establish which choices the brief, tools or helper already supply and examine the choices the team makes on its own. If the order calls for constructing a rule for a class of jobs, examine an earlier work product or give a task that leaves the consequential choices open. Check how the team justified the rule and where it applies. When the order calls for applying an approved rule, give the team that rule. A supplier’s accepted delivery establishes the delivery. Credit the team with decisions evidenced by its own work. Seek a missing or unqualified result from another practice through `A.15.9`.
+2. **Find what is already available and what is missing.** Follow a recent job or a planned one from what prompted it to the point where the recipient can use the result. Include any request and acceptance procedure that shape the work. Look for operations the recipient could already perform and contributions they can obtain from others. Check access, terms and capacity for the work in question. Use earlier work when its conditions still apply. Prior independent performance can establish the team’s capability if it covers the change in question. When the team must exercise independent judgement, establish which choices the brief, tools or helper already supply and examine the choices the team makes on its own. If the team must know how to construct a rule for a class of jobs, look for earlier work that left the consequential choices to the team. If its ability still matters and remains in doubt, give it such a task. Check how the team justified the rule and where it applies. When assessing application of an approved rule, make that rule available. A supplier’s accepted delivery establishes the delivery. Credit the team with decisions evidenced by its own work. Seek a missing or unqualified result from another practice through `A.15.9`.
 3. **Construct whole alternatives.** Work back from what the recipient must be able to do or establish, including any agreed terms of acceptance, to the contributions that would suffice together. If you need a first proposal, start with what the people and systems identified in step 2 can supply. Check first whether one contribution would suffice on its own. Otherwise follow it forward to a result the next participant could use. Compare that result with what the last step needs, including its timing and permissions. If it falls short, try an operation that could supply the missing part and work out what that operation needs. Where a specialist must devise the operation, show them what the next participant cannot yet do, what can be supplied in time and which limits apply. Try their proposal at that step. Test the proposed steps together.
 
     **Move the handover.** Take a step that a proposal assigns to the receiver or the provider. Find what the receiver must have to do it, including the authority to decide, and what another participant could supply before it. Can the receiver take over there? Now put the step on the other side. Could the provider perform it and deliver what the receiver needs *after* it? If the deciding fact first becomes available locally, try passing the provider’s means of deciding or arranging a timely consultation. Keep the decision local when the terms require it.
@@ -57,7 +57,7 @@ Compare what each proposed way could supply for the same use. Check any restrict
 
 #### C.38:4.2 - Use a proportional parity view
 
-There is no universal arrangement schema. For an appraisal or choice, a small table or a few parallel paragraphs are enough if another reader can answer these questions for every way:
+There is no universal arrangement schema. For an appraisal or choice, try a small table or a few parallel paragraphs. For every way, derive the answers below from the account and the information available to the recipient. Mark what remains open. Stop when those answers suffice for the commissioned comparison.
 
 | Question for the comparison | What to make visible |
 | --- | --- |
@@ -87,7 +87,7 @@ For a short appraisal, the following form can carry the conclusion to its recipi
 
 An appraisal of named proposals can finish with its conclusion. If that conclusion relies on an actual capability, authorization, delivery or use, identify the evidence for it. The responsible participants can use the comparison to choose, arrange and perform a way when the commission calls for those actions.
 
-#### C.38:4.4 - Retain the comparison without duplication
+#### C.38:4.4 - What remains possible after a refusal? Keep the grounds for later use
 
 An adequate one-off comparison can finish without a new record. If a domain Method already supplies the comparison on the required terms, use it directly. When later work needs the grounds, keep them with that result if possible. If a separate account is needed, use one ordinary `C.2.1` episteme with this comparison as its EntityOfConcern and a reference its users can follow.
 
@@ -101,6 +101,6 @@ The episteme, table, document, or diagram that carries the claims does not, mere
 
 #### C.38:4.5 - Separate recognition from assurance
 
-- **Recognition.** Start with the receiving use. If the ordered result is already available, check whether the commission also calls for another way, an appraisal or a choice. When several ways remain and their labels conceal differences that matter to a choice, two parallel descriptions can suffice for a reversible decision.
+- **Recognition.** Start with the receiving use. If the ordered result is already available, check whether the commission also calls for another way, an appraisal or a choice. For a reversible decision, brief parallel descriptions can suffice if they cover the alternatives and grounds the decision needs (§4.2).
 - **Assurance.** Consequential use checks that every row seeks the same result on the same basis, every actual premise has direct support, modal premises remain modal, protected conditions remain visible, and no overlooked burden could plausibly change the appraisal, the choice or its grounds. Domain acceptance, assurance, authority, realization, and release stay with their direct Methods.
 

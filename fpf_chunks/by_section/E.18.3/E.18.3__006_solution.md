@@ -6,12 +6,12 @@ section_id: "E.18.3:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.3/E.18.3__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.18.3 — Constraint-Governed Transformation-Flow Unfolding Structure"
   - "E.18.3:4 — Solution"
-line_start: 137781
-line_end: 138027
+line_start: 138244
+line_end: 138490
 dependencies:
   - "A.10"
   - "A.15"
@@ -135,7 +135,7 @@ Use the numbered recovery branch below only when a named use depends on the iden
 6. Name the ordinary stop and reconsideration conditions. For a post-qualification description or demonstration, state preserved or omitted structure and add C.33 only when carrier loss affects a declared architecture use. Choose exactly one complete locator family for a one-TFS or network demonstration, or neither for a generic slice.
 7. If an A.22 discriminator, CGUS locus binding or potential-continuation row, E.18 flow binding, or direct relation is missing, do not claim E.18.3 membership.
 
-   If only a fact or test result for the current case is missing, retain the structure and apply the candidate's condition logic. If the rule responds to a test outcome, distinguish a reported `unknown` from a gap in what you know about the test (A.20 §4.1). Establish separately what the rule allows in the absence of a report. Return `unknown` for the continuation when the gap prevents determination; retain an independently established disabled result and distinguish evaluation error. For a required conjunction P ∧ Q, known P=false establishes disabled even while Q remains unknown; known P=true with Q unknown leaves the outcome unknown. Preserve the unresolved Q in the basis in either case.
+   If only a fact or test result for the current case is missing, retain the structure and apply the candidate's condition logic. If the rule responds to a test outcome, distinguish a reported `unknown` from a gap in what you know about the test (A.20 §4.1). Establish separately what the rule allows in the absence of a report. Return `unknown` for the continuation when the gap prevents determination; retain an independently established disabled result and distinguish evaluation error. If P ∧ Q is required, P=false disables the continuation even with Q unknown. With P=true and Q still undetermined the conjunction remains unresolved. Check whether another restriction already disables the continuation. Preserve the unresolved Q in the basis in either case.
 
    If only a description-loss or stronger-use value is missing, narrow that use rather than demoting the structure.
 

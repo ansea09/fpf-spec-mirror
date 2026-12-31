@@ -6,12 +6,12 @@ section_id: "C.26.3.OR:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.3.OR/C.26.3.OR__003_problem.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.26.3.OR — Choose Observations and Responses within a Shared Reserve"
   - "C.26.3.OR:2 — Problem"
-line_start: 75663
-line_end: 75666
+line_start: 75940
+line_end: 75943
 dependencies:
   - "C.26.3"
   - "C.27.RTA"

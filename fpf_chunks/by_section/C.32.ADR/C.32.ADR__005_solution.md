@@ -6,12 +6,12 @@ section_id: "C.32.ADR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ADR/C.32.ADR__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.ADR — Architecture Decision Record Projection"
   - "C.32.ADR:4 — Solution"
-line_start: 93046
-line_end: 93087
+line_start: 93348
+line_end: 93389
 dependencies:
   - "A.10"
   - "A.15"
@@ -55,7 +55,7 @@ Use the following steps for the purposes the record must serve ([§4.1](https://
 5. For a comparison, record the alternatives actually considered and any [limits on the search](https://fpf.tools/C.32.PAD:4.1) that affect the conclusion. Distinguish a proposal that never reached review from one the reviewers rejected. Date later proposals separately and check the conditions for reopening the decision. If no comparison was needed for an adopted choice, explain what settled it. In a consultation, identify the alternatives still open and what else readers can propose.
 6. Carry the outcome that has been reached. A consultation can invite a choice among open options. For an adopted decision, identify the selected architecture option, bounded exception or supersession from PAD.
 7. Explain the rationale, consequences and accepted losses the reader needs to understand the decision. Include the trade-offs between architecture characteristics and the limits the design must respect.
-8. When the record guides implementation, state what the decision fixes and which choices remain with the developer. Take a proposed local change, or devise one by varying a choice the decision leaves open. Follow its effect on the required result and on anyone who depends on it. Keep the decision fixed and vary the circumstances to which a condition or exception might apply. Could the developer, using everything available, still mistake a prohibited change for a permitted one or lose a choice the decision allows? Make the distinction and any applicable exceptions available before that choice. For one implementation, trace its choices. If developers can vary the implementation, try a different one and show why the grounds suffice throughout the permitted range. Where teams choose independently, [establish compatibility](https://fpf.tools/C.31:4.1.1) across the choices they may combine, or identify where and when they must agree ([C.32.PAD §4](https://fpf.tools/C.32.PAD:4)).
+8. When the record guides implementation, state what the decision fixes and which choices remain with the developer. Take a proposed local change, or devise one by varying a choice the decision leaves open. Follow its effect on the required result and on anyone who depends on it. Keep the decision fixed and vary the circumstances to which a condition or exception might apply. For each variation, derive which changes are allowed from the decision and again from the record and the rules and facts the developer can use at that point. Check both ways for a prohibition lost or a permission withheld. If two circumstances still look alike but call for different rulings, identify what would distinguish them in time. Make the distinction and any applicable exceptions available before that choice. For one implementation, trace its choices. If developers can vary the implementation, try a different one and show why the grounds suffice throughout the permitted range. Where teams choose independently, [establish compatibility](https://fpf.tools/C.31:4.1.1) across the choices they may combine, or identify where and when they must agree ([C.32.PAD §4](https://fpf.tools/C.32.PAD:4)).
 9. Carry the confirmation, evaluation or violation-detection conditions needed by the decision's use. If the reader must detect a violation, follow a required effect or action to where a failure or omission could be distinguished from compliance (§8, `NoConfirmationPath`). Identify what the reader would need to inspect there. Use `C.32.ACE` for evaluation framing, `C.16` for measurement, `A.10` for a needed account of the sources and their use that a reviewer must be able to reconstruct, and `B.3`, `A.21` or the governance rule for the respective assurance, gate or authority claim. Preserve the support each claim requires.
 10. Carry the applicable publication and source-return boundaries. Use `E.24.PUB` for publication occurrences and audience availability, `E.17` when a source-backed face and source return are needed, and `C.30.AD` for architecture-description claims.
 11. State the current status. Identify any superseding decision and the conditions for updating the record that readers need. Preserve the history subject to the applicable archival policy.

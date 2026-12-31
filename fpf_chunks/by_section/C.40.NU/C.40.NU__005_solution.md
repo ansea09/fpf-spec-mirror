@@ -6,12 +6,12 @@ section_id: "C.40.NU:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NU/C.40.NU__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.40.NU — Search Neighboring Uses and Means"
   - "C.40.NU:4 — Solution"
-line_start: 106223
-line_end: 106287
+line_start: 106566
+line_end: 106630
 dependencies:
   - "C.17"
   - "C.18"
@@ -41,7 +41,7 @@ Name what may be investigated at the chosen effort and with the available permis
 
 #### C.40.NU:4.2 - Search from more than one direction when it can change the answer
 
-**From a means to a use.** [Identify an effect](https://fpf.tools/C.39.INV:4.2) the means can produce. What changes? What could you see or measure with and without that change? If you have no user in mind, search available instructions or accounts of failed attempts for the object affected, the change or signs of its presence or absence. Or follow the object through work you can observe (§4.1). Who handles it next? Look for a step where someone checks for the change, pays to produce it, waits for it, works around its absence or gives up without it. To test the connection, observe or ask the performer what happens without the effect. What could the performer do if the effect were available at the step where it mattered? Follow the work past that step. A second constraint can still prevent the gain.
+**From a means to a use.** [Identify an effect](https://fpf.tools/C.39.INV:4.2) the means can produce. What changes? What could you see or measure with and without that change? If you have no user in mind, search available instructions or accounts of failed attempts for the object affected, the change or signs of its presence or absence. Or follow the object through work you can observe (§4.1). Who handles it next? Look for a step where someone checks for the change, pays to produce it, waits for it, works around its absence or gives up without it. Follow the step without the effect. Could something else supply what it needs? If you need to know what actually happens, use existing evidence from the work. Ask the performer or observe an attempt if the answer could still change which lead you pursue. What could the performer do if the effect were available at the step where it mattered? Follow the work past that step. A second constraint can still prevent the gain.
 
 **From a use to another means.** If a means is already proposed, trace what it supplies to the user’s work. Without it, where would the work first fail, cost more or lose a useful option? If you have only the request, take what the recipient needs to establish or do first. What must they have or know by then? Look earlier in that work or in another practice for a step that supplies the needed effect, even briefly. Could the recipient act earlier, carry that effect forward or change the work so the step becomes unnecessary? [C.39.INV §§4.1–3](https://fpf.tools/C.39.INV:4.1) develops these moves.
 

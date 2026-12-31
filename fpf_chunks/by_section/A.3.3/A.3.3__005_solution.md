@@ -6,12 +6,12 @@ section_id: "A.3.3:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3/A.3.3__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.3 — U.Dynamics: State-Space and Transition-Law Episteme"
   - "A.3.3:4 — Solution"
-line_start: 13865
-line_end: 14009
+line_start: 14032
+line_end: 14176
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -141,7 +141,7 @@ Topology, geometry, aggregation or coordinate transformations are supplied over 
 
 `observationRelation` specifies how the model connects its state to the observed quantity. Start at the instrument or record. Locate what it samples, when it samples and how the reading is formed. Trace each input needed to form the reading at that time to what the model state retains. Check whether the same model state permits different readings, for instance after different histories. For a moving average, identify the samples still in the window. Can you recover their mean from the state? To update an equally weighted mean over a fixed number of samples, you may also need the value about to drop out. If the reading can vary at the same state, allow for that uncertainty or supply the missing information. For a deterministic observation, give the map `y = h(x)`, where `x` is the model state and `y` the observed quantity. Identity observation (`h(x) = x`) is allowed only when the claim says the state coordinate is directly observed.
 
-When proposing an exact deterministic one-step law on measured or aggregated coordinates, check whether two admitted states with the same current values of those coordinates, time and inputs can give different next coordinate values. Such a pair disproves that proposed law. Section 5.6 shows how to recover the missing predictive information or give a bounded answer.
+When proposing an exact deterministic one-step law on measured or aggregated coordinates, check whether two admitted states with the same current values of those coordinates, time and inputs can give different next coordinate values. Such a pair disproves that proposed law. Compare the missing information with what another observation or an available history could supply. A bound over the states still possible may suffice (A.3.3.PI §§4.2–4.4). Section 5.6 shows these alternatives for a measured total.
 
 For a stochastic one-step law on aggregated coordinates that is to hold from every admitted start, compare the distributions of the **next aggregate** from each state in a group at the same time and inputs. If those distributions differ, the current aggregate omits predictive information. Retain a more informative state, condition a distribution over hidden states on the available history, or use a bound sufficient for the question. Equality for every merged group supports the aggregated one-step law under those conditions; longer use must preserve the later outputs and conditions it needs. If the question concerns a separate readout, apply its observation rule and compare the resulting distributions for that question. Section 5.8 separates this question from long-run averaging.
 

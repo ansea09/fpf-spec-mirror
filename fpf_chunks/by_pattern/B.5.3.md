@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.3.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.3 — Interpret Domain Vocabulary for an FPF Claim (Domain-Concept Bridge)"
-line_start: 57293
-line_end: 57386
+line_start: 57562
+line_end: 57655
 dependencies:
   - "A.13"
   - "A.15"
@@ -47,7 +47,7 @@ keywords:
 
 ### B.5.3:1 - **Problem Frame**
 
-**Use this when** a familiar word could change which object or relation an FPF claim concerns. Does “system” include the piston in this energy balance? Which events start and end “service delay”?
+**Use this when** a familiar word could change which object or relation an FPF claim concerns. Try each reading in the claim. Would you count a different exchange, time a different interval or apply a rule to a different participant (§4)?
 
 If the source meaning already settles the question, use it directly.
 
@@ -119,8 +119,8 @@ Here the increase is 32 ms. An upper bound below 32 ms on the increase in the re
 
 | Benefits | Trade-offs / Mitigations |
 | :--- | :--- |
-| **Domain language stays usable.** Experts can keep familiar words. | Recover the local claim and the FPF value at each consequential use, including in views, design proposals, acceptance rules and simulations. |
-| **Kind claims have grounds.** | Split different values hidden by one word before using them. |
+| **Domain language stays usable.** Experts can keep familiar words. | Recover the local claim in each use that matters, including in views, design proposals, acceptance rules and simulations. Where an FPF claim is needed, check which FPF value or relation that use supports. |
+| **Kind claims have grounds.** | Separate the senses of the word. For each proposed kind, identify what can qualify and what distinguishes members (§4, step 3). |
 | **Cross-document clarity:** Accounts can be compared while keeping their represented values and uses distinct. | **Need for a use boundary:** Do not reuse a source-local claim or semantic relation in another project, scheme, scope, or action without checking the changed values, tolerated loss, and reliance basis. |
 
 ### B.5.3:7 - **Rationale**

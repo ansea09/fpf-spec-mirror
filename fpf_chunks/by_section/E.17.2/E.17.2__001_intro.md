@@ -6,12 +6,12 @@ section_id: "E.17.2:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.2/E.17.2__001_intro.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.17.2 — TEVB - Project-local Typical Engineering Viewpoint Bundle Template for Holons"
   - "E.17.2:intro — Intro"
-line_start: 132690
-line_end: 132726
+line_start: 133151
+line_end: 133187
 dependencies:
   - "A.22"
   - "A.6.3"
@@ -39,7 +39,7 @@ keywords:
 
 **What this buys.** TEVB supplies a four-position authoring template. Once a project has constituted its own catalogue L and bound four local references to four viewpoint epistemes, that project can reuse the resulting local family while keeping candidate episteme, described holon, conformance, cross-view relations, and publication separate. One use may select just one bound member.
 
-**First action.** Resolve the already admitted project-local catalogue edition L and the local declaration designated by `f_eng`, then use the engineering question to choose which member references to resolve (§4.3). If the declaration or L is disputed, verify it under E.17.1:4.2. To start a new family, first obtain the admitted viewpoints (E.17.0) and their collection, then constitute `<G_L, K_L, R_L>` with its declaration and reference mapping.
+**First action.** Resolve the already admitted project-local catalogue edition L and the local declaration designated by `f_eng`, then use the engineering question to choose which member references to resolve (§4.3). If the declaration or L is disputed, verify it under E.17.1:4.2. To start a new family, try answering the recurring questions for each position. Use the distinctions those answers depend on to choose or develop the viewpoints (§§4.2–4.3). Obtain the admitted viewpoints (E.17.0) and their collection, then constitute `<G_L, K_L, R_L>` with its declaration and reference mapping.
 
 Reuse those results while the catalogue edition, effective scheme, declaration, and relied-on premises remain unchanged.
 

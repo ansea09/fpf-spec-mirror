@@ -6,12 +6,12 @@ section_id: "A.2.3:7"
 section_title: "Conformance Checklist (normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.3/A.2.3__010_conformance-checklist-normative.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.2.3 — U.PromiseContent — Promised Outcomes and Acceptance Criteria"
   - "A.2.3:7 — Conformance Checklist (normative)"
-line_start: 6931
-line_end: 7011
+line_start: 7094
+line_end: 7174
 dependencies:
   - "A.2.2"
   - "A.2.8"
@@ -61,7 +61,7 @@ The rule identifies the instances that count under the agreed criterion and how 
 Resource and time actuals belong to the performed `U.Work` occurrence under A.15.1. An incident-log episteme may describe that occurrence and may separately participate in an evidence relation for a stated claim; neither the log nor its participation in that evidence relation fills a `U.PromiseContent` slot.
 
 **CC-A2.3-8 (Provider capability stays separate).**
-When delivery depends on provider ability, use the A.2.2 qualified ability claim about the provider System and the separate capability-fit predicate for the planned delivery work. Do not insert capability into promise-content identity or infer capability or fit from a system-role designation or assignment.
+When delivery depends on provider ability, use the A.2.2 qualified ability claim about the provider System and the separate capability-fit predicate for the planned delivery work. Do not insert capability into promise-content identity or infer capability or fit from a system-role designation or assignment alone. Check any claim that the rule for that designation or appointment entails the relevant ability under the conditions of the job (A.2 §4.5).
 
 **CC-A2.3-9 (Edition and promise-use interval).**
 A change to `content`, the `OutcomeSpec` designated by `promisedOutcomeSpecRef`, or `effectiveReferenceScheme` identifies another promise-content episteme under C.2.1. To claim a successor edition, establish the historical link too. Each `PromiseContentUse` occurrence has one promise-content edition and one delivery-work occurrence as participants and `PromiseUseIntervalSlot` as its temporal qualifier; an untyped `version` or `timespan` entry fills none of those positions.
@@ -97,7 +97,7 @@ To determine whether a `U.Work` occurrence participating in `PromiseContentUse` 
 
 * If `OS.workSpec` is present, the selected facts about the work occurrence satisfy `OS.workSpec.workPredicateRef`; when `methodConstraintRef` is present, the enacted method is compatible with that constraint.
 * If `OS.resultSpec` is present, the exact affected referent and state at the specified time, with any required link to the Work, satisfy `OS.resultSpec.postConditionRef` on its declared state plane. Any actual-change, production, delivery, acceptance, receiving-use, or optional mathematical Delta-lens claim remains separately governed.
-* A.10 evidence relations obtain between each relied-on satisfaction assertion and its supporting evidence epistemes.
+* For reliance on a claim that these conditions hold, establish the A.10 evidence relations between each relied-on assertion and its supporting evidence epistemes.
 
 Assert delivery only after these mode-specific conditions are established. Explicitly individuate `PromisedOutcomeDeliveryRelation` only when a downstream relation or claim must refer to its occurrence identity; otherwise retain the readable `deliversPromisedOutcome(W, OS)` assertion.
 

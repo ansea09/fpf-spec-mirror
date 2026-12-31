@@ -6,12 +6,12 @@ section_id: "C.34:7"
 section_title: "Conformance checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.34/C.34__008_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.34 — Assess Structural Correspondence for Architecture Use (Equivalence and Morphisms)"
   - "C.34:7 — Conformance checklist"
-line_start: 93871
-line_end: 93881
+line_start: 94173
+line_end: 94183
 dependencies:
   - "A.22"
   - "A.6.3.NAR"
@@ -49,7 +49,7 @@ keywords:
 | Check | Pass condition |
 | --- | --- |
 | `CC-C34-1` | Source and target structures are named before the mapping claim. |
-| `CC-C34-2` | The selected mapping is warranted and sufficient for the declared use; no stronger result is required merely to complete the assessment. |
+| `CC-C34-2` | The account establishes how far the match supports the declared use or identifies which part fails or remains open. A positive claim needs a warranted mapping sufficient for that use. No stronger match is required. |
 | `CC-C34-3` | The account identifies the facts that support the intended inference in the target and the direction in which they carry over. Where independently assigned relations could change the answer, its grounds or the decision, the account establishes them or identifies what remains open. |
 | `CC-C34-4` | Relation-type semantics, observation class, directionality, and scope are present when they affect use. |
 | `CC-C34-5` | Each current mathematical-lens, view, description, Bridge, conformance, candidate-synthesis, measurement, eval, decision, evidence, assurance, gate, release, or work-authorization claim uses the pattern that defines or tests it. |

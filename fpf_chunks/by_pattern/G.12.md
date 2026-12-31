@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/G.12.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "G.12 — DHC Dashboards (Discipline-Health Time Series and Views)"
-line_start: 160643
-line_end: 160918
+line_start: 161106
+line_end: 161381
 dependencies:
   - "A.19"
   - "A.2.6"
@@ -242,7 +242,7 @@ DashboardSlice := <
 * `GPatternExtensionKind`: `DisciplineSpecific`
 * `GoverningPatternId`: `G.8`
 * Conditional values: the finding, its scope, the decision that uses it, and its source or evidence path. Cite `AdmissionEvidenceRef[]?` when the findings have been published as separate descriptions.
-* A refresh-wired view uses `RSCRTriggerKindId.EvidenceSurfaceEdit` when a changed finding can affect the decision or its grounds. A display edit alone supplies no new decision. Follow the revised view to the cited input. Check whether the reader can tell which work and period the finding covers, what it supports and what it leaves open. If a decision used it, trace how.
+* A refresh-wired view uses `RSCRTriggerKindId.EvidenceSurfaceEdit` when a changed finding can affect the decision or its grounds. A display edit alone supplies no new decision. Follow the revised view to the cited input with the access the reader has. Use the scope and dates there to establish which work and period the finding covers. Apply the admission rule to see what follows and what remains open. If a decision used it, trace how.
 
 
 
@@ -291,11 +291,11 @@ An embedding, prediction, change-point, or drift panel needs its selected method
 
 ### G.12:7 — Bias-Annotation
 
-G.12 counters screen-first, “latest”-by-default, scalar-winner, and publication-as-truth bias. An uncluttered view can hide incompatible definitions, while a dense technical record can make a simple trend unreadable. Try removing a result or qualification. Can the reader still make the intended judgement and reach the grounds for replay and refresh using only what remains? Repeat from that reduced view. The result can be sufficient even if a different arrangement would take less space.
+G.12 counters screen-first, “latest”-by-default, scalar-winner, and publication-as-truth bias. An uncluttered view can hide incompatible definitions, while a dense technical record can make a simple trend unreadable. Try removing a result or qualification. With the reader’s access and preparation, derive the intended judgement from what remains (§4.2). Trace each input needed for replay and refresh. Keep the omission only if both still work. Repeat from the reduced view. The result can be sufficient even if a different arrangement would take less space.
 
 ### G.12:8 — Consequences
 
-**Benefits.** Dashboard claims can be read quickly and replayed from exact result and definition refs. Historical results remain distinct from changed definitions, and refresh can be local when needed.
+**Benefits.** A view can put the requested result within direct reach and link it to the exact results and definitions needed for replay. To judge reading speed, use evidence of readers doing that work. Historical results remain distinct from changed definitions, and refresh can be local when needed.
 
 **Costs.** A relied-on trend needs exact result, scope, window, and replay identities. Publication and refresh add their own conditional work.
 

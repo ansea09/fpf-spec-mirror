@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.4.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.4 — Recognize a Concept in a Situation"
-line_start: 57387
-line_end: 57513
+line_start: 57656
+line_end: 57782
 dependencies:
   - "A.7.1"
   - "B.5"
@@ -61,7 +61,7 @@ The missing contribution is the passage from the encountered situation to a usab
 
 If the interpretation settles the question, you can stop there. For later revision, find different grounds for the same relation. Which permitted change would remove it under one account and leave it under another? Retain what distinguishes those grounds. If the relation holds exactly while at least one of its causes remains and up to `k` named causes can be removed together with no other effects, keep the set of causes up to size `k`. Above that size the relation survives every allowed removal. For two distinct sets of size at most `k`, removing the smaller set, or either in a tie, distinguishes them ([C.29.1 §4.4.2](https://fpf.tools/C.29.1:4.4.2)). This assumes all those removals are available.
 
-Which choice did the reader make? Given the concept, they may still have identified the participants and derived a consequence. To assess selection, examine an attempt under the permitted assistance (§6). For transfer, look for the choice under the changed conditions.
+Which choices are left to the reader? Trace what the task and the help already supply. Naming the concept can leave the reader to find the participants and derive a consequence. To establish what the reader actually selected, look for their work under the permitted assistance before the decisive cue (§6). For a claim of transfer, look for the choice under the changed conditions. If the evidence is missing and present ability matters, another attempt can show what they do now.
 
 ### B.5.4:5 - Archetypal Grounding
 
@@ -106,7 +106,7 @@ When a teacher, colleague or AI supplies the decisive interpretation, retain tha
 
 **Definition recitation.** Return to what supplies the definition's participants and relations in this case, then derive a consequence.
 
-**Representation chosen before the constraint.** Compare what the representation preserves with what the use needs. In the laboratory case, pairwise compatibility leaves aggregate current to be handled separately.
+**Representation chosen before the constraint.** Try to build an arrangement the representation admits that the work forbids, then one it excludes that would work (§4, step 4). A group can fail even when every pair is compatible (§5.2).
 
 **A demonstrated answer credited as independent recognition.** Use the demonstration for learning. For assessment, recover the choice the reader made under the conditions of the claimed work.
 
@@ -120,7 +120,7 @@ Following a consequence connects interpretation to action. Reversing that passag
 
 ### B.5.4:11 - SoTA-Echoing
 
-In [B.5:4.1.1][fpf-b5-4-1-1-ref] the engineer decides which tests and resources must remain distinguishable and proposes their connection. That route can solve §5.2. A sketch of exclusive conflicts gives {A,C} and \{B\}. Checking for omitted interactions can expose the shared current limit.
+[B.5:4.1.1][fpf-b5-4-1-1-ref] starts from the work a model must support. Follow an operation to what it uses, propose a relation that would explain or limit the result and check what an omitted interaction could change. Applied to §5.2 here, that route can expose both competition for an exclusive resource and a limit on shared capacity.
 
 Here the reader understands a concept but cannot yet use it. Steps 3–4 start from the places in its relation. Fill them with participants from the situation, recover what makes the relation hold and check what is lost by keeping only that relation. In §5.2 this exposes both the causes of the edges and the joint restriction an empty graph would miss.
 

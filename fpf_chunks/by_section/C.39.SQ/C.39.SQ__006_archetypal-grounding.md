@@ -6,12 +6,12 @@ section_id: "C.39.SQ:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SQ/C.39.SQ__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.SQ — Evaluate and Improve a Synthesis"
   - "C.39.SQ:5 — Archetypal Grounding"
-line_start: 99693
-line_end: 99753
+line_start: 100036
+line_end: 100096
 dependencies:
   - "A.19.ECS"
   - "C.16"
@@ -54,15 +54,15 @@ Here the two teachers' stated methods are the source basis. The gain sought is o
 
 #### C.39.SQ:5.3 - Did a change in the test hide a loss?
 
-The teachers in §5.1 want a leaflet to explain **why** a difference is or is not determined, both within a stretch and across a gap. The pupils can add signed changes from a known value. Neither cancellation nor the effect of choosing an arbitrary origin can be assumed as prior knowledge. The old leaflet explains cancellation within one stretch but says nothing about a gap. Its replacement treats only separated stretches. It explains how to recover the endpoints when each stretch has a known value and how shifting one free stretch changes the difference otherwise.
+The teachers in §5.1 want a leaflet to explain **why** a difference is or is not determined, both within a stretch and across a gap. For this comparison count on pupils being able to add signed changes from a known value in either direction, subtract two known values and apply a rule in the cases it covers. The leaflet has to explain any further inference, including cancellation and the effect of an arbitrary choice of origin. The old leaflet explains cancellation within one stretch but says nothing about a gap. Its replacement treats only separated stretches. It explains how to recover the endpoints when each stretch has a known value. Otherwise it shows how changing the first value of a free stretch propagates along its given steps, moving just one of the two endpoints under comparison. It gives no rule for comparing two positions that move together.
 
-The old examination asks for the argument within one stretch. The new one asks for the argument across a gap for every placement of known values. Check each leaflet alone against both examinations (§4.5). Each supplies its own answer. Exchange examinations. The old leaflet lacks the argument about independent shifts. The new one leaves pupils to discover why a single arbitrary zero works for both positions in an unanchored stretch. For the explanations promised, **both merit 3 on extent**. The gain on gaps conceals a loss within a stretch.
+The old examination asks for the argument within one stretch. The new one asks for the argument across a gap for every placement of known values. Check each leaflet alone against both examinations (§4.5). Each supplies its own answer. Exchange examinations. Across a gap with one free stretch, the old rule for adding changes has no connecting path and no known value in the free stretch. It supplies no reason why that stretch can move independently. Within one unanchored stretch, there is no known value to start from. The new rule for shifting just one end of a comparison across a gap cannot apply because the two positions must move together. The new leaflet leaves pupils to derive why a common shift cancels. For the explanations promised, **both merit 3 on extent**. The gain on gaps conceals a loss within a stretch.
 
-Could a pupil still do both jobs? Someone who knows that a common shift cancels can put zero at one point, reconstruct both values and subtract. Ask the pupil why a change of origin cancels within a stretch and when two stretches could shift independently. The answer can change our judgement of the pupil’s preparation. For the class as stated, restore the missing argument to the leaflet (§5.1).
+Could a pupil still do both jobs? With the new leaflet and the extra knowledge that a common shift cancels, a pupil can put zero at one point of a free stretch, reconstruct both values there and subtract. The leaflet supplies the argument across the gap. To assess a particular pupil’s preparation, look for both arguments in earlier work. If it still matters, ask why a common shift cancels and when two stretches can shift independently. For the class as stated, restore the missing argument to the leaflet (§5.1).
 
-**Who chose the observations (§4.2)?** A teacher replaces “Find out which observations the theory would need” with “Explain the observations supplied”. The pupil may explain every observation correctly. This leaves open whether the pupil could identify a missing measurement. Before showing the readings, ask what to measure and why. If deciding *when* to investigate matters, even that question supplies a cue. Observe an occasion to initiate the investigation. Establish what the class's work warrants before using the mark to assign responsibility for an actual survey (§4.5).
+**Who chose the observations (§4.2)?** A teacher replaces “Find out which observations the theory would need” with “Explain the observations supplied”. The pupil may explain every observation correctly. This leaves open whether the pupil could identify a missing measurement. Use §5.1 to derive which observation would suffice for the requested comparison. For evidence that the pupil can choose it, look for a proposal before the readings were supplied. If needed, ask what to measure and why before showing the readings. If deciding *when* to investigate matters, even that question supplies a cue. Seek evidence from an occasion to initiate the investigation without it. Establish what the class's work warrants before using the mark to assign responsibility for an actual survey (§4.5).
 
-**Which operation does the name suggest (§4.3)?** A pupil used to adding changes from the first point might read “known starting value” as a reason to seek a measurement there. Suppose only the last point has a known elevation. Can the pupil start there? Follow the traverse backwards, reversing the signs (§5.1). In the leaflet say “start at any point in the stretch whose elevation you know”. For the music class start at any note in the stretch whose pitch is known. To find out what the wording actually prompts, observe where pupils start before showing them a direction or a worked solution.
+**Which operation does the name suggest (§4.3)?** A pupil used to adding changes from the first point might read “known starting value” as a reason to seek a measurement there. Suppose only the last point has a known elevation. Can the pupil start there? Follow the traverse backwards, reversing the signs (§5.1). In the leaflet say “start at any point in the stretch whose elevation you know”. For the music class start at any note in the stretch whose pitch is known. For a claim about where pupils actually start, look at their work before any direction or worked solution. To attribute the choice to the wording, compare alternatives as in §4.3.
 
 #### C.39.SQ:5.4 - What separates 3 from 4 and 4 from 5?
 

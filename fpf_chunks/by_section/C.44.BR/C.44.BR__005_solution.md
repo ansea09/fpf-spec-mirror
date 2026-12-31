@@ -6,12 +6,12 @@ section_id: "C.44.BR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44.BR/C.44.BR__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.44.BR — Decide What Can Wait Until You Return"
   - "C.44.BR:4 — Solution"
-line_start: 111957
-line_end: 112049
+line_start: 112300
+line_end: 112392
 dependencies:
   - "A.15.10"
   - "A.15.7"
@@ -90,7 +90,7 @@ Why can we make that choice? Every feasible deferral list must omit some job fro
 
 #### C.44.BR:4.5 - Where can I break off?
 
-Work out when you could **leave** as well as when you must **return**. At each possible break ask what work would still count on return. Include what a short preparation could save, what must be redone and how the unfinished job could affect the work you are turning to. A later break may cost less total time and miss the opportunity you wanted to protect. Try a point where less has to be held in mind. Compare how long it actually takes to resume when you choose the break and when someone sets it for you. If you expect pressure on return, would a short plan for resuming help you concentrate on the other job?
+Work out when you could **leave** as well as when you must **return**. At each possible break ask what work would still count on return. Include what a short preparation could save, what must be redone and how the unfinished job could affect the work you are turning to. A later break may cost less total time and miss the opportunity you wanted to protect. Try a point where less has to be held in mind. Allow for the time to resume under each way of setting the break. If the choice depends on how long it takes, check the available bounds in the calculation below or compare records of returns after breaks you chose and breaks set for you. If you expect pressure on return, would a short plan for resuming help you concentrate on the other job?
 
 For a direct calculation, take one job under way and one incoming job for the same performer, with no overlap. Measure from now. The first needs P more time without interruption. We work on it for x, between zero and P, then turn to the second once. Both are ready. For a chosen way of switching let
 

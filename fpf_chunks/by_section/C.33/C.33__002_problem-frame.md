@@ -6,12 +6,12 @@ section_id: "C.33:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.33/C.33__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.33 — Assess Structural Information for Architecture Use"
   - "C.33:1 — Problem frame"
-line_start: 93501
-line_end: 93568
+line_start: 93803
+line_end: 93870
 dependencies:
   - "A.22"
   - "A.6.3.NAR"
@@ -112,7 +112,7 @@ Explain what you can establish about the arrangement (§4, step 4). For a connec
 
 A partial view can settle where a result must go while leaving open who can change the rule that sends it there.
 
-Read the statement, diagram or observation for the decision at hand. Identify the relation it shows and how the source established it. If the decision turns on an omission, find out which relations the source would have shown.
+If you have only the account, take a part, connection or operation it shows. Trace what someone could establish or do with that information (§4). For a question already in hand, check which relation would settle it and how the source established it. To rely on an omission, find out what the source would have shown.
 
 For a reader-relative comparison of structural amount in an expressed account, use `C.2.8` with the reader's preparation, access and budget. State a qualitative comparison directly in the note, or cite an existing measurement or evaluation through `measurementOrEvalRefs?` when that separate result is needed. Then judge whether the captured structure is sufficient for the declared architecture use. The note retains its capture-and-return purpose when it uses a characteristic result.
 

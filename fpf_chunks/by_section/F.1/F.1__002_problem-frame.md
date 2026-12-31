@@ -6,12 +6,12 @@ section_id: "F.1:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.1/F.1__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.1 — Find and Select Sources for a Current Question"
   - "F.1:1 — Problem frame"
-line_start: 145460
-line_end: 145475
+line_start: 145916
+line_end: 145931
 dependencies:
   - "A.10"
   - "A.7"
@@ -36,7 +36,7 @@ keywords:
 
 **Use this when.** You need to find material for a question or justify which sources to use together. If the source, wording or access is uncertain, [start with the search](https://fpf.tools/F.1:4.4). A catalogue reference, familiar phrase or ranked fragment can point to a passage while missing the condition that changes your answer.
 
-For a choice among inspectable sources, [compare what each contributes](https://fpf.tools/F.1:4.2). Ask how each exact source and edition can change the answer or its limits, and retain the distinct contributions that matter. Finding and source selection can be used separately: a sufficient known source can answer directly, and an applicable, justified cut can be used without a new search. A separately commissioned new search or independent selection still requires that work.
+For a choice among inspectable sources, [compare what each contributes](https://fpf.tools/F.1:4.2). Ask how each exact source and edition can change the answer, its grounds or its limits, and retain the distinct contributions that matter. Finding and source selection can be used separately: a sufficient known source can answer directly, and an applicable, justified cut can be used without a new search. A separately commissioned new search or independent selection still requires that work.
 
 The source-selection branch returns one `SourceCutNote : U.Episteme`. Before treating the note as that episteme, identify the receiving question as one exact project entity. That question is the note's `EntityOfConcern`; the intended use remains in the ClaimGraph rather than becoming a second subject.
 

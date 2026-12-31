@@ -6,12 +6,12 @@ section_id: "E.11.PUA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.PUA/E.11.PUA__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.11.PUA — Apply a Selected Pattern and Use Its Result in the Original Work"
   - "E.11.PUA:4 — Solution"
-line_start: 128365
-line_end: 128840
+line_start: 128826
+line_end: 129301
 dependencies:
   - "A.13"
   - "A.15"
@@ -80,7 +80,7 @@ Before making any pattern-use record, ask what the recipient needs to decide, ex
 
    A reported concern is not closed by a correct answer to a substitute question. B.5.EA helps recover what the formulation lost. Use the available episode and text before asking the participant to supply a diagnosis. If that result meets the request, no extra audit is needed. A separately required check is still due even when the answer is known.
 
-6. **Use the contribution in the originating work.** If the commission is to perform the work, carry out or arrange the remaining contributions within the assignment. If it is to explain the Method, give the connected explanation the practitioner needs to recognize the relevant conditions, choose a way forward and reach the promised result. Try the explanation from what the practitioner will have. If they must assess a supplied proposal, keep it and try reaching a judgement. If a worked case supplies a choice or premise they must obtain themselves, vary what the task leaves open. Show how to establish the premise or make the choice in their own work, and what remains possible if information is missing (E.7 §4.1). A request for the pattern text itself calls for its full body in the requested form. Keep a durable expectation, basis, result, flow, provenance or boundary episteme only when later reliance needs it.
+6. **Use the contribution in the originating work.** If the commission is to perform the work, carry out or arrange the remaining contributions within the assignment. If it is to explain the Method, give the connected explanation the practitioner needs to recognize the relevant conditions, choose a way forward and reach the promised result. Try the explanation from what the practitioner will have. If they must assess a supplied proposal, keep it and try reaching a judgement. If they must devise one, try starting without it. Compare the choices open to them under your explanation with those the Method allows. Vary what the task leaves open. Where a formula, a paraphrase or a worked case leaves you making a choice for them, show how to find and justify it with the information they can get then. Do the same for any premise they need to establish. Say what remains possible if information is missing (E.7 §4.1). A request for the pattern text itself calls for its full body in the requested form. Keep a durable expectation, basis, result, flow, provenance or boundary episteme only when later reliance needs it.
 7. **Decide what is complete.** Finish when the result meets the originating request. An opening move, one application or a diagnosis can meet a request made for that purpose. For a broader commission, use the result to continue the work that depends on it. If a dependency is genuinely blocked, say what was established, what still depends on it and which fact, access or decision would allow the work to proceed. Continue independent work that can still be done. A completed use with no receiving use needs no receiver.
 
 An exact blocker can answer the question. Identify **what changed**. A system can persist while its state changes. Establish the new state, transition, entity or relation under its own rule. Use A.15.PROD for claims of production Work, first constitution by Work or completion.
@@ -444,7 +444,7 @@ Use this test when the declared teaching, rehearsal, or evaluation use is to est
 
 Inspect what the exercise supplied. When a tutor names the pattern or the form gives its decisive question, the participant can still demonstrate application and preparation of a continuation. Credit independent selection when the choice was open and the participant made it. Earlier attributable work can supply that evidence. To entrust the complete job to the participant, establish that they can take their own choice through application to a handover the recipient can use. For instance, a decision log can show which pattern they selected and why, while the matching work and handover show what they did with that choice. A prior selection in one job and execution after a tutor supplied the question in another leave that connection open.
 
-Look for a later choice that depends on an earlier result. Try changing one condition after that result. Could the next person still rely on it, or would they have to return or change course? Choose work with a determinable first result state and enough genuine continuations to meet the exercise below, including a branch or return and a consequential unknown for which a pattern can help. Leave the choices to the participant. Try the handover under conditions that call for different moves. To test whether to reopen an earlier result, include a condition under which it still holds. What can the recipient tell at that point? Can a recipient choose how to resume, explain why and see what remains open? The row count belongs to this exercise alone. No wider CGUS is required.
+Look for a later choice that depends on an earlier result. Try changing one condition after that result. Could the next person still rely on it, or would they have to return or change course? Choose work with a determinable first result state and enough genuine continuations to meet the exercise below, including a branch or return and a consequential unknown for which a pattern can help. Leave the choices to the participant. To judge the handover, work out which moves the recipient could justify from each set of facts available at the choice. For a choice about reopening, include a change that defeats the earlier result and one that leaves it usable. If the same information still permits both, show how to proceed on that information or how to distinguish the cases in time. Identify what remains open. To judge the recipient’s own performance, use evidence of how they resumed and why. The row count belongs to this exercise alone. No wider CGUS is required.
 
 ```text
 PatternUsePracticeContinuationDescription@Context <: U.Episteme:

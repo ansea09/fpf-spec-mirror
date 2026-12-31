@@ -6,12 +6,12 @@ section_id: "B.2:5"
 section_title: "Archetypal Grounding (Worked Cases)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2/B.2__007_archetypal-grounding-worked-cases.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.2 — Meta-Holon Transition - Whole Reidentification"
   - "B.2:5 — Archetypal Grounding (Worked Cases)"
-line_start: 49371
-line_end: 49465
+line_start: 49640
+line_end: 49734
 dependencies:
   - "A.1"
   - "A.10"
@@ -97,7 +97,7 @@ B.2.3:5.1 shows a complete constructed comparison: an existing episteme supports
 
 A team gains a capability with outside help. What can the same team do after that help changes?
 
-For example, a supplier selected parts of two methods for each order. The team assembled and tested the combinations. Now it must generate them too. Withhold the supplier’s selections. Can the team still get the facts on which to choose (A.2.2 §2.1)? Which choices can each participant make in time? C.40 §4.11.3 shows how to find the missing distinction even when every order has a feasible combination.
+For example, a supplier selected parts of two methods for each order. The team assembled and tested the combinations. Now it must generate them too. Set the supplier’s selections aside in the analysis. For each order, trace what each participant could still learn in time to choose (A.2.2 §2.1). If the choices leave that information unchanged, try assigning one choice to each participant for each input that participant can distinguish. Can the choices work together under every possible combination of inputs on every order? C.40 §4.11.3 shows how to find the missing distinction even when every order has a feasible combination.
 
 With the facts alone, who can devise or revise the rule for combining parts? Try a newly permitted combination. Follow it through generation and checking. Which rule still blocks it and who can change that rule (C.40 §4.2.1)? Recover actual contributions under B.1.5.EW §4.3. Apply :4.2 to the team’s continuity under its own rule. Use B.2.4 when the capability or functioning change calls into question which whole can carry that claim.
 

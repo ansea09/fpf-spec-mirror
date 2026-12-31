@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.30.ILC.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.30.ILC — Cross-Scope Architecture Residual Triage"
-line_start: 85003
-line_end: 85363
+line_start: 85303
+line_end: 85665
 dependencies:
   - "A.10"
   - "A.22"
@@ -49,7 +49,7 @@ keywords:
 
 ### C.30.ILC:1 - Problem frame
 
-Use this pattern to decide **where to intervene when a local improvement impairs another result**. Does the loss follow from the way contributions fit together? Can a different local choice recover both results within the present architecture? Or is there a particular connection to reconsider?
+Use this pattern to decide **whether and where to intervene when results needed across parts or uses seem incompatible**. Does the loss follow from the way contributions fit together? Can a different local choice recover both results within the present architecture? Or is there a particular connection to reconsider?
 
 **Follow the effect.** For a proposed or observed change, start with the result it could affect. With only a report of a loss, trace how the report was made. Compare the reported outcome with what the recipient needed and check what actually reached them. Work back from the shortfall or suspected shortfall to what each step needed and where it came from. Compare with a successful attempt, the design or the conditions for accepting the result. A difference suggests a connection to investigate. Where the outcome depends on composition, trace how the contribution of a constituent reaches the whole. Where a contribution, resource or piece of information has several uses, ask what each use draws on and under what conditions. Follow whichever dependencies can change the answer. A constituent can serve several wholes. A single use can draw on several constituents. The resulting account can cross both scales of a holon and the boundaries of particular uses.
 
@@ -231,7 +231,7 @@ For a necessary exchange, compare the earliest possible completion with the late
 
 **Multilevel optimization boundary.** Identify what improves for one part or use and what could get worse for another or for the whole. Compare the effects under the same operating conditions. You can discover a conflict before you know which design to prefer or whether one objective will serve all the participants. Trace how the model relates the scales or uses (§2). Check what you can establish for one from results for the other and what remains open. If you group detailed states in a model, compare states in the same group. Vary what the grouping leaves open, keeping to possible combinations. Could the parts still meet their limits together? If the answer differs, look for the missing fact in the arrangement itself. For a shared limit at each instant, recover which contributions could coincide (§5.3). If the answer is the same throughout each group, explain why and show how to obtain it from the grouped data (C.29.1 §4.4). Retain an adequate domain treatment directly. Use C.29 when formulation, transfer or reliance remains unresolved; its `MLU.Description@MultilevelLearningFrustration` form is optional unless the receiving interface requires it.
 
-**Does an earlier constraint still matter?** A choice at one scale can affect which arrangements another part of the system can reach later. Identify what was constrained, when and where the effect could persist. Compare courses with and without that early constraint, starting from comparable conditions. After lifting it, give both the same subsequent opportunities. Compare the later differences with the variation seen when repeating the same treatment. If the paths still differ, find what carries the effect forward and whether the participants can change it. Distinguish a difference that lasts over the observed period from loss of every route to the required result. The latter calls for the argument in [§4](https://fpf.tools/C.30.ILC:4) over all the permitted continuations ([§5.1](https://fpf.tools/C.30.ILC:5.1)).
+**Does an earlier constraint still matter?** A choice at one scale can affect which arrangements another part of the system can reach later. Identify what was constrained, when and where the effect could persist. Compare courses with and without that early constraint, starting from comparable conditions. At release, keep every difference that can affect the next step, including retained settings. Apply the same subsequent rules and external opportunities to each resulting state. Follow the permitted continuations to the outcome in question. If all later possibilities depend only on this state and the subsequent rules and opportunities, equal states give the same possibilities. Different states may still allow the same outcome. For an observed effect, compare the later differences with the variation in records of repetitions under the same treatment. If the paths still differ, find what carries the effect forward and whether the participants can change it. Distinguish a difference that lasts over the observed period from loss of every route to the required result. The latter calls for the argument in [§4](https://fpf.tools/C.30.ILC:4) over all the permitted continuations ([§5.1](https://fpf.tools/C.30.ILC:5.1)).
 
 To represent a conflict in a multilevel model, locate each structure in the work. Specify which part or whole, scope of use, range of scales or step in grouping it concerns. Show how the interaction there enters the terms that connect levels of the mathematical model. Use `C.31.ASAP` when arguing from this analysis that one architecture is preferable at a given scale or over a range of scales. The argument might hinge on the range of scales, an RG or coarse-graining relation, what you can still infer after grouping or what the grouping hides, or the rate at which a loss changes with scale. Use C.29 for any remaining mathematical formulation, transfer or reliance question.
 
@@ -256,7 +256,7 @@ Stop the C.30.ILC use at the residual and first admissible move. If the case is 
 
 `C.30.ILC` handles architecture-specific recognition: whether the conflict or residual is borne by declared composition scales or declared scopes within a selected structure. Such a residual may concern allocation, interfaces, control rates, work reuse, evidence reuse, scale windows, or coarse-graining loss. Structural views may help describe the selected structure and locate the residual. `C.30.ILC` is a triage and architecture-move pattern, not an ethical mediation pattern.
 
-**Which change does the conflict suggest?** Match the connection that limits the result to the first intervention worth investigating ([§5.3](https://fpf.tools/C.30.ILC:5.3)).
+**Which change does the conflict suggest?** Trace each result back to the choices that could still secure it (§4). If a local choice meets all the demands together, consider it first. Otherwise check what the shared connection rules out before proposing to change it ([§5.3](https://fpf.tools/C.30.ILC:5.3)).
 
 | Cue | Admissible architecture move | Non-admissible overread |
 |---|---|---|
@@ -340,6 +340,8 @@ The conformance checklist below verifies the preceding guidance after the practi
 
 ### C.30.ILC:8 - Common Anti-Patterns and How to Avoid Them
 
+Work back from the results of each affected use. Look for a dependency they share (§4). Test whether the arrangement still permits the results together. If it does, say how. If it does not, identify what prevents every available local remedy. If all you know is that one attempt failed, keep the other possibilities open.
+
 | Anti-pattern | Symptom | Repair |
 |---|---|---|
 | Generic complexity bucket | Everything becomes `complexity` or `interlevel conflict`. | Name declared composition scales or declared scopes, structure carrying the affected parts or scopes, residual, and first architecture move. |
@@ -354,7 +356,7 @@ The conformance checklist below verifies the preceding guidance after the practi
 
 ### C.30.ILC:9 - Consequences
 
-The gain is an early architecture move that is small and precise. The practitioner can preserve useful problem language such as conflict, frustration, level, layer, or local optimization while making the affected scopes, relations and remaining loss inspectable.
+A change can hurt one result and still leave every use viable. Compare what the same choice permits for each use. Find out whether a local remedy works, a shared connection blocks the combination or further investigation is needed (§4). The practitioner can preserve useful problem language such as conflict, frustration, level, layer, or local optimization while making the affected scopes, relations and remaining loss inspectable.
 
 C.30.ILC supplies the residual account and first warranted move, which can complete the receiving question. A further construction or evaluation uses the applicable subject pattern. Measurement, scale relation, RG relation, coarse-graining relation, mathematical lens use, ethical mediation, candidate generation, evidence, assurance, and final choice remain outside until those claims are being made.
 
@@ -381,7 +383,7 @@ A local improvement can settle the architectural question when the dependence is
 
 * Builds on `C.30` and `C.30.ASV` for grounded architecture, selected-structure, and structural-view adequacy.
 * Uses `A.22` for selected-structure grounding.
-* When the residual concerns flow, control, function, allocation, module, or interface structure, use the applicable pattern: `C.30.TFS-REL` for the bounded architecture-use record connecting an architecture locus to a transformation-flow structure or network; `C.30.LCA` for the selected control structure, its description, and view conformance when current; `A.6.F` for function-use repair; and `A.6.M` for module-interface claim repair.
+* When the residual concerns flow, control, function, allocation, module, or interface structure, use the applicable pattern: `C.30.TFS-REL` to trace how a result reaches the work that needs it and which paths could replace a lost contribution in a flow structure or network; `C.30.LCA` for the selected control structure, its description, and view conformance when current; `A.6.F` for function-use repair; and `A.6.M` for module-interface claim repair.
 * Applies `C.16` or the characteristic pattern that defines or constrains the characteristic under evaluation for measurement or characteristic claims.
 * Uses `C.29` for a remaining question about mathematical formulation, transfer or reliance. For a multilevel-learning or frustration lens, retain the applicable level or scale mapping and preservation/loss boundary; `MLU.Description@MultilevelLearningFrustration` is an available form for that account. Apply `C.31.ASAP` for a separate architecture scale-preference claim.
 * Applies `C.32.P2S` when residual triage must continue through problem-to-structure architecturing; applies `C.32.MLAO` for alternatives that reduce losses across scales or scopes and `C.32` for candidate palettes; applies `G.5` only when selected-set result declaration is current.

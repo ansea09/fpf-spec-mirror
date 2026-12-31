@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15 — System-Role–Method–Work Alignment"
-line_start: 33747
-line_end: 34168
+line_start: 34014
+line_end: 34435
 dependencies:
   - "A.10"
   - "A.13"
@@ -176,7 +176,7 @@ For example, a reviewer may stop a release on receiving a warning from a test of
 
 Suppose a service replaces an unreadable test request with the pair A and B. Read or reconstruct the complete list at the service output. If you find A and C there, you can rule out this replacement even for A. Further downstream someone could have changed B to C. The pair A and B alone need not identify the source. The caller might have sent a valid request for both tests or proposed both in a format the service rejected.
 
-For this calculation assume each credited action comes from a single request. In each history consistent with the evidence, count it once under that request. Count the credits per request eligible for full substitution, including zeroes. Sort the counts in decreasing order. If the service substituted exactly `k` requests, the number `h` of credits through substitution satisfies
+**How many actions could have come from substitutions?** Specify which actions count. Trace each to the request that supplied it, allowing for changes after substitution. Suppose each action counted has one such origin and a replacement supplies the entire contribution of the request it replaces. In each history consistent with the evidence, count it once under that request. Count the credits per request eligible for full substitution, including zeroes. Sort the counts in decreasing order. If the service substituted exactly `k` requests, the number `h` of credits through substitution satisfies
 
 `sum of the last k counts ≤ h ≤ sum of the first k counts`.
 
@@ -186,7 +186,7 @@ Trace use even when the outcome hides it. Availability may have influenced the d
 
 **Can we leave the means out of the account?** For past work, establish that at least one history fits the evidence. Does any such history refute the statement? To rely on a guarantee about the method, [establish how the work stays within its conditions](https://fpf.tools/A.6.4:4.3). When designing work to guarantee a result, can the performer choose and execute one action in time that works across all the cases still indistinguishable at this decision? For the next decision, regroup all possible histories by what that decision maker can tell apart in time. An earlier distinction may be lost on handover. The choices at earlier steps must work together so that each new group admits a common response with the remaining time and means. Carry this test through to the promised result. A different successful plan for every hidden case may leave the performer unable to select one. Where the commitment allows risk, apply the agreed criterion for that risk (C.39.SA, C.43 §§4.2–4.4). Sometimes the recipient can act without knowing who did what. For example, the finished slope can meet a surveyor's acceptance criterion under both manual and automatic excavation. The same measurements cannot establish that the automatic controller passed its trial.
 
-**When designing or replacing the means**, start with what the next performer must still be able to do. Which operations will the means perform, which choices will its maker have made already, and which remain for the user? Trace how the needed force, information or authority can reach the operation in time. If a choice depends on a distinction the means no longer supplies, can the performer obtain it elsewhere before committing? If the promised guarantee fails for lack of a common action, restore the distinction, put the choice where it can be made or change the arrangement (C.43 §4.2). If the replacement leaves enough information for someone to devise a successful rule, will the existing recipient still choose correctly? For a change in a constituent Method, test the rule in use under the proposed arrangement (B.1.5.RS §4.3). When support changes, test continuation under A.15.8.
+**When designing or replacing the means**, start with what the next performer must still be able to do. Which operations will the means perform, which choices will its maker have made already, and which remain for the user? Trace how the needed force, information or authority can reach the operation in time. If a choice depends on a distinction the means no longer supplies, can the performer obtain it elsewhere before committing? If the promised guarantee fails for lack of a common action, restore the distinction, put the choice where it can be made or change the arrangement (C.43 §4.2). A new rule might work while the recipient’s present rule fails. Apply the present rule to what the replacement would make available in each case and follow its choices to the promised result (B.1.5.RS §4.3). To establish which rule the recipient actually follows, start with evidence from their work. When support changes, test continuation under A.15.8.
 
 When wording about changing, producing, selecting, deriving, controlling or maintaining leaves its object unresolved, use `E.10.ARCH`. A workflow graph, process calculus, matrix, category, embedding or neural representation may describe or serve as a lens over a Method relation structure; its representation form alone establishes no Method, assignment, WorkPlan or Work occurrence. To interpret a workflow arrow, trace how it was drawn. An arrow copied from a procedure can require a sequence. One inferred from time stamps may report only the order observed. To check whether the second operation needed the first, trace its inputs and the applicable rule. Could it use another source? Was the first operation itself required?
 
@@ -206,7 +206,7 @@ To decide which participants the assignment needs, hold the System and the local
 
 #### A.15:4.2 - Canonical relations
 
-What do you need to establish about the inspection? To allocate tomorrow’s work, check what the holder would have to inspect, how and under which conditions. Compare that work with what the holder has been shown able to do. To report which assignment the holder acted under yesterday, start from the actual inspection and identify the commission it executed. The same inspector can hold two assignments covering the same day.
+For proposed work, compare the operations and conditions with the holder’s demonstrated capabilities. To attribute past Work to an assignment, follow what was actually done back to the undertaking it fulfilled or attempted. For example, to allocate tomorrow’s inspection, check what the holder would have to inspect, how and under which conditions. Compare that work with what the holder has been shown able to do. To report which assignment the holder acted under yesterday, start from the actual inspection and identify the commission it executed. The same inspector can hold two assignments covering the same day.
 
 ```mermaid
 graph TD
@@ -247,7 +247,7 @@ For a precise performed occurrence, first recover the A.13 core for the actual p
 
 #### A.15:4.3 - Bounded specialization scouting and `CheckpointReturn`
 
-For a human-plus-AI pair planning tool calls or probing a route, recover only the Systems, assignments, Methods, plans and Work needed by the alignment claim, with their applicable admission grounds. The pair may use four local system-role kinds for this bounded work: `OutcomeCriterionHolderSystemRole`, `AIScoutSystemRole`, `AISpecialistProbeSystemRole`, and `CommitAuthoritySystemRole`. Claim an assignment only by naming its occurrence and declared species under `U.SystemRoleAssignment`. The `CommitAuthoritySystemRole` name does not supply decision authority; any authority relation must obtain independently.
+When planning tool calls or probing a route, establish who sets the criterion, who devises and tests alternatives and who can adopt a plan. Recover only the Systems, assignments, Methods, plans and Work needed by the alignment claim, with their applicable admission grounds. For instance, a human and an AI system working together may use four local system-role kinds for this bounded work: `OutcomeCriterionHolderSystemRole`, `AIScoutSystemRole`, `AISpecialistProbeSystemRole`, and `CommitAuthoritySystemRole`. Claim an assignment only by naming its occurrence and declared species under `U.SystemRoleAssignment`. The `CommitAuthoritySystemRole` name does not supply decision authority; any authority relation must obtain independently.
 
 First distinguish the current question. If another probe could change which option survives the `OptionSet`, return to C.11. If changed live facts or domain-Method limits could change the next action during ongoing Work, return to A.15.7. Use C.24 when an operative commission, an applicable domain prescription or a completed decision has fixed the action or option and tool or service calls must be planned.
 
@@ -303,12 +303,12 @@ Use this alignment whenever the live question joins a holder system, local syste
 | Holder capability, when relied on | ability to execute a 3F welding seam within a declared envelope and current window | ability to evaluate a quantum-optics manuscript within a declared envelope and current window |
 | Work occurrence | `Weld_Job_#78345`, whose temporal relation covers 15:32–15:34 UTC on 2025-08-15; separate resource-use relations connect 1.2 kWh and 5 g Argon, and `enactsMethod` connects `WeldingMethod` | `Review_of_Manuscript_#PL-2025-018`, whose temporal relation ends on 2025-08-15; a separate resource-use relation connects four hours of reviewer time, and `enactsMethod` connects `PeerReviewMethod` |
 
-**Worked continuation: attribution can remain open after Work is identified.** In a constructed inspection, Robot-7 is an admitted System satisfying the local InspectorSystemRole criterion of detecting the specified blade discontinuities from the required images. InspectionAssignment-18 obtains under its direct maintenance-assignment species for Robot-7 in the morning inspection window. The performance history places InspectionWork-18 from 08:10 to 08:25 on Day-D; its independently established `enactsMethod` relation identifies the admitted `TurbineInspection@Maintenance-2026` Method, and the locally declared containing-System relation identifies the independently admitted System MaintenanceCell-1. These facts satisfy the stated A.13 core and the independent A.15.1 admission basis.
+**Worked continuation: attribution can remain open after Work is identified.** In a constructed inspection, Robot-7 is an admitted System satisfying the local InspectorSystemRole criterion of detecting the specified blade discontinuities from the required images. InspectionAssignment-18 obtains under its direct maintenance-assignment species for Robot-7 in the morning inspection window. The performance history independently identifies Robot-7 as the performer and places InspectionWork-18 from 08:10 to 08:25 on Day-D; its independently established `enactsMethod` relation identifies the admitted `TurbineInspection@Maintenance-2026` Method, and the locally declared containing-System relation identifies the independently admitted System MaintenanceCell-1. These facts satisfy the stated A.13 core and the independent A.15.1 admission basis.
 
 The receiving attribution question additionally asks whether InspectionWork-18 was performed under InspectionAssignment-18. The case establishes that Robot-7 accepted the inspection task under InspectionAssignment-18 and carried out InspectionWork-18 as that assigned task. The assignment's holder is Robot-7 and its obtaining interval is 08:00–09:00. With the declared species and its obtaining conditions also established, these facts satisfy the F.6 constraints and the separate Work–assignment link. Another assignment with the same holder and interval does not inherit that link. Reopen the attribution and its dependent decisions if uncertainty about the end of the assignment puts coverage in doubt. Preserve the independently established performance history and Method enactment. Retain Work identity where its independent admission grounds still hold, and recheck any admission condition that consumed the disputed premise. Missing F.6 attribution alone establishes neither no Work nor successful inspection; success requires its own result and evidence claim.
 
 
-**Key takeaway.** Both cases use an admitted holder System, a local system-role kind, an assignment occurrence and its declared species, a Method, a separate MethodDescription, a capability relied on for the case, and dated Work. Their taxonomies, schemes, commissions, records, and results remain separate values and relations. This common alignment does not erase their different domain ontologies.
+**Key takeaway.** Start with the contribution the next participant needs or the actual performance you must establish (§4). Recover the relations that question calls for. The manufacturing and peer review columns both use an admitted holder System, a local system-role kind, an assignment occurrence and its declared species, a Method, a separate MethodDescription, a capability relied on for the case, and dated Work. Their taxonomies, schemes, commissions, records, and results remain separate values and relations. This common alignment does not erase their different domain ontologies.
 
 #### A.15:5.1.a - Briefing guides orientation, not execution
 
@@ -344,7 +344,7 @@ Bias lenses: **Gov**, **Arch**, **Onto and Epist**, **Prag**, **Did**. Scope: **
 | Architectural bias | A system-role kind, capability, fit condition, Method, or record is placed in structural decomposition. | Keep structure, classification, dependent capability, relations, epistemes, and dated Work distinct. |
 | Epistemic bias | A recipe, schedule, roster, or log is treated as its world-side referent. | Recover the Method, assignment, WorkPlan, Work, and obtaining relations; keep the source as an episteme. |
 | Pragmatic bias | One overloaded *process* or *role* term is retained because it feels shorter. | Use `E.10.ARCH` or `E.10.ROLE`, then write the shortest sentence that names the recovered values. |
-| Didactic bias | The same holder and local kind can conceal two distinct assignments. | Recover the concrete assignment species; add F.6 only for precise assignment-bound attribution. An ordinary explanation needs no complete schema. |
+| Didactic bias | The same holder and local kind can conceal two distinct assignments. | Check which occurrence held under the species rule. Compare its participants and uninterrupted interval (§§4.1–4.2) and add F.6 only for precise assignment-bound attribution. An ordinary explanation needs no complete schema. |
 
 ### A.15:7 - Conformance Checklist
 
@@ -434,9 +434,9 @@ Application choices:
 
 1. Name the holder systems, local system-role kinds, assignments, Methods, Work occurrences, and separate results needed by the claim.
 2. State which Work occurrences and which separate C.2.1 assertions, traces, observations, reports, or metrics make the coordination visible.
-3. Ask whether ordinary system-role–Method–Work alignment explains the case. If yes, stop in A.15.
-4. If the question is what the participants did together, use C.26.2. Establish the collective `U.System` and its boundary, then trace the connections the claim needs. A single record may supply them. Without that collective bearer, retain ordinary A.15 alignment of individual performers.
-5. State the weakest evidence-bound reading, its time window, any material rival explanations and any consequential loss in reporting.
+3. If ordinary system-role–Method–Work alignment settles the question, stop in A.15. An account of why the participants acted can leave open which of their contributions actually reached one another.
+4. For joint performance by distinct Systems establish each contribution to the same Work (A.15.1). Use C.26.2 when the question concerns what their coordination shows about a collective System’s behavior or readiness. Establish the collective `U.System` and its boundary, then trace the connections the claim needs. A single record may supply them. Without that collective bearer, retain ordinary A.15 alignment of individual performers.
+5. State the narrowest supported claim that answers the question, its time window, any material rival explanations and any consequential loss in reporting. If the evidence falls short, retain what it establishes and identify the missing connection.
 6. Use C.26.2:4.11 to select the evidence posture and additional support needed by the intended use. Use A.10 when the selected posture or intended reliance requires a replayable account of evidence provenance and bounded reliance. Obtain a B.3 assurance result for the named target claim and receiving use when an actual assurance claim is current. QLP-3 use or a direct domain requirement for assurance requires that claim and result. Momentary, low-consequence local Work guidance does not by itself require B.3.
 
 The C.26.2 reading is a minimal evidence-bound `U.Episteme` claim about that collective System. It is not a group mind, performed Work, evidence sufficiency, or assurance by itself.

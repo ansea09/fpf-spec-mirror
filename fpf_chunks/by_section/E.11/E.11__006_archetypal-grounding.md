@@ -6,12 +6,12 @@ section_id: "E.11:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11/E.11__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.11 — First-Practical Entry and Pattern-Use Discoverability Discipline"
   - "E.11:5 — Archetypal Grounding"
-line_start: 127880
-line_end: 128021
+line_start: 128341
+line_end: 128482
 dependencies:
   - "A.22.CGUS"
   - "C.2.1"
@@ -59,7 +59,7 @@ Suppose a new `A.6.3.RT` edition restores a progressive representation result: a
 
 Repair only the affected `WORKING-DOCUMENTS` branch so its first result and escalation triggers match the direct pattern. The card heading and general question remain unchanged when readers still recognize the same situation.
 
-If the repair changes the cross-pattern path that the mantra must help the reader recover, or its first result or return, compare the same truthful entry with and without the mantra after the relevant delay or interruption. Use equally informative task inputs and allow for what readers learned in any earlier attempt. Reuse a still-applicable comparison for unchanged mnemonic content and use. Keep the card only when the comparison supports a material mnemonic gain. If the comparison supports equivalence for the intended use, use an ordinary entry or locator; if the mantra hides the result or return, repair or drop it.
+If the repair changes the cross-pattern path that the mantra must help the reader recover, or its first result or return, trace the revised dependency in the entry with and without the mantra (§4.1). Repair any loss of the necessary information. For recall, compare evidence of return to the same truthful content after the relevant delay or interruption. Use equally informative task inputs and allow for what readers learned in any earlier attempt. Reuse a still-applicable comparison for unchanged mnemonic content and use. Keep the card only when the comparison supports a material mnemonic gain. If the comparison supports equivalence for the intended use, use an ordinary entry or locator; if the mantra hides the result or return, repair or drop it.
 
 #### E.11:5.5 - A better first-click rate can make discovery worse
 
@@ -67,13 +67,13 @@ Suppose retrieval ranks `WORKING-DOCUMENTS` first whenever a diagram is mentione
 
 The visible navigation measure improved while the intended value worsened. Keep first-click rate as telemetry, apply `E.13` to the substitution, and judge the guidance by recoverable situation fit, first-result fit, and wrong-turn cost rather than by the click measure alone.
 
-Now give every reader the same list of results. One designer needs to tell reviewers what an agreed diagram means. Another cannot decide which relationships belong in the design. Better instructions for using a document might help the first and presuppose the decision the second still needs to make. Ask what they would be able to do after following that advice. The answer gives the second designer a different subject for a search. Giving both designers the right links in advance would leave us unable to assess that change of subject (§4.6.3).
+Now hold the list of results fixed. One designer needs to tell reviewers what an agreed diagram means. Another still has to choose which relationships belong in the design. An instruction to explain the agreed connections starts with what the second designer must establish. Follow its premises back to that open choice. The second designer needs a way to select the structure. To find out whether designers change their search accordingly, use evidence from before anyone supplied the links (§4.6.3).
 
 #### E.11:5.6 - Discharge a duplicate first-entry row by function
 
 If one entry mixes architecture, diagrams, evidence, dashboard use and commitment, recover the choice first. Use `ARCHITECTURE` for structural design, `WORKING-DOCUMENTS` and E.17/C.30.AD for description and display. Use `OPTION-COMPARISON` when evidence or commitment distinguishes alternatives, with A.10/B.3/A.21 where applicable. Preserve dependencies that change where to begin. Keep search phrases available in the ToC or retrieval.
 
-Use the worked comparisons in `E.11:5.7–5.14` only if those cues still leave the first choice unresolved. Delete the duplicate after every useful function has a matching home.
+Use the worked comparisons in `E.11:5.7–5.14` only if those cues still leave the first choice unresolved. Delete the duplicate when readers starting from each of its questions can still reach the corresponding help in time (§4.5.1).
 
 
 
@@ -125,7 +125,7 @@ For one local choice use C.11. For a plan of tool or service calls or a checkpoi
 
 #### E.11:5.11 - A reusable generator or SoTA scaffold is needed
 
-A reader needs a reusable search, harvest or portfolio scaffold rather than one recommendation. The discriminating fact is reuse across searches, portfolios or updates. A compact cue is usually enough; an expanded comparison is useful only if the reader repeatedly mistakes scaffold construction for a local selector, comparison or publication.
+A reader needs a reusable search, harvest or portfolio scaffold rather than one recommendation. The discriminating fact is reuse across searches, portfolios or updates. Keep a compact cue if it distinguishes the work. Expand the comparison under §4.6.2 if the cue leaves unclear whether the reader will obtain a reusable scaffold or only a local selection, comparison or publication. Repeated confusion in use can also reveal the need.
 
 Open `G.1` to author a reusable CG-Frame generator and selector kit, or `G.2` to harvest and synthesize SoTA for a CG-Frame. Inspect `G.0` when the comparison frame is missing. Use `A.0` when the missing result is the starter vocabulary for generative search. `B.5.2.1` and `C.17–C.19` are relevant when creative search, novelty or explore/exploit policy already changes that construction.
 
@@ -139,7 +139,7 @@ A team needs to explain the same `EntityOfConcern` to another audience. First ch
 
 Open `A.6.3.CR` for same-entity retextualization, `A.6.3.RT` for a representation transition, `E.17.EFP` for explanation-facing rendering, or `E.17.ID.CR` for bounded comparative reading. Distinguish the result you need before choosing: new wording, a target representation, an explanation or a comparison. A pressured local wording repair can make `E.17.AUD.LHR` current; stability of a `PublicationUnit` can make `E.17.AUD.OOTD` current.
 
-For directions, stop at the relevant body. For an explanation, try the result with the knowledge and tools the new audience will have. Can they follow the reasoning from their starting material and use the result? Preserve the references that let them locate the sources and check the claims, including which edition was used. Make the needed passages available under the applicable terms. If comparison exposes a real change in the subject or claim, return to its direct semantic question instead of hiding it as presentation.
+For directions, stop at the relevant body. For an explanation, work back from the intended use to the premises and operations it requires. Then derive the result from the passage and the knowledge, sources and tools available to the new audience. Restore a step if all available routes presuppose what the passage promises to teach. Preserve the references that let them locate the sources and check the claims, including which edition was used. Make the needed passages available under the applicable terms. If comparison exposes a real change in the subject or claim, return to its direct semantic question instead of hiding it as presentation.
 
 
 

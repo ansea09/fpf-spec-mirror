@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.10.DEV.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.10.DEV — Recovering What Development or Evolution Means in the Current Claim"
-line_start: 125404
-line_end: 125634
+line_start: 125861
+line_end: 126091
 dependencies:
   - "A.15"
   - "A.2.2"
@@ -84,7 +84,7 @@ Without a shared way to recover the claim, these mistakes arise.
 Recover the current claim from the subject and use rather than from the umbrella word.
 
 1. **Read the expression in its intended use.** Follow the wording to the decision or explanation that depends on it. A named change in one member can be relevant to a question about the organization. Establish what connects it to the result being claimed.
-2. **Name the exact changed or represented subject.** For an account of earlier work, what did the participants do or measure at each time? For a proposal or prediction, what is meant or expected to change? Follow the comparison back to the people, work or other subject it concerns. If a team average rose, check who was included each time before attributing a gain to continuing members.
+2. **Name the exact changed or represented subject.** For an account of earlier work, what did the participants do or measure at each time? For a proposal or prediction, what is meant or expected to change? Follow the comparison back to the people, work or other subject it concerns. If a team average rose, check whose results entered it each time and with what weights. For a claim about continuing members, compare their own results under comparable conditions. A shift of weight towards higher scores can raise the average with every individual score unchanged.
 3. **State continuity or membership.** Name only the identity, reidentification, membership, generation, lineage, edition, or retention rule needed by this use.
 4. **Expose direction or value only when claimed.** Name the objective, characteristic, scale, polarity, viewpoint, and evidence needed by the receiving use. The word *development* does not establish improvement. For durations or rates over intervals, identify both endpoints and how to recognise them in the work. On a common time basis, adjust a duration by adding the shift in finish time and subtracting the shift in start time, taking later times as positive shifts. For a rate, also establish the change over the adjusted interval. Limit the comparison if the grounds fall short. Bounds can settle a deadline.
 5. **State posture.** Mark the claim's posture—for example, actual, observed, reconstructed, predicted, simulated, proposed, recommended, or planned.
@@ -115,7 +115,7 @@ DevelopmentEvolutionWordingRecoveryLine:
 
 | Recovered current claim | Direct route and boundary |
 | --- | --- |
-| One identified entity actually changed under conditions | Use `A.3.4`, `A.3.4.P`, `B.4`, and `C.27.TA` as applicable. A sequence, record, intervention, or expected result does not establish the actual transformation or identity-through-change claim. |
+| One identified entity actually changed under conditions | Use `A.3.4`, `A.3.4.P`, `B.4`, and `C.27.TA` as applicable. Check how the observations or records identify the same entity and establish the change in it. The order of the entries, an intervention or an expected result alone cannot do so. |
 | One holder has or changed capability for a named Work family | Use `A.2.2` for the capability and its required evidence. Use A.10 when the source-to-use basis needs recovery or replay. When a prior result now fails, transfers poorly, or varies with conditions and a distinction among envelope and support, applicability, access or activation, adaptation, enactment, and capability-claim revision can change the next question, use current `E.23.CAE` only for that differential. Its disposition is not a `ChoiceResult`, authorization, trajectory selection, or selected development Work. Use `E.23.CDI` when capability development is the selected task; an observed differential alone does not select the intervention. For a learning claim, [recover who did which part with what help](https://fpf.tools/E.10.LRN:4) before attributing an improvement. Keep provider Work, representative later Work, transfer, effect, and causal contribution separate. |
 | An agent has begun to direct its own further development | Use `C.40.OD` and `C.40.NP`. What possibility or difficulty did the agent notice, which problem did it choose, and what work did it start? Attribute advice, authority and the actions of other contributors to their holders. For a claim about a culture of development, use `C.36` to trace how other participants take up this practice and use it on questions of their own. |
 | An organization, campaign, producing arrangement, or product-development arrangement changed | Identify the actual kind and its direct owner. Use the applicable DPF or domain Method to establish which working relations changed and under what conditions. Recover the Work, Methods, authority, interfaces, capabilities, evidence, and effects needed by the claim. Use System or programme classification when that owner's rules establish it. Use `A.3.4` for actual change, `C.30` for an architecture question, and the A.15 family for Work or planning. When an account of Methods and their use depends on several structures that do not line up one-for-one, use `C.32.MWA`: state the architecture question and preserve the obtaining or proposed status of each relied-on claim. To find a change in how the organization handles a kind of work, compare like work before and after the change. For a claim about overall performance, account for any change in the mix of work. For newly possible work, identify what used to prevent it and what now enables it. Establish how far the change extends. Establish any success claim under its declared basis. |
@@ -189,7 +189,7 @@ Use `E.10.MOVE` only if a separately relied-on trajectory representation or orde
 
 - **Human-development default.** Select education or human learning when the recovered claim concerns it.
 - **Benefit-by-word bias.** Tie any positive direction asserted through development, progress, growth, or maturity to a declared basis.
-- **Single-holder bias.** Use membership and lineage for population claims and one-holder continuity for a continuously identified holder.
+- **Single-holder bias.** For a population, establish who or what counted at each comparison and trace descent where the claim depends on it. For a change in one holder, establish continuity of that holder.
 - **Model-to-world bias.** Preserve predicted or simulated posture; establish actual change under its own evidence rule.
 - **Candidate borrowing.** Use admitted patterns for current coverage; keep a candidate pattern or future inquiry visibly provisional.
 - **Form completion bias.** Open the second lexical child only for an independent unresolved ambiguity.
@@ -225,7 +225,7 @@ Use `E.10.MOVE` only if a separately relied-on trajectory representation or orde
 
 **Costs.** Some sentences need to split, and a load-bearing direction or continuity claim needs its own basis. Domain mechanisms and evidence still require their direct sources.
 
-Reopen this pattern when a recurring branch cannot reach a direct owner or exact gap at task-sized effort; when cold readers still transfer evidence between holders, populations, models, plans, or archives; when an applicable population account changes the boundary; or when a direct pattern absorbs the same entry, action, first result, and stop without losing discoverability.
+Reopen this pattern when a recurring branch cannot reach a direct owner or exact gap at task-sized effort; when the wording lets evidence about a holder, population, model, plan or archive settle a claim about another subject that could still be false, or first-use records reveal such a transfer in practice; when an applicable population account changes the boundary; or when a direct pattern absorbs the same entry, action, first result, and stop without losing discoverability.
 
 ### E.10.DEV:10 - Rationale
 

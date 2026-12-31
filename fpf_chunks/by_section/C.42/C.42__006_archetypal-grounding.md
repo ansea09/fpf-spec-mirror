@@ -6,12 +6,12 @@ section_id: "C.42:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.42/C.42__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.42 — Reduce Work While Preserving the Needed Result"
   - "C.42:5 — Archetypal Grounding"
-line_start: 110032
-line_end: 110119
+line_start: 110375
+line_end: 110462
 dependencies:
   - "A.11.OP"
   - "A.3.1.MI"
@@ -76,7 +76,7 @@ Suppose a reviewer chooses packets at month end and the slides alone explain exc
 
 If correction persists because some supposedly matching identifiers have different meanings, the original prevention premise fails for those rows. Under [§4.7](https://fpf.tools/C.42:4.7) the group reopens that interpretation. It can still omit the presentation for packets where the presentation serves no further use.
 
-**What should the group try next?** In a trial the group predicts that any preparer can recognise the rows to hold and release the rest. All the right rows were held, but the author of the index was present and pointed them out. Before extending the change to other shifts, try a packet with a misleading match and a valid one without that help, keeping an independent check before release. If the preparer cannot tell them apart, supply the missing distinction at selection or send a qualified reviewer every row the preparer cannot establish is ready for release, even if this means sending the whole packet. Include that work in the comparison ([§4.6](https://fpf.tools/C.42:4.6)).
+**What should the group try next?** In a trial the group predicts that any preparer can recognise the rows to hold and release the rest. All the right rows were held, but the author of the index was present and pointed them out. Before extending the change, compare what a preparer on another shift could see for a misleading match and a valid one. If both can present the same evidence, no rule using it can reliably separate them. Otherwise derive the check from the source editions (§4.3). For actual recognition, look for unprompted work or, if needed, try such a packet without the author’s help. Keep the independent check before release. If the preparer cannot tell them apart, supply the missing distinction at selection or send a qualified reviewer every row the preparer cannot establish is ready for release, even if this means sending the whole packet. Include that work in the comparison ([§4.6](https://fpf.tools/C.42:4.6)).
 
 If the recipient later needs an annotated presentation for a new audience, the deletion decision is reconsidered for that use; the source-identity improvement can remain. If the weekly comparison itself no longer serves anyone, the parties may agree to end it. The group would have retired a result, not found a faster way to deliver it.
 
@@ -106,7 +106,7 @@ If the needed result is only that explanation, suitable tool use and checking ca
 
 The practitioner separates practice that develops the missing operation from clerical copying that serves neither learning nor later use. A competent teacher can replace the copying with supplied material while retaining the learner's interpretation, feedback and a consequential variation.
 
-To assess a gain in skill, compare a fresh interpretation with what the learner could do before on a comparable task with the same degree of help. To credit the gain to the revised practice, examine that causal claim separately (§4.7). Include the teacher’s preparation and feedback in the cost of the change.
+To assess a gain in skill, compare interpretations of unfamiliar results before and after the change, matching task demands and help. Use earlier work where it supplies that comparison. A fresh attempt can show present skill while leaving the starting point open. To credit the gain to the revised practice, examine that causal claim separately (§4.7). Include the teacher’s preparation and feedback in the cost of the change.
 
 **Example of a test whose result is knowledge.** Apply [§4.3](https://fpf.tools/C.42:4.3). A research group tests a prediction on which its preferred hypothesis and a rival disagree. A reliable finding against the preferred prediction can settle the intended comparison. To decide whether to repeat the test, ask what remains in doubt and whether another run could settle it. An independent replication may itself be part of the undertaking. Before dropping the work, check what depends on it, whether the recipient needs a service, a capability or grounds for a claim. If the measurement was invalid, repeating it under the same defective conditions might add no useful evidence. Finding out why the instrument failed can itself be a result the next experiment needs.
 

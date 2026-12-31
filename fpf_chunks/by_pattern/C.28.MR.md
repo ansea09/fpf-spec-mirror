@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.28.MR.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.28.MR — Derive an Intervention Consequence by Mechanism Replacement"
-line_start: 78051
-line_end: 78249
+line_start: 78329
+line_end: 78527
 dependencies:
   - "A.3.3.TR"
   - "B.5.MPC"
@@ -180,7 +180,7 @@ The examples illustrate derivation under supplied assumptions. They do not estim
 | Recurring difficulty | What fails | Useful repair |
 | --- | --- | --- |
 | Substitute a conditional probability for an intervention | Selection on an observation changes the input information while leaving the natural mechanisms in place. | Replace the targeted mechanism and derive under the intended input law, as in :5.1. |
-| Force a displayed number and infer a changed load | The changed expression belongs to a measurement or interface that does not determine the physical quantity. | Locate the actuator or subject mechanism and compare the replacements, as in :5.2. |
+| Force a displayed number and infer a changed load | The displayed value may merely report the quantity or it may guide a later action. | Locate the actuator or subject mechanism and compare the replacements, as in :5.2. |
 | Freeze all other variable values | Downstream effects of the replacement disappear from the calculation. | Preserve the other functions and recompute their outputs. |
 | Resample shared disturbances independently | The computation describes another dependence structure. | Generate the retained joint inputs and reuse their common causes. |
 | Keep the first numerical branch | A chosen solution hides other admitted answers to the query. | Test whether alternatives change that answer; retain a bound or a stated selection condition when they do. |
@@ -188,7 +188,7 @@ The examples illustrate derivation under supplied assumptions. They do not estim
 
 ### C.28.MR:9 - Consequences
 
-The derivation locates the change that produced a difference between control rules, proposed experiments or organizational mechanisms. A fixed outcome may be known even with the baseline open. A bound may decide the choice. Recovering the relevant mechanisms takes work. Extra equations can increase solving cost while missing the decisive interaction. Prefer a sufficient small model.
+Given the mechanisms that would change, the derivation shows what would follow for the outcome under each rule, experiment or arrangement. A fixed outcome may be known even with the baseline open. A bound may decide the choice. Recovering the relevant mechanisms takes work. Extra equations can increase solving cost while missing the decisive interaction. Prefer a sufficient small model.
 
 ### C.28.MR:10 - Architectural Rationale
 

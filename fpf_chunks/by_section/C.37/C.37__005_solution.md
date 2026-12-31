@@ -6,12 +6,12 @@ section_id: "C.37:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37/C.37__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.37 — Select and Use Representations for One Action"
   - "C.37:4 — Solution"
-line_start: 94829
-line_end: 94980
+line_start: 95131
+line_end: 95282
 dependencies:
   - "A.10"
   - "A.2.4"
@@ -51,7 +51,7 @@ Work back from one action, then apply what the representations tell you.
 
 Use this reminder when deciding what an account can establish. For a decision or authorization, apply the rule in force for that use.
 
-#### C.37:4.1 - Fix the receiving use before inspecting candidates
+#### C.37:4.1 - Fix the receiving use before judging what the candidates support
 
 Write one sentence:
 
@@ -91,7 +91,7 @@ Use ready qualified inputs in the receiving comparison or construction; an unfin
 
 For each candidate record what affects the choice, its grounds or permission to act.
 
-* Follow a fact or operation that matters here from the work or source account into what the recipient sees. Try recovering it there. Change the order, grouping or selection if the source permits it. Which differences stand out, which are no longer visible and which could alter the answer? A [demonstration sorted by the editor](https://fpf.tools/Library.Reference:9.3.2.2) can show the selected answer. With no original positions retained, decline it as evidence that the author always chose the first alternative. To study the effect on a learner, the edited order may itself be what you need.
+* Follow a fact or operation that matters here from the work or source account into what the recipient sees. Try recovering it there. Change the order, grouping or selection if the source permits it. Which differences does the layout put side by side or mark directly, which have to be inferred and which could alter the answer? A [demonstration sorted by the editor](https://fpf.tools/Library.Reference:9.3.2.2) can show the selected answer. If the same display could come from choosing the first alternative every time or from choosing a later one, it cannot settle that question. The original positions may be recoverable from a known ordering rule even without position labels. To study what learners actually noticed, identify what they saw and look for evidence in their work.
 * For which claim? Identify the direct result and grounds for reliance, including the A.10 disposition where needed.
 * To decide when to look again, trace the claim to its premises. Try changing them separately where possible and in combination, or changing the receiving rule. For changes that matter, find what the recipient could notice in time. If no warning would arrive, check before relying again or limit that use.
 
@@ -118,7 +118,7 @@ Use-bounded representation-selection account:
       Claim used:
       Intended first evidence use, if at issue:
       A.10 path, direct use relation, and RelianceDisposition, if at issue:
-      What stands out, what the recipient can still establish or do and how:
+      Which differences are shown directly or highlighted by the layout, what the recipient can still establish or do and how:
       What is concealed, omitted, changed or uncertain and how that affects this use:
       Disposition: select | decline | unresolved
       Return or reconsideration trigger:
@@ -155,7 +155,7 @@ A receiver **co-uses** representations when they rely on claims from two or more
 
 If no interpretation fits all the reports, first check what each one describes and how its terms, times and units were assigned. Compare a disputed entry with its source. To isolate an inconsistency in a finite set of premises, try omitting each premise in turn. If the remainder is still inconsistent, leave that premise out of this test set. Otherwise put it back. With fixed meanings and a conclusive check at each step this leaves a conflict that needs each remaining premise. Once omission of a premise admits an interpretation, deleting still more premises cannot exclude that interpretation. It need not be the only conflict, and a further inquiry is needed to decide what, if anything, to reject. Use independently adequate grounds where possible.
 
-**Which way does a bound work?** To guarantee meeting a ceiling, exhibit a permitted plan whose upper bound meets it. To rule all plans out, show that every permitted plan exceeds the ceiling. A common lower bound strictly above it suffices. If the bound equals an inclusive ceiling, test whether any permitted plan attains that value. All plans can exceed the ceiling with no common positive margin. If a job must start after noon and takes at least one hour, it cannot finish by one, even if the start can be arbitrarily close to noon. The strict starting condition rules out equality. No common later finish bound follows from these premises alone. An upper bound above the ceiling alone leaves open whether the plan meets it. Check what the figure covers. A rule comparing estimates can be applied to estimates. To promise a deadline, account for start times, availability, order and waits.
+**Which way does a bound work?** To guarantee meeting a ceiling, exhibit a permitted plan whose upper bound meets it. If for each plan you can find a case consistent with the available information in which that plan exceeds the ceiling, no choice of plan on that information guarantees success. To rule out meeting the ceiling at all, show that every permitted plan exceeds it in every admissible case. A common lower bound strictly above it suffices. If the bound equals an inclusive ceiling, test whether any permitted plan attains that value. All plans can exceed the ceiling with no common positive margin. If a job must start after noon and takes at least one hour, it cannot finish by one, even if the start can be arbitrarily close to noon. The strict starting condition rules out equality. No common later finish bound follows from these premises alone. An upper bound above the ceiling alone leaves open whether the plan meets it. Check what the figure covers. A rule comparing estimates can be applied to estimates. To promise a deadline, account for start times, availability, order and waits.
 
 Co-use does not establish:
 

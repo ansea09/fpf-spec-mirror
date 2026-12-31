@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.42.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.42 — Reduce Work While Preserving the Needed Result"
-line_start: 109801
-line_end: 110200
+line_start: 110144
+line_end: 110543
 dependencies:
   - "A.11.OP"
   - "A.3.1.MI"
@@ -130,9 +130,9 @@ To prevent recurrence, identify where the performer could obtain a suitable, per
 
 **Did the work fail?** For an inquiry, judge success by the knowledge it had to yield. Which possibilities did a negative result rule out and what remains open? Before repeating the inquiry, ask which remaining uncertainty could change the conclusion, whether a further observation could resolve it and whether independent confirmation is itself owed. If confirmation is owed, check what had to be independent and trace each answer to the observations and judgements that produced it. Agreement can count as independent confirmation only when that independence holds.
 
-For repeated practice, [find out who performed the operation](https://fpf.tools/C.40.JD:4.3) that the learner will have to perform. Who selected the material and interpreted the result? If noticing the occasion is part of the task, observe before anyone draws attention to it, including through that selection. What opportunity to [acquire or retain the ability](https://fpf.tools/C.40.LG:4.6) would the proposed cut remove?
+For repeated practice, [find out who performed the operation](https://fpf.tools/C.40.JD:4.3) that the learner will have to perform. Who selected the material and interpreted the result? If noticing the occasion is part of the task, look for evidence from before anyone drew attention to it, including through that selection. What opportunity to [acquire or retain the ability](https://fpf.tools/C.40.LG:4.6) would the proposed cut remove?
 
-To test the revision, leave out the disputed work where permissible. Compare what the performer can do before and after on fresh, comparable tasks with the same help that will remain available. Changing the help tests a different arrangement. To attribute a difference to the cut itself, compare with what would have happened with that practice retained (§4.7).
+Set the disputed work aside in the proposed arrangement. Trace where the learner can still make the judgement and obtain feedback. For the effect on ability, look for comparable performance before and after the change with the help that will remain available. If that effect still matters and is unresolved, try the cut where permissible and compare performance on fresh, comparable tasks under that support. Changing the help tests a different arrangement. To attribute a difference to the cut itself, compare with what would have happened with that practice retained (§4.7).
 
 Separate the work of obtaining a usable result from the work of explaining why an attempt failed. Which of those contributions is still needed ([§5.3](https://fpf.tools/C.42:5.3))?
 
@@ -152,7 +152,7 @@ For processing, trace what information or transformation the recipient actually 
 
 Start with the effort you would like to reduce. Find what someone uses the result for or why it is due. Follow the work back to where it first becomes necessary. Try changing what happens there. Take the proposed change forward again. Allow for what the other participants would do and check whether the result is still obtainable. Compare the explanation of the saving with what this attempt would actually change.
 
-If independent discovery matters, observe the first attempt before suggesting any kind of change. Check whether the brief, earlier reading or the choice of material has already suggested removing something. Where it has, identify what was still left to discover. If all the proposals add work, ask separately what the participants could stop doing. Give them time to reconsider and a way to report an unwelcome option. Compare early proposals made independently with what reached the group and what it considered and rejected. Ask about unreported proposals where appropriate. Silence alone cannot tell you whether anyone thought of removal.
+If independent discovery matters, check whether the brief, earlier reading or the choice of material has already suggested removing something. Identify what was still left to discover. Look for the first proposals made before any suggestion. If further observation matters, preserve that unaided opportunity. If all the proposals add work, ask separately what the participants could stop doing. Give them time to reconsider and a way to report an unwelcome option. Compare early proposals made independently with what reached the group and what it considered and rejected. Ask about unreported proposals where appropriate. Silence alone cannot tell you whether anyone thought of removal.
 
 **Try removing the need for the operation.** Start with what makes someone do the work. A later step may need only part of what it supplies. Try supplying that part where the input first becomes available.
 
@@ -306,7 +306,7 @@ Suppose a reviewer chooses packets at month end and the slides alone explain exc
 
 If correction persists because some supposedly matching identifiers have different meanings, the original prevention premise fails for those rows. Under [§4.7](https://fpf.tools/C.42:4.7) the group reopens that interpretation. It can still omit the presentation for packets where the presentation serves no further use.
 
-**What should the group try next?** In a trial the group predicts that any preparer can recognise the rows to hold and release the rest. All the right rows were held, but the author of the index was present and pointed them out. Before extending the change to other shifts, try a packet with a misleading match and a valid one without that help, keeping an independent check before release. If the preparer cannot tell them apart, supply the missing distinction at selection or send a qualified reviewer every row the preparer cannot establish is ready for release, even if this means sending the whole packet. Include that work in the comparison ([§4.6](https://fpf.tools/C.42:4.6)).
+**What should the group try next?** In a trial the group predicts that any preparer can recognise the rows to hold and release the rest. All the right rows were held, but the author of the index was present and pointed them out. Before extending the change, compare what a preparer on another shift could see for a misleading match and a valid one. If both can present the same evidence, no rule using it can reliably separate them. Otherwise derive the check from the source editions (§4.3). For actual recognition, look for unprompted work or, if needed, try such a packet without the author’s help. Keep the independent check before release. If the preparer cannot tell them apart, supply the missing distinction at selection or send a qualified reviewer every row the preparer cannot establish is ready for release, even if this means sending the whole packet. Include that work in the comparison ([§4.6](https://fpf.tools/C.42:4.6)).
 
 If the recipient later needs an annotated presentation for a new audience, the deletion decision is reconsidered for that use; the source-identity improvement can remain. If the weekly comparison itself no longer serves anyone, the parties may agree to end it. The group would have retired a result, not found a faster way to deliver it.
 
@@ -336,7 +336,7 @@ If the needed result is only that explanation, suitable tool use and checking ca
 
 The practitioner separates practice that develops the missing operation from clerical copying that serves neither learning nor later use. A competent teacher can replace the copying with supplied material while retaining the learner's interpretation, feedback and a consequential variation.
 
-To assess a gain in skill, compare a fresh interpretation with what the learner could do before on a comparable task with the same degree of help. To credit the gain to the revised practice, examine that causal claim separately (§4.7). Include the teacher’s preparation and feedback in the cost of the change.
+To assess a gain in skill, compare interpretations of unfamiliar results before and after the change, matching task demands and help. Use earlier work where it supplies that comparison. A fresh attempt can show present skill while leaving the starting point open. To credit the gain to the revised practice, examine that causal claim separately (§4.7). Include the teacher’s preparation and feedback in the cost of the change.
 
 **Example of a test whose result is knowledge.** Apply [§4.3](https://fpf.tools/C.42:4.3). A research group tests a prediction on which its preferred hypothesis and a rival disagree. A reliable finding against the preferred prediction can settle the intended comparison. To decide whether to repeat the test, ask what remains in doubt and whether another run could settle it. An independent replication may itself be part of the undertaking. Before dropping the work, check what depends on it, whether the recipient needs a service, a capability or grounds for a claim. If the measurement was invalid, repeating it under the same defective conditions might add no useful evidence. Finding out why the instrument failed can itself be a result the next experiment needs.
 

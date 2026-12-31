@@ -6,12 +6,12 @@ section_id: "A.2.2:3"
 section_title: "Positive Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.2/A.2.2__004_positive-solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.2.2 — System Capability: Conditions, Measures and Fit"
   - "A.2.2:3 — Positive Solution"
-line_start: 6317
-line_end: 6363
+line_start: 6480
+line_end: 6526
 dependencies:
   - "A.1"
   - "A.15"
@@ -42,7 +42,7 @@ keywords:
 6. **Test the whole promise.** Include existing commitments, shared support and every allowed coincidence of demands and outages. One feasible allocation can settle a choice entrusted to the planner. For a guarantee the plan must work across the permitted cases, including choices left to recipients. At each decision require one authorized action with a feasible continuation for all cases the participant cannot yet distinguish. Pairwise agreement can leave none. Check the participants’ rules together with the information each will have in time (C.27.RTA §4.4). Use C.32.MWA.PP §4.7 to construct the arrangement. For a risk allowance establish the risk over the specified population and horizon.
 7. **What can we undertake now?** State what the authorised party can assign now and on what conditions it could make a later assignment. Where work can accumulate, [compare the load, including unfinished work, with service actually available](https://fpf.tools/OPS.10:4.2). An allowed case can defeat one proposal. Ruling out every arrangement calls for a failure for each. A shortage in the joint service can leave each participant’s ability intact (§8). If recovery from a backlog is promised, follow the queue through the promised recovery period. If the evidence runs out first, find what would settle the choice. Apply §5 to admission and A.15.1 to work performed.
 
-**What would let us take on the missing work?** Take the same result, conditions and acceptance criterion into design. For each permitted way of working identify which contributions would have to work together, which fall short and which remain in doubt. Which changes would let the whole meet the criterion? One change may remove the need for another. [Design, build, configure and test the chosen provision](https://fpf.tools/A.1.STM:4.1.1). Before relying on it, repeat the comparison with what is now available, allowing for the work of making the change and sustaining the result (§§6.1, 6.3).
+**What would let us take on the missing work?** Take the same result, conditions and acceptance criterion into design. For each permitted way of working identify which contributions would have to work together, which fall short and which remain in doubt. At a shortfall, compare changing the way of working with obtaining help or developing the missing capability. Check what each option would still require of the other contributors. Where a new arrangement is needed, [design it and establish how to provide and test it](https://fpf.tools/A.1.STM:4.1.1). Before relying on it, repeat the comparison with what is now available, allowing for the work of making the change and sustaining the result (§§6.1, 6.3).
 
 For a stable normal production process with positive standard deviation σ and limits L < U, a job may call for a minimum Cpk of k > 0 (§12). The nearer limit must be at least 3kσ from the mean μ on the inside. Thus `Cpk = min(μ − L, U − μ)/(3σ)` meets the target exactly for `L + 3kσ ≤ μ ≤ U − 3kσ`. At fixed spread this range exists exactly when `Cp = (U − L)/(6σ) ≥ k`. If it is empty, adjusting the mean alone cannot work. Otherwise check which means are attainable and whether the adjustment preserves the spread (§6.1). Allow for estimation uncertainty before relying on either bound.
 

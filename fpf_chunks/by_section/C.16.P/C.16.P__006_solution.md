@@ -6,12 +6,12 @@ section_id: "C.16.P:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.16.P/C.16.P__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.16.P — Restore Precision to Characteristic and Scale Wording"
   - "C.16.P:4 — Solution"
-line_start: 67286
-line_end: 67333
+line_start: 67559
+line_end: 67606
 dependencies:
   - "A.17"
   - "A.18"
@@ -45,7 +45,7 @@ Rewrite the claim so the reader can recover its subject, the relevant characteri
 
 **What improved, and which values now meet the applicable limit?** Recover where the comparison applies. For change on each case, match cases on the conditions held fixed and compare within each pair. For change in a summary, apply the same summary rule to each body of observations on the intended basis. If the mix changed, use [C.16.IR §4.4](https://fpf.tools/C.16.IR:4.4) to establish what can be compared at a common mix.
 
-For a common upper limit on **each** of a finite nonempty set of readings on one ordered scale, use the greatest reading if it exists. Under a partial order several readings can be maximal. Check each one. Every reading is at or below some maximal reading, and each maximal reading itself has to pass. If the condition is “at or below the limit”, a reading known to be incomparable with the limit fails it. An unknown comparison leaves that test open. For a limit on a summary, compare the summary instead. Could the same reported summary come from a set where all pass and one where at least one fails? If so, it leaves the first question open. Even improvement on every case can leave a reading above the limit.
+To tell whether **all** readings in a finite nonempty set meet a common upper limit on one ordered scale, use the greatest reading if it exists. Under a partial order several readings can be maximal. Check each one. Every reading is at or below some maximal reading, and each maximal reading itself has to pass. To identify **which** readings pass, include those at or below a passing one. Readings below a failing one may still pass. Compare any remaining readings with the limit or infer their verdicts from the order. If the condition is “at or below the limit”, a reading known to be incomparable with the limit fails it. An unknown comparison leaves that test open. For a limit on a summary, compare the summary instead. Could the same reported summary come from a set where all pass and one where at least one fails? If so, it leaves the first question open. Even improvement on every case can leave a reading above the limit.
 
 When the receiving work needs a separate inspectable note, the following scaffold can retain the repair. Include only fields relevant to that claim:
 

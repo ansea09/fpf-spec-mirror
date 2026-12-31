@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.4.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.2.4 — Articulation Explicitness — How Explicit Is an Episteme's Meaning for Its Use?"
-line_start: 60813
-line_end: 61041
+line_start: 61086
+line_end: 61314
 dependencies:
   - "A.13"
   - "A.15"
@@ -88,7 +88,7 @@ Use an adequate direct condition as it stands. For a comparison, chart or thresh
 
 #### C.2.4:4.6 - Develop and revise the content in writing
 
-Writing can help obtain the meaning that will later be assessed. If all you have is a feeling that something is off, return to what you were doing when you noticed it. Try a few words for what caught your attention. Read them back against the experience. What did each miss? Use that to try a first sentence. For an existing note, try stating what the recipient might understand or do on reading it. Put the cue or earlier wording beside the proposed statement, question or plan. Try to make the missing participant, distinction or condition explicit, then compare the expressions with the observations and reasons that motivated them. Retain what supports the next use and expose a gap that still prevents it. Use the relevant subject pattern when developing the missing content requires its method.
+Writing can help obtain the meaning that will later be assessed. If all you have is a feeling that something is off, return to what you were doing when you noticed it. Try a few words for what caught your attention. Read them back against the experience. What did each miss? Use that to try a first sentence. For an existing note, write out what follows from its words and the conventions the recipient knows. Try a different reading that fits them. Where would it change what the recipient could justifiably do? Put the cue or earlier wording beside the proposed statement, question or plan. Try to make the missing participant, distinction or condition explicit, then compare the expressions with the observations and reasons that motivated them. Retain what supports the next use and expose a gap that still prevents it. Use the relevant subject pattern when developing the missing content requires its method.
 
 Assess closure separately under C.2.5 when the use depends on which alternatives remain live or which route is fixed. Making a claim explicit can raise `AE` while leaving its warrant weak; restoring a lost alternative can improve the articulation while reducing closure. Preserve the observations, qualifications and rivals needed to reconsider the conclusion. A.16.0:14 shows this comparison across three written accounts; give a separate history when asked for it or when the next use depends on it.
 
@@ -187,12 +187,12 @@ In the revised note the investigator can identify the observations, the rivals a
 ### C.2.4:14 - Authoring and Review Guidance
 
 #### C.2.4:14.1 - Author prompt
-To assign `AE`, ask:
+To assign `AE`, start with the use. What must the recipient be able to tell from this edition? Set aside any interpretation the author or a helper has to add (§4.5). Use the following questions to place what remains on the Scale in §4.2.
 
 - is a stable cue, question, or contrast nameable;
 - which anchors, participants, actions, fields, or meanings are visible;
 - is the direct semantic branch recoverable;
-- is a complete form for that branch publishable;
+- does the expression already give the participants, conditions and bounds needed for a complete form in that branch and use?
 - does the complete form keep its meaning through the named use and support review of a later change without reconstructing it from the source?
 
 #### C.2.4:14.2 - Review prompt

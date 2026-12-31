@@ -6,12 +6,12 @@ section_id: "C.39.MF:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MF/C.39.MF__002_use-this-when.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.MF — Choose and Reopen a Method Development Focus"
   - "C.39.MF:0 — Use This When"
-line_start: 101096
-line_end: 101119
+line_start: 101439
+line_end: 101462
 dependencies:
   - "A.15.6"
   - "A.3.1"
@@ -27,7 +27,7 @@ Use this pattern when a project says that its “methodology”, “process”, 
 
 Begin with the result needed from actual or intended Work. Is it missing, late, unsafe or too costly? What could a change make possible even when the result is satisfactory? Identify any Methods already in use and any accounts that still need examination. Would it help to improve one Method, change how Methods work together or secure a tool, capability or service?
 
-The first useful move is to compare the plausible focus options: one Method, an established family or project-local grouping, named Method relations, or a non-Method return. A project can choose a proposed whole as the subject of design or investigation while leaving its Method status open. To rely on it as an established way in current work, recover the grounds for that status and use. This gives later repertoire, qualification, or architecture Work a supported subject and the relations it needs to address, without inventing a Method or a composite.
+Trace where the result could improve. If a procedure is available, would it work with adequate support? Compare that with what the performer can do with the support actually available (§4). Compare changes to a Method, a family or local group of Methods, how they work together, the support or a combination of these. A project can choose a proposed whole as the subject of design or investigation while leaving its Method status open. To rely on it as an established way in current work, recover the grounds for that status and use. This gives later repertoire, qualification, or architecture Work a supported subject and the relations it needs to address, without inventing a Method or a composite.
 
 If the question is only how to fix a tool, develop a capability, complete a document or improve a project, process or case view, address it directly. Unsure what needs changing? Find where the difficulty or opportunity first arises. Where a Method is already in use or proposed, try it with the intended support. Compare what changing the support, the Method or both would let the recipient do (§4).
 

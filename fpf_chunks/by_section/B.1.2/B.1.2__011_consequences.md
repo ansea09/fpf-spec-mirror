@@ -6,12 +6,12 @@ section_id: "B.1.2:8"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.2/B.1.2__011_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.1.2 — Coordinate Decisions About System Aggregation and Delimitation"
   - "B.1.2:8 — Consequences"
-line_start: 47127
-line_end: 47141
+line_start: 47396
+line_end: 47410
 dependencies:
   - "A.1"
   - "A.10"
@@ -43,7 +43,7 @@ keywords:
 Positive consequences:
 
 - System aggregation remains practical for engineering systems and organizations.
-- Boundary and interface decisions expose the facts and rules they depend on.
+- Boundary and interface decisions expose the facts and rules they depend on. For a single request with known possible deliveries, you can check which guarantees a change of supplier preserves. Can you make a request for which every possible outcome meets the goal? Include late or missing deliveries where possible (§4.3).
 - Practitioners can distinguish functional architecture, module allocation, and physical parthood within a shared diagram.
 - The description remains distinct from the system it describes; any further claimed relation between them needs grounds.
 

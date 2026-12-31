@@ -6,12 +6,12 @@ section_id: "B.5.2.0:14"
 section_title: "Prompt package discipline"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.2.0/B.5.2.0__016_prompt-package-discipline.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.2.0 — Question Form for Entering Abduction (U.AbductivePrompt)"
   - "B.5.2.0:14 — Prompt package discipline"
-line_start: 56982
-line_end: 57011
+line_start: 57251
+line_end: 57280
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -65,5 +65,5 @@ A prompt account states what is being asked and why, while leaving the answer op
 The motivating provenance is part of prompt admission. Preserve the cue, witness or route actually used. If access is restricted, a permitted summary or reference can supply the grounds the investigator needs. If the investigator cannot obtain the necessary grounds, state what this prevents. Keep the original account distinct from what the investigator can use now.
 
 #### B.5.2.0:14.4 - Check prompt against silent promotion
-What conclusion would a reader take as settled? Preserve any actual assertion and assess it on its grounds. Where the evidence still leaves rival answers open, state the question separately and retain the grounds for reopening it (§4.2.2).
+What would have to be true for the question to arise as worded? Separate what the account asserts from what the question takes for granted. If a rival explanation fits the evidence but cannot answer the question because it denies that assumption, establish the assumption or reopen it (§17). Preserve any actual assertion and assess it on its grounds. Where the evidence still leaves rival answers open, state the question separately and retain the grounds for reopening it (§4.2.2).
 

@@ -6,12 +6,12 @@ section_id: "C.26.2:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.2/C.26.2__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.26.2 — Enacted Distributed State Evidence"
   - "C.26.2:4 — Solution"
-line_start: 74918
-line_end: 75112
+line_start: 75195
+line_end: 75389
 dependencies:
   - "A.10"
   - "A.15"
@@ -43,7 +43,7 @@ Recover the enacted pattern before asking how it arose:
 
 This separates two questions: what the collective was doing, and why it did so. The account need not posit an unexplained coordination residue.
 
-*What did the parts actually do? → Which connection made their contributions work together? → Where could parallel responses leave the same traces? → Were we ready together, and who could tell in time? → What could the recipient infer or do if the report lost that connection?*
+*Follow a contribution to the step that used it (§4.3.1). Try to explain the same traces without that connection. For joint readiness check when the conditions overlapped and whether the participants could recognise and use the occasion (§4.7). Before relying on a report, see which of these distinctions the recipient can recover (§4.4).*
 
 Identify the collective bearer, observed coordinated actions, supporting records and window (§§4.5–4.7). Use the shortest account that supports the conclusion. When the finding or decision depends on persistence, add what sustains the state, how support can decay and when to check again. If measurement or publication could affect the state, reconstruct its contribution with C.26.1. Keep the serious rival interpretations (§4.3), any loss and, where needed, its cause or remedy (§4.4), the minimal supported claim and its consequences for action. For a record see §4.8. Retaining a QL interpretation needs the further obstruction under C.26 §4.
 
@@ -95,7 +95,7 @@ If both are to change, follow the **proposed pairing** through to use. The new p
 
 **If the records have lost their links**, first check whether failures, retries and repeated deliveries are visible. Keep only matches allowed by identity, version, time and the handoff rule. Try to break the claimed connection while preserving the records. One feasible connected history and one feasible parallel history leave the distinction open. If both orders stopped on failure, C.26.1 §4.4.1 can settle a lower bound on conflicts even without names. To infer use, follow the actual choice. A conflict count cannot identify its chooser.
 
-For transfer, give the next developer the relation needed for the change. A count can be enough for a load limit. To reconsider a particular exclusion, preserve its input or a way to recover it, the applicable rule and the ground for the exclusion. Check whether the recipient can revise or replace the rule and obtain the missing trial. Distinguish that ability from actually resuming the search.
+For transfer, give the next developer the relation needed for the change. A count can be enough for a load limit. To reconsider a particular exclusion, preserve its input or a way to recover it, the applicable rule and the ground for the exclusion. From the recipient’s authority, access and time, trace a permitted way to revise or replace the rule and obtain the result the change needs. Use the applicable mechanism or existing records where they determine it. For a missing trial, identify how to run it in the required state (C.26.1 §4.4.1). Distinguish that ability from actually resuming the search.
 
 #### C.26.2:4.4 - Export-loss discipline
 
@@ -200,7 +200,7 @@ The pattern keeps four objects separate:
 
 Follow the use of the same object in each role. A record of a rule can guide action and become evidence about what someone saw. Establish separately whether the rule was applied and what effects followed. When the inquiry itself could have changed the answer, [reconstruct the operation](https://fpf.tools/C.26.1:4.4).
 
-#### C.26.2:4.10 - Case bank and near misses
+#### C.26.2:4.10 - Test the connection separately from its explanation
 
 **Which rival account could change the finding or the next action?** Try to reproduce the observations without the proposed connection. Then keep the connection but change the explanation. A reading can survive the second test even when the explanation fails. If your finding or advice depends on a difference that appears only under other conditions, look for an occasion that could reveal it. In [the cases in §5.2](https://fpf.tools/C.26.2:5.2), compare what you could report immediately with what you would need to establish separately.
 

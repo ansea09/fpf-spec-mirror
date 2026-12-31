@@ -6,12 +6,12 @@ section_id: "A.10:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.10/A.10__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.10 — Evidence Graph Referring: Claim-Bound Evidence and Provenance Graph"
   - "A.10:5 — Archetypal Grounding"
-line_start: 31776
-line_end: 31808
+line_start: 32041
+line_end: 32073
 dependencies:
   - "A.10"
   - "A.13"
@@ -81,5 +81,5 @@ Suppose the team used the report to identify the item and independently worked o
 | A confidence interval or calibration result is used for one reversible act. | State the act, context, calibration condition, and bounded evidence use, with the applicable window, unsupported-use boundary, and stop condition. | Global readiness, trust, safety, release reliance, or engineering justification. |
 | A generated explanation or summary says a result is reliable. | Keep source-finding or explanation use until the operative claim has a recovered source basis or independently established inference/result under its rule and bounded A.10 reliance. | Evidence, approval, gate passage, Work or assurance inferred from fluent wording alone. |
 | Contest or redress is claimed after a source relation, selected source `U.Episteme`, publication occurrence, publication form, or evidence carrier is challenged. | State the disputed claim, affected use or harm, available challenge or redress relation, allowed challenge evidence, possible disposition change, outcome route, and reopen trigger. Add future-review responsibility only when that stronger claim is current. | Claim truth, compliance proof, completed redress, or social-effect acceptance by appeal-channel presence. |
-| A party offers evidence that might change a finding and receives only the reply “insufficient evidence”. | The challenge remains unresolved. Apply the evidence rule. If anything is missing, name the kind of evidence and the decision point. Identify how the party can challenge the finding and which disposition could change. If the challenge defeats the earlier grounds, reopen the affected use under §4.6b. Assess what evidence is still needed separately. | Neither a final refusal nor a finding that the earlier grounds have been defeated follows from the reply alone. |
+| A party offers evidence that might change a finding and receives only the reply “insufficient evidence”. | The reply alone leaves open whether and how the challenge was resolved. Apply the evidence rule. If anything is missing, name the kind of evidence and the decision point. Identify how the party can challenge the finding and which disposition could change. If the challenge defeats the earlier grounds, reopen the affected use under §4.6b. Assess what evidence is still needed separately. | Neither a final refusal nor a finding that the earlier grounds have been defeated follows from the reply alone. |
 

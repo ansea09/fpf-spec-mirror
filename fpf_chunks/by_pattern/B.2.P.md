@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.2.P.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.2.P — Clarify Emergence and Meta-Holon Transition (MHT) Claims"
-line_start: 49538
-line_end: 49790
+line_start: 49807
+line_end: 50059
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -116,7 +116,7 @@ Read the complete natural span with F.19 and E.10's compact cues. If an emergenc
 4. **Subject pattern.** Use the claim recovered in steps 2–3 to enter §4.2. Check that the indicated pattern actually tests the relation needed here, even if the source never calls it emergence.
 5. **Disposition.** Give the supported reading or readings. When several readings lead to the same action, give that result at its warranted scope. If the commission asks which reading was intended, use the source wording, facts or clarification that distinguish the readings. For a first whole use A.1 (§4.3). Open B.2 to compare with an established prior whole. Where the wording joins several supported claims, explain their connection for the requested use.
 
-**What does “only together” assert?** Identify the result and the comparison. Did several parties contribute on this occasion? Could none achieve it separately? Does their combination outperform the best way of working separately? Trace the first claim to actual contributions, including who recognised the occasion and chose the combination ([B.1.5.EW §4.3](https://fpf.tools/B.1.5.EW:4.3)). For the second, give each party the starting material, time, permissions and outside help allowed by the claim. A way to succeed alone defeats the claim. To establish it, show what rules out every allowed way for each party and how they can succeed together. For the third, use the same measure for both arrangements. A feasible separate result at least as good as the joint result rules out a strict advantage. A joint result better than an upper bound on all separate results establishes it when higher is better. Improvement over a single attempt leaves the comparison with the best open.
+**What does “only together” assert?** Identify the result and the comparison. Did several parties contribute on this occasion? Could none achieve it separately? Does their combination outperform the best way of working separately? Trace the first claim to actual contributions, including who recognised the occasion and chose the combination ([B.1.5.EW §4.3](https://fpf.tools/B.1.5.EW:4.3)). For the second, take each party separately. From the starting material, time, permissions and outside help allowed by the claim, derive what that party could achieve. A way to succeed alone defeats the claim. To establish it, show what rules out every allowed way for each party and how they can succeed together. For the third, use the same measure for both arrangements. A feasible separate result at least as good as the joint result rules out a strict advantage. A joint result better than an upper bound on all separate results establishes it when higher is better. Improvement over a single attempt leaves the comparison with the best open.
 
 If the result is a promise, work back from what must be available together to who can allocate it and on what terms ([B.1.2 §4.3](https://fpf.tools/B.1.2:4.3)). If it depends on independent choices, ask whether the participants could select a working combination on what each could know in time ([C.32.LCA §4.4](https://fpf.tools/C.32.LCA:4.4)). A supplier may have made that choice for them. Keep the wording at the strength of the supported comparison. Retain the source phrase beside the replacement only when that comparison is needed.
 
@@ -136,7 +136,7 @@ If the result is a promise, work back from what must be available together to wh
 | Several changes in one work or flow | `A.3.4` for each independently identified change | a composite transformation, transformation parthood, holonhood, or atomism without a composition governor |
 | Mathematical emergence, scale, coarse-graining, graph, morphism, benchmark, or MSPD expression | Apply the mathematical rule and subject pattern to the recovered claim; an adequate calculation can finish. For a claim about what was modelled, try varying states that the model groups together. If the claim could change, look for evidence that distinguishes them (§§5.2, 10). Use `C.29` for a remaining representation-choice, correspondence, transfer or reliance question. | ontology by mathematical spelling |
 | Metric or benchmark mirage | Identify the characteristic or benchmark and its measurement or evaluation rule, retaining the source and correspondence grounds the inference uses. Apply `A.10` for a needed source-to-use account and `C.29` for a remaining mathematical representation or transfer question. | MHT or system admission |
-| Collection or collective wording mixed with emergence, MHT, or synergy | First recover membership, collection-as-whole, acting collective, characteristic of the whole, or MHT | collection admission by B.2.P |
+| Collection or collective wording mixed with emergence, MHT, or synergy | Distinguish membership, a collection as a whole, an acting collective, a characteristic of the whole and MHT (§§4.3–4.4). For joint action, distinguish actual contributions, the need to work together and an advantage over working separately (§4.1) | collection admission by B.2.P |
 | Model-use or model-comparison claim | C.2.1:4.0.3 distinguishes a claim-bearing episteme from a physical specimen or observed performance used as a model. Recover the modeled entity, operation or observation, and grounds for the inference under the subject Method. Use B.5.MR for refinement or abstraction between models. | reidentification of the modeled holon merely because the model changed |
 | Publication, dashboard, theory-text, or report claim | `C.2.1` for episteme identity and content; `E.17` for a needed publication face; `E.24.PUB` for publication, availability, expression or carrier distinctions; `C.30.AD` for an architecture-description question; a source-use pattern for the corresponding source claim | in-life whole by description alone |
 
@@ -209,7 +209,7 @@ What changed in the function, the functional view, the method or its performance
 
 Two teams report “Together we generated a method neither team could produce alone.” Which team supplied operations? Who knew which combinations to try? The reported success leaves the separate alternatives open (§4.1).
 
-If a supplier chose the parts, assembly alone leaves selection untested. For combinations of two methods, test whether the available information permits joint selection (C.40 §4.11.3). To see whether the teams devised a rule themselves, recover the attempt before anyone showed them one. Can they devise one? Give them a fresh combination problem with the usual means of working together. Check whether the task or the available help already supplies the choice in question. Observe the attempt while that choice is still open. Check whether their rule works on another combination.
+If a supplier chose the parts, assembly alone leaves selection untested. For combinations of two methods, test whether the available information permits joint selection (C.40 §4.11.3). To see whether the teams devised a rule themselves, recover the attempt before anyone showed them one. Can they devise one? Look first at their work on other combinations with the usual means of working together. Did the task or the help already supply the choice? If the answer about their ability still matters and remains open, observe them on a fresh problem while that choice is theirs. To assess the rule itself, apply it to the choices allowed on each order it is meant to cover. One incompatible combination it can produce defeats a guarantee.
 
 Return to the claim about functioning. Use A.6.F, A.2.2, C.16, A.3.4, C.30.TFS-REL, A.15 or the relevant architecture pattern. Use B.2.4 only if the change raises a question about which whole to identify.
 
@@ -274,7 +274,7 @@ If the use requires a composite transformation and no governor supplies constitu
 
 Recovering the claim takes an extra step. A broad claim may turn out to hold only under specific conditions. Use old labels only as cues or quotations until the thing or claim and its pattern are identified.
 
-The benefit is a single place to clarify the wording. B.2 and its specializations address whole identity. Claims about collections, capabilities, functioning, characteristics, architecture, mathematical results, evidence and publications remain with their subject patterns.
+You can distinguish the claims a phrase could express and check which the evidence warrants. Joint success, for instance, can leave open both the need to work together and any advantage over working separately. Compare the alternatives available to each party (§4.1). B.2 and its specializations address whole identity. Claims about collections, capabilities, functioning, characteristics, architecture, mathematical results, evidence and publications remain with their subject patterns.
 
 ### B.2.P:9 - Rationale
 

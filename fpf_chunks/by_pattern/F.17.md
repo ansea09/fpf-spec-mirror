@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.17.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.17 — Make a Settled Naming Decision Recoverable for Reuse (Unified Term Sheet)"
-line_start: 151442
-line_end: 152621
+line_start: 151898
+line_end: 153077
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -330,11 +330,11 @@ Use these checks before citing a row outside its immediate sheet.
 | UTS-SCR-12 | The row states the exact scheme, receiving use, and reader breadth actually checked; a narrow row claims neither universal nor corpus-wide reuse. |
 | UTS-SCR-13 | C.2.1 row succession and E.24.PUB availability are independently recovered; row, edition relation, publication occurrence, form, carrier, rendering Work, and upload Work stay distinct. |
 
-A row succeeds when intended readers can recover the correct naming decision, governed value, and applicable defining or constraining rule for the declared use, and distinguish any grounded excluded use. Schema conformance and maintenance aids such as row counts, label uniformity and stable identifiers do not establish that recovery.
+For each intended use, follow the citation from the terms, conventions and access available to the intended readers (§6). Derive which naming decision, governed value and defining or constraining rule apply. Try another reading their sources allow. If it changes any of these answers or permits a grounded excluded use, restore the missing distinction. Actual recovery by a particular reader is a separate claim. Schema conformance and maintenance aids such as row counts, label uniformity and stable identifiers do not establish that recovery.
 
 ### F.17:11 - Regression and stability rules
 
-For the change itself, recheck affected rows and dependent uses. Include changes in what readers need to establish, who the readers are, what they can access and what the publication rules call for (§6), even with unchanged labels. A separately required examination keeps its own scope (F.15 §15).
+For the change itself, recheck affected rows and dependent uses. Include changes in what readers need to establish, who the readers are, what they can access and what the publication rules call for (§6), even with unchanged labels. A separately required examination keeps its own scope (F.15 §15). If the entry and its references already support a conflicting reading that changes the work, reopen the affected decision now. Repeated misreadings in actual use can also reveal a problem even where the wording has only one warranted reading.
 
 | Rule | Trigger | Response when triggered |
 | --- | --- | --- |
@@ -1152,7 +1152,7 @@ F.17 blocks table-bias: a row does not make the named object real, global, reusa
 | Borrowed locality label as Tech name | Imports one tradition's commitments into the row and hides the effective interpretation basis. | Recover the governed value and scheme-based cell; select the designation under F.18 and cite an actual F.9 Bridge only when its separate predicate and use conditions hold. |
 | Basis by source title | Replaces the exact cell and actual basis relation with a file or citation. | Recover the cell and two-participant basis relation; keep source-unit and publication facts separate. |
 | Row as publication | Treats table presence, rendering, upload, form or carrier alone as availability. | Establish E.24.PUB availability for the selected row edition, audience and bounded use through its expression and carrier; include reusable-form conformance when needed. |
-| Block as ontology or completeness proof | Treats navigation as subtype structure or row count as value evidence. | Keep blocks optional and judge the exact row use through reader recovery and blocked-use avoidance. |
+| Block as ontology or completeness proof | Treats navigation as subtype structure or row count as value evidence. | Keep blocks optional and trace each citation to its governing rule and check what excludes the disputed use (§10). |
 | Row without its defining or constraining pattern | Lets F.17 govern the named object. | Point to the pattern that defines or constrains the value or stop the public-row path. |
 
 ### F.17:14 - Closure conditions
@@ -1222,7 +1222,7 @@ Constrains: every public, Core-facing, durable, or cross-local term row that cit
 
 ### F.17:17 - Didactic distillation
 
-Recover the governed value and settle only the name needed for the use. If readers need a durable route, make a row that leads back to the naming decision, exact local sense and defining rules. Revisit the row and its dependent uses when those grounds change; establish publication availability separately.
+Recover the governed value and settle only the name needed for the use. Try the later citation with the references readers will have (§6). Reuse them if they supply what the citation must convey and meet the rules for that use. Where readers need a term row, check the existing row or supply one that leads back to the naming decision, exact local sense and defining rules. Revisit the row and its dependent uses when those grounds change; establish publication availability separately.
 
 When a name evokes a familiar picture, record which interpretation led to its selection and which competing reading would change the recipient’s work. For *holon scale*, extent may suggest a larger whole. Identify the proposed part and the whole. Use the rule for that kind of whole to find and check the connection that makes this a part of it (A.1 §§4.2.1–4.3). A method can include an alternative before anyone uses it. For a particular performance, trace a contribution back to its source and check whether the job included that work or used its result from outside. A reader looking up the name should be able to get back to those grounds even if the system is represented in a table.
 

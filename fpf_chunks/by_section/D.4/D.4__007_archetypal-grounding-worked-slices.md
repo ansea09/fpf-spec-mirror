@@ -6,12 +6,12 @@ section_id: "D.4:4"
 section_title: "Archetypal Grounding (Worked Slices)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.4/D.4__007_archetypal-grounding-worked-slices.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "D.4 — Ethical Mediation and Decision Use"
   - "D.4:4 — Archetypal Grounding (Worked Slices)"
-line_start: 114447
-line_end: 114507
+line_start: 114900
+line_end: 114960
 dependencies:
   - "A.1.CSD"
   - "A.10"
@@ -48,7 +48,7 @@ Suppose a board authorized a trial confined to volunteers and accepted the remai
 
 **Example of a conflict introduced by the proposed means.** Colleagues need to find a specialist willing to answer a question. Staff want control over what others learn about their appointments. One proposal publishes full calendars across the organization. Turning the service off protects the details but leaves colleagues to find help on their own.
 
-**Which part of this proposal matters to whom?** Suppose most requesters want to know when they can ask for help. The designers took this as support for publishing calendars. A few specialists strongly object. Ask what they fear disclosing. It turns out that the calendars also identify people they are meeting. Some visitors never use the service and took no part in the consultation. Suppose visitors can ask in advance to have an appointment withheld. They have to identify the visit in a message to a shared mailbox that the same colleagues can read. The objection itself would expose them. [Can we protect the visitors without asking them to identify themselves?](https://fpf.tools/D.7:4.1) Arrange a private way to hear from them. Show the requesters and specialists a version that gives times alone. Would knowing when someone has no meeting be enough?
+**Which part of this proposal matters to whom?** Suppose most requesters want to know when they can ask for help. The designers took this as support for publishing calendars. A few specialists strongly object. Ask what they fear disclosing. It turns out that the calendars also identify people they are meeting. Some visitors never use the service and took no part in the consultation. Suppose visitors can ask in advance to have an appointment withheld. They have to identify the visit in a message to a shared mailbox that the same colleagues can read. The objection itself would expose them. [Can we protect the visitors without asking them to identify themselves?](https://fpf.tools/D.7:4.1) Arrange a private way to hear from them. Try keeping the same free times and changing whether the specialist will take questions. Could someone seeing those times alone tell when to ask? Show the proposal to requesters and specialists to learn how they would use or judge it if that remains in question.
 
 A free hour can be reserved for other work. What the requester needs is an offer to take questions (§2.1.1). Suppose specialists are willing and authorised to set aside consultation hours. The service shows just those offers. Booking or cancelling a private visit leaves the offers unchanged. The same information reaches the requester either way, even for visitors who never learn about the service. Check other routes to the calendar before relying on this protection. A public copy showing the names would defeat it.
 

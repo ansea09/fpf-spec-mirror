@@ -6,12 +6,12 @@ section_id: "A.7.CP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.7.CP/A.7.CP__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.7.CP — Constructive-Premise Compact and Reasoning-Basis Use"
   - "A.7.CP:4 — Solution"
-line_start: 30975
-line_end: 31066
+line_start: 31240
+line_end: 31331
 dependencies:
   - "A.7"
   - "A.7.1"
@@ -111,9 +111,9 @@ The same claim can have different postures in different Work or for different re
 #### A.7.CP:4.4 - Use the cheapest truthful path
 
 1. Name the reasoning work and each receiving claim, decision, comparison, or other claim-bearing result it is forming.
-2. For each result, find the steps that support it. Which claims did the performer use to justify those steps? For earlier work, check the argument as made at the time or ask the performer how they reached that result. Match the premises used to the compact claims in the applicable edition. Cite a claim’s ID only if you can establish that the performer relied on that claim for this result. Leave uncertain uses open even if the same claims could justify the result now.
+2. For each result, find the steps that support it. Which claims did the performer use to justify those steps? For earlier work, trace the inference in the argument as made at the time. If the evidence still allows different accounts of a use you need to establish, ask the performer about that step and compare the reply with the earlier work. Match the premises used to the compact claims in the applicable edition. Cite a claim’s ID only if you can establish that the performer relied on that claim for this result. Leave uncertain uses open even if the same claims could justify the result now.
 3. For the same Work, distinguish uses by basis claim and receiving result (including editions), posture, any difference in use scope and maximal continuous interval of reliance.
 4. Name `reasoningUseScope` wherever the scope differs from the receiving claim’s. Add `modelUseStructureRef` only for an independently selected structure that changes interpretation.
 5. Keep evidence, currentness, source use, kind admission, subject construction, work method, and result governance with their subject patterns.
-6. Stop when every load-bearing receiving result points to its premise-use occurrences. If the history cannot be recovered, say which use remains in doubt and what that prevents you from claiming (§4.2). Do not inspect unused compact entries.
+6. Stop when every load-bearing receiving result points to its premise-use occurrences. If the history cannot be recovered, say which use remains in doubt and what that prevents you from claiming (§4.2). While matching a premise, compare candidate entries by what the inference draws from them. Stop once the reliance is clear or the available evidence gives out. No further survey of the compact is needed.
 

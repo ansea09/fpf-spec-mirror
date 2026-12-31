@@ -6,12 +6,12 @@ section_id: "C.40.OC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OC/C.40.OC__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.40.OC — Characterize a Subject for a Possible Change"
   - "C.40.OC:5 — Archetypal Grounding"
-line_start: 106082
-line_end: 106115
+line_start: 106425
+line_end: 106458
 dependencies:
   - "C.11.CRC"
   - "C.16"
@@ -32,7 +32,7 @@ Observations of past handoffs support judgements about explanation quality and w
 
 Mira compares two independent reviews of the same incident. Both reviewers found the same gap and gave the same explanation. For one, an earlier message had already named the missing check. The other identified it before seeing the message. The trainer had given both reviewers a file whose title singled out the suspect reference. That choice could have suggested the comparison even to the reviewer who worked before the message. To learn who noticed the need unaided, Mira needs evidence about the first attempts and the help then available (§4.2). If the timing has been lost, a fresh incident can show what someone can do now. Neither handoff establishes readiness for a future management role (§4.8).
 
-What if a successor must devise a check for the second incident class? In the old files, the source always agreed with the model’s citation. Reading either gave the same answer. Can the successor arrange a permitted trial in which the cited passage ceases to support the claim while the citation and the model’s answer stay fixed? Someone who checks the passage could then detect a gap that someone checking only the presence of a citation would miss. If only the old verdicts remain, can the successor obtain suitable material elsewhere or construct it anew? To find out who devised the comparison, recover who first proposed the change and what help they had already received ([OCE.18 §4.3](https://fpf.tools/OCE.18:4.3)).
+What if a successor must devise a check for the second incident class? In the old files, the source always agreed with the model’s citation. Reading either gave the same answer. Keep the citation and the model’s answer fixed. Could the cited passage fail to support the claim? Trace what would let the successor construct or obtain such a comparison and check the passage with the access they will have. Someone who checks the passage could then detect a gap that someone checking only the presence of a citation would miss. If only the old verdicts remain, can the successor obtain suitable material elsewhere or construct it anew? To find out who devised the comparison, recover who first proposed the change and what help they had already received ([OCE.18 §4.3](https://fpf.tools/OCE.18:4.3)).
 
 #### C.40.OC:5.2 - Organization without one maturity score
 

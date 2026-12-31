@@ -6,12 +6,12 @@ section_id: "C.32.LCA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.LCA/C.32.LCA__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
   - "C.32.LCA:4 — Solution"
-line_start: 87925
-line_end: 88283
+line_start: 88227
+line_end: 88585
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"
@@ -27,7 +27,7 @@ Construct the arrangement from the result and its causal dependencies, then comp
 
 **What can we still change in time?** [Can we steer the process with the means we have?](https://fpf.tools/C.43:4.9) If a new plan would come too late, [find what the regulator can correct between updates](https://fpf.tools/C.43:4.1.5). Check which decisions can stay local and which need agreement beforehand ([C.43 §4.7](https://fpf.tools/C.43:4.7)). If the available rules and actions suffice, the arrangement can stand. If information, timing, allocation, means or interaction prevent that response, construct alternatives here. Bring the attainable effects and costs back to the choice of continuation.
 
-**Can we switch to the new arrangement?** [What starting state does the successor need](https://fpf.tools/C.43.CT:4.3) if it cannot tell which update just ran? [Follow the commands still on the way](https://fpf.tools/C.43.CT:4.4). If the decision to let go must precede confirmation, [what works on both acceptance and refusal](https://fpf.tools/C.43.CT:4.5)? Where the transfer fails, what must the design provide before the switch?
+**Can we switch to the new arrangement?** When observations change, check whether each participant can still choose in time and the team can still succeed together. Test the jobs promised, or use §§4.4.1–4.4.3 to compare whole families of guarantees and find which combinations of receivers you could adapt. [What starting state does the successor need](https://fpf.tools/C.43.CT:4.3) if it cannot tell which update just ran? [Follow the commands still on the way](https://fpf.tools/C.43.CT:4.4). If the decision to let go must precede confirmation, [what works on both acceptance and refusal](https://fpf.tools/C.43.CT:4.5)? Where the transfer fails, what must the design provide before the switch?
 
 **The control architect’s long mantra.** What must still be possible, and until when? → Work back to when an intervention could still have its effect. → Who could tell in time which action to take? Who can carry it out? → What can we settle in advance? Which choices can we leave to those doing the work? → Follow the choices forward together, starting with what the proposal itself sets in motion. → Which limit or commitment could the combined actions violate? → What would moving the decision, the signal or the means change? → Which arrangement can we put into use while meeting our existing commitments?
 
@@ -253,7 +253,7 @@ A decision does not necessarily authorize its recipient, and a request does not 
 
 **Who is relying on the proposal already?** Trace the first estimate or request to any action it can start, including a reservation, a refusal of other work or a promise passed on. Follow each of those changes in turn. Compare the time gained with the cost of undoing them and the opportunities that could be lost for good. Return those consequences to [the choice of plan](https://fpf.tools/C.43:4.1.1).
 
-When the proposal changes, start with the first decision that would differ. What has already taken effect? What remains binding? For each dependent choice, find who can still revise it and when the revision must reach them. Use the commitments made and resources held to find those affected, including people who never received the original message. Establish which instruction applies and whether it will be understood and acted on. Where reliance is uncertain, seek confirmation or find a continuation that works either way. Recalculate with the actions and releases that can actually take effect.
+When the proposal changes, start with the first decision that would differ. What has already taken effect? What remains binding? For each dependent choice, find who can still revise it and when the revision must reach them. Use the commitments made and resources held to find those affected, including people who never received the original message. From the instructions each participant can have in time and the rules for using them, work out which actions they allow or require. If more than one response remains possible, check whether the plan works across them. Where it matters which instruction someone understood or acted on, use available records or seek confirmation in time. If reliance remains uncertain, find a continuation that works either way or leave the affected result open. Recalculate with the actions and releases that can actually take effect.
 
 Connect the proposed exchange to effective action. Identify who can request the result, who can commit the affected means, who can perform the work, and who can accept or return its result. For the needed contribution, state the supplied result, usable inputs, scope, time window, acceptance conditions and response to refusal or failure. A participant's right to choose an action and another participant's commitment to carry it out are distinct conditions; either can be missing.
 

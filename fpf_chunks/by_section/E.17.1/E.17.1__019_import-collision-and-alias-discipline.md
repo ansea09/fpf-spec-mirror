@@ -6,12 +6,12 @@ section_id: "E.17.1:18"
 section_title: "Import Collision and Alias Discipline"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.1/E.17.1__019_import-collision-and-alias-discipline.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.17.1 — Viewpoint Bundle Library - Reusable Viewpoint Reference Bundles"
   - "E.17.1:18 — Import Collision and Alias Discipline"
-line_start: 132652
-line_end: 132662
+line_start: 133113
+line_end: 133123
 dependencies:
   - "A.16.0"
   - "A.22"
@@ -38,7 +38,7 @@ keywords:
 ### E.17.1:18 - Import Collision and Alias Discipline
 
 #### E.17.1:18.1 - A family designator is not a synonym bag
-An ordinary family designator does not mean that all member viewpoints are interchangeable labels for one concern. One declaration states that this reviewed family of viewpoints is intended to recur together. Authors should keep the family designator distinct from each member.
+An ordinary family designator does not mean that all member viewpoints are interchangeable labels for one concern. A declaration groups viewpoints for a recurring purpose. Some questions may call for alternatives and others for several members together (§4.3). Authors should keep the family designator distinct from each member.
 
 #### E.17.1:18.2 - Import collision rule
 When two imported bundles contribute viewpoints with overlapping lexical names, preserve the originating viewpoint designators and catalogue provenance rather than silently merging the members. That lets readers trace each member, provided its source edition resolves. It does not show that the local senses correspond or that either member may substitute for the other.

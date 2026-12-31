@@ -6,12 +6,12 @@ section_id: "C.40.OD:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OD/C.40.OD__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.40.OD — Construct and Continue Open-Ended Development"
   - "C.40.OD:5 — Archetypal Grounding"
-line_start: 107808
-line_end: 107849
+line_start: 108151
+line_end: 108192
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.CD"
@@ -42,7 +42,7 @@ Averaging the estimates for the two incompatible plans would still leave the lea
 
 The specialist settles what the records mean within the agreed scope. With that answer the lead can decide what to promise now. On another project, who will notice the need to reopen the question before a commitment? That is the judgement the company wants its leads to develop.
 
-Apply [§4.8](https://fpf.tools/C.40.OD:4.8). A table that already flags replacements can let the lead correct the total. If she lacks the flags next time, can she derive them from the source identifiers and the rule for revisions? Give her access to the permitted records and the rule, with no flags. Before naming any particular discrepancy, observe what she chooses to compare. Suppose she looks for two exports of the same order, predicts what should happen to the total on replacement and checks the result. Now withdraw access to all but the final export. If the earlier amount has disappeared, she may still know **how** to make the comparison while lacking the means. To support the next attempt, arrange to preserve the relevant histories or a way of recreating the change ([§4.9](https://fpf.tools/C.40.OD:4.9)).
+Apply [§4.8](https://fpf.tools/C.40.OD:4.8). A table that already flags replacements can let the lead correct the total. Without the flags, take each later entry and use the identifiers and the source rule to work out whether it replaces an earlier one and, if so, which. If the permitted records fit both a new entry and a replacement that would change the total differently, they cannot settle the choice. To establish whether the lead notices the need for this comparison, look for what she did with the records and the rule before anyone supplied flags or named a discrepancy. If that remains in doubt and matters, observe her choice under those conditions. Suppose she looks for two exports of the same order, predicts what should happen to the total on replacement and checks the result. Now withdraw access to all but the final export. If the earlier amount has disappeared, she may still know **how** to make the comparison while lacking the means. To support the next attempt, arrange to preserve the relevant histories or a way of recreating the change ([§4.9](https://fpf.tools/C.40.OD:4.9)).
 
 #### C.40.OD:5.2 - Preserve the construction under materially different conditions
 

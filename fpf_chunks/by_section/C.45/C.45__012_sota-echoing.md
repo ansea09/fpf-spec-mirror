@@ -6,12 +6,12 @@ section_id: "C.45:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.45/C.45__012_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.45 — Design How Signs Guide Thought and Action"
   - "C.45:11 — SoTA-Echoing"
-line_start: 112416
-line_end: 112453
+line_start: 112759
+line_end: 112796
 dependencies:
   - "A.15.11"
   - "A.16.1"
@@ -39,7 +39,7 @@ keywords:
 
 [Levenchuk's 2003 proposal](https://ailev.ru/88102.html) extends programming beyond words. **Adopt** that scope where interpretation guides an operation (§4.1). Direct physical effects need their own account. His [later account of modelling expertise](https://ailev.ru/1674390.html) asks how to develop the means of modelling themselves. Section 4.7 returns from a recurring omission to the way of observing and teaching. His [critique of “system levels”](https://ailev.ru/1817560.html) motivates the question in §5.2. That application explains a design, not a measured response to the change of terms.
 
-**Adopt** [Peirce's relation between sign, object and interpretant](https://plato.stanford.edu/entries/peirce-semiotics/). In §4.1 an observed action can help us investigate an interpretation without exhausting it. [Vygotsky on the instrumental method](https://www.marxists.org/archive/vygotsky/works/1930/instrumental.htm) shows why one may equip oneself with signs. [Lotman on self-communication](https://philologos.narod.ru/lotman/autokomm.htm) gives a reason to vary the code even with the same message and reader. **Adapt** both in §4.1. If changing the arrangement supplies new evidence too, test separately what the reader can now do with the old information.
+**Adopt** [Peirce's relation between sign, object and interpretant](https://plato.stanford.edu/entries/peirce-semiotics/). In §4.1 an observed action can help us investigate an interpretation without exhausting it. [Vygotsky on the instrumental method](https://www.marxists.org/archive/vygotsky/works/1930/instrumental.htm) shows why one may equip oneself with signs. [Lotman on self-communication](https://philologos.narod.ru/lotman/autokomm.htm) gives a reason to vary the code even with the same message and reader. **Adapt** both in §4.1. If changing the arrangement supplies new evidence too, set that evidence aside and derive which steps the new arrangement permits with the old information alone (§4.1).
 
 [Goodwin's professional vision](https://thehangedman.com/teaching-files/ccc/goodwin-vision.pdf#page=2) connects professional classification, highlighting and the arrangement of material representations. [Kirsh and Maglio](https://adrenaline.ucsd.edu/kirsh/Articles/CogsciJournal/DistinguishingEpi_prag.pdf) show why changing the world may help one think. **Adapt** both in §4.3. Before adding another annotation try juxtaposing what the worker already manipulates. If that makes the comparison easy but nobody initiates it, change the condition for finishing (§5.2). If the physical arrangement alone forces a result, explain that part by its physical action.
 
@@ -69,5 +69,5 @@ OpenMeta's [proposed # sign](https://openmeta.org/discussion/9286) left room for
 
 [Yang and colleagues](https://proceedings.mlr.press/v306/yang26al.html) investigate competing task representations in particular language models. [Hua and colleagues](https://aclanthology.org/2025.emnlp-main.1006/) examine how evaluation contributes to apparent sensitivity to wording. **Adapt** the contrast between instructions and demonstrations and the check on judging the same answers (§4.8). Where scoring alone explains a difference, changing the prompt would spend effort on the wrong process. A changed action can warrant changing the design without identifying a neural mechanism.
 
-[Wemyss and van Kampen, §VI.B, Table IV](https://eprints.teachingandlearning.ie/id/eprint/3850/1/Wemyss%20and%20van%20Kampen%202013.pdf#page=9) found that many students who could calculate a slope and recognise constant speed still missed the value of the speed. [Calais and colleagues, §§3–5 and 8](https://aclanthology.org/2025.findings-acl.656.pdf) compare language models solving word problems and mathematical formulations supplied to them. **Adapt** the separation of tasks in §§4.3 and 5.2. Check what the agent can do with the quantities already identified and what they can recover in the work. Giving the formulation can also give away part of the modelling. Test the transfer afresh for the intended readers and their tools.
+[Wemyss and van Kampen, §VI.B, Table IV](https://eprints.teachingandlearning.ie/id/eprint/3850/1/Wemyss%20and%20van%20Kampen%202013.pdf#page=9) found that many students who could calculate a slope and recognise constant speed still missed the value of the speed. [Calais and colleagues, §§3–5 and 8](https://aclanthology.org/2025.findings-acl.656.pdf) compare language models solving word problems and mathematical formulations supplied to them. **Adapt** the separation of tasks in §§4.3 and 5.2. Check what the agent can do with the quantities already identified and what they can recover in the work. Giving the formulation can also give away part of the modelling. For the intended readers, trace the calculation back to the observations they can match with their tools (§4.3). If the question is how they actually transfer the method, check their work under those conditions (§4.8).
 

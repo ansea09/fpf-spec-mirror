@@ -6,12 +6,12 @@ section_id: "E.11.FIND:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.FIND/E.11.FIND__012_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.11.FIND — Find a Pattern for Your Work"
   - "E.11.FIND:11 — SoTA-Echoing"
-line_start: 128299
-line_end: 128310
+line_start: 128760
+line_end: 128771
 dependencies:
   - "B.5.PI"
   - "E.11"
@@ -23,7 +23,7 @@ keywords:
 
 ### E.11.FIND:11 - SoTA-Echoing
 
-**Which question earns another search?** [Byström and Kumpulainen (2020)](https://doi.org/10.1016/j.ipm.2019.102065) relate the work to the search and distinguish parallel information needs. Hence the return to each required use in §4. [Lee et al., *Not All Information Is Worth Asking For*, §3.3 (2026 preprint)](https://arxiv.org/pdf/2610.32181) compare the decision value of further evidence with its cost. Their DIVA-DP variant values a check that helps only in combination with later ones. Use that comparison when the choices and possible checks are known. Where the action, the supplier or a further use is still to be discovered, start by trying the handover. Allow for a small inquiry to reveal a choice you did not know you had (§§4.1–4.2). Neither result predicts how often a reader here will benefit.
+**Which question earns another search?** [Byström and Kumpulainen (2020)](https://doi.org/10.1016/j.ipm.2019.102065) relate the work to the search and distinguish parallel information needs. Hence the return to each required use in §4. [Lee et al., *Not All Information Is Worth Asking For*, §3.3 (2026 preprint)](https://arxiv.org/pdf/2610.32181) compare the decision value of further evidence with its cost. Their DIVA-DP variant values a check that helps only in combination with later ones. Use that comparison when the choices and possible checks are known. Where the action, the supplier or a further use is still to be discovered, work back from what the next person would need (§4.1). Allow for a small inquiry to reveal a choice you did not know you had (§§4.1–4.2). Neither result predicts how often a reader here will benefit.
 
 **Can I use a prepared route?** [Kampffmeyer and Zschaler’s design pattern intent ontology](https://steffen-zschaler.de/assets/pdf/models07_dpio.pdf) supports selection by problem. [Zdun’s pattern language grammars](https://doi.org/10.1002/spe.799) connect choices to permissible continuations and quality effects. [Weigold et al., *Pattern Views*, §§2–3](https://doi.org/10.1007/978-3-030-64846-6_6) connect patterns across languages. Use such routes where their distinctions fit. When the recipient changes, the same route can remain available while the reason for following it disappears. Section 4.2 asks what the current decision depends on, including contributions the view doesn’t represent.
 

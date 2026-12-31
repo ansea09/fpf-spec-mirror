@@ -6,12 +6,12 @@ section_id: "C.32.MWA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA/C.32.MWA__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.MWA — Synthesize an Architecture Account of Methods and Their Use"
   - "C.32.MWA:4 — Solution"
-line_start: 90693
-line_end: 90789
+line_start: 90995
+line_end: 91091
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -49,11 +49,11 @@ Use as much of the mantra as the job requires. At the first blocked step, distin
 
 A discipline can describe one reusable method. If the decision calls for comparing several, recover what makes each one applicable. Call them a family when the grouping matters and its basis can be stated. A family catalogue may compare many methods. A.3.2 identifies a MethodDescription by the one Method it describes and what it says about doing it. To put a way into use, trace what the recipient is trying to do or establish. If someone requested a particular result, check what receiving it would let them do. Compare the inputs, skills, time and access each method needs with what the performer has or can obtain in time. Check which methods could supply the missing contribution and which settings each allows (A.3.1:4.7–4.8). For several suitable methods, compare what they let you achieve here, the help and resources they need and the risks they leave (C.11 §4.2). If none fits, locate where each alternative falls short. Could a change in provision make an existing method usable?
 
-If you must observe an unaided choice, do so before helping. For a missing operation, try a sample, a manual calculation or a temporary service in its place. If someone tried it, check what the recipient or next step actually used. If the task ends with establishing a fact, work back from what would warrant the answer (A.3.1 §4.1). Try withholding one contribution in thought, or several together if they can replace one another. Look for an available action that leaves the same effect, even as a by-product. If you have a failed attempt, look for a useful effect along the way. Could you use it before it disappears or make it last until the next step? If all you have is a request, try the proposed use with the means already available. For a factual question, try to justify an answer from the evidence in hand. Compare what you can get this way with what the recipient still needs. Look for an operation you can try that supplies even part of the difference ([C.39.INV §§4.1–4.3](https://fpf.tools/C.39.INV:4.1)). Try the revised method from the original starting point without the temporary help (C.39).
+To establish what the instructions leave for the performer to choose, follow the steps with the means and knowledge they can count on. To find out what the performer chose unaided, look for earlier work showing what help was available and used. If a fresh observation matters, observe before helping. For a missing operation, try a sample, a manual calculation or a temporary service in its place. If someone tried it, check what the recipient or next step actually used. If the task ends with establishing a fact, work back from what would warrant the answer (A.3.1 §4.1). Try withholding one contribution in thought, or several together if they can replace one another. Look for an available action that leaves the same effect, even as a by-product. If you have a failed attempt, look for a useful effect along the way. Could you use it before it disappears or make it last until the next step? If all you have is a request, try the proposed use with the means already available. For a factual question, try to justify an answer from the evidence in hand. Compare what you can get this way with what the recipient still needs. Look for an operation you can try that supplies even part of the difference ([C.39.INV §§4.1–4.3](https://fpf.tools/C.39.INV:4.1)). Try the revised method from the original starting point without the temporary help (C.39).
 
 A description or demonstration may give the performer what is needed to try it. E.23.CDI:4.2.1 addresses acquiring the capability or obtaining continuing support. A.15.5 tests readiness for the particular job, and A.15.1 identifies its actual performance. Follow the work as far as the question requires. Establish what it produced, whether it reached the recipient, what the recipient did with it and what changed when those facts are at issue. A catalogue may exist before anyone receives it. A.6.P.WMR helps recover the particular relation when “result” leaves it open. If an accepted problem formulation is the starting point, E.18.1 carries its relevant claim to the particular decision that needs it. When teaching, show how each contribution depends on the preceding results it uses. In practice, begin with the gap that matters. An observed failure can take the practitioner back to the choice of a method, the help required or an unmet condition of the job.
 
-#### C.32.MWA:4.1 - Eight actions
+#### C.32.MWA:4.1 - Eight actions to explain how methods, performers and support work together
 
 1. **Choose an entry.** For a claim about performed Work, start with an identified occurrence and recover its A.13 and A.15.1 grounds. For a claim about what can already be obtained, check the applicable agreement, qualification, access and availability. For a proposed organization of Method use, start with the intended use or WorkPlan and identify what must become effective. An approval can settle a design obligation before the first use. To establish performance or its effect, recover evidence for that claim.
 2. **Name the subject and participants.** State the subject under discussion (`EntityOfConcern`) and the kinds of the participants before classifying rows or positions. A source word such as *practice*, *layer*, *role*, *model*, or *provider* does not settle those kinds.
@@ -88,8 +88,8 @@ Use a table, diagram, formula or prose in which practitioners can find the relat
 **Should practitioners have to maintain a common account to use the methods together?** Start from the decisions they have to make together and the knowledge each needs to revisit separately. Try different boundaries:
 
 1. Keep the guidance together where one revision must consistently change several instructions.
-2. Maintain parts independently. What would let a reader find and use compatible parts?
-3. Use existing general guidance and the original domain sources directly. Can practitioners make the missing connections themselves?
+2. Maintain parts independently. From each starting instruction, follow its references and the access rules in force at the time of use. Can practitioners identify a compatible version of every part they need before they rely on it?
+3. Use existing general guidance and the original domain sources directly. Starting with the preparation the guidance assumes, derive the next joint judgement from the sources. Which correspondence or operation, if any, would practitioners have to invent?
 4. Supply a common explanation of just those connections while the sources continue to develop separately.
 
 Compare the arrangements that could serve the recurring work. For each, establish what a practitioner can first accomplish, who could maintain it, and what would be hidden or duplicated. A binding access condition can rule one out. Return to the division if the cost of keeping the accounts usable together defeats the saving from separate maintenance. [How this affects the choice of a publication](https://fpf.tools/C.32.MWA:5).
@@ -126,7 +126,7 @@ With a fixed order and additive costs, does reaching the same point always leave
 
 #### C.32.MWA:4.4 - Stop, lower, and reopen
 
-Stop when the short synthesis identifies the entry, selected structures and relations, consequential correspondences and losses, any conflict or moved burden, and the supported conclusion or next useful action. Include different alternatives when the receiving question needs a comparison; an adequate account or retained arrangement can finish without inventing another option. Add a view only when it can change the answer or its grounds.
+Stop when the short synthesis identifies the entry, selected structures and relations, consequential correspondences and losses, any conflict or moved burden, and the supported conclusion or next useful action. Include different alternatives when the receiving question needs a comparison; an adequate account or retained arrangement can finish without inventing another option. Check that the recipient can recover and use the answer and its grounds (§4.2). Where a connection is missing or hard to follow, revise the account or add a view that makes it usable.
 
 Limit the conclusion that lacks its grounds. For performed work, identify the occurrence. For a right, booking or other effective provision, check its terms and availability. For a proposed arrangement, recover the intended use and what is still needed for it to work. Keep the other supported conclusions and obtain the particular missing source when the requested finding, its justification or the decision depends on it.
 

@@ -6,12 +6,12 @@ section_id: "A.6.S:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.S/A.6.S__011_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.S — TargetSignature and optional ConstructorSignature - demand-driven signature engineering"
   - "A.6.S:9 — Consequences"
-line_start: 29755
-line_end: 29762
+line_start: 30018
+line_end: 30025
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -44,5 +44,5 @@ keywords:
 
 **Costs.** A project must decide whether reusable constructor content is needed by a named receiving use instead of opening a standard package automatically. When it is needed, maintaining another signature costs attention. The mitigation is the named-receiver test and a declaration containing only the vocabulary and laws that receiver reuses.
 
-**Adoption test (informative).** Ask three questions in order: What signature claim or change is current? Does that direct account answer the use? Which named receiver, if any, needs reusable constructor vocabulary and laws? A valid adoption result may contain one TargetSignature and one ordinary revision sentence, with no ConstructorSignature.
+**Adoption test (informative).** What signature claim or change is current? For a proposed rule, can users still obtain what the declaration offers and exercise the choices it leaves to them (§4.1)? Does the direct account answer the question at hand? Which named receiver, if any, needs reusable constructor vocabulary and laws? A valid adoption result may contain one TargetSignature and one ordinary revision sentence, with no ConstructorSignature.
 

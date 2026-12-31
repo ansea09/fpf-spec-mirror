@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.22.CGUS.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.22.CGUS — Which Continuations Are Available? — Constraint-Governed Unfolding Structure (CGUS)"
-line_start: 46148
-line_end: 46517
+line_start: 46417
+line_end: 46786
 dependencies:
   - "A.10"
   - "A.15"
@@ -222,7 +222,7 @@ An ordinary explanation keeps the subject designated by its claims. When its epi
 
 After qualification, a whole-structure description may describe loci, bindings, relations, constraints, potential branches, case results, and relevant omissions. A separate demonstrative slice may show one traversal for a declared teaching or comparison use. That slice is a C.2.1 episteme: its claim content, the qualified CGUS as `EntityOfConcern`, and its effective reference scheme jointly recover its identity. `DemonstrativeUnfoldingSlice@Context` is readable lineage for this possibility, not a `U.Kind` or a slice by itself. The slice neither creates nor reidentifies the structure. Use C.33 only when hidden or lost structure in its carrier matters to a declared architecture use within C.33's scope.
 
-Where a slice shows one selected pattern use, it may recall the difficulty through the pattern's `Problem frame` or `Problem`, or recall the way of addressing it through the `Solution`. To show that same use in either form, preserve the selected pattern, working subject and question or proposed use, current conditions, expected result, stop or continuation, and relevant locus bindings. Changing between those formulations changes only the description when the selected pattern use and the qualified structure remain the same. A.22 structure identity still depends on its constituents, selected obtaining relations, applied constraints and named selection-use frame; CGUS membership additionally depends on its locus bindings and at least two potential continuations. Question or action labels establish neither. When teaching how to find a continuation, show how to work back from what is needed and forward from what is available (§4.1). A reminder can point back to a method already taught. To test an independent proposal, give the task and the available facts first. Obtain the learner’s attempt before naming a promising contribution or showing the derivation.
+Where a slice shows one selected pattern use, it may recall the difficulty through the pattern's `Problem frame` or `Problem`, or recall the way of addressing it through the `Solution`. To show that same use in either form, preserve the selected pattern, working subject and question or proposed use, current conditions, expected result, stop or continuation, and relevant locus bindings. Changing between those formulations changes only the description when the selected pattern use and the qualified structure remain the same. A.22 structure identity still depends on its constituents, selected obtaining relations, applied constraints and named selection-use frame; CGUS membership additionally depends on its locus bindings and at least two potential continuations. Question or action labels establish neither. When teaching how to find a continuation, show how to work back from what is needed and forward from what is available (§4.1). A reminder can point back to a method already taught. To check what the explanation supplies, derive a way to propose a continuation from the task, the explanation and the learner’s starting knowledge (§4.1). To judge whether the learner proposed one independently, look for their work before a hint. If that ability is still in question and matters to the next decision, give the task and available facts first. Obtain the learner’s attempt before naming a promising contribution or showing the derivation.
 
 Displayed words such as *move*, *next*, and *path* remain ordinary language unless a stronger claim requires another kind. A proposed action, a plan item, a `U.WorkPlan`, dated `U.Work`, and an actual `U.Transformation` are different values. Use `E.10.MOVE`, A.15, and A.3 only when that distinction changes the claim; a display performs and authorizes nothing.
 
@@ -367,18 +367,18 @@ When the coordination can be sustained, return to what the dancer is asked to pe
 
 | Anti-pattern | Symptom | Repair |
 | --- | --- | --- |
-| **Pretty route as ontology** | A card or graph is treated as the structure. | Keep it as an explanation; qualify the structure independently. |
+| **Pretty route as ontology** | A card or graph is treated as the structure. | Use it to find the conditions of the proposed move. Test those conditions against the case (§4.1). Qualify the structure separately if its identity or membership matters (§4.2). |
 | **Condition label as result** | A label or claim reference is treated as proof that a continuation is enabled. | Apply the test or recover the obtaining relation and facts. Mark the continuation `unknown` when the missing basis prevents deciding it. |
 | **One enabled branch as one-branch structure** | The present result erases other potential continuations. | Keep potential topology and the case result separate. |
-| **Formal package or field count first** | A simple correction requires replay fields, or authors add references merely to raise schema completion. | Use the ordinary branch and stop when it answers the question. In formal use, retain only fields consumed by qualification or replay and test whether readers recover the right alternatives and smallest repair. |
+| **Formal package or field count first** | A simple correction requires replay fields, or authors add references merely to raise schema completion. | Use the ordinary branch and stop when it answers the question. In formal use, keep only fields needed for qualification or replay. Derive the requested finding about one alternative, existence or the full set from what the reader knows and can reach (§4.1). If a missing premise changes the answer, restore it or a way to derive it and check the whole answer again. To claim a smallest repair, state how you compare sizes and show that the repair works and is no larger than any other adequate repair. Ruling out smaller repairs suffices when all sizes are comparable. |
 | **Displayed order as Work** | A teaching slice becomes a project procedure or authorization. | Use the applicable Method, work-plan, or Work pattern for work order, A.21 for a gate decision, and the permission or authority rule for authorization, only when that claim is made. |
 | **Consumer architecture copied inward** | CGUS repeats transformation-flow locators, naming procedures, or catalogs of neighboring claims. | Keep the local structural rule and exit to the pattern that defines or tests the other claim. |
 
 ### A.22.CGUS:9 - Consequences
 
-CGUS preserves the usefulness of a route-shaped explanation without making it a workflow. Ordinary use is cheap: decision, alternatives, conditions, facts, result, and stop. Formal use costs more because structure identity, CGUS membership, the case result, and any description or neighboring claim must remain separately checkable.
+A displayed path can suggest a continuation. Work back from the result to what it needs and check which alternatives the available means and conditions allow (§4.1). One feasible way can settle existence. To promise a choice in time, show how the chooser can recognise and take a suitable way. A complete list needs coverage of the alternatives. Formal qualification adds separate checks of structure identity and membership (§4.2).
 
-This separation prevents a changed fact from reidentifying a stable structure and prevents a missing publication, evidence, or assurance value from erasing a useful ordinary answer.
+A new case finding can change which continuation is available while the structure stays the same (§4.5). Missing evidence leaves open the answers that depend on it. Retain independently supported conclusions even when a separate publication or assurance claim is unresolved.
 
 ### A.22.CGUS:10 - Rationale
 

@@ -6,12 +6,12 @@ section_id: "E.3:6"
 section_title: "Governing policies and conflict resolution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.3/E.3__007_governing-policies-and-conflict-resolution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.3 — Principle Taxonomy, Precedence and Agent Autonomy Profiles (ABL)"
   - "E.3:6 — Governing policies and conflict resolution"
-line_start: 115925
-line_end: 115999
+line_start: 116378
+line_end: 116452
 dependencies:
   - "E.1"
   - "E.2"

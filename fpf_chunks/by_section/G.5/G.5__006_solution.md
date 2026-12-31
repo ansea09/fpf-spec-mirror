@@ -6,12 +6,12 @@ section_id: "G.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.5/G.5__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "G.5 — Method-Family Registry, Dispatch and Selected-Set Result Declaration"
   - "G.5:4 — Solution"
-line_start: 157237
-line_end: 157643
+line_start: 157700
+line_end: 158106
 dependencies:
   - "A.19.SelectorMechanism"
   - "C.11"
@@ -261,7 +261,7 @@ The admissible selector outcome families here are:
 
 `G.5-3 Select` uses grounded candidates and the applicable eligibility/comparison basis. An admitted Select may return an empty candidate set under its declared criteria; a corresponding empty `Shortlist` retains that actual return, criteria and scope. An abstention instead records the failed or unknown condition and has no Select result binding. `G.5-6 DeclareSetResult` emits `SetResultOutcome` from exact already identified members and a current inclusion basis; it does not perform that upstream choice.
 
-When the recipient asks which members were agreed for joint use, the agreement can settle their membership. To recommend a feasible combination, establish that the members meet their uses together under the shared constraints. If several recipients may choose independently from menus, combine each permitted choice for one recipient with every permitted choice for the others. Exclude a combination only on grounds such as an agreed restriction on concurrent orders. Compare simultaneous demand with available capacity, allowing for shared preparation as well as competing uses. A bound for all permitted combinations can avoid listing them. A promise to honor them all needs one jointly feasible way for the participants to act. For a promised proportion or risk limit, check that condition over the agreed cases and retain any individual guarantees. Each participant must act alike in situations they cannot yet distinguish when they commit, within their own authority (C.11:4.2 and C.43:4.1.1). For a claim that the recipients actually used the members, establish the relevant Work.
+When the recipient asks which members were agreed for joint use, the agreement can settle their membership. To recommend a feasible combination, establish that the members meet their uses together under the shared constraints. If several recipients may choose independently from menus, combine each permitted choice for one recipient with every permitted choice for the others. Exclude a combination only on grounds such as an agreed restriction on concurrent orders. Compare simultaneous demand with available capacity, allowing for shared preparation as well as competing uses. A bound for all permitted combinations can avoid listing them. A promise to honor them all needs one jointly feasible way for the participants to act. For a promised proportion or risk limit, check that condition over the agreed cases and retain any individual guarantees. Use one authorised rule for each participant, based on what that participant can tell in time to act (C.11:4.2 and C.43:4.1.1). If the rule permits a draw, include who can use its result and whether draws are shared. For a guarantee covering every draw, check every permitted combination. For a risk limit, account for the possible dependence between draws. Use justified joint probabilities or bounds that settle the comparison under the agreed rule. An upper bound above the limit alone leaves the question open. For a claim that the recipients actually used the members, establish the relevant Work.
 
 A `JointUseSet` uses this bounded representation:
 

@@ -6,12 +6,12 @@ section_id: "A.3.1.FT:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.FT/A.3.1.FT__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.1.FT — Qualify Method Fit and Transfer"
   - "A.3.1.FT:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 12744
-line_end: 12753
+line_start: 12907
+line_end: 12916
 dependencies:
   - "A.3.1"
   - "A.3.1.QM"
@@ -24,8 +24,8 @@ keywords:
 
 | Anti-pattern | Repair |
 | --- | --- |
-| “It worked in automotive, so it transfers to health services.” | Recover evidence for the same Method under the receiving conditions. Tests of another Method in health services do not establish this transfer. |
-| “Project 32 proves the Method failed.” | Identify the representation or applicability claim and the missing receiving evidence first. |
+| Success in one domain establishes transfer to another. | Identify the operation and the premise supporting the claim. Check whether that premise still holds or can be established another way in the receiving situation (§4). An application of another Method can illustrate this comparison without establishing transfer (§5.1). |
+| A difficulty with one representation proves the Method failed. | Check what the representation had to show for that use (A.3.1.CC §4.1). To assess fit, determine whether the performer can obtain the missing distinction in time by any means the Method and the job allow (§4.4). See §5 for Project 32. |
 | “We tailored it, therefore it transferred.” | Check whether reusable semantics changed; if so, return a variant question. |
 | “The workshop participants liked it, so transfer is established.” | Return only what the immediate self-report supports; identify any missing Work, result or time evidence required by the transfer claim. |
 | “The candidate was enacted successfully.” | Admit the Work and enacted Methods, not the candidate account. |

@@ -6,12 +6,12 @@ section_id: "A.6.3.CSC:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.CSC/A.6.3.CSC__011_rationale.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.3.CSC — Controlled Semantic Coarsening: Shorten an Account for a Bounded Use"
   - "A.6.3.CSC:10 — Rationale"
-line_start: 22010
-line_end: 22017
+line_start: 22181
+line_end: 22188
 dependencies:
   - "A.15"
   - "A.20"
@@ -32,7 +32,7 @@ keywords:
 
 ### A.6.3.CSC:10 - Rationale
 
-Controlled coarsening is useful because FPF work often needs cheap readable forms. It is risky because those forms often travel farther than their admissible use. The pattern therefore begins with direct source/candidate comparison; it makes retained distinctions, loss, non-use, and return explicit enough for the present task, then opens endpoint, source, work, evidence, publication, or assurance relations only when a stronger receiving use needs them.
+A short account can save work if it still supports the intended choice or justification. Compare the time and effort it saves in reading with what the reader must spend recovering and checking what it leaves out. To write one, try the reader’s next step without the detail you propose to omit. To assess an existing one, compare what it lets the reader recover with what the source supports. In both cases keep the limits of use and a workable way back to the source clear. Independent transfer requires the exact account (§4.3). For other uses identify the endpoints and construction when their identity matters. Establish work, evidence, publication or assurance separately as needed.
 
 This pattern is narrower than a general simplification pattern. It applies only when the coarsened rendering remains tied to a source-bearing side and has a declared narrower use and return condition.
 

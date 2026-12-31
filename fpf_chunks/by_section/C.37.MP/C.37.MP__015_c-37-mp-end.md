@@ -6,12 +6,12 @@ section_id: "C.37.MP:End"
 section_title: "C.37.MP:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MP/C.37.MP__015_c-37-mp-end.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.37.MP — Maintain a Method Representation Profile"
   - "C.37.MP:End — C.37.MP:End"
-line_start: 95345
-line_end: 95346
+line_start: 95647
+line_end: 95648
 dependencies:
   - "A.10"
   - "A.3.1"

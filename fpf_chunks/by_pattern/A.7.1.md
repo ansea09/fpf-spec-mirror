@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.7.1.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.7.1 — Consequence-Guided Ontological Problem Solving"
-line_start: 30506
-line_end: 30689
+line_start: 30771
+line_end: 30954
 dependencies:
   - "A.11"
   - "A.7"
@@ -86,10 +86,10 @@ Apply A.15.2 when planning remains necessary, the §0 basis when dated Work is a
 
 #### A.7.1:4.2 - Start from the defeated consequence
 
-Name five things in ordinary domain language:
+If you have only a failure, work back to where someone lost a way to proceed or accepted a faulty result (§0). What claim about the subject would justify that step? Set aside parts of the claim while the same failure still follows. Name the following in ordinary domain language.
 
 1. the affected engineering result and its required guarantee;
-2. the smallest claim whose current reading fails or is disputed;
+2. the disputed claim or combination of claims. Try dropping one premise at a time while keeping the disputed inference and its consequence in view. Retain a premise if dropping it would change the inference you need to examine, or if you cannot yet tell;
 3. the observed consequence failure, subject-pattern invariant, or grounded counterexample;
 4. at least one candidate correction or a request to recover one (§4.4, step 1); and
 5. any action that must remain blocked until the distinction is settled, with the rule or consequence that requires that stop.
@@ -100,10 +100,10 @@ One defeated reading is enough. Recovering or constructing an alternative can be
 
 The four loci are a named diagnostic set; they are not a mandatory sequence.
 
-1. **Domain inquiry.** Ask whether the relevant behaviors, interventions, evidence, and consequences are known. If not, return domain, measurement, or evidence work without ontology invention.
+1. **Domain inquiry.** Ask whether the relevant behaviors, interventions, evidence, and consequences are known. Try the rule with the alternative facts still possible. If a conclusion depends on an unknown fact, return that question to domain, measurement or evidence work. If the rule would still merge cases requiring different conclusions even with the facts known, examine the distinction it lacks.
 2. **Wording use.** Ask whether one term or sentence obscures distinct claims. Use `F.19`; continue to `C.2.P` or `E.10` only when a semantic question remains.
 3. **Working typed account.** Test whether direct kinds, participant positions, relation direction, temporal qualification, evidence relation, and occurrence identity suffice for the use. Reuse the direct relation, local system-role-kind, system-role-assignment, state, capability, Method, Work, responsibility, and evidence patterns already in FPF.
-4. **Subject-specific constructive ground.** Return to the subject construction only when action, identity, dependence, obtaining, constitution, or decision-changing CT2R loss differs across constructions. Use the direct relation-occurrence, local system-role-kind, direct `U.SystemRoleAssignment` species, system-recognition, Work-occurrence, state or capability, responsibility, or structural-construction pattern. Do not default to `C.13` or a generic constructive calculus.
+4. **Subject-specific constructive ground.** Return to the subject construction when alternative constructions could change the required finding, its grounds or the action. Consider identity, dependence, obtaining, constitution and what a representation may have left out (CT2R, §8). Use the direct relation-occurrence, local system-role-kind, direct `U.SystemRoleAssignment` species, system-recognition, Work-occurrence, state or capability, responsibility, or structural-construction pattern. Do not default to `C.13` or a generic constructive calculus.
 
 #### A.7.1:4.4 - Perform only consequence-changing ontology work
 
@@ -126,7 +126,7 @@ These are method-result dispositions, not new U-kinds. Each names the affected u
 
 #### A.7.1:4.5 - Decide whether the working account is enough
 
-A working account is sufficient when admitted direct kinds and relations support the requested conclusion or next move and plausible constructional alternatives do not change the result or guarantee. Stop without declaring the alternatives false. Do not create an occurrence ledger, evidence apparatus, publication package, or ontology record whose distinctions cannot change the use.
+A working account is sufficient when admitted direct kinds and relations warrant the conclusion or move you owe, with the required grounds and guarantee, under every construction still in play. When you owe one move, that same move must work throughout. When you owe a choice of moves, establish which options must remain available and check that they do. Stop without declaring the alternatives false. Do not create an occurrence ledger, evidence apparatus, publication package, or ontology record whose distinctions cannot change the use.
 
 Save the ontology result when reuse, dispute, consequence, automation or cross-pattern change makes persistence valuable.
 
@@ -161,7 +161,7 @@ Ontology-display bias favors elaborate category systems even when existing predi
 
 | ID | Check |
 |---|---|
-| `CC-A7.1-1` | The use names one engineering result, guarantee, smallest disputed claim, and consequence failure. |
+| `CC-A7.1-1` | The use names one engineering result, guarantee, disputed claim or combination needed to explain the failure (§4.2), and consequence failure. |
 | `CC-A7.1-2` | One grounded defeated reading can trigger the method; fabricated alternatives are not required. |
 | `CC-A7.1-3` | The inquiry addresses differences that can change the result through the relevant domain, wording, typed account or constructive grounds (§§4.3–4.5). |
 | `CC-A7.1-4` | The normal case uses the already selected A.7.1 analysis method as its one apparatus; the engineering subject and its subject pattern remain inputs and constraints. Develop an alternative if a suitable one is missing. Choose among available eligible alternatives for the same use and guarantee when a choice is needed. |
@@ -197,7 +197,7 @@ Ontology effort should scale with the consequence that changes. A subject-patter
 
 | Practice question | Source contribution | FPF alignment | Disposition |
 |---|---|---|---|
-| How should analysis effort be bounded? | Resource-rational cognition ties analysis to decision value under limited resources (Lieder & Griffiths 2020). | Apply §4.5 to the consequences that could still change the decision. The missing-telemetry case demonstrates non-use. | **Adapt.** No universal cost scalar decides ontology truth. |
+| How should analysis effort be bounded? | Resource-rational cognition ties analysis to decision value under limited resources (Lieder & Griffiths 2020). | Apply §4.5 to the consequences that could still change the decision. When the distinction is clear and only evidence is missing, further typing will not settle the question (§5). | **Adapt.** No universal cost scalar decides ontology truth. |
 | How much model detail is useful? | Resolution is question-relative and balances decision distortion against parsimony (Merrick & Weyant 2019). | A working account is enough when alternatives cannot change the result or guarantee; consequence-changing cases reopen it. | **Adapt.** FPF preserves multiple direct ontological accounts under their applicable patterns rather than one resolution axis. |
 | Do different ontology questions need different methods and outputs? | Competency-question research distinguishes purposes and expected products (Keet & Khan 2024). | The four diagnostic loci and result dispositions keep domain, wording, typed, constructive, and return outcomes distinct. | **Adapt.** No mandatory competency-question artifact is imposed. |
 | When should a coarse account be refined? | Counterexample-guided abstraction refinement repairs only distinctions exposed by a consequential counterexample (Clarke et al. 2000, canonical verification lineage). | A grounded counterexample can trigger one application and reopen the smallest receiving claim. | **Comparator only.** Model-checking authority and tooling are not generalized to ontology. |

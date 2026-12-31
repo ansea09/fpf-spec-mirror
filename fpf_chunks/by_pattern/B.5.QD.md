@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.QD.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.QD — Develop a Question from a Result or Construction"
-line_start: 55901
-line_end: 56214
+line_start: 56170
+line_end: 56483
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"
@@ -30,7 +30,7 @@ keywords:
 
 ### B.5.QD:1 - Problem frame
 
-**Use this when** a result opens an inquiry but you cannot yet say what to ask. If a claim fails, could the failed step help you find either a construction or an obstruction ([§5.1](https://fpf.tools/B.5.QD:5.1))?
+**Use this when** a result opens an inquiry but you cannot yet say what to ask. On failure, locate the step that breaks. What would make it work? If you need a construction, could that step reveal an obstacle every solution would have to overcome (§§4.1–4.3, [worked argument in §5.1](https://fpf.tools/B.5.QD:5.1))?
 
 **On success**, what can you do now? Even before you know what to look for, combine an operation with a question you can already answer ([§4.2.2](https://fpf.tools/B.5.QD:4.2.2)).
 
@@ -95,7 +95,7 @@ Use variations that have a reason in the work. The following are common ways to 
 | An argument needs an unavailable intermediate result. | Ask for a lemma, witness or construction that supplies that step; state how it would be used. |
 | A familiar operation becomes available in another setting. | Ask whether its required relations hold there and what receiving task it can serve. |
 
-What does the variation preserve? A counterexample on a tree can refute a claim about all graphs. A theorem for trees needs a valid route back to *every* graph at issue to settle that claim. Otherwise leave it open. Pursue trees for their own interest if free to choose. If the broader answer was requested, say what remains due or agree on a different result.
+**What does the variation preserve?** When you restrict the question, a counterexample within the restriction can still refute the original universal claim. To infer that the claim holds, show how the argument covers every case left out. A result for trees alone may leave the question for all graphs open. If free to choose, you can pursue the restricted question for its own interest. If the broader answer was requested, say what remains due or agree on a different result.
 
 Combine or repeat variations that expose a useful answer.
 
@@ -143,7 +143,7 @@ See §5 for a choice between one test and a second test chosen after the first r
 
 **Find the distinction without guessing its name.** Where do you drop information? Try changing an input the answer omits. If the answer changes, trace which other contribution might offset that change (§4.2). With two ways to reach the same outcome, look for an available operation whose inputs differ between them. If only one start permits it, ask about feasibility. If both permit it, try it on both in thought, on a model or in the work. Where would a difference show before a correction hides it? In §5.2, letting time pass lets us investigate motion by reading position again.
 
-**What if everything works separately?** Which jobs might draw on the same resource? If each unit can serve only once, vary the overlap while keeping the numbers available to each job fixed. Try a permitted assignment to the first job on paper. Cross off the units it takes from the other jobs’ lists. Check whether the rest can still be assigned together. Compare reserving every eligible unit for the first job with reserving just what it needs, where both are allowed. If a needed unit has gone to the first job, try assigning that job a different unit. To rule out a joint assignment, show why every permitted selection for the first job leaves the rest unable to finish together. [Which two jobs should I try first](https://fpf.tools/C.29.1:4.4.1.3) if all I know are the counts?
+**What if everything works separately?** Which jobs might draw on the same resource? If each unit can serve only once, vary the overlap while keeping the numbers available to each job fixed. Try a permitted assignment to the first job on paper. Cross off the units it takes from the other jobs’ lists. Check whether the rest can still be assigned together. Compare reserving every eligible unit for the first job with reserving just what it needs, where both are allowed. If a needed unit has gone to the first job, try assigning that job a different unit. To rule out a joint assignment, show why every permitted selection for the first job leaves the rest unable to finish together. If each place needs a distinct unit with one specified feature and several places may require the same feature, [which two features could you combine in one request](https://fpf.tools/C.29.1:4.4.1.3) to see whether separate counts suffice?
 
 If the answers must differ, the old account cannot predict both. If several responses are possible, first compare which responses each start allows under the same action. With probability models, choose an observable event, such as a reading above a threshold, and compare its probabilities. Try a limit used in the work, or vary the threshold and compare the probabilities of exceeding it. If the order of several responses matters, compare the chances of those sequences too. Two different readings alone could be chance variation. What could explain the divergence? Vary that while protecting the old answer. Where would a rival explanation predict otherwise (B.5.2)?
 
@@ -284,7 +284,7 @@ Mathematical search often favors statements that can be proved. Question develop
 | Treating a failed lemma as a refutation of the main conjecture. | Recover which argument used the lemma and what remains undecided; investigate an alternative step where useful. |
 | Generating many syntactic variants and counting them as progress. | Work a variation that changes an available construction, an answer or a useful distinction. |
 | Asking for a unique prediction from information shared by physically different continuations. | Exhibit the differing cases; obtain sufficient state information or return a useful bound. |
-| Discarding a successful operation after it gives the requested number. | Recover its relation to inputs and outputs when another use could benefit, as with cumulative totals. |
+| Discarding a useful operation once it has given the requested answer. | Inspect the intermediate results. What else could you obtain by combining them or applying the operation after a change (§§4.2.2, 5.3)? |
 | Making proof of eventual usefulness a prerequisite for exploration. | Identify the nearer inquiry or construction the question can enable and compare that contribution with its cost. |
 
 ### B.5.QD:9 - Consequences

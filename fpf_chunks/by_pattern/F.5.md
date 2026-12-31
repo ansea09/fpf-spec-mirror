@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.5.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.5 — Name U-kinds, Local System-Role Kinds and SystemRoleKindDescriptions"
-line_start: 146747
-line_end: 147045
+line_start: 147203
+line_end: 147501
 dependencies:
   - "A.10"
   - "A.15"
@@ -78,7 +78,7 @@ Typical moments:
 
 **First useful move.** Recover the exact named value and its direct meaning source before choosing the label. For a public U-kind use its accepted E.24.UK result. For other values use their direct definition. For a local system-role kind, use its A.2 and C.3 identity and criterion; use F.4 for the separate description episteme. For a durable name, choose one Tech label that preserves the recovered meaning (F.18 §4). When the intended reader needs a Plain explanation, keep the same meaning and scope.
 
-**Smallest useful result and stop.** For a local mention, stop when readers can identify the value and meaning. Ordinary words can suffice. For a durable name, reuse an applicable F.18 settlement or record the new choice in a NameCard. Check a public citation under F.18 §4.4 and F.17. If the value or kind remains unresolved, apply its direct recovery rule. For a proposed correspondence use C.3.3 between distinct kinds or F.9 between distinct local meanings. If the label starts carrying assignment, Work, result, provenance, assurance, responsibility, or publication claims, stop naming and recover those objects first.
+**Smallest useful result and stop.** For a local mention, use the conventions and definitions available at that point. Stop if they identify the value and support the intended meaning there. Ordinary words can suffice. For a durable name, reuse an applicable F.18 settlement or record the new choice in a NameCard. Check a public citation under F.18 §4.4 and F.17. If the value or kind remains unresolved, apply its direct recovery rule. For a proposed correspondence use C.3.3 between distinct kinds or F.9 between distinct local meanings. If the label starts carrying assignment, Work, result, provenance, assurance, responsibility, or publication claims, stop naming and recover those objects first.
 
 **What goes wrong if missed.** Names become arguments. A system-role-kind label smuggles in neighboring claims—for example, assignment, permission, responsibility, or capability. A status phrase becomes a system-role kind. A U-kind name imports one practice's or source's private ontology. A shared word can hide disagreement among witnesses. Downstream patterns then repair semantics that naming already broke.
 
@@ -157,7 +157,7 @@ Make these facts recoverable in the prose, direct admission, F.4 description, Co
 | `SystemRoleKindDescription` designation | F.4 description episteme whose exact EntityOfConcern is one local system-role kind | Name the description separately, for example `PumpInspectorSystemRoleKindDescription`; never use the description name as the kind or assignment name. |
 | Relation among system-role kinds or a system-role–Method expression | Exact relation under A.2.7 and, when current, a separately recovered Method, MethodDescription, or Work | Name the recovered relation or neighboring object. Ordinary phrasing may stay compact but must not hide independent classifications or assignments. |
 | Method, Method family, Method relation structure, WorkPlan, or Work name | A.3, A.15, G.5, and the exact composition or Work pattern | Name that object directly. Shared words with a system-role-kind label create no relation or identity. |
-| Mathematical or representation lens name | Description of a selected system-role-kind relation structure, Method relation structure, transformation-flow structure, or another governed structure | Try a change to the representation alone. To move a node on a chart, name the node. To change who sends a report to whom, name the handover and its participants. Name the underlying structure or relation unless the representation itself is the subject (F.18 §4.3.1). |
+| Mathematical object or representation | Definition of a mathematical object or description of a selected system-role-kind relation structure, Method relation structure, transformation-flow structure, or another governed structure | For a mathematical question, name the object or operation the argument depends on. When it represents something else, try a change to the representation alone. To move a node on a chart, name the node. To change who sends a report to whom, name the handover and its participants. Name the underlying structure or relation unless the representation itself is the subject (F.18 §4.3.1). |
 | Status, evidence, clause, source, standard, publication, assurance, gate, or decision name | Exact direct relation or value | Do not treat it as a `SystemRoleKindDescription` branch. Use F.18 only after the direct object is recovered. |
 | Relation slot or argument-position name | A.6.RSIR, A.6.5, and the exact relation or signature declaration | Name the participant meaning, slot, or argument position. Do not use `SystemRole` morphology unless the value is independently a local system-role kind. |
 
@@ -169,7 +169,7 @@ When the use only needs a name for the kind, stop there. A spelling or suffix ca
 
 #### F.5:4.2 - Tech and Plain Designations
 
-Choose a Tech designation for durable reuse. Add a Plain designation when a stated didactic use needs it:
+Choose a Tech designation for durable reuse. Add a Plain designation when the explanation would otherwise require a term or distinction the intended audience is still learning. State it in terms already available to them:
 
 | Designation | Job | Constraint |
 | --- | --- | --- |
@@ -189,13 +189,13 @@ If a later naming use needs the identity of a dated Work occurrence, the Work mu
 
 If the naming record or its user needs precise attribution, identify that assignment, confirm that its holder is the performer and establish the link to this Work under F.6. Failure to establish attribution alone leaves independently admitted Work intact. If the same finding invalidates a premise consumed by its A.13/A.15.1 admission, recheck that premise and its dependent conclusions under F.6:4.2. When the naming use does not consume a dated Work identity, keep the activity in ordinary wording.
 
-For a U-kind choose a Tech designation neutral across contributing sources. If they offer `Observation`, `Reading` and `MeasurementResult`, compare the candidates first. Try each name in the instruction the reader will use. Vary what the definition leaves open and check which names still let the reader identify that subject and recognise the properties the work depends on. Then try a change that would put the subject outside the definition. See §5.1 for a name that could send the reader to the wrong object. Use changes the work allows. If none of the names fits, form one from the distinction in the definition (F.18 §4.3). Use a Concept-Set row if prose scatters the distinctions. Use the accepted E.24.UK result for a public U-kind, the direct defining rule for another value.
+For a U-kind choose a Tech designation neutral across contributing sources. If they offer `Observation`, `Reading` and `MeasurementResult`, compare the candidates first. Try each name in the instruction the reader will use. For each set of conventions in use there, trace the name to its referent and the properties needed for that instruction. Compare the permitted readings with the definition. Check for a case the wording excludes but the definition covers, as well as one it admits outside the definition. See §5.1 for a name that could send the reader to the wrong object. Use changes the work allows. If none of the names fits, form one from the distinction in the definition (F.18 §4.3). Use a Concept-Set row if prose scatters the distinctions. Use the accepted E.24.UK result for a public U-kind, the direct defining rule for another value.
 
 #### F.5:4.3 - Positive Naming Rules
 
 1. **Recover the object first.** State the governed kind or construction of the value—for example, a U-kind, local system-role kind, description episteme, classification judgment, assignment, relation, Method, Work, status, evidence use, slot, lens, or another object.
 2. **Recover the meaning source.** Use the accepted E.24.UK result for a public U-kind, A.2 with C.3 for a local system-role kind; F.4 for its description; A.2.7 for relations among kinds; A.3, A.15, G.5, or the exact composition pattern for Method and Work names; and the direct relation for status, evidence, source, clause, publication, assurance, gate, decision, and relation-position names.
-3. **Use minimal generality.** The designation's scope is no wider than the admitted invariants.
+3. **Use minimal generality.** The designation in its intended use must cover the admitted range and exclude what the definition rules out.
 4. **Keep interpretation metadata out of the label.** Put the edition, source, witness, local boundary, reference scheme and threshold in the direct declaration, description, relation or NameCard. A locator can include them to distinguish records (§7).
 5. **Make morphology object-sensitive.** Concrete local system-role kinds use `...SystemRole`; description epistemes use `...SystemRoleKindDescription`; states use state or level wording; slots say `Slot`, `Argument`, `Endpoint`, or another exact position head.
 6. **Keep coupled names typed.** A compact phrase may help a reader, but one label must not carry several independently governed objects—for example, kind, assignment, capability, Method, Work, and description.
@@ -269,7 +269,7 @@ The repair is object recovery first, designation second.
 | --- | --- |
 | `CC-F5-1` | The exact named value and kind are explicit. |
 | `CC-F5-2` | The direct meaning source is explicit: an accepted E.24.UK result for a public U-kind, A.2 with C.3 for a local system-role kind, F.4 for its description, or the rule that establishes another value or relation. A Concept-Set row, card, or citation is not admission or identity. |
-| `CC-F5-3` | The Tech designation is no broader than the recovered meaning. |
+| `CC-F5-3` | The Tech designation preserves the scope of the recovered meaning in its intended use. |
 | `CC-F5-4` | Any Plain designation serves a stated didactic use and preserves the same value, scope and conditions. |
 | `CC-F5-5` | Edition, source, witness provenance, local boundary, scheme, threshold, and window stay outside the main label. Keep the interpretation needed to use a reported value accessible with the name. A locator may carry such metadata when navigation requires it, but the metadata does not identify the named kind or value unless its own direct recovery rule makes that distinction part of the object. |
 | `CC-F5-6` | A U-kind name is neutral across the named witness sources or practices. Shared source spelling establishes neither the governed value nor a local kind's identity; the direct admission and identity rules must already have done that work. Treat the term as shared only when evidence establishes the same referent. |
@@ -329,7 +329,7 @@ The bounded question is: **after the object is recovered, what is the smallest n
 | --- | --- | --- | --- |
 | [ISO 704:2022](https://www.iso.org/standard/79077.html) and [ISO 1087:2019](https://www.iso.org/standard/62330.html) | Separate objects, concepts, definitions, and designations; make concept relations and term formation inspectable. | Terminology work does not itself admit the FPF object, decide a system-role kind, make an assignment obtain, or state the direct use and publication boundaries. | **Adopt** naming after meaning, minimal generality, and inspectable term formation in sections 4.1-4.3 and checks `CC-F5-1` to `CC-F5-4`. **Reject** a preferred term or definition as object admission. |
 | W3C Ontology-Lexica Community Group, [OntoLex-Lemon](https://www.w3.org/2016/04/ontolex/), 2016 Community Report | Separates lexical entry, written and morphological form, lexical sense, ontology reference, usage conditions, and sense relations. | A full lexical graph and syntax-semantics model is excessive for one local Tech/Plain pair, and its reference relation does not establish FPF object identity or reuse authority. | **Adapt** object-sensitive morphology and the separation of name, sense, and referent in sections 4.1-4.4. **Reject** mandatory full lexicon modeling; use F.18 for a durable name, reusing the current settlement when it suffices. |
-| [ISO 24495-1:2023](https://www.iso.org/standard/78907.html), current published plain-language standard | Requires written information that intended readers can find, understand, and use; it explicitly applies to technical writing and controlled languages. | Plain-language quality does not settle ontology, reference, or term identity, and a shorter familiar word can still widen the meaning. | **Adopt** the reader-use check and, when that use needs it, one short Plain designation in section 4.2 and `CC-F5-4`. **Reject** simplification that changes the recovered value or removes a live distinction. |
+| [ISO 24495-1:2023](https://www.iso.org/standard/78907.html), current published plain-language standard | Requires written information that intended readers can find, understand, and use; it explicitly applies to technical writing and controlled languages. | Plain-language quality does not settle ontology, reference, or term identity, and a shorter familiar word can still widen the meaning. | **Adopt** the test of what the designation and its explanation convey under the intended conventions. Add a short Plain designation where needed (§4.2 and `CC-F5-4`). **Reject** simplification that changes the recovered value or removes a live distinction. |
 | W3C [SKOS Reference](https://www.w3.org/TR/skos-reference/), Recommendation 2009 | Keeps preferred and alternative labels, notes, concepts, collections, and mapping relations distinct. | It is useful lineage for labels and aliases but does not model enough morphology or decide FPF kind, assignment, Work, evidence, or publication claims. | **Retain as lineage** for aliases and cross-local caution in rules 8-9 and `CC-F5-6`/`CC-F5-9`; do not treat a shared label or generic mapping as a Bridge or common referent. |
 
 **Selected contribution.** Keep the recovered meaning accessible through the designation and its direct explanation. A bare label is insufficient when the intended reader cannot recover that meaning; a full ontology lexicon may supply detail that one naming decision does not need. F.5 uses one already recovered value and a Tech designation, adding a short Plain explanation for a stated didactic need. Word form follows the kind of object, and the name's use remains bounded by the recovered meaning.

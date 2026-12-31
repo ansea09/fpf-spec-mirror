@@ -6,12 +6,12 @@ section_id: "B.5.MPC.IC:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC.IC/B.5.MPC.IC__007_bias-annotation.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.MPC.IC — Choose Indications and Commands for a Required Physical Effect"
   - "B.5.MPC.IC:6 — Bias-Annotation"
-line_start: 54061
-line_end: 54064
+line_start: 54330
+line_end: 54333
 dependencies:
   - "B.5.MPC"
   - "B.5.MPC.R"
@@ -24,5 +24,5 @@ keywords:
 
 ### B.5.MPC.IC:6 - Bias-Annotation
 
-The instrument designer can see both the test setup and the raw reading. The operator may know the job and see only a lamp. Try issuing the instruction with only what reaches the operator. Then try choosing the lamp with only what the instrument can sense. A reconstruction after the run can silently give both parties the benefit of hindsight.
+The instrument designer can see both the test setup and the raw reading. The operator may know the job and see only a lamp. For each indication and job known to the operator, derive the commands that work in every situation still possible. Can the instrument select a signal on what it senses alone? Each signal must leave the promised choices open across the readings compatible with that signal and what else the operator knows (§§4.2–4.3). A reconstruction after the run can silently give both parties the benefit of hindsight.
 

@@ -6,12 +6,12 @@ section_id: "C.39:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39/C.39__013_relations.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39 — Find and Develop a Way to Obtain a Result"
   - "C.39:12 — Relations"
-line_start: 97795
-line_end: 97814
+line_start: 98107
+line_end: 98126
 dependencies:
   - "A.22.CGUS"
   - "A.3.1"
@@ -41,7 +41,7 @@ C.39.MC continues a connected Method-development question after a result or chan
 - C.39.INV helps invent an operation for an effect you need. C.39.PAR helps you change how you devise methods, even before you have a new task.
 - C.39.RO constructs a reusable operation from a working case, retaining input meanings, application conditions and the reason for its result.
 - B.5.RC recovers a described construction; B.5.TU makes an available theory usable for the working question.
-- C.38 constructs comparable whole ways for one result after sufficient obtaining content is available.
+- [C.38](https://fpf.tools/C.38:4.1) helps you construct and compare whole ways to obtain the same result. Start with what the recipient needs and what the participants can already supply. Return here for an operation no one yet knows how to perform.
 - C.40 develops and examines material variations; it returns here for a missing obtaining operation.
 - F.0.1 resolves an action-changing source-local meaning; F.1 selects sources whose claims, methods or counterexamples can change the answer. F.0.2 compares source accounts when a semantic-synthesis question is current.
 - C.39.SMS develops a methodological synthesis when the choice of sources, the subject itself and the methods may need to change together.

@@ -6,12 +6,12 @@ section_id: "E.14:5"
 section_title: "Layer Standard & Downward Flow (Working‑Model → Assurance)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.14/E.14__008_layer-standard-downward-flow-working-model-assurance.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.14 — Human-Centric Working-Model: Readable Claims and Recoverable Assurance"
   - "E.14:5 — Layer Standard & Downward Flow (Working‑Model → Assurance)"
-line_start: 130805
-line_end: 130900
+line_start: 131266
+line_end: 131361
 dependencies:
   - "B.3.5"
   - "C.13"
@@ -28,7 +28,7 @@ Each layer has a purpose and a guarantee when selected. Start from the Working-M
 
 #### E.14:5.1 - Working‑Model (what humans see)
 
-**Purpose.** Trace the team’s work from the first question to the required result. Identify the kinds of things the team must tell apart and the relations the reasoning uses. Draw a node for each kind and label each link with the relation it shows. Keep this graph small enough for the team to see the relevant connections together. Try merging two names or omitting a link. Vary what that change would conceal. If this can change a step or its grounds, keep a way to recognise the difference.
+**Purpose.** Trace the team’s work from the first question to the required result. Identify the kinds of things the team must tell apart and the relations the reasoning uses. Draw a node for each kind. Label the links. For each relation, show which participants go together and in what capacity, even if several are of one kind. Try exchanging two eligible participants or regrouping them while keeping the same links between kinds. If the answer changes, show the combinations the claim concerns in the drawing or in a sentence alongside it (A.6.5 §§4.2, 4.5). Keep this graph small enough for the team to see the relevant connections together. Try merging two names or omitting a link. Vary what that change would conceal. If this can change a step or its grounds, keep a way to recognise the difference.
 
 **Elements.**
 

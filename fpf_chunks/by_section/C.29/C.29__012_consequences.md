@@ -6,12 +6,12 @@ section_id: "C.29:11"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29/C.29__012_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.29 — Mathematical Lens Use"
   - "C.29:11 — Consequences"
-line_start: 79388
-line_end: 79395
+line_start: 79672
+line_end: 79679
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -65,7 +65,7 @@ keywords:
 
 | Benefit | Cost or handling |
 |---|---|
-| Authors get a small checklist before using terms such as field, quantum, category, RG, manifold, graph, or information geometry. | Some quick analogies will be downgraded to local prose. |
-| A proposed metric/noise relation can suggest a candidate learning model. | Its correspondence and application conditions still need testing before reliance. |
+| Practitioners can choose a representation by the step it enables and test whether its result answers their question. | They must establish how the work supplies the inputs and which conclusions carry back. The checklist in §9 can help an author explain that choice. |
+| A relation suggested by the way quantities vary together can suggest a model to try. The metric/noise proposal in §13.2 illustrates how to compare one with the usual account. | Its correspondence and application conditions still need testing before reliance. |
 | A colleague can test a transfer by retracing the operation in each field and finding where its justification ends. | More upfront statement effort; reduces downstream epistemic precision repair. |
 

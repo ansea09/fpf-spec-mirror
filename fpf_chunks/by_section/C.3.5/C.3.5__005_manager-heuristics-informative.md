@@ -6,12 +6,12 @@ section_id: "C.3.5:4"
 section_title: "Manager heuristics (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.5/C.3.5__005_manager-heuristics-informative.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.3.5 — KindAT — Intentional Abstraction Facet for Kinds (K0…K3)"
   - "C.3.5:4 — Manager heuristics (informative)"
-line_start: 63447
-line_end: 63457
+line_start: 63720
+line_end: 63730
 dependencies:
   - "A.2.6"
   - "C.2.2"
@@ -35,7 +35,7 @@ keywords:
 | Decision area | K0 | K1 | K2 | K3 |
 | --- | --- | --- | --- | --- |
 | declaration work | identity/cohort criterion when reuse needs it | behavioral acceptance criterion | explicit invariant-bearing signature | equivalence-invariant signature |
-| assurance work | candidates and slices | behavioral diversity | subkind and boundary coverage | equivalence witnesses |
+| assurance work | candidates and slices | behavioral diversity | subkind and boundary coverage | equivalence for the intended use, including any freedom to make further changes (§3.4) |
 | bridge expectation | instance correspondence | pattern correspondence | kind/order correspondence | equivalence-preserving correspondence |
 | refactoring cue | identify a stable kind only when a reusable criterion appears | crystallize a stable criterion when warranted | maintain order and signature continuity explicitly | keep the equivalence notion explicit |
 

@@ -6,12 +6,12 @@ section_id: "E.10.LRN:5"
 section_title: "Worked Slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.LRN/E.10.LRN__007_worked-slices.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.10.LRN — Recover What “Learning” Means in This Claim"
   - "E.10.LRN:5 — Worked Slices"
-line_start: 125120
-line_end: 125153
+line_start: 125577
+line_end: 125610
 dependencies:
   - "A.10"
   - "A.15"
@@ -57,7 +57,7 @@ To credit a particular teaching Method with the change, examine the alternatives
 
 #### E.10.LRN:5.2 - GAN training
 
-A print studio retrains its image generator and discriminator on its poster set. The loss of an unchanged generator can vary with the discriminator. To compare small lettering, identify each saved generator by architecture, weights and preprocessing. Compare prints from the old and new editions on the same held-out lettering task under the same print settings. Compare the fraction of letters read correctly under the same viewing protocol. Record which edition produced each print. This settles the comparison on that benchmark. For a live order, inspect a proof of the actual lettering with the artwork and renderer to be used, or establish why the result carries over.
+A print studio retrains its image generator and discriminator on its poster set. The loss of an unchanged generator can vary with the discriminator. To compare small lettering, identify each saved generator by architecture, weights and preprocessing. Compare prints from the old and new editions on the same held-out lettering task under the same print settings. For a claim about what was printed, compare the output with the required lettering. For a claim about correct reading, use comparable readings already available or obtain the missing observations under the same viewing protocol. Score the same intended positions, counting omissions, and keep reader preparation and prior exposure comparable. Record which edition produced each print. This compares the observed scores on that benchmark. For a live order, inspect a proof of the actual lettering with the artwork and renderer to be used, or establish why the result carries over.
 
 #### E.10.LRN:5.3 - Variational inference
 
@@ -65,7 +65,7 @@ A variational-inference procedure selects an approximate distribution from a dec
 
 #### E.10.LRN:5.4 - Active learning
 
-An active-learning policy chooses a query or observation because its expected result may improve a model or decision. Recover the current model state, acquisition option, expected information or decision value, cost, returned observation, update, and next decision separately. The data-acquisition choice is closer to inquiry or mining in this branch than to a claim that a holder acquired a capability.
+An active-learning policy chooses a query or observation because its expected result may improve a model or decision. Recover the current model state, acquisition option, expected information or decision value, and cost. Distinguish these from any observation obtained, any update made and any decision that used the result. A request for the observation can stop there. The data-acquisition choice is closer to inquiry or mining in this branch than to a claim that a holder acquired a capability.
 
 #### E.10.LRN:5.5 - Public construction
 

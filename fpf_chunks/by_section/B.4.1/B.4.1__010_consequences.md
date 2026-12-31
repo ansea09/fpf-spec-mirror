@@ -6,12 +6,12 @@ section_id: "B.4.1:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.4.1/B.4.1__010_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.4.1 — Publish Candidate Routes for a Stabilized Cue (RoutedCueSet)"
   - "B.4.1:9 — Consequences"
-line_start: 52056
-line_end: 52058
+line_start: 52325
+line_end: 52327
 dependencies:
   - "A.15"
   - "A.16"
@@ -34,5 +34,5 @@ keywords:
 ---
 
 ### B.4.1:9 - Consequences
-Recipients can inspect candidate continuations, their grounds, and any selection before a downstream result is established. The cost is an additional route publication and its maintenance.
+Recipients can inspect candidate continuations, their grounds, and any selection before a downstream result is established. Where existing material suffices, recipients can use it directly. Otherwise, allow for preparing and maintaining the required publication (§4).
 

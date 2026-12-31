@@ -6,12 +6,12 @@ section_id: "B.5.EA:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.EA/B.5.EA__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.EA — Articulate a Distinction from Experience"
   - "B.5.EA:4 — Solution"
-line_start: 52678
-line_end: 52727
+line_start: 52947
+line_end: 52996
 dependencies:
   - "B.5"
   - "B.5.4"
@@ -56,7 +56,7 @@ If a second occasion comes to mind, let its details suggest a relation of their 
 #### B.5.EA:4.4 - Separate intended meaning from the claim made with it
 
 1. **Does that say what I meant?** Try continuing the account. What would you keep or correct?
-2. **What did the recipient understand?** When it matters, ask them to use the distinction. What would they now examine or change, and why?
+2. What could the recipient recover? Follow the account using the distinctions and facts available to them. Could it still fit a reading that would change what to examine or do? For what they understood at the time, look for their words and work then. If their present understanding matters and the evidence leaves it open, ask them to apply the distinction and explain why.
 3. **Is the account right about the work?** A phrase can fit an experience even when the diagnosis is mistaken. Try describing the action in the participant’s words. Vary how it could have happened while keeping that description true. Where the accounts diverge, look for grounds that could distinguish them. A rule may settle what was permitted. For what happened, seek a witness, a surviving trace or a record. If a suggestion could have supplied the answer, seek evidence from before it. Keep the participant’s meaning even if the diagnosis remains open. C.11.DUA helps decide what is worth finding out. If a new observation defeats a premise, revise the affected reasoning (B.5.RR).
 
 #### B.5.EA:4.5 - Carry the contribution into the work
@@ -65,7 +65,7 @@ For help with wording, a phrase the participant can use and correct may suffice.
 
 **How did the distinction emerge?** Start with the words or gesture before any suggestion. Which correction first let you ask a different question? Who noticed the difficulty, who found words for it and what did anyone actually do with that distinction? They may have developed it together. An AI assistant may propose a contrast from records it can inspect. The participant can correct it from private experience the assistant lacks. A specialist can supply the explanation. One participant may do several of these things.
 
-**When will I need this distinction again?** Find what you relied on to tell the cases apart. What did the available help supply? Separate access to a fact, noticing its relevance and drawing the conclusion. Keep the fact available while leaving the choice in question to the participant. If the choice has already been supplied, use another occasion to examine recognition. The later response cannot settle who made the earlier choice.
+**When will I need this distinction again?** Find what you relied on to tell the cases apart. What did the available help supply? Separate access to a fact, noticing its relevance and drawing the conclusion. Keep the fact available while leaving the choice in question to the participant. If the choice has already been supplied, look for a comparable occasion without that cue. Observe a further attempt only if recognition still needs checking. The later response cannot settle who made the earlier choice.
 
 If the evidence was out of reach when you had to act, [find where you can still obtain it or change when you decide](https://fpf.tools/C.39.INV:4.3.1). When the evidence is available but easily missed, compare an occasion where the usual advice works with one where it misses the point. If you have only one occasion, keep the familiar sign and imagine changing what the participant could do or learn there (§4.3). Would the same response still help? How could you recognize the relation when the familiar signs change? See B.5:4.5 and A.15.11:4.5.
 

@@ -6,12 +6,12 @@ section_id: "C.32.ACS:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ACS/C.32.ACS__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.ACS — Architecture Characteristic Criteria Set"
   - "C.32.ACS:1 — Problem frame"
-line_start: 89298
-line_end: 89384
+line_start: 89600
+line_end: 89686
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -117,7 +117,7 @@ What goes wrong if C.32.ACS is missed: the team says that the architecture shoul
 
 The practitioner can narrow catalogue or starter material to criteria that matter to the assessment or choice, with optimization indicators distinguished from binding constraints and safeguards against proxy loss.
 
-Adoption test: after using C.32.ACS, the project can name the few rows that drive optimization, the guardrail rows that protect against loss, and the bearer, scale, proxy risk, receiving use, and reopen condition for each live row.
+**Can the project use the criteria?** Identify what would disqualify a design. Apply the binding limits first. Trace which differences would guide an improvement or affect the preference among qualifying designs (§§4.2–4.3). Identify which rows protect against loss and which only help interpret a result. For each row in use, identify the bearer, scale, proxy risk, receiving use and reason to reopen it.
 
 Not this pattern when the current work is choosing the holon-family starter pack, modeling a Q-Bundle, validating a measurement method, designing an eval program, synthesizing candidates, comparing or selecting candidates, choosing locally, declaring a selected-set result, publishing it to an audience, or deciding the project architecture.
 

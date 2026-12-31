@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.22.2.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.22.2 — ProblemCard"
-line_start: 72148
-line_end: 72778
+line_start: 72425
+line_end: 73055
 dependencies:
   - "A.10"
   - "A.15"
@@ -81,7 +81,7 @@ A solvability claim concerns the available methods, evidence, constraints and in
 
 ### C.22.2:1 - Problem Frame
 
-A team may ask for a rewrite because a hand-off keeps failing. Or a customer may ask how to keep a service that has always worked. Start with what prompted the question. What has to happen, for whom, under which conditions? Which conclusion does the next user need and what would settle it? An agreed rewrite still has to be delivered (§20.1a).
+Trace what prompted the question to a result someone needs to obtain or keep. Establish whose work depends on it, under what circumstances and what would settle the question for them. Distinguish a proposed way to obtain that result from work already agreed (§18). In §20.1a, clarifying a rule can settle the inquiry while an agreed rewrite is still due.
 
 Separate the signal, who detected it, what it may indicate, the affected entity and the subject you need to examine. Make an opportunity concrete in the same way. Which use would it open up, what observation or need warrants pursuing it, and how could a practitioner tell whether it helped?
 
@@ -133,11 +133,11 @@ When a downstream reader asks whether intended Work can enter a work boundary, t
 
 Use the Thin form (§2.1) to turn the signal into one C.2.1 episteme with a next use. When two accounts disagree, what would distinguish the conclusions they support? If they give different conditions for acting, try a permitted case in which only one condition holds. Follow the consequences. Establish what grants the right or creates the obligation, or who can settle the question. When both rules have the same effect throughout the intended work, a wording difference alone leaves the source of the difficulty open ([the support example](#c222201a---compact-p2w-ready-disposition-slice)).
 
-Trace the signal to the work affected and what its recipients need to do. If their difficulty arises where two contributions meet, identify the hand-off, whole or other relation that gives the claims a common subject. An account of each contribution can leave their interaction unresolved. State the joint EntityOfConcern and effective ReferenceScheme. Identify each claim’s scope and family. For a card about how to investigate whether two sightings concern the same body, identify the inquiry by the observations you need to connect. Identify each record by its source, time and observing station, adding whatever distinguishes it from other records there. You can identify that task without presuming the answer. Where the claims have independently identified subjects and no common one for this work, make separate cards.
+Trace the signal to the work affected and what its recipients need to do. If their difficulty arises where two contributions meet, identify the hand-off, whole or other relation that gives the claims a common subject. An account of each contribution can leave their interaction unresolved. State the joint EntityOfConcern and effective ReferenceScheme. Identify each claim’s scope and family. When the identity of a subject is in doubt, the inquiry itself can be the joint concern. Identify it by the question and the material to be related. For a card about how to investigate whether two sightings concern the same body, identify the inquiry by the observations you need to connect. Identify each record by its source, time and observing station, adding whatever distinguishes it from other records there. You can identify that task without presuming the answer. Where the claims have independently identified subjects and no common one for this work, make separate cards.
 
 Distinguish detection, actual adversity, an anticipated condition, an improvement check, a proposed acceptance criterion, available methods, monitored risk and possible distortion by a proxy. Add only the distinctions on which the next use depends. If the concern, meaning, scope or use changes (§13), establish the representation transition, retargeting or structural reinterpretation needed for reuse. Apply F.9 when the correspondence needs a Bridge. Ordinary wording cleanup can preserve the previous decision about use.
 
-**The order was filled. Who still has a problem?** Find out what the next assignment could call for. Check what the work depends on, what the rules prescribe and what anyone has promised (§2.1). For a previous order, check who chose the preparation and what they knew then. At each point where someone must commit, group the possible assignments by what that participant can tell in time. Try the same commitment throughout each group, even if someone else has already chosen the assignment. Work back from each result and its deadline to what must be ready at each earlier choice ([C.22.1 §7.1](https://fpf.tools/C.22.1:7.1)). If each assignment is feasible but there is no common preparation, compare the early choices still possible for each assignment and find which combinations cannot be made together. A combination of choices can be at issue even when each alone could stay the same. Find out when the participants could learn which assignment they will get. Who could arrange earlier notice, delay the choice or make other means available? After each proposed change, check what the preparation would support and whether that covers any offer or commitment. If the work, a rule or a promise calls for readiness now, apply [C.22.PFR §4.6](https://fpf.tools/C.22.PFR:4.6).
+**Does success on one assignment leave readiness for others in doubt?** Find out what the next assignment could call for. Check what the work depends on, what the rules prescribe and what anyone has promised (§2.1). For a previous order, check who chose the preparation and what they knew then. At each point where someone must commit, group the possible assignments by what that participant can tell in time. Try the same commitment throughout each group, even if someone else has already chosen the assignment. Work back from each result and its deadline to what must be ready at each earlier choice ([C.22.1 §7.1](https://fpf.tools/C.22.1:7.1)). If each assignment is feasible but there is no common preparation, compare the early choices still possible for each assignment and find which combinations cannot be made together. A combination of choices can be at issue even when each alone could stay the same. Find out when the participants could learn which assignment they will get. Who could arrange earlier notice, delay the choice or make other means available? After each proposed change, check what the preparation would support and whether that covers any offer or commitment. If the work, a rule or a promise calls for readiness now, apply [C.22.PFR §4.6](https://fpf.tools/C.22.PFR:4.6).
 
 If an adequate preparation is feasible, what shows that this performer can devise it with the promised help? For a claim of loss, establish earlier availability for the same holder under comparable demands. Losing access to a record can hide a capability that remains intact.
 
@@ -217,9 +217,9 @@ A generated description can itself serve as the card when it satisfies the same 
 
 #### C.22.2:2.6 - Anti-Pattern Checks and Worked Slices
 
-Try the Thin form (§2.1) against the worked cases in §20. Use only the relevant case.
+Check the formulation against the concern that prompted it, using §2.1. To see what a proposed solution, a shared label or a score can hide, compare the relevant work in §20.
 
-* Can the reader find the concern without accepting the proposed solution? A request, a reference to evidence or an assertion of authority cannot replace any required item. Leave method choice, planning and actual work with their own decisions.
+* Set aside any assumption that the proposed remedy will work. From the signal and the use it affects, recover what matters and why (§2.1). Keep any obligation to deliver that remedy (§18). A request, a reference to evidence or an assertion of authority cannot replace any required item. Leave method choice, planning and actual work with their own decisions.
 * Drop fields that serve no next use. To claim `P2W-ready`, keep an improvement check or acceptance probe. For a claim outside the card, identify its kind and pattern (§2.3).
 * If a readiness score replaces a set, order, indicator, Goldilocks, NQD, OEE or stepping-stone judgement, recover the distinctions it hides. For a mathematical argument, trace the result back to the operations or conditions it relates. With the inputs to the calculation fixed, try varying conditions it leaves open. Could the conclusion about the subject change? If so, look for what would settle it or make finding that out part of the task (§10). Explain the gain, any follow-up and when to stop.
 
@@ -321,7 +321,7 @@ Source record names are recovered by use, not by label shape. This section preve
 | Evidence pack, provenance note, assurance row, gate log, autonomy budget, runbook, rollback plan, method selection, work plan, performed-work note, result record, or result measurement | Preserve only the problem-side cue, risk or validation boundary, source reference, and stop condition before that use. | `A.10`, `G.6`, `B.3`, `A.21`, `E.16`, `G.5`, `A.15`, `C.16`, or `G.11` according to the claim named by value. |
 | Candidate solution, described system, ordinary log, budget, ledger, protocol, plan, pack, or factory wording | Recover the use under repair: problem-side source material, problem-side source relation, selected-set material, work, evidence, gate, or autonomy material, or ordinary example. | Apply the subject pattern for the recovered relation; do not introduce a local `C.22.2` kind from the label. |
 
-If the source supplies problem-side material, make the needed content available in the card, directly or through an accessible return to the exact source content. The receiving reader must be able to interpret what that return supplies; when the card travels without access to the source, include the content and interpretation needed for its next use. If the source supplies another FPF-governed claim, keep only the local cue and apply the pattern that defines or constrains that claim.
+If the source supplies problem-side material, make the needed content available in the card, directly or through an accessible return to the exact source content. Follow the reference with the access and conventions available in that use. Recover what the cited terms denote and what follows for the concern. Where access or interpretation would fail, include the needed content and its meaning in the card. If the source supplies another FPF-governed claim, keep only the local cue and apply the pattern that defines or constrains that claim.
 
 ### C.22.2:8 - Portfolio, Archive, and Set-Return Treatment
 
@@ -351,7 +351,7 @@ The next discrimination action may be to characterize, compare, retarget, reopen
 
 Use a Goldilocks interpretation only when a declared search or learning policy seeks a problem of suitable difficulty for current capability. Explain that fit through the applicable characteristics, constraints and comparison or retention rule. It supplies neither a universal readiness score nor a new problem kind.
 
-A Goldilocks, stepping-stone, or archive-derived problem is represented by its source-set reference, selection or retention criterion, and current next use, not by one difficulty, priority, or readiness score.
+Explain how the problem fits the learner’s or searcher’s present capabilities or what further work it could make possible (§14). For a problem drawn from a set, also preserve the source-set reference and the selection or retention criterion. State the next use. A score alone leaves these grounds open.
 
 `ProblemCard` carries only the problem-side readiness fields and relation references:
 
@@ -450,7 +450,7 @@ When freshness, expiry, or unknown handling fails, choose one of these current d
 - retire or deprecate the problem-side record under the relevant archive, pool, selected-set, or refresh pattern;
 - continue only as explicitly governed bounded-risk use under the subject pattern for the claim being made, relation, or boundary.
 
-Unknown-handling fields state whether they permit use, require degraded use, abstention, or sandbox treatment, or make the current problem formulation blocked. No P2W, no change, or abstain-for-now may be a successful next use when the signal is stale, duplicate, already solved, already absorbed, unnecessary, or not currently worth downstream work. Before using the `ProblemCard` as input to `TaskSignature` preparation or assignment under C.22, check whether the problem persists. Loss of the signal can also result from a change in reporting (§2.2).
+Unknown-handling fields state whether they permit use, require degraded use, abstention, or sandbox treatment, or make the current problem formulation blocked. No P2W, no change, or abstain-for-now may be a successful next use when the signal is stale, duplicate, already solved, already absorbed, unnecessary, or not currently worth downstream work. Before using the `ProblemCard` as input to `TaskSignature` preparation or assignment under C.22, check whether the grounds for that use still hold. A concern about current adversity calls for checking whether it persists. A proposed opportunity may instead depend on what the recipient could still achieve and by when. Loss of the signal can also result from a change in reporting (§2.2).
 
 ### C.22.2:13 - Representation and Wording-Use Relation Continuity
 
@@ -540,13 +540,13 @@ Apply the checks in §2.7 to every form of the card. In particular, preserve the
 |---|---|---|
 | A proposed solution is mistaken for the problem, or an agreed order for a suggestion. | The same words can request an examination of a difficulty or commission a specified deliverable. | Establish what the operative agreement or instruction requires and who holds the decision about its scope. When the means remain open, use §2.1 to formulate the problem from the receiving work. For an agreed deliverable, use an adequate formulation directly. Refer a proposed change to the party entitled to alter the order. |
 | Content creep | The card starts carrying claims outside the problem-side record. | Keep only the cue or reference needed by the problem-side record and apply the pattern that defines or constrains the claim being made. |
-| Hidden scalarization | Goldilocks, readiness, priority, OEE, QD, or indicator wording is reduced to a score without its declared characteristic, scale, scope and policy basis. | Preserve source-set kind, selection or retention criterion, characteristic or Q-bundle relation, and declared next use. |
+| Hidden scalarization | Goldilocks, readiness, priority, OEE, QD, or indicator wording is reduced to a score without its declared characteristic, scale, scope and policy basis. | Recover the characteristic or Q-bundle, the scale and the rule for using it in the next judgement (§§6, 9). For a result drawn from a set, retain the source-set kind and selection or retention criterion. |
 | Silent retargeting | A changed EntityOfConcern, representation language, diagram, functional description, or transformation-flow path interpretation inherits old readiness by wording continuity. | Name the representation-transition, retargeting, bridge, structural-reinterpretation, or wording-use relation before reuse. |
 | Refresh dead end | Expiry or unknown handling is recorded as a passive note. | State refresh, retirement, bounded use, `abstainOrNoChange`, or the relation that is reopened. |
 
 ### C.22.2:19 - Use-Quality Checks
 
-Can someone recognize the situation before having to classify the relations? Try putting the Thin form (§2.1) on one page. Keep additional fields only where they change the next step. Can the recipient tell which of the uses in §2.1 they can support, what may go into P2W, and where they must turn for a separate decision?
+Try putting the Thin form (§2.1) on one page. Before using the relation names, trace the signal to the work affected and what matters there. For each proposed next use, work back from its first step to the facts, grounds and meanings it needs. Locate them in the card, the sources the recipient can consult or the practice they know. If two readings remain, follow each into that step (§2.2). Keep additional fields where they change what can be done or justified. State what can go into P2W and which decisions still belong elsewhere (§§2.3, 23).
 
 ### C.22.2:20 - Worked Slices and Anti-Cases
 
@@ -643,7 +643,7 @@ Direct-entry cues that are not `C.22.2`:
 - If the performer still needs to decide what to do in ongoing work, use A.15.7. For planning tool or service calls to carry out a chosen action use C.24, for a gate decision A.21 and for autonomy E.16. Keep only the relevant cue or reference.
 - ordinary discussion with no downstream receiving use: no `C.22.2` use.
 
-For a first card, try the six questions in §2.1 on one page. Which of the listed next uses can you support? If the recipient needs to know who could change the result even after a successful delivery, start with §2.2.
+For a first card, follow the signal to its effects on the work, establish why they matter and use the six items in §2.1 to choose a supported next step. If one successful delivery leaves readiness for other assignments in doubt, use §2.2 to check which early choices could cover them.
 
 ### C.22.2:23 - Downstream Cue Export
 

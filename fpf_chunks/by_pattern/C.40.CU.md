@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.CU.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.40.CU — Develop a Useful and Reproducible Use of a Construct"
-line_start: 105065
-line_end: 105333
+line_start: 105408
+line_end: 105676
 dependencies:
   - "B.1.5.EW"
   - "B.1.5.RS"
@@ -147,7 +147,7 @@ Recover what made the successful enactment possible: preparation, inputs, operat
 
 Decide which contributions the receiver must perform and which can remain obtainable from elsewhere. Could the receiver do the work now if we restored access or enabled an existing capability? Where a required skill is missing, find a way to acquire it. E.23.CAE distinguishes those gaps under grounded capability claims, E.23.CDI develops the named capability, and C.36.RP arranges acquisition, provision and continuing access. When the work and the way to learn it affect one another, [develop them together](https://fpf.tools/C.40.JD:4.1).
 
-What help will be available when the work changes? A comparable earlier performance by the intended performer with that help may suffice. Otherwise identify a change that calls for a different action. Observe a first attempt before suggesting what to look for ([C.40.JD §5.2](https://fpf.tools/C.40.JD:5.2)). Who noticed the change, who chose the adjustment and who carried it out? A helper might have selected the occasion as well as the response.
+What help will be available when the work changes? Follow the instructions with the information, operations and help the receiver will have. At a change that calls for a different action, show how the receiver could recognise the change and select that action in time. If you also need to know whether this performer does so, check comparable earlier work with that help. If the evidence leaves a consequential doubt, observe a first attempt before suggesting what to look for ([C.40.JD §5.2](https://fpf.tools/C.40.JD:5.2)). Who noticed the change, who chose the adjustment and who carried it out? A helper might have selected the occasion as well as the response.
 
 **Why did the performer change course?** What evidence reached them before they chose? Which of it did they use? Look for a difference between acting on the change and following a suggestion that happened to fit. Recover what the performer considered, ruled out or tried at the time. If both explanations still fit, leave the reason open. A fresh attempt in which the explanations predict different choices can test present ability. A claim about the earlier choice still needs grounds about that occasion ([§5.1](https://fpf.tools/C.40.CU:5.1)). Credit execution, recognition and adaptation separately. Joint success can qualify the arrangement when the same help will be available.
 
@@ -215,7 +215,7 @@ With setup unchanged, a 20 MB request separates those accounts. Here setup time 
 
 Suppose the 20 MB request takes four seconds. The environment supports the throughput threshold under the tested conditions. A proposed use must transfer 30 MB within six seconds. The relation predicts 2 + 30/10 = 5 seconds, so it supplies a conditional application result. It does not establish the same service during contention or in another environment.
 
-Reproduction requires the receiver to know the payload and time meanings, use fresh requests under the shared-condition rule, and recognize when that rule no longer applies. The receiver can obtain the algebra from a tool; understanding why a cached response is unsuitable remains necessary somewhere in the arrangement. A changed-condition attempt with caching exposes that gap more directly than another identical demonstration.
+Reproduction requires the receiver to know the payload and time meanings, use fresh requests under the shared-condition rule, and recognize when that rule no longer applies. The receiver can obtain the algebra from a tool; understanding why a cached response is unsuitable remains necessary somewhere in the arrangement. A cached reply can omit the transfer whose time the calculation needs. To assess the receiver’s own recognition of this change, look for work in which they had to distinguish the two sources of a reply (§4.6).
 
 Now suppose the application requires the same 30 MB within four seconds. Reaching 8 MB/s alone cannot guarantee that result. Reducing setup from two seconds to one would give four seconds at the same throughput. Increasing throughput to fifteen MB/s would also give four seconds at the old setup. These are candidate ways requiring their own feasible realization, costs and evidence. The problem has moved from interpreting a response to [constructing an adequate arrangement](https://fpf.tools/C.40.CU:4.4).
 
@@ -252,7 +252,7 @@ Environmental redesign can hide burden transfers to installers, maintainers or o
 | The environment is a single agent | Identify the contributing systems and relations needed by the claim. |
 | Two valid endpoints guarantee a valid transition | Examine trigger detection, changeover and transient result conditions. |
 | Repeat the successful demonstration with its expert | Use evidence for the receiver’s actual conditions and permitted support. Obtain a new performance when it is owed or needed to establish the claim. |
-| Matching words prove shared meaning | For a shared criterion, compare judgements on the same facts and question. Roles can call for different actions. |
+| Matching words prove shared meaning | For the same question, check whether either rule accepts facts the other rejects (§4.6). To establish what people actually decided, compare their judgements on the same facts. Roles can call for different actions. |
 
 ### C.40.CU:9 - Consequences
 

@@ -6,14 +6,13 @@ section_id: "A.17:10"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.17/A.17__011_relations.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.17 — Canonical “Characteristic” (A.CHR-NORM): Name What Is Measured"
   - "A.17:10 — Relations"
-line_start: 40075
-line_end: 40084
+line_start: 40342
+line_end: 40351
 dependencies:
-  - "A.17"
   - "A.18"
   - "A.19"
   - "A.2.3"
@@ -45,7 +44,7 @@ keywords:
 
 - **Constrains:** measurement claims in other patterns. A.3.3 state variables, A.2.3 promise acceptance conditions, measurements in B.3 assurance arguments and measurements used to describe a conflict in D.3 retain the Characteristic, Scale, participants and applicable calculation rule required for their use.
 
--   **Coordinates with:** **A.18 (CSLC-KERNEL)**, which defines the minimal **Characteristic/Scale/Level/Coordinate** Standard in detail. A.17 provides the vocabulary and basic distinctions (what is a Characteristic, and its arity), while A.18 applies this to ensure each measurement template is well-formed. Also coordinates with **C.2 KD-CAL** and the **A.19/C.16 characterization stack**; those patterns use the Characteristic/Scale constructs to build domain-specific metrics (e.g. knowledge quality scores) and rely on A.17’s canon for consistency.
+-   **Coordinates with:** **A.18 (CSLC-KERNEL)**. Once you know what is measured and which subjects it concerns, use A.18 to interpret the reported Coordinate on its Scale, identify a named Level where applicable and check which comparisons or calculations the Scale permits. For the measurement method and its uncertainty use **C.16**. For combinations of Characteristics use **A.19**. **C.2 KD-CAL** uses these distinctions in assessing knowledge.
 
 - **Coordinates with:** E.10 for governed terms and clear Plain aliases; F.7 when a table helps display the named source-local comparison; F.9 when the receiving claim needs a semantic correspondence or difference between local meanings from different semantic contexts. A common name alone establishes no equivalence between disciplinary meanings.
 

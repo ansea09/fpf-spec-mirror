@@ -6,12 +6,12 @@ section_id: "E.4.CM:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.CM/E.4.CM__008_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.4.CM — Develop Connected Methods as Framework Contributions"
   - "E.4.CM:7 — Conformance Checklist"
-line_start: 116873
-line_end: 116888
+line_start: 117326
+line_end: 117341
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -42,7 +42,7 @@ keywords:
 - Each reused description supplies the contribution claimed for it.
 - The same-situation comparison preserves a useful remainder without copying complete suppliers.
 - Where do practitioners learn each Method they select in its own right for a recurring problem? Check for a full pattern at the scale of the whole as well as for independently selected parts. Can readers start with an independently useful constituent? Can someone pursuing the whole recognise when to use it and what to reconsider on return? Readers can use the explanation without private development material.
-- With the illustrations set aside, the explanation and its available sources show how to make each choice entrusted to the practitioner and why the method works over the stated range. The receiving case illustrates a difficult connection. State what further use would need evidence.
+- With the illustrations set aside, the explanation and its available sources show how to make each choice entrusted to the practitioner and why the method works over the stated range. Where an application is needed, it shows how to make a connection the reader could miss. State what further use would need evidence.
 - Construction, fit for the receiving result and practical worth have proportionate grounds. Constituent, repertoire and whole-Method claims keep their own limits; necessary training, tools and support remain visible.
 - The need and its basis, nature of the proposal, consequential development decisions, relied-on content and each asserted consequence are connected to their grounds. Evidence concerns the described arrangement and intended use; a missing ground is supplied, the construction is revised or the dependent claim is narrowed.
 - A short entry preserves the work entrusted to its reader. It gives or leads to the grounds needed when the reader must act, develop the explanation or design the Method.

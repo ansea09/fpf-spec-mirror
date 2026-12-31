@@ -6,12 +6,12 @@ section_id: "E.4.PFIP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.PFIP/E.4.PFIP__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.4.PFIP — Principle-Framework Publication Integration and Preservation"
   - "E.4.PFIP:4 — Solution"
-line_start: 119715
-line_end: 119854
+line_start: 120168
+line_end: 120307
 dependencies:
   - "C.2.1"
   - "C.33"
@@ -60,7 +60,7 @@ Complete the accepted input set for the declared assembly or comparison. Start f
 
 If one source contribution changes a public entry, required input, result, field meaning, action order, stop, return, or another consumed interface, either include the affected public entries and direct consumers in this candidate or leave that contribution out until they can be updated with it. To find them, trace what changed to the tasks that use it and to the people or systems performing them. Follow the earlier instructions for those tasks, including summaries and examples that relied on the former rule without citing it (E.8 §4.1.2).
 
-For either comparison, recover the reader’s assigned work independently of the candidate wording. For incorporation, follow the accepted contribution into the use it was meant to serve. For preservation, follow the former reader’s path through the candidate with the information and help now available. This applies to a one-to-one replacement as well as a split or merge. A new audience or a new commission calls for its own usability judgement.
+For either comparison, recover the reader’s assigned work independently of the candidate wording. For incorporation, follow the accepted contribution into the use it was meant to serve. For preservation, take each starting point the declared use covers. Wherever the predecessor gave someone with that preparation a way to do the work, show how the candidate still does so with the information and help available in time. A different route can suffice. To establish a loss of that ability, rule out the available alternatives from the same start. Check separately whether the candidate now licenses an error the predecessor excluded. This applies to a one-to-one replacement as well as a split or merge. A new audience or a new commission calls for its own usability judgement.
 
 Before assigning a receiving passage, recover the content architecture that makes that receiver appropriate. Method placement and architectural-account placement answer different questions.
 
@@ -113,7 +113,7 @@ For comparable text expressions, deletion and replacement spans expose independe
 
 For a card, diagram, retrieval form, or another expression without shared span coordinates, inventory the claims or selected structures required for the declared use. Use the FPF pattern that defines or constrains that form and, when applicable, `C.33` to state captured and lost structure or `C.34` to state a bounded structural correspondence.
 
-Traverse the entire predecessor inventory. Where several entries together supported an inference or action, try it again with their proposed counterparts and the help now available (§4.1). For each named item of content or selected structure, record one outcome:
+Traverse the entire predecessor inventory. Where several entries worked together, trace the inference or action from one start through the proposed counterparts (§4.1). Check that the premises can hold together and that choices entrusted to the reader remain available until they fall due. For each named item of content or selected structure, record one outcome:
 
 - matched by content or selected structure in one or more named candidate expression parts;
 - intentionally changed or retired by an accepted content decision;

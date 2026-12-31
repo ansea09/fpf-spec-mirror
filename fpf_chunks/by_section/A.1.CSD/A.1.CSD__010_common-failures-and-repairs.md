@@ -6,12 +6,12 @@ section_id: "A.1.CSD:8"
 section_title: "Common Failures and Repairs"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.CSD/A.1.CSD__010_common-failures-and-repairs.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.1.CSD — Discovering Systems That May Bear Consequences"
   - "A.1.CSD:8 — Common Failures and Repairs"
-line_start: 4831
-line_end: 4843
+line_start: 4994
+line_end: 5006
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -48,5 +48,5 @@ keywords:
 | Collection-to-System jump | A population, fleet, community, or aggregate is treated as one acting whole. | Apply A.1/C.13 to the exact candidate whole or retain the collection. |
 | Scale trump card | One constituent or larger whole receives automatic priority. | Preserve each consequence coordinate; route any comparison or priority claim to its owner. |
 | Universal assessment form | Every case must fill a domain-sized template. | Return the thin account that supports the receiving use and name the residual. |
-| Silence taken as evidence of no change | A search or register returns no entry and the decision assumes nobody was affected. | Establish who or what would have been detected and where. Give the supported exclusion, bound or unresolved question. |
+| Silence taken as evidence of no change | A search or register returns no entry and the decision assumes nobody was affected. | For each possible change in scope, would a recognisable signal necessarily have reached the investigator in time, and do the records rule out its arrival (§4.1, step 7)? Give the supported exclusion, bound or unresolved question. |
 

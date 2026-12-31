@@ -6,12 +6,12 @@ section_id: "C.31.IA:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31.IA/C.31.IA__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.31.IA — Group Changes for Independent Adoption"
   - "C.31.IA:1 — Problem frame"
-line_start: 86766
-line_end: 86775
+line_start: 87068
+line_end: 87077
 dependencies:
   - "C.31"
   - "C.32"
@@ -26,7 +26,7 @@ keywords:
 
 Use this when **deciding which changes people can adopt independently**. The old and new versions each work as a whole. Can the parts change over separately? Who may go first, and which changes must take effect together?
 
-On paper, switch one part while the others wait. Follow the work affected, including separate jobs that draw on the same help. For a mixture that fails, could each participant choose their part from some arrangement you promised to keep available? Try joining choices that no promised arrangement offers together (§4.4). Check the other possible mixtures and what it would take to make each joint switch in time (§4.5).
+On paper, switch one part while the others wait. Follow the work affected, including separate jobs that draw on the same help. For a mixture that fails, could each participant choose their part from some arrangement you promised to keep available? If so, find decisions whose choices in the failed mixture occur together in none of the promised arrangements. Try assigning those decisions to one group that may choose only combinations drawn from a promised arrangement (§4.4). Check the other possible mixtures and what it would take to make each joint switch in time (§4.5).
 
 The result is a division into groups, what each group can choose, and the conditions under which people can use that freedom. When several divisions work, you can show whose choice each would preserve. If no division meets the brief, locate the incompatibility and return to what could change.
 

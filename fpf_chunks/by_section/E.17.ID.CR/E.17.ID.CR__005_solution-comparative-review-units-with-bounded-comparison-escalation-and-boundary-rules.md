@@ -6,12 +6,12 @@ section_id: "E.17.ID.CR:4"
 section_title: "Solution - comparative review units with bounded comparison, escalation, and boundary rules"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.ID.CR/E.17.ID.CR__005_solution-comparative-review-units-with-bounded-comparison-escalation-and-boundary-rules.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.17.ID.CR — Compare Sources Within a Shared Review Frame (ComparativeReviewUnit)"
   - "E.17.ID.CR:4 — Solution - comparative review units with bounded comparison, escalation, and boundary rules"
-line_start: 134369
-line_end: 134685
+line_start: 134832
+line_end: 135148
 dependencies:
   - "A.15"
   - "A.15.2"
@@ -111,7 +111,7 @@ This pattern uses a small local vocabulary for review.
 - **Interpretive lift** = the bounded contrast derived from available source claims; in a small comparison sheet, each row has its comparison criterion and material conditions under the shared review question.
 - **Bridge references** = required `bridgeOccurrenceRef` and `boundedUseClaimRef` when the case depends on bridge-mediated correspondence rather than ordinary source interpretation alone. The use-claim reference resolves a claim whose `EntityOfConcern` is that Bridge occurrence and whose proposed use, direction, correspondence rule, tolerated loss, and polarity match this comparative unit. Optional `bridgeCardRef` cites reusable packaging, and optional `bridgeStanceRef` cites a separate F.9.1 episteme whose `EntityOfConcern` is the same bounded-use claim.
 - **Bounded comparative use** = what this review unit can be used for while it remains only a bounded comparative review unit.
-- **Overread risk** = how the review unit is most likely to be overread into a bridge, action-selection, ontology, or authority claim that it does not carry.
+- **Overread risk** = a feature of the unit or its use that suggests an unsupported bridge, action-selection, ontology or authority claim. Trace the suggested inference to its missing premise. Use evidence from comparable reviews if you need to rank these readings by frequency.
 - **Prompt boundary** = the point at which an explanatory question with rival explanations still open becomes primary under `B.5.2.0` or `B.5.2`; `U.AbductivePrompt` classifies the published account of that initiating question under `B.5.2.0:4.2.1–4.2.2`.
 - **Ordinary minimum block** = the smallest ordinary record that preserves what a reviewer needs to use the comparison within its bounds.
 - **Load-bearing extension** = the fuller declaration record used when the case sits close to bridge, explanation, abductive, ontology, or authority boundaries.
@@ -202,7 +202,7 @@ Use these questions as the ordinary recovery reference for the near-top working-
 - if the applicable rows stay recoverable over the pinned sources, one preserved shared review frame, distinct alternatives where present, and one bounded contrast or small row set, `ComparativeReviewUnit` remains the primary governing pattern.
 
 The nearest stay-here worked slices for this pattern are `E.17.ID.CR:5.4.5` through `E.17.ID.CR:5.4.6.b`.
-The nearest stop-and-reopen worked slice is `E.17.ID.CR:5.4.6.c`.
+When new facts arrive, trace which conclusions depended on the changed premise. A contrast between the same texts can stand even when a judgement about their subject must be reopened (`E.17.ID.CR:5.4.6.c`).
 
 Use the fuller declaration extension only when one of the boundary, reader-fit, or misuse conditions in `E.17.ID.CR:4.3.c` becomes true.
 `ComparativeReviewUnit` remains primary only while the ordinary minimum stays recoverable and the same review unit is still mainly about one bounded comparison, or a small set of bounded contrast rows, over already pinned source epistemes or source publications.
@@ -293,7 +293,7 @@ The lens keeps attention on the review unit and the problem-owning review domain
 
 #### E.17.ID.CR:4.3.h - Working read-out
 
-A working reader can usually say, in one short paragraph:
+Reconstruct the comparison from the unit and what the intended reviewer can reach (§4.1.1). A short account can suffice if it shows
 - what reviewed source episteme or source publication is being comparatively read;
 - what bounded interpretive lift is being added;
 - what shared review frame remains preserved, and, in the special same-EntityOfConcern case, why the same `EntityOfConcernRef` remains preserved;
@@ -304,7 +304,7 @@ If the reader cannot tell what the comparison establishes, return to the receivi
 
 #### E.17.ID.CR:4.4 - Branch-discipline summary
 
-This section is the compact governing-rule summary for `ComparativeReviewUnit` inside the Core. Use the fuller solution, boundary table, worked slices, and relations section here only when you need the wording of a clause, the full field set, or the full reopen conditions.
+Use this summary for a comparison on a known basis. To develop the criterion or derive a contrast, start with §4.1.1. Use the boundary table for a stronger claim and the fuller declaration when §4.3.c calls for it.
 
 1. **Preserve the shared review frame.**
    Keep the reviewed source episteme or source publication set, source references, criteria for each comparison, and distinct alternative identities visible. State `contrastiveQuestion` when the review depends on it.

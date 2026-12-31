@@ -6,12 +6,12 @@ section_id: "C.32.FAIL:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.FAIL/C.32.FAIL__010_rationale.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.FAIL — Architecture Failure Recognition and Repair"
   - "C.32.FAIL:10 — Rationale"
-line_start: 92526
-line_end: 92531
+line_start: 92828
+line_end: 92833
 dependencies:
   - "A.10"
   - "A.13"
@@ -66,5 +66,5 @@ keywords:
 
 C.32 needs a failure-recognition subpattern because candidate architecture work repeatedly breaks at the repair-entry point. The useful work is to recover the architecture object under stress and make the next repair action reviewable.
 
-C.32.FAIL does not establish failure, make a score-based risk finding, select a candidate, or authorize a release. It gives practitioners a way to go from "something is wrong here" to "this architecture object needs this repair, and this neighboring pattern defines or constrains the next claim if it is current."
+C.32.FAIL does not establish failure, make a score-based risk finding, select a candidate, or authorize a release. It gives practitioners a way to go from "something is wrong here" to "here is what we can establish about the part or connection at issue, what to investigate or change first and which rule we would need for a further conclusion."
 

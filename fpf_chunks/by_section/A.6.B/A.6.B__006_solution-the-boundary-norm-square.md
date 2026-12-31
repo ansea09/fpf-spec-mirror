@@ -6,12 +6,12 @@ section_id: "A.6.B:4"
 section_title: "Solution — the Boundary Norm Square"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.B/A.6.B__006_solution-the-boundary-norm-square.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.B — Boundary Norm Square (Laws / Admissibility / Deontics / Work‑Effects)"
   - "A.6.B:4 — Solution — the Boundary Norm Square"
-line_start: 16984
-line_end: 17062
+line_start: 17155
+line_end: 17233
 dependencies:
   - "A.10"
   - "A.2.3"
@@ -58,6 +58,7 @@ keywords:
   - "conflict claims"
   - "direct obtaining conditions"
   - "entry predicates"
+  - "establish the separate relation under §5.3"
   - "evaluated findings"
   - "finding"
   - "individual institution"
@@ -66,7 +67,7 @@ keywords:
   - "observable effects and evidence"
   - "observed condition or support relation it reports"
   - "or (iii) assert evidence existence or measurement outcomes (those are E-*)"
-  - "or (iii) assign responsibility or enforcement (that is D-*)"
+  - "or (iii) impose a duty to enforce the gate (that is D-*). For responsibility"
   - "or MAY) as operators inside the law or definition itself"
   - "responsibility"
   - "then establish the E result under its own predicate"
@@ -129,7 +130,7 @@ When [designing behavior at a boundary](https://fpf.tools/SYSE.2:4.0), express t
 
 **For a duty, compare what counts as fulfilment.** Hold the bearer, conditions and time fixed. Could the bearer fulfil the duty as stated in the source yet fall short of what the explanation requires? Could the explanation count something the source rules out? Check in both directions for whole combinations of actions. At each choice compare who can still choose what, by when and on what information ([A.2.3 §4.1.1](https://fpf.tools/A.2.3:4.1.1)). The same final outcomes can be possible with the choice in different hands. Restore any lost option or restriction. [Try changing who chooses the record](https://fpf.tools/A.6.B:8.2).
 
-**Would fulfilment suffice?** Suppose all parties do what they owe. For a guarantee, first establish that the parties can meet the terms together in every case the agreement must cover. For each combination of reports the recipient might receive, include their other timely evidence. Could two situations still fit that would require different answers? For a choice of action apply §4.5. A failure here can reveal a missing term even when everyone complied ([A.6.C §4.3.1](https://fpf.tools/A.6.C:4.3.1)). If we need to [restrict the reporting options](https://fpf.tools/A.6.RO:4.5), who can [make the new terms effective](https://fpf.tools/A.6.RO:4.6)? Distinguish a proposed restriction from a duty already in force.
+**Would fulfilment suffice?** Suppose all parties do what they owe. For a guarantee, first show how the parties can meet the terms together across all covered cases. At each commitment, the choice has to work for every case the party making it could still face on the information then available (§4.5). For each combination of reports the recipient might receive, include their other timely evidence. Could two situations still fit that would require different answers? For a choice of action apply §4.5. A failure here can reveal a missing term even when everyone complied ([A.6.C §4.3.1](https://fpf.tools/A.6.C:4.3.1)). If we need to [restrict the reporting options](https://fpf.tools/A.6.RO:4.5), who can [make the new terms effective](https://fpf.tools/A.6.RO:4.6)? Distinguish a proposed restriction from a duty already in force.
 
 **5. Return the text to the reader's work.** Follow the intended interpretation or decision using the explanation. Identify any consequential premise the reader would have to invent, obtain that premise or state the precise unresolved question, and revise the affected connection. Consider a relevant change of condition: show which claim must be reconsidered and which grounds remain usable. Stop when the text supports the assigned understanding or decision with its limits. A later question can require a different selection from the same canonical claims.
 

@@ -6,12 +6,12 @@ section_id: "A.15.4:3"
 section_title: "Solution - Work-Relevant Appearance-Based Reliance Repair"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.4/A.15.4__005_solution-work-relevant-appearance-based-reliance-repair.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.4 — Work-Relevant Appearance-Based Reliance Repair"
   - "A.15.4:3 — Solution - Work-Relevant Appearance-Based Reliance Repair"
-line_start: 35607
-line_end: 35738
+line_start: 35874
+line_end: 36005
 dependencies:
   - "A.10"
   - "A.13"
@@ -91,7 +91,7 @@ Name the record or relation that authorizes, forbids, records, or supports the r
 
 Name the attempted use, recover each required object and apply its governing predicate. Keep episteme, publication and display distinct when those differences affect access or reliance. Follow a record's reference and inspect the content needed for obtaining, applicability, currentness and evidence. Cite the defining ClaimGraph when its identity changes the use; an ordinary pattern citation is otherwise sufficient.
 
-**Positive repaired disposition.** Recover one complete basis the rule allows for this use. Confirm that its prerequisites hold together and each satisfies its own criterion, applicability, currentness and required evidence or source relation. Reuse unchanged applicable results. A permission/norm conflict retains its separate A.2.8.PER disposition: an unresolved or norm-selecting result blocks the affected use without cancelling an independently obtaining grant. State the next supported action; a failed prerequisite blocks only the use depending on it.
+**Positive repaired disposition.** Recover one complete basis the rule allows for this use. Confirm that its prerequisites hold together and each satisfies its own criterion, applicability, currentness and required evidence or source relation. A proof by cases can itself supply a complete basis where the rule allows it. Show that the cases cover all the possibilities, that at least one fits the evidence and that each fitting case supplies adequate grounds for the same use. This may leave open which route applied. Establish a particular route if the claim or rule requires it. Reuse unchanged applicable results. A permission/norm conflict retains its separate A.2.8.PER disposition. An unresolved or norm-selecting result blocks the affected use without cancelling an independently obtaining grant. State the next supported action. A failed prerequisite blocks only the use depending on it.
 
 Reliance dispositions after prerequisite recovery:
 
@@ -134,7 +134,7 @@ When a prerequisite or its applicable test is incomplete, name the attempted wor
 
 Keep the reason for an unresolved repair claim precise under A.6.RCD: use `missing-governor` when the needed predicate or governing condition is absent, `missing-information` when a deciding fact is unavailable, and `factually unsupported` when sufficient facts fail the positive test. A failed positive test alone does not establish a negative claim. These limits apply to the affected allocation, duty or other stronger claim; retain a source-finding request or narrowed use whose own conditions are satisfied.
 
-**Where can we prevent the same loss next time?** Follow the decision and its grounds through each selection, copy and presentation to the agent that must act. Try two source states calling for different actions, explanations or remedies. With everything else the recipient can learn in time, where can they first lose the distinction? Restore access there or arrange a timely answer from someone who can still tell. Would a repeat query reach the changed source? Establish separately who may disclose the grounds, correct the source and change the decision.
+**Where can we prevent the same loss next time?** Follow the decision and its grounds through each selection, copy and presentation to the agent that must act. Look for two source states requiring different conclusions, explanations or remedies. For a choice among several actions, try ruling out each in turn by a state the recipient cannot distinguish in time. Even if every pair of states allows a common action, all of them together may leave none (C.29 §4.1.2). Allow for everything else the recipient can learn in time. Where can they first lose a distinction they need? Restore access there or arrange a timely answer from someone who can still tell. To justify the repair, group all source states that could still look alike given the restored information. In each nonempty group, derive the required answer or show how the agent can choose an action justified throughout that group (A.10.1 §4). Would a repeat query reach the changed source? Establish separately who may disclose the grounds, correct the source and change the decision.
 
 **Can the affected party obtain a correction in time?** When apparent authority could affect an assignment, status, access, responsibility, release, compliance claim or safety, establish the route for challenging the claim before relying on it. Follow the disputed claim to the action that could cause harm. Use the review procedure to identify who can challenge it and where. Check which reasons for the decision are available. If necessary, ask which facts, interpretation or authority it rested on. Compare the answers you have with the grounds on which the reviewer can change or reopen it. Check whether a challenge can proceed without the missing reasons. Use those grounds to select evidence or an argument the reviewer can consider.
 
@@ -142,7 +142,7 @@ For each consequence still preventable, work back from the last opportunity to p
 
 To claim a duty of later review or repair, establish its bearer, the predicate and the basis that institutes the duty. Check allocation and permission separately. An unresolved duty limits that assertion, while a challenge can continue under its own established conditions.
 
-**Reliance-appearance kind check.** First name the kind of the reliance appearance: episteme, publication occurrence, publication form, carrier, rendering, dashboard tile, credential view, generated/copied wording, or source-finding cue. If it exposes a typed ref, follow that ref to the required relation or result and apply the criterion defined in its `SubjectPatternLocator`. Resolve a defining or constraining `ClaimGraph` only when the rule identity or edition changes this use. If the required object and its grounds remain unrecoverable, retain only the supported orientation or source-finding use. A record's content may supply those grounds even though its form alone does not.
+**Reliance-appearance kind check.** First name the kind of the reliance appearance: episteme, publication occurrence, publication form, carrier, rendering, dashboard tile, credential view, generated/copied wording, or source-finding cue. If it exposes a typed ref, follow that ref to the required relation or result and apply the criterion defined in its `SubjectPatternLocator`. Resolve a defining or constraining `ClaimGraph` only when the rule identity or edition changes this use. If the required object and its grounds remain unrecoverable, withhold the unsupported claim and keep any independently supported use (§3.3). A record's content may supply those grounds even though its form alone does not.
 
 **Source-relation guard.** A dashboard tile may guide release when its content exposes the applicable `GateDecisionResult`, scope and window, with the evidence and currentness grounds required for this reliance. Release urgency, display color, copied wording or fluency cannot supply a missing prerequisite.
 

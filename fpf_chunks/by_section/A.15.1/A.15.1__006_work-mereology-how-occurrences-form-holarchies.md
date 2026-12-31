@@ -6,12 +6,12 @@ section_id: "A.15.1:5"
 section_title: "Work mereology (how occurrences form holarchies)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.1/A.15.1__006_work-mereology-how-occurrences-form-holarchies.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.1 — U.Work: Dated Performed Work Occurrence"
   - "A.15.1:5 — Work mereology (how occurrences form holarchies)"
-line_start: 34393
-line_end: 34476
+line_start: 34660
+line_end: 34743
 dependencies:
   - "A.1"
   - "A.10"
@@ -97,7 +97,7 @@ Work identity is occurrence-grounded and 4D. Start from the actual performance h
 
 #### A.15.1:5.3a - Before A Timetable Becomes Architecture Evidence
 
-A timetable, workflow row or architecture table can help locate candidate Work and may contain evidence. Its presence or layout alone establishes no Work occurrence, part, overlap or order. Before relying on its content in an architecture decision:
+A timetable, workflow row or architecture table can help locate candidate Work and may contain evidence. Its presence or layout alone establishes no Work occurrence, part, overlap or order. When an architecture decision relies on what was actually done, use the following checks for the occurrences and relations it depends on.
 
 1. identify each Work occurrence under the full §4.1 test from its A.1:4.2 construction, the A.13 performer basis for that occurrence at its own scale, independently grounded performance history, enacted Method, actual interval, and an obtaining relation to a containing System; when precise assignment-bound attribution is current, apply F.6 separately after admission;
 2. if several rows are claimed as parts of one Work whole, identify that whole and every part independently, then state the exact Work-part relation that holds;
@@ -108,7 +108,7 @@ Two activities with similar names or one planned time window can still be distin
 
 #### A.15.1:5.4 - Identity and reidentification of Work
 
-Two descriptions, assertions, records, or traces resolve to the same Work occurrence only when they designate the same actual world-side performance history, not merely the same name, policy label, similar policy content, or later date. For example, follow each inspection report to the request and then to the instrument runs. An inspection can require several runs and a single request can cover separate inspections. Use the rule for starting and ending each inspection to check which groupings fit the established facts together. If reports conflict, trace the disagreement back to the runs and how each report was made. First compare the direct facts at the selected grain:
+Two descriptions, assertions, records, or traces resolve to the same Work occurrence only when they designate the same actual world-side performance history, not merely the same name, policy label, similar policy content, or later date. Trace each account to the actions it could describe and the way the account was produced. Apply the entry and end criteria to those actions. Which groupings fit the evidence from all the accounts together? Trace any disagreement to the actions or the reporting process. For example, follow each inspection report to the request and then to the instrument runs. An inspection can require several runs and a single request can cover separate inspections. First compare the direct facts at the selected grain:
 
 * the same actual work-entry or start and compatible occupied spatiotemporal extent;
 * the same performance history, with the §4.0 basis for the participants credited in that history, enacted Method, and the locally declared containing-system relations used by the identity claim, plus every obtaining work-to-referent, binding, and resource-use fact used by that claim, placed at the interval where it obtains; any separately asserted F.6 relation remains an attribution fact rather than a Work-identity discriminator;

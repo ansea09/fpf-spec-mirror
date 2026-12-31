@@ -6,12 +6,12 @@ section_id: "A.15.PROD:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.PROD/A.15.PROD__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.PROD — Production Work, Entity-Identity Inception, and Production Completion Recovery"
   - "A.15.PROD:1 — Problem Frame"
-line_start: 38403
-line_end: 38446
+line_start: 38670
+line_end: 38713
 dependencies:
   - "A.1"
   - "A.10"
@@ -57,7 +57,7 @@ The practitioner **MUST NOT** substitute one branch's conclusion for another bra
 
 **What goes wrong if missed.** The first observation becomes the date of creation. A timestamp alone is taken to prove which Work made the change. A later rejection appears to undo earlier completion.
 
-**What this buys.** Identify the contribution of a finishing operation on a product that already existed. Keep the date of completion when deciding whether damage calls for rework.
+**What this buys.** You can establish what a finishing operation contributed even if the product already existed. A later change can call for rework while leaving the earlier completion finding intact under the criterion that applied then.
 
 **Cross-domain recognition test.** Try the questions on these reports.
 

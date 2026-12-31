@@ -6,12 +6,12 @@ section_id: "B.4.1:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.4.1/B.4.1__012_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.4.1 — Publish Candidate Routes for a Stabilized Cue (RoutedCueSet)"
   - "B.4.1:11 — SoTA-Echoing"
-line_start: 52062
-line_end: 52066
+line_start: 52331
+line_end: 52335
 dependencies:
   - "A.15"
   - "A.16"
@@ -34,7 +34,7 @@ keywords:
 ---
 
 ### B.4.1:11 - SoTA-Echoing
-The latency rise in §13.1 cannot establish whether the response-time clause applies. Preserving the cue under A.16 leaves the possible responses implicit. Publishing them under §4 lets the operator explain an intervention while leaving the cause and the duty open.
+A.16 preserves what was noticed. To decide what to publish about possible responses, trace the cue to each question it opens for the recipient (§4). Evidence that warrants timely action can still leave its cause and any duty to act open. In §13.1 the operator can check who needs a warning even while the explanation of the delay is in doubt.
 
 Existing content can serve as that publication when it exposes the needed distinctions. Reconsider the route set when its grounds or the receiving question change.
 

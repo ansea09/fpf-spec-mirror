@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.16.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.16 — Language-State Moves: Choose the Next Publication and Use of a Cue or Claim"
-line_start: 38997
-line_end: 39243
+line_start: 39264
+line_end: 39510
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -202,11 +202,11 @@ A.16 defines move admissibility and A.16.0 packages the trajectory account. A gr
 
 #### A.16:5.1 - Incident-control line
 
-Suppose a vibration alarm on pump P reads 9 mm/s. The plant’s rule calls for a controlled stop when a second instrument at the same bearing confirms a reading above 8 mm/s. With `v` the speed reading in compatible units, `v > 8 mm/s` expresses “above 8 mm/s”. Writing `≥` would also admit exactly 8. Trace the alarm channel through the instrument assignment in force at that time to the bearing it monitored. Keep the reading, unit, time and bearing, with a way to recover which instrument produced it and the operating circumstances the rule needs. Before comparing values, verify that the second reading came from a different instrument on that bearing under the specified circumstances. If the second instrument reads 9 mm/s under the same conditions, the operator has the confirmation needed to start the controlled stop. If it reads 3 mm/s, pass both readings to the team investigating the discrepancy. To report that the pump stopped, consult the operating record.
+When putting a rule into use, check both which answers the new wording allows and how the operator can tell that the observations concern the right subject (§4.5). Suppose a vibration alarm on pump P reads 9 mm/s. The plant’s rule calls for a controlled stop when a second instrument at the same bearing confirms a reading above 8 mm/s. With `v` the speed reading in compatible units, `v > 8 mm/s` expresses “above 8 mm/s”. Writing `≥` would also admit exactly 8. Trace the alarm channel through the instrument assignment in force at that time to the bearing it monitored. Keep the reading, unit, time and bearing, with a way to recover which instrument produced it and the operating circumstances the rule needs. Before comparing values, verify that the second reading came from a different instrument on that bearing under the specified circumstances. If the second instrument reads 9 mm/s under the same conditions, the operator has the confirmation needed to start the controlled stop. If it reads 3 mm/s, pass both readings to the team investigating the discrepancy. To report that the pump stopped, consult the operating record.
 
 #### A.16:5.2 - Inquiry and admissible retreat
 
-Two spectra show a peak at 50 Hz. An analyst proposes that it occurs at the shaft rotation frequency. Use the simultaneous tachometer readings. Here measurement uncertainty is small enough to distinguish the predicted frequencies that differ from 50 Hz. At 25 revolutions per second the prediction fails. At 50 it fits. Withdraw the explanation for the pair, keep the spectra and speed records and investigate why the frequency stayed the same.
+When you withdraw an explanation, what evidence will readers still need? If they may ask whether a single run rules out several explanations, keep the observations linked to the runs that produced them (§4.7). Two spectra show a peak at 50 Hz. An analyst proposes that it occurs at the shaft rotation frequency. Use the simultaneous tachometer readings. Here measurement uncertainty is small enough to distinguish the predicted frequencies that differ from 50 Hz. At 25 revolutions per second the prediction fails. At 50 it fits. Withdraw the explanation for the pair, keep the spectra and speed records and investigate why the frequency stayed the same.
 
 Now test the hypothesis that the peak occurs at twice the shaft frequency. Each hypothesis fails on one run. Did **both fail on the same run**? Neither run shows that. Suppose a third run at 40 revolutions per second now confirms the same peak. It rules out both hypotheses. The summary “each failed somewhere” would still be true.
 
@@ -249,7 +249,7 @@ A.16 biases authors toward typed movement and away from “it naturally matured.
 - **Status bundle.** Do not call route selection, endpoint admission, publication, current use, and actual authority one state.
 - **Hidden Work.** Formal wording, a gate-facing form, or an operational hook establishes no Work or Work result.
 - **Endpoint substitution.** A.16 identifies the pattern that governs the later use. That pattern determines whether its conditions are met.
-- **Old formality-only climb.** Give the move, facet change, route selection, identity case and any change of use. Try the reader’s task before and after the rewrite (§4.5). A clearer threshold can leave the reader unable to tell which observation to compare with it.
+- **Old formality-only climb.** Give the move, facet change, route selection, identity case and any change of use. For each way the intended reader could do the job before the rewrite, show how to do it now with the same preparation and access, or identify the additional skill or source needed (§4.5). A clearer threshold can leave the reader unable to tell which observation to compare with it.
 - **Hidden-lineage laundering.** If an endpoint claim depends on earlier move publications that cannot be recovered anywhere in the publication chain, treat the history as incomplete until those records or an adequate A.16.0 account are supplied.
 
 ### A.16:7 - Conformance checklist

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.16.0.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.16.0 — Keep an Episteme's Language-State and Publication History Recoverable"
-line_start: 39244
-line_end: 39534
+line_start: 39511
+line_end: 39801
 dependencies:
   - "A.16"
   - "A.16.1"
@@ -91,7 +91,7 @@ When history needed for the receiving use is left implicit:
 
 It does not define position semantics, move admissibility, publication forms, or transformation-flow structure. Use `C.2.2a` and `A.19` for positions, `A.16` for moves, `E.24.PUB` for publication availability, and `E.17` for publication faces. `E.18` applies only when the current subject is an independently selected TransformationFlowStructure; `E.18.2` describes that structure mathematically.
 
-Start with the later question. Find the sentence or decision that now needs support. Establish which edition supplied each claim, as far as the evidence allows (§4.3). Compare what each contributor received with what they used and passed on. Locate where a condition, alternative or reason appeared, changed or disappeared, or which stretch of the history leaves that open. Try the next user’s task with what remains. Check any change of responsibility against its own rule (§4.6).
+Start with the later question. Find the sentence or decision that now needs support. Establish which edition supplied each claim, as far as the evidence allows (§4.3). Compare what each contributor received with what they used and passed on. Locate where a condition, alternative or reason appeared, changed or disappeared, or which stretch of the history leaves that open. With what remains, trace the inference or choice the next user needs (§4.7). Which premise can that user recover, by what rule, and which, if any, would have to be added? Check any change of responsibility against its own rule (§4.6).
 
 #### A.16.0:4.0a - Identify the account and its expression
 

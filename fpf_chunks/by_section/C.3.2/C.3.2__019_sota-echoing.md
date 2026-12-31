@@ -6,12 +6,12 @@ section_id: "C.3.2:17"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.2/C.3.2__019_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.3.2 — Kind Intent, Membership Judgment, and Extension"
   - "C.3.2:17 — SoTA-Echoing"
-line_start: 62915
-line_end: 62918
+line_start: 63188
+line_end: 63191
 dependencies:
   - "A.14"
   - "A.2.6"
@@ -29,5 +29,5 @@ keywords:
 
 ### C.3.2:17 - SoTA-Echoing
 
-Refusal can settle the guard decision. For further action, distinguish an unsuitable request, an undecided case and a known failure (§6). For a complete selection, check whether the available sources cover the question. [Corman, Nutt and Savković](https://arxiv.org/abs/2407.20932) study complete approximations to conjunctive queries. A complete answer about the day shift alone leaves the night shift open.
+Refusal can settle the guard decision. For further action, distinguish an unsuitable request, an undecided case and a known failure (§6). For a complete selection, check whether the available sources cover the question. [Corman, Nutt and Savković](https://arxiv.org/abs/2407.20932) study complete approximations to conjunctive queries. Trace how cases entered the records. Could a qualifying case fall outside the time or population they cover (§7)? Section 9.1 shows what a survey limited to one shift can miss.
 

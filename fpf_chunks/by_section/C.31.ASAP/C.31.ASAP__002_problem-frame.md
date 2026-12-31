@@ -6,12 +6,12 @@ section_id: "C.31.ASAP:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31.ASAP/C.31.ASAP__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.31.ASAP — Which Architecture Is Preferable Under Scale? (Scale Amenability)"
   - "C.31.ASAP:1 — Problem frame"
-line_start: 86971
-line_end: 87014
+line_start: 87273
+line_end: 87316
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -51,7 +51,7 @@ keywords:
 
 ### C.31.ASAP:1 - Problem frame
 
-Use this pattern when a practitioner compares architecture alternatives under a declared scale variable or scale window and needs to avoid treating a modularity label, platform label, product-line label, reusable-structure share, or coarse-graining metaphor as an automatic scale-preference claim.
+Use this pattern to compare architectures as demand or the range of uses changes. To find what to vary, follow a change in demand to what each design must supply (§4). A modularity label, platform or product-line name, reuse share or coarse-graining metaphor can suggest a comparison.
 
 **What would make you change your preference as scale changes?** Identify the outcome that matters and compare the alternatives over the required range (§4.3). Buying a platform, producing it and using it can give three different cost questions. State what supports a preference or what could reverse it. An ordinary answer can suffice. To keep a `ScaleClaimTriage` use §4.2.
 

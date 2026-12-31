@@ -6,12 +6,12 @@ section_id: "C.11.DBR:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DBR/C.11.DBR__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.11.DBR — Reconsider a Decision When Its Relied-on Basis Changes"
   - "C.11.DBR:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 65071
-line_end: 65080
+line_start: 65344
+line_end: 65353
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -31,7 +31,7 @@ keywords:
 | --- | --- |
 | File the observation and continue as before | Locate the decision use that relied on the challenged premise. |
 | Reopen everything connected to the decision | Follow the actual dependencies through to their uses. Retain independently supported conclusions. |
-| Treat every prediction error as grounds for reversal | Check comparability and the decision's material condition first. |
+| Treat every prediction error as grounds for reversal | Which course of action did the forecast assume? Check what the observed course can test (§4.2) and whether the difference affects the grounds for this use. |
 | Demand a causal study before any useful answer | Distinguish the causal claim from the current choice; use C.11.DUA on attainable inquiry. |
 | Complete a formal feedback record before deciding | Supply the reconsideration the recipient needs. Use an existing binding condition or an independently established decision when it settles what happens next. |
 

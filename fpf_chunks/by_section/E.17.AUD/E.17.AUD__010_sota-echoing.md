@@ -6,12 +6,12 @@ section_id: "E.17.AUD:9"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.AUD/E.17.AUD__010_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.17.AUD — Keep a Publication Unit Stable (PublicationUnit Stability Discipline)"
   - "E.17.AUD:9 — SoTA-Echoing"
-line_start: 135234
-line_end: 135259
+line_start: 135697
+line_end: 135722
 dependencies:
   - "A.16.0"
   - "A.7"
@@ -51,9 +51,9 @@ For a manager or operator, this matters in worked slices 5.4 and 5.5: better exp
 
 **Practice, source, alignment, and adoption.** Iba (2021), [How to Write Patterns](https://hillside.net/plop/2021/plopourri/PLoP21_PLOPOURRI_Iba_Methodology4.pdf), and Riehle, Harutyunyan, and Barcomb (2025), [Pattern Discovery and Validation Using Scientific Research Methods](https://doi.org/10.1007/978-3-662-70810-1_6), with the [authors' 2021 preprint](https://arxiv.org/abs/2107.06065), treat pattern writing and validation as requiring recognisable situations, explicit structure, and reviewable reasoning rather than only elegant naming.
 
-`PublicationUnit Stability Discipline` adopts worked slices, recognisable entry cues, and an explicit next-pattern and project-reference boundary, adapts those expectations to publication-unit stability work, and rejects a well-labeled pattern text that offers too little domain content or too little guidance for its reader.
+`PublicationUnit Stability Discipline` asks readers to identify the question, what the passage says about its subject and what follows for that question. Use this to locate the change in meaning before choosing a wording repair, revising the passage or turning to another method (§§4.1–4.6). A well-labelled text can still leave the reader without the reasoning needed to make that choice.
 
-For a reader using the pattern, this matters in the Problem frame and slices 5.1 through 5.5: the pattern should be usable before one has to reconstruct the surrounding rationale from the beginning.
+Try the proposed reading in the inference or action the passage should support. Sections 5.1–5.5 help distinguish a phrase that can be repaired locally from a shift in the question or a claim that needs independent grounds.
 
 **Local stance.** The unit is sufficiently clear for its declared use when readers can recover its primary subject, carried publication move and outside boundary, and apply the neighboring pattern needed by a different problem. This clarity judgement does not itself establish the truth or warrant of its claims.
 

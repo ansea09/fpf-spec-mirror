@@ -6,12 +6,12 @@ section_id: "C.32.CONWAY:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.CONWAY/C.32.CONWAY__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.CONWAY — Architecture-Influence and Transformed-Architecture Correspondence"
   - "C.32.CONWAY:4 — Solution"
-line_start: 90000
-line_end: 90131
+line_start: 90302
+line_end: 90433
 dependencies:
   - "A.10"
   - "A.12"
@@ -53,7 +53,7 @@ keywords:
 
 ### C.32.CONWAY:4 - Solution
 
-*What are we trying to design? Who can reconsider the division of the problem? Which decisions about the parts must agree? Who can work them out together while there is still a choice? What design might we miss? For the design we want, how should we organize that work? What changes when the design changes?*
+*Start with what the design must achieve. Trace it to decisions about the parts that must agree. Who can reopen those decisions together while there is still a choice? Try another way to connect the parts. Follow the proposed change from the first question someone would have to raise to an agreement the designers could use. Where would they get stuck? Which designs could they explore if they changed how they divide the work or communicate? What might become harder to change?*
 
 For design work begin with [§4.1.1](https://fpf.tools/C.32.CONWAY:4.1.1). Use §4.1 to distinguish an explanation, a proposal and a claim about what actually happened.
 
@@ -97,7 +97,7 @@ To locate a design the organization may miss, try a different allocation of a fu
 
 **Use the inverse Conway maneuver.** Start with an architecture you want to make possible. Derive the decisions you want each group to make on its own and the matters they will have to settle together. Assign related decisions to a group able to explore them together, or give the responsible groups an effective way to reach and revise an agreement. Who can approve a departure from the old agreement? Try each arrangement on a change that crosses the proposed boundary. Can the relevant people detect the need, compare alternatives, resolve the dependency and carry the result into both parts? Which other designs would become harder to explore? Revisit the arrangement when the system concept changes.
 
-**What kind of contact does the work require?** While the interface itself is open, give the designers time to explore its alternatives together. When a settled interface lets one group supply what the other needs, try working through that service and agree how either group can reopen the interface. When the missing contribution is the ability to do the work, arrange temporary help and see whether the recipient can then act independently. Compare the effort of repeated coordination with the cost of moving responsibility, the knowledge each group would have to maintain and the risk of losing sight of changes beyond its remit. Preserve the ability to detect and propose changes across a boundary even when routine work can proceed separately.
+**What kind of contact does the work require?** While the interface itself is open, give the designers time to explore its alternatives together. When a settled interface lets one group supply what the other needs, try working through that service and agree how either group can reopen the interface. If a skill is missing, arrange temporary help. Trace what the recipient will have to decide and do when the help ends. Check that the specification, access and means will still suffice. To assess independent performance, use comparable prior work without that help, or observe the next such change if the choice of support still depends on it. Compare the effort of repeated coordination with the cost of moving responsibility, the knowledge each group would have to maintain and the risk of losing sight of changes beyond its remit. Preserve the ability to detect and propose changes across a boundary even when routine work can proceed separately.
 
 Take care of the organization as a system in its own right. The system architect proposes a division of the target system and the conditions on its interfaces. The organization architect proposes where teams can act autonomously and how they can work together. The organization designer works out who takes on the work, how the teams get the expertise and tools they share, and how a proposal can reach the people able to act on it. The same person can make several of these decisions. Check who can authorize a trial and who can accept a new interface. Have the system architect explain why an interface matters and check for connections that bypass it. Bring any obstacle back to both architects. A solution that makes one product easy to develop can leave the organization unable to change course. An inverse maneuver changes how the designers are organized or communicate to favour the intended design. Other options include changing the product alone, changing both sides or retaining a useful mismatch. Compare how each affects the system and the capacity to change it. Separate the cost of migration from recurring work. An independent design decision can still require a shared test or release. Conversely, a common means of testing can let each group test when ready. Try the change through design, testing, acceptance and use. At which step must the other group act, wait or reconsider its own design? [Try the question with a different kind of whole](https://fpf.tools/C.32.CONWAY:5.2). For coordinated decisions about product and organization see [OCE.7 §4](https://fpf.tools/OCE.7:4).
 
@@ -175,7 +175,7 @@ Choose only pressures that change the candidate or protect against a concrete lo
 | `influenceSourceRecovery` | An architecture or structure is said to shape a candidate. | Name its exact kind and direct influence relation; otherwise keep it as a candidate cue. |
 | `architecturePairRecovery` | Two architectures are compared or linked. | Apply the direct relation pattern. With no kind/predicate, return `missing-governor`; with unresolved facts, keep the pair synthesis-local and name the missing grounding; with a false predicate, assert no occurrence; with a satisfied predicate, name the exact obtaining occurrence and pair. |
 | `inverseConwayRetargeting` | The proposed architecture calls for design decisions the present organization cannot readily work out. | Change how design work is divided or how designers communicate. Identify the alternatives this opens, the cost of migration, the continuing burden and when to stop. For a change to provision alone, name the constraint it removes. |
-| `transformedArchitectureRetargeting` | The source-side arrangement is fixed or too expensive to change in the current window. | Change the transformed architecture candidate and record the lost desired property or exception. |
+| `transformedArchitectureRetargeting` | The source-side arrangement is fixed or too expensive to change in the current window. | Trace the proposed design to the contribution it needs from that source. Try changing the design so the contribution is available or no longer needed. Check the effect on the intended use and record any loss or exception. |
 | `jointCorrespondenceSynthesis` | Neither side alone can carry the architecture characteristic. | Try changing both the source of the constraint and the architecture it affects. Check that the new combination still supports the intended use and satisfies the applicable rules and agreements. For example, revise the product interface and how the plant qualifies it. Trace which connections would still work, which would disappear, who would have to coordinate the change and what work that would take. |
 | `boundedCorrespondenceMismatch` | A mismatch is tolerable for now. | State exception cost, bounded-use limit, source-return condition, and reopen trigger. |
 

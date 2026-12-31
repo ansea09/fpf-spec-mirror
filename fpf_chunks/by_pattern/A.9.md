@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.9.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.9 — Choose and Check an Aggregation Law for the Intended Result"
-line_start: 31311
-line_end: 31459
+line_start: 31576
+line_end: 31724
 dependencies:
   - "A.19.CN"
   - "A.19.ULSAM"
@@ -33,7 +33,7 @@ keywords:
 
 ### A.9:1 - Context
 
-**Use this when** a receiving decision needs a combined result, but the law that gives the proposed operation its meaning or preserves a needed property is unresolved. The same input values can support different operations: component success probabilities combine differently for “both succeed” and “at least one succeeds”. Reordering functions can change their result even when the notation looks like an ordinary fold.
+**Use this when** you need to combine inputs, choose what to send for a later combination or check a proposed change to the calculation. Which law gives the intended result under the conditions of use? Which property must the calculation preserve? The same input values can support different operations: component success probabilities combine differently for “both succeed” and “at least one succeeds”. Reordering functions can change their result even when the notation looks like an ordinary fold.
 
 The first useful result is a justified combining law with its applicable conditions, a supported limited result or bound, retained separate inputs, or the missing premise. Reuse an adequate domain law and its current applicability result without creating another A.9 record.
 
@@ -59,9 +59,9 @@ The first useful result is a justified combining law with its applicable conditi
 
 ### A.9:4 - Solution — Select the Law Before Relying on Its Result
 
-1. **Name the intended result and operands.** State the recipient’s question about the combination, which inputs contribute and any proposed operation. Does the decision require an exact value, a threshold judgement or a particular calculation as a deliverable? For reliability, distinguish joint success from alternative success. For a composed Method or function, retain the intended order and participant meanings.
+1. **Name the intended result and operands.** State the recipient’s question about the combination, which inputs contribute and any proposed operation. Does the decision require an exact value, a threshold judgement or a particular calculation as a deliverable? For reliability, specify which combinations of component outcomes count as success for the whole. One rule requires all components to succeed. Another requires at least one. For a composed Method or function, retain the intended order and participant meanings.
 2. **Recover the subject model and conditions.** Trace what each input contributes and where two contributions might share a source or affect one another. For a success report, trace the signal back to the events that can trigger it. Try losing one input and then several together where the conditions permit. A shared power supply can disable both probes even if the probes never affect each other. Check for such dependencies, overlaps, interactions, grouping and numerical conventions where they change the result. For quantities, also recover the Characteristic, Scale and any applicable units. Recover measurement conditions when measured values are used. Use C.29 when the representation or its correspondence to the subject is unresolved; mathematical notation alone is not that correspondence.
-3. **Select a justified law.** Use the domain source or Method that supports this operation for this result. Reuse its current applicability judgment when adequate. If no available law is justified, name the missing model or condition; do not pick a convenient average or a generic weakest-part rule.
+3. **Select a justified law.** Use the domain source or Method that supports this operation for this result. Reuse its current applicability judgment when adequate. If the source gives only the model, express the intended result in terms of what can happen together. Use the relations in that model to derive a calculation or bound from the available inputs (§4.1). If the grounds still fall short, identify the missing relation, information or argument.
 4. **Check the property the move needs.** Derive it for the allowed inputs and changes of order or grouping. A bound needs a model that warrants it. For numerical reproducibility, decide whether to preserve an exact value, the same bits or an error bound. For a guarantee, explain why the argument covers every permitted calculation. Use a warranted test for the claim it can settle (§4.1).
 5. **Return the warranted answer to the decision.** Apply the law or bound justified by the available conditions. For an “at least” threshold, a lower bound at or above it establishes a pass. An upper bound strictly below it establishes a failure. If the available grounds still allow both outcomes, identify the missing distinction. Give an exact value when the question calls for it and the evidence fixes it. If a condition changes, reopen the conclusions that used it. Pass a selected CHR measure fold to ULSAM. Use B.3 for a claim requiring assurance.
 
@@ -89,7 +89,7 @@ If inputs are linked, intermediate replacements may be impossible. Compare whole
 
 With only those individual probabilities, the chance of at least one success lies between `max pᵢ` and `min(1, Σ pᵢ)`. The union includes each event and counting separately counts overlaps again. Both limits are possible. Here we are free to choose any joint distribution with these marginals. For a particular assembly, retain any further restrictions on joint outcomes (see “What overlap would settle the question?” below). Choose a point uniformly on a circle of circumference one. Each event occurs when the point falls in its arc of length `pᵢ`. Start all arcs together to nest them, or lay them end to end, continuing round for any remainder. To bound the chance that all succeed, apply the same bounds to the union of failures and subtract from one, reversing the limits.
 
-**What overlap would settle the question?** For two events, add their probabilities and subtract the probability of both to count their union once. For more events, assign a probability to each set of components that could succeed together while all the others fail. Include the empty set if all can fail. Require nonnegative values summing to one. Equate each known probability to the sum over the sets in which its event occurs. Form the desired sum in the same way. [Eliminate the known contributions](https://fpf.tools/C.16.RM:4.3) or minimise and maximise the desired sum under the joint constraints. If no distribution fits, revisit the model and the evidence. If two distributions give opposite verdicts, look for a set of successes on which they put different probabilities. Could you observe that combination? Impose what you could learn, including uncertainty, and repeat the bounds for each possible report.
+**What overlap would settle the question?** For two events, add their probabilities and subtract the probability of both to count their union once. More generally, assign a probability to each set of components that could succeed together while all the others fail. Include the empty set if all can fail. Require nonnegative values summing to one. Equate each known probability to the sum over the sets in which its event occurs. Add the probabilities of precisely those sets that meet the chosen success rule. [Eliminate the known contributions](https://fpf.tools/C.16.RM:4.3) or minimise and maximise the desired sum under the joint constraints. If no distribution fits, revisit the model and the evidence. If two distributions give opposite verdicts, look for a set of successes on which they put different probabilities. Could you observe that combination? Impose what you could learn, including uncertainty, and repeat the bounds for each possible report.
 
 **Can I move the calculation?** Start with the operation that uses the value. How much error can it tolerate, and when is the value needed? Allow for transmission and computation. Try combinations of error and delay that can occur together, including a missing update where possible. Check the effect against the required result. In a feedback loop, derive the next input from the response to what the receiver actually uses then. Follow its consequences through the [closed loop](https://fpf.tools/C.43:4.3). To establish that two calculations are parts of one control Method, identify the procedure that combines them (B.1.5). Check whether the allocation describes the installation, proposes a change or groups functions for analysis.
 
@@ -156,7 +156,7 @@ Checking only the needed property also keeps the burden proportionate. A request
 
 ### A.9:10 - Application situations
 
-Apply the method to an unresolved choice in resource combination, joint or alternative reliability, control composition, numerical regrouping or ordered Methods. Use the subject source for the intended result and its applicability.
+Use the method to decide how to combine inputs or which local results will suffice for that combination. Such choices arise in resource combination, joint or alternative reliability, control composition, numerical regrouping or ordered Methods. Use the subject source for the intended result and its applicability.
 
 ### A.9:11 - SoTA-Echoing
 

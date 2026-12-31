@@ -6,12 +6,12 @@ section_id: "C.2.P.DR:7"
 section_title: "Common anti-patterns"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.P.DR/C.2.P.DR__009_common-anti-patterns.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.2.P.DR — Repair Claims Based on Declarative Form Alone (Declarative Representation Precision Restoration)"
   - "C.2.P.DR:7 — Common anti-patterns"
-line_start: 62274
-line_end: 62285
+line_start: 62547
+line_end: 62558
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -50,10 +50,10 @@ keywords:
 | Anti-pattern | Symptom | Repair |
 | --- | --- | --- |
 | Path word deletion | Every `path` is replaced or avoided. | Preserve legitimate `A.10`, `E.18`, carrier, mathematical, URL, and quoted-source path uses; repair only hidden stronger claims. |
-| Imperative metaphor as ontology | Representations "route", "call", "dispatch", "receive", "invoke", or "flow" by prose habit. | Separate the visible expression, direct object or relation, exact representation use or `none`, and blocked stronger action claim; then write the direct relation declaratively. |
+| Imperative metaphor as ontology | Representations "route", "call", "dispatch", "receive", "invoke", or "flow" by prose habit. | Separate the visible expression, direct object or relation, exact representation use or `none`, and disputed action claim. State the relation and check what action the applicable rule supports, prohibits or leaves open (§4). |
 | Algorithm as method or description by form | Representation form is treated as proof of `U.Method` or `U.MethodDescription`. | Use A.3.1 for the reusable way of doing and A.3.2 for a MethodDescription membership question about an identified episteme. Apply the conditions in 4.4, retaining positive, negative or unresolved membership and any independently established other use. |
 | Mechanism by prestige | `mechanism` is used because the word sounds more rigorous than method or algorithm. | Recover and test the reusable declaration and its required content under A.6.1. Keep realization, transport, audit and other neighboring relations under their direct patterns. |
-| Dashboard as gate | Green status, dashboard tile, score, or status label becomes permission or release. | Recover source relation or publication relation, state-family value, evidence relation, and gate or release pattern when current. |
+| Dashboard as gate | Green status, dashboard tile, score, or status label becomes permission or release. | Trace the displayed value to its source or publication and see what it establishes. Under the applicable gate or release rule, what permission, if any, does it record or confer, for whom and when? Check the evidence for any further conditions (§4, §5.4). |
 | Pattern dispatcher | Pattern relations are given action or control effects through route, exit, receiver, call, owner, or home wording. | Write declarative neighboring-pattern boundary or application relation; use `E.8` and `F.19` together when both publication-form and phrase-apparatus claims are live, or use the one subject pattern when only one claim is live. |
 | General theory substituted for repair | The repair expands into classifying all representations. | Resolve the disputed inference and continue under its subject pattern. |
 

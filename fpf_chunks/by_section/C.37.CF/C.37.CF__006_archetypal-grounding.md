@@ -6,12 +6,12 @@ section_id: "C.37.CF:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.CF/C.37.CF__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.37.CF — Compare Content and Form Changes"
   - "C.37.CF:5 — Archetypal Grounding"
-line_start: 95458
-line_end: 95557
+line_start: 95766
+line_end: 95865
 dependencies:
   - "A.3.2.DE"
   - "C.2.8"
@@ -35,13 +35,13 @@ A reviewer must decide whether to reuse a previous review after a display-only c
 
 | Condition | Action |
 | --- | --- |
-| For a display-only change, the reviewed claims, question and qualification window still match and the display still lets users recover what they need to act, including the instructions and conditions that apply | In this case the stated requirements are necessary and sufficient for permission to reuse the review. |
+| Display-only change | You may reuse the review if and only if the reviewed claims, question and qualification window still match and the display still lets users recover what they need to act, including the instructions and conditions that apply. |
 | A required source argument cannot be recovered for a new check | Stop that recheck and return to its source. |
 | An earlier result does not depend on the missing argument | Keep that result. |
 
 Initially, only the display has changed. The claims and question still match, the qualification window is current and users can recover each instruction with its conditions and all other information they need to act. All three versions permit reuse. A new recheck then calls for a source argument missing from the excerpts. The dossier gives a locator, but the reviewer cannot retrieve the argument for this check.
 
-B and C state the local stop and preservation instructions; A does not contain that distinction. This establishes a content-coverage difference in the constructed texts. It does not show that an actual reader preferred or used C more effectively than B. A reader comparison would still be needed for that form claim. The first task lets the reader use a stated review rule. To find out whether they can devise a review rule for their own discipline, give them records from that practice and leave the criteria for reusing work for them to choose and justify.
+B and C state the local stop and preservation instructions; A does not contain that distinction. This establishes a content-coverage difference in the constructed texts. It does not show that an actual reader preferred or used C more effectively than B. For a claim about actual preference or performance, seek comparable evidence of use (§4.3). Here the reviewer receives the reuse criteria. To derive criteria for another practice, trace which premises the earlier finding needs and what a changed task could invalidate. For evidence that someone devised such criteria, look for work where the choice and justification were theirs.
 
 For the revision, retain the missing stop information and withhold the table-superiority claim.
 
@@ -111,7 +111,7 @@ A course organiser assigns rooms to classes with fixed times. A workshop manager
 
 **Use the answer.** One booking runs from nine to ten, the next from ten to eleven. The first reading gives one kit. The second gives two. Assigning a free kit at each start works by the room argument once the intervals include preparation. With immediate reuse, one kit again suffices. If preparation must wait for a shared technician, establish when each kit could be ready under a feasible schedule before counting. Different preparation schedules can give different counts. A count for one schedule may exceed the least number achievable across all schedules.
 
-A manager given the corrected times can show how to count. To see who can choose the times, supply the bookings and the workshop instructions, including the preparation arrangements, before anyone names the relevant endpoint. To test selection of the approach, leave open even the choice of intervals (§4.3). These are proposed comparisons.
+With endpoints supplied, the count tests only the calculation. To compare what the descriptions let a manager derive, keep the bookings and workshop instructions fixed. Trace when a second issue would interfere with the first use (§4.1). Checkout and return alone leave the preparation interval open. Where reuse must wait, the end in the calculation follows from the work needed for the next issue. For evidence of independent choice, look for the manager’s work before anyone supplied that endpoint. For selection of the approach, the choice to use intervals must also have been open (§4.3).
 
 #### C.37.CF:5.5 - Could the same reader answer correctly and miss a step?
 

@@ -6,12 +6,12 @@ section_id: "D.6:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.6/D.6__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "D.6 — Multiscale Ethics — Choosing Ends, Means and Your Part in the Work"
   - "D.6:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 115041
-line_end: 115049
+line_start: 115494
+line_end: 115502
 dependencies:
   - "A.1.CSD"
   - "C.11.CRC"

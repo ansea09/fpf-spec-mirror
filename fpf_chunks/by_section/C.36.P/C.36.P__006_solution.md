@@ -6,12 +6,12 @@ section_id: "C.36.P:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.P/C.36.P__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.36.P — Clarify Cultural-Evolution Wording for a Claim or Action"
   - "C.36.P:4 — Solution"
-line_start: 112755
-line_end: 112794
+line_start: 113208
+line_end: 113247
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -58,7 +58,7 @@ keywords:
 
 ### C.36.P:4 - Solution
 
-What does the expression mean for the question or decision at hand? Write it so that a colleague can tell what observation or rule would settle it. Saying that a method was “adopted” might report an authorized decision to begin using it, a first use by named practitioners or continued use across a set of teams. Look at what the author describes, compares or counts. Try naming each plausible object, event or relation in place of the expression. Look for a possible case that counts under one reading and not the other. If they turn on successive events, try a history that stops after the first. A team may have approved a method and never used it. Check how the source treats such a case or ask the author what would count. A decision made in answering now may settle future usage while leaving the earlier meaning open. State the supported meaning or leave the alternatives open (§0.3). If the record supports a narrower assertion, state what it permits someone to conclude or do. Qualifying the words identifies the claim to examine. Use C.36 or the governing discipline to establish whether it holds.
+What does the expression mean for the question or decision at hand? Write it so that a colleague can tell what observation or rule would settle it. Saying that a method was “adopted” might report an authorized decision to begin using it, a first use by named practitioners or continued use across a set of teams. Look at what the author describes, compares or counts. Try naming each plausible object, event or relation in place of the expression. Look for a possible case that counts under one reading and not the other. If they turn on successive events, try a history that stops after the first. A team may have approved a method and never used it. Apply the source’s definitions and counting rule to that case. If the usage remains open, look for how the source treats it or ask the author what counted at the time. A decision made in answering now may settle future usage while leaving the earlier meaning open. State the supported meaning or leave the alternatives open (§0.3). If the record supports a narrower assertion, state what it permits someone to conclude or do. Qualifying the words identifies the claim to examine. Use C.36 or the governing discipline to establish whether it holds.
 
 Before these cultural routes, send unresolved generic development or evolution wording to `E.10.DEV`. Return here only when its repaired claim has a cultural-evolution subject and a cultural wording question remains; preserve its ordinary non-use, missing-information result, non-cultural population or lineage architecture gap, and one-pass stop otherwise.
 

@@ -6,12 +6,12 @@ section_id: "C.41.UA:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.UA/C.41.UA__012_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.41.UA — Use a Checklist to Answer Questions and Act on the Results"
   - "C.41.UA:11 — SoTA-Echoing"
-line_start: 109400
-line_end: 109411
+line_start: 109743
+line_end: 109754
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -28,7 +28,7 @@ How much recovery or fresh checking is needed after an interruption or changed p
 
 Retaining the question and its grounds costs effort. It can save work when a change affects only some answers. A change of criterion may even settle the new comparison using earlier observations (§4.1). If a change to the subject could instead yield either verdict, recover what changed or obtain fresh grounds for the current state.
 
-**Adapt** [Chen and colleagues’ experiments](https://doi.org/10.1016/j.ergon.2023.103453). Distinguish help with calculation from a cue to previous work on resuming it. In §4.1 and §5, vary what the position tells the next performer. [Bahnsen, Dischinger and Grundgeiger (2025)](https://doi.org/10.1145/3706598.3713685) varied whether a cue appeared on returning to a sorting task. When a cue failed to appear, one group resumed more slowly and another made more errors. Test that occasion too before relying on the aid. Neither study establishes the right cue for a particular workplace.
+**Adapt** [Chen and colleagues’ experiments](https://doi.org/10.1016/j.ergon.2023.103453). Distinguish help with calculation from a cue to previous work on resuming it. In §4.1 and §5, vary what the position tells the next performer. [Bahnsen, Dischinger and Grundgeiger (2025)](https://doi.org/10.1145/3706598.3713685) varied whether a cue appeared on returning to a sorting task. When a cue failed to appear, one group resumed more slowly and another made more errors. Allow for a missing cue when establishing what the remaining evidence determines (§4.1). Investigate local delays or errors on that occasion if they could change reliance on the aid. Neither study establishes the right cue for a particular workplace.
 
 **Adapt** Anatoly Levenchuk’s distinction between work and reporting in *Methodology* (R7, ch. 5) and *Systems Management* (R10, ch. 9). Follow the observation behind the entry (§§4.1–2). [Anthropic's 2025 account](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents) shows an agent testing a feature before marking it complete. Its [2026 account](https://www.anthropic.com/engineering/harness-design-long-running-apps) shows why the work of handing over depends on the agent’s ability to continue. Revisit what a successor can recover as that ability changes. In §5 a new test can settle a present question and leave the previous run unexplained.
 

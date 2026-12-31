@@ -6,12 +6,12 @@ section_id: "F.5:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.5/F.5__002_use-this-when.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.5 — Name U-kinds, Local System-Role Kinds and SystemRoleKindDescriptions"
   - "F.5:0 — Use This When"
-line_start: 146753
-line_end: 146791
+line_start: 147209
+line_end: 147247
 dependencies:
   - "A.10"
   - "A.15"
@@ -73,7 +73,7 @@ Typical moments:
 
 **First useful move.** Recover the exact named value and its direct meaning source before choosing the label. For a public U-kind use its accepted E.24.UK result. For other values use their direct definition. For a local system-role kind, use its A.2 and C.3 identity and criterion; use F.4 for the separate description episteme. For a durable name, choose one Tech label that preserves the recovered meaning (F.18 §4). When the intended reader needs a Plain explanation, keep the same meaning and scope.
 
-**Smallest useful result and stop.** For a local mention, stop when readers can identify the value and meaning. Ordinary words can suffice. For a durable name, reuse an applicable F.18 settlement or record the new choice in a NameCard. Check a public citation under F.18 §4.4 and F.17. If the value or kind remains unresolved, apply its direct recovery rule. For a proposed correspondence use C.3.3 between distinct kinds or F.9 between distinct local meanings. If the label starts carrying assignment, Work, result, provenance, assurance, responsibility, or publication claims, stop naming and recover those objects first.
+**Smallest useful result and stop.** For a local mention, use the conventions and definitions available at that point. Stop if they identify the value and support the intended meaning there. Ordinary words can suffice. For a durable name, reuse an applicable F.18 settlement or record the new choice in a NameCard. Check a public citation under F.18 §4.4 and F.17. If the value or kind remains unresolved, apply its direct recovery rule. For a proposed correspondence use C.3.3 between distinct kinds or F.9 between distinct local meanings. If the label starts carrying assignment, Work, result, provenance, assurance, responsibility, or publication claims, stop naming and recover those objects first.
 
 **What goes wrong if missed.** Names become arguments. A system-role-kind label smuggles in neighboring claims—for example, assignment, permission, responsibility, or capability. A status phrase becomes a system-role kind. A U-kind name imports one practice's or source's private ontology. A shared word can hide disagreement among witnesses. Downstream patterns then repair semantics that naming already broke.
 

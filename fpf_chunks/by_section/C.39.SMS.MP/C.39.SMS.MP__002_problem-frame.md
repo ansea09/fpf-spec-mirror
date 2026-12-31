@@ -6,12 +6,12 @@ section_id: "C.39.SMS.MP:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS.MP/C.39.SMS.MP__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.SMS.MP — Decide Which Models to Supply and Whom to Teach"
   - "C.39.SMS.MP:1 — Problem frame"
-line_start: 99308
-line_end: 99315
+line_start: 99651
+line_end: 99658
 dependencies:
   - "C.22.1"
   - "C.3.3"
@@ -27,5 +27,5 @@ Use this when **several groups need models for their work and you can arrange bo
 
 Start with the work the groups have undertaken. Find what the groups can do with and without help. Choose a plan they and the providers can carry out together in time. Say what to prepare, which services to keep available and when each could end. Before withdrawing a service, establish what those who rely on it can still do and whether the remaining provision meets the agreed and practical aims (§4.2). Check separately that withdrawal is permitted. If a change makes that impossible, identify what someone must still learn, provide or renegotiate.
 
-If the difficulty is [how to build the method itself](https://fpf.tools/C.39.SMS:4), start there. For [one performer's choice of help or development](https://fpf.tools/E.23.CDI:4.2.1) start with the capability they need. If each outstanding need can be met by its row lesson or its column service, all choices fit together and costs are fixed, additive and nonnegative (§4.3), find a cheapest cover using [C.3.3 §7.2](https://fpf.tools/C.3.3:7.2).
+If the difficulty is [how to build the method itself](https://fpf.tools/C.39.SMS:4), start there. For [one performer's choice of help or development](https://fpf.tools/E.23.CDI:4.2.1) start with the capability they need. For full coverage check first what the groups can do and which commitments you must keep (§4.2). If each remaining need can be met either by teaching its group or by supplying its model, all choices fit together and costs are fixed, additive and nonnegative, identify the payments each set of lessons would actually release (§4.3) and use [C.3.3 §7.2](https://fpf.tools/C.3.3:7.2) to find a cheapest cover.
 

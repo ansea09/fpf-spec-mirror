@@ -6,12 +6,12 @@ section_id: "E.18.NET:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.NET/E.18.NET__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.18.NET — Network of Transformation-Flow Structures"
   - "E.18.NET:4 — Solution"
-line_start: 138412
-line_end: 138609
+line_start: 138875
+line_end: 139072
 dependencies:
   - "A.1.STM"
   - "A.12"
@@ -60,7 +60,7 @@ As in the first-use result, the four fields identify the direct members, selecte
 
 `returnCondition` is not a fifth identity discriminator; it records when the current use must return and reselect. `stopOrReturnCondition` states the boundary of the action or use within `networkUseFrame`; `returnCondition` names a change that reopens selection.
 
-`forbiddenOverread?`, also called `groundedForbiddenOverread?`, records an optional explanatory guard under F.19:4's plausible-reader test. It remains outside `networkUseFrame` and structure identity. A change to that explanation alone leaves the network unchanged; if its content changes an applied constraint or a use-frame value, compare that existing discriminator.
+`forbiddenOverread?`, also called `groundedForbiddenOverread?`, records an optional explanatory guard (F.19 §4.4). Identify what in the account or practice could suggest the competing reading to someone with the assumed preparation. Trace how that reading changes the inference or action before adding the warning. It remains outside `networkUseFrame` and structure identity. A change to that explanation alone leaves the network unchanged; if its content changes an applied constraint or a use-frame value, compare that existing discriminator.
 
 The direct-member set contains at least two members. Each member is one independently identified `TransformationFlowStructure` or one independently identified E.18.NET-conforming `TransformationFlowStructureNetwork`. At least one selected relation occurrence must span different direct members through their admitted positions, including any nested exposures. A connection internal to one member cannot establish one at its parent.
 

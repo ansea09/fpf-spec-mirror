@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.31.IA.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.31.IA — Group Changes for Independent Adoption"
-line_start: 86760
-line_end: 86964
+line_start: 87062
+line_end: 87266
 dependencies:
   - "C.31"
   - "C.32"
@@ -31,7 +31,7 @@ keywords:
 
 Use this when **deciding which changes people can adopt independently**. The old and new versions each work as a whole. Can the parts change over separately? Who may go first, and which changes must take effect together?
 
-On paper, switch one part while the others wait. Follow the work affected, including separate jobs that draw on the same help. For a mixture that fails, could each participant choose their part from some arrangement you promised to keep available? Try joining choices that no promised arrangement offers together (§4.4). Check the other possible mixtures and what it would take to make each joint switch in time (§4.5).
+On paper, switch one part while the others wait. Follow the work affected, including separate jobs that draw on the same help. For a mixture that fails, could each participant choose their part from some arrangement you promised to keep available? If so, find decisions whose choices in the failed mixture occur together in none of the promised arrangements. Try assigning those decisions to one group that may choose only combinations drawn from a promised arrangement (§4.4). Check the other possible mixtures and what it would take to make each joint switch in time (§4.5).
 
 The result is a division into groups, what each group can choose, and the conditions under which people can use that freedom. When several divisions work, you can show whose choice each would preserve. If no division meets the brief, locate the incompatibility and return to what could change.
 
@@ -50,7 +50,7 @@ A shared dependency tells us where to look. It may leave several ways of dividin
 
 ### C.31.IA:4 - Solution
 
-*What must still work while people change over? Which arrangements must remain possible? Which other combinations would work? Who may choose first? What could go wrong if others wait? Which decisions could we link to prevent that? Can the people involved actually change together? Which freedoms would we give up, and with whose agreement?*
+*Follow the work through the change. Distinguish the arrangements people must be able to choose from other combinations that would also work. Who may go first? Try the mixtures that freedom permits. When one fails, look for decisions that could be tied to prevent it while preserving the promised arrangements (§4.4). Check that the people involved can actually switch together. Which freedoms would they give up, and with whose agreement?*
 
 #### C.31.IA:4.1 - What will people rely on during the change?
 
@@ -185,7 +185,7 @@ Return to the last step of the transition (§§4.2 and 4.5). Set the order inste
 
 ### C.31.IA:6 - Bias-Annotation
 
-A supplier may know which team installed a release. A recipient may still be working from a printout or a decision already taken. If work is still in progress, follow an unfinished job across the proposed change with its recipient or from the instructions and records they use. Start, for instance, with the oldest one. Check which later jobs could still depend on other terms or copies before extending your conclusion to them (§4.5). Even if the queue is empty, check what earlier agreements will let users request.
+A supplier may know which team installed a release. A recipient may still be working from a printout or a decision already taken. For work in progress, take an unfinished job, for instance the oldest one. From the commitments, instructions and means still available to its recipient, work out how each remaining step could proceed across the change (§4.5). To establish which copy or decision they actually used, check the job records and ask the recipient about a gap that matters. Check which later jobs could still depend on other terms or copies before extending your conclusion to them (§4.5). Even if the queue is empty, check what earlier agreements will let users request.
 
 ### C.31.IA:7 - Conformance Checklist
 
@@ -204,7 +204,7 @@ A supplier may know which team installed a release. A recipient may still be wor
 
 ### C.31.IA:9 - Consequences
 
-A team can take up its part of a change without waiting for every other team. People who share a decision still have to agree on it. A new use, a change to a promise or the loss of a supplier can invalidate this division. Find which offers or acceptable mixtures change, then ask whether those you can now select still work. If the same arrangements are promised and the same switches possible, making more mixtures acceptable preserves every working division. To find all the freedoms now possible, revisit the failures that ruled out other divisions. Which relied on the restriction just lifted? A division ruled out by a failure that still holds needs no further search.
+A workable division shows which teams can proceed without waiting for the others. It may take a joint switch or a managed order to preserve service (§§4.2, 4.5). Establish who can make each shared decision and whose agreement it requires. A new use, a change to a promise or the loss of a supplier can invalidate this division. Find which offers or acceptable mixtures change, then ask whether those you can now select still work. If the same arrangements are promised and the same switches possible, making more mixtures acceptable preserves every working division. To find all the freedoms now possible, revisit the failures that ruled out other divisions. Which relied on the restriction just lifted? A division ruled out by a failure that still holds needs no further search.
 
 ### C.31.IA:10 - Architectural Rationale
 

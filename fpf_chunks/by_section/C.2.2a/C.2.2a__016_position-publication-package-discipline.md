@@ -6,12 +6,12 @@ section_id: "C.2.2a:14"
 section_title: "Position Publication Package Discipline"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.2a/C.2.2a__016_position-publication-package-discipline.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.2.2a — Language-State Chart over U.CharacteristicSpace"
   - "C.2.2a:14 — Position Publication Package Discipline"
-line_start: 60180
-line_end: 60189
+line_start: 60451
+line_end: 60460
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -46,7 +46,7 @@ keywords:
 
 ### C.2.2a:14 - Position Publication Package Discipline
 
-Make any relied-on freshness or inherited references recoverable. Check the account in §0.
+Make any relied-on freshness or inherited references recoverable. From the published account (§0), accessible sources and the recipient’s stated knowledge, recover the combinations still possible (§4.2). Where a threshold applies, derive the verdict or show what remains open (§4.10). Check the following distinctions along the way.
 
 1. Can the recipient identify the episteme edition through changes of form or carrier and distinguish it from the evidence?
 2. Are the relevant readings, uncertainties and dependencies available together?

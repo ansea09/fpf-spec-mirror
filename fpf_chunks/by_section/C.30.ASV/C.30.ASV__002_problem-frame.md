@@ -6,12 +6,12 @@ section_id: "C.30.ASV:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.ASV/C.30.ASV__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.30.ASV — Architecture Structural View Adequacy (ASV)"
   - "C.30.ASV:1 — Problem frame"
-line_start: 83681
-line_end: 83700
+line_start: 83981
+line_end: 84000
 dependencies:
   - "A.1"
   - "A.10"
@@ -73,11 +73,11 @@ An adequate sentence can identify the missing relation and the inquiry that coul
 
 **What change of arrangement could change the answer or its grounds?** Follow the effect through the structures involved (§§4.2–4.3). A module view may locate the component to isolate. To check continuity of supply, compare what can reach the user through the remaining paths and reserves with demand throughout isolation. Include the time to switch. Stop when the remaining uncertainty cannot affect the answer, or name the missing relation and limit the use. Keep one sentence or use the fields in §4.3.
 
-Identify the selected structure through A.22. Start with `C.30` for the architecture relation or claim. Use C.30.ASV only when a structural description over selected architecture-relevant structure changes the next architecture use. Claim `ArchitectureStructuralView` only when the description episteme passes E.17.0 conformance to the viewpoint. Use the fuller record when its organized fields help the intended action, correspondence, source return, comparison or other use; adequate existing wording remains sufficient.
+Identify the selected structure through A.22. Start with `C.30` for the architecture relation or claim. Use C.30.ASV to decide what a structural description must show for that use, to check what it supports or to test conformance to a viewpoint in its own right. Claim `ArchitectureStructuralView` only when the description episteme passes E.17.0 conformance to the viewpoint. Use the fuller record when its organized fields help the intended action, correspondence, source return, comparison or other use; adequate existing wording remains sufficient.
 
 What goes wrong if C.30.ASV is missed: one favored diagram, module view, TEVB viewpoint, generated relation graph, control sketch, or neural-network block diagram is treated as the architecture, selected structure, `U.View`, or proof without naming the description episteme, selected structure kind, viewpoint-conformance occurrence, hidden or lost structure, correspondence, and next architecture use.
 
-What C.30.ASV buys in practice: the practitioner can distinguish description identity, selected structure and structure kind, viewpoint conformance, representation, and publication before relying on a view. Construction history, hidden or lost structure, correspondence, source return, and admissible use remain separately inspectable.
+Follow a proposed change through the connections the description shows. If a hidden difference could change the answer, find what else to inspect (§§4.7–4.8). Distinguish description identity, selected structure and structure kind, viewpoint conformance, representation, and publication before relying on a view. Construction history, hidden or lost structure, correspondence, source return, and admissible use remain separately inspectable.
 
 Do not use C.30.ASV when the question is only about a general architecture claim, subject-side `ArchitectureRelation`, structure as such, selected transformation-flow relation, mathematical graph description, transformation-flow path relation, or crossing relation. Use `C.30`, `A.22`, `E.18`, `E.18.2`, `C.29`, or `C.30.TFS-REL` as appropriate. If the view is used for another claim, use the pattern for that claim and keep C.30.ASV only for the view portion.
 

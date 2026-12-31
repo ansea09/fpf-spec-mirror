@@ -6,12 +6,12 @@ section_id: "C.39.RP:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RP/C.39.RP__009_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.RP — Organize a Repertoire for Method Development"
   - "C.39.RP:7 — Conformance Checklist"
-line_start: 101882
-line_end: 101893
+line_start: 102225
+line_end: 102236
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"
@@ -32,5 +32,5 @@ keywords:
 - [ ] Every lineage claim names both subjects, the relation, and the supporting source without implying causation, superiority, or composition.
 - [ ] Publication/artifact edition and current project reliance are distinguishable. A new date alone neither defeats nor renews support; changed evidence, applicability and time boundaries govern the receiving use.
 - [ ] [Missing alternatives](https://fpf.tools/Library.Reference:7.3.3), provenance, relations, editions, evidence or source meanings remain visible.
-- [ ] The result supports the assigned use of the repertoire. A claim to list every eligible way has grounds for coverage.
+- [ ] The result supports the assigned use of the repertoire. Where practitioners will combine entries, can they start from what they have and choose a workable combination in time? If they may pick independently, does every permitted pairing work (§4.1)? A claim to list every eligible way has grounds for coverage.
 

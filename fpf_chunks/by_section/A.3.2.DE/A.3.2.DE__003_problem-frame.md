@@ -6,12 +6,12 @@ section_id: "A.3.2.DE:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.2.DE/A.3.2.DE__003_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.2.DE — Describe a Method for Its Intended Use"
   - "A.3.2.DE:1 — Problem Frame"
-line_start: 13640
-line_end: 13645
+line_start: 13803
+line_end: 13808
 dependencies:
   - "A.3.2"
   - "C.37"

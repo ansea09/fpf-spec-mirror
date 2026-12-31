@@ -6,12 +6,12 @@ section_id: "B.5.WN:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.WN/B.5.WN__012_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.WN — Develop Lines of Thought with Notes"
   - "B.5.WN:11 — SoTA-Echoing"
-line_start: 53087
-line_end: 53100
+line_start: 53356
+line_end: 53369
 dependencies:
   - "A.15.10"
   - "A.15.11"
@@ -30,7 +30,7 @@ keywords:
 
 **How could a second arrangement suggest a new operation?** We adapt [Kirsh, Fig. 6](https://doi.org/10.1007/s00146-010-0272-8) on rearranging material to expose a relation and [Suwa and Tversky, pp. 341–343](https://adrenaline.ucsd.edu/kirsh/fileupload/Diagrams/external_reps_contribute_dynamic_tversky.pdf#page=2) on the interplay between a new idea and a further discovery in a sketch. In §4.3 try a grouping that brings together work with different purposes. Take a distinction discovered there back to the sources. In §5.3 we borrow a way of telling attempts apart. The delivery records must supply the new observation, and it may still be missing for the earlier occasion. The design studies give no assurance that rearranging these notes will yield an insight.
 
-**Alternatives.** A chronological record suffices for the bench calculation (§5.1). A linked note costs work but can prompt a later comparison without recalling the bench. For the assigned question in §5.2, draft directly from the theorem and two cases. In §5.3 resume from the case record. Use the network to pursue the question across cases and establish what transfers under the changed conditions.
+**Alternatives.** Use a chronological record when it already supplies the events and timing you need (§5.1). Write directly from the premises and proof when they settle the assigned question (§5.2). Resume a single job from its case record if it preserves what you need next (§5.3). A linked note can earn its extra work when the question can recur elsewhere and the reader might never think to look up the original job. Check what transfers under the new conditions (§4.3).
 
 We adapt Andy Matuschak’s [daily working log](https://notes.andymatuschak.org/Daily_working_log) for a cue worth expanding while its context is still available (§4.1). His [two routes into writing](https://notes.andymatuschak.org/Executable_strategy_for_writing) suggest different starts. Let a question emerge from connections (§4.3) or begin with an assignment and seek reasons (§4.6). These are accounts of practice. Decide which work is worth repeating by what it contributes here.
 

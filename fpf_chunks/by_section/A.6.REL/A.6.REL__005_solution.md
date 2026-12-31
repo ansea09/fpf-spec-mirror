@@ -6,12 +6,12 @@ section_id: "A.6.REL:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.REL/A.6.REL__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.REL — Relation Obtaining and Individuation: Distinguish Occurrences When Needed"
   - "A.6.REL:4 — Solution"
-line_start: 19320
-line_end: 19568
+line_start: 19491
+line_end: 19739
 dependencies:
   - "A.6.0"
   - "A.6.5"
@@ -146,10 +146,10 @@ If you have two reports that might refer to the same occurrence, try the require
 
 1. Name the direct relation kind and participants in a readable sentence. For a report that it holds, check the relevant facts or constituting history against its predicate and applicability, or use an existing judgement with grounds for this case. When the facts leave it open, report that uncertainty. A relation sentence can also state a rule or a proposal without asserting an actual occurrence.
 2. **What does the receiving use require?** Does the direct sentence suffice? Is there a count to establish? Must you identify one occurrence or tell it apart from another, even with the same participants?
-3. A report on the present assignment may need only the direct sentence. For a count or a bound, use §4.2.1. For a history that tracks particular assignments, a check that two reports concern the same occurrence or a relation with that occurrence as a participant, continue to steps 5–7.
+3. If all you need to report is that the relation holds, the direct sentence may suffice. For a count or a bound, use §4.2.1. Continue to steps 5–7 if you need to track occurrences, compare references to them or use one as a participant in another relation or an argument of an operation.
 4. Stop when the direct sentence or the count settles the question. Add a separate description of an occurrence only when someone needs it.
 5. Carry forward the judgement from step 1. If the predicate is false for these entities under these conditions, there is no such occurrence. If the grounds leave its truth open, individuation lacks a premise. To distinguish an occurrence that the grounds establish, recover the direct identity rule. Use `A.6.P` when the claim itself is unclear and `A.10` when the grounds for reliance are in question.
-6. Apply the identity rule across histories consistent with the evidence. Which occurrence can the reference identify? If none fits, check the reference and its grounds. When comparing two reports, first find a consistent history in which both have referents. Qualify the comparison if either reference is uncertain. Could the occurrences coincide? Could they differ? The reports may agree in every consistent history without identifying which occurrence it was. Exhibit a history for possibility and cover all for necessity. Resolve a remaining ambiguity if it matters. Assign an identifier for stable reference.
+6. Apply the identity rule across histories consistent with the evidence. Which occurrence can the reference identify? If none fits, check the reference and its grounds. When comparing two reports, first find a consistent history in which both have referents. Qualify the comparison if either reference is uncertain. Could the occurrences coincide? Could they differ? The reports may agree in every consistent history without identifying which occurrence it was. Exhibit a history for possibility and cover all for necessity. Resolve a remaining ambiguity if it matters. Assign an identifier for stable reference only once you can establish which occurrence it denotes.
 7. Once you can identify the occurrence, use the subject pattern for the receiving object to check the claim you need.
 
    - Designate the occurrence in a receiving assertion or description episteme;
@@ -167,7 +167,7 @@ Can you prove a relation held on separate occasions even if no particular pair o
 **Could fewer occurrences explain the evidence?** Find one consistent history or revisit the assumptions. For a positive integer minimum `h`, look for a history with at most `h − 1` qualifying occurrences.
 
 * Start with the most restrictive report. For the next one try each possible match to an existing occurrence and a separate occurrence. Allow errors where plausible. Stop on a branch once the evidence forces the minimum however you complete it.
-* Fit matches, omissions and intervening events into one history. For a total, include unreported qualifying occurrences. Pairs can fit separately yet conflict together. On contradiction return to the last choice with an alternative. §5.1.1 can rule out many histories at once.
+* Fit matches, omissions and intervening events into one history. For a total, include unreported qualifying occurrences. Pairs can fit separately yet conflict together. On contradiction return to the last choice with an alternative. To rule out a single occurrence for several reports, show that no possible match is common to them all. See §5.1.1 for an example.
 * One complete history below the minimum defeats the guarantee. Ruling them all out proves it. To establish a shortfall, reverse the question. Could any consistent history reach the minimum, including occurrences the reports may have missed?
 
 **Can you list the matches?** Suppose each report concerns one qualifying occurrence. For each report, take what the source could have recorded about the participants and occasion. Vary what it leaves open within the applicable period and terms. Use the identity rule to see which of the resulting possibilities could refer to one occurrence. List the possible matches where feasible. For a count of the occurrences reported, how few distinct matches could explain all the reports?
@@ -206,7 +206,7 @@ Missing or failed attribution alone leaves independently admitted construction W
 
 Also recover the enacted constructor Method, input entities, and the identity contribution of that Work occurrence.
 
-An installed-part relation is a hypothetical candidate here: installation Work may distinguish its occurrences only after an accepted pattern for that relation declares the participant meanings, obtaining predicate, applicability, and constitutive identity contribution. Until then, do not infer an installed-part occurrence from the Work, row, drawing, assertion, designation, or representation.
+To distinguish repeated installations of the same part, establish whether the rule governing the installation history treats the work as starting or ending an episode. Check the participants, applicability and facts that make the relation hold. A record of work alone cannot supply that identity rule. The part’s present connection to the whole may already settle a question about composition (A.14, §5.2).
 
 Use the relation’s own identity and continuity rule. An edition or publication may be a participant, supply a required ground or change a condition for continuation. For instance, a grant can lapse on a policy change unless carried forward (A.2.8.PER §4.4). Merely learning about a relation or describing it anew leaves the occurrence unchanged.
 

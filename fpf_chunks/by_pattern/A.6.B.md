@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.B.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.B — Boundary Norm Square (Laws / Admissibility / Deontics / Work‑Effects)"
-line_start: 16913
-line_end: 17810
+line_start: 17084
+line_end: 17981
 dependencies:
   - "A.10"
   - "A.2.3"
@@ -57,6 +57,7 @@ keywords:
   - "conflict claims"
   - "direct obtaining conditions"
   - "entry predicates"
+  - "establish the separate relation under §5.3"
   - "evaluated findings"
   - "finding"
   - "individual institution"
@@ -65,7 +66,7 @@ keywords:
   - "observable effects and evidence"
   - "observed condition or support relation it reports"
   - "or (iii) assert evidence existence or measurement outcomes (those are E-*)"
-  - "or (iii) assign responsibility or enforcement (that is D-*)"
+  - "or (iii) impose a duty to enforce the gate (that is D-*). For responsibility"
   - "or MAY) as operators inside the law or definition itself"
   - "responsibility"
   - "then establish the E result under its own predicate"
@@ -106,7 +107,7 @@ These labels are **claim-classification labels for statements**, not MVPK face d
 
 **Statement identifiers (recommended).** Classifiable statements **SHOULD** be given stable IDs with a quadrant prefix: `L-*`, `A-*`, `D-*`, `E-*`. Other sections and views **SHOULD** reference these IDs or the canonical claim locations. A faithful explanation may accompany the reference under §6.1.
 
-**Non-collision note (informative).** The `A-*` prefix here is “Admissibility”, not Part-A numbering and not MVPK’s `AssuranceLane` face designator. If this is a readability hazard in your program, prefer an explicit `G-*` (“Gate”) local convention while keeping the quadrant name “Admissibility”. Also avoid introducing single-letter mnemonics for MVPK face designators inside this cluster; spell face designators in full to reduce collisions.
+**Non-collision note (informative).** The `A-*` prefix here is “Admissibility”, not Part-A numbering and not MVPK’s `AssuranceLane` face designator. If the local notation and context leave more than one of these readings open, prefer an explicit `G-*` (“Gate”) local convention while keeping the quadrant name “Admissibility”. Also avoid introducing single-letter mnemonics for MVPK face designators inside this cluster; spell face designators in full to reduce collisions.
 
 **Atomic claim.** An **atomic claim** is a sentence (or bullet) that performs exactly one logical role and is classifiable under exactly one quadrant. If a sentence mixes roles, it is **not atomic** and **MUST** be split before it can be classified.
 
@@ -140,7 +141,7 @@ A boundary needs a minimal, stable classification that:
 
 | Force                              | Tension                                                                                        |
 | ---------------------------------- | ---------------------------------------------------------------------------------------------- |
-| **Precision vs readability**       | A predicate can make the comparison exact yet leave the reader unable to find the values. An account of the work can identify them yet leave the comparison open. Can the reader do both?                        |
+| **Precision vs readability**       | A predicate can make the comparison exact yet leave the reader unable to find the values. An account of the work can identify them yet leave the comparison open. Trace each input to what the reader has when the comparison is due, then apply the predicate to those inputs (§4.4).                        |
 | **Evolvability vs enforceability** | Stable laws should not embed volatile runtime gates; governance needs enforcement hooks. |
 | **Auditability vs simplicity**     | Evidence makes claims adjudicable; evidence also introduces operational design obligations.    |
 | **Local meaning vs reuse**         | Boundaries must be local; reuse must be explicit via IDs and references, not duplicated prose. |
@@ -199,7 +200,7 @@ When [designing behavior at a boundary](https://fpf.tools/SYSE.2:4.0), express t
 
 **For a duty, compare what counts as fulfilment.** Hold the bearer, conditions and time fixed. Could the bearer fulfil the duty as stated in the source yet fall short of what the explanation requires? Could the explanation count something the source rules out? Check in both directions for whole combinations of actions. At each choice compare who can still choose what, by when and on what information ([A.2.3 §4.1.1](https://fpf.tools/A.2.3:4.1.1)). The same final outcomes can be possible with the choice in different hands. Restore any lost option or restriction. [Try changing who chooses the record](https://fpf.tools/A.6.B:8.2).
 
-**Would fulfilment suffice?** Suppose all parties do what they owe. For a guarantee, first establish that the parties can meet the terms together in every case the agreement must cover. For each combination of reports the recipient might receive, include their other timely evidence. Could two situations still fit that would require different answers? For a choice of action apply §4.5. A failure here can reveal a missing term even when everyone complied ([A.6.C §4.3.1](https://fpf.tools/A.6.C:4.3.1)). If we need to [restrict the reporting options](https://fpf.tools/A.6.RO:4.5), who can [make the new terms effective](https://fpf.tools/A.6.RO:4.6)? Distinguish a proposed restriction from a duty already in force.
+**Would fulfilment suffice?** Suppose all parties do what they owe. For a guarantee, first show how the parties can meet the terms together across all covered cases. At each commitment, the choice has to work for every case the party making it could still face on the information then available (§4.5). For each combination of reports the recipient might receive, include their other timely evidence. Could two situations still fit that would require different answers? For a choice of action apply §4.5. A failure here can reveal a missing term even when everyone complied ([A.6.C §4.3.1](https://fpf.tools/A.6.C:4.3.1)). If we need to [restrict the reporting options](https://fpf.tools/A.6.RO:4.5), who can [make the new terms effective](https://fpf.tools/A.6.RO:4.6)? Distinguish a proposed restriction from a duty already in force.
 
 **5. Return the text to the reader's work.** Follow the intended interpretation or decision using the explanation. Identify any consequential premise the reader would have to invent, obtain that premise or state the precise unresolved question, and revise the affected connection. Consider a relevant change of condition: show which claim must be reconsidered and which grounds remain usable. Stop when the text supports the assigned understanding or decision with its limits. A later question can require a different selection from the same canonical claims.
 
@@ -395,7 +396,7 @@ When a generic prescription or individual obligation relies on precise term or m
 
 * `D-*` references `L-*` that define the terms or metrics it uses.
 
-Compare what falls under the definition with what the prose covers. Try changing one qualifying fact, including a value at a limit or the condition for an exception. Would applying the prose instead change who owes what, or what would count as fulfilment? If so, restore the intended meaning (§4.4).
+Compare what falls under the definition with what the prose covers. Try a value at a limit or the condition for an exception. Include admissible combinations of changes when comparing coverage in both directions. Would applying the prose instead change who owes what, or what would count as fulfilment? If so, restore the intended meaning (§4.4).
 
 ##### A.6.B:6.2.6 - (A → D/E) Normative or evaluated input to a gate
 
@@ -464,7 +465,7 @@ Guidance (informative):
 
 #### A.6.B:8.1 - Tell (universal rule)
 
-When a rule changes, the reader must be able to find which other claims relied on it. Break each normative statement into claims that can be assessed separately. Classify each in exactly one quadrant of the Boundary Norm Square. Where a claim needs one from another quadrant, refer to that claim by ID or canonical location. A later change can then be followed across the boundary and its effect checked at the point of use.
+When a rule changes, the reader must be able to find which other claims relied on it. Separate claims with different jobs, keeping conditions, exceptions and choices attached to the claims they govern (§4.2). Classify each in exactly one quadrant of the Boundary Norm Square. Where a claim materially depends on another, even in the same quadrant, refer to that claim by ID or canonical location. A later change can then be followed across the boundary and its effect checked at the point of use.
 
 #### A.6.B:8.2 - Show #1: Effect signature vs handler (post‑2015 effect systems)
 
@@ -521,7 +522,7 @@ Use this procedure to express the claims selected through §§4.4–4.5.
 * **L** if the claim is **truth‑conditional** and adjudicable *in‑description* (inspection, proof or type validation, or model reasoning **over declared assumptions**): definitions, invariants, typing and well-formedness constraints.
   **Guardrails:** `L-*` MUST NOT (i) use RFC deontic keywords as operators, (ii) encode runtime entry predicates (those are `A-*`), or (iii) assert evidence existence or measurement outcomes (those are `E-*`).
 * **A** if it declares a **gate predicate**: when a named action or application is admitted under its governing rule (“admissible iff …” for a full rule as in §5.2). If entry is ruled out whenever the condition fails, write “admissible only if …”. If the condition secures entry in every covered case, write “admissible if …” (§5.2). State the condition as a predicate; a duty to satisfy or enforce it is a separate D claim.
-  **Guardrails:** `A-*` SHOULD be written in predicate form and MUST NOT (i) use RFC deontic keywords as if it were an agent obligation, (ii) claim that evidence carriers exist (that is `E-*`), or (iii) assign responsibility or enforcement (that is `D-*`).
+  **Guardrails:** `A-*` SHOULD be written in predicate form and MUST NOT (i) use RFC deontic keywords as if it were an agent obligation, (ii) claim that evidence carriers exist (that is `E-*`), or (iii) impose a duty to enforce the gate (that is `D-*`). For responsibility, establish the separate relation under §5.3.
   *(Do not confuse this with `Signature.Applicability`: applicability scopes intended meaning and intended use; it is not a runtime entry gate.)*
 * **D** for a generic prescription, individual duty, recommendation-as-duty, prohibition, commitment or entitlement under the **Grant or norm** row in §4.5.
   **Guardrails:** The rule can be stated without inventing an individual relation. Establish the individual duty or permission on its own grounds (§5.3). A system-role kind or assignment can help determine eligibility.
@@ -752,7 +753,7 @@ With only the draft, ask which approval is claimed and whether the reader needs 
 The separately obtaining coordinator duty is needed for the broader question of who is bound to maintain this arrangement; it is also supplied in the constructed case below.
 
 **L-PRJ-01 (Definition).**
-For this case, the project-entry policy defines `RequiredProjectApproval(project)` as sponsor sign-off on the identified project. Risk-review completion, budget availability and staffing are separate prerequisites.
+For this case, the project-entry policy defines `RequiredProjectApproval(project)` as sponsor sign-off on the identified project. The separate prerequisites here are completion of the risk review, existence of a budget line and staffing of key roles.
 
 **A-PRJ-01 (Gate predicate: stage entry).**
 For starting execution work, `ExecutionAdmissible(project)` holds iff `RequiredProjectApproval(project)` and the required prerequisites are satisfied: risk review completed, budget line exists and key roles staffed.
@@ -792,7 +793,7 @@ A changed budget check returns the reader to the affected admission decision. Th
 * The A.21 gate result is `E-PRJ-01`; its bounded A.10 evidence support is `E-PRJ-02`.
 
 **Plain paragraph:**
-“The sponsor approval defined in **L-PRJ-01** and the separate risk, budget and staffing prerequisites determine whether **A-PRJ-01** holds. Under **D-PRJ-01**, `ProjectCoordinator-A` must keep the approval registry current, retain or make available the evidence in **E-PRJ-02** and refrain from starting execution unless **A-PRJ-01** holds. At snapshot `t`, the current A.21 profile mapped every required check result to `pass`. **E-PRJ-01** records the decision to allow `StartExecution-P` within the stated window. **E-PRJ-02** supplies the evidence for relying on that decision.”
+“The sponsor approval defined in **L-PRJ-01** and the separate risk, budget and staffing prerequisites determine whether **A-PRJ-01** holds. Under **D-PRJ-01**, `ProjectCoordinator-A` must keep the approval registry current, retain or make available the evidence in **E-PRJ-02** and refrain from starting execution unless **A-PRJ-01** holds. At snapshot `t`, the current A.21 profile mapped every required check result to `pass`. **E-PRJ-01** records the decision to allow `StartExecution-P` under this gate within the stated window. Recheck if any prerequisite, the profile, the scope or the window changes. **E-PRJ-02** supplies the evidence for relying on that decision.”
 
 ###### A.6.B:8.4.5.4 - Filled permission case (each sentence classified)
 
@@ -843,17 +844,17 @@ The result records `decisionValue=block`, action consequence “hold `Calibratio
 Select the source claims needed for the receiving question through §4.4. Cite
 claim IDs or canonical locations. For a measurement account, connect the value
 to its definition, conditions and actual basis; for an entry answer, connect the
-entry rule to its evaluated inputs and current decision. Use the broader forms
+entry rule to its evaluated inputs and current decision if the reader needs the outcome. For the rule alone, preserve which conditions are necessary, sufficient or both (§5.2). Use the broader forms
 below when the question also needs the normative arrangement and its evidence.
 Use separate Tech and Plain forms when their readers need them.
 
 ###### A.6.B:8.4.6.1 - Tech register
 
-> “**L-…** defines [term]. **A-…** gives the admission condition for [action]. **D-…** states the prescription or the duty of [actual bearer]. **E-…** reports [observation or evaluation] for `Γ_time=…`. Cite supporting evidence as needed.”
+> “**L-…** defines [term]. **A-…** gives the admission condition for [action]. **D-…** states the prescription, the duty of [actual bearer] or the right of [beneficiary] under [terms]. **E-…** reports [observation or evaluation] for `Γ_time=…`. Cite supporting evidence as needed.”
 
 ###### A.6.B:8.4.6.2 - Plain register
 
-> “By [term] we mean … (**L-…**). To start [action] we need … (**A-…**). The policy requires …, or [bearer] is required to … (**D-…**). In [interval] we observed … (**E-…**).” Add the basis for reliance where needed. Establish any responsibility separately.
+> “By [term] we mean … (**L-…**). Under [rule], [action] is admissible [if / only if / exactly when] … (**A-…**). [Select the wording for each claim.] The policy requires … (**D-…**). [Bearer] must … (**D-…**). Under [terms], [beneficiary] may … (**D-…**). For [interval], [source] reports [observation or evaluation] (**E-…**).” Add the basis for reliance where needed. Establish any responsibility separately.
 
 ### A.6.B:9 — Bias‑Annotation
 
@@ -879,7 +880,7 @@ Scope: **Universal** for boundary descriptions.
 
 | Anti‑pattern                 | Symptom                                            | Why it fails                                                | Repair (square‑consistent)                                                                  |
 | ---------------------------- | -------------------------------------------------- | ----------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| **Gate‑as‑law**              | Preconditions written as “laws”                    | Confuses law and admission condition; breaks substitution | Move to `A-*` in the canonical source of the admission rule (`Mechanism.AdmissibilityConditions` for a mechanism); reference `L-*` terms.                  |
+| **Gate‑as‑law**              | An admission rule presented as a law                    | Confuses law and admission condition; breaks substitution | Use §5.2 to distinguish the scope of a declaration from an entry condition. Put the entry condition in `A-*` in the canonical source of the admission rule (`Mechanism.AdmissibilityConditions` for a mechanism). Reference `L-*` terms.                  |
 | **Deontics in predicates**   | “MUST” inside definitions or gates                 | Confuses governance with truth or admissibility                | Rewrite the definition or gate as `L-*`/`A-*`; add a generic `D-*` prescription or an independently established individual-duty claim when current. |
 | **Unresolved duty bearer** | “The API promises” is used for an individual duty without its actual bearer and commitment | The institutional claim cannot be settled from the interface wording | Recover the policy and generic prescription, or the actual bearer and separately obtaining `U.Commitment` when an individual duty is claimed. Keep measured property (`E-*`) and metric definition (`L-*`) separate; use `A.6.C` when ambiguity changes interpretation or use. |
 | **Unestablished operational-result guarantees** | An asserted p95 result lacks its actual evaluation | The operational-result claim lacks the basis needed to settle it | Use `A.6.C:4.3` when the guarantee's meaning is ambiguous. For an operational result, state the actual Work, evaluation, or observation, predicate and object, scope/window, and result; if that basis is absent, leave the result unestablished. Add A.10 support and a `D-* → E-*` link only when the receiving reliance and duty claims need them. A carrier-existence observation alone does not complete the measured claim. |
@@ -916,7 +917,7 @@ For a small boundary, ordinary atomic prose and its existing contract or policy 
 * **Requires A.7:** identifies each claim's EntityOfConcern separately from the
   episteme carrying it. The concern may itself be a Description episteme or
   publication carrier.
-* **Interacts with MVPK/E.17:** faces are projections that cite L/A/D/E-classified claims and introduce no new semantics. When the permission-word branch is selected, its row names the subject pattern and obtaining or failure test; A.6.B only classifies the statement, and wording or a carrier alone does not make the referenced object obtain.
+* **Interacts with MVPK/E.17:** use the selected publication form to explain and cite the governing L/A/D/E claims. Preserve their meaning in the published expression (§6.1). When the permission-word branch is selected, its row names the subject pattern and obtaining or failure test; A.6.B only classifies the statement, and wording or a carrier alone does not make the referenced object obtain.
 
 ### A.6.B:15a - Probe-coupled boundary claim classification
 

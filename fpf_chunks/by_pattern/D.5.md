@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/D.5.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "D.5 — Bias Audit and Ethical Assurance"
-line_start: 114573
-line_end: 114857
+line_start: 115026
+line_end: 115310
 dependencies:
   - "A.10"
   - "B.3"
@@ -197,11 +197,11 @@ When exposure, repetition, automation, publication or a change of population aff
 | MET | Measurement and comparison. | What does the metric count, hide, compare, or turn into a pass or fail claim? |
 | LNG | Language, naming, category, definition, group label, or claim wording. | Which words change what can be asserted, counted, blamed, or done? |
 
-One incident can suggest several inquiries. For a change of wording (LNG), trace a case through each definition. If someone disappears from a count, check whose treatment the comparison still covers (REP, MET). If the count stays the same, try using each name to decide who is entitled to the service. A name suggesting that an application was refused can hide the fact that the person could never submit it. Check what the reader is shown (VIS) and what the rule actually does (ALG). The codes help locate a concern. Identify the audited object, affected parties, intended use, evidence and any mitigation or accepted risk separately.
+One incident can suggest several inquiries. For a change of wording (LNG), trace a case through each definition. If someone disappears from a count, check whose treatment the comparison still covers (REP, MET). Even if the count stays the same, trace what a reader could conclude or do under each name. For a service, would the reader recognise the same entitlement? A name suggesting that an application was refused can hide the fact that the person could never submit it. Check what the reader is shown (VIS) and what the rule actually does (ALG). The codes help locate a concern. Identify the audited object, affected parties, intended use, evidence and any mitigation or accepted risk separately.
 
 ### D.5:4 - Causal Fairness Boundary
 
-Compare outcomes recorded for different groups to describe an association. For an interventional claim, compare how outcomes would be distributed under the proposed action and the alternative in question, such as changing a rule or leaving it in force. A counterfactual claim about these very applicants also needs grounds for relating what happened to them to what would have happened under the change. Two accounts can agree on the rates under both rules while disagreeing on who would gain. Spell out which comparison the fairness claim requires. C.28 supplies the causal-use question, rung, estimand, separate support components, common-threat result, and `CausalUseSupportResultRef`. D.5 keeps the bias/fairness audit and its conclusion.
+Compare outcomes recorded for different groups to describe an association. For an interventional claim, compare how outcomes would be distributed under the proposed action and the alternative in question, such as changing a rule or leaving it in force. For a counterfactual claim about the same people or cases, explain how the evidence and assumptions connect what actually happened to what would have happened to them under the alternative. Two accounts can agree on the rates under both rules while disagreeing on who would gain. Spell out which comparison the fairness claim requires. C.28 supplies the causal-use question, rung, estimand, separate support components, common-threat result, and `CausalUseSupportResultRef`. D.5 keeps the bias/fairness audit and its conclusion.
 
 When counterfactual fairness is consequential, reusable, published, or used for assurance, the cited C.28 components expose the additional counterfactual-identifiability assumptions required for that question. If the audit relies on an estimated fairness result, they also expose the estimate and its estimation-consistency result. Missing identification or consistency lowers the C.28 result to `bounded` or `unsupported`; more of the same data does not repair either gap.
 
@@ -292,7 +292,7 @@ Match the depth of the audit to the claim or decision. A compact account can car
 
 ### D.5:10 - SoTA-Echoing
 
-For deciding what a fairness result supports, **adapt** C.16’s measurement interpretation and C.28:4.6’s claim-specific identification and estimation conditions. Against the aggregate-accuracy inference in :6, :2–4 retain the qualified metric result and obtain the additional causal basis only for a conclusion that needs it. Section :3.1 reuses an adequate audit account and selects further work from the reliance, while a missing required basis leaves the stronger conclusion unsupported. B.3 supplies any assurance relation and D.4 its ethical decision use. Reopen the affected basis when the population, intended use, claimed effect, evidence conditions or binding requirement changes.
+For deciding what a fairness result supports, **adapt** C.16’s measurement interpretation and C.28:4.6’s claim-specific identification and estimation conditions. An overall accuracy figure can leave outcomes in a group open (§§2.1, 6). Establish what the comparison supports for the people concerned. For a claim that changing a rule would alter their outcomes, also establish the causal basis (§4). Section :3.1 reuses an adequate audit account and selects further work from the reliance, while a missing required basis leaves the stronger conclusion unsupported. B.3 supplies any assurance relation and D.4 its ethical decision use. Reopen the affected basis when the population, intended use, claimed effect, evidence conditions or binding requirement changes.
 
 For **deciding whose outcomes to compare**, **adapt** Kearns, Neel, Roth and Wu, [*Preventing Fairness Gerrymandering* (2018)](https://proceedings.mlr.press/v80/kearns18a.html), Example 1.1. Passing separate tests on each attribute can conceal a failure on their combination. In §§2–2.1 recover the possible intersection counts before accepting the claim. The criterion and the groups to cover come from the intended use. Reopen when a newly relevant combination was outside the audit. Exhaustive allocation can be expensive. The paper also considers searching for violations over a structured class of groups.
 

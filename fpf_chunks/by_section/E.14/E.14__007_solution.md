@@ -6,12 +6,12 @@ section_id: "E.14:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.14/E.14__007_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.14 — Human-Centric Working-Model: Readable Claims and Recoverable Assurance"
   - "E.14:4 — Solution"
-line_start: 130726
-line_end: 130804
+line_start: 131187
+line_end: 131265
 dependencies:
   - "B.3.5"
   - "C.13"
@@ -49,7 +49,7 @@ Where episteme-publication-heavy or transform-heavy patterns need a compact onto
 - the modeling substrate or mathematical lens when one is load-bearing;
 - the publication face or working text by which the claim is presented.
 
-Put the working explanation first. Start with what the practitioner can inspect, derive or try. Trace each term of the claim to the thing it denotes, using the local names, definitions, drawings or records available to the practitioner. Show how the rule for connecting them applies there and what the practitioner can infer from it. Keep that reasoning in reach even if the formal proof belongs in the assurance account. Show when a reader must check the grounds before deciding, and where to find them. Keep the assurance account available for inspection.
+Put the working explanation first. Start with what the practitioner can inspect, derive or try. Trace each term of the claim to the thing it denotes, using the local names, definitions, drawings or records available to the practitioner. Show how the rule for connecting them applies there and what the practitioner can infer from it. When readers use a formula to reason or construct something, give them the formula or an equally usable way to perform that step (§5.3). Read any paraphrase back into the argument. What does it let the reader choose, on which information, and what conclusion follows? Restore any premise, operation or alternative lost in the change of expression. The formal proof may belong in the assurance account. Show when a reader must check the grounds before deciding, and where to find them. Keep the assurance account available for inspection.
 
 When empirical evaluation is current, put the ordinary subject claim first. Keep a proposed evaluation distinct from completed performance; use `U.WorkPlan` when the receiving question requires coordination of future Work, and retain the actual Method and any relied-on MethodDescription edition.
 

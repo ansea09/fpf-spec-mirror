@@ -6,12 +6,12 @@ section_id: "A.3.1.MI:5"
 section_title: "Archetypal Grounding - Workplace Introduction and Revision"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MI/A.3.1.MI__007_archetypal-grounding-workplace-introduction-and-revision.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.1.MI — Introduce a Method into Practice and Decide What to Keep or Change"
   - "A.3.1.MI:5 — Archetypal Grounding - Workplace Introduction and Revision"
-line_start: 13143
-line_end: 13208
+line_start: 13306
+line_end: 13371
 dependencies:
   - "A.3.1"
   - "A.3.1.FT"
@@ -59,7 +59,7 @@ After such an authorized comparison, suppose the observed records show that newc
 
 The adaptation account records when the joint-review change was chosen and when it operated. If rehearsal and coaching change together, give the result observed under that arrangement. Use the records to establish what each participant did. If the next choice depends on what would happen without coaching, assess that change under the relevant conditions. The original lesson remains a delivered event, and the new evidence can change the judgement about how it could support learning.
 
-**Example of one change affecting both the review and how newcomers learn it.** Suppose a service can now check every report and sends reviewers only the entries it flags. The service selects what to investigate. Newcomers practising on that queue lose the opportunity to decide where to look in a complete, unmarked report. Check the incoming reports independently. Include reports absent from the queue and unflagged entries in reports that did reach it. Did a discrepancy escape both the service and the reviewer? Separately, can a newcomer detect a discrepancy before seeing the flags? If independent detection matters, test it even if the service has caught every error observed so far.
+**Example of one change affecting both the review and how newcomers learn it.** Suppose a service can now check every report and sends reviewers only the entries it flags. The service selects what to investigate. Newcomers practising on that queue lose the opportunity to decide where to look in a complete, unmarked report. Check the incoming reports independently. Include reports absent from the queue and unflagged entries in reports that did reach it. Did a discrepancy escape both the service and the reviewer? Separately, can a newcomer detect a discrepancy before seeing the flags? For independent detection, look for earlier reviews of complete reports before any flags were shown. If these leave a material question open, consider a separate check (§4.5). Even a perfect service record leaves that question open on its own.
 
 A team that still needs independent review could keep the service in use and reserve some complete reports for supervised practice before revealing the flags. Keep the qualified release review in place. Check whether the team can do both jobs in time. If the service is intended to take over detection permanently, reconsider what each reviewer must still be able to do, including during an outage.
 

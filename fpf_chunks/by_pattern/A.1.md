@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.1.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.1 — Recognize a Whole with Parts (U.Holon and Admitted Holon Kinds)"
-line_start: 3161
-line_end: 3565
+line_start: 3322
+line_end: 3726
 dependencies:
   - "A.1.1"
   - "A.1.STM"
@@ -236,7 +236,7 @@ A system may decide, approve, perform work, promise, revise, authorize, or bear 
 
 #### A.1:4.6 - Recover Holon Delimitation And Boundary Crossing
 
-For a line on a drawing, check the key or drawing convention. Does it mark which items belong together, a passage between them or simply the extent of the view? For a proposed assembly, follow the connections the construction requires. For an existing one, check the assembly itself or its installation history to distinguish a constituent from an outside supply or an item shown alongside. Leave unresolved any distinction the evidence cannot settle. When a claim concerns where a holon is delimited, recover the delimitation relation, criterion, or selected structure supplied by the direct holon, mereology, architecture, or domain pattern. Do not force an identity rule, collection-belonging relation, environment relation, selected structure, and boundary condition into one universal relation signature. Those objects have different kinds and predicates.
+Start with the whole and the contribution in question. Under the construction rule for that kind of whole, what would make the contributor a part of it (§§4.2.1–4.3)? Look for the connection that rule requires. If you start from a line on a drawing, check the key or drawing convention. Does it mark which items belong together, a passage between them or simply the extent of the view? For a proposal, trace the connections the design provides for. For an existing whole, check how the contributions actually fit together. For installed equipment, the assembly itself or its installation history can help distinguish a constituent from an outside supply or an item shown alongside. Leave unresolved any distinction the evidence cannot settle. When a claim concerns where a holon is delimited, recover the delimitation relation, criterion, or selected structure supplied by the direct holon, mereology, architecture, or domain pattern. Do not force an identity rule, collection-belonging relation, environment relation, selected structure, and boundary condition into one universal relation signature. Those objects have different kinds and predicates.
 
 When one direct relation crosses that delimitation, keep the direct relation occurrence under its own pattern. State the delimited holon, the direct crossing relation, direction, fit, loss, scope, and qualification window that are current for that use. When the claim also needs a semantic correspondence or difference between two F.17 local senses from different semantic contexts, use F.9 for that Bridge question. A crossing classification does not replace the signal, control, measurement, transformation, source-use, publication-use, evidence-use, coupling, or other direct relation occurrence.
 
@@ -293,7 +293,7 @@ For the larger-assembly test, `CW-Install-1` is the case's governed plant-instal
 
 These facts supply one larger-assembly witness: CW-Install-1's conditions are satisfied and its construction preserves the pump as a constituent. Together with the identified candidate, components, assembly, reidentification rule, response of the whole, and acting eligibility, they establish the A.1 criterion for this illustrative `U.System` case. A classification evaluation given these inputs returns `true`; a separate C.2.1 assertion may state that result.
 
-Withhold the mass. If no other input settles compatibility and the facts still admit both answers about compatibility with any larger assembly, evaluation returns `unknown`. The pump has not changed. Now suppose only two configurations remain possible, one weighing 35 kg and the other 45 kg. Both available supports fit the known mounting pattern. One works only for loads of 30–40 kg and the other only for 40–50 kg. Both matched installations meet all remaining conditions. We can establish condition 6 before weighing the pump. If we can order only one support, we must distinguish the two masses before ordering ([§4.2.1](https://fpf.tools/A.1:4.2.1)).
+Withhold the mass. If no other input settles compatibility and the facts still admit both answers about compatibility with any larger assembly, evaluation returns `unknown`. The pump has not changed. Now suppose only two configurations remain possible, one weighing 35 kg and the other 45 kg. Both available supports fit the known mounting pattern. One works only for loads of 30–40 kg and the other only for 40–50 kg. Both matched installations meet all remaining conditions. We can establish condition 6 before weighing the pump. To guarantee a fit when ordering just one of these two supports, we must tell which configuration we have before committing to the order ([§4.2.1](https://fpf.tools/A.1:4.2.1)).
 
 Compare two repairs that restore exactly the same flow. Replacing S37 by the specified S38 preserves Pump #37 through the admitted maintenance phase. Replacing C37 ends its identity under this rule. The flow reading cannot settle which pump returned to service ([§4.2](https://fpf.tools/A.1:4.2)).
 
@@ -391,7 +391,7 @@ This pattern intentionally resists:
 | Interaction as one umbrella | Signal, source use, publication use, transformation, measurement, and control are all called interaction. | Recover the direct relation; use F.9 for a needed semantic correspondence or difference between two local senses from different semantic contexts, and `A.3.4` when bounded change is current. |
 | Omnibus participation relation | References to system-role-kind classification or assignment, capability, method, work, transformation, evidence, and time are packed into one additional relation-shaped record. | Keep the direct relation occurrences separate; select their organization as `U.Structure` only when that organization changes the receiving use. |
 | Boundary by drawing | A box, folder, section, dashboard view, or diagram is treated as the holon boundary. | Use the key, grouping rule or view settings to find out why the items appear together. Test membership against the candidate’s construction (§4.6). Recover the delimitation relation, criterion, or selected structure from its direct pattern; keep the drawing as a description or view. |
-| Architecture without holon | A selected structure is discussed without the holon whose structure is selected. | Use A.1 to name the holon, then `A.22` and `C.30` for selected structure and architecture. |
+| Architecture without holon | A selected structure is discussed without the holon whose structure is selected. | Identify the whole in question. For a claim about its actual architecture, establish how its parts form that whole (§§4.2–4.3). Use `A.22` to select the structure and `C.30` to distinguish a proposed arrangement from one that holds. |
 
 ### A.1:9 - Consequences
 

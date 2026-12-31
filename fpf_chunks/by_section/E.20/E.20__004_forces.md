@@ -6,12 +6,12 @@ section_id: "E.20:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.20/E.20__004_forces.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.20 — Mechanism Introduction Protocol: Introduce or Revise FPF Mechanisms"
   - "E.20:3 — Forces"
-line_start: 139675
-line_end: 139684
+line_start: 140129
+line_end: 140138
 dependencies:
   - "A.15.3"
   - "A.6.1"
@@ -46,7 +46,7 @@ keywords:
 |---|---|
 | **Extensibility and kernel stability** | Authors need to add mechanisms while keeping kernel reference points minimal and citeable. |
 | **One governing definition vs cross-locus reach** | Each mechanism meaning, suite change, WorkPlan planned-baseline change, wiring module, or token migration needs one governing definition while a mechanism introduction often spans suites, plans, wiring, and lexicon. |
-| **Didactic usability vs inspectability** | Humans need clear recognition text and examples, while declarations, obligations, and pins must remain checkable at their governing loci. |
+| **Didactic usability vs inspectability** | Authors need to see which rule to change. Where the distinction is easy to miss, an example can show how to locate that rule. Declarations, obligations and pins must remain checkable where they are defined. |
 | **SoTA evolution and semantic integrity** | Methods evolve quickly. Mechanism meaning SHALL NOT change silently through a wiring update. |
 | **Local naming freedom and global reference continuity** | Contexts need local labels. References must remain stable across editions and refactors. |
 

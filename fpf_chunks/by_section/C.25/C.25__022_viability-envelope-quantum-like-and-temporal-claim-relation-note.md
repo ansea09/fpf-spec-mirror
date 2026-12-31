@@ -6,12 +6,12 @@ section_id: "C.25:20a"
 section_title: "Viability-envelope, quantum-like, and temporal-claim relation note"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.25/C.25__022_viability-envelope-quantum-like-and-temporal-claim-relation-note.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.25 — Q-Bundle: Express a Quality Claim as One Characteristic or a Structured Bundle"
   - "C.25:20a — Viability-envelope, quantum-like, and temporal-claim relation note"
-line_start: 73967
-line_end: 73984
+line_start: 74244
+line_end: 74261
 dependencies:
   - "A.15"
   - "A.18"
@@ -45,7 +45,7 @@ For proposed regulation, identify the intervention and which constraint each pre
 
 Useful outputs:
 
-- one `C.2.1` quality-claim episteme with Q-Bundle-shaped content when the issue is quality decomposition;
+- one `C.2.1` quality-claim episteme stating one Characteristic on its Scale when that suffices, or a Q-Bundle when the recipient must distinguish several contributors (§13);
 - a `C.26.3` supported envelope diagnosis or conditional regulation proposal, with the grounds required by that result;
 - a `C.27` assessment in prose or on a card when an intervention is said to change a rate, recovery or cadence. State the effort, window and resistance where they matter.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.10.1.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.10.1 — Revalidate Affected Uses When a Relied-on Source Changes"
-line_start: 31892
-line_end: 32249
+line_start: 32157
+line_end: 32514
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -41,7 +41,7 @@ The `EntityOfConcern` is the bounded source-to-use structure. Which results, dec
 
 **First useful move.** Compare source episteme `S0` with later or replacement episteme `S1` for the present question `Q`. Identify what changed in the claim or the conditions for relying on it for `Q`, or state what prevents that comparison.
 
-If only the address or presentation changed, check that people can still reach and use the same content on the same terms. Check integrity, permission and any duties triggered by republication. Once these conditions are met, correcting the reference can finish the task without a wider search or a second account. A new URL, file, layout, revision label, carrier, or publication occurrence alone establishes no material claim change. Missing claim content or access leaves a scoped gap rather than establishing unchanged meaning.
+If only the address or presentation changed, follow the reference from the starting information and access available to each affected audience. Show how to locate the relevant claim and recover its conditions and grounds under the same terms, in time for the same use. If easier to state, give one way to translate any earlier route into a usable new one. Check integrity, permission and any duties triggered by republication. Once these conditions are met, correcting the reference can finish the task without a wider search or a second account. A new URL, file, layout, revision label, carrier, or publication occurrence alone establishes no material claim change. Missing claim content or access leaves a scoped gap rather than establishing unchanged meaning.
 
 When a material change warrants revalidating several uses or finding additional ones, state:
 
@@ -100,7 +100,7 @@ Use the outline in 4.1 to locate the current move; sections 4.2–4.7 give its c
 2. **Compare what receivers can rely on (§4.2).** Check what publication itself requires, who must act and by when. Attend to obligations that fall due even while the comparison continues. Where meaning, applicability and all conditions of reliance remain compatible, correcting a reference may be all that remains. Identify any gap that prevents comparison and the reliance it limits. Follow material differences even if the wording is unchanged.
 3. **Bound the receiving uses.** State which uses count for the question. If the question concerns named uses, identify them. If you rely on a list to cover a wider frame, establish what makes it complete for that frame. Use the search-frame fields in 4.3 when some uses must still be found.
 4. **State discovery coverage where you search.** Name the source identifiers, aliases and claim addresses used, the included surfaces, the source-outward and receiver-oriented routes, and any material gap in coverage.
-5. **Inspect candidate receiving uses.** Start with the identified uses. Where others must be found, use search, citations, lineage, traces, indexes or relevant practitioners’ knowledge. Inspect the receiving content and identify the premise, evidence use, operation argument, specification, decision basis or other direct relation through which it used the claim.
+5. **Inspect candidate receiving uses.** Start with the identified uses. Where others must be found, use search, citations, lineage, traces, indexes or relevant practitioners’ knowledge. Work back from what recipients need to the choices that could have used the premise, including choices about what to exclude (§§4.3–4.4). Inspect the receiving content and identify the premise, evidence use, operation argument, specification, decision basis or other direct relation through which it used the claim.
 6. **Classify and bound reach.** Distinguish actual dependence, irrelevant mentions and unresolved uses within the searched frame. Group equivalent irrelevant mentions when one inspected reason covers them. Retain the direct-use basis and gaps that can change the receiving conclusion, without a separate exclusion record for each mention. Follow direct uses while the changes, taken together under the applicable conditions, could alter a conclusion, the conditions under which it holds, required grounds, a check or an action. Supply the discovery-and-reach content needed by each subject judgment.
 7. **Apply the direct subject pattern's guidance.** Use the discovery-and-reach statement to apply that guidance to the change, direct use, current conditions, affected reach, coverage limits, and material subject facts. Applying that guidance may show that the proposed dependence must be narrowed or rejected or that stronger evidence is required.
 
@@ -124,7 +124,7 @@ Treat a difference as material here only when it can alter a receiving action, r
 | Limits and uncertainty | Did a supported range, exclusion, uncertainty, evidence status, or unsupported use change? |
 | Effective conditions | Did an effective date, validity window, revocation, supersession, or conditional branch change? |
 
-Wording can change without meaning changing; one word can also reverse an obligation. A text diff is a locator, not the semantic verdict.
+Wording can change without meaning changing; one word can also reverse an obligation. For each reading allowed by the wording and applicable conventions, trace the terms to their subjects. With the same facts, derive what the earlier and later rules would allow, require or establish. Look in both directions for an admissible difference, including a change to the grounds someone must supply. To claim preservation, account for the whole range in question. A text diff locates passages for this comparison.
 
 If the same source episteme is merely republished on a new carrier, update the governed identity, publication, representation, availability, or one-use reliance facts through `C.2.1`, `E.17`, `E.24.PUB`, and `A.10` as applicable. Check who must be notified and what, if anything, they must confirm. Search for additional uses only where access, integrity, permission or another condition of reliance could change.
 
@@ -158,7 +158,7 @@ Search output supplies candidates. The receiving content supplies the reliance t
 | Discovery disposition | Use it when | What follows |
 | --- | --- | --- |
 | `depends` | The receiving action, interpretation, condition, result, check, specification or public reference directly relies on the changed claim or condition. | Apply the subject rule to the change together with other relevant changes. Even if the result stands, check its grounds. Stop the branch where the result, required grounds and downstream conditions are established to hold. |
-| `mentions only` | The content cites, lists, stores, describes, or sits near the source, but its current action or result does not depend on what changed. | Exclude it from affected reach. Group equivalent irrelevant mentions and retain a short reason in the existing result when its receiver needs it; no separate certificate is required. |
+| `mentions only` | The content cites, lists, stores, describes, or sits near the source, but nothing this use needs depends on what changed, including its grounds and any promise to provide access. | Exclude it from affected reach. Group equivalent irrelevant mentions and retain a short reason in the existing result when its receiver needs it; no separate certificate is required. |
 | `unresolved` | The premise, equivalent claim, applicability, direct relation, receiving content, or necessary access cannot yet be recovered or contested dependence remains. | Name the gap that prevents deciding dependence; add a responsible contact when the next action needs one. Continue independent resolved branches, but do not classify this candidate as unaffected. |
 
 These dispositions classify direct use. A result can rely on a changed premise and still hold. For the separate question of what the evidence supports in a particular use apply A.10 §4.5.
@@ -287,7 +287,7 @@ The practitioner applies `STR.2` to the discovery-and-reach statement. That appl
 | Case | A.10.1 response | Direct continuation |
 | --- | --- | --- |
 | The same source appears at a new URL in a new layout. | The claim, applicability, access, integrity and permission to use it remain unchanged. If no further action is due, correct the reference and finish. | When the agreement requires notice and confirmation of access, [complete both](https://fpf.tools/SYSE.19:5.4) even if every conclusion stands. |
-| A bibliography or catalogue mentions the changed source but uses none of its claims. | `mentions only`; no affected reach. Group equivalent mentions and retain a short reason only when the existing result's receiver needs it. | No subject revalidation follows from mention alone. |
+| A bibliography or catalogue mentions the changed source but uses none of its claims. The change affects neither the reference itself nor any condition for using it. | `mentions only`; no affected reach. Group equivalent mentions and retain a short reason only when the existing result's receiver needs it. | No subject revalidation follows from mention alone. |
 | A revised service study widens its estimate of weekly demand from 40–60 hours to 35–65. A maintained report gives the estimate for current planning, and a planning brief uses that range. | Reassess the current range in both documents. Both uses count as `depends`. The staffing rule adds capacity whenever even the lower estimate exceeds 30 hours. Both ranges meet it. | Update the report and brief for current planning. Preserve the earlier report edition with its original basis. Retain the staffing decision on its revised basis. |
 | Candidate content appears to use the claim, but the premise or applicability cannot be recovered. | `unresolved` with the missing fact. | Return the gap now. Complete any agreed inquiry or obtain an authorized change. Seek additional evidence when a needed stronger conclusion warrants the work. |
 | An included repository has a stale index. | Inspect the missing material directly if needed and possible. A complete inspection can settle the question. | If the repository is inaccessible and no other evidence covers it, report the gap. Finish independent branches and leave any effect on unseen uses open. |
@@ -332,7 +332,7 @@ The repair is asymmetric: tools may broaden candidate discovery, while inspectio
 
 ### A.10.1:9 - Consequences
 
-**Benefits.** Source changes receive effort proportional to their actual use. Teams can preserve inspected unaffected results, expose undeclared dependencies, continue clean branches despite a local gap, and apply the correct governing pattern to each affected question while preserving its evidence and authority boundaries. The account remains usable without a mandatory graph, matrix, workflow, or new ontology.
+**Benefits.** An unchanged conclusion with adequate grounds can spare later users a recalculation (§4.6). Teams can preserve inspected unaffected results, expose undeclared dependencies, continue clean branches despite a local gap, and apply the correct governing pattern to each affected question while preserving its evidence and authority boundaries. The account remains usable without a mandatory graph, matrix, workflow, or new ontology.
 
 **Costs and limits.** Claim-sized comparison and receiver-oriented inspection require judgment. Coverage can be expensive when repositories are fragmented or access is restricted. The method makes those limits visible; it cannot convert incomplete access into assurance. A broad claim with many actual consumers can still produce broad revalidation.
 

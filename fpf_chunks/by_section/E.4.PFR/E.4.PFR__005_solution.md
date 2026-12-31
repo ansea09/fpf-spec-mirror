@@ -6,12 +6,12 @@ section_id: "E.4.PFR:3"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.PFR/E.4.PFR__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.4.PFR — Pattern-Framework Relation and Edition Discipline"
   - "E.4.PFR:3 — Solution"
-line_start: 119231
-line_end: 119466
+line_start: 119684
+line_end: 119919
 dependencies:
   - "A.10"
   - "A.6.0"
@@ -51,7 +51,7 @@ keywords:
 
 ### E.4.PFR:3 - Solution
 
-Select the lightest lane that changes the named receiver's next action. Extra structure alone does not make a representation better.
+Select the lightest form that answers the receiver’s question or supports the next action. Use §3.1 to establish the assertion, §3.5 to identify a premise or criterion actually used, and §3.6 for the specified questions about possible bases.
 
 #### E.4.PFR:3.1 - Lane 1: ordinary subject assertion
 
@@ -63,7 +63,7 @@ A pattern identifier, heading, field, file or other carrier may help locate that
 
 If both still appear to set the rule for this use, suppose the passages diverge (E.9 §4.1). Under each proposal, which passage would guide a correction to the other? Where could a change to the rule originate? When would it take effect and which cases would a maintainer have to reconsider? If the two claims about what determines the rule cannot both hold, resolve that conflict in the architecture decision. Today's answers can agree while that dispute remains open. Defer only the change that depends on its resolution. If the rules themselves could require incompatible answers in an application, use A.7.2 §4.1.
 
-If no actual formal-premise use or criterion selection is claimed, omit Lane 3. In that case, stop after the subject assertion unless a named maintenance receiver needs Lane 2.
+Use Lane 3 (§3.5) for a claim about actual use of a formal premise or selection of a criterion. A request to establish which bases could suffice (§3.6) can stand on its own. When neither question arises, stop after the subject assertion unless a maintenance task needs a record (§3.2).
 
 Create no PFR row, actual-use predicate assertion, candidate universe, basis analysis, scope/time placeholder, edition pin, witness wrapper, evidence or assurance result, accepted-use record, or relation occurrence merely to make the sentence look complete.
 
@@ -283,5 +283,5 @@ A direct C.2.1 assertion always precedes optional PFR representation. The select
 
 Neither representation can provide circular evidence for its own semantics.
 
-After each assertion, ask which named next action consumes more structure. If none, stop. At a stop there is no pattern for the next question. When reconsideration is needed, state the condition or question and name a candidate pattern whose entry accepts it. Do not model the pattern as receiver or destination.
+After each assertion, check whether the question is answered, including any separate inquiry under §§3.5–3.6. Stop once it is answered and no further form is needed for the named use. At a stop there is no pattern for the next question. When reconsideration is needed, state the condition or question and name a candidate pattern whose entry accepts it. Do not model the pattern as receiver or destination.
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.3.CC.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.3.CC — Construct a Configuration Description under Constraints"
-line_start: 14185
-line_end: 14429
+line_start: 14352
+line_end: 14598
 dependencies:
   - "A.17"
   - "A.18"
@@ -34,7 +34,7 @@ keywords:
 
 Use this pattern when you need to describe how participants can be arranged, but choosing values for them separately admits combinations that the modeled situation excludes. A linkage joins its endpoints at a fixed distance; buffers share a fixed stock; a body must fit inside a container. The next calculation needs a description that preserves those connections.
 
-**First useful move.** What must fit or work together? What do you need to establish about the possible arrangements? Look for a connection or shared limit in the design or the conditions of use (§4.1). Name the participants and one condition joining their values. For two buffers containing three jobs altogether, begin with “q1 and q2 are nonnegative integer job counts, and q1 + q2 = 3.” You can now recover the second count from the first and reject a proposed pair whose sum differs from three. Add buffer capacities when the question concerns which distributions fit.
+**First useful move.** What must fit or work together? What do you need to establish about the possible arrangements? Look for a connection or shared limit in the design or the conditions of use (§4.1). Name the participants and one condition joining their values. Try values that fit their separate ranges. What would the joint condition exclude? Fix all but one value. Which choices, if any, remain for that value? Check the other conditions on the combination (§§4.2–4.3). Section 5.2 shows how a fixed total and separate capacities act together.
 
 The Method constructs an interpretable description of configurations: the retained arrangement or combination of participant values, expressed through variables and constraints. It can return an equation, a parametrization, a finite set or another usable representation. The arrangement being modeled and its description remain distinct. The examples assume elementary algebra and, for the linkage, the ordinary meaning of sine and cosine; the Solution explains the representation choices.
 
@@ -71,7 +71,7 @@ Give each variable a meaning and a value range. For a physical position, include
 
 Separate quantities held fixed in the present model from variables to be found. A link length may be a parameter in a rigid-body model and a changing quantity in an elastic model. The distinction follows the modeled use, so a later revision can change it.
 
-Ask whether two arrangements described by the same values can require different answers to the current question. If they can, retain the missing distinction. For example, a pair of queue lengths suffices for occupancy but loses the order of differently treated jobs. State the needed order before attempting the receiving calculation.
+For a required exact answer, ask whether two arrangements described by the same values can require different answers to the current question. If they can, retain the missing distinction. For example, a pair of queue lengths suffices for occupancy but loses the order of differently treated jobs. Retain the order when that calculation needs it. If any one of several actions will do, look for a common action across all arrangements compatible with what the operator will know at the time (§4.3.1).
 
 #### A.3.3.CC:4.2 - Express compatible combinations
 
@@ -137,7 +137,7 @@ Return the participant meanings, chosen variables, constraints and interpretatio
 
 For a later prediction, recover the extra state information and transition rules under A.3.3. A linkage configuration may need velocities; an occupied-buffer configuration may need service or arrival information. An arrangement that fits now gives a starting point for planning, while reaching it from another arrangement needs an allowed-transition account.
 
-When the question or premises change, revisit the affected part. A variable length replaces the fixed-length constraint; arrivals change a stock constraint; a job-order question needs more than counts. B.5.MPC.R coordinates a revision when that change also affects the physical interpretation, calculation or actual execution.
+When the question or premises change, try the old description under the new conditions. Does it exclude an arrangement now allowed, admit one now ruled out or merge arrangements you must distinguish? Trace the difference to the variables and constraints that produced it (§§4.1–4.3, examples in §§5.1–5.2). B.5.MPC.R coordinates a revision when that change also affects the physical interpretation, calculation or actual execution.
 
 Recognition of the Method's result concerns whether the description expresses the selected configurations and supports the receiving operation. Reliance on its physical accuracy uses the subject premises and whatever calibration or uncertainty account that decision needs. C.11.DUA helps decide whether obtaining further information can change the action enough to justify its cost.
 
@@ -203,12 +203,12 @@ A familiar coordinate system can make its convenient operations look like proper
 
 Minimal-coordinate preference can also hide a useful relation. In the linkage, fewer coordinates simplify position reconstruction, while the retained constraint equation is useful for a constraint-force question. Choose with that operation in view.
 
-Make the interpretation recoverable to the next participant, including when a computation is delegated.
+For the next use, including a delegated calculation, use the definitions available to the next participant to reconstruct what each input and result denotes, including any fixed quantities. Check that the reconstructed constraint tests the intended relation (§4.1).
 
 ### A.3.3.CC:7 - Conformance Checklist
 
 - Does the description name the arrangement question, participants and differences that can change its answer?
-- Can the reader interpret each variable, its value range and any quantity held fixed?
+- Do the definitions and conventions available for this use identify each variable, its range and what is held fixed (§4.1)?
 - Do the constraints state which combinations are admitted and why those conditions apply to this model or use?
 - If a parametrization or reduced description is used, does it cover the required cases and preserve the distinctions used in the answer?
 - Can the receiving operation obtain its required tuple, set, range or conditional impossibility from the description? Is an unfinished search reported as unfinished?
@@ -218,6 +218,8 @@ Make the interpretation recoverable to the next participant, including when a co
 - Is support for physical reliance supplied to the extent that the decision needs, with further inquiry chosen by its possible effect on that decision?
 
 ### A.3.3.CC:8 - Common Anti-Patterns and How to Avoid Them
+
+To trace a failure back to the description, compare what the subject permits with what the representation admits (§§4.1–4.4). Check both directions and ask what the reader can still recover. For a choice made from readings, keep the combinations that can reach the operator together and test the whole group of cases left open by each (§4.3.1).
 
 | Observed or example-demonstrated failure | Repair |
 | --- | --- |

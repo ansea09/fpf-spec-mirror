@@ -6,12 +6,12 @@ section_id: "C.3.A:4"
 section_title: "Normative guard macros"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.A/C.3.A__005_normative-guard-macros.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.3.A — Typed Guard Macros for Kinds + USM (Annex)"
   - "C.3.A:4 — Normative guard macros"
-line_start: 63570
-line_end: 63671
+line_start: 63843
+line_end: 63944
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -86,7 +86,7 @@ When both roles use the same kind and declaration, evaluate once. A record can s
 
 **Could the join lose a result?** A filter can make every forwarded output acceptable by [forwarding nothing](https://fpf.tools/C.3.A:9) (E3). Start with what is due for each required input. Work back from that result through B to what A must supply and by when. Include rejection, delay and rework. For feasibility exhibit a permitted execution that gets there. For a guarantee, consider each possible outcome at each choice. Which responses can still secure delivery? Where the participant making that choice cannot yet distinguish the outcomes, retain a response available to them that works across those cases. Include the time, authority and means to use it. For several decision makers, check their rules together on the information each will have in time. For simultaneous results, check the joint use of resources ([C.43 §4.3](https://fpf.tools/C.43:4.3)). At the first unmet condition return to the choice that could still change it. For acceptance match what was due to what was actually produced (Annex C §C.2).
 
-#### C.3.A:4.4 - “Guard_MaskedUse” — exact “RoleMask” use?
+#### C.3.A:4.4 - Guard_KindUseAdaptation — check a local use of a kind
 
 Use `Guard_KindUseAdaptation` to check a local use of a kind. Earlier accounts called this check `Guard_MaskedUse` and its declaration a `RoleMask`. Check `candidate` under the stated `KindUseAdaptationDeclaration` in `TargetSlice` (C.3.4 §8.4).
 

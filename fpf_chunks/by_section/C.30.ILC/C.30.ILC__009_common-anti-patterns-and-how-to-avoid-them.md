@@ -6,12 +6,12 @@ section_id: "C.30.ILC:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.ILC/C.30.ILC__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.30.ILC — Cross-Scope Architecture Residual Triage"
   - "C.30.ILC:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 85300
-line_end: 85313
+line_start: 85600
+line_end: 85615
 dependencies:
   - "A.10"
   - "A.22"
@@ -43,6 +43,8 @@ keywords:
 ---
 
 ### C.30.ILC:8 - Common Anti-Patterns and How to Avoid Them
+
+Work back from the results of each affected use. Look for a dependency they share (§4). Test whether the arrangement still permits the results together. If it does, say how. If it does not, identify what prevents every available local remedy. If all you know is that one attempt failed, keep the other possibilities open.
 
 | Anti-pattern | Symptom | Repair |
 |---|---|---|

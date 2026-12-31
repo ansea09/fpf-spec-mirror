@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.SC.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.SC — Track Structural Coordinates in Reasoning"
-line_start: 98326
-line_end: 98482
+line_start: 98640
+line_end: 98825
 dependencies:
   - "A.17"
   - "A.18"
@@ -77,13 +77,34 @@ Did you change the bearer, its value under the same rule, or the rule? For a cha
 
 Before using a result again, say what would have to be the same. Does one participant have to satisfy all the conditions? Follow the very same participant through the checks. Where the match could be one to many, try each correspondence with the constraints on the **whole** match. A separate match at each step can join incompatible branches (§5.2).
 
-**When the accounts look different.** Start with a step you can identify in one account. In the other, look for what would make that step possible or show its effect. It may take several entries together. Try translating another step the same way. Compare what you can now establish with what each original supports. If the translation splits one assertion into several, try recombining its parts with those of another assertion. Trace how the original identifies what belongs together. For instance, while the link is known, give the separated entries a common reference that distinguishes this association from the others. Check whether you can reconstruct the original associations without adding others. Report any lost or spurious connections. To establish what actually happened, seek evidence from the work itself (§5.1).
+**Where is this step in the other account?** Trace an operation you recognise to the first use of its result. If you went back to a source, what did you obtain there? For a new task, start with the claim or action required. In the other account work back from that use. Several operations may supply what one supplies here. Try the match at another use (§5.1). Where practices need different terms, keep them. [Show how the result established in one supplies the premise needed in the other](https://fpf.tools/F.9:4.2). Check the reverse direction if you need it.
+
+One model may list pairs of participants. Another may identify each occurrence of the relation and give its participants by role. From each occurrence recover the pairs those roles warrant. Could the same pairs come from one occurrence or several? Where the inference needs a shared occurrence, preserve what identifies it.
+
+When splitting an entry, try recombining its parts with those of another. While the link is known, you can give the parts a reference unique to that entry (§5.1). Check for lost and spurious connections. For a particular question, try [working directly from the reports](https://fpf.tools/C.39:4.3.4.4) (§4.3.1 for matching rows). For what actually happened, seek evidence from the work itself.
 
 **Can I get here by one line of reasoning?** Begin with all starting positions consistent with what you know. From each, follow the permitted operation and keep the results consistent with the next observation or claim. Keep an earlier choice as long as it can constrain a later one. Retain the predecessor when you need to exhibit the path. At each step every survivor has a way to reach it, since you extended only reachable positions. Every possible path also survives if you included all the starts and allowed extensions. This supplies the test for any finite sequence; the sets themselves may require an argument rather than enumeration.
 
 **Find the missing distinction at the break.** Suppose you could justify each adjacent step separately, but now no position survives. Compare the positions you actually reached just before the break with those from which the rejected step could have followed. They must be disjoint. What made the two sets look alike? Find a property true throughout the first set and false throughout the second. For finite lists, take each pair across the sets. Which of the available distinctions separate its two members? Choose enough distinctions to separate **every** such pair (§5.1).
 
 You can build that choice by taking an unseparated pair, trying each distinction that separates it and removing every pair that distinction settles. Each successful choice must include one of those alternatives. For finite lists of positions and distinctions that you can establish together, retaining a shortest successful branch gives a smallest selection from that list. Otherwise check which observations you could obtain together and in what order. Recompute the positions if observing changes what is possible. If no distinction separates a pair, recover what constrained the earlier choice or [trace the difference to an operation that would reveal it](https://fpf.tools/C.39.INV:4.3.1). A different explanation may call for a different separation. Repeat the reasoning with the selected distinctions: this break need not be the only one.
+
+##### C.39.SC:4.3.1 - Can I get the answer by matching rows in shorter reports?
+
+Take a question you could answer from the original records. Can you express it and each report definition as a *conjunctive query* (§5.1)? Sketch the rows you need in each table, using only variables. Repeat a variable where values must agree. Find all assignments that make those rows occur in their tables. Different variables may take the same value. For every match return the requested variables’ values, ignoring duplicates. With no values requested, one empty row means yes, no rows means no. An empty pattern always matches.
+
+Each report gives the exact result of its query on the same source. We want one such query on the reports giving exactly the original answers on **all finite sets of source rows**.
+
+1. Make a trial source from just the rows in the question. Give each variable its own mark, repeated at every use. Note the answer these marks give.
+2. Produce the reports. Take all their rows together as a new query pattern. Read the marks as variables again. Return the variables noted in step 1, in order. If an answer mark is absent, no query returning matched values can supply it here.
+3. Build a second source. For each reported row copy the rows its definition requires. Keep the visible marks. Give each hidden variable a fresh mark repeated at every use within this copy. Start afresh for the next reported row.
+4. Run the original query on the second source. If the marked answer still appears, use the query from step 2. Otherwise no conjunctive query on the reports suffices.
+
+**Why?** Substitute any original match for the trial marks. This supplies every reported row needed in step 2. Conversely, take the source facts behind each row of a match in the reports. They supply values for the fresh marks in step 3. A successful match in step 4 therefore carries over to those facts.
+
+If step 4 fails, the second source lacks that answer. Its reports still contain every row reported from the first. Any conjunctive query giving the required answer on the first reports would repeat it wrongly on the second because adding rows preserves a match.
+
+A rule such as uniqueness by record number may exclude either source. Account for it before ruling out a method. Other calculations may still work. To exclude **every** way of getting an exact answer from the reports alone, look for admissible sources with identical reports and different answers (§4.1).
 
 #### C.39.SC:4.4 - Return with what the branches warrant
 
@@ -109,11 +130,15 @@ Stop when you can justify the continuation at the required scope or say exactly 
 
 A registrar sees a collection notice, confirmation of transfer to a depot and an overnight delivery service to the gallery. Could the three describe one journey? The collection covers a large crate for the east depot or a small one for the west. The depot network handles both sizes at both sites. That night the east depot could send only a small crate to the gallery, the west only a large one. No repacking or transfer between depots was possible before departure.
 
-From collection to storage we can get to **east large** or **west small**. From storage to delivery we can start from **east small** or **west large**. Listing the two depots and the two sizes separately on each side gives identical answers. Yet we cannot make the journey (§4.3). Among those two distinctions we need both: the first reachable position shares its depot with the first departure and its size with the second. A single earlier check of whether the collected crate fits its own depot’s departure would also expose the impossibility (§4.1).
+To follow one crate, match the depot where collection ends to the place where onward delivery starts. Matching the two destinations would compare a depot with the gallery. From collection to storage we can get to **east large** or **west small**. From storage to delivery we can start from **east small** or **west large**. Listing the two depots and the two sizes separately on each side gives identical answers. Yet we cannot make the journey (§4.3). Among those two distinctions we need both: the first reachable position shares its depot with the first departure and its size with the second. A single earlier check of whether the collected crate fits its own depot’s departure would also expose the impossibility (§4.1).
 
 What did “large” mean? If the carriers use different size limits, use their rules to find the dimensions each description allows. Could the same crate meet both descriptions? Disjoint ranges rule this out. If the descriptions refer to the same unchanged crate and their ranges overlap, retain the dimensions compatible with both. A common grade can hide a width that matters at the loading door. If the answer still depends on the width of this crate, look for a measurement or a bound that settles it. If the carrier grades only closed crates and this exhibit travels on an open frame, check the carrier’s rules for that load on that journey and whether the frame with the exhibit could pass through the loading door. We may have to withdraw our verdict without any change in the journey (§4.2).
 
 For a different use of the same comparison, suppose both crates have left for their depots. The first carrier writes “large crate for east, small crate for west” and the second keeps sizes and destinations on different pages. To copy the first carrier’s description into this two-page format without losing the pairs, give each reported pair a distinct number while they are still together. If you know which crate each pair describes and the crates have numbers that identify them throughout this journey, you can use those numbers. Put each number beside the size on one page and the destination on the other. Matching the numbers recovers the pairs the carrier reported. Identifying a particular crate also takes evidence linking the pair to that crate on this journey. Now suppose you have only the second carrier’s pages, with no shared numbers and the entries in unrelated orders. Both lists can be copied without error and still leave the pairing open. Numbering the rows now would only record a guess. To recover what the first carrier reported, look for the original message or another source that preserves its pairings. To establish where each crate was sent, look for a loading record or someone who saw it being dispatched. To establish arrival, look for evidence at the destination.
+
+**Can we omit who made each entry (§4.3.1)?** Suppose any number of entries can share a reference. The registrar wants every size and depot pair recorded under a common reference. Try `size(r,s,p)` and `depot(r,d,q)`, with the recorder last. Reports omitting the recorder give `(r,s)` and `(r,d)`. Match on `r` and return `(s,d)`. Expanding the rows supplies both entries regardless of who made them.
+
+Now require the same recorder. Use `p` twice in the trial. The reports stay the same. Expanding them allows different recorders. With just these entries, one person could make both or two people could make one each. Only the first case qualifies the pair. A rule ensuring one recorder per reference would restore the inference.
 
 #### C.39.SC:5.2 - Can I take the same conclusion out of both branches?
 
@@ -133,7 +158,7 @@ A publisher accepts a chart exactly when its screen and print copies both pass i
 
 ### C.39.SC:6 - Bias-Annotation
 
-A specialist can supply a transition so readily that everyone appears to have taken it. If recognising the turn matters, let each participant try to continue before asking about a relation. Before supplying the transition, ask which relation, if any, they followed and what would let them continue. A missing account can reflect what the questioner asked them to report.
+A specialist can supply a transition so readily that everyone appears to have taken it. Start just before the turn. From the account and the relations the participants already know, derive what warrants the next step (§§4.2–4.4). Which connection did the specialist supply? To find out who actually recognised it, look at their work before the hint. If that still matters and remains open, let each participant try to continue before suggesting a relation. Ask which relation, if any, they followed and what would let them continue. A missing account can reflect what the questioner asked them to report.
 
 ### C.39.SC:7 - Conformance Checklist
 
@@ -162,7 +187,11 @@ What belongs together in the work constrains which grounds can be used together 
 
 **What must correspond?** Adapt [Gentner’s systematicity principle](https://groups.psych.northwestern.edu/gentner/papers/Gentner83.2b.pdf#page=3). In §§4.1–3 follow connections among relations even when the same participants appear on both sides. Matching each participant separately costs less and suffices if the claim needs no connection between the matches. A structural analogy suggests what to check. Establish the correspondence in the subject, especially when the rule of comparison changes.
 
-[Sowa and Majumdar, *Analogical Reasoning*, §3, Figs. 3–7](https://www.jfsowa.com/pubs/analog.htm) compare differently organised descriptions by finding transformations that work at several places. Section 4.3 uses that idea to propose a translation. A procedure that works repeatedly can also repeat an omission. Try reconstructing the connections each use requires (§5.1). Use a direct match when the descriptions already supply those connections.
+[Sowa and Majumdar, *Analogical Reasoning*, §3, Figs. 3–7](https://www.jfsowa.com/pubs/analog.htm) compare differently organised descriptions by finding transformations that work at several places. In [Figs. 4–7](https://www.cs.auckland.ac.nz/research/groups/ssg/papers/sowa03analogical.pdf#page=9), one account gives pairs and another identifies the relation and its participants. Section 4.3 uses the transformation to find a match, then asks what each direction preserves. A repeated transformation can repeat an omission. Use a direct match when the descriptions already supply the connections you need.
+
+[Evans, *Domain-Driven Design*, ch. 14, pp. 247–249](https://fabiofumarola.github.io/nosql/readingMaterial/Evans03.pdf#page=247) uses different names in Fig. 14.5 and the code. Apply §4.3 to match the operations by use. One supplies the input to a search. The other needs both its answer and further records.
+
+Section 4.3.1 uses [Nash, Segoufin and Vianu, Proposition 5.1](https://dbucsd.github.io/paperpdfs/2010_3.pdf#page=21) for conjunctive queries without constants. Their Theorem 5.2 shows that reports can determine the answer even when no conjunctive query over them computes it.
 
 **Could the steps hold together?** Adopt the reachable path test of [Clarke and colleagues, §4.3.1](https://cse.usf.edu/~haozheng/lib/verification/abstraction/cegar-smc.pdf#page=21) for a fixed finite sequence. [König and colleagues](https://arxiv.org/abs/2504.08617) use counterexamples to refine predicates for graph transformations. Adapt the return from a failed path to a missing distinction. In §4.3 we choose from distinctions the practitioner can actually establish, paying for a search only when a simpler check fails. Checking adjacent steps separately can admit an impossible path. Neither source determines the intended reasoning or which observations can settle it. Revisit the separation when a newly admitted transition crosses it.
 

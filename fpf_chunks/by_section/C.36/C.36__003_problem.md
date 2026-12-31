@@ -6,12 +6,12 @@ section_id: "C.36:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36/C.36__003_problem.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.36 — Cultural Evolution and Cultural-Evolution Engineering"
   - "C.36:2 — Problem"
-line_start: 94308
-line_end: 94323
+line_start: 94610
+line_end: 94625
 dependencies:
   - "A.1"
   - "A.10"
@@ -61,7 +61,7 @@ keywords:
 
 ### C.36:2 - Problem
 
-Someone wants to teach a style that audiences can already recognise. Start with what a new performer has to learn. Try giving the audience the same work with a different treatment, or having the performer use that treatment on other material (§4.1). What counts as the same style can differ between the two tasks. A similar difficulty arises with genre, scene, discipline, tradition, technique or regime. Trace the intended use of the term to the relevant subjects below.
+The same name can hide different judgements about what persists as a practice spreads. Follow what participants can recognise, produce or pass on under that name. For instance, someone wants to teach a style that audiences can already recognise. Start with what a new performer has to learn. Compare treatments of the same work and uses of one treatment on different material (§4.1). Trace which features identify the style and how to produce them. For questions about actual recognition or performance, look for those contrasts in the work and responses available (§4). What counts as the same style can differ between the two tasks. A similar difficulty arises with genre, scene, discipline, tradition, technique or regime. Trace the intended use of the term to the relevant subjects below.
 
 - a method family or method relation structure
 - a work family or family of performed works

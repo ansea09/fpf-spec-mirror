@@ -6,12 +6,12 @@ section_id: "A.19.SelectorMechanism:5"
 section_title: "Archetypal Grounding — informative"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.SelectorMechanism/A.19.SelectorMechanism__007_archetypal-grounding-informative.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19.SelectorMechanism — Selection Kernel"
   - "A.19.SelectorMechanism:5 — Archetypal Grounding — informative"
-line_start: 44829
-line_end: 44887
+line_start: 45098
+line_end: 45156
 dependencies:
   - "A.19.CHR"
   - "A.19.CN"
@@ -44,7 +44,7 @@ keywords:
 
 For each required pair recover the eligibility result and the relations established. An abstention by `CompareEligibility` supplies no comparison. Check whether another admitted application already supplies the comparison for that pair. If a required comparison is missing, stop on this basis. Include any replacement in the basis for a new assessment. For `degrade` apply the permitted restriction, even where the candidate set stays the same. Resolve any choice between restrictions with the responsible party and bind it in the criteria or policy.
 
-In §5.2 the policy excludes C for lack of an attestation. Empty outputs for the pairs involving C could never establish its inferiority. In §5.3, actual dominance results justify both exclusions. Compare the different grounds under §4.2.
+Trace each exclusion to the rule that warrants it (§4.2). A policy may exclude a candidate for missing evidence even when the comparisons establish no disadvantage (§5.2). For exclusion by dominance, show that a rival dominates in each relevant outcome. The rival can vary (§4.2). See §5.3 for established comparisons.
 
 Use `SelectEligibility` to check admission, acceptance, evidence and coverage under those declarations (§4.1). If selection can proceed, apply the declared criteria to the justified results. Keep the full selected set. Return a single candidate only when the criteria determine one. To replay a selection, keep the criteria, policies and actual comparison results used for it. To put an option into service, establish who can authorize that work and what decision has been made.
 

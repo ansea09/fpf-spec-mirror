@@ -6,12 +6,12 @@ section_id: "E.4.DPF.DA:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.DPF.DA/E.4.DPF.DA__004_forces.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.4.DPF.DA — Evaluate a DPF or LPF Package for Its Declared Use (Package-Adequacy CharacteristicSpace)"
   - "E.4.DPF.DA:3 — Forces"
-line_start: 118734
-line_end: 118744
+line_start: 119187
+line_end: 119197
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -65,6 +65,6 @@ keywords:
 | Pattern quality vs package quality | Strong individual patterns can still form a weak package if source, relation, publication, or refresh structures are missing. |
 | Fast seeds vs reliance-bearing packages | A seed may be useful for exploration, but public or operational use needs higher evidence and repair routes. |
 | Source breadth vs used content | A long bibliography may omit adopted content, rejected alternatives, currentness and changes to patterns. |
-| Local usability vs formal assurance | Readers need first moves and worked cases, while maintainers need edition, dependency, relation, quality, and refresh records. |
+| Local usability vs formal assurance | Readers need to know how to start and why the method applies, with help where a step is hard to recognise, while maintainers need edition, dependency, relation, quality, and refresh records. |
 | Improvement vs proxy optimization | Adding maps, source rows, all-`5` claims, or review proof can make the package less usable. |
 

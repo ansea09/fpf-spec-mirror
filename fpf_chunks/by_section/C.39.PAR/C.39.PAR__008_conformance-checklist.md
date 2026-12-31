@@ -6,12 +6,12 @@ section_id: "C.39.PAR:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.PAR/C.39.PAR__008_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.PAR — Change How You Devise Methods"
   - "C.39.PAR:7 — Conformance Checklist"
-line_start: 98286
-line_end: 98292
+line_start: 98600
+line_end: 98606
 dependencies:
   - "B.5.QD"
   - "C.39"
@@ -32,5 +32,5 @@ keywords:
 * Which choice did you treat as settled? What changed when you reopened it?
 * How would you generate a proposal with the revised operation, and what warrants accepting it? What could it leave out?
 * Who can make the change, with what preparation and means? What happens between the start and the result?
-* What would distinguish a change of paradigm from a different execution or expression of a familiar method? Which of these gains do you have evidence for? To check for a change of habit, compare first attempts on fresh tasks before suggesting the move.
+* What would distinguish a change of paradigm from a different execution or expression of a familiar method? Which of these gains do you have evidence for? For a change of habit, compare first attempts on fresh tasks before and after the change, using work done before any hint on that task. Look first for such attempts in earlier work (§4.4).
 

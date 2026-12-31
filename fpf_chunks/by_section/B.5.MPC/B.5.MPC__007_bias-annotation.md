@@ -6,12 +6,12 @@ section_id: "B.5.MPC:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC/B.5.MPC__007_bias-annotation.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.MPC — Connect Physical, Mathematical and Computational Reasoning"
   - "B.5.MPC:6 — Bias-Annotation"
-line_start: 53480
-line_end: 53492
+line_start: 53749
+line_end: 53761
 dependencies:
   - "A.15.9"
   - "A.3.3"
@@ -40,7 +40,7 @@ keywords:
 | Likely bias | Consequence for this work | Corrective action |
 | --- | --- | --- |
 | Familiar equations dominate the physical account | A calculable proxy hides a difference the user needs. | Hold the proxy fixed. Can the requested quantity change? For action, does any one command still produce the intended physical effect within limits across all remaining possibilities? |
-| Successful computation dominates interpretation | A number or certificate is accepted without its meaning in the physical arrangement. | Interpret the decisive count, edge or token transfer and recover the premise connecting it to the receiving action. |
+| Successful computation dominates interpretation | A number or certificate is accepted without its meaning in the physical arrangement. | Take the result back to the physical arrangement. Which observations or actions correspond to the operations the calculation relies on? Establish the connection the proposed use needs (§§4.3–5). |
 | Diagram familiarity hides physical assumptions | A graph edge is treated as a real contact, or its meaning changes across an example. | Construct the contact or interaction list from the subject account and label the relation that each edge represents. |
 | Digital implementation is treated as the default | Material or manual realizations are overlooked even when they answer the question. | Compare their input preparation, permitted operations and result interpretation with the computational need. |
 | A precise answer hides an uncertain premise | Small numerical error is reported while model or measurement uncertainty can dominate the result. | Carry the uncertain physical premise into the returned consequence or obtain the measurement that can settle it. |

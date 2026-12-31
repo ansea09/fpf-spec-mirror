@@ -6,12 +6,12 @@ section_id: "E.10:6"
 section_title: "Ontology Guards"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10/E.10__008_ontology-guards.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
   - "E.10:6 — Ontology Guards"
-line_start: 124062
-line_end: 124246
+line_start: 124519
+line_end: 124703
 dependencies:
   - "A.10"
   - "A.15"
@@ -119,7 +119,7 @@ keywords:
 
 **Worked mini-examples across arenas.** These names illustrate morphology only. Every `...MethodDescription` presupposes one claim-bearing episteme whose EntityOfConcern is one independently admitted `U.Method` and whose claims pass A.3.2; every `...Spec` also presupposes its subject-specific specification-use gate. The label establishes neither condition.
 
-The Onto3 block above is the one bounded distinction and assignment example. The twelve rows below are morphology cues, not classification or assignment assertions. Read each candidate System label and candidate local system-role-kind label separately. Before asserting classification, pass C.3 and A.2; before saying an assignment obtains, admit the holder System and establish both the A.2.1 occurrence and its declared species. A schedule, place, office, desk, title, source or practice cue, taxonomy, scheme, or interpretation episteme supplies none of those facts by wording.
+Use Onto3 to distinguish eligibility from an actual assignment. In the table below, first cover the proposed names. What does the source cue let you establish about the performer? Compare your reading with the candidate labels. Their endings show how to name a distinction once established. Read each candidate System label and candidate local system-role-kind label separately. Before asserting classification, pass C.3 and A.2; before saying an assignment obtains, admit the holder System and establish both the A.2.1 occurrence and its declared species. A schedule, place, office, desk, title, source or practice cue, taxonomy, scheme, or interpretation episteme supplies none of those facts by wording.
 
 | Arena | Morphology examples | Candidate system label | Candidate local system-role kind | Separate source cue or ambiguity | Avoid |
 | --- | --- | --- | --- | --- | --- |
@@ -178,14 +178,14 @@ The rows offer candidates for distinct uses. Apply §6.2.2 before admitting a pa
 | **Tech (authoritative)** | **Plain (didactic)**                        | **Notes and guards**                                                                           |
 | ------------------------ | ------------------------------------------- | -------------------------------------------------------------------------------------------- |
 | `U.System`               | system (system kind)                        | Bare “service” is **never** a safe Plain twin for `U.System`. Apply L-SERV only when a relied-on use hides the concrete subject or next route, then use `A.6.P:4.11a`. A quotation or example needs recovery if the reader’s inference turns on that meaning. Avoid “service-instance”; after recovery use “system instance”, “service access point”, “service offering”, or another head phrase supplied by the pattern for the recovered claim. |
-| `U.Episteme`             | body of knowledge, document, dataset, model | Use these words when the claim concerns what is asserted about an identified subject. A bound paper volume may be called a document, but its mass belongs to the carrier. For the claim its pages express, identify the content and its interpretation (A.7).                                              |
+| `U.Episteme`             | account (episteme) | For the local gloss identify the claims, their subject and the scheme for interpreting them (C.2.1 §4.1). A document, dataset or model may express a particular account. Check what the term would exclude before using it for the kind. A bound paper volume may be called a document, but its mass belongs to the carrier. For the claim its pages express, identify the content and its interpretation (A.7).                                              |
 | `U.Method`               | way of working (method)                | Do **not** call this “process” (L‑PROC).                                                     |
 | `U.MethodDescription`    | account of how one identified method is done | `recipe`, `SOP`, `playbook`, `code`, and `spec-text` are recognition cues, not automatic twins. Use this pair only after the claim-bearing episteme has one admitted `U.Method` as its EntityOfConcern and passes A.3.2's substantive-description threshold; call out **Spec** separately only after the E.10.D2 gate. |
 | `U.Work`                 | work (work kind)                           | This plain twin names the admitted kind only. A run, execution, activity, job, or case can name one Work individual only after A.15.1 grounds that occurrence; show an explicit occurrence name and the head **work occurrence** rather than reusing the kind twin. |
 | one exact local `...SystemRole` kind | reviewer (system role), maintainer (system role) | Local kind for entities independently admitted as `U.System`. On first use, say which systems can count, what work-facing condition separates members from relevant non-members, and what changes preserve that distinction. A practice or source reference may help readers find or compare the definition; it does not identify the kind. The Plain wording creates no system admission or assignment. |
 | `U.PromiseContent`              | service promise clause (promise content), subject to §6.2.2         | Never equate to provider system or API (L‑SERV).                                             |
 | Holder capability (A.2.2) | ability, capacity (within bounds) | The System's actual ability under stated work conditions and attained bounds. An account has that holder as its subject and states the ability proposition in its content. The assertion, its support and demand-fit remain separate; no additional capability kind is admitted. |
-| `U.Dynamics`             | law of change, model of evolution           | Not a capability or a method.                                                                |
+| `U.Dynamics` | account of change (dynamics) | Use the local gloss to identify a claim-bearing account that specifies both the state space and the transition law of the changing subject (A.3.3 §4.1). Someone may need just the law, the subject’s ability or the method of changing it. Name that separately. |
 
 **R‑1 (Plain first-use).** Give the Tech label at first use in a section. Establish membership before applying a kind label. Where a Plain twin helps, introduce it under CC‑TWIN‑7.
 

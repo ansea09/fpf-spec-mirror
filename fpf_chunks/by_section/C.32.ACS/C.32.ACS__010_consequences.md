@@ -6,12 +6,12 @@ section_id: "C.32.ACS:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ACS/C.32.ACS__010_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.ACS — Architecture Characteristic Criteria Set"
   - "C.32.ACS:9 — Consequences"
-line_start: 89539
-line_end: 89548
+line_start: 89841
+line_end: 89850
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -52,7 +52,7 @@ keywords:
 | Consequence | Benefit | Cost |
 |---|---|---|
 | Architecture optimization gets declared criteria. | C.32 and C.32.MLAO can use multi-criteria language without unnamed criteria. | A synthesis or optimization claim that relies on a criterion needs its admitted binding; candidate exploration can help resolve an incomplete draft. |
-| The 300-to-3 problem is handled by staged admission. | Broad catalogues inform the project without serving as the project criteria set. | Some familiar qualities must be guardrails or context rows. |
+| The project can narrow the indicators while preserving what the comparison must distinguish (§4.2, step 5). | Broad catalogues inform the project without serving as the project criteria set. | Check all omissions together. Keep every constraint and all the information needed to interpret the result. |
 | Anti-Goodhart guardrails are explicit. | Optimization can protect functional adequacy and other architecture concerns. | A single convenient score cannot govern choice by itself. |
 | Measurement and eval remain distinct from criteria. | C.16 and ACE keep readings, eval programs, and eval results separate from criteria. | Some eval programs require additional receiving-pattern work before they can drive action. |
 | Q-Bundle structure is preserved. | Composite quality families keep their C.25 structure. | ACS cannot shortcut a composite family into one scalar row. |

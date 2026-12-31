@@ -6,12 +6,12 @@ section_id: "E.18.3:5"
 section_title: "Archetypal Grounding — Worked Slices"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.3/E.18.3__007_archetypal-grounding-worked-slices.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.18.3 — Constraint-Governed Transformation-Flow Unfolding Structure"
   - "E.18.3:5 — Archetypal Grounding — Worked Slices"
-line_start: 138028
-line_end: 138220
+line_start: 138491
+line_end: 138683
 dependencies:
   - "A.10"
   - "A.15"
@@ -226,7 +226,7 @@ A planning commission may end with a recommendation. Where proceeding requires t
 
 It also loses neighboring claims already shown to obtain, their concrete contributions, description omissions (including C.33 omissions for a declared architecture use), and currentness semantics unless those are separately mapped.
 
-For a description of the TFS or network use `E.18.2`. For a model of the CGUS itself apply `C.29`. Try the reported `unknown` and the missing report of this example. If the same path is shown in both, check whether the model still tells the reviewer when the rule requires replacement. State which distinctions survive and where the reader must return to the rule or evidence. Positive reachability alone shows neither the condition's ontic type, currentness, retained-set validity, decision repair, Work order, nor selected-structure identity.
+For a description of the TFS or network use `E.18.2`. For a model of the CGUS itself apply `C.29`. Try the reported `unknown` and the missing report of this example. If the path is the same, look for a state or annotation that distinguishes the two. An explicit `unknown` requires replacement here. Silence alone leaves that duty open (§5). If the model merges these cases, the path cannot determine the duty. State which distinctions survive and where the reader must return to the rule or evidence. Positive reachability alone shows neither the condition's ontic type, currentness, retained-set validity, decision repair, Work order, nor selected-structure identity.
 
 **Reference-currentness repair.** A one-TFS path slice may depend on an admitted publication edition, a `G.2` source-use relation, a source pack or a telemetry window. E.18:5.13 supplies the complete dependency closure, addressed through all needed PathSlices. G.11 supplies the tests for source currentness, decay, edition shift, deprecation, reship and no-change claims.
 

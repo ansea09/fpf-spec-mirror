@@ -6,12 +6,12 @@ section_id: "A.6.F:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.F/A.6.F__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.F — Function and Functional Precision Restoration (RPR-FUNCTION)"
   - "A.6.F:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 27377
-line_end: 27390
+line_start: 27640
+line_end: 27653
 dependencies:
   - "A.10"
   - "A.15"
@@ -76,7 +76,7 @@ keywords:
 | **Capability collapse** | What the System can do is treated as a functional dependency or vice versa. | Split capability claim from functional relation or effect claim. |
 | **Work collapse** | Work occurrence or result is conflated with the function it serves. | Establish deliberately asserted Work through A.13 and independent A.15.1 admission, using F.6 only for precise assignment-bound attribution; relate any result separately. Keep ordinary functional wording when the intended claim is clear. |
 | **Algorithm-form shortcut** | Procedure, code, solver, recipe, protocol, or algorithm form is treated as proof of `U.MethodDescription` membership. | Recover the claim-bearing C.2.1 episteme, one admitted `U.Method` as its `EntityOfConcern`, and at least one substantive way-of-doing claim under A.3.2; otherwise keep the source form with its subject pattern. |
-| **Mathematical-function import** | A mathematical function, loss, objective, or value functional becomes design ontology. | Connect the mathematical operations to the work (§4.3). For a score, trace it to the cases, weights and outcomes used. If an exchange as in §4.8 is possible and keeps the score fixed, apply the rule for judging the individual cases to both arrangements. Use C.29 for the inference you can justify and where it stops. |
+| **Mathematical-function import** | A mathematical function, loss, objective, or value functional becomes design ontology. | Connect the mathematical operations to the work (§4.3). For a score, trace it to the cases, weights and outcomes used. Try varying the outcomes within the constraints while keeping the score fixed. Would the same choices still serve the purpose? Compare changes in the score with changes in what matters to the user (§4.6). The exchange in §4.8 tests one such ambiguity. Use C.29 for the inference you can justify and where it stops. |
 | **Module allocation shortcut** | A function is considered implemented because a module is named. | Establish allocation and correspondence. Trace what the installed module and its partners can deliver under the required conditions (§4.1). For implemented compatibility check each required interaction on the actual versions, including shared limits and operating conditions (A.6.M). |
 | **Functionality as quality proxy** | "Functionality" carries adequacy or quality claim without bearer and subject pattern. | Recover bearer and subject pattern through `C.25`, `C.16`, C.16.Q, or an admitted characteristic or measurement subject pattern. |
 | **Sterile kind repair** | The wording is typed but no useful move remains. | Restore the direct action on the object or claim: use the pattern that defines or tests it, open the selected view, add the needed alignment or correspondence, or stop the stronger reading. |

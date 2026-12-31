@@ -6,12 +6,12 @@ section_id: "C.26.3:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.26.3/C.26.3__010_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.26.3 — Viability-Envelope Boundary Regulation"
   - "C.26.3:9 — Consequences"
-line_start: 75596
-line_end: 75601
+line_start: 75873
+line_end: 75878
 dependencies:
   - "A.10"
   - "A.15"
@@ -43,7 +43,7 @@ keywords:
 
 ### C.26.3:9 - Consequences
 
-The envelope account makes trade-offs visible: preserving one characteristic can violate a constraint supplied by another claim. It supports a diagnosis, or comparison of independently identified proposals, while the direct subject patterns continue to govern the proposed objects and any actual changes.
+The envelope account makes trade-offs visible: preserving one characteristic can violate a constraint supplied by another claim. It supports diagnosis and comparison of proposals. To devise a response, trace a threatened operation to what a participant can change (§4.5). Check whether the warning leaves time and means to act while the other limits still hold (§4.5.1). The direct subject patterns continue to govern the proposed objects and any actual changes.
 
 An envelope account requires more detail than an account based on one metric. That detail is warranted when the metric hides another envelope dimension, an intervention cost, a boundary condition, or a failure mode.
 

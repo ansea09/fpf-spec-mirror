@@ -6,12 +6,12 @@ section_id: "E.18.1:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.1/E.18.1__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.18.1 — P2W Problem-to-Work Carry-Through"
   - "E.18.1:1 — Problem frame"
-line_start: 136820
-line_end: 136862
+line_start: 137283
+line_end: 137325
 dependencies:
   - "A.15"
   - "A.15.PROD"
@@ -54,7 +54,7 @@ keywords:
 
 ### E.18.1:1 - Problem frame
 
-Use this pattern when an accepted `ProblemCard@Context` can guide work, but the next FPF use is unsettled. Check that the card names a use and says what would count as improvement or how to test acceptance ([C.22.2 §2.1](https://fpf.tools/C.22.2:2.1)). Ask which accepted distinction should shape the next question, which relation and participants that question asserts, and what would answer it or justify stopping.
+Use this pattern when an accepted `ProblemCard@Context` can guide work, but the next FPF use is unsettled. Check that the card names a use and says what would count as improvement or how to test acceptance ([C.22.2 §2.1](https://fpf.tools/C.22.2:2.1)). Start with the finding or action the card calls for. Trace it back to what each participant would have to contribute. Where the card leaves that open, use §§4.0 and 4.2 to find a question whose answer could change the work or its justification.
 
 Distinguish method selection, planning, dated work, actual change and interpretation. For each question carry the supported answer or what leaves it open. Where answers must work together, show what they justify together.
 

@@ -6,12 +6,12 @@ section_id: "B.5.PI:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.PI/B.5.PI__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.PI — Initiate Inquiry from Work"
   - "B.5.PI:5 — Archetypal Grounding"
-line_start: 57633
-line_end: 57676
+line_start: 57902
+line_end: 57945
 dependencies:
   - "A.1.STM"
   - "A.15.11"
@@ -35,7 +35,7 @@ A team hands over a completed daily schedule. Nobody requests an audit: the reci
 
 The listener first says, “Make the deadline reminder clearer.” Applying that suggestion would leave all twelve retypings and the reliance on one person's memory unchanged. The producer cannot name a better method, but can point to those transformations. Keeping that contribution changes the question from punctuality to whether the recipient can identify the equipment without repeated reconstruction. The producer's skill remains a successful adaptation, not evidence of misconduct.
 
-“Can we make the correspondence available without losing distinctions the recipient needs?” The two participants check all twelve against an authoritative list. Ten entries have a unique match. Each of the other two abbreviations names one item in one building and another in the second building. Before sending the schedule next time, choose how to resolve the remaining names. If both entries are known to come from the same building, one location settles both entries. If the two locations can vary independently, all four assignments remain possible. Learning the first location leaves the second open. Obtain the needed locations from someone who knows them and check which equipment the recipient identifies.
+“Can we make the correspondence available without losing distinctions the recipient needs?” The two participants check all twelve against an authoritative list. Ten entries have a unique match. Each of the other two abbreviations names one item in one building and another in the second building. Before sending the schedule next time, choose how to resolve the remaining names. If both entries are known to come from the same building, one location settles both entries. If the two locations can vary independently, all four assignments remain possible. Learning the first location leaves the second open. Recover the locations from the available records or ask someone who knows them. For each entry, check that its abbreviation and the information the recipient can use leave just the intended item on the list. To establish what the recipient actually identified, look for their selection.
 
 For repeated handovers, a mapping keyed by name and building may repay its upkeep. A one-off schedule can keep the manual translation. To find out who supplied the missing location, follow an entry back through that translation. The same final name could have arrived already resolved. To judge unaided recognition, look for a first attempt with the original list before anyone explained the ambiguity or asked about buildings.
 

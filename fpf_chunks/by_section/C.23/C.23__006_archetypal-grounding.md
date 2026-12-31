@@ -6,12 +6,12 @@ section_id: "C.23:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.23/C.23__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.23 — Use Evidence to Admit a Method Family for a Task (Method‑SoS‑LOG)"
   - "C.23:5 — Archetypal Grounding"
-line_start: 72986
-line_end: 73044
+line_start: 73263
+line_end: 73321
 dependencies:
   - "A.10"
   - "B.3"
@@ -38,7 +38,7 @@ keywords:
 
 ### C.23:5 - Archetypal Grounding
 
-**Which price should appear on the bill (§4.3)?** Paying a team for favourable benchmark counts can reward repeating the same easy cases. Suppose a method processes records in timestamp order. Every trial in the report used distinct timestamps. Increasing the count by repeating those trials would still miss a choice the method must make in service. In service a price change and a bill can carry the same time. The change must apply to this bill. Process the bill first and the customer pays the old price. Reverse the order and the customer pays the new price. How does the method settle ties, and what establishes that it applies the price change in time?
+**Which ordering decision did the trials miss (§4.3)?** Suppose a method processes records in timestamp order. Every trial in the report used distinct timestamps. Increasing the count by repeating those trials would still miss a choice the method must make in service. In service a price change and a bill can carry the same time. The change must apply to this bill. Process the bill first and the customer pays the old price. Reverse the order and the customer pays the new price. How does the method settle ties, and what establishes that it applies the price change in time?
 
 Search for tied records before filtering. If the supplier generated only distinct times, removing a filter cannot recover a tie ([C.40 §4.2.10](https://fpf.tools/C.40:4.2.10)). For an authorised replay use different prices and bill one unit. Keep the timestamps equal. Where either record can arrive first, try both orders from the same initial state and observe which price takes effect for the bill.
 

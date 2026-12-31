@@ -6,12 +6,12 @@ section_id: "C.40.PC:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.PC/C.40.PC__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.40.PC — Construct a Worthwhile Problem and Proposed Contribution"
   - "C.40.PC:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 106544
-line_end: 106554
+line_start: 106887
+line_end: 106897
 dependencies:
   - "A.15.9"
   - "A.2.3"
@@ -30,7 +30,7 @@ keywords:
 | --- | --- | --- |
 | “We need a tool” as problem | The answer is embedded before the receiving failure is understood. | Set the proposed tool aside. Follow the work that prompted the request to where it stalls or becomes costly (§4.2). What would let the recipient continue? Keep other ways to supply it and check whether the tool itself is required. |
 | Niche equals demand | A possible fit does not establish that its difference matters. | Obtain the receiving-use evidence or keep a hypothesis. |
-| Faster approval by implication | Qualification support is promoted into an unproved benefit and authority claim. | State the inspectable contribution and qualify stronger benefits separately. |
+| Delivery taken as proof of benefit | The supplier could meet the offer while the recipient still lacks the means or authority to act. | Suppose the supplier delivered exactly what was offered. Follow the recipient’s work to the intended result. Check who can take each remaining step and what else it requires (§4.5). |
 | Offer equals commitment | The content of an offer is mistaken for an obtaining provider relation. | Identify the promise source and separately establish any commitment or provision. |
 | One sponsor speaks for everyone | Effects and conflicting interests disappear. | Preserve attributed concerns and consequential missing voices or evidence. |
 | Unreachable therefore worthless | Missing support is allowed to erase a receiving problem. | Retain the problem and return the direction or reachability gap. |

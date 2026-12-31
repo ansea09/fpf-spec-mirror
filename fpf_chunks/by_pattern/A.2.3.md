@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.2.3.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.2.3 — U.PromiseContent — Promised Outcomes and Acceptance Criteria"
-line_start: 6614
-line_end: 7169
+line_start: 6777
+line_end: 7332
 dependencies:
   - "A.2.2"
   - "A.2.8"
@@ -247,13 +247,13 @@ This mini-schema is a recommendation only: it does not admit another U-kind. An 
 * **Not a method or method description:** the semantic way of doing is `U.Method`; a recipe or other episteme describing that way is `U.MethodDescription`.
 * **Not delivery work or its description:** performed delivery is `U.Work`; a ticket, case description, or incident description is a separately governed episteme about planned or performed work.
 * **Not a work schedule:** use `U.WorkPlan` under A.15.2 when the content coordinates intended Work.
-* **Not a capability:** capability is the provider System's ability to perform a work family or produce a result class under declared conditions and attained bounds. A.2.2 separates that proposition from its assertion, qualification and fit. Delivery may depend on several qualified ability claims about the provider or other holders.
+* **Not a capability:** capability is the provider System's ability to perform a work family or produce a result class under declared conditions to a stated performance criterion. Give attained bounds for a quantitative criterion. A.2.2 separates that proposition from its assertion, qualification and fit. Delivery may depend on several qualified ability claims about the provider or other holders.
 * **Not its scope or use interval:** `U.ClaimScope` states where the promise claims hold, `U.WorkScope` states the work conditions covered by the provider's capability claim, and `PromiseUseIntervalSlot` states when one `PromiseContentUse` occurrence obtains. These are three different values.
 
 #### A.2.3:4.3 - Promise content, delivery work, and evaluation work
 
 * **Before delivery work:**
-  The promise-content episteme declares its effective `ReferenceScheme`, named `U.ClaimScope`, promised outcome specification, access specification when current, and acceptance specification. A.2.2 states the provider System's qualified ability. A separate capability-fit predicate compares that claim's work conditions and attained bounds with the conditions and thresholds selected for the planned delivery work, including any threshold stated by the chosen method description.
+  The promise-content episteme declares its effective `ReferenceScheme`, named `U.ClaimScope`, promised outcome specification, access specification when current, and acceptance specification. A.2.2 states the provider System's qualified ability. A separate capability-fit predicate compares what the provider can do under the stated conditions with what the planned delivery requires. For a quantitative criterion compare attained bounds with the required thresholds, including any set by the chosen method description.
 
   Method-selection work may yield a C.11 `ChoiceResult`. A relied-on episteme is a `U.MethodDescription` only when it meets A.3.2 membership, and the promise-content or acceptance claim may cite it for the named use.
 
@@ -268,7 +268,7 @@ This mini-schema is a recommendation only: it does not admit another U-kind. An 
 
   When a separate F.6 `performedUnderAssignment(W, RA)` claim is made, `W` is already admitted and `RA` is the same assignment used by A.13. F.6 compares that assignment's holder with the actual performer already identified through A.13 and used by A.15.1. A missing or failed F.6 check alone leaves independently admitted Work intact. If the same finding invalidates a premise consumed by A.13/A.15.1 admission, recheck that premise and its dependent conclusions under F.6:4.2.
 
-> **Memory hook:** *Promise content states what is promised. A method constrains possible work. A system performs work. Evaluation binds a result value. A verdict episteme states the judgment. Evidence supports that assertion.*
+> **Memory hook.** *Read the promise for what must be done or hold, for whom and when. Apply the agreed criterion to the unit, population or period it covers. A Method constrains possible work. For a claim about performance, establish which system did the work. An evaluation gives a result. A verdict episteme can state it and evidence can support that assertion.*
 
 #### A.2.3:4.4 - Didactic card: Relations around one service-delivery evaluation
 
@@ -313,7 +313,7 @@ Use the three offers below to read the acceptance clause. Storage availability c
 | Manufacturing utility | Deliver compressed air at 8 bar in Zone B under stated pressure, flow, and purity criteria. | `CompressedAirPlantSystem` holds `UtilityProviderSystemRole`; `LineBSystem` holds `UtilityConsumerSystemRole`, each through an A.2.1 assignment occurrence and its declared species. | `ZoneBManifoldAccessDescription`, a `U.MethodDescription`; the manifold is a separate bearer, treated as a `U.System` under the worked-case premise. | Dated compression and delivery Work occurrences. | Check the pressure at the Zone B delivery point under the promised flow. If the available reading is taken at the compressor, establish the delivery-point pressure from a local reading or a warranted pressure-drop calculation. Apply the purity criterion to the air delivered there. |
 | Public passport service | Issue an admissible passport within 20 days under declared defect and eligibility criteria—for example, a limit of 1% on passports with defects. | `IssuingAgencySystem` holds `PassportIssuerSystemRole`; `ApplicantPersonSystem` holds `PassportApplicantSystemRole`, each through an A.2.1 assignment occurrence and its declared species. | `PassportApplicationAccessDescription`, a `U.MethodDescription`; portal and service-desk bearers are access-point `U.System` values under the worked-case premise when that boundary claim obtains. | Dated application-handling and passport-issuance Work occurrences. | The dates of this eligible application and its issuance settle whether the agency issued this passport by the applicant’s deadline. For the period target divide the number of eligible passports issued with at least one qualifying defect by all eligible passports issued in the period. Count each once. If none were issued, apply the agreed empty-period rule. |
 
-**Key takeaway.** The same pattern yields one promise-content episteme in each domain. Direct system-role assignment, `PromiseContentUse`, evaluation-operation, evidence, acceptance, and publication relations retain their own participants and governors; evaluation remains separately performed `U.Work`.
+**Key takeaway.** To test the promise, first find what the consumer may rely on. An individual delivery, a state at a specified place and time, and a proportion of eligible requests call for different evidence. Start from the promised unit and include eligible cases with no recorded delivery (§8.2). A claim about who did the work or which edition guided it needs separate grounds. Assignment, `PromiseContentUse`, evaluation, evidence, acceptance and publication retain their own participants. Any evaluation performed is itself `U.Work`.
 
 **Locality replay.** In the cloud-storage row, identify `CloudStoragePromiseContent-v3`, `CloudStorageOfferScheme-2026`, and `EligibleStorageAccounts-EU-2026Q3` as the exact promise-content edition, its effective scheme, and its `U.ClaimScope`. The delivery record ties this account's PUT to the v3 offer during the stated interval. Another subscription could use the same endpoint under the v2 offer. With that delivery link, `PromiseContentUse(PUT-2026-07-14-1042, CloudStoragePromiseContent-v3, Interval-PUT-1042)` ties one dated delivery-work occurrence to that edition.
 
@@ -377,7 +377,7 @@ The rule identifies the instances that count under the agreed criterion and how 
 Resource and time actuals belong to the performed `U.Work` occurrence under A.15.1. An incident-log episteme may describe that occurrence and may separately participate in an evidence relation for a stated claim; neither the log nor its participation in that evidence relation fills a `U.PromiseContent` slot.
 
 **CC-A2.3-8 (Provider capability stays separate).**
-When delivery depends on provider ability, use the A.2.2 qualified ability claim about the provider System and the separate capability-fit predicate for the planned delivery work. Do not insert capability into promise-content identity or infer capability or fit from a system-role designation or assignment.
+When delivery depends on provider ability, use the A.2.2 qualified ability claim about the provider System and the separate capability-fit predicate for the planned delivery work. Do not insert capability into promise-content identity or infer capability or fit from a system-role designation or assignment alone. Check any claim that the rule for that designation or appointment entails the relevant ability under the conditions of the job (A.2 §4.5).
 
 **CC-A2.3-9 (Edition and promise-use interval).**
 A change to `content`, the `OutcomeSpec` designated by `promisedOutcomeSpecRef`, or `effectiveReferenceScheme` identifies another promise-content episteme under C.2.1. To claim a successor edition, establish the historical link too. Each `PromiseContentUse` occurrence has one promise-content edition and one delivery-work occurrence as participants and `PromiseUseIntervalSlot` as its temporal qualifier; an untyped `version` or `timespan` entry fills none of those positions.
@@ -413,7 +413,7 @@ To determine whether a `U.Work` occurrence participating in `PromiseContentUse` 
 
 * If `OS.workSpec` is present, the selected facts about the work occurrence satisfy `OS.workSpec.workPredicateRef`; when `methodConstraintRef` is present, the enacted method is compatible with that constraint.
 * If `OS.resultSpec` is present, the exact affected referent and state at the specified time, with any required link to the Work, satisfy `OS.resultSpec.postConditionRef` on its declared state plane. Any actual-change, production, delivery, acceptance, receiving-use, or optional mathematical Delta-lens claim remains separately governed.
-* A.10 evidence relations obtain between each relied-on satisfaction assertion and its supporting evidence epistemes.
+* For reliance on a claim that these conditions hold, establish the A.10 evidence relations between each relied-on assertion and its supporting evidence epistemes.
 
 Assert delivery only after these mode-specific conditions are established. Explicitly individuate `PromisedOutcomeDeliveryRelation` only when a downstream relation or claim must refer to its occurrence identity; otherwise retain the readable `deliversPromisedOutcome(W, OS)` assertion.
 
@@ -481,7 +481,7 @@ Expose a relation-occurrence reference only when a downstream relation or claim 
 
 #### A.2.3:8.2 - Promise-content delivery measures
 
-Read the promise before choosing what to count. Does it cover each performed job, each eligible request or recipient, or provision throughout a period? Apply the eligibility rule and the promised time boundary to that unit. For a measure of performed jobs, let `W(SC, T)` be the delivery-work occurrences for which `PromiseContentUse` obtains with `SC` during interval `T`, and `W✓(SC, T)` its subset for which `PromiseContentFulfilmentRelation` obtains. For a measure of requests, identify the eligible requests, match each to any qualifying delivery by its deadline, and retain eligible requests without qualifying Work in the population. One request can generate several jobs. A readiness promise can apply even during an interval without requests.
+Read the promise before choosing what to count. Does it cover each performed job, each eligible request or recipient, or provision throughout a period? Apply the eligibility rule and the promised time boundary to that unit. For a measure of performed jobs, let `W(SC, T)` be the delivery-work occurrences for which `PromiseContentUse` obtains with `SC` during interval `T`, and `W✓(SC, T)` its subset for which `PromiseContentFulfilmentRelation` obtains. For a measure of requests, identify the eligible requests, use the terms for each request to establish what was due and what counted by its deadline. Check the matches together where deliveries cannot be reused (§4.1.2). Keep requests without qualifying delivery in the population. One request can generate several jobs. A readiness promise can apply even during an interval without requests.
 
 With incomplete records, trace where eligible requests or deliveries might have gone unrecorded. Check how requests were matched to deliveries. Vary missing cases and uncertain matches together within the available constraints. For each possible account recompute the number due and the number satisfied, or bound the rate. Apply the agreed rule to any possibility of an empty population. A bound that settles the agreed threshold can support that decision while the exact rate remains open.
 
@@ -490,7 +490,7 @@ For example, suppose the complete request register shows ten eligible requests d
 **When the provider changes its admission check**, find the event that makes a response due. Does it occur before the check, on admission or later? If an attempted submission counts, trace it from the sender’s side through the check. If the promise covers only admitted requests, establish which were admitted and check any separate undertaking to keep access open. To evaluate a change using the records you can obtain, see F.12 §6.1.
 
 * **Accepted units:** Compute `delivered(SC, T)` for the units and period selected under §4.1.2. With delivery Work as the unit and the default rule, `delivered(SC, T) = |W✓(SC, T)|`. Suppose instead that an agreement counts each of three rooms available at 18:00. If two were available and the third was closed, the count is two, even on a day with no delivery Work. Two observations of one room still establish one room under this rule.
-* **Nonfulfilment among performed jobs:** for nonempty `W(SC,T)`, `rejectRate(SC, T) = 1 − |W✓(SC,T)| / |W(SC,T)|` for a binary criterion when both counts are known. If `partial` is possible, state how it counts. A missing judgment about a job leaves its individual outcome open. A complete tally may still establish the aggregate. When `W(SC,T)` is empty, declare a reporting rule before returning a value; this formula has a zero denominator.
+* **Nonfulfilment among performed jobs:** for nonempty `W(SC,T)`, `rejectRate(SC, T) = 1 − |W✓(SC,T)| / |W(SC,T)|` for a binary criterion when both counts are known. If `partial` is possible, state how it counts. For a job without a recorded judgment apply the criterion to the available facts (§4.3). Leave its outcome open if they do not settle it. A complete tally may still establish the aggregate. When `W(SC,T)` is empty, declare a reporting rule before returning a value; this formula has a zero denominator.
 * **Lead time:** declare the characteristic definition and aggregation separately. The definition may use work duration or request-to-completion delta; the aggregation may use an average or named percentile.
 * **Availability and uptime claims:** select one declared characteristic instead of treating the labels as synonyms. Use observations that cover the required hours and service conditions, applying the C.16 measurement template, `Gamma_time` policy and relevant evidence relations. Work records contribute when they establish a fact the measure uses. Identify any measurement Method that changes the interpretation; cite a `U.MethodDescription` only when this claim uses that edition's claims.
 * **Cost to serve:** sum `Γ_work` per resource category over the work the cost question includes (A.15.1). Use `W✓` for cost of fulfilled jobs alone. A total operating cost can also include failed attempts and standby work.
@@ -515,7 +515,7 @@ When a measure needs a B.1.4 temporal-phase aggregation of one carrier, recover 
 
 1. **Name the promises.** Identify the consumer-facing promises needed by the project. Represent each as `U.PromiseContent` with effective reference scheme, promised outcome specification, acceptance specification, and claim scope, plus access specification and unit of delivery when current.
 2. **Separate provider from promise content.** Recover each provider, access point, or delivery bearer through A.6.P:4.11a. Apply A.1 or A.1.SCR only where a provider-assignment, access-point, delivery-system, performer, or other claim depends on systemhood. When an assignment is claimed, name its A.2.1 occurrence and declared species, with the provider System as holder.
-3. **Relate the promise to the evidence.** For a state alone, test it at the promised time and apply the acceptance criteria. For delivery by particular Work establish which edition it used and when (`PromiseContentUse`). A later comparison with another edition has its own grounds. For `PromisedOutcomeDeliveryRelation` apply CC-A2.3-17 to the resolved `OutcomeSpec`. For `PromiseContentFulfilmentRelation` also check the acceptance criteria (§8.1).
+3. **Relate the promise to the evidence.** For a state alone, apply the acceptance criteria to evidence of the state at the promised time. Check for any separately required inspection (§8.1). For delivery by particular Work establish which edition it used and when (`PromiseContentUse`). A later comparison with another edition has its own grounds. For `PromisedOutcomeDeliveryRelation` apply CC-A2.3-17 to the resolved `OutcomeSpec`. For `PromiseContentFulfilmentRelation` also check the acceptance criteria (§8.1).
 
    Identify an evaluation-operation result binding when the governing rule or the assertion relies on that application. Identify any verdict episteme relied on, the evidence supporting the claim and its A.10 evidence relations separately.
 4. **Define evaluation characteristics.** Read the acceptance clause to determine the promised unit, eligibility, reporting period and required outcome. Choose a measure in §8.2 only for that question. For a promise to answer every eligible request, include requests without a delivery and respect their deadlines. The proportion of successful performed jobs answers a different question. For each characteristic, name its scale, unit where applicable, C.16 measurement template, `Gamma_time` policy and formula. Identify the evidence for a measured verdict, and the measurement Method or its description edition where interpretation depends on it.
@@ -582,7 +582,7 @@ If an actual obligation is claimed, establish its bearer and instituting basis u
 
 ### A.2.3:12 - Didactic quick distinctions
 
-Use §4.2 to distinguish promise content from neighboring objects, §4.3 for delivery and evaluation, and §8.1 for the relations needed by fulfilment claims. The worked cases in §5 show those distinctions across domains.
+Use §4.2 to distinguish promise content from neighboring objects, §4.3 for delivery and evaluation, and §8.1 for the relations needed by fulfilment claims. For a result over a period or population, use §8.2 to find what to count and what the records could omit. The worked cases in §5 show those distinctions across domains.
 
 ### A.2.3:End
 

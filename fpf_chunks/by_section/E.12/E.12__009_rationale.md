@@ -6,12 +6,12 @@ section_id: "E.12:8"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.12/E.12__009_rationale.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.12 — Didactic Primacy & Cognitive Ergonomics"
   - "E.12:8 — Rationale"
-line_start: 130356
-line_end: 130393
+line_start: 130817
+line_end: 130854
 dependencies:
   - "C.11.DUA"
   - "E.13"
@@ -49,11 +49,11 @@ Its domain is service/interface research; it supplies neither a psychometric wor
 
 **Adopt** that economical inquiry where expert recovery settles the wording question, including a justified no-change result. **Reject** promoting that judgment to observed reader success.
 
-Use actual reading when the F.19 conditions require it, particularly when competing reconstructions or an observed miss can change the repair.
+Resolve competing readings first from the words, the governing rule and the permitted inputs. If both readings remain possible and only one serves, restore the missing distinction. Use F.19 to examine actual reading when what readers did remains at issue and could change the repair or when a response is required in its own right.
 
-In §4.4 the preceding list already supplies the conditions for reuse. Judge whether spelling them out again helps the intended reader make that decision.
+In §4.4 the preceding list already supplies the conditions for reuse. With the list in view both versions supply the same grounds. For an excerpt, check whether the comparison duties remain available before the choice. To claim the repetition helps readers notice them, compare evidence of what they noticed under comparable conditions.
 
-If the intended reader's first attempt misses one duty, the task-bound comparison can distinguish a hidden antecedent from missing subject preparation.
+If a reader misses one duty, first check whether the passage identifies what must match. Where it does, use evidence about the reader’s preparation and attempt before attributing the miss to missing knowledge or to the wording.
 
 At the same passage and task scope, expert review saves participant time; actual reading costs more but adds evidence the expert cannot supply.
 
@@ -61,7 +61,7 @@ Holding assurance fixed prevents an apparent improvement obtained merely by dele
 
 This comparison governs §4.3's initial-attempt, equal-condition, evidence-qualification and stopping steps, and §4.4's no-change/observed-miss branches. It selects evidence appropriate to the claim instead of a universal reader-test requirement.
 
-Reopen when a new unassisted attempt contradicts the expert account, the task or prerequisites change, or a proposed method can answer the same consequential recovery question with lower justified burden.
+Reopen the affected finding if an unassisted attempt exposes a premise the expert supplied or challenges a prediction about readers, the task or prerequisites change, or a proposed method can answer the same consequential question at lower justified cost.
 
 Broader causal, psychometric or population-wide effectiveness claims require separately selected methods and data.
 

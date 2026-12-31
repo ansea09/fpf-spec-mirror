@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/D.6.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "D.6 — Multiscale Ethics — Choosing Ends, Means and Your Part in the Work"
-line_start: 114858
-line_end: 115083
+line_start: 115311
+line_end: 115536
 dependencies:
   - "A.1.CSD"
   - "C.11.CRC"
@@ -170,7 +170,7 @@ Now change just the decision you control and follow the responses it would elici
 
 Afterwards, distinguish what actually contributed to the outcome from what would have changed it if omitted. Neither question alone answers what you had reason to do. Test the connection to this act: what was at stake, how much could it contribute, how likely was it to help and what would it displace? Helping to bring about a harm can count against acting. The possibility of helping by itself determines neither the weight of that reason nor a duty.
 
-**Who will act on your advice?** Try the next step in the recipient’s work with and without your advice. Trace which claim they could now defend, which choice they could make or which plan they might reconsider. Include the use that would count as success. To anticipate how others might read your support or silence, look at how they will hear of your involvement and what they have been told it means. Check your interpretation with them where possible. For a conditional endorsement, follow the terms through to whoever could still enforce them at the time of use. Compare a private refusal with an explanation that corrects a possible misunderstanding. Trace the explanation to those who could still act on it. Allow time for the message to reach them and for them to weigh the reasons and act. A duty to warn needs its own grounds (§4.3).
+**Who will act on your advice?** Try the next step in the recipient’s work with and without your advice. Trace which claim they could now defend, which choice they could make or which plan they might reconsider. Include the use that would count as success. To anticipate how others might read your support or silence, look at how they will hear of your involvement and what they have been told it means. Apply that convention to what will reach them. Could the same message reach them after you declined? To find out what they actually understood, use their responses or ask them if needed and possible. For a conditional endorsement, follow the terms through to whoever could still enforce them at the time of use. Compare a private refusal with an explanation that corrects a possible misunderstanding. Trace the explanation to those who could still act on it. Allow time for the message to reach them and for them to weigh the reasons and act. A duty to warn needs its own grounds (§4.3).
 
 **Three refusals answer different questions.** Abandoning an end forgoes what pursuing it might have achieved. Refusing a means may leave another way to the end. Refusing your part may leave both end and means intact. None of those consequences alone settles whether your own act would honour a commitment or make you party to something you have reasons to oppose. Even if the outcome would be the same, ask what joint action you would knowingly help perform and what grounds there are for or against that participation. Conversely, your ability to stop the project does not confer authority to do so. [What would refusing an endorsement change?](https://fpf.tools/D.6:5.2)
 

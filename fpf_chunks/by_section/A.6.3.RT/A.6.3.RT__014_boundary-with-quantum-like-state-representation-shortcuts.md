@@ -6,12 +6,12 @@ section_id: "A.6.3.RT:12a"
 section_title: "Boundary with quantum-like state-representation shortcuts"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT/A.6.3.RT__014_boundary-with-quantum-like-state-representation-shortcuts.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.3.RT — Representation Transition: Change Representation of the Same EntityOfConcern"
   - "A.6.3.RT:12a — Boundary with quantum-like state-representation shortcuts"
-line_start: 22938
-line_end: 22959
+line_start: 23109
+line_end: 23130
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -56,7 +56,7 @@ Add the following only when the shortcut's claim requires it:
 1. source and receiving schemes and the same EntityOfConcern;
 2. representation-factor, reasoning-medium, salience, topology, actionability, calibration, or interaction delta that matters;
 3. decoding relation and recovery evidence;
-4. for a causal claim across levels of abstraction, the mapping of states and interventions. Identify the acts and effects each model represents. For each intervention covered, express the detailed model’s predicted result in the other representation. Compare it with that model’s prediction under the corresponding intervention. Check agreement or apply the stated approximation criterion. For a structural claim, trace the required connections in both models and check the direction of each inference.
+4. for a causal claim across levels of abstraction, the mapping of states and interventions. Identify the acts and effects each model represents. Check that each intervention offered for use has an available counterpart in the relevant detailed states. For each intervention covered, express the detailed model’s predicted result in the other representation. Compare it with that model’s prediction under the corresponding intervention. Check agreement or apply the stated approximation criterion. For a structural claim, trace the required connections in both models and check the direction of each inference.
 5. the C.26 cue and bounded use when a quantum-like state-representation claim is current.
 
 | Ordinary shortcut note | Question |

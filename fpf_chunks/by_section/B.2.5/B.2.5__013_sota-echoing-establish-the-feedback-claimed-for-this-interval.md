@@ -6,12 +6,12 @@ section_id: "B.2.5:10"
 section_title: "SoTA-Echoing — establish the feedback claimed for this interval"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.5/B.2.5__013_sota-echoing-establish-the-feedback-claimed-for-this-interval.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.2.5 — Supervisor-Subholon Feedback Relation"
   - "B.2.5:10 — SoTA-Echoing — establish the feedback claimed for this interval"
-line_start: 50654
-line_end: 50669
+line_start: 50923
+line_end: 50938
 dependencies:
   - "A.1"
   - "A.10"
@@ -51,7 +51,7 @@ keywords:
 
 The [STPA Handbook, MIT-STAMP-001, March 2018, Chapter 2, pp. 22–25 and 45–48](https://psas.scripts.mit.edu/home/get_file.php?name=STPA_Handbook.pdf) supplies the control-structure comparator and failure analysis. It distinguishes a functional structure of possible information flow from physical structure, and examines missing, delayed or incorrectly used feedback.
 
-**Adopt** those distinctions for §4.4 and the interruptions in §5.1. A functional description can settle a design question. At ticks 10–14 the diagram can stay unchanged through an unrelated broadcast, an absent command and a broken link. §4.1 and `CC-B2.5-2–3` add the cost of checking the relevant observation and return against the rule. When the trace runs out, a claim about one tick may remain unresolved even after another tick rules out uninterrupted feedback.
+**Adopt** those distinctions for §4.4. A functional description can settle a design question. To establish actual feedback, trace what was observed, which rule used it and whether the resulting influence reached the same participant (§4.1, `CC-B2.5-2–3`). A scheduled response can look right even if it ignored the observation. One established break refutes uninterrupted feedback even when the evidence leaves another occasion open (§5.1).
 
 Use a dynamics model or STPA analysis for the further questions that call for one. The exchange alone cannot certify safety.
 

@@ -6,12 +6,12 @@ section_id: "C.40.NU:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NU/C.40.NU__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.40.NU — Search Neighboring Uses and Means"
   - "C.40.NU:5 — Archetypal Grounding"
-line_start: 106288
-line_end: 106323
+line_start: 106631
+line_end: 106666
 dependencies:
   - "C.17"
   - "C.18"
@@ -35,11 +35,11 @@ This constructed case stipulates an engineering-services unit's ninety-day inqui
 
 A first search finds three products with similar advertised functions. To look for a different use, trace an item in a long record to whoever might need it next. An acceptance engineer may need to find the test for a claim. The next shift may need to find an unresolved exception. Now vary the support. Could an index help the engineer? Could the outgoing shift change how it hands over unresolved work?
 
-The announcement establishes neither need. Ask the engineer which claims are hard to check and who may access the records. After their first attempt, ask the incoming staff which exceptions they noticed before showing them a list. Compare their account and what their first actions reveal with exceptions still open at shift change. Look for those in a permitted source independent of the handoff, or ask who could supply one. Leave unobserved recognition open. Ask the staff what help and time they can count on. Their recollection alone can miss the very exceptions at issue.
+The announcement establishes neither need. Ask the engineer which claims are hard to check and who may access the records. First check which open exceptions the handoff identifies and which other records the incoming staff could consult in time. To learn what the staff actually noticed, examine their first actions at handoff. If their account could resolve a doubt that matters, ask before showing them a list. Compare the evidence with the exceptions still open at shift change. Look for those in a permitted source independent of the handoff, or ask who could supply one. Leave unobserved recognition open. Ask the staff what help and time they can count on. Their recollection alone can miss the very exceptions at issue.
 
 Before discussing products, the engineer and the shift lead each try the aims separately (§4.2). To recover evidence quickly the engineer proposes an index of claims. To keep review independent, the shift lead suggests letting reviewers follow the original records even if the index fails. Can the unit give reviewers that access without exposing other clients’ records? A restricted set of original reports might be enough if it includes every relevant test. Check its coverage before relying on the combination.
 
-Both a search of the report and the proposed index find the test on every package tried. Might the index rely on the wording of the claim staying the same (§4.4)? The team finds that the index points from the exact heading to a test number. The report also gives that number in the text. In a permitted trial an engineer rephrases just the heading. The old index now misses the test. The engineer can still follow the number. Who could keep the index current when a heading changes?
+Both a search of the report and the proposed index find the test on every package tried. Might the index rely on the wording of the claim staying the same (§4.4)? The team finds that the index points from the exact heading to a test number. The report also gives that number in the text. Suppose lookup requires an exact match to the sole key for this test and the engineer rephrases only the heading. The new heading cannot match the unchanged key in the index. If the actual lookup rule is unknown, check it in the documentation or, if needed and permitted, try the changed heading. The engineer can still follow the number. Who could keep the index current when a heading changes?
 
 Turn the comparison round. In two archives the headings have always stayed the same and the index works equally well. Does either archive allow the engineer to recover the link from the report alone? Only one retains the test number there. Without the index the engineer can follow the number in that archive. In the other, the team still has to find a way to recover the link. Whether the link supports the claim is a further question.
 

@@ -6,12 +6,12 @@ section_id: "C.30.STRAT:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.STRAT/C.30.STRAT__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.30.STRAT — Clarify Stratification and Architecture Source Labels"
   - "C.30.STRAT:4 — Solution"
-line_start: 83461
-line_end: 83596
+line_start: 83761
+line_end: 83896
 dependencies:
   - "A.10"
   - "A.15"
@@ -92,11 +92,11 @@ The note is neither the selected structure nor the relation, claim, publication,
 #### C.30.STRAT:4.1 - Recovery sequence
 
 1. **Read the sentence and label.** Keep enough source context to tell what the sentence is doing; retain a copy when it is needed for the repair.
-2. **Try the cheap exits.** If the word carries no FPF claim, keep ordinary prose or quote it and stop. If the source already gives the technical term one clear local meaning, keep that term and use its rule directly. If one local rewrite makes the meaning clear, write it and stop. A controlled vocabulary or preferred-word list is not by itself a reason to replace useful domain language.
+2. **Try the cheap exits.** Stop with ordinary wording or a quotation if it already serves the intended use. If the source already gives the technical term one clear local meaning, keep that term and use its rule directly. If one local rewrite makes the meaning clear, write it and stop. A controlled vocabulary or preferred-word list is not by itself a reason to replace useful domain language.
 3. **Recover plausible meanings.** Treat the label as a designation, not as the object, relation, or claim. If it belongs to a named model, viewpoint, standard, or local vocabulary, recover that source-local convention first. Read what someone does with the labelled thing. Where the source uses a drawing, try changing how it shows a connection while keeping the arrangement fixed. Then vary the arrangement while leaving the drawing unchanged. For a claim about organization, follow the work that would depend on it. Locate the participants or the bearer of the property, what is said about them, when and where it applies and how the source is used. Where a change might concern more than one relation, vary each separately where possible, then vary them together. Check what would still work and which choices a rule has already settled (§4.2). If the source cannot settle which account is meant, keep the alternatives open. Include literal and metonymic readings when both are plausible.
 4. **Choose by the recovered meaning.** Use the row in C.30.STRAT:4.2 that matches the recovered claim; separate several claims when they need different rules. Do not choose from the label alone. A standard or model may settle the label inside its declared use, but neither its status nor its popularity extends that meaning to another subject or source.
 5. **Open only the needed rule.** Name the participants, relation, structure, characteristic, state, publication, evidence, work, decision, or other object that makes the claim true or false. Do not copy every possible field into the result.
-6. **Return to ordinary wording.** State the recovered claim. Name the next pattern only when its contribution matters. Try cutting words and reread the result in context. Can the reader still tell what the term refers to, what follows and why? Restore anything needed for that use.
+6. **Return to ordinary wording.** State the recovered claim. Name the next pattern only when its contribution matters. Try cutting words and reread the result in context. Using only the remaining context and the conventions available to the reader, identify the referent again and derive the conclusion. If several readings fit, compare what follows on each (step 7). Restore anything needed for that use.
 7. **State the result.** Give the useful conclusion and any next action or return condition the receiving use needs. Stop if the question is answered. Include a blocked overread only when it passes F.19's plausible-reader test. Where readings compete, try the next step on each reading. Keep what all support. Trace the first consequential difference back to a claim, instruction or convention that would distinguish them (C.30.P §4.1). If the needed meaning or use remains unresolved, state that limit through quote-only, reduced-use, blocked, or incomplete-rewrite disposition.
 
 #### C.30.STRAT:4.2 - Recovered meanings and patterns to use
@@ -116,9 +116,9 @@ The note is neither the selected structure nor the relation, claim, publication,
 
 **Functional layers and modular levels.** A functional layer groups functions by what they contribute or are intended to achieve. A module interface states conditions under which another module can use or replace what it supplies. To speak of modular levels, name the order, such as enclosure by a composite module or an acyclic dependency among modules. Two peers may exchange data through a well-defined interface. Their exchange alone supplies no higher or lower module. Dependencies can leave some modules unordered. When a numbered level for each module matters, state how the levels are assigned. A functional layer can span several modules and a module can serve several functions. Use A.6.F for the functional contribution and A.6.M for the module and interface claims.
 
-**Does reuse help as demand grows?** Vary demand and the diversity of inputs separately where possible. Trace what work is saved and which costs remain or grow. Identify any formal bound and which assumptions would have to hold in use. See §4.5 for a derivation of the number of calls with exact keys.
+**Does reuse help as demand grows?** Vary demand and the diversity of inputs separately where possible. Trace what work is saved and which costs remain or grow. Identify any formal bound and which assumptions would have to hold in use. For a count of function calls under memoization with exact keys, distinguish first requests from repeats and establish what remains stored after each request (§4.5a).
 
-**Parts, extent and model abstraction.** To move from a part to its whole, find what the part helps to do. Use the assembly record and the connections in the installation to check what it is actually part of. “Review the installed instrument, then the rack assembly of which it is a component” makes that move. A spare instrument stored in the same rack would require a different account. “Use a simpler model of this instrument” can leave the assembly untouched. A system breakdown may define numbered *system levels* relative to a reference whole and a rule for assigning depth. With technical readers who use *holon*, *holon scale* identifies where in a specified part–whole relation the inquiry takes place. For another kind of whole, establish its own relation. A method can admit a sampling technique; records of a particular job can show that the crew used it on Friday. When the question is about size, state the physical quantity and basis of comparison. B.5.MR compares what two models admit for the same inquiry.
+**Parts, extent and model abstraction.** To move from a part to its whole, identify what the proposed whole does or expresses and how the part contributes to it. Check which relation makes it a constituent of this kind of whole (A.1 §4.3). For installed equipment, use the assembly record and the connections in the installation to check what it is actually part of. “Review the installed instrument, then the rack assembly of which it is a component” makes that move. A spare instrument stored in the same rack would require a different account. “Use a simpler model of this instrument” can leave the assembly untouched. A system breakdown may define numbered *system levels* relative to a reference whole and a rule for assigning depth. With technical readers who use *holon*, *holon scale* identifies where in a specified part–whole relation the inquiry takes place. For another kind of whole, establish its own relation. A method can admit a sampling technique; records of a particular job can show that the crew used it on Friday. When the question is about size, state the physical quantity and basis of comparison. B.5.MR compares what two models admit for the same inquiry.
 
 “Separate the layers” could ask a team to separate responsibilities in the code or to put components on separate hosts. Several logical layers can run on one physical tier. Trace what the team needs to change or keep working. On paper, vary the division of responsibilities in the code and the placement on hosts separately where possible, then together. Compare what each arrangement would allow with the intended use and check whether a rule already fixes either choice. A stack diagram can show order of calls, dependence, or simply which techniques people use together. To infer precedence or support, identify the connection that gives that inference. [Microsoft, N-tier architecture](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/n-tier)
 
@@ -144,7 +144,7 @@ For a dated Work claim, recover the performer basis under A.13 and independently
 
 #### C.30.STRAT:4.3 - Source-label cue table
 
-Use the source context and receiving question to select plausible readings from this cue table. It is not a required sweep of every meaning; stop when the intended claim is recoverable.
+Trace what the source says someone can do with the labelled thing. Try the next step on the readings suggested by the table and the source (§4.1, steps 3 and 7). It is not a required sweep of every meaning; stop when the intended claim is recoverable.
 
 | Source label family | Recovery discipline |
 | --- | --- |
@@ -176,7 +176,7 @@ C.30 placement does not decide the recovered meaning. After recovery, use the ru
 | `Our operating model has strategic, coordination, and execution levels.` | To decide who can reassign work, inspect the delegation between the roles. To decide which shifts a dispatch rule permits, compare models of that decision. A disciplinary model may permit either shift while a site's standing instruction permits only the early shift. The latter is a more concrete model for that choice under B.5.MR. Writing “either shift” as `shift ∈ {early, late}` with those meanings makes the alternatives explicit. It still permits both. Restricting the choice to the early shift can be done in words. Staff at several ranks can use the very same rule. To establish when one order was actually dispatched, inspect the occurrence. If the three terms only name sections of a document, use them as headings. |
 | `This gate selects the winning architecture.` | A neural-network gate or router uses `A.6.F` or E.18; an internal-constraint result uses A.20; a project gate decision uses A.21; a selector-facing set-result declaration uses G.5, while a local choice among already available options uses C.11. The label alone decides none of these. |
 
-#### C.30.STRAT:4.5a - Filled repair note
+#### C.30.STRAT:4.5a - What a cache saves — a worked repair and a proof of the call count
 
 For `The cache proves the architecture scales`, do not hide the split inside one formal record. Read it as three candidate claims:
 

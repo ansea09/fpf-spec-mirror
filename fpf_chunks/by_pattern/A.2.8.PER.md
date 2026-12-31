@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.2.8.PER.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.2.8.PER — Granted Permission, Exercise, and Non-Prohibition"
-line_start: 9717
-line_end: 10056
+line_start: 9880
+line_end: 10219
 dependencies:
   - "A.10"
   - "A.13"
@@ -261,7 +261,7 @@ PermissionNormConflictFinding@Context <: U.Episteme
   reopenConditionClaimAddress: ClaimAddress
 ```
 
-Create the finding only when the grant and current prohibition or commitment concern the same beneficiary/action content, overlapping scope/window, and incompatible practical conclusions. Check that match directly from the two claims and their participants. Identify the step the prohibition bars or the duty the proposed action would prevent the bearer from meeting. If the aim is to finish the job, try another time, location or way of doing that part. Check that the alternative meets the terms of the job and that all necessary rights hold together. It can avoid the conflict while the question about the original action remains open. Permission and an obligation to perform the same action are not automatically in conflict.
+Find a beneficiary and a way of exercising the grant within its scope and window. Apply the other norm to that case, including its own rule for who qualifies and when it applies. Different descriptions or classes may cover the same performer. Create the finding only for the overlap where exercising the grant conflicts with the current prohibition or prevents compliance with the commitment. Identify the step the prohibition bars or the duty the proposed action would prevent the bearer from meeting. If the aim is to finish the job, try another time, location or way of doing that part. Check that the alternative meets the terms of the job and that all necessary rights hold together. It can avoid the conflict while the question about the original action remains open. Permission and an obligation to perform the same action are not automatically in conflict.
 
 An unresolved finding may omit `governingPrecedencePolicyRef` when no governing precedence policy has been identified. Keep the disposition unresolved and retain the missing input and what would reopen the question. A settled finding identifies the governing policy and the applicable rule or independently grounded decision result. For a proposed action, `blockedWorkOrRelianceRef` identifies the action or its WorkPlan under the applicable subject rule; it does not designate a future Work occurrence.
 
@@ -340,13 +340,13 @@ The chief bias is document-and-display authority: a readable permit, badge, poli
 | Gate pass as authorization | Keep `GateDecisionResult` in `A.21`; cite a separate grant/conflict result when the gate consumes one. |
 | Permission as readiness or capability | Keep readiness in `A.15.5` and capability in `A.2.2`; permission supplies neither. |
 | Work “violates permission” | Test exercise coverage and any separately governed prohibition; uncovered work is not a permission violation by default. |
-| Unnecessary evaluation records for action match or beneficiary eligibility | Test the Work against the action specification and the performer against the beneficiary branch; cite the already obtaining assignment or on-behalf-of relation and add separate evaluation evidence only when a receiving use needs it. |
+| Unnecessary evaluation records for action match or beneficiary eligibility | Use the action and eligibility tests in §4.5 for the contributions that count as exercise (§4.2 for joint rights). Cite assignments or mandates where required. Add separate evaluation evidence only when a receiving use needs it. |
 | Precedence “owner” as resolution | Apply the rule when it selects the outcome. When a decision is needed, establish the authorised decision or combination of decisions and the result for this conflict. |
-| Hidden generic beneficiary kind | Keep the closed reference union and branch-specific eligibility checks. |
+| Hidden generic beneficiary kind | Use the closed reference union for a single beneficiary. For a joint right check who must act together under the instrument (§4.2). |
 
 ### A.2.8.PER:9 - Consequences
 
-Permission becomes inspectable. Practitioners can distinguish a frame-relative result from an enduring grant and from actual exercise, and can stop on unresolved conflict without letting a gate or permit display choose precedence. The cost is recording enough policy, identity, scope, window, and eligibility detail to support the intended use.
+Permission becomes inspectable. Practitioners can distinguish an entitlement under a standing rule, a right conferred by a grant, the exercise of a right and a finding that no prohibition applies or was breached. They can withhold the affected action during unresolved conflict without letting a gate or permit display choose precedence. The cost is recording enough policy, identity, scope, window, and eligibility detail to support the intended use.
 
 ### A.2.8.PER:10 - Rationale
 
@@ -365,7 +365,7 @@ Positive permission has different satisfaction and failure behavior from obligat
 ### A.2.8.PER:12 - Relations
 
 - **Coordinates with:** `A.2.8` for obligations, recommendations-as-duty, and prohibitions; `A.2.9` for instituting or revoking speech acts; and `A.6.B` and `A.6.C` for deontic claim classification and agreement-like boundary-language unpacking.
-- **Supplies inputs to:** `A.15.5` readiness and direct mechanism/gate checks only when their own predicates explicitly consume a current grant, finding, or conflict result.
+- **Supplies inputs to:** `A.15.5` readiness and direct mechanism/gate checks only when their own predicates explicitly consume an entitlement under a standing rule, a current grant, a finding or a conflict result.
 - **Relates to work through:** `A.15.1` for dated `U.Work` identity and `PermissionExerciseRelation@Context` for the separate exercise claim.
 - **Uses evidence from:** `A.10` and publication/currentness patterns for claims about the permission relation and its permit carriers.
 - **Does not replace:** system-role kind or assignment, capability, plan, gate, admissibility, policy precedence, evidence, performed Work, result, safety, assurance, responsibility, authority, access, or commitment patterns.

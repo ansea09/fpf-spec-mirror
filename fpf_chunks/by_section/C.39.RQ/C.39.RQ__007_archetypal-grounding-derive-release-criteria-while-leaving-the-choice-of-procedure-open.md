@@ -3,15 +3,15 @@ chunk_kind: "child"
 pattern_id: "C.39.RQ"
 pattern_title: "Derive Criteria for a Method in Use"
 section_id: "C.39.RQ:5"
-section_title: "Archetypal Grounding — EC-417 Situational Criteria"
+section_title: "Archetypal Grounding — Derive release criteria while leaving the choice of procedure open"
 source_path: "FPF-Spec.md"
-output_path: "by_section/C.39.RQ/C.39.RQ__007_archetypal-grounding-ec-417-situational-criteria.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+output_path: "by_section/C.39.RQ/C.39.RQ__007_archetypal-grounding-derive-release-criteria-while-leaving-the-choice-of-procedure-open.md"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.RQ — Derive Criteria for a Method in Use"
-  - "C.39.RQ:5 — Archetypal Grounding — EC-417 Situational Criteria"
-line_start: 102105
-line_end: 102196
+  - "C.39.RQ:5 — Archetypal Grounding — Derive release criteria while leaving the choice of procedure open"
+line_start: 102448
+line_end: 102539
 dependencies:
   - "A.3.1"
   - "C.11"
@@ -21,7 +21,7 @@ dependencies:
 keywords:
 ---
 
-### C.39.RQ:5 - Archetypal Grounding — EC-417 Situational Criteria
+### C.39.RQ:5 - Archetypal Grounding — Derive release criteria while leaving the choice of procedure open
 
 **Deriving a criterion without prescribing a design.** In project EC-417 the team plans to release revised controller firmware together with a revised wiring harness from a supplier. To decide whether the change can be released, a reviewer needs to know which configuration was verified. The project’s release rules call for traceable links from each affected safety clause to the implementation and verification results, and reserve the release decision for a named human decision maker. Some changes have signed supplier evidence before integration. For others only a versioned provisional file is available then. The supplier agreement excludes confidential geometry from the AI service, which may suggest trace links. The release calendar is fixed.
 
@@ -83,7 +83,7 @@ If the team copied the links only out of habit, the reviewer could ask for the t
 
 Return to the case where nobody uses copying as a check. Change only the reviewer's access to the original. Suppose that access ends before the later review and the second copy will then be the only source of the links. Before proposing to dispense with it, find another way for the reviewer to recover the links in time. Check separately that the reviewer can still establish which verification results apply to the release (`SC-TRACE-01`).
 
-**Would either export do?** Suppose both exports copy every link. One names the configuration on each result. The other gives a key that identifies it uniquely in the relevant edition of the supplier’s index. While the reviewer has authorised access to that index and time to consult it, either can identify the configuration. Now let access to the index expire before the later review. The supplier can reuse a key in a later edition for a different configuration. Nothing else the reviewer has kept identifies which configuration the key denoted. Ask the reviewer whether identifying the configuration at the first review alone suffices. Here it must remain identifiable later. Require that ability (§4.1, step 3). The first export still provides it. The second could also qualify if the project can retain the corresponding entries and the reviewer can use them in time. The copy rule still applies.
+**Would either export do?** Suppose both exports copy every link. One names the configuration on each result. The other gives a key that identifies it uniquely in the relevant edition of the supplier’s index. While the reviewer has authorised access to that index and time to consult it, either can identify the configuration. Now let access to the index expire before the later review. The supplier can reuse a key in a later edition for a different configuration. Nothing else the reviewer has kept identifies which configuration the key denoted. Trace which decision uses the configuration and when. Here the later review also requires it. If the intended use is unclear, ask the reviewer what they will need to establish then. Require a way to identify the configuration at each necessary review (§4.1, step 3). The first export still provides it. The second could also qualify if the project can retain the corresponding entries and the reviewer can use them in time. The copy rule still applies.
 
 **Let the supplier choose between two editions of the index.** The reviewer can now consult both, but the export gives just the key. The same key denotes different configurations in the two editions. Nothing else tells the reviewer which edition the supplier used. Retaining both tables and every row of the export still loses the distinction. If the supplier can choose the edition and the reviewer can independently choose a table, choosing the wrong table defeats the guarantee. Agreeing on one table would take away the supplier’s choice. If that choice must remain open, include the edition with the key and require the reviewer to consult the matching table. This works when the reviewer can follow that instruction in time. It requires changing any rule that gives the reviewer an independent choice of table (§4.1, step 3).
 
@@ -97,7 +97,7 @@ In a [Gherkin](https://cucumber.io/docs/gherkin/reference/) acceptance scenario,
 
 Suppose the user will accept either of two assessment plans. One asks whether the learner notices an omission unaided and withholds the checklist until after the choice. The other asks whether the learner can use the checklist and supplies it before the choice. In each plan the stated aim, the timing in the instructions and the proposed conclusion must agree. Assume these are the only alternatives and all other conditions hold.
 
-Read each of the three items alone. Every item in a mismatched plan could come from an acceptable one. Instead ask one examiner to compare the aim with the instructions and another to compare the instructions with the conclusion. If both see the **same definite timing**, agreement on both comparisons carries through all three. If each can see a different revision, one might approve instructions that withhold the checklist and the other a claim based on giving it early. Establish which instructions govern this trial. To judge what the learner actually did, recover [what they had seen before choosing](https://fpf.tools/A.3.1.WT:4.1.2).
+Read each of the three items alone. Every item in a mismatched plan could come from an acceptable one. Suppose one examiner compares the aim with the instructions and the other compares the instructions with the conclusion. If both see the **same definite timing**, agreement on both comparisons carries through all three. If each can see a different revision, one might approve instructions that withhold the checklist and the other a claim based on giving it early. Establish which instructions govern this trial. To judge what the learner actually did, recover [what they had seen before choosing](https://fpf.tools/A.3.1.WT:4.1.2).
 
 When both examiners have the governing version, the timing determines the only acceptable aim and the only acceptable conclusion. That is why the overlapping checks then suffice under §4.1.1. The reasoning for choosing the timing is in [C.39.QR §5.4](https://fpf.tools/C.39.QR:5.4).
 

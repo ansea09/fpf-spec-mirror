@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.ACE.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.ACE — Architecture Characteristic Eval Programs"
-line_start: 89589
-line_end: 89832
+line_start: 89891
+line_end: 90134
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -56,7 +56,7 @@ keywords:
 
 ### C.32.ACE:1 - Problem frame
 
-Use this pattern to test an architectural characteristic, compare designs or detect deterioration. A system still gives the right answers. Why has its response time changed? Does the design still have room for the next change?
+Use this pattern to work out what to observe or derive to assess an architectural characteristic, support a comparison or detect deterioration. Start with the difference the evaluation must reveal. A system still gives the right answers. Why has its response time changed? Does the design still have room for the next change?
 
 **First move.** Take a use the design must support and the question the assessment should answer. Trace what it takes to provide that use. Compare what could fail, vary in cost or take longer, including differences between two working designs or between past and present performance. Check the project criterion and any result that might settle the question. To detect deterioration, turn the criterion into a [fitness function](https://fpf.tools/C.32.ACE:4) and see whether it would expose this loss.
 
@@ -68,7 +68,7 @@ Typical entry phrases:
 "Two methods, roles, system variants, or AI workflows need fair comparison against the same architecture characteristics."
 ```
 
-**First useful result.** Explain which observation or argument will settle the question, what could escape the check and who could act on the result. A bound can settle a limit for one design. To compare two designs, check the remaining criteria for each under comparable conditions ([§5](https://fpf.tools/C.32.ACE:5)).
+**First useful result.** Explain which observation or argument will settle the question, what could escape the check and who could act on the result. A bound can settle a limit for one design. For a comparison, find which differences still matter given what is known. Work back to an observation or argument that could distinguish them (§4, step 6). Check the conditions the comparison needs ([§5](https://fpf.tools/C.32.ACE:5)).
 
 Start with the criterion from the project criteria set (C.32.ACS) or the relevant part of a quality claim (C.25). A reading under that criterion can support a comparison, a decision or the next design attempt. Establish what follows under the rule for that use.
 
@@ -169,7 +169,7 @@ Use these steps for the question still open.
 6. **Derive the evaluation operation from the unresolved difference.** Account for any required test or independent assessment. Reuse sufficient results where allowed. For an unresolved question, work back from the criterion to something the evidence leaves open. Vary it within the conditions of use and work out the result again. Vary the workload as well as the arrangement where either can change. Look for two cases that fit the evidence so far but call for different judgements. Follow the two cases back to where they differ. Ask what trace each would leave, when you could still inspect it or which premise you could establish to rule one case out. If their traces can coincide, try a different input, an earlier observation or a bound that covers both cases. If failure could prevent recording, obtain the starting events from a source that would still register them.
 
    * For a consequence of the structure, trace the action through it. A walkthrough can reveal an obstruction. If the architecture must exclude an interaction, check whether any permitted configuration enables it, even if no run has used it. For a calculated bound give the derivation and premises. To transfer a model or simulation result to an installation, establish the correspondence the conclusion needs.
-   * For actual performance, obtain evidence of that performance. For a comparison, exercise the alternatives under conditions that expose the difference and meet the parity conditions. If the scope of the evidence is doubtful, audit how it was obtained.
+   * For actual performance, obtain evidence of that performance. When a comparison needs trials, exercise the alternatives under conditions that expose the difference and meet the parity conditions. If the scope of the evidence is doubtful, audit how it was obtained.
    * For a requirement on every admissible case, one established violation suffices to refute it. To affirm it, cover the range by evidence or argument. For a share, return to step 5 and [F.12 §6.2](https://fpf.tools/F.12:6.2) if eligibility is uncertain.
 
    **Construct a fitness function.** Specify how to obtain the value of the characteristic on the chosen subject under the stated conditions and how to compare it with the criterion. For a proposed change, do this before implementation. If the system still performs the required operation while this quality deteriorates, [would the evaluation tell the difference?](https://fpf.tools/C.41.QC:4.2) For later comparisons keep the readings and their conditions even on a pass.
@@ -178,7 +178,7 @@ Use these steps for the question still open.
 
    **When should it run?** Test the affected characteristics alongside [behaviour](https://fpf.tools/SYSE.2:4.6) on each relevant change. [Recheck which parts the result depends on](https://fpf.tools/SYSE.36:4.3). If the property can deteriorate between releases, [allow time for observation, reporting and response](https://fpf.tools/C.43:4.5.1). If the loss can disappear between observations, capture the event or limit the claim.
 
-   Use a test for a stated expectation or constraint. For an actual evaluation identify each evaluating System at the claimed scale (A.13) and establish the Work from its history, Method, extent and containing System (A.15.1). Establish any commissioned personal contribution or independent assessment on its own terms. Use `evaluationWorkAttributionRefs` for precise assignment attribution and an operation-application relation only when its predicate applies.
+   Use a test for a stated expectation or constraint. For an actual evaluation identify each evaluating System at the claimed scale (A.13) and establish the Work from its history, Method, extent and containing System (A.15.1). Establish any commissioned personal contribution or independent assessment on its own terms. For a claim of independent judgement or design, distinguish the choices supplied from those the participant had to make. Recover what help they had before each choice and how they justified their decision (§5). Use `evaluationWorkAttributionRefs` for precise assignment attribution and an operation-application relation only when its predicate applies.
 7. Specify what the recipient needs to establish or decide. Establish the reading, range or qualitative finding on its own scale. To rank designs or find a trade-off front, [compare them](https://fpf.tools/A.19.CPM:4) under the applicable preferences. Show where the comparison leaves alternatives incomparable. Compare the reading separately with the [operating limit and the prediction](https://fpf.tools/A.4:4) for this design. A pass can refute a predicted bound. Recheck its premises before relying on it again. For a proposed addition, work back from the limit. What margin must the existing design leave under the same conditions? Which interactions could invalidate simple addition?
 8. Trace a proposed improvement to the parts, people and resources it would change. Follow those changes into their other uses. For each use at risk, check the effects under the same proposed design. Compare them with any prediction and check each applicable limit separately. Retain the grounds for any risk you set aside. Keep all binding conditions in force when ranking eligible designs.
 9. **Which decision should we revisit?** First check whether a change in how we observe or compare could account for the difference. If performance fell short of the limit or prediction, test whether the implementation followed the architectural decision. Where it departed, compare with a conforming implementation under comparable conditions if you can. Account for any other differences that could explain a recovery. Where you cannot make the comparison, distinguish the departure you found from its possible effect. If a compliant implementation still falls short under the assumed conditions, revisit the prediction and the decision. A departure can also mask an inadequate design. If the circumstances have changed, reconsider the intended use and criterion. [Choose a repair](https://fpf.tools/C.32.FAIL:4) on the grounds that survive ([§5](https://fpf.tools/C.32.ACE:5)).
@@ -210,7 +210,7 @@ Return to the single lookup without the extra step. If the request instead takes
 
 If the comparison asks whether a learner can design a review, determine which criteria, alternatives and checks the teaching material already supplied. For independent design, check what an earlier attempt and the record of help already establish. For a new assessment, give the learner the work and the commission, leaving the design choices under assessment open. Obtain the learner’s proposal before suggesting what to look for or showing others’ designs. Establish which choices the learner made and on what grounds. Choosing correctly among supplied alternatives can demonstrate their use. A design the learner developed and justified, with its available help recorded, provides evidence for that part of the design claim. The three Method variants in the evaluation alone establish no learning effect.
 
-**Can the workflow refresh its evidence?** Two AI workflows with different tool access answer the same tasks correctly from the same records. Both could be using old copies. For a task whose answer depends on a record, give each workflow the same permitted revision that changes the warranted answer. Compare what each can retrieve and use in the time allowed (§4, step 6). If the result changes, check which source it actually used before crediting the update. This comparison leaves latency across the workload, control over tool use and rollback to their own checks.
+**Can the workflow refresh its evidence?** Two AI workflows with different tool access answer the same tasks correctly from the same records. Both could be using old copies. Trace each workflow’s access, retrieval rule and use of a record through to the answer due. Could a permitted revision change the warranted answer while everything available to the workflow by then stayed the same? That would defeat a guarantee. To establish actual use, check existing retrieval and decision records. If that question still matters and remains open, compare responses to the same consequential revision made available through each workflow’s usual source under comparable conditions (§4, step 6). Trace which version each actually used before crediting the update. This comparison leaves latency across the workload, control over tool use and rollback to their own checks.
 
 **Hospital escalation.** A hospital escalation team has ACS rows for decision latency, accountability clarity, and evidence custody. Any source “role continuity” or “role-boundary” criterion first goes through `E.10.ROLE` and `C.32.ACS`, which binds the exact subject and predicate—such as continuity of assignment occurrences and their holder Systems, or a boundary among exact participant relations. ACE evaluates two recovered architecture variants under the same incident scenarios and handoff evidence window. Test the required staffing coverage and safety constraints in both, including any shift change that could leave an escalation unattended. The result can feed comparison or the next synthesis pass; staffing choice remains with the receiving decision pattern.
 
@@ -226,7 +226,7 @@ Use C.32.ACE to frame the architecture evaluation, using its local record when u
 | `CC-ACE-2` | Every eval names evaluated candidates, bearers, or selected structures. |
 | `CC-ACE-3` | Purpose, scope, eval operation, trigger mode, result form and run conditions are recoverable; parity is established when the receiving inference depends on it. |
 | `CC-ACE-4` | Measurement claims require `C.16`; composite quality claims require `C.25`. |
-| `CC-ACE-5` | Before receiving work relies on an eval result, its missing-data treatment and material proxy risks are understood, with relevant constraints and counter-characteristics protected. |
+| `CC-ACE-5` | Before relying on the result, check what follows under the rule for missing data. Could an improvement in the indicator hide a loss in use? Apply the constraints and check the other characteristics at risk (§4, steps 4–8). |
 | `CC-ACE-6` | Source-side "fitness function" wording retains its source meaning; any FPF object or claim is identified by the operation, expression or relation meant. |
 | `CC-ACE-7` | A check or test is admitted only as one eval operation when an expectation or hard constraint is being inspected. |
 | `CC-ACE-8` | The eval result does not select, decide, certify, or carry an architecture-adequacy claim by itself. |

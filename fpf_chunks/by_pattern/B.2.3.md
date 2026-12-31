@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.2.3.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.2.3 — Meta-Holon Transition With Episteme Result"
-line_start: 50011
-line_end: 50260
+line_start: 50280
+line_end: 50529
 dependencies:
   - "A.1"
   - "A.10"
@@ -51,7 +51,7 @@ Keep grounding, viewpoint, view, publication, source use, representation, eviden
 
 **What goes wrong if missed.** A catalogue, literature review, dashboard, model repository, or vocabulary is called a new theory without claim-graph reidentification; or a new episteme whole is treated as a pile of publications.
 
-**What this buys.** The practitioner can recognize B.2's candidate as an episteme under C.2.1 and distinguish that result from its publication, use, and assurance claims.
+**What this buys.** You can find which premises and interpretation the recipient needs for a conclusion and what a shorter account must keep when those premises change (§4.1). You can also test whether B.2’s candidate constitutes one episteme under A.1 and C.2.1. Publication, use and assurance need their own grounds.
 
 **Not this pattern when.**
 
@@ -269,7 +269,7 @@ B.2 governs whole reidentification and C.2.1 governs episteme identity. A change
 
 FPF distinguishes the ClaimGraph in C.2.1 constitution from its representation, evidence and sources (:4.2). A named consolidation of theories invites the test in :4.1. State the scope of the synthesis and recover currentness, evidence and maintenance conditions as the use or a binding rule requires.
 
-For example, the finite base construction in C.40:4.2.3 preserves all attainable selections under given permissions. To infer what remains after a change of permissions in :5.2, we need the distinctions available to the performer at each step. To check the model against an operating platform see B.2.2:4.5–5.2.
+An account can preserve every answer today and lose the grounds for answering after a revision. Try the same allowed change in two accounts that the shorter version would present alike (§4.1). For example, the finite base construction in C.40:4.2.3 preserves all attainable selections under given permissions. To infer what remains after a change of permissions in :5.2, we need the distinctions available to the performer at each step. To check the model against an operating platform see B.2.2:4.5–5.2.
 
 For publication and reader views use `CC-B2.3-4`. To trace reliance on a source in a case such as the doctrine in §5.1, see A.10 §§4.4–4.5.
 

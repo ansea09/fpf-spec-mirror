@@ -6,12 +6,12 @@ section_id: "C.39.MF:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MF/C.39.MF__010_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.MF — Choose and Reopen a Method Development Focus"
   - "C.39.MF:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 101238
-line_end: 101247
+line_start: 101581
+line_end: 101590
 dependencies:
   - "A.15.6"
   - "A.3.1"
@@ -29,5 +29,5 @@ keywords:
 | “These methods are our family.” | Use a local grouping unless governed membership is independently established. |
 | “The tracker shows the real process.” | Recover what the recorded claims concern and their coverage and loss; a tracker label establishes neither a Method nor a view. |
 | “Several contributors imply one composite.” | Establish the relations for a claim about an existing composite. Use B.1.5.CM to investigate or design a proposed whole when that is the question. |
-| “Choose the smallest item.” | Compare the contribution and full burden of the plausible focus options; retain the dependencies needed for the receiving result. |
+| “Choose the smallest item.” | Compare the contribution and full burden of the plausible focus options; try them together too. For each feasible plan list what it needs permission to change. A small local adjustment can depend on reopening another choice (§4.1). |
 

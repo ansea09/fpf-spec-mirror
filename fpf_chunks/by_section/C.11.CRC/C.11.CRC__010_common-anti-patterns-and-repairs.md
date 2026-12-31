@@ -6,12 +6,12 @@ section_id: "C.11.CRC:8"
 section_title: "Common Anti-Patterns and Repairs"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.CRC/C.11.CRC__010_common-anti-patterns-and-repairs.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.11.CRC — Configuration-Relative Contribution Comparison"
   - "C.11.CRC:8 — Common Anti-Patterns and Repairs"
-line_start: 64876
-line_end: 64887
+line_start: 65149
+line_end: 65160
 dependencies:
   - "A.1.CSD"
   - "A.10"
@@ -46,11 +46,11 @@ keywords:
 
 | Anti-pattern | Repair |
 | --- | --- |
-| Candidate value is constant across configurations | Name `S0`, interactions, horizon, and affected Systems. |
-| Average benefit chooses the next element | Preserve result and resource coordinates and return the comparison to the governing choice Method. |
+| Candidate value is constant across configurations | In each starting configuration, trace what the change would add or displace for those affected over the same period. Check which other contributions must be available together (§4, steps 2–7). |
+| Average benefit chooses the next element | Compare feasible plans with and without the next addition, including other uses of the same resources (§4.2). Return the differences in results and costs to whoever must choose. |
 | Derivative times step equals finite contribution | State smoothness region and remainder or perform the finite comparison. |
 | A solver multiplier is taken as the value of an asset | Establish which change in the optimum the multiplier measures or bounds, then compare feasible configurations for the proposed intervention. |
 | Functional stationarity proves physical optimality | Establish the physical/domain claim and its required sufficiency and validation grounds. Use `C.29` when the mathematical correspondence or its transfer limits remain unresolved. |
 | Variational inference is calculus of variations or “learning” | Recover the target distribution, approximation family, objective, returned approximation, and diagnostics. |
-| More information is already more capability or value | Treat information as a decision input and test the target result separately. |
+| More information is already more capability or value | Compare what the recipient could still do after each report with what they could do without the inquiry (§4, step 8). Establish any actual gain separately. |
 

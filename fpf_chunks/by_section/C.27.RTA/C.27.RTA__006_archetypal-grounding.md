@@ -6,12 +6,12 @@ section_id: "C.27.RTA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27.RTA/C.27.RTA__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.27.RTA — Relate the Timing of Work across a System and Its Creators"
   - "C.27.RTA:5 — Archetypal Grounding"
-line_start: 76688
-line_end: 76741
+line_start: 76965
+line_end: 77018
 dependencies:
   - "A.1.STM"
   - "A.15.8"
@@ -86,7 +86,7 @@ The operator can arm a timer at the start to issue the stop at second 3. Whether
 
 #### C.27.RTA:5.3 - What started the preparation?
 
-An AI agent requests a result. Two seconds after the request, the agent starts preparing for the reply. One rule starts preparation two seconds after every request. Another starts one second before the predicted reply, currently expected after three seconds. Both rules can fail if the agent loses the signal that it sent the request. Replay the same request with the same intention and no reply for at least six seconds. Change only the forecast from three to five seconds. The first rule still gives two seconds. The second now gives four. Observe when preparation starts. If replies begin arriving earlier in service, the fixed delay may need shortening. With the second rule, first check whether the forecast has changed and reaches the agent in time.
+An AI agent requests a result. Two seconds after the request, the agent starts preparing for the reply. One rule starts preparation two seconds after every request. Another starts one second before the predicted reply, currently expected after three seconds. Both rules can fail if the agent loses the signal that it sent the request. Consider the same request with the same intention and no reply for at least six seconds. Change only the forecast from three to five seconds. The first rule still gives two seconds. The second now gives four. For the rules as stated this establishes where they disagree. To identify the rule used, look for comparable records with the revised forecast available in time. If that question remains material and open, a controlled replay can show when preparation starts under those conditions. If replies begin arriving earlier in service, the fixed delay may need shortening. With the second rule, first check whether the forecast has changed and reaches the agent in time.
 
-Who did the predicting? A service may schedule the preparation while the neural model never receives the forecast. For a person, vary the timing they have learned to expect and check for preparation before the event. Behaviour alone may leave the neural mechanism open. Return to [§4.5](https://fpf.tools/C.27.RTA:4.5) to separate the intention, the prediction and the response to feedback.
+Who did the predicting? A service may schedule the preparation while the neural model never receives the forecast. For a person, compare preparations before the event on occasions with different established expectations of timing. Use existing evidence first. Vary the expected timing only if the predicted differences would resolve a remaining question about behaviour. Behaviour alone may leave the neural mechanism open. Return to [§4.5](https://fpf.tools/C.27.RTA:4.5) to separate the intention, the prediction and the response to feedback.
 

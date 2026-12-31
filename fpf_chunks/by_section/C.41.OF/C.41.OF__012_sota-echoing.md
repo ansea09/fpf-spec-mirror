@@ -6,12 +6,12 @@ section_id: "C.41.OF:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.OF/C.41.OF__012_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.41.OF — Fit a Checklist to Its Occasion of Use"
   - "C.41.OF:11 — SoTA-Echoing"
-line_start: 109234
-line_end: 109245
+line_start: 109577
+line_end: 109588
 dependencies:
   - "A.15.8"
   - "C.41"
@@ -24,7 +24,7 @@ keywords:
 
 Which support and observation arrangement makes truthful checking attainable at worthwhile cost? **Adapt** situated design, assisted trial and subsequent ordinary use, drawing on Atul Gawande's historical pause-and-redesign cases in *The Checklist Manifesto* (2009) and [Anthropic's long-running-agent arrangements](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents). The alternatives are an additional reminder using existing support, integration into the working environment, and continued assisted or directly observed use. Choose by the missing input: a cue for an unnoticed but attainable check, access or tooling for an unobtainable observation, and assistance for an interpretation or capability difficulty.
 
-**Adapt** Anatoly Levenchuk’s *Methodology* (R7, ch. 5, instructions for putting a checklist into use) and *Systems Management* (R10, ch. 9, visual management). Put the questions in the performer's own tools and make results available to those who need them. In §§4.2–3 and §5, try a first entry together when that can expose an obstacle. A nearby reminder cannot remedy missing access. Anthropic's agents could pass component tests yet miss a failure visible in actual use. Apply the same question about access to the needed observation after a restart. This demonstration leaves comparative effectiveness open.
+**Adapt** Anatoly Levenchuk’s *Methodology* (R7, ch. 5, instructions for putting a checklist into use) and *Systems Management* (R10, ch. 9, visual management). Put the questions in the performer's own tools and make results available to those who need them. In §§4.2–3 and §5, first trace what the user can reach, infer and report in time. Try an entry together if the interaction could reveal a difficulty that still matters. A nearby reminder cannot remedy missing access. Anthropic's agents could pass component tests yet miss a failure visible in actual use. Apply the same question about access to the needed observation after a restart. This demonstration leaves comparative effectiveness open.
 
 R7 also calls for supervision to catch omissions concealed by filling in the list after the fact. **Adapt** that advice in §4.3. Follow the check through to the decision it should affect. A supervisor who sees only the finished record may miss the same omission. Keep required supervision available and judge the need for further observation by the difference it could reveal and the chance to act on it.
 

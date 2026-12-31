@@ -6,12 +6,12 @@ section_id: "C.32.P2S:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.P2S/C.32.P2S__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.P2S — Problem-to-Structure Architecturing Unfolding"
   - "C.32.P2S:4 — Solution"
-line_start: 88737
-line_end: 88894
+line_start: 89039
+line_end: 89196
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -57,7 +57,7 @@ Use the analogy with `E.18.1` P2W narrowly. A P2W use carries an accepted proble
 
    If all you have is a complaint, inconsistency or opportunity, try the intended use against what is available or proposed. If you have only a new means, trace one effect it could have and look for work that could benefit (A.3.1 §4.1). Locate a difficulty in doing or justifying the work, or a possibility worth pursuing even after success. State what would demonstrate the gain. Use C.22.2 and cite the resulting `ProblemCard` episteme when it becomes the accepted input. If an actual Problem is claimed, cite an independently obtaining C.22.PFR `ProblematicForRelation`; the card and its fields create no such occurrence.
 
-   If the outside-use or system basis is absent, recover the missing contribution before continuing with P2S: use A.1.STM:4.1–4.3 for an unsettled common SoI and the local subject's connection to its use, and the applicable recognition or problem pattern for its own question. Preserve an adequate shared basis and the independently useful local answers.
+   If a choice depends on an outside use or a system account you still lack, recover the missing contribution before relying on that choice: use A.1.STM:4.1–4.3 for an unsettled common SoI and the local subject's connection to its use, and the applicable recognition or problem pattern for its own question. Preserve an adequate shared basis and the independently useful local answers.
 2. Recover the described holon after the outside-use and boundary hypotheses are visible. State the architecture question and intended use, plus ClaimScope or qualification window when either changes the answer. Then recover candidate or selected structure kinds, selected structures when available, and architecture characteristics. Use C.30 for the grounded architecture claim, C.32.HCS for starter characteristic heads, C.32.ACS for project criteria rows, and C.25 when a composite quality family is current.
 3. What remains uncertain about the arrangement? How could it affect the finding, the proposal, their grounds or the next action? Identify the unknown structure kinds, internal composition, bearers, interfaces, allocations, variation points or constraints, and distinguish them from expected structures. Take a conclusion or action the recipient needs. Work back to a connection, allocation or operating condition it depends on. Try a different one that still fits everything the account tells the recipient (C.30.AD §4.3). Work out what they could then conclude, justify or do. Trace the difference back to the underlying records or arrangement. Was it left out, or has it yet to be established? Add a return to stronger inspection when an omitted distinction can change that use.
 4. For each required operation trace what has to be available, where, when and under what conditions. Compare those needs together with the contributions the participants, their equipment and earlier operations can supply. Where a gap appears, try another path, capacity, placement or handoff. If there is no path yet, use C.32 §4, step 4 to propose one. Where the current design works, try the changes in use the project asks it to support. Use the differences to propose designs, principles to try and constraints to check. The problem or a source can reveal a missing connection as well as suggest a change to an existing one. Name the structure affected or still unknown, the characteristic at stake, intended gain, known loss and claim to support. Use construction and comparison to settle what you can. Identify what still needs investigation.
@@ -97,7 +97,7 @@ To explain the search, identify the design question and what was open to the des
 
 For each actual architecture involved, name the C.30 holon, obtaining `ArchitectureRelation` and selected `U.Structure`. Use an `ArchitectureClaim` for modal content. A claim relating two architectures requires both accounts. When seeking a remedy, consider changing the source of the constraint, the architecture it constrains or both. Where the intended use permits a mismatch, state its limit and what would reopen the correspondence question or the decision.
 
-#### C.32.P2S:4.1 - P2S Unfolding Structure Block
+#### C.32.P2S:4.1 - Which choices remain open as the design develops? The P2S Unfolding Structure Block
 
 Use this local block to explain which designs and later actions are still possible and what a new observation could change. Start with the change someone wants to make. Test each proposal against the intended use and the limits already in force. Trace what adopting it would commit the participants to and which choices each could still make later. Show what would still be possible given the evidence and authority available then (A.22.CGUS §4.1). Represent these dependencies as one constraint-governed unfolding structure when the question calls for it. `P2SUnfoldingStructureBlock` is an architecture-facing local `A.22.CGUS` `U.Structure` specialization block defined here for problem-to-structure architecturing use. That `U.Structure`, the project-local P2S architecturing transformation flow, the P2S method, and the flow-card episteme remain distinct.
 
@@ -123,7 +123,7 @@ P2SUnfoldingStructureBlock:
   e18TransformationFlowUnfoldingRefs[]?:
   descriptionRefs[]?:
   nextReceivingAction: next action supported by the problem-to-structure result; apply a decision, description, Work, transformation, production, or feedback pattern when its claim is current
-  stopOrReturnCondition: reopen when the problem, constraints, candidate structure, or actual feedback changes
+  stopOrReturnCondition: say what settles the question and which changes to the problem, constraints, candidate structure or feedback could affect the answer, its grounds or the next action
   blockedOverread?: include only when F.19's plausible-reader test justifies this blocked reading
 ```
 
@@ -187,5 +187,5 @@ Stop conditions:
 - return the adopted project architecture decision under `C.32.PAD` for a decision commission. When the project owes a change in use, carry that decision into the work and evidence the change requires;
 - stop at `A.3.1` for Method identity or `A.3.2` for `MethodDescription` membership, or at the A.15 family when the current question is method-work alignment, work planning, readiness, or performed work;
 - use `C.16`, `C.25`, `C.32.ACE`, `E.23` or `G.11` for a current measurement, quality-bundle, eval, improvement or currentness-refresh question; use `C.29` when mathematical representation choice, transfer or reliance remains unresolved;
-- reconsider P2S only when a later subject assertion establishes architecture pressure that changes candidate structures, expected structures, actual structures, selected structures, or the stronger-structure inspection condition.
+- Reconsider the affected steps when a change in use, constraints, design or feedback could alter the conclusion, its grounds or what someone should do next. Check whether you need to change a structure, inspect it more closely or revise what you expect of it (§4, steps 3 and 11).
 

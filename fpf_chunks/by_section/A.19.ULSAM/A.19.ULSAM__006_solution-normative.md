@@ -6,12 +6,12 @@ section_id: "A.19.ULSAM:4"
 section_title: "Solution (normative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.ULSAM/A.19.ULSAM__006_solution-normative.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19.ULSAM — Unified Lawful Scale Aggregation Mechanism"
   - "A.19.ULSAM:4 — Solution (normative)"
-line_start: 44084
-line_end: 44180
+line_start: 44353
+line_end: 44449
 dependencies:
   - "A.19.CPM"
   - "A.19.SelectorMechanism"
@@ -122,7 +122,7 @@ An argument's **bindingPredicate** holds when that application uses the resolved
 - **Identify the fold and its governing conditions.** The fold is the aggregation rule; ΓFoldRef identifies the selected rule. `GammaFoldSlot` MUST be resolvable to `CGSpecSlot.Γ_fold` routing or a pinned override. A calculation can still have occurred without that citation, but its conformance and reuse basis remain unresolved until the rule is recovered.
 - **Comparability of the inputs.** If the fold needs normalized readings, recover them and what normalization preserves. Where needed, apply UNM upstream to available source readings and cite the effective pins in Audit. UNM cannot supply a missing observation.
 - **Keep separate measures when sufficient.** If separate measures answer the receiving question, keep them separate. Check independently whether an aggregate is also due. Use `CPM` for a needed comparison and `SelectorMechanism` for a needed selection, under their declared partial-order and set-return rules. A fold can discard distinctions; state which distinctions the declared fold preserves and loses.
-- **Recover the actual contributors.** The bound input and the selection rule used in the calculation may already establish which entries the application folded. Use the optional ContributorSet output when it supplies needed recoverability. Recover the specified operands from the grouping and selection. To find which entries attained a reported maximum, compare the admitted values with that maximum, allowing for ties. Which records the implementation actually accessed requires execution evidence. Count by the identity and multiplicity the quantity requires (§5). Any ordering, multiplicity or weight consumed by the fold must be declared in its grouping basis or rule. Excluding a contributor may change a total into a partial total; retain that distinction in the result instead of treating missing input as zero.
+- **Recover the actual contributors.** The bound input and the selection rule used in the calculation may already establish which entries the application folded. Use the optional ContributorSet output when it supplies needed recoverability. Recover the specified operands from the grouping and selection. Trace each entry to what it contributes. Check for omissions and for contributions represented more than once (A.9 §4). To find which contributors attained a reported maximum, compare the values actually folded with that maximum, allowing for ties. Which records the implementation actually accessed requires execution evidence. Count by the identity and multiplicity the quantity requires (§5). Any ordering, multiplicity or weight consumed by the fold must be declared in its grouping basis or rule. Excluding a contributor may change a total into a partial total; retain that distinction in the result instead of treating missing input as zero.
 - **Time-fold is a specialization, not a loophole.** The base ULSAM declares `Γ_timePolicy` and allows time-fold only via explicit windowing policy. If a project needs an explicit `FoldTime_Γ` operator, declare it with its additional operation and arguments, preserve inherited meanings and test the claimed extension under A.6.1 §4.8. The local `⊑⁺` label alone establishes no preservation result.
   - Use the suite lexicon token `GammaTimeRuleSlot` for the additional windowing rule input; do not overload `GammaFoldSlot` or invent a generic context input to carry time semantics.
 

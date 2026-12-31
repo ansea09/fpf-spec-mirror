@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19 — CharacteristicSpace: Coordinates, State Predicates and Dynamics Hook (A.CHR‑SPACE)"
-line_start: 40262
-line_end: 40681
+line_start: 40531
+line_end: 40950
 dependencies:
   - "A.10"
   - "A.15"
@@ -60,7 +60,7 @@ keywords:
 
 ### A.19:0 - First use: choose the coordinates and decide whether to add a state predicate
 
-Begin with the conclusion or action for which someone needs the space. Identify the subject. Which facts does the rule or argument for that conclusion or action depend on? If the grounds are unclear, ask a practitioner to show how they would reach the conclusion or choose the action in the work at hand. For a joint result, trace the required contributions, transfers and shared constraints in the design or the work (C.39.SA §4). Try changing what the conditions of use leave open. Which differences could change the answer or its grounds? Propose characteristics that would reveal them (A.17). When the question concerns a whole, a part, or their interaction, decide which of those subjects each proposed Characteristic describes. A total can answer a question about the whole while leaving the distribution among its parts undetermined. If the question relates several kinds of holon, choose the relevant span of parts and wholes for each kind. Decide what the model at each scale must distinguish. To explain a relation between scales or a joint result, identify what connects the models and which conditions must hold across them. A model of each part can suffice for a local decision while omitting a condition on their joint operation.
+Begin with the conclusion or action for which someone needs the space. Identify the subject. Which facts does the rule or argument for that conclusion or action depend on? If the grounds are unclear, trace the conclusion back through its premises or the action to what must make it possible and appropriate. Use the applicable rules, design or records of the work. If a link is still missing, ask a practitioner how they would justify that step and check the proposed grounds. For a joint result, trace the required contributions, transfers and shared constraints in the design or the work (C.39.SA §4). Try changing what the conditions of use leave open. Which differences could change the answer or its grounds? Propose characteristics that would reveal them (A.17). When the question concerns a whole, a part, or their interaction, decide which of those subjects each proposed Characteristic describes. A total can answer a question about the whole while leaving the distribution among its parts undetermined. If the question relates several kinds of holon, choose the relevant span of parts and wholes for each kind. Decide what the model at each scale must distinguish. To explain a relation between scales or a joint result, identify what connects the models and which conditions must hold across them. A model of each part can suffice for a local decision while omitting a condition on their joint operation.
 
 **Choose the coordinates.** For each proposed slot, try leaving it out. If the user already compares or calculates something, try doing it with the remaining coordinates. For a new use, walk through the work with that slot hidden. Vary its value as far as the remaining facts allow and trace what the user could still establish or do (A.3.1 §4.1). If you can do without that slot, try the remaining set before dropping another. Two readings may each supply the same missing fact. To check the collection, hold all the proposed coordinates fixed. Look for two configurations possible in the intended use that agree on every coordinate yet call for different conclusions or different grounds. If you find them, trace the difference back to a property or relation that would settle the question. Include it in the account or narrow the use. An applicable rule can also establish directly that the retained coordinates suffice. Specify each chosen Characteristic, its subject or input roles, its Scale and admissible values. Shared constraints can make combinations of individually admissible values unreachable.
 
@@ -302,7 +302,7 @@ If a normalization use also spans different reference schemes or planes, keep th
 
 **Inspectability.** Each normalization instance used for comparison is recoverable through its A.19.UNM declaration. C.16 governs measurement and calibration backing. When values differ in scale, reference scheme, or plane, keep the normalization, any independently obtaining semantic Bridge with its separate use claim, any applicable plane relation, and their limitations explicit.
 
-> **Mnemonic:** Never compare before both values are carried into the same well-typed space; never claim the same predicate, scope, plane, or window merely from matching labels.
+> **Mnemonic:** Compare in one space. If you mapped the values, could the same images hide a different answer about the originals (§5.2.1.2)? Check the predicate, scope, plane and window separately, even when the labels match.
 
 ##### A.19:5.2.3 - Predicate-use and state-assertion boundary
 
@@ -357,7 +357,7 @@ For Pump #37, the available tuple of Coordinates is `(72 °C, 315 kPa)`. The reu
 
 Both limits on temperature hold and 315 exceeds 300, so the predicate is true in the declared space. The verdict alone leaves the exact readings open. Before using a display marked `ready` to infer the inequalities, trace the label to the tests it actually runs and the signals they read. Use the instrument assignments for that run to check the pump, the measuring points and the period each signal covers. A sensor on the casing can read 72 °C even when the coolant at the outlet is outside the band. Separate readings taken on either side of a restart may never have held together. Suppose the operating decision also requires a minimum flow and two allowed configurations at those temperatures and pressures give flows on opposite sides of that minimum. The tuple cannot settle whether the flow is sufficient. If every other prerequisite is met and the operating rule says to run the pump exactly when `ready` is true and the flow meets the minimum, the two configurations call for different actions. The team can retain a flow coordinate or supply a relation that settles the flow condition for this use. The original temperature and pressure test stays usable for the question it answers. With partial readings, try the same test on the states that could have produced them. A confirmed pressure of 295 kPa rules out `ready` even if the temperature is unknown. At 315 kPa a temperature of 72 °C would qualify and 81 °C would not. If both are possible, the pressure alone cannot settle the claim. If no state could give the readings together, check the readings and the model before reporting a verdict.
 
-**More coordinates.** A pump condition may add vibration or calibration Coordinates to the two-slot example. Add each slot only with its Characteristic, subject/input signature, Scale, and value domain; then extend the predicate explicitly.
+**More coordinates.** For each additional slot declare its Characteristic, subject/input signature, Scale and value domain. To keep testing the original condition on a richer description, project onto the original slots (§§5.2.1.1, 5.3). If the condition itself now depends on vibration or calibration, state the additional test and how it changes which pump states qualify.
 
 **Episteme evaluation.** A method-description review uses clarity, evidence recoverability, source currentness, and relation precision coordinates. A.19 supplies the declared characteristic space; the evaluation pattern contains the defining content for the stop condition, rating interpretation, and improvement decision. If a reviewer needs to check a particular claim, hold the ratings fixed and try changing which claim the cited evidence supports. If that changes what the reviewer can establish, retain the claim-to-evidence link or limit the rating to the question it answers.
 
@@ -407,11 +407,11 @@ _The following are common modeling mistakes (“anti-patterns”) related to mea
 
 -   **“Same label ⇒ comparable.”**
     ✗ Assuming two `Ready` labels or two same-named coordinates are comparable across different reference schemes or planes.
-  ✓ Normalize into one declared target space. Cite an F.9 Bridge only when its predicate obtains between two F.17 local senses, state the bounded-use claim and reliance separately, and cite the applicable plane relation for a ReferencePlane crossing. Let CPM state the comparison scope, comparator, plane, and window.
+  ✓ Recover what each label means and the inputs it uses. For the same test, check the complete predicate (§5.1.8). Compare directly if §5.2.2.1 applies. Otherwise establish a common space by normalization and check which comparisons survive (§5.2.1.2), or state what basis is missing. Cite an F.9 Bridge only when its predicate obtains between two F.17 local senses, state the bounded-use claim and reliance separately, and cite the applicable plane relation for a ReferencePlane crossing. Let CPM state the comparison scope, comparator, plane, and window.
 
 -   **“Compare before common-space mapping.”**
     ✗ Comparing values directly across different scales, e.g. _Drift\_A = 5°C vs Drift\_B = 5°F_ as if they were the same.
-  ✓ **Normalize to common units first:** for drift expressed as a temperature difference, use ΔT_C = ΔT_F × 5/9. For absolute temperature values, apply the Fahrenheit-to-Celsius **NormalizationMethod** _m_(T_F) = (T_F - 32) × 5/9. Then compare the converted values of the same declared Characteristic. Always **normalize into one space** before comparing magnitudes.
+  ✓ **Identify what was measured before converting.** Choose a mapping for that Characteristic and check that it preserves the comparison you need (§5.2.1.2). For drift expressed as a temperature difference, use ΔT_C = ΔT_F × 5/9. For absolute temperature values, apply the Fahrenheit-to-Celsius **NormalizationMethod** _m_(T_F) = (T_F - 32) × 5/9. Then compare the converted values of the same declared Characteristic.
 
 - **“Checklist = method sequence.”**
   - Wrong: `Ready` means “do Step 1, then Step 2.”
@@ -426,7 +426,7 @@ _The following are common modeling mistakes (“anti-patterns”) related to mea
 - C.27 may flag: a rate or rate-change claim that needs base characteristic, scale and unit, time base or sampling window, transformation or finite-difference method, evidence, and admissible use.
 - A.19 governs CharacteristicSpace and Coordinate discipline; C.16 governs measurement construction and backing.
 - Non-admissible use: words such as velocity, acceleration, throughput, cadence, or recovery speed do not by themselves establish a Characteristic, Scale, or measurement method.
-- Use boundary: when the interpretation governs the claim, cite `baseCharacteristicRef`, the relevant measure reference, sampling window, construction method such as `DHCMethodRef`, and the C.16 measurement or construction relation reference; C.27 does not define a parallel measurement system.
+- Use boundary: when the interpretation governs the claim, cite `baseCharacteristicRef`, the relevant measure reference, sampling window, the method used to derive the rate or its change, and the C.16 measurement or construction relation reference. For a discipline-health reading, use `DHCMethodRef` for its measurement specification (C.16 §5.2, C.21); C.27 does not define a parallel measurement system.
 
 **A.19.ECS object-under-improvement evaluation construction relation.**
 

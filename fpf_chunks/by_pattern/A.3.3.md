@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.3.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.3 — U.Dynamics: State-Space and Transition-Law Episteme"
-line_start: 13830
-line_end: 14184
+line_start: 13997
+line_end: 14351
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -54,7 +54,7 @@ keywords:
 
 Use this pattern when you need a reusable account of how a subject's state can change: which differences the state must retain, the law relating earlier and later state, and the conditions in which that law applies.
 
-**First useful move.** Name the changing subject and the question. From a graph or equation, trace one value to what it represents, how it was specified or how you could infer it (§4.4). Work through one possible change. If the question concerns observations, what could one observe, on which subject and when (§4.7)? If the state and law are already available, state their meanings in one ordinary sentence; otherwise construct them through :4.4.1. For example: “In this two-substance mixture, the remaining masses in kilograms change from (a,b) to (a/2,b/4) after each treatment cycle; the instrument reports a+b.” The first question is whether the observed total contains enough information to predict the next total. Section 5.6 works out the answer.
+**First useful move.** Name the changing subject and the question. If you have a graph or equation, trace one value to what it represents and how it was specified or could be inferred. If the state and law are known, say what can change and how. Otherwise construct them in §4.4.1. Work through one possible change. For an observation, trace what is measured, on which subject and when (§4.4). Could the same reading allow different predictions under the same law and inputs? Section 5.6 shows this test for a measured total.
 
 If the ordinary statement is sufficient for the current comparison, stop. Add the observation, calibration or assurance account when the receiving use needs it. Before making a prediction, conformance or gate-use claim, name the applicability window and any observation relation that use requires; stop that use if a required condition is unavailable.
 
@@ -175,7 +175,7 @@ Topology, geometry, aggregation or coordinate transformations are supplied over 
 
 `observationRelation` specifies how the model connects its state to the observed quantity. Start at the instrument or record. Locate what it samples, when it samples and how the reading is formed. Trace each input needed to form the reading at that time to what the model state retains. Check whether the same model state permits different readings, for instance after different histories. For a moving average, identify the samples still in the window. Can you recover their mean from the state? To update an equally weighted mean over a fixed number of samples, you may also need the value about to drop out. If the reading can vary at the same state, allow for that uncertainty or supply the missing information. For a deterministic observation, give the map `y = h(x)`, where `x` is the model state and `y` the observed quantity. Identity observation (`h(x) = x`) is allowed only when the claim says the state coordinate is directly observed.
 
-When proposing an exact deterministic one-step law on measured or aggregated coordinates, check whether two admitted states with the same current values of those coordinates, time and inputs can give different next coordinate values. Such a pair disproves that proposed law. Section 5.6 shows how to recover the missing predictive information or give a bounded answer.
+When proposing an exact deterministic one-step law on measured or aggregated coordinates, check whether two admitted states with the same current values of those coordinates, time and inputs can give different next coordinate values. Such a pair disproves that proposed law. Compare the missing information with what another observation or an available history could supply. A bound over the states still possible may suffice (A.3.3.PI §§4.2–4.4). Section 5.6 shows these alternatives for a measured total.
 
 For a stochastic one-step law on aggregated coordinates that is to hold from every admitted start, compare the distributions of the **next aggregate** from each state in a group at the same time and inputs. If those distributions differ, the current aggregate omits predictive information. Retain a more informative state, condition a distribution over hidden states on the available history, or use a bound sufficient for the question. Equality for every merged group supports the aggregated one-step law under those conditions; longer use must preserve the later outputs and conditions it needs. If the question concerns a separate readout, apply its observation rule and compare the resulting distributions for that question. Section 5.8 separates this question from long-run averaging.
 
@@ -365,7 +365,7 @@ The question to be answered determines which differences the model must retain. 
 
 ### A.3.3:11 - SoTA-Echoing
 
-**Choose a predictive description for the question being asked.** In :5.6 the available observation is the total mass, but the next total depends on its hidden composition. Compare the descriptions under the same fixed retention law and exact-reading premises:
+**Choose a predictive description for the question being asked.** Compare the predictions each description permits at the required horizon. Where the current observation hides a difference that matters, check what earlier readings can recover under the law, with the available precision. Compare that cost with retaining more state or using a sufficient bound (A.3.3.PI §§4.2–4.5). In the example in §5.6 the observed total hides the composition of a mixture. The following comparison assumes its fixed retention law and exact readings.
 
 | Available description | What it answers | Added effort and limit |
 | --- | --- | --- |
@@ -383,7 +383,7 @@ The elementary calculation above is an authored construction. It selects the sta
 
 Accordingly, :4.6 makes the intended consumer specify the prediction conditions and properties it relies on. A control decision that relies on recursive feasibility must establish the relevant model, constraints and feasibility conditions. An ordinary comparison can finish with the state, law, observation and applicability information sufficient for its question. The extra cost of a stronger guarantee is incurred by the use that needs it.
 
-Reopen the chosen description when the observation error, retention law, horizon or question changes enough to defeat its information or error bound. Reopen a control use when its measured prediction errors or operating conditions defeat the assumptions supporting its selected guarantee.
+Reopen the chosen description when the observation error, transition law, horizon or question changes enough to defeat its information or error bound. Reopen a control use when its measured prediction errors or operating conditions defeat the assumptions supporting its selected guarantee.
 
 **Construct before reducing.** Tong's [generalized-coordinate construction, §2.3](https://www.damtp.cam.ac.uk/user/tong/dynamics/dynhtml/S2.html) supplies a way to represent configurations satisfying constraints. His [field-theory discussion, §1.1.2](https://www.damtp.cam.ac.uk/user/tong/qft/qfthtml/S1.html) shows that the interpretation and time order of a field law determine its initial data. Section :4.4.1 adopts the common sequence from participants and constraints to predictive information; the particular forces, field equations and solving Methods remain subject contributions. Retaining an implicit constraint can be preferable to eliminating it when the elimination obscures the relation being investigated.
 

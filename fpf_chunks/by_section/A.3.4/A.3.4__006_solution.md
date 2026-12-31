@@ -6,12 +6,12 @@ section_id: "A.3.4:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.4/A.3.4__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.4 — U.Transformation: Actual Bounded Change Under Conditions"
   - "A.3.4:4 — Solution"
-line_start: 15081
-line_end: 15268
+line_start: 15250
+line_end: 15439
 dependencies:
   - "A.1"
   - "A.10"
@@ -106,13 +106,13 @@ Use these questions to identify the occurrence and any additional claim the use 
 
 **Worked first use.** Suppose the same reactor cooling loop is tracked throughout under stated operating conditions. Count one response from a thermal-power step until the temperature profile first meets the stated stability criterion again, provided no further step intervenes. Suppose the record establishes the initial stable profile, its change and that first return to stability with no intervening step. Call that response `CoolingLoopTransformation-7 : U.Transformation`. The revised operating method, control-law episteme, measurements, safety evaluation, and release decision remain separate objects. This short case identifies no dated adjustment `U.Work` occurrence.
 
-Choose only the next claim that the use needs:
+For each further claim, identify what it says about this occurrence, the participants it needs and what would establish the connection (§§4.3–4.4). For example, the cooling-loop case can lead to any of the following questions.
 
 - **Work.** Establish the A.13 basis and independently admit the dated `U.Work` occurrence under `A.15.1`; use F.6 afterward only for precise attribution to that same assignment. If both work and transformation participants are identified, apply the routes and stops in `4.2.4`. The short reactor case has not identified that work occurrence, so it makes no work-to-change claim.
 - **Safety evaluation.** Use case-local `evaluatesTransformation@PlantSafety-v4(SafetyEvaluation-7, CoolingLoopTransformation-7, CoolingLoopSafetyCriterion-v4)` only when all three participants are identified and the predicate's obtaining conditions hold. Identify a decision separately when one is claimed.
 - **Publication.** Use a C.2.1 assertion whose EntityOfConcern is `CoolingLoopTransformation-7` and identify its E.24.PUB publication occurrence.
 
-If none of these uses is being claimed, keep the identified transformation and add no neighboring relation.
+If you need only to identify the transformation, stop there.
 
 If the result is one identified transformation and the use needs no positive composition or transformation-holon claim, continue at 4.3. Open 4.2.1 and 4.2.3 only for those additional claims.
 
@@ -150,7 +150,9 @@ Do not infer a work-to-change connection from shared timing, a common affected s
 
 Production is a separate question. For a production claim, test production-work participation, first existence of an entity, and production completion separately. Apply `A.15.PROD` to the work, work part, subject-identity facts, completion criterion, and direct effect facts. A.3.4 contributes only the independently identified transformations.
 
-**When a write establishes the connection.** Use the direct `BuildWorkPopulatedStore@BuildOps-v12(work, transformation)` predicate of `BuildOpsWorkChangeRelations-v12` (A.15.1 §6.7.1, A.6.RCD §4.3 disposition 1). `BuildApplication_12` binds `storeTarget -> ArtifactStorePartition_12` and `builtBinary -> ReleaseBinary_12`. The partition history identifies `ArtifactStorePopulationTransformation_12`. The write record establishes that this `storeWrite` in `ReleaseBinary12_BuildWork_2026-07-21T0900_0912` effected that change. Together these facts support `BuildWorkPopulatedStore-12`. The result binding alone leaves open another writer.
+**Which action took effect?** Trace the change back to the operation that could produce it. Follow the operation in the claimed Work forward to what actually changed. Could a different performer have produced that change while leaving the same recorded result (A.3.4.P §4.4.1)?
+
+For example, to establish which write populated a store, use the direct `BuildWorkPopulatedStore@BuildOps-v12(work, transformation)` predicate of `BuildOpsWorkChangeRelations-v12` (A.15.1 §6.7.1, A.6.RCD §4.3 disposition 1). `BuildApplication_12` binds `storeTarget -> ArtifactStorePartition_12` and `builtBinary -> ReleaseBinary_12`. The partition history identifies `ArtifactStorePopulationTransformation_12`. The write record establishes that this `storeWrite` in `ReleaseBinary12_BuildWork_2026-07-21T0900_0912` effected that change. Together these facts support `BuildWorkPopulatedStore-12`. The result binding alone leaves open another writer.
 
 **Pump 14 — current result and earlier no-governor stage:** A.3.4 identifies `T-P14-PRESSURE-RISE : U.Transformation` as the bounded change of continuing `HydraulicLoop_P14`; the loop's discharge-pressure characteristic is `belowBand` at the opening boundary and `inBand` at the closing boundary. The current case record contains relation-declaration episteme `P14-REL-2026`, owned by `Pump14OperationsRelations`, which declares `AdjustmentWorkCausesPressureRise` for participants `W-P14-ADJUST-1010-1020 : U.Work` and `T-P14-PRESSURE-RISE`; a separately stated case fact satisfies its actual-causation predicate. Therefore write: `W-P14-ADJUST-1010-1020 caused T-P14-PRESSURE-RISE`.
 
@@ -210,13 +212,13 @@ Use the pattern for the represented claim or publication: for example `A.3.2` fo
 
 #### A.3.4:4.7 - Formal Transformation And Project-World Realization
 
-A morphism, constructive proof, or formal state transition can correspond to an actual transformation of a formal object within the selected formal substrate. The formula, morphism, or proof term is its C.29 representation.
+A morphism, constructive proof, or formal state transition can correspond to an actual transformation of a formal object within the selected formal substrate. Identify what the substrate allows and which step was taken (§4.1). The formula, expression for a morphism or proof term can represent that step (C.29).
 
 For a physical, clinical, organizational, architectural, documentary, or epistemic change, a formal expression may specify, predict, constrain, or compare the change. Use the definitions to find what a variable represents. It may describe a whole, a relation between parts or a requested setting. For a command to move a part, check what the part did and how that response was recorded. For an actual change, identify the continuing subject and boundary and establish what held before, during and after it (§4.1). If a later claim says that dated `U.Work` caused, realized, or participated in that transformation, apply the routes and stops in `4.2.4` to the named pair.
 
 #### A.3.4:4.8 - Multi-reading source phrase
 
-Use this example when one phrase seems to name method, mechanism, formal construction, work, evidence, and transformation at once:
+Try each reading as a claim in its own right (A.3.4.P §4). Follow each action or result named in the phrase to its subject. Which claim would still hold if the proposed change never occurred? Check the evidence for each claim under §§4.1–4.4. For example, consider this sentence.
 
 > "The workflow algorithm transforms the emergency-stop specification, and the proof shows the new plant boundary is safe."
 

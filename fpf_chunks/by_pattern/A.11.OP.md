@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.11.OP.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.11.OP — Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory"
-line_start: 32415
-line_end: 32690
+line_start: 32680
+line_end: 32955
 dependencies:
   - "A.10"
   - "A.11"
@@ -48,7 +48,7 @@ keywords:
 
 **Use this when.** Someone proposes making a new or existing step compulsory. Who would lose which result, basis for a decision or means of recovery if the step were omitted? Would they lose it on every occasion or only in circumstances the performer can recognize in time?
 
-The `EntityOfConcern` is the proposal to make the step mandatory in a particular use. Start with the work the rule would affect. Identify the nearest decision, result, assurance or recovery that depends on the step. This sets the horizon for judging its contribution. A rule about repeating work also calls for a look at what is already available.
+The `EntityOfConcern` is the proposal to make the step mandatory in a particular use. Start with the work the rule would affect. Trace each contribution to the first decision, result, assurance or recovery it serves. Include later uses where you can identify who relies on it and when (§4.1). Before requiring repetition, check what is already available.
 
 **First useful result.** Say where the step contributes and what that contribution warrants.
 
@@ -114,7 +114,7 @@ A contribution can justify keeping a step available. Before insisting on it, est
 2. Follow what the step supplies, changes or prevents. Trace each contribution to the nearest decision, required result, use of evidence or recovery that depends on it. A duplicate message to a dispatcher can be the only warning a later shift receives. Identify who relies on that contribution and by when.
 3. Ask what the participants could still do if they left the step out. Include available results and any alternatives that will remain available. If several steps could go, ask what would happen without them together. A record of completion matters here only if a further use relies on what it certifies.
 
-The nearest substantive horizon is not necessarily the next event. It may include a later decision when the dependency from the present result to that decision is stated. End it before any further use whose receiver and dependency have not been named.
+The nearest substantive horizon is not necessarily the next event. It may include a later decision when the dependency from the present result to that decision is stated. Leave speculative uses out. An intervening event with no identified use need not cut off a later, established dependency.
 
 #### A.11.OP:4.2 - Compare keeping and removing through three branches
 
@@ -214,7 +214,7 @@ Once that change takes effect, the technician can use the original. If the chang
 
 **Example of a recovery aid.** After an interruption, a progress marker tells the analyst where to resume a long analysis. Without it, the analyst could repeat completed work or miss an unfinished part. On a short job where the analyst can already see where to resume, the marker is optional.
 
-**Example of a distinction that changes the remedy.** A team has chosen a Method with a check that would have caught a fault. Compare the instructions available to the team at the time with the agreed check. Trace the team’s actions through the observations or test records for this job. If the records are inconclusive, look for evidence of the check itself or ask the team. Leave performance open if the evidence still falls short. If the instructions omit the agreed check, correct them. If they specify it and the team skipped it, find out why they skipped it. A report used to choose the remedy needs to distinguish the Method, its description and its performance.
+**Example of a distinction that changes the remedy.** A team has chosen a Method with a check that would have caught a fault. Compare the instructions available to the team at the time with the agreed check. Trace the team’s actions through the observations or test records for this job. If the records are inconclusive, look for evidence of the check itself or ask the team. Leave performance open if the evidence still falls short. Derive when and how to check from the instructions, available references and preparation the team is expected to have. Supply any missing step the instructions should teach. If the team skipped the check, investigate why where that would change the remedy. A report used to choose the remedy needs to distinguish the Method, its description and its performance.
 
 #### A.11.OP:5.5 - Speculative compliance without a receiver
 
@@ -242,7 +242,7 @@ Scope: **Universal** for the cross-domain admission question governed by this pa
 | `CC-A11.OP-2` Substantive receiver | Identify the receiving use and what it depends on beyond recording that the step was completed. |
 | `CC-A11.OP-3` Three-branch comparison | Compare decisions, realization, assurance and recovery with and without the step and with any other omissions allowed at the same time. What can the team obtain from earlier results? For a conditional rule, how can the performer recognize the cases in time and cover uncertain cases? |
 | `CC-A11.OP-4` Material plausibility | Each claimed difference has the basis appropriate to its subject, evidence, risk, causal, decision, or assurance claim; bare logical possibility and information volume are insufficient. |
-| `CC-A11.OP-5` Deterministic realization | Keep the step when it produces a needed result that would otherwise be missing. Check separately whether anyone undertook to perform it again. |
+| `CC-A11.OP-5` Deterministic realization | Credit a step that produces a needed result that would otherwise be missing, even if its outcome is certain. Apply §4.2 before prescribing this particular means. Check separately whether anyone undertook to perform it again. |
 | `CC-A11.OP-6` Delayed decision value | For an inquiry proposed for a later decision or reliance, at least one materially plausible result reaches that named use inside the horizon. This contribution is not sufficient to require acquisition; a live inquiry decision also establishes obtainability and worthwhile contribution under its direct owner. |
 | `CC-A11.OP-7` Assurance boundary | A retained assurance or recovery action names the relied-on condition, the rule setting the floor and the applicable evidence requirements. Where a further decision is needed, identify who is empowered to make it. |
 | `CC-A11.OP-8` Disposition boundary | What would the team lose if the performer could choose another way? Identify the grounds for insisting on this step and any rule or undertaking in force. For a proposed change identify who can make it and when it could take effect. |
@@ -283,7 +283,7 @@ A shorter method can cost the team a later choice, the very result it set out to
 
 The three branches distinguish contributions that a step-count screen would confuse. Decision-changing result recognizes exploration and discrimination. Selected realization recognizes deterministic work. Assurance or recoverability preservation recognizes a named relied-on condition. None alone establishes obtainability, net value or an obligation. Existing selection or reliance can settle the need; otherwise the direct choice or demand method completes it. This preserves useful work while allowing a probe that could matter to lose against an available continuation.
 
-The horizon must be substantive and bounded. A next-event horizon hides delayed information value; an indefinite horizon lets hypothetical future usefulness justify everything. The nearest named receiver is the smallest horizon that can carry the reason and the smallest reopen boundary when the use changes.
+Judging only the next event can hide the value of information for a later choice. An unlimited horizon lets hypothetical uses justify any step. One identified use can establish a contribution. To judge the rule, include other uses that could change whether or when to insist on the step. Reconsider conclusions that depend on a changed use. Other grounds can still hold.
 
 The rule coordinates existing decisions, transformations, results, evidence, assurance, and recovery uses. Keeping these objects under their direct patterns preserves FPF layering while giving practitioners one discoverable admission question.
 

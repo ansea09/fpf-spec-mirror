@@ -6,12 +6,12 @@ section_id: "A.3.1.WT:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.WT/A.3.1.WT__011_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.1.WT — Design and Interpret a Method Work Trial"
   - "A.3.1.WT:9 — Consequences"
-line_start: 12258
-line_end: 12263
+line_start: 12421
+line_end: 12426
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -23,7 +23,7 @@ keywords:
 
 ### A.3.1.WT:9 - Consequences
 
-Trial Work produces inspectable evidence. Failures and missing premises survive as useful results, and later assurance decisions can compare the same occurrences without changing their identity or truth status.
+A design shows which conclusions the recipient could draw from the observations that would reach them, including after an early stop (§§4.1.1, 4.4). A suitable earlier record can answer an evidence question. If a new trial is due, deliver its observations and limits. Failures can supply evidence even when their causes remain open. Several inquiries can use the same occurrence on their own grounds.
 
-The cost is more explicit occurrence recovery and narrower conclusions. Projects must record the performer, enacted Method and situation, together with the capability, support, direct relations, burdens and source limits that affect the receiving question, and they may finish a costly trial with a gap instead of a favourable verdict.
+Designers must check feasibility and the reach of the proposed observations. For a claim of performed trial Work, establish the performer, enacted Method and situation, together with the capability, support, direct relations, burdens and source limits that affect the receiving question. A costly trial may still leave the question open.
 

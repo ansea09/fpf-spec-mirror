@@ -6,12 +6,12 @@ section_id: "A.6.CO.NET:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO.NET/A.6.CO.NET__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.CO.NET — Design an Offer Through a Group or Intermediary"
   - "A.6.CO.NET:5 — Archetypal Grounding"
-line_start: 18553
-line_end: 18568
+line_start: 18724
+line_end: 18739
 dependencies:
   - "A.6.C"
   - "A.6.CO"
@@ -40,5 +40,5 @@ With a fourth workshop D and still any two on call, agree on the lists AB and AC
 
 #### A.6.CO.NET:5.2 - A new laboratory can make the same measurement
 
-A cooperative supplies a reading which the recipient accepts only with the signature of a laboratory it has approved. The replacement can measure to the same accuracy and use the same messages. Changing the address alone leaves the reading unusable. Can the recipient approve the new laboratory before the first measurement? For a sample already consumed, find who can still attest to the original measurement. Approval for new work alone does not settle that question.
+A cooperative supplies a reading which the recipient accepts only with the signature of a laboratory it has approved. Suppose the new laboratory has no such approval yet and only the laboratory that measures can sign. The replacement can measure to the same accuracy and use the same messages. Changing the address alone leaves the reading unusable. Can the recipient approve the new laboratory before the first measurement? For a sample already consumed, find who can still attest to the original measurement. Approval for new work alone does not settle that question.
 

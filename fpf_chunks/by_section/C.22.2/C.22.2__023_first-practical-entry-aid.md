@@ -6,12 +6,12 @@ section_id: "C.22.2:22"
 section_title: "First Practical Entry Aid"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.2/C.22.2__023_first-practical-entry-aid.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.22.2 — ProblemCard"
   - "C.22.2:22 — First Practical Entry Aid"
-line_start: 72714
-line_end: 72737
+line_start: 72991
+line_end: 73014
 dependencies:
   - "A.10"
   - "A.15"
@@ -78,5 +78,5 @@ Direct-entry cues that are not `C.22.2`:
 - If the performer still needs to decide what to do in ongoing work, use A.15.7. For planning tool or service calls to carry out a chosen action use C.24, for a gate decision A.21 and for autonomy E.16. Keep only the relevant cue or reference.
 - ordinary discussion with no downstream receiving use: no `C.22.2` use.
 
-For a first card, try the six questions in §2.1 on one page. Which of the listed next uses can you support? If the recipient needs to know who could change the result even after a successful delivery, start with §2.2.
+For a first card, follow the signal to its effects on the work, establish why they matter and use the six items in §2.1 to choose a supported next step. If one successful delivery leaves readiness for other assignments in doubt, use §2.2 to check which early choices could cover them.
 

@@ -6,12 +6,12 @@ section_id: "E.4.DPF:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.4.DPF/E.4.DPF__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.4.DPF — Domain and Local Principle Frameworks: Whether and How to Author and Publish"
   - "E.4.DPF:5 — Archetypal Grounding"
-line_start: 118480
-line_end: 118583
+line_start: 118933
+line_end: 119036
 dependencies:
   - "A.1.1"
   - "A.13"
@@ -114,7 +114,7 @@ If a later repair splits that working answer, only the continuing answer keeps `
 #### E.4.DPF:5.2 - Local-mantra authoring slice
 
 
-The local mantra in `HC.NutrientMonitoring` recalls the grower’s decision. *Check the crop stage and calibration. Compare plausible root-zone values with the stage limits. Adjust only within the operating range. Reconsider when stage, calibration or limits change.* If plausible values straddle an action threshold, the reading alone cannot justify choosing a side. Seek another observation or a response safe on both sides. The designer works back from the values the grower must distinguish to the required monitoring range and accuracy.
+The local mantra in `HC.NutrientMonitoring` recalls the grower’s decision. *Check the crop stage and calibration. Compare plausible root-zone values with the stage limits. If the possible values call for different actions, seek another observation or an action safe throughout. Adjust only within the operating range. Reconsider when stage, calibration or limits change.* To specify the monitoring, find pairs of values with no common acceptable response. Their possible readings must be disjoint if the reading alone must decide between them. Try a range that covers them and tighten the error bound until they separate, if possible. For each possible reading, including an out-of-range indication, collect all values that could produce it. Check for a response that works for the entire set. If none works, revise the specification or provide another way to decide in time.
 
 If a seminar instead needs to show alternative continuations for invalid measurement, out-of-range nutrient condition, control saturation, and crop-stage transition through one named wider unfolding structure, the authors open `A.22.CGUS` and build a demonstrative walkthrough. They do not obtain that structure merely by extending or repeating the local mantra.
 

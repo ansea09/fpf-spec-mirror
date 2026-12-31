@@ -6,12 +6,12 @@ section_id: "C.32.ADA:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ADA/C.32.ADA__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.ADA — Architecture Decision Adequacy Scales"
   - "C.32.ADA:1 — Problem frame"
-line_start: 93184
-line_end: 93259
+line_start: 93486
+line_end: 93561
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -76,9 +76,9 @@ The primary governed object is `ArchitectureDecisionAdequacyEvaluation@Project`:
 
 `ArchitectureDecisionAdequacyEvaluation@Project` is a local record form, not a new `U.*` kind, gate, evidence, assurance, pattern-quality evaluation, or replacement for `C.32.PAD`. Its coordinate table expresses the ADA result content; when that result must be a durable claim, one separately identified C.2.1 episteme states it. The dated evaluation remains separate `U.Work`, and any actual evaluation operation application remains with its subject pattern.
 
-A decision can appear complete because it has a record, rationale, or diagram, while it is unusable for the declared work. Weak candidate basis, hidden trade-offs, unclear limits on implementation choices, absent source-return, and vague supersession conditions remain invisible until implementation or review fails.
+A decision can appear complete because it has a record, rationale, or diagram, while it is unusable for the declared work. To find a gap before implementation, try to justify the selection, the accepted trade-offs, the limits on local changes and which decision still applies from what the team can obtain in time. Where the answer depends on a source, follow the reference to the relevant provision (§4.2).
 
-The project can evaluate architecture decisions by complete coordinate set, keep kinds distinct, and repair the weakest live coordinates without turning adequacy into a single score.
+The project can evaluate architecture decisions by complete coordinate set, keep kinds distinct, and locate what prevents use even when the individual ratings meet the threshold (§4.3) without turning adequacy into a single score.
 
 Ordinary working move: declare the evaluation use, assess every coordinate under :4.2, and give each supported value its rationale. Retain a grounded `notTriggered` disposition or an unestablished dependent value when appropriate. Identify where to recover the missing grounds or make the repair. For a new use apply §4.3. Reuse supported findings and check that versions, permissions and allowed choices can work together.
 

@@ -6,12 +6,12 @@ section_id: "A.6.F:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.F/A.6.F__003_problem.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.F — Function and Functional Precision Restoration (RPR-FUNCTION)"
   - "A.6.F:2 — Problem"
-line_start: 27031
-line_end: 27046
+line_start: 27294
+line_end: 27309
 dependencies:
   - "A.10"
   - "A.15"
@@ -81,5 +81,5 @@ FPF texts repeatedly use function-like wording for different FPF kinds and relat
 - module allocation or interface relation;
 - functional architecture shorthand.
 
-These uses are all legitimate in ordinary engineering speech. They are not the same FPF object or claim. If the text does not name the entity, value, claim, or claim-bearing episteme and its subject pattern, subsequent reasoning cannot tell whether the sentence is about architecture, behavior, work, a system-role kind or assignment, participation, actual functioning, responsibility, mathematics, module structure, quality, evidence, or decision. When a separate direct relation, reusable declaration, assertion or specification, selected view, or representation is current, identify it as that separate object.
+These uses are all legitimate in ordinary engineering speech. They are not the same FPF object or claim. Use the context and the applicable rules to work out which entity, value, claim or claim-bearing episteme the next inference concerns. If more than one reading fits, check what each would let you conclude or do (§§4.1–4.3). Clarify any difference that matters to that use. When a separate direct relation, reusable declaration, assertion or specification, selected view, or representation is current, identify it as that separate object.
 

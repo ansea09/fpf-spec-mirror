@@ -6,12 +6,12 @@ section_id: "A.6.REL:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.REL/A.6.REL__010_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.REL — Relation Obtaining and Individuation: Distinguish Occurrences When Needed"
   - "A.6.REL:9 — Consequences"
-line_start: 19671
-line_end: 19682
+line_start: 19842
+line_end: 19853
 dependencies:
   - "A.6.0"
   - "A.6.5"
@@ -27,11 +27,11 @@ keywords:
 
 **Benefits.** A.6.REL supplies no universal truth-maker, occurrence-identity discriminator, or representation form; for each direct relation, use the truth and occurrence-identity conditions in its defining pattern, and for the selected representation, use the form in its representation pattern.
 
-For a species of `U.SystemRoleAssignment`, A.2.1 supplies the continuity rule. Evidence of an interruption can separate two assignments in a history or a Work attribution. In the formal reduced case, `3 < 5` remains assertion content and needs no explicitly individuated relation occurrence. In `C.22.PFR`, the actual-condition and criterion-applicability relation occurrences are already individuated under their own direct rules before PFR uses them as participants.
+You can establish that a relation held, bound how often it held or tell that two reports refer to the same occurrence while still being unable to say which occurrence it was (§4.2). To distinguish repeated assignments for Work attribution, use the continuity rule in A.2.1. For a formal assertion such as `3 < 5`, the direct statement suffices. In `C.22.PFR`, the actual-condition and criterion-applicability occurrences must be distinguished by their own rules before they can serve as participants.
 
 Each assertion remains a claim-bearing episteme.
 
-**Costs.** The receiving use must recover and apply the direct relation kind's identity rule. Determine whether participant identity, temporal extent, constituting Work or another domain discriminator supplies the needed reidentification or distinction. A data schema that used row identity as ontology may need to expose the domain identity it hid.
+**Costs.** To count or distinguish occurrences, recover and apply the direct relation kind's identity rule. Determine whether participant identity, temporal extent, constituting Work or another domain discriminator supplies the needed reidentification or distinction. A data schema that used row identity as ontology may need to expose the domain identity it hid.
 
 **Limits.** `A.6.REL` does not decide whether a direct relation obtains, define every relation kind, or prescribe a storage model. It does not supply evidence, comparison, publication, forecast, scenario, counterfactual, permission, or temporal semantics governed by neighboring patterns. It also does not turn assertion polarity, a separately governed claim family, or a reliance posture into an obtaining occurrence.
 

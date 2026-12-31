@@ -6,19 +6,23 @@ section_id: "B.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1/B.1__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.1 — Holon Aggregation and Part-Whole Construction"
   - "B.1:4 — Solution"
-line_start: 46573
-line_end: 46646
+line_start: 46842
+line_end: 46915
 dependencies:
   - "A.1"
   - "A.14"
   - "A.15"
   - "A.15.1"
+  - "A.15.2"
   - "A.2.7"
   - "A.22"
+  - "B.1.3"
+  - "B.1.5"
+  - "B.1.5.CM"
   - "B.2"
   - "B.3.5"
   - "C.13"
@@ -56,7 +60,7 @@ HolonAggregationClaim@Context:
 
 Keep the qualifications that can change the claim or its use. Start with the evidence for the whole. If it settles the question in the relevant conditions, no further decomposition is needed for that purpose.
 
-**Which details must the model retain?** Hold fixed everything the proposed description tells you. Vary the arrangement in ways the work permits. If two arrangements fit the description and require different answers, find the first omitted relation that could distinguish them. Add it or obtain a bound that settles the choice. To use a simpler account, show why every permitted change it hides preserves the answer. A rule can do this for a whole class at once (§4.4).
+**Which details must the model retain?** Hold fixed everything the proposed description tells you. Vary the arrangement in ways the work permits. If two arrangements fit the description and require different answers, find the first omitted relation that could distinguish them. Add it or obtain a bound that settles the choice. For an exact answer, show why every permitted change hidden by the simpler account preserves that answer. If one suitable course suffices, look for one that works across all arrangements the chooser cannot distinguish in time (§4.4, A.22 §1). A rule can do this for a whole class at once (§4.4).
 
 A description may suffice for one use and omit what another requires (§5.1). When the history of construction matters, identify the prescribed Method and the assembly Work independently. Use a record for the arrangement and time it documents.
 

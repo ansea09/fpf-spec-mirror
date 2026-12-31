@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.WN.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.WN — Develop Lines of Thought with Notes"
-line_start: 52826
-line_end: 53113
+line_start: 53095
+line_end: 53382
 dependencies:
   - "A.15.10"
   - "A.15.11"
@@ -138,7 +138,7 @@ When a project or assigned question needs an answer, read that question before s
 
 Turn the selected material into that argument. Supply missing transitions, examine contrary material, remove repetitions and distinguish a useful example from evidence for a general claim. Composition often exposes a premise that seemed present only because the author knew the collection.
 
-If the reader must find a connection, locate the first choice the draft makes for them. Can they get the grounds in time if I withhold that choice? [Try the task before offering the comparison](https://fpf.tools/EXD.5:4.2). For my own use keep the connection with its grounds. Check [what the reader could recover together](https://fpf.tools/C.2.8:4.4) from the material they actually received.
+If the reader must find a connection, locate the first choice the draft makes for them. Set that choice aside. Starting with the reader’s question, familiar terms and available notes, show how to find the contributions in time and derive their connection. If their independent performance matters and earlier work leaves it open, [observe the reader’s attempt before offering the comparison, if time allows](https://fpf.tools/EXD.5:4.2). For my own use keep the connection with its grounds. Check [what the reader could recover together](https://fpf.tools/C.2.8:4.4) from the material they actually received.
 
 A project may develop copies or selected passages differently from the retained notes. Keep a source return where it matters; the new use need not rewrite every original formulation. Conversely, if new evidence defeats a retained claim used elsewhere, return that change to the affected reasoning. Follow the dependency rather than synchronizing every sentence merely because it was copied.
 
@@ -264,11 +264,11 @@ The stated premises and reasoning warrant the conclusions. In these constructed 
 | Failure in these situations | Consequence | Repair |
 | --- | --- | --- |
 | Save a phrase after its context becomes unrecoverable | A later reader cannot identify the thought or its grounds. | Recover the source or episode, retain the uncertainty, or discard a cue when permitted and no required use depends on it (§4.7). |
-| Add links without examining the relation | Navigation grows while the argument remains missing. | Perform the comparison or inference and state its result. |
+| Add links without examining the relation | Navigation grows while the argument remains missing. | Try putting one note’s grounds under another’s conclusion. State what follows or where the inference breaks. Keep a promising analogy as a question until you have grounds for the new use (§4.3). |
 | Force every thought into one sentence | A claim loses the condition or derivation required for another use. | Keep the needed reasoning together; split only independently usable contributions. |
 | Turn a new interpretation into an old observation | The record seems to show something never observed. | Preserve the observation and change the dependent account. |
 | Keep a missing premise deferred while relying on its conclusion | The apparent continuation has no adequate basis. | Obtain the premise, choose a supported alternative or stop that reliance. |
-| Publish the note sequence as the argument | The recipient must invent transitions and supply missing grounds. | Select and rewrite for that recipient's question; repair the uncovered dependencies. |
+| Publish the note sequence as the argument | The recipient must invent transitions and supply missing grounds. | Trace the conclusion the reader needs back to the selected notes. Could they all be true and the conclusion fail? Supply the missing reason or say what remains open. To teach readers to find the connection, show how to look for it (§§4.3, 4.6). |
 
 ### B.5.WN:9 - Consequences
 
@@ -290,7 +290,7 @@ B.5.QD develops a question from a result, B.5.RR revises dependent reasoning, an
 
 **How could a second arrangement suggest a new operation?** We adapt [Kirsh, Fig. 6](https://doi.org/10.1007/s00146-010-0272-8) on rearranging material to expose a relation and [Suwa and Tversky, pp. 341–343](https://adrenaline.ucsd.edu/kirsh/fileupload/Diagrams/external_reps_contribute_dynamic_tversky.pdf#page=2) on the interplay between a new idea and a further discovery in a sketch. In §4.3 try a grouping that brings together work with different purposes. Take a distinction discovered there back to the sources. In §5.3 we borrow a way of telling attempts apart. The delivery records must supply the new observation, and it may still be missing for the earlier occasion. The design studies give no assurance that rearranging these notes will yield an insight.
 
-**Alternatives.** A chronological record suffices for the bench calculation (§5.1). A linked note costs work but can prompt a later comparison without recalling the bench. For the assigned question in §5.2, draft directly from the theorem and two cases. In §5.3 resume from the case record. Use the network to pursue the question across cases and establish what transfers under the changed conditions.
+**Alternatives.** Use a chronological record when it already supplies the events and timing you need (§5.1). Write directly from the premises and proof when they settle the assigned question (§5.2). Resume a single job from its case record if it preserves what you need next (§5.3). A linked note can earn its extra work when the question can recur elsewhere and the reader might never think to look up the original job. Check what transfers under the new conditions (§4.3).
 
 We adapt Andy Matuschak’s [daily working log](https://notes.andymatuschak.org/Daily_working_log) for a cue worth expanding while its context is still available (§4.1). His [two routes into writing](https://notes.andymatuschak.org/Executable_strategy_for_writing) suggest different starts. Let a question emerge from connections (§4.3) or begin with an assignment and seek reasons (§4.6). These are accounts of practice. Decide which work is worth repeating by what it contributes here.
 

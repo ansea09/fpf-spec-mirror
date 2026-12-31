@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.OC.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.40.OC — Characterize a Subject for a Possible Change"
-line_start: 105885
-line_end: 106191
+line_start: 106228
+line_end: 106534
 dependencies:
   - "C.11.CRC"
   - "C.16"
@@ -80,7 +80,7 @@ State the receiving use, horizon and scenarios. When did each observation apply,
 
 If those boundaries are missing, use `C.40.OI` and return only after they are adequate for the current question.
 
-#### C.40.OC:4.2 - Select characteristics by decision difference
+#### C.40.OC:4.2 - Select characteristics for findings, comparisons and decisions
 
 Identify any quantities the inquiry is to establish or a rule calls for reporting. Use adequate readings already available where permitted, and carry out any measurement expressly prescribed. Before adding another, ask what could change the problem, the proposed improvement, whether it is attainable, what must be protected or the advice you would give. Could a change in the recipient’s aim or in the uncertainty of a reading do so without changing the reported value? Trace an actual or intended result to the first step that would use it. While keeping the reported or predicted success the same, vary when the result arrives, who receives it and what that person could do with it. If acting becomes impossible, identify the relation that changed. A delay matters through the time left to respond. A total can conceal a loss to one participant. An average can mask a use that must always succeed. Recover the deadlines, recipients and conditions against which to read the measurements. See §§5.1–5.2.
 
@@ -88,7 +88,7 @@ Identify any quantities the inquiry is to establish or a rule calls for reportin
 
 * For a definite answer, look for two such situations requiring different answers. Which readings would separate them? With a finite list of situations and fixed exact readings, list the possible separators for each conflicting pair. Keep at least one from every list. This suffices because any situations still reported alike now require the same answer. An empty list exposes a missing distinction.
 * When several actions could work, group the situations consistent with **each** report. Does at least one action work throughout that group ([C.43 §4.2](https://fpf.tools/C.43:4.2))? [A choice for each pair](https://fpf.tools/C.45:5.3) can leave the full group without a common choice ([C.29.1 §4.4.3](https://fpf.tools/C.29.1:4.4.3)). With uncertain readings use all situations compatible with the joint report, retaining shared sources of error.
-* To **choose** readings for one decision from a finite set of actions, take one situation ruling out each action. These situations together admit no common action. Try every such collection still possible on the recipient’s other information. With fixed exact readings, keep at least one reading that varies within each collection. Otherwise one report could still describe all its members. Conversely, any remaining report with no common action would let you form just such a collection. With uncertain readings check which joint reports remain possible for every member. If none do, the readings separate that collection. See [C.45 §4.2](https://fpf.tools/C.45:4.2) for a choice that can include a further inquiry.
+* To **choose** readings for one decision from a finite set of actions, first check whether one action already works throughout the situations the recipient must cover. If so, that choice needs no further reading. Otherwise, for each action take a situation that rules it out. You may use the same situation more than once. These situations together admit no common action. Try every such collection still possible on the recipient’s other information. With fixed exact readings, keep at least one reading that varies within each collection. Otherwise one report could still describe all its members. Conversely, any remaining report with no common action would let you form just such a collection. With uncertain readings check which joint reports remain possible for every member. If none do, the readings separate that collection. See [C.45 §4.2](https://fpf.tools/C.45:4.2) for a choice that can include a further inquiry.
 
 For each proposed set, include the other readings that must accompany it. Who can make, interpret and act on the observations? Check that they can obtain and use the readings together in time. Include the cost of access and interpretation. If the set cannot be obtained, try another that distinguishes all the necessary cases. If taking one changes what you can observe or do next, compare feasible sequences and their consequences. A summary may suffice to act while omitting grounds the recipient owes. Apply the question to the intended use of the grounds too. When readings determine one another, either may suffice. Recheck the whole remainder before dropping both.
 
@@ -228,7 +228,7 @@ Observations of past handoffs support judgements about explanation quality and w
 
 Mira compares two independent reviews of the same incident. Both reviewers found the same gap and gave the same explanation. For one, an earlier message had already named the missing check. The other identified it before seeing the message. The trainer had given both reviewers a file whose title singled out the suspect reference. That choice could have suggested the comparison even to the reviewer who worked before the message. To learn who noticed the need unaided, Mira needs evidence about the first attempts and the help then available (§4.2). If the timing has been lost, a fresh incident can show what someone can do now. Neither handoff establishes readiness for a future management role (§4.8).
 
-What if a successor must devise a check for the second incident class? In the old files, the source always agreed with the model’s citation. Reading either gave the same answer. Can the successor arrange a permitted trial in which the cited passage ceases to support the claim while the citation and the model’s answer stay fixed? Someone who checks the passage could then detect a gap that someone checking only the presence of a citation would miss. If only the old verdicts remain, can the successor obtain suitable material elsewhere or construct it anew? To find out who devised the comparison, recover who first proposed the change and what help they had already received ([OCE.18 §4.3](https://fpf.tools/OCE.18:4.3)).
+What if a successor must devise a check for the second incident class? In the old files, the source always agreed with the model’s citation. Reading either gave the same answer. Keep the citation and the model’s answer fixed. Could the cited passage fail to support the claim? Trace what would let the successor construct or obtain such a comparison and check the passage with the access they will have. Someone who checks the passage could then detect a gap that someone checking only the presence of a citation would miss. If only the old verdicts remain, can the successor obtain suitable material elsewhere or construct it anew? To find out who devised the comparison, recover who first proposed the change and what help they had already received ([OCE.18 §4.3](https://fpf.tools/OCE.18:4.3)).
 
 #### C.40.OC:5.2 - Organization without one maturity score
 

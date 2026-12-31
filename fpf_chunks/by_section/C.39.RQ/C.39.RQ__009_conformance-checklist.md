@@ -6,12 +6,12 @@ section_id: "C.39.RQ:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__009_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.RQ — Derive Criteria for a Method in Use"
   - "C.39.RQ:7 — Conformance Checklist"
-line_start: 102208
-line_end: 102223
+line_start: 102551
+line_end: 102566
 dependencies:
   - "A.3.1"
   - "C.11"
@@ -35,5 +35,5 @@ Apply these questions to the criteria being established or appraised and to the 
 - [ ] Every burden limit names its participant, Work scope, applicable time window, bound and basis, and how satisfaction can be determined. A measured burden retains its measurement method and conditions; a stipulated or derived bound retains its governing or derivation basis.
 - [ ] For each criterion that can affect the finding or decision, what grounds warrant each verdict (`satisfied`, `failed` or `unknown`)? Include any observation or record due in its own right.
 - [ ] What can pass and still fail the use? Which valid alternatives could fail, especially after a change of design? Within each use, check which contributions have to work together and whether the choices left open to the participants can defeat the result. Check each combination of uses the work must support together, with the means and time they would share. Check separately which alternatives still work. Leave selection open.
-- [ ] Individual and combined structure questions are routed to different later results.
+- [ ] Which criteria can you check for a single contribution and which require examining how work and support fit together (§4.1, step 9)?
 

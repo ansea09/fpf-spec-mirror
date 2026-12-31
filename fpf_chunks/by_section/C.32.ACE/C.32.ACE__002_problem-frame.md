@@ -6,12 +6,12 @@ section_id: "C.32.ACE:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.ACE/C.32.ACE__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.ACE — Architecture Characteristic Eval Programs"
   - "C.32.ACE:1 — Problem frame"
-line_start: 89595
-line_end: 89676
+line_start: 89897
+line_end: 89978
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -51,7 +51,7 @@ keywords:
 
 ### C.32.ACE:1 - Problem frame
 
-Use this pattern to test an architectural characteristic, compare designs or detect deterioration. A system still gives the right answers. Why has its response time changed? Does the design still have room for the next change?
+Use this pattern to work out what to observe or derive to assess an architectural characteristic, support a comparison or detect deterioration. Start with the difference the evaluation must reveal. A system still gives the right answers. Why has its response time changed? Does the design still have room for the next change?
 
 **First move.** Take a use the design must support and the question the assessment should answer. Trace what it takes to provide that use. Compare what could fail, vary in cost or take longer, including differences between two working designs or between past and present performance. Check the project criterion and any result that might settle the question. To detect deterioration, turn the criterion into a [fitness function](https://fpf.tools/C.32.ACE:4) and see whether it would expose this loss.
 
@@ -63,7 +63,7 @@ Typical entry phrases:
 "Two methods, roles, system variants, or AI workflows need fair comparison against the same architecture characteristics."
 ```
 
-**First useful result.** Explain which observation or argument will settle the question, what could escape the check and who could act on the result. A bound can settle a limit for one design. To compare two designs, check the remaining criteria for each under comparable conditions ([§5](https://fpf.tools/C.32.ACE:5)).
+**First useful result.** Explain which observation or argument will settle the question, what could escape the check and who could act on the result. A bound can settle a limit for one design. For a comparison, find which differences still matter given what is known. Work back to an observation or argument that could distinguish them (§4, step 6). Check the conditions the comparison needs ([§5](https://fpf.tools/C.32.ACE:5)).
 
 Start with the criterion from the project criteria set (C.32.ACS) or the relevant part of a quality claim (C.25). A reading under that criterion can support a comparison, a decision or the next design attempt. Establish what follows under the rule for that use.
 

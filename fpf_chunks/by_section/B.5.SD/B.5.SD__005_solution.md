@@ -6,12 +6,12 @@ section_id: "B.5.SD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.SD/B.5.SD__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.SD — Construct an Answer through Substantive Discussion"
   - "B.5.SD:4 — Solution"
-line_start: 57784
-line_end: 57858
+line_start: 58053
+line_end: 58127
 dependencies:
   - "A.3.1"
   - "B.5.RA"
@@ -59,7 +59,7 @@ For a joint service, find when each contribution is needed. Allow for handovers 
 
 Use the form best suited to the subject: a calculation, diagram, connected prose, prototype, table with explained relations or another working product. Try a form on the step that participants need to examine together. Can they recover how the contributions together support the answer? Where relevant, can they trace a disputed claim back to its grounds or change a proposal and see what else would have to change? Keep a form that serves the examination they need. A canvas or checklist can also help notice an omitted concern.
 
-At intervals, have the receiver or another capable participant trace a consequential question through the developing answer. Which conclusion follows? From which grounds? What action does it permit? A break in that trace locates more useful work than another general round of opinions.
+As the answer develops, take a consequential question through the chosen form. Using only the grounds, conventions and operations available to its receiver, derive the conclusion and what it permits. Show where each premise comes from. If a step fails, locate the missing connection or seek another way to the result. Invite the receiver or another capable participant to contribute a missing premise or challenge the derivation.
 
 #### B.5.SD:4.4 - Work with objections as contributions to the answer
 
@@ -73,7 +73,7 @@ Where confidentiality prevents full inspection, obtain a permitted qualified jud
 
 #### B.5.SD:4.5 - Obtain only the further construction needed for an answer
 
-Before commissioning a test, ask each side what it could conclude from the same possible report. Could circumstances requiring different answers still produce that report? Find [what the test would have to distinguish](https://fpf.tools/C.16.IR:4.4). One action justified throughout can settle a choice while an explanation remains due. If participants would still disagree with the disputed fact settled, return to the inference or the terms of the decision. Keep required checks. For an additional test compare the attainable contribution with its cost, delay, risk and displaced work under C.11.DUA.
+Before commissioning a test, take each possible report and derive what follows under each side’s assumptions. If you cannot recover a premise or the point of disagreement, ask the participants to supply it. Could circumstances requiring different answers still produce that report? Find [what the test would have to distinguish](https://fpf.tools/C.16.IR:4.4). One action justified throughout can settle a choice while an explanation remains due. If participants would still disagree with the disputed fact settled, return to the inference or the terms of the decision. Keep required checks. For an additional test compare the attainable contribution with its cost, delay, risk and displaced work under C.11.DUA.
 
 Consider several continuations. A joint test may answer the interaction question. A narrower claim may be sufficient for current use. A revised design may remove the uncertain interaction. Another available result may apply. Deferral may be warranted if the required basis cannot be obtained. Use present adequate knowledge before demanding new evidence.
 

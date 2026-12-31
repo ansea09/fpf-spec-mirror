@@ -6,12 +6,12 @@ section_id: "A.6.P.WMR:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P.WMR/A.6.P.WMR__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.P.WMR — Relation Recovery for Method and Work Claims"
   - "A.6.P.WMR:1 — Problem Frame"
-line_start: 25228
-line_end: 25253
+line_start: 25491
+line_end: 25516
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -42,7 +42,7 @@ The primary EntityOfConcern is one relation-bearing claim in an episteme. The tr
 
 The practical question is which relation can be stated for the receiving use. `SubjectPatternLocator` identifies the pattern description containing the defining or constraining ClaimGraph; case facts determine whether the relation obtains.
 
-**First useful result.** Start at the boundary-word sentence and answer three ordinary questions: what thing is being named, relative to what method, plan, work, operation application, transformation, delivery, or receiving use, and what direct verb can safely be said now—or why can it not yet be said.
+**First useful result.** Name the thing and the method, plan, work, operation application, transformation, delivery or receiving use in question. Find where that thing enters the rule, plan or actual work. Could the same evidence come from a different use of it? State the intended or actual relation and its grounds, or say what prevents that conclusion (§§4.1–4.3).
 
 For example, a note says, `inspection report R-17 is the result of inspection`. `R-17` is a report episteme. If the current related object is independently identified inspection application `P-17` and its declaration-local result-binding predicate holds, write: `Inspection application P-17 returned report R-17.` Then stop unless the current use separately asks about report inception, inspection Work, evidence, publication, delivery, or acceptance.
 

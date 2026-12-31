@@ -6,12 +6,12 @@ section_id: "A.3.1.FT:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.FT/A.3.1.FT__009_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.1.FT — Qualify Method Fit and Transfer"
   - "A.3.1.FT:7 — Conformance Checklist"
-line_start: 12731
-line_end: 12743
+line_start: 12894
+line_end: 12906
 dependencies:
   - "A.3.1"
   - "A.3.1.QM"

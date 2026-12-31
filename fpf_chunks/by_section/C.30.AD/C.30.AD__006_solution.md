@@ -6,12 +6,12 @@ section_id: "C.30.AD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.AD/C.30.AD__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.30.AD — Architecture Description Adequacy"
   - "C.30.AD:4 — Solution"
-line_start: 82520
-line_end: 82760
+line_start: 82818
+line_end: 83058
 dependencies:
   - "A.1"
   - "A.10"
@@ -206,7 +206,7 @@ Common architecture-description views:
 
 Before combining two views, establish whether they describe the same holon, the same architecture-relation occurrence, the same selected structure, related structures, or different subjects. Trace what each view must contribute to the answer. Match a designation where both describe the same item. For different items, establish the connection you need, such as which instance runs a function (§5). Follow each view back to what it describes, using the configuration, time and naming rules in force. Check for reuse of an identifier after replacement, and for several names for one item. If only a group can be matched, keep that limit on the joint answer. State the correspondence as a supported claim or cite a direct relation that holds. When source material enters the use, identify the source and its contribution. Use `sourceToUsePathRefs` when that provenance needs a citable G.6 path: `PathCitationRecordRef` here means a reference to one G.6 `PathCitationRecord`, resolving its EvidenceGraph, path and slice. That descriptive path cites independently established direct relations; it is not itself one of them. Add a return condition when a stronger use needs the named source or its defining claims.
 
-**Coarse-graining check.** A coarser description groups, omits or summarizes distinctions. Take one entry in the summary and follow the rule that produced it back to the finer description. Try changing what the summary omits while keeping the entry fixed. If the entry gives a total, try compensating elsewhere. Check both possibilities against the operating constraints. This can reveal what the summary lets you recover for the work and what it hides. When keeping a correspondence claim, use `preservedStructureRefs` and `lostStructureRefs` as needed to identify the structures involved. Where the grouping rule is unknown, seek the source entries or the procedure that produced the summary before crediting it with a particular meaning. For a positive conclusion shared by every admissible arrangement, establish that at least one is possible and that the conclusion holds throughout the admitted possibilities. When the question is whether any is feasible, a proof that the conditions are incompatible can settle it directly. If a binding or observation narrows the arrangements further, carry that source with the conclusion. If two give different answers, name the distinction. To establish the actual arrangement, use evidence of what was bound in the running configuration or another observation that distinguishes it. If relying on a prescription, establish that it determined the arrangement, applied at the time and was followed (C.30 §4.10). To show which arrangements are permitted, the supported alternatives may already answer the question. For a design commission, find which placement choices the brief fixes and which are entrusted to the designer. A fit check can support a recommendation. Making the selection binding requires the authority specified by the operative arrangement. Use A.22 or the governing subject pattern to establish which constituents actually make up the holon.
+**Coarse-graining check.** A coarser description groups, omits or summarizes distinctions. Take one entry in the summary and follow the rule that produced it back to the finer description. Try changing what the summary omits while keeping the entry fixed. If the entry gives a total, try compensating elsewhere. Check both possibilities against the operating constraints. To show a loss for the summary as a whole, derive the rest of the summary for each possibility too. If every available entry agrees and the required answers differ, the summary cannot supply that answer on those grounds. A second entry may restore a distinction missing from the first. When keeping a correspondence claim, use `preservedStructureRefs` and `lostStructureRefs` as needed to identify the structures involved. Where the grouping rule is unknown, seek the source entries or the procedure that produced the summary before crediting it with a particular meaning. For a positive conclusion shared by every admissible arrangement, establish that at least one is possible and that the conclusion holds throughout the admitted possibilities. When the question is whether any is feasible, a proof that the conditions are incompatible can settle it directly. If a binding or observation narrows the arrangements further, carry that source with the conclusion. If two give different answers, name the distinction. To establish the actual arrangement, use evidence of what was bound in the running configuration or another observation that distinguishes it. If relying on a prescription, establish that it determined the arrangement, applied at the time and was followed (C.30 §4.10). To show which arrangements are permitted, the supported alternatives may already answer the question. For a design commission, use the brief to distinguish fixed choices from those entrusted to the designer. A function may be fixed while its placement is open. A fit check can support a recommendation. Making the selection binding requires the authority specified by the operative arrangement. Use A.22 or the governing subject pattern to establish which constituents actually make up the holon.
 
 ```text
 ArchitectureDescriptionCorrespondenceClaim content:
@@ -256,7 +256,7 @@ C.2.1 constitution:
 
 #### C.30.AD:4.5 - Specification-use and publication boundary
 
-An architecture description can be used as a specification only when that use is declared. Specification use is not a new architecture kind; it is a bounded use of a description episteme or of one of its publications.
+An architecture description can be used as a specification only when that use is declared. Identify which provisions of which edition are to guide which work. For a claim that a provision binds someone, establish how it took effect for them and when (C.30 §4.10). To check the work itself, trace what the provision calls for to what was done. Specification use is not a new architecture kind; it is a bounded use of a description episteme or of one of its publications.
 
 ```text
 ArchitectureDescriptionSpecificationUseAccount@Project:

@@ -6,12 +6,12 @@ section_id: "C.39.PAR:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.PAR/C.39.PAR__011_architectural-rationale.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.PAR — Change How You Devise Methods"
   - "C.39.PAR:10 — Architectural Rationale"
-line_start: 98303
-line_end: 98306
+line_start: 98617
+line_end: 98620
 dependencies:
   - "B.5.QD"
   - "C.39"
@@ -29,5 +29,5 @@ keywords:
 
 ### C.39.PAR:10 - Architectural Rationale
 
-One person can devise an operation, build what makes it possible and use it. These jobs have different results. The designer can derive a whole family of exchanges from a constraint. The builder has to make them possible. The planner can then devise timetables around the exchanges actually available. The limits of each shape the questions worth asking in the others.
+One person can devise an operation, build what makes it possible and use it. These jobs have different results. Work back from what several choices must achieve together to an operation that would keep them in step. Establish where and how it could be carried out. Then try devising methods with the operation now available. A loss at any of these steps can change what is worth inventing at the others. In §5 the designer derives a family of exchanges, the builder makes them possible and the planner can devise timetables around the exchanges actually available.
 

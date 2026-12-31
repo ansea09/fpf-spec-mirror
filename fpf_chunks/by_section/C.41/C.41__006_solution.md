@@ -6,12 +6,12 @@ section_id: "C.41:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41/C.41__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.41 — Select Checklist Questions for a Work Result"
   - "C.41:4 — Solution"
-line_start: 108757
-line_end: 108808
+line_start: 109100
+line_end: 109151
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -47,7 +47,7 @@ Why does this characteristic matter? When the procedure affects the conclusion, 
 
 To compare two lists, look for a difference in what they ask or count as a pass. Could the work pass one list and fail the other? Which judgement is warranted? Even where they admit the same work, compare what they prompt and the effort to use them. Split a question when one reply would conceal which findings to report, which grounds support them or who needs to do what. Combine questions when one reply preserves what each user needs and saves enough work. Keep any separate checks still required. If only the observation is shared, keep the separate questions and use the observation for both.
 
-**Will asking change the result?** A checklist can specify what must pass, help someone pass or serve both purposes. Would the performer notice a need only because you asked? To prevent an omission, [ask in time to act](https://fpf.tools/C.41.OF:4.1). To judge independent recognition, [design the test](https://fpf.tools/C.39.RQ:4.1.1) from what the performer will see before choosing. Even the occasion can give a clue. To keep both opportunities, who could see the question early and still let the performer try first? Work back from when the correction must take effect. Would finishing at the deadline count? Can the attempt and any delay in detecting the omission still leave time to intervene? If the two purposes cannot be met together, protect the work and arrange another occasion to judge recognition (§5.1).
+**Will asking change the result?** A checklist can specify what must pass, help someone pass or serve both purposes. Would the performer notice a need only because you asked? To prevent an omission, [ask in time to act](https://fpf.tools/C.41.OF:4.1). For independent recognition, establish what the question itself reveals. Seek evidence of the performer’s choice before that help. If further evidence is needed, [design the test](https://fpf.tools/C.39.RQ:4.1.1) from what the performer will see before choosing. Even the occasion can give a clue. To keep both opportunities, who could see the question early and still let the performer try first? Work back from when the correction must take effect. Would finishing at the deadline count? Can the attempt and any delay in detecting the omission still leave time to intervene? If the two purposes cannot be met together, protect the work and arrange another occasion to judge recognition (§5.1).
 
 For each candidate, establish:
 
@@ -69,7 +69,7 @@ Distinguish an inquiry that generates an answer from a check on whether the inqu
 * For an exact verdict, keep apart every pair requiring different verdicts. A user with the same information in both situations cannot tell which verdict to give. Where such a pair remains, find a question or combination of questions that would reliably distinguish it in time. The relation between two answers may do this even if each answer alone is possible in both situations. If the full list fails, recover a missing observation or keep the decision open. If every group has just one warranted verdict, the remaining information determines the verdict. Show the user how to obtain it. Where the next question depends on the reply, [choose a sequence](https://fpf.tools/C.39.RQ:4.1.1) that can finish on every answer the work allows.
 * Where several actions can serve, keep the actions that work throughout each group ([C.39.RQ §4.1.1](https://fpf.tools/C.39.RQ:4.1.1)). An empty intersection rules out a guaranteed choice on those answers. Check joint constraints where decisions interact. If the list must prompt the work, also ask whether removing a question removes the occasion to notice or correct an omission.
 
-Two questions may substitute for one another, so removing either alone can succeed while removing both fails. A question may also supply only one side of a comparison. Keep such questions together where users need both. For an unanswered question, would knowing of the gap itself warrant action? If even the gap makes no difference to the work or any obligation, the user can dispense with that question. Can users still reach the instruction they will need after the cuts? Compare the burden of obtaining and interpreting the answers with their contribution.
+Two questions may substitute for one another, so removing either alone can succeed while removing both fails. A question may also supply only one side of a comparison. Keep such questions together where users need both. For an unanswered question, would knowing of the gap itself warrant action? If even the gap makes no difference to the work or any obligation, the user can dispense with that question. Starting with what users will still see, follow the directions to the instruction they need after the cuts. Does anything they need to find it disappear with the questions? Compare the burden of obtaining and interpreting the answers with their contribution.
 
 State coverage and significant limits. [Check the whole](https://fpf.tools/B.1.5:4) where someone can supply the grounds. Give C.41.TF the questions and meanings for a reusable form. Stop adding optional questions when further gain no longer warrants the cost.
 

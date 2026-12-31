@@ -6,12 +6,12 @@ section_id: "G.12:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.12/G.12__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "G.12 — DHC Dashboards (Discipline-Health Time Series and Views)"
   - "G.12:4 — Solution"
-line_start: 160689
-line_end: 160856
+line_start: 161152
+line_end: 161319
 dependencies:
   - "A.19"
   - "A.2.6"
@@ -197,7 +197,7 @@ DashboardSlice := <
 * `GPatternExtensionKind`: `DisciplineSpecific`
 * `GoverningPatternId`: `G.8`
 * Conditional values: the finding, its scope, the decision that uses it, and its source or evidence path. Cite `AdmissionEvidenceRef[]?` when the findings have been published as separate descriptions.
-* A refresh-wired view uses `RSCRTriggerKindId.EvidenceSurfaceEdit` when a changed finding can affect the decision or its grounds. A display edit alone supplies no new decision. Follow the revised view to the cited input. Check whether the reader can tell which work and period the finding covers, what it supports and what it leaves open. If a decision used it, trace how.
+* A refresh-wired view uses `RSCRTriggerKindId.EvidenceSurfaceEdit` when a changed finding can affect the decision or its grounds. A display edit alone supplies no new decision. Follow the revised view to the cited input with the access the reader has. Use the scope and dates there to establish which work and period the finding covers. Apply the admission rule to see what follows and what remains open. If a decision used it, trace how.
 
 
 

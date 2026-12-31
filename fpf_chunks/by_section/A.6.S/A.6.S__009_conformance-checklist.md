@@ -6,12 +6,12 @@ section_id: "A.6.S:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.S/A.6.S__009_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.S — TargetSignature and optional ConstructorSignature - demand-driven signature engineering"
   - "A.6.S:7 — Conformance Checklist"
-line_start: 29728
-line_end: 29742
+line_start: 29991
+line_end: 30005
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -51,5 +51,5 @@ keywords:
 | **CC-A.6.S-7** | If E.17 publication is used, each face is a faithful publication form over the source episteme and adds no new claim. A claimed `U.View` requires E.17.0 conformance; an A.6.3 construction is separate and conditional. Preserve applicable boundary claim-set traceability under §4.4. The publication occurrence, carrier, viewpoint use, conformance, and Work remain separate. | Prevents publication drift. |
 | **CC-A.6.S-8** | A System, not a signature, assignment, or local system-role kind, performs actual Work. Recover each actual performer's complete A.13 core, including its classification and obtaining A.2.1 assignment, and let A.15.1 independently admit the Work as in §4.0; add the separate F.6 Work-assignment relation afterward only when the receiving claim consumes precise attribution through that same assignment. Add application, carrier, provenance, or evidence relations only when their own distinctions are needed. | Preserves agency without mandatory attribution paperwork. |
 | **CC-A.6.S-9** | Laws, operational admissibility, deontic commitments, evidence use, and Work remain under their direct patterns. The TargetSignature and ConstructorSignature do not become all-purpose containers. | Preserves A.6.B and direct-relation boundaries. |
-| **CC-A.6.S-10** | The account begins with an ordinary sentence naming what to construct, what is being changed or reused, or what was done, and what the user can expect or establish. Formal vocabulary is added only where it changes a receiving inference. | Keeps the pattern usable by a cold reader. |
+| **CC-A.6.S-10** | The account begins with an ordinary sentence naming what to construct, what is being changed or reused, or what was done, and what the user can expect or establish. Use formal vocabulary where it helps the recipient derive, check, construct or communicate what the task requires. | Check what follows from the opening sentence with the preparation assumed, before relying on a later definition (§4.4). |
 

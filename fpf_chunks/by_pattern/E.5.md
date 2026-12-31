@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.5.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.5 — Four Guard‑Rails of FPF"
-line_start: 119966
-line_end: 120061
+line_start: 120419
+line_end: 120514
 dependencies:
   - "E.2"
   - "E.3"
@@ -28,10 +28,10 @@ keywords:
 ### E.5:1 - Problem frame
 Use this pattern when authoring or revising Core concepts or their Tooling and Pedagogy forms. Four recurring risks require different checks:
 
-1. **Implementation language** — concept prose acquires tool-specific terms.
-2. **Notation lock-in** — one diagram style becomes the only way to express a concept.
-3. **Reverse dependencies** — a local convenience makes Core depend on an outer layer.
-4. **Disciplinary bias** — domain-specific assumptions enter rules intended for several domains.
+1. **Implementation dependence** — changing the tool would change how readers identify or use the concept. Look for assumptions supplied by the tool, even when it goes unnamed.
+2. **Notation lock-in** — after a change of expression, can the reader still recover the claim and perform the operation it supports?
+3. **Dependencies** — for the stated use, identify what each instruction needs from another. Is that direction allowed, and could the imports together form a cycle?
+4. **Disciplinary bias** — does each practice supply the assumptions needed to draw the proposed conclusion or act on it?
 
 These risks undermine Pillars **P-1 Cognitive Elegance**, **P-4 Open-Ended Kernel** and **P-5 FPF Layering**. Use E.5.1–E.5.4 for the corresponding detailed rules.
 
@@ -94,7 +94,7 @@ The columns name what the practitioner is judging. In GR‑3 follow the dependen
 | Benefits | Trade‑offs / Mitigations |
 |----------|-------------------------|
 | **Long‑term integrity** – stops slow drift of the Core toward jargon, notation lock‑in, and hidden cycles. | Authors must check the applicable guard-rails before submission. |
-| **Stable yet evolvable ecosystem** – Core meanings can remain stable while Tooling and Pedagogy change independently. | Contributors may find the guard-rails restrictive in the early stages of a contribution. Examples in the Pedagogical Companion show how to work within them. |
+| **Stable yet evolvable ecosystem** – Core meanings can remain stable while Tooling and Pedagogy change independently. | Contributors may find the guard-rails restrictive in the early stages of a contribution. Try changing one tool, expression, supplier or assumption. Follow what that changes in the claim or in the reader’s ability to use it (E.5.1–E.5.4). |
 | **Trust & auditability** – readers can inspect the declared meaning, dependency and bias boundaries. | Review adds work. The four rules identify what the review covers. |
 
 ### E.5:8 - Rationale

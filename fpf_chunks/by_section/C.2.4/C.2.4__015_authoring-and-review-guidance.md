@@ -6,12 +6,12 @@ section_id: "C.2.4:14"
 section_title: "Authoring and Review Guidance"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.4/C.2.4__015_authoring-and-review-guidance.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.2.4 — Articulation Explicitness — How Explicit Is an Episteme's Meaning for Its Use?"
   - "C.2.4:14 — Authoring and Review Guidance"
-line_start: 60953
-line_end: 60969
+line_start: 61226
+line_end: 61242
 dependencies:
   - "A.13"
   - "A.15"
@@ -48,12 +48,12 @@ keywords:
 ### C.2.4:14 - Authoring and Review Guidance
 
 #### C.2.4:14.1 - Author prompt
-To assign `AE`, ask:
+To assign `AE`, start with the use. What must the recipient be able to tell from this edition? Set aside any interpretation the author or a helper has to add (§4.5). Use the following questions to place what remains on the Scale in §4.2.
 
 - is a stable cue, question, or contrast nameable;
 - which anchors, participants, actions, fields, or meanings are visible;
 - is the direct semantic branch recoverable;
-- is a complete form for that branch publishable;
+- does the expression already give the participants, conditions and bounds needed for a complete form in that branch and use?
 - does the complete form keep its meaning through the named use and support review of a later change without reconstructing it from the source?
 
 #### C.2.4:14.2 - Review prompt

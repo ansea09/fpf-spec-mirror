@@ -6,12 +6,12 @@ section_id: "A.3.1.WT:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.WT/A.3.1.WT__002_use-this-when.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.1.WT — Design and Interpret a Method Work Trial"
   - "A.3.1.WT:0 — Use This When"
-line_start: 12007
-line_end: 12029
+line_start: 12170
+line_end: 12192
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -23,7 +23,7 @@ keywords:
 
 ### A.3.1.WT:0 - Use This When
 
-Use this pattern to design a trial, to carry it out and interpret its observations, or to answer a question using suitable observations from existing Work. Which of those results did the recipient commission? What do they need to distinguish, about which Method or candidate, in what conditions? Those answers determine what the trial design must make observable and whether a new performance is due.
+Use this pattern to design a trial, to carry it out and interpret its observations, or to answer a question using suitable observations from existing Work. Which of those results did the recipient commission? If the question is what the instructions or reporting rule let a suitably prepared recipient infer, derive the answers from the available information (§§4.1.1, 4.4). Reserve observations for what participants actually do or for premises still needing evidence. What do they need to distinguish, about which Method or candidate, in what conditions? Those answers determine what the trial design must make observable and whether a new performance is due.
 
 For a design, deliver an executable arrangement of tasks, choices, conditions, observations and interpretation. Explain which possible findings would change the recipient’s decision and which would leave it open. An order to conduct a trial also requires the specified actual Work and its observations. For an evidence question, a suitable record of earlier Work can supply the answer if it covers the relevant conditions.
 

@@ -6,12 +6,12 @@ section_id: "E.18.1:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.1/E.18.1__008_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.18.1 — P2W Problem-to-Work Carry-Through"
   - "E.18.1:7 — Conformance Checklist"
-line_start: 137343
-line_end: 137369
+line_start: 137806
+line_end: 137832
 dependencies:
   - "A.15"
   - "A.15.PROD"
@@ -66,8 +66,8 @@ keywords:
 - `CC-E18.1-7` Measurement, `G.11` source-currentness relation, reference-plane, method-set, comparator, or problem-side changes return to every application, branch and join that depends on the change.
 - `CC-E18.1-8` The stable P2W core contains only accepted claim, receiving use and concrete question, relevant contributions, returned result or a justified stop, split, use of the supported answers for the receiving work, and local return. Reliance notes, explicit E.18.3 structure, development examples, and naming or publication are optional extensions. No extension may add a core input or change a returned result. Relation obtaining and identity, occurrence declarations, admission, production, evidence, gates, decisions, and other neighbouring algorithms remain in the patterns whose Solutions answer those questions.
 - `CC-E18.1-9` Local boundary wording remains only where it names a near-miss that changes the next P2W application.
-- `CC-E18.1-10` The practitioner can reuse an adequate result, obtain the missing contribution, connect it to the work that needs it, explain a stop or reopen the affected uses. Where others must reconstruct this path, they can recover its grounds.
-- `CC-E18.1-11` For a structure-bearing use, identify what the receiving question needs from the structure. Resolve its values as valuations of one TFS, a parent-relative internal `SubflowRef`, or an E.18.NET network of independently selected members and cross-boundary occurrences, as applicable. Preserve each member’s boundary. Keep Work, actual transformations, valuations, position bindings and `DesignRunTag` values at their respective leaf TFSs. Section `5.3` illustrates the distinction. A request to replay one of those pilots can close on that pilot. The self-evolving-spec case distinguishes evidence needed by the reader from internal review history.
+- `CC-E18.1-10` The practitioner can reuse an adequate result, obtain the missing contribution, connect it to the work that needs it, explain a stop or reopen the affected uses. Where others must reconstruct this path, show which grounds they can recover at each step from the material available to them (§4.0).
+- `CC-E18.1-11` For a structure-bearing use, identify what the receiving question needs from the structure. Resolve its values as valuations of one TFS, a parent-relative internal `SubflowRef`, or an E.18.NET network of independently selected members and cross-boundary occurrences, as applicable. Preserve each member’s boundary. Keep Work, actual transformations, valuations, position bindings and `DesignRunTag` values at their respective leaf TFSs. Section `5.3` illustrates the distinction. A request to replay one of those pilots can close on that pilot. For a published method, identify the grounds readers need for its application. Keep the internal history of its review separate (§5.3, FPF pattern development and use).
 - `CC-E18.1-12` Every carried claim family can be lowered, stopped, split, or reopened through `E.18.1:4.7`; a cue from a wording span in an admitted source or from a source-pack cue that cannot name the recovered FPF kind or relation remains a reduced-use cue.
 - `CC-E18.1-13` Every materialized replay identifies the changed value, occurrence, assertion, or description; its kind, affected uses, grounds retained, lost or unknown and any applicable `G.11` currentness line. Cite the edition and place of earlier guidance when established and further guidance when needed. If the changed object is relation-bearing, the cited result—not a P2W copy—retains its kind, participants, obtaining or claim basis, occurrence-identity rule, and any receiver-conditioned `RelationSignature` or typed SlotSpecs.
 - `CC-E18.1-14` For a generated DPF or framework seed, check any claim you need at its source. Resolve the relevant problem, G.2 source use, episteme and publication relation where availability matters. A source cue directs inquiry. If an existing answer suffices, use it. Otherwise state what still needs establishing and for which participants. Use the Relations map for applicable guidance. Preserve these grounds when recording the decision.

@@ -6,12 +6,12 @@ section_id: "E.5.2:7"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.5.2/E.5.2__008_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.5.2 — Notational Independence"
   - "E.5.2:7 — Consequences"
-line_start: 120231
-line_end: 120238
+line_start: 120684
+line_end: 120691
 dependencies:
   - "A.6.3.RT"
   - "A.6.3.RT.OE"
@@ -23,7 +23,7 @@ keywords:
 
 ### E.5.2:7 - Consequences
 
-The explanation and mapping let a reader follow named claims between the compared expressions. Stated losses show where a substitution needs a narrower use or a repair, as in the heatmap and timing examples.
+A replacement can preserve what a claim says yet make an operation impractical. It can also lose information while still settling a particular question. Check what the intended reader can recover and do. Where a difference matters, repair the expression or narrow its use (§4, items 1–2).
 
 Authors must explain the correspondences needed for that use. Keep the comparison to the expressions and distinctions the use requires. Reuse a mapping when it covers the expressions, interpretation rules and claims needed for the present use.
 

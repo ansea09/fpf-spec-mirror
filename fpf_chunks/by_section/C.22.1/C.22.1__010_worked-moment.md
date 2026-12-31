@@ -6,12 +6,12 @@ section_id: "C.22.1:9"
 section_title: "Worked moment"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.1/C.22.1__010_worked-moment.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.22.1 — Task-family adaptation signature"
   - "C.22.1:9 — Worked moment"
-line_start: 71638
-line_end: 71675
+line_start: 71913
+line_end: 71952
 dependencies:
   - "A.15"
   - "C.19.1"
@@ -39,6 +39,8 @@ keywords:
 
 ### C.22.1:9 - Worked moment
 
+**What did the holder learn to change?** First separate success under the old rule from the ability to construct a choice it excludes (§§7.1–7.2). Then compare the work and help needed to reach a performance threshold under comparable starting conditions (§7). The two inquiries can be made separately.
+
 **Example of changing the search itself.** A customer requests a pair of materials. Exactly one material in stock is bad, possibly any one on each occasion. Before choosing a test the technician knows only the procedure, possible pairs and one reliable message determined by the pair. They can test a separate sample of one material reliably. The customer then names the pair. Supply a good member.
 
 Test a member. Supply it if good, the other otherwise. Testing outside could return “good” with either member bad. So every pair sharing a message must contain the test material.
@@ -65,7 +67,7 @@ Under one ranking the components are ABC and DE. Section 7.2 gives at most three
 
 For larger offers with one trial and a strict ranking, [§7.2](https://fpf.tools/C.22.1:7.2) gives the reply count. Each material names one test. Each request offers the tests of its members. Earlier choices can require more unused materials.
 
-**Back to acquisition.** To see whether the successor can redesign the selection rule, ask for more distinct winners than the old ranking method permits or for a combination it excludes (§7.2). First establish that independent choices can meet the request with the available replies and fixtures. Did the successor invent the assignment, change the generator or revise the evaluation? What could they do before preparation with comparable help? Keep the first attempt before suggesting how to group pairs or what to try. Check what the successor still had to devise if someone supplied the design.
+**Back to acquisition.** Find a demand that exceeds the maximum number of distinct winners or forces a cycle under the old ranking method (§7.2). Establish that independent choices can meet it with the available replies and fixtures. Meeting that demand would require changing how the team selects. Look for the successor’s own work on such a demand. Set a fresh one only if their performance still needs establishing. Did the successor invent the assignment, change the generator or revise the evaluation? What could they do before preparation with comparable help? Keep the first attempt before suggesting how to group pairs or what to try. Check what the successor still had to devise if someone supplied the design.
 
 **Comparing adaptation costs.** In a different example, setups A and B adapt to one catalyst-search family. Require at least 80 accepted predictions on the same 100 held-out cases under a fixed rule at round end. Both start with the same corpus, neither previously exposed to these cases. Count time from starting adaptation and all adaptation and evaluation calls.
 

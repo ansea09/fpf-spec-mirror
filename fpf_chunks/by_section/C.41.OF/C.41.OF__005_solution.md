@@ -6,12 +6,12 @@ section_id: "C.41.OF:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.OF/C.41.OF__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.41.OF — Fit a Checklist to Its Occasion of Use"
   - "C.41.OF:4 — Solution"
-line_start: 109105
-line_end: 109176
+line_start: 109448
+line_end: 109519
 dependencies:
   - "A.15.8"
   - "C.41"
@@ -80,7 +80,7 @@ For an AI agent, put the relevant instructions, criteria, observations and worki
 
 #### C.41.OF:4.3 - Try the arrangement and repair the obstruction
 
-Start from the fitting question and reuse observations that already answer it under the relevant user and work conditions. Use [A.15.8.MS](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a158ms---configure-methodological-support-for-work) for an unresolved support arrangement.
+Trace the check through the proposed arrangement (§§4.1–2). If the evidence cannot reach anyone authorised to act in time, that already locates an obstruction. For questions about actual use, first reuse observations that answer them under the relevant user and work conditions. Use [A.15.8.MS](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a158ms---configure-methodological-support-for-work) for an unresolved support arrangement.
 
 When a new observation of representative work is needed, use [A.3.1.WT](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a31wt---design-and-interpret-a-method-work-trial). Observe whether the user encounters the aid, interprets the question, obtains the grounds and chooses a useful continuation. In shared use, observe who contributes, whether another participant understands and responds, and whether a raised concern changes the work where it matters. Examine the intended interaction and the aid's contribution separately: opening the form, reading its items and obtaining a useful conversation are different observations. Include a negative or unresolved case when the response to it can change the intended reliance. Where the available time or an interruption could defeat the check, try it under those conditions. After the interruption, can the participant recover which judgements are still due and whether the evidence still holds?
 

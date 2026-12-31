@@ -6,12 +6,12 @@ section_id: "C.29:13"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29/C.29__014_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.29 — Mathematical Lens Use"
   - "C.29:13 — SoTA-Echoing"
-line_start: 79402
-line_end: 79454
+line_start: 79686
+line_end: 79738
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -65,7 +65,7 @@ keywords:
 
 **Question and selected line.** How should a practitioner choose and bound a mathematical representation before relying on its result? Adopt problem-first domain modeling as the first-use Method: recover the question and required precision, choose an adequate construction from known structure and available data, compute its consequence, and check the application conditions. Adapt C.29 as assistance with missing correspondence, loss and transfer conditions, not a preliminary hierarchy of forms.
 
-**Same-case comparison.** In §7.6, give both approaches the same arrivals, routing, service assumptions, four-job prefix, two service-time variations and a reader who can use maxima and minutes-per-hour arithmetic. To distinguish throughput from latency, construct the departures from arrivals and station availability. A form still needs this calculation. The direct queue method suffices when it already explains the calculation and its limits.
+**Same-case comparison.** Compare both approaches under the arrivals, routing, service assumptions and two service-time changes in §7.6. Assume the reader can take the later of two times and convert minutes to an hourly rate. In each account derive the first four departures from readiness and station availability. To justify a sustained rate, use the rule for the remaining jobs. Here jobs reach B ten minutes apart. B takes at least fifteen minutes per job, so once it starts it always has the next job by the time it finishes one. Its service time sets the spacing. Starting B earlier at the same spacing shortens each job’s time on the line without changing the sustained rate. A form still needs this argument. The direct queue method suffices when it already gives the calculation and its limits.
 
 For a new line, “4 jobs/hour” alone leaves open what each service interval covers. Restoring the omitted inspection changes the rate to 3. Use §4.1 to recover any missing correspondence and §4.5a when the decision relies on actual capacity.
 

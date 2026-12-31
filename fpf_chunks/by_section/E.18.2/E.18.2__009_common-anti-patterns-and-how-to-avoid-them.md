@@ -6,12 +6,12 @@ section_id: "E.18.2:6"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.2/E.18.2__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.18.2 — Transformation Flow Mathematical Description"
   - "E.18.2:6 — Common Anti-Patterns and How to Avoid Them"
-line_start: 137691
-line_end: 137700
+line_start: 138154
+line_end: 138163
 dependencies:
   - "A.10"
   - "A.15"
@@ -40,7 +40,7 @@ keywords:
 
 | Anti-pattern | Repair |
 |---|---|
-| **Graph-as-world.** A graph-shaped expression is treated as the project-world structure because it is visually convincing. | Name whether the current EoC is one E.18 TFS, one E.18.NET network, an E.18.2 mathematical description, a C.29 lens-use judgment, or an E.17 publication face. |
+| **Graph-as-world.** A graph-shaped expression is treated as the project-world structure because it is visually convincing. | Pick a connection on which the conclusion depends. Check what that mark denotes, then establish which participants actually stand in the corresponding relation (§4.1). Use §4.3 to distinguish the structure or network, its mathematical description, the judgement about its use and its publication. |
 | **Path-as-procedure.** A mathematical path or path slice is read as a required project procedure. | Keep it as a mathematical relation over a selected structure; use method or work-plan patterns for procedures. |
 | **Algebra-as-mechanism.** An operation law or equation system is treated as a realized mechanism. | Use A.6.0 for formal substrate and A.6.1 for mechanism claims; keep E.18.2 to the expression relation. |
 | **Fold-as-identity.** A quotient, fold, or coarsening erases detail and is then used as if nothing was lost. | Try two ways the same summary could have arisen. Check the conclusion against the detailed cases the summary covers (§4.1). Return to a missing dependency when the conclusion needs it and no other grounds suffice. Use C.29 when the adequacy of the fold matters. |

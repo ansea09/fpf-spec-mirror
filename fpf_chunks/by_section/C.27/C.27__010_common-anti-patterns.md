@@ -6,12 +6,12 @@ section_id: "C.27:8"
 section_title: "Common Anti-Patterns"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27/C.27__010_common-anti-patterns.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.27 — Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change"
   - "C.27:8 — Common Anti-Patterns"
-line_start: 76188
-line_end: 76206
+line_start: 76465
+line_end: 76483
 dependencies:
   - "A.10"
   - "A.3.3"
@@ -60,7 +60,7 @@ keywords:
 | Rate change after effort becomes causal proof | Keep causal use unsupported or cite the exact C.28 result. |
 | Rhythm lacks a bearer or timing | State the bearer, recurrence and timing reference; add coupling and exact claim references when the receiving use depends on them. |
 | Metric improvement becomes System improvement | Split measure, target, Work change, gaming or selection, causal claim, and proxy distortion. |
-| Local speed becomes aggregate agility | Name both bearers, aggregation, continuity, mix shift, and transfer boundary. |
+| Local speed becomes aggregate agility | Identify both bearers. Trace the response the whole must make through the work and handovers it needs. Check what the aggregate measures, continuity of the bearers, any change of mix and how far the result transfers. |
 | Faster becomes better | Reopen value, harm, quality, promise, safety, legal, ethical, or assurance claims through their direct patterns. |
 | Every temporal word gets a profile | Use practical-use relevance, not keyword matching. |
 | Influence on the situation is treated as sufficient to identify an actor | Name the actual System actor or the non-system object's direct relation. |

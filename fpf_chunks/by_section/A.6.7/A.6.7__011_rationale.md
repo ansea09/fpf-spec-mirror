@@ -6,12 +6,12 @@ section_id: "A.6.7:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.7/A.6.7__011_rationale.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.7 — MechSuiteDescription — Shared Conditions for Joint Use of Distinct Mechanisms"
   - "A.6.7:10 — Rationale"
-line_start: 29074
-line_end: 29084
+line_start: 29337
+line_end: 29347
 dependencies:
   - "A.21"
   - "A.6.1"
@@ -39,7 +39,7 @@ keywords:
 
 ### A.6.7:10 - Rationale
 
-Characterization and admissibility-gated selection pipelines are unified by:
+Several operations can each admit an input without admitting the same input together. Trace which results and choices they share to find the conditions that make joint use possible (§§4.2, 4.4). For example, characterization and admissibility-gated selection pipelines can share the following provisions.
 
 * shared governing spec refs (e.g., CN‑Spec / CG‑Spec),
 * shared conditions for actual semantic, kind and plane relations, independently governed flow/gate crossings, and loss assessed under the receiving-use rule,

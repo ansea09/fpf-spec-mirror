@@ -6,12 +6,12 @@ section_id: "E.18.1:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18.1/E.18.1__007_bias-annotation.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.18.1 — P2W Problem-to-Work Carry-Through"
   - "E.18.1:6 — Bias-Annotation"
-line_start: 137333
-line_end: 137342
+line_start: 137796
+line_end: 137805
 dependencies:
   - "A.15"
   - "A.15.PROD"
@@ -60,5 +60,5 @@ When following an accepted distinction into further work, check where the accoun
 - **Architectural bias (Arch):** diagrams, selected structures, and module-interface language help formulate the next relation question; they do not replace the accepted claim, receiving use, separately identified viewpoint or model-use participant, contributions used, or returned result.
 - **Ontological and epistemic bias:** a source publication, diagram, compact note, or formal declaration remains separate from the subject EntityOfConcern and from the relation or result claimed through the pattern contribution used for the current question.
 - **Pragmatic bias (Prag):** the carry-through structure is useful for action without becoming a prescribed project procedure.
-- **Didactic bias (Did):** the local P2W mantra and positive carry-through structure show how to use P2W before the reader needs the more detailed relation aids.
+- **Didactic bias (Did):** a reader can repeat the five questions or follow a worked answer while the author still chooses what to investigate. Try §4.0 with only the accepted problem and what the reader could use at that point. Can the reader find a question and show how its answer would bear on the work?
 

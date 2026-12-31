@@ -6,12 +6,12 @@ section_id: "A.2.6:8"
 section_title: "Locality, Time & Version Semantics"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.6/A.2.6__009_locality-time-version-semantics.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.2.6 — Unified Scope Mechanism (USM): Test Scope Membership and Combine Scopes"
   - "A.2.6:8 — Locality, Time & Version Semantics"
-line_start: 8312
-line_end: 8335
+line_start: 8475
+line_end: 8498
 dependencies:
   - "A.1.1"
   - "A.15.1"
@@ -49,7 +49,7 @@ When a standard, interface, or schema edition affects membership, name the exact
 
 #### A.2.6:8.4 - Determinism of evaluation
 
-For a fixed scope, slice, and available evaluation inputs, the evaluation method returns one reproducible result. `false` stops the attempted use. `unknown` also blocks admission but does not assert non-membership.
+For fixed arguments, interpretation basis and rules, a completed membership evaluation gives one reproducible result. A stopped calculation may have no result (§19.3). `false` stops the attempted use. `unknown` cannot establish coverage. Follow §10.1 for the receiving decision.
 
 #### A.2.6:8.5 - Interaction with R (freshness & decay)
 

@@ -6,12 +6,12 @@ section_id: "A.15.10:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.10/A.15.10__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.10 — Resume Work"
   - "A.15.10:4 — Solution"
-line_start: 37936
-line_end: 38001
+line_start: 38203
+line_end: 38268
 dependencies:
   - "A.15"
   - "A.15.5"
@@ -83,7 +83,7 @@ Update the result in its usual place. Correct or retire a cue that could mislead
 
 #### A.15.10:4.6 - Transfer the contribution to another performer
 
-Supply the purpose, governing method, results, unfinished work, relevant conditions and permitted access to their sources. Have the recipient use them. A brief explanation or a small continuation can expose a costly misunderstanding. Ordinary performance may already show enough.
+Supply the purpose, governing method, results, unfinished work, relevant conditions and permitted access to their sources. Trace a continuation under §4.1 using what the recipient can reach, interpret and do. If a task has to be resumed, carry it forward under §4.5. Where a possible misunderstanding could change the work, check what ordinary performance already shows. If still needed, a brief explanation or a small continuation can reveal the difficulty.
 
 **Whose choice must remain open?** If a particular participant must judge or learn, preserve their part in the work. To find out what they would try, keep their first attempt before offering a suggestion (A.15.9 §4.1). For an unprompted judgement, wait for that judgement too. If the suggestion has already been seen, establish what remained to choose. Even when working alone, rereading your own plan can remind you of a comparison you had already selected. Recovering it leaves open whether you would have spotted the need afresh.
 

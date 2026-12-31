@@ -6,12 +6,12 @@ section_id: "C.32.LCA:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.LCA/C.32.LCA__011_architectural-rationale.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.LCA — Construct and Compare a Control Architecture"
   - "C.32.LCA:10 — Architectural Rationale"
-line_start: 88499
-line_end: 88510
+line_start: 88801
+line_end: 88812
 dependencies:
   - "A.3.3.PI"
   - "B.2.5"
@@ -23,7 +23,7 @@ keywords:
 
 ### C.32.LCA:10 - Architectural Rationale
 
-The arrangement is constructed from joint use because the consequence belongs to the connected system or work. Local correctness is useful only when the receiver can use the result under conditions the rest of the arrangement can supply.
+The arrangement is constructed from joint use because the consequence belongs to the connected system or work. To rely on a local result for the whole, check that the receiver can use it and that the rest of the arrangement can supply the conditions it needs. Keep any independent use of the result (§4.8).
 
 Different time demands justify considering a division, not prescribing one. Compare the computation, waiting or coordination saved by separating decisions with what it takes to keep the necessary connections, including timely measurements, commands, authority and responses. Check that the resulting choices still work together. Limiting the applied target lets a designer keep the qualified controller (§5.1). Faster messaging alone cannot give the editor authority to approve a change (§5.2).
 

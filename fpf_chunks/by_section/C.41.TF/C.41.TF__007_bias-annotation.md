@@ -6,12 +6,12 @@ section_id: "C.41.TF:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.TF/C.41.TF__007_bias-annotation.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.41.TF — Construct a Checklist Template That Preserves Its Questions"
   - "C.41.TF:6 — Bias-Annotation"
-line_start: 109023
-line_end: 109028
+line_start: 109366
+line_end: 109371
 dependencies:
   - "C.37"
   - "C.41"
@@ -22,7 +22,7 @@ keywords:
 
 ### C.41.TF:6 - Bias-Annotation
 
-A form convenient for its author may be difficult on a phone, inaccessible to a participant or opaque to an AI tool. Colour can supplement but cannot carry the only answer distinction. Specialist abbreviations and apparently obvious dates deserve testing with intended users.
+A form convenient for its author may be difficult on a phone, inaccessible to a participant or opaque to an AI tool. Colour can supplement but cannot carry the only answer distinction. Expand abbreviations by the conventions available to the recipient. Match each date to the event it concerns. Where two readings fit and change the action, supply the missing distinction (§§4.1–4.3).
 
 Recorded evidence privileges what can be captured. Allow a relevant conversation or observation to contribute. An empty attachment field does not invalidate that contribution.
 

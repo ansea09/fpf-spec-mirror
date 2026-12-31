@@ -3,15 +3,15 @@ chunk_kind: "child"
 pattern_id: "E.10"
 pattern_title: "Unified Lexical Rules for FPF"
 section_id: "E.10:12"
-section_title: "Archetypal grounding: three examples (informative)"
+section_title: "Archetypal grounding — Which claims can the wording carry? (informative)"
 source_path: "FPF-Spec.md"
-output_path: "by_section/E.10/E.10__014_archetypal-grounding-three-examples-informative.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+output_path: "by_section/E.10/E.10__014_archetypal-grounding-which-claims-can-the-wording-carry-informative.md"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
-  - "E.10:12 — Archetypal grounding: three examples (informative)"
-line_start: 124833
-line_end: 124876
+  - "E.10:12 — Archetypal grounding — Which claims can the wording carry? (informative)"
+line_start: 125290
+line_end: 125333
 dependencies:
   - "A.10"
   - "A.15"
@@ -58,15 +58,15 @@ dependencies:
 keywords:
 ---
 
-### E.10:12 - Archetypal grounding: three examples *(informative)*
+### E.10:12 - Archetypal grounding — Which claims can the wording carry? *(informative)*
 
-These examples show the repaired claim first. Open the exact Work, attribution, publication, or naming apparatus only where the receiving use needs it.
+Read each source sentence with the material available for that job. Before looking at the repair, work out what the evidence would let you say about the planned action, the ability to act or what happened. Keep the claims you can support even if a further conclusion remains open. Add Work, attribution, publication or naming details where the receiving use needs them.
 
 #### E.10:12.1 - Healthcare (operating-room planning and work)
 
-**Source sentence:** “The surgical **process** is scheduled at 08:00; the SOP approves the incision and the **service** documents recovery.” For this constructed case, the planning material identifies Patient_221, IncisionMethod, the 08:00 PlanItem and its reservations; the applicable policy supplies the approval and gate conditions. An approval record identifies ApprovalSpeechActWork-221 performed by QAApprovalSystem, and the service means the ward team.
+**Source sentence:** “The surgical **process** is scheduled at 08:00; the SOP approves the incision and the **service** documents recovery.” For this constructed case, the planning material identifies Patient_221, IncisionMethod, the 08:00 PlanItem and its reservations; `SOP_OR_v4` states the readiness constraint, and the applicable policy makes the gate result under the named profile and required checks a condition of permission. An approval record identifies ApprovalSpeechActWork-221 performed by QAApprovalSystem, and the service means the ward team. The ward instruction tells that team to document this patient’s recovery in `RecoveryRecord_221`.
 
-**Repair for this reading.** “`OR_Case_221_WorkPlan` schedules `Incision_221` for 08:00 using `IncisionMethod`. `SOP_OR_v4` states the readiness constraint. The approval record identifies `QAApprovalSystem` as the performer of `ApprovalSpeechActWork-221`. Permission to proceed depends on the `GateDecisionResult` under the applicable A.21 profile and required checks. The ward team records `Patient_221`’s recovery in `RecoveryRecord_221`.”
+**Repair for this reading.** “`OR_Case_221_WorkPlan` schedules `Incision_221` for 08:00 using `IncisionMethod`. `SOP_OR_v4` states the readiness constraint. The approval record identifies `QAApprovalSystem` as the performer of `ApprovalSpeechActWork-221`. Permission to proceed depends on the `GateDecisionResult` under the applicable A.21 profile and required checks. The ward instruction assigns the ward team the task of documenting `Patient_221`’s recovery in `RecoveryRecord_221`.” To say whether the team has done so, check the entry and its provenance.
 
 **Formal plan membership.** `OR_Case_221_WorkPlan` is used as `U.WorkPlan` only after A.15.2 membership is established: its already identified present EntityOfConcern is `Patient_221`, its horizon is the bounded surgical-planning interval, and its `PlanItem`, `Incision_221`, substantively coordinates the intended surgeon classification and assignment conditions, operating-room resource reservation, planned start of 08:00, the `U.Method` `IncisionMethod`, and the incision-readiness target.
 
@@ -78,7 +78,7 @@ Any edition identity needed by the plan is selected through a separate `U.Episte
 
 **Separate source claims.** If the source also specifies a monitoring promise or an access method, recover those additional claims separately: `PostOpMonitoringPromiseContent` states the promised monitoring and its vitals acceptance envelope. `WardAccessMethod : U.Method` names the exact access method; `WardProtocol` is `U.MethodDescription` only if it is a separately identified claim-bearing episteme about that method and passes A.3.2, while its publication form and carrier remain separate. These are additional claims, not replacements for recording recovery.
 
-#### E.10:12.2 - Manufacturing (assembly line)
+#### E.10:12.2 - Does a capability assessment settle acceptance of the work? (Manufacturing)
 
 **Source sentence:** “The welding **function** provides air-tight seams; the **process** costs 3 min.” In this constructed case, the available capability assessment identifies Robot_SN789 and the operating range E for which it was qualified to run Weld_MIG_v3, with the corresponding measures M. The run observations identify this robot performing WeldWork-SN789-4711, its three-minute duration and the affected joint.
 
@@ -90,7 +90,7 @@ Each bounded change of the workpiece joint is identified under A.3.4 before stat
 
 Treat source string `WeldingCellContext` as a quoted recovery cue. If it changes the claim, recover the exact source edition, plant practice, effective scheme, scope, or working situation that it denotes. When an assignment is being recovered, identify its participant meanings and values from its declared A.2.1 species and recover its uninterrupted obtaining interval.
 
-#### E.10:12.3 - Cloud and SRE
+#### E.10:12.3 - Which events can the records establish? (Cloud and SRE)
 
 **Source sentence:** “The storage **service** wrote logs and the deployment **process** failed after 2 min.” In this constructed case, the event records identify sCGSpecCIBot's deployment attempt and LogWriterSystem's logging occurrence, including the deployment's failure after 120 seconds.
 

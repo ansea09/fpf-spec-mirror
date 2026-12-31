@@ -6,12 +6,12 @@ section_id: "A.6.H:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.H/A.6.H__011_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.H — Wholeness Language Unpacking — RPR-WHOLE"
   - "A.6.H:9 — Consequences"
-line_start: 30089
-line_end: 30101
+line_start: 30352
+line_end: 30364
 dependencies:
   - "A.1"
   - "A.10"
@@ -64,12 +64,12 @@ keywords:
 
 | Benefits | Costs and mitigations |
 | --- | --- |
-| Decidable disagreements | The practitioner must name the subject and receiving use before arguing about the word. |
+| Identifying what could settle a disagreement | The practitioner must name the subject and receiving use before arguing about the word. |
 | Local repair | One sentence may become several direct claims; stop after the claims the receiving use needs. |
 | Separate rule sources | Mereology, episteme identity, Work, measurement, evidence, publication, and assurance retain their distinct rules. |
 | Honest uncertainty | Retain open readings and the conclusions each supports. A decision can proceed on a common sufficient ground. Return to the distinguishing question where the result or required explanation depends on it. |
 | Reusable evidence-use claims | Recognition facts and evidence-use claims can be checked independently; B.3 assurance applies only for a named assurance claim and use. |
 | Less ontology by wording | Familiar trigger words no longer mint kinds, relations, structures, or lifecycle objects. |
 
-The practical test: **if “whole” matters, name the thing, the relation, and what the reader may do with the claim.**
+**If “whole” matters, try changing a part or obtaining its contribution elsewhere. Would it still be the same whole (§4.2)? If the question is whether the result is complete, check the coverage and the connections needed for that use (§4.5).**
 

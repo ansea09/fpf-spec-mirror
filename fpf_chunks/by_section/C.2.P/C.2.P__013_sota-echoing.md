@@ -6,12 +6,12 @@ section_id: "C.2.P:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.P/C.2.P__013_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.2.P — Clarify Episteme, Publication, and Source Wording (Epistemic Precision Restoration)"
   - "C.2.P:11 — SoTA-Echoing"
-line_start: 59564
-line_end: 59627
+line_start: 59833
+line_end: 59896
 dependencies:
   - "A.10"
   - "A.15"
@@ -94,13 +94,13 @@ These internal FPF patterns remain primary:
 | Claim need | Relevant FPF pattern(s) | Alignment with C.2.P | Adoption result |
 | --- | --- | --- | --- |
 | Head-kind discipline | `E.10` | Use head-kind recovery before accepting a phrase. | Adopt. |
-| Stable naming | `F.18` | Run a name card when a reusable head is being minted. | Adopt. |
+| Stable naming | `F.18` | For a durable name, try the candidates in the reader’s own reasoning (F.18 §4.3). Keep the choice and its grounds in the `NameCard`. | Adopt. |
 | Relation precision | `A.6.P` | Recover the predicate, participants, and defining pattern. Add typed declaration, occurrence identity, qualifications, or representation only when the receiving use needs them. | Adopt. |
 | Carrier and EntityOfConcern-description humility | `A.7` | Keep EntityOfConcern, Description episteme, and carrier apart before treating a publication as evidence, work, gate, or authority. | Adopt. |
 | Episteme and publication ontology | `C.2.1`, `E.17.0`, `E.17`, MVPK, `E.24.PUB` | Separate episteme, publication, view, generic publication face, MVPK face under E.17 constraints, publication unit, carrier, and rendering. | Adopt. |
 | Project-side downstream use | `A.6.A`, `A.10`, `A.15`, `A.15.4`, `B.3`, `A.20`, `A.21`, `C.11` | When a publication, display, cue, or explanation is treated as evidence, gate, decision, work permission, method, assurance, or engineering justification, name the applicable FPF pattern and the project-side FPF kind and reference. | Adopt. |
 
-Use the internal patterns above for the particular claim left unresolved. Under :4.6, a repair closes when the intended kind, relation and relevant use condition are recoverable; an ordinary sentence can supply that result. A remaining unrecovered distinction keeps the affected use unresolved under its direct rule, while an understood claim outside the existing FPF account can require a separate framework decision.
+Use the internal patterns above for the particular claim left unresolved. Under §4.6, recover the intended kind, relation and relevant conditions of use. Try the wording in the reader’s work. Can they take the intended step or tell why the grounds fall short? An ordinary sentence can suffice. A remaining unrecovered distinction keeps the affected use unresolved under its direct rule, while an understood claim outside the existing FPF account can require a separate framework decision.
 
 #### C.2.P:11.2 - E.19 Review Profile Carry-Through
 

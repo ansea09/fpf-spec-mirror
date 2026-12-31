@@ -6,12 +6,12 @@ section_id: "A.10.1:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.10.1/A.10.1__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.10.1 — Revalidate Affected Uses When a Relied-on Source Changes"
   - "A.10.1:4 — Solution"
-line_start: 31957
-line_end: 32109
+line_start: 32222
+line_end: 32374
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -36,7 +36,7 @@ Use the outline in 4.1 to locate the current move; sections 4.2–4.7 give its c
 2. **Compare what receivers can rely on (§4.2).** Check what publication itself requires, who must act and by when. Attend to obligations that fall due even while the comparison continues. Where meaning, applicability and all conditions of reliance remain compatible, correcting a reference may be all that remains. Identify any gap that prevents comparison and the reliance it limits. Follow material differences even if the wording is unchanged.
 3. **Bound the receiving uses.** State which uses count for the question. If the question concerns named uses, identify them. If you rely on a list to cover a wider frame, establish what makes it complete for that frame. Use the search-frame fields in 4.3 when some uses must still be found.
 4. **State discovery coverage where you search.** Name the source identifiers, aliases and claim addresses used, the included surfaces, the source-outward and receiver-oriented routes, and any material gap in coverage.
-5. **Inspect candidate receiving uses.** Start with the identified uses. Where others must be found, use search, citations, lineage, traces, indexes or relevant practitioners’ knowledge. Inspect the receiving content and identify the premise, evidence use, operation argument, specification, decision basis or other direct relation through which it used the claim.
+5. **Inspect candidate receiving uses.** Start with the identified uses. Where others must be found, use search, citations, lineage, traces, indexes or relevant practitioners’ knowledge. Work back from what recipients need to the choices that could have used the premise, including choices about what to exclude (§§4.3–4.4). Inspect the receiving content and identify the premise, evidence use, operation argument, specification, decision basis or other direct relation through which it used the claim.
 6. **Classify and bound reach.** Distinguish actual dependence, irrelevant mentions and unresolved uses within the searched frame. Group equivalent irrelevant mentions when one inspected reason covers them. Retain the direct-use basis and gaps that can change the receiving conclusion, without a separate exclusion record for each mention. Follow direct uses while the changes, taken together under the applicable conditions, could alter a conclusion, the conditions under which it holds, required grounds, a check or an action. Supply the discovery-and-reach content needed by each subject judgment.
 7. **Apply the direct subject pattern's guidance.** Use the discovery-and-reach statement to apply that guidance to the change, direct use, current conditions, affected reach, coverage limits, and material subject facts. Applying that guidance may show that the proposed dependence must be narrowed or rejected or that stronger evidence is required.
 
@@ -60,7 +60,7 @@ Treat a difference as material here only when it can alter a receiving action, r
 | Limits and uncertainty | Did a supported range, exclusion, uncertainty, evidence status, or unsupported use change? |
 | Effective conditions | Did an effective date, validity window, revocation, supersession, or conditional branch change? |
 
-Wording can change without meaning changing; one word can also reverse an obligation. A text diff is a locator, not the semantic verdict.
+Wording can change without meaning changing; one word can also reverse an obligation. For each reading allowed by the wording and applicable conventions, trace the terms to their subjects. With the same facts, derive what the earlier and later rules would allow, require or establish. Look in both directions for an admissible difference, including a change to the grounds someone must supply. To claim preservation, account for the whole range in question. A text diff locates passages for this comparison.
 
 If the same source episteme is merely republished on a new carrier, update the governed identity, publication, representation, availability, or one-use reliance facts through `C.2.1`, `E.17`, `E.24.PUB`, and `A.10` as applicable. Check who must be notified and what, if anything, they must confirm. Search for additional uses only where access, integrity, permission or another condition of reliance could change.
 
@@ -94,7 +94,7 @@ Search output supplies candidates. The receiving content supplies the reliance t
 | Discovery disposition | Use it when | What follows |
 | --- | --- | --- |
 | `depends` | The receiving action, interpretation, condition, result, check, specification or public reference directly relies on the changed claim or condition. | Apply the subject rule to the change together with other relevant changes. Even if the result stands, check its grounds. Stop the branch where the result, required grounds and downstream conditions are established to hold. |
-| `mentions only` | The content cites, lists, stores, describes, or sits near the source, but its current action or result does not depend on what changed. | Exclude it from affected reach. Group equivalent irrelevant mentions and retain a short reason in the existing result when its receiver needs it; no separate certificate is required. |
+| `mentions only` | The content cites, lists, stores, describes, or sits near the source, but nothing this use needs depends on what changed, including its grounds and any promise to provide access. | Exclude it from affected reach. Group equivalent irrelevant mentions and retain a short reason in the existing result when its receiver needs it; no separate certificate is required. |
 | `unresolved` | The premise, equivalent claim, applicability, direct relation, receiving content, or necessary access cannot yet be recovered or contested dependence remains. | Name the gap that prevents deciding dependence; add a responsible contact when the next action needs one. Continue independent resolved branches, but do not classify this candidate as unaffected. |
 
 These dispositions classify direct use. A result can rely on a changed premise and still hold. For the separate question of what the evidence supports in a particular use apply A.10 §4.5.

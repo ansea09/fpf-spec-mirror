@@ -6,12 +6,12 @@ section_id: "A.3.1.DR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.DR/A.3.1.DR__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.1.DR — Recover Method Contributions from Documentary Sources"
   - "A.3.1.DR:4 — Solution"
-line_start: 11623
-line_end: 11689
+line_start: 11786
+line_end: 11852
 dependencies:
   - "A.3.1.MR"
   - "A.3.1.QM"
@@ -37,7 +37,7 @@ Build the dossier around what you must establish or decide. In the simplest case
 7. **Prepare the downstream subjects.** A.3.1.QM receives only identified Methods and individually scoped candidate Method accounts, each with a dependency slice sufficient to judge contribution, inputs/results, applicability, burden, capability, support, authority/access, and evidence.
 
    B.1.5.CM receives a proposed-whole account when whole identity and relations are the question; retain its proposed semantics, participant statuses, relation boundary, and source slices. Other kinds remain in the dossier or accompany those subjects without becoming Methods.
-8. **Return the dossier and any blocking gaps.** Use open navigation sections when they help retrieval. You have recovered enough when the recipient can identify the subjects and trace the grounds needed for each required finding or decision. If edition, role, receiving use, a needed current comparator, source return, kind, relation, or evidence is missing, name the affected contribution and the missing basis. Continue where the answer remains useful. State the limits of what you recovered.
+8. **Return the dossier and any blocking gaps.** Use open navigation sections when they help retrieval. For each required finding or decision, trace the subject and the grounds back through the dossier using only what the recipient can access in time (§4.1.2). Check what the retained material still warrants. If edition, role, receiving use, a needed current comparator, source return, kind, relation, or evidence is missing, name the affected contribution and the missing basis. Continue where the answer remains useful. State the limits of what you recovered.
 
 ##### A.3.1.DR:4.1.1 - Select the Recovery Profile Per Source
 

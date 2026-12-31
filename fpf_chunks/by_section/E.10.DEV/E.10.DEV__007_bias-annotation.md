@@ -6,12 +6,12 @@ section_id: "E.10.DEV:6"
 section_title: "Bias Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10.DEV/E.10.DEV__007_bias-annotation.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.10.DEV — Recovering What Development or Evolution Means in the Current Claim"
   - "E.10.DEV:6 — Bias Annotation"
-line_start: 125556
-line_end: 125564
+line_start: 126013
+line_end: 126021
 dependencies:
   - "A.15"
   - "A.2.2"
@@ -38,7 +38,7 @@ keywords:
 
 - **Human-development default.** Select education or human learning when the recovered claim concerns it.
 - **Benefit-by-word bias.** Tie any positive direction asserted through development, progress, growth, or maturity to a declared basis.
-- **Single-holder bias.** Use membership and lineage for population claims and one-holder continuity for a continuously identified holder.
+- **Single-holder bias.** For a population, establish who or what counted at each comparison and trace descent where the claim depends on it. For a change in one holder, establish continuity of that holder.
 - **Model-to-world bias.** Preserve predicted or simulated posture; establish actual change under its own evidence rule.
 - **Candidate borrowing.** Use admitted patterns for current coverage; keep a candidate pattern or future inquiry visibly provisional.
 - **Form completion bias.** Open the second lexical child only for an independent unresolved ambiguity.

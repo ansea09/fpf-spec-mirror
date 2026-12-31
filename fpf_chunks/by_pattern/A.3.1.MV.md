@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.1.MV.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.1.MV — Construct and Maintain a Method Variant"
-line_start: 12786
-line_end: 13015
+line_start: 12949
+line_end: 13178
 dependencies:
   - "A.3.1"
   - "A.3.1.MI"
@@ -124,7 +124,7 @@ Compare the proposed operation with the variation the parent method permits (A.3
 
 #### A.3.1.MV:4.3 - What Changes in Practice
 
-Teams stop using version labels and project names as Method identities. They can show which reusable semantics changed, which evidence belongs to which branch, why a child is admitted or a candidate, and which description or support edition serves each use.
+To devise a variant, trace a result the current procedure cannot supply, or a costly step whose contribution might be supplied another way. Try the change on the jobs the new procedure must still cover (§4.1, step 5). Teams stop using version labels and project names as Method identities. They can show which reusable semantics changed, which evidence belongs to which branch, why a child is admitted or a candidate, and which description or support edition serves each use.
 
 Local departures can remain Work evidence, descriptions can evolve without multiplying Methods, and semantic branches receive applicability, evidence, currentness, and retirement conditions.
 
@@ -132,7 +132,7 @@ Local departures can remain Work evidence, descriptions can evolve without multi
 
 Identify the decision that could be made earlier and every action it might trigger. Which of these may now proceed? Recover the condition for each from the parent. If an intermediate finding was required before two decisions, a way to reach one of them without it leaves the other obligation in force until there are grounds and authority to change it.
 
-Start with the information still available at the earlier decision. If it suffices under §4.1.1, state how to reach the verdict and when to withhold it. Follow each possible verdict forward. Which uses still require the missing finding? Keep the evidence, access and time needed to obtain it for those uses. When later users could mistake the early verdict for permission to proceed, establish how they will recognise which condition remains open.
+Start with the information still available at the earlier decision. If it suffices under §4.1.1, state how to reach the verdict and when to withhold it. Follow each possible verdict forward. Which uses still require the missing finding? Keep the evidence, access and time needed to obtain it for those uses. Apply the rules for proceeding to the message and other information available to later users. If the same notice could cover both a cleared and a pending case, show how they can tell which condition is still open or give them a way to check before acting.
 
 Compare the proposed change with the parent’s permitted variation. To show that the new rule changes the procedure, look for circumstances in which it would permit an operation or order the parent forbids, or forbid one the parent permits. A change in what an operation does can also matter when the order is unchanged. For a calculation compare the result on the same inputs. For a heuristic ask which searches and judgements remain open to the performer even when two runs give the same answer. Apply the Method’s identity conditions to the difference. If only the support or representation changed, identify what needs maintaining there. Compare these alternatives in §5.3.
 
@@ -162,7 +162,7 @@ The parent instructs the planner to include the holders of the approval or suppl
 
 Keep the parent admitted under its existing basis and maintain the child as a candidate derived from it. The child entry names the preserved operations, changed inclusion and completion rules, intended handover-review use, access to the needed work accounts, and unresolved evidence about its usefulness. The inherited canvas remains a representation choice; contact access and facilitator preparation remain separate conditions. Retaining the proposal for a future choice can finish this maintenance task without admitting the child or commissioning a trial.
 
-Evidence is transferred claim by claim. Suppose a parent observation established that the day lead's name and the IT contact details were correct in a stated window. Those facts may serve the child if current; the original observation and its scope remain unchanged. A parent observation of rapid approval coordination does not establish that the child covers receiving work, finds missing handover contributions, or improves the handover. The constructed replay in A.3.2.DE supplies an intelligibility check, not those performance claims. Missing access to the night or relief operator's working account leaves that coverage claim open.
+Evidence is transferred claim by claim. Suppose a parent observation established that the day lead's name and the IT contact details were correct in a stated window. Those facts may serve the child if current; the original observation and its scope remain unchanged. A parent observation of rapid approval coordination does not establish that the child covers receiving work, finds missing handover contributions, or improves the handover. In A.3.2.DE §5.4, the proposed instruction includes the night operator by the stated use of the flags and withholds complete coverage while a material dependency is unresolved. Both conclusions follow before any field use. Missing access to the night or relief operator's working account leaves that coverage claim open.
 
 A later change to the canvas alone returns to its representation owner. A change to the working-dependency inclusion rule or the unresolved-dependency stop reopens the affected child semantics, description and selection claims. If the handover use is retired while approval-contact planning remains useful, retire that use of the child entry and preserve the parent and historical derivation. A common name or graphical form does not collapse those dispositions.
 
@@ -187,7 +187,7 @@ Second, the team might replace its manual table with a verified tool within the 
 | Bias | Likely drift | Repair |
 | --- | --- | --- |
 | file-version bias | Every document or repository version becomes a Method variant. | Compare reusable Method semantics; for an edition-only change, name the maintained result, affected edition claim, and next maintenance or stop action. |
-| local-deviation bias | One Work departure becomes a reusable Method. | Recover intended reuse, a semantic account, and independent admission; otherwise keep Work evidence. |
+| local-deviation bias | One Work departure becomes a reusable Method. | Keep the Work evidence. If you can say when and why to repeat the change, record the proposed rule as a candidate (§4.1, steps 3–6). Admit it as a Method only on its own grounds. |
 | inherited-admission bias | A child or hybrid inherits parent Method status. | Admit every proposed Method independently or preserve candidate status. |
 | tool-identity bias | A new prompt, tool, or platform becomes the variant. | Ask which reusable operations or stops changed; maintain support when none did. |
 | evidence-smearing bias | Parent fit or worth evidence is attached to every descendant. | Bind evidence to semantics, situation, support, capability, alternative set, and window. |

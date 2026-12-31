@@ -6,12 +6,12 @@ section_id: "A.3.1.WT:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.WT/A.3.1.WT__007_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.1.WT — Design and Interpret a Method Work Trial"
   - "A.3.1.WT:5 — Archetypal Grounding"
-line_start: 12139
-line_end: 12220
+line_start: 12302
+line_end: 12383
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -39,7 +39,7 @@ Before using the replay, establish whether SSFD is an admitted Method for the cu
 | Project 32 | The report exposes difficulty representing the relation between a closed-loop sensor and controller. | A discriminating representation difficulty for A.3.1.CC and an unlike-situation comparison for A.3.1.FT. A.3.1.CC uses the direct representation governor for the affected action and C.37 when a selection question remains; when a Method-specific cross-use profile is needed, it checks the affected action and cross-use dependency under C.37.MP:4.2. The report establishes neither selection result by itself. | Do not turn the difficulty into general Method failure or claim that Project 11 supplies the counterfactual. |
 | 41-report evidence set | The investigators identified 95 instances of benefits in 41 project reports and examined how SSFD figured in those accounts, including uses of its outputs in subsequent work. | The documented outputs and the investigators' interpretation of the pathways can inform later comparison of domain results, burdens and evidence strength in C.11.MV. | An estimate of what would have happened without SSFD requires additional grounds. A claim about a participant's current capability requires evidence about that participant's work. |
 
-**Which trial could reveal a loss of feedback (§4.1.1)?** Some engineers modelled the main flow while leaving out control feedback. Suppose the next analyst must recover what the controller should do when the sensor reading changes. Find in the control specification what should make the controller switch commands. Choose two permitted cases that call for different commands and look at what the model shows before the controller acts. Keep the main flow the same if the installation allows that comparison. If the sensor measures the very flow you would have to hold fixed, check whether the flow alone already tells the analyst enough. To test timing, look for a change in the reading for which acting on the current and the preceding reading would give different commands. Compare what the analyst could tell when the command was due. An earlier and a later response may leave the same total (§5 of A.3.1.FT). Can the analyst distinguish those responses from the model with the support normally available? If another source supplies the difference, record its contribution. This proposed trial takes the difficulty in Project 32 as a starting point. The study leaves its outcome open.
+**What would show that the model has lost feedback (§4.1.1)?** Some engineers modelled the main flow while leaving out control feedback. Suppose the next analyst must recover what the controller should do when the sensor reading changes. Find in the control specification what should make the controller switch commands. Choose two permitted cases that call for different commands and look at what the model shows before the controller acts. Keep the main flow the same if the installation allows that comparison. If the sensor measures the very flow you would have to hold fixed, check whether the flow alone already tells the analyst enough. To test timing, look for a change in the reading for which acting on the current and the preceding reading would give different commands. Compare what the analyst could tell when the command was due. An earlier and a later response may leave the same total (§5 of A.3.1.FT). If the same available information fits both cases but different commands are required, it cannot determine the command. To show sufficiency, derive the required command throughout the relevant range from the model and stated support. Identify any contribution from another source. Whether an analyst used that information is a separate observation question. The difficulty in Project 32 suggests this comparison but leaves its outcome open.
 
 Use the reported workplace conditions, results, burdens and gaps separately for coherence, transfer and worth (§4.1).
 
@@ -49,7 +49,7 @@ The [full EC-417 application](https://github.com/ailev/FPF/blob/main/FPF-Spec.md
 
 The team retrieved the candidate and distinguished alternatives, including five individual stops. The tailoring test caught a stale edition. The tailoring operation remained incompletely defined, and nobody tested its stop for missing permission or authority. These observations give a baseline for support. None establishes entry to B2. Find the entry under `AD-EC417-B2-Trial-1` and the dated work up to the stop (§4.1, steps 7–8).
 
-A stop before entry leaves no B2 trial to count. After entry a required move to R counts as one failed trial, even if several failure conditions hold. The team can follow the supplier Method correctly, fail the B2 trial and still save the release through recovery ([FPF.Reference §16.9.8](https://fpf.tools/FPF.Reference:16.9.8)).
+A stop before entry leaves no B2 trial to count. Include each trial that began in the trial count. Count it once among the failures if the team enters R, has a capacity failure or has a supplier-pinout/integration-bundle mismatch failure, even if several occur. Record every reason. The team can follow the supplier Method correctly, fail the B2 trial and still save the release through recovery ([FPF.Reference §16.9.8](https://fpf.tools/FPF.Reference:16.9.8)).
 
 #### A.3.1.WT:5.4 - What survives a change to the calibration report?
 
@@ -71,7 +71,7 @@ If only the design was ordered, a report pair with the stated controls, availabl
 
 If the method itself has yet to be established, report `missing-method-admission` for the claim that this work enacted it. A missing qualification record can leave `missing-capability-basis` for a claim about the reviewer. If the claim needs a direct relation the evidence does not establish, identify that gap as `missing-direct-relation` (§4.1).
 
-Suppose instead that an expert chose the pair and a trainee ran the comparison. Observing both actions lets us attribute the comparison to the trainee. Before assigning the design too, give the trainee another report to investigate and see which contrast they choose (§4.1). If we also withdraw the conversion table, a failure with the changed units and reduced support leaves open which change mattered. Compare the effects of changing each condition alone before attributing the failure.
+Suppose instead that an expert chose the pair and a trainee ran the comparison. Observing both actions lets us attribute the comparison to the trainee. For the design assignment, look first for work in which the trainee chose the contrast with the support they will have. If the assignment still turns on that ability and the evidence is insufficient, give the trainee another report and observe which contrast they choose (§4.1). If we also withdraw the conversion table, a failure with the changed units and reduced support leaves open which change mattered. Compare the effects of changing each condition alone before attributing the failure.
 
 **What can the verdicts alone tell us (§4.4)?** In `W-Disc-1` we already know the reviewer converted the values. Suppose instead that future reports will show only whether each pair of readings passed the comparison. Could we tell three proposed rules apart? Assume the reviewer applies one rule without error to every pair in the trial. A stop withholds approval of that pair. The reviewer still examines every other pair. The three possibilities are to compare temperatures in common units, compare just the displayed numbers, or stop whenever the units differ. For this exercise accept a difference up to 0.1 K under the first rule and a numerical difference up to 0.1 under the second. A pass settles only this comparison. Each pair uses Celsius and kelvin.
 
@@ -99,7 +99,7 @@ Suppose the new instrument returns only the number of passes. Asking the develop
 
 A developer could also try new readings, then discover that bound. The final proof alone leaves the order open. If a program supplied the classification, the developer could still have devised the proof without having thought of grouping the pairs (§4.1.2).
 
-**When should the old test survive?** In a separate trial keep the job but let the replacement report the position of the first passing pair, or zero if none passes. With the old pairs in order, the rules in the table give 1, 2 and 0 respectively. Alternatively, keep the total alone and ask only whether the reviewer follows the rule of stopping on every mixed pair. For the old batch, zero identifies that rule. Either of the other two gives one pass.
+**When should the old test survive?** Keep the job and work out what would follow if the replacement reported the position of the first passing pair, or zero if none passes. With the old pairs in order, the rules in the table give 1, 2 and 0 respectively. Alternatively, keep the total alone and ask only whether the reviewer follows the rule of stopping on every mixed pair. For the old batch, zero identifies that rule. Either of the other two gives one pass.
 
 **Back to method development (§4.4.1).** Vary separately what the next performer can observe and what they must decide. This lets you compare attempts to change the method with a justified decision to retain it. To learn which attempt the developer made, you still need the work itself or evidence of it.
 

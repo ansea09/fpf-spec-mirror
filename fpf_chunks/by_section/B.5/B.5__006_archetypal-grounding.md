@@ -6,12 +6,12 @@ section_id: "B.5:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5/B.5__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5 — Choose the Next Reasoning Contribution (Canonical Reasoning Cycle)"
   - "B.5:5 — Archetypal Grounding"
-line_start: 52411
-line_end: 52572
+line_start: 52680
+line_end: 52841
 dependencies:
   - "A.10"
   - "B.5.1"
@@ -74,7 +74,7 @@ For the next physical inquiry, ask: which temperature differences are possible u
 
 The mathematical argument exposes the lost information. For physical use, justify the two-temperature approximation. A more accurate fit to the same mean cannot settle that lost distinction. The first useful return is the changed quantity and representation question plus the physical premise that would distinguish the continuations.
 
-To assess the engineer’s judgement (§4.5), give the proposed model and the question about the cabinet before anyone suggests comparing states with the same mean. Can the engineer notice what the mean leaves open? Explaining the comparison after seeing it and revising the physical theory of the cabinet are further, different tasks.
+The two states settle what the model leaves open. To assess the engineer’s judgement (§4.5), look for a previous attempt with no hint of the missing distinction. If needed, give the proposed model and the question about the cabinet before anyone suggests comparing states with the same mean. Can the engineer notice what the mean leaves open? Explaining the comparison after seeing it and revising the physical theory of the cabinet are further, different tasks.
 
 #### B.5:5.3 - The hypothesis-led route remains short
 
@@ -96,7 +96,7 @@ The relaxation also answers a threshold question. Every allowed whole-job choice
 
 With five hours instead, the same argument gives V <= 7.5 + 0.5x <= 8. The choice x = 1, y = 1 attains value 8 in both formulations. The planner can use that relaxed optimum as the whole-job answer because this returned choice satisfies the integer conditions.
 
-A planner can use assisted optimization while specifying whole jobs, recovering the constraints solved and deciding whether an answer is attainable. Developing the optimization Method also calls for construction and proof. For an assessment, change the window or divisibility rule. Who chose the formulation this time? If the service chose it, the learner can still explain the bound. To observe the learner’s own choice, leave it open.
+A planner can use assisted optimization while specifying whole jobs, recovering the constraints solved and deciding whether an answer is attainable. Developing the optimization Method also calls for construction and proof. Changing the window or divisibility rule can change whether the returned optimum is usable. To assess the learner’s own choice of formulation, check who set the constraints in earlier work. If the service chose them, the learner may still be able to explain the bound. If further evidence of choice matters, leave the formulation open with the changed terms.
 
 An AI-assisted report could supply the requested optimum and proof while leaving open who found the proof. A service could use a specialist and a checker, or an automated prover. To attribute the reasoning, recover the work that produced the argument (§4.5).
 

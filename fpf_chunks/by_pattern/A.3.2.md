@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.2.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.2 — U.MethodDescription: Description Episteme for a Way of Doing"
-line_start: 13287
-line_end: 13615
+line_start: 13450
+line_end: 13778
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -118,7 +118,7 @@ An assertion or description episteme about one dated Work occurrence may cite `m
 
 #### A.3.2:4.2 - Representation-agnostic stance
 
-Pick a claim in the expression. Use the legend, definitions or a worked example to tell which action, participant or condition it concerns. Where the expression shows how to obtain a result, follow an input through it. What use, if any, does the author give for that result (A.3.1.DR §4.1.2)? Keep any use you devise separately. Once you have identified the claim-bearing episteme, distinguish how its claims are made available:
+Pick a claim in the expression. Use the legend, definitions and any worked example to identify the action, participant or condition. If several readings fit, check what the reference scheme and the other claims rule out. Keep any remaining alternatives that change the judgement. Where the expression shows how to obtain a result, follow an input through it. What use, if any, does the author give for that result (A.3.1.DR §4.1.2)? Keep any use you devise separately. Once you have identified the claim-bearing episteme, distinguish how its claims are made available:
 
 * an expression can represent claims through an identifiable correspondence; A.6.3.RT and A.6.3.RT.OE explain its construction, and C.29 applies only when a separate mathematical-representation choice, transfer or reliance question remains;
 * an `E.24.PUB` publication expression conveys the selected episteme for one bounded use and can conform to a reusable publication form;
@@ -140,8 +140,8 @@ Name the receiving use before asking whether this method-description edition is 
 | preparing planned work | A.15.2 is the pattern for the `U.WorkPlan`; a gate, authority, or evaluation claim stays with its own pattern | does this edition state the applicability, preconditions, parameters, bounds, and stops that the plan cites? |
 | enacting or recording dated work | A.15.1 is the pattern for the Work occurrence; its assertion may cite `methodDescriptionRef` when the edition matters | does this edition state the method claims used by that enactment or record? Actual participants and results need their own relations. |
 | comparing, revising, or auditing claim content | C.2.1 identifies each episteme and any persisted comparison or audit result; the concrete evaluation, evidence, or assurance claim stays with its subject pattern | which method claims are preserved, absent, stale, or incompatible for this comparison or audit? |
-| revising the method | A.3.1 §4.5.1 tests what can be derived from the present method. A.3.2.DE §4.1.1 shows how to describe the choices involved. | Can the developer recover which alternatives the method permits and how the author chose among them? Would the proposed change affect the selection? |
-| publishing or teaching | C.2.1 is the pattern for the claim-bearing or teaching episteme; E.24.PUB is the pattern for publication occurrence and form; use A.15.1 only for teaching Work that happened | Which distinctions does this audience need? Try the task with the reader’s expected preparation and available help. Can the reader find the grounds for each choice and stop? For actual use, check evidence of that attempt. For independent recognition, look before any hint supplied the choice (A.3.1.WT §4.1.2). |
+| revising the method | A.3.1 §4.5.1 tests what can be derived from the present method. A.3.2.DE §4.1.1 shows how to describe the choices involved. | Which alternatives does the method permit? Could different grounds for the same instructions call for different revisions? Check whether one revision would meet the brief in every case still open. Recover the author’s choice where the revision or an account of its origin needs it. |
+| publishing or teaching | C.2.1 is the pattern for the claim-bearing or teaching episteme; E.24.PUB is the pattern for publication occurrence and form; use A.15.1 only for teaching Work that happened | Which distinctions does this audience need? Work back from each required choice and stop to its grounds. Show how to obtain them in time from the edition, the reader’s expected preparation and available help, over the range taught. For actual use, check evidence of that attempt. For independent recognition, look before any hint supplied the choice (A.3.1.WT §4.1.2). |
 
 Name the concrete receiving object and the pattern that defines or tests the current claim about it.
 
@@ -337,7 +337,7 @@ A negative or absent use claim, a non-passing A.10 disposition, or—when that a
 | Treating executable text as sufficient Method identity. | Identify the reusable way under A.3.1. When method-description membership is claimed, identify the episteme and apply §4.1. Use §4.2 for representation and publication, and A.15.1 for a run that happened. |
 | Treating a Work log as a method description solely because it records a sequence. | The log is an episteme about dated Work, not the Work or a method description by being recorded. Identify the occurrence under A.15.1; cite or write a separate method description only when its claims pass the membership rule. |
 | Inferring safe use solely from protocol approval. | Separate method description, approval or gate claim, safety evidence, work plan, and work occurrence. |
-| Leaving the optimization-model claim unresolved. | Ask whether the episteme says how a scheduling Method works or instead states variables, constraints, and an objective for a formal model. Keep the solver run as Work and any selector mechanism under A.6.1/E.20. |
+| Leaving the optimization-model claim unresolved. | Identify what the model defines and what, if anything, the author says about how to obtain or judge a solution. Apply §4.1 to the latter claim and its subject. A rule for scheduling is one such use (§5.2). Keep the solver run as Work and any selector mechanism under A.6.1/E.20. |
 | Inferring project-work dispatch from a query-plan layout. | A database plan or graph may represent ordering without commanding project Work. Use `C.2.P.DR` when layout is being read as dispatch; write a WorkPlan or ordered Method only when its own claim states that sequence. |
 | Inferring the workflow sequence solely from a diagram route. | Check whether the method claim states the sequence. If the route is only a graph path, event trace, or drawing convention, keep it in the representation; do not turn it into a WorkPlan or performed Work. |
 | Conflating a new file version with refinement of the Method. | Separate the C.2.1 edition relation, a comparison of description claims, and any refinement relation between Methods. A file version establishes none of them. |

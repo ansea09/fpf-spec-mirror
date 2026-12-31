@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.15.6.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.6 — Recover What Project, Process, or Case Wording Refers To"
-line_start: 36159
-line_end: 36632
+line_start: 36426
+line_end: 36899
 dependencies:
   - "A.1"
   - "A.1.STM"
@@ -68,9 +68,9 @@ In the system branch, distinguish the project's system-of-interest from the curr
 
 **Is this a project, a process or a case?** Which claim must you establish or decision must you make? The same undertaking can raise all three.
 
-- **Project:** for an intended upgrade to `PumpUnit-3` the WorkPlan may suffice (A.15.2). For an actual project, first establish composite Work (A.15.1). Check its temporary boundary, connection to an accepted intention, continuity, actual work parts and grounds for the other project claims (§4.1). Work alone establishes no change to the pump.
-- **Process:** several inspections use `BearingInspectionMethod-4`. Use A.3.1 for that reusable `U.Method` and stop when the way-of-doing question is answered. To explain how that Method fits with a repair Method and what the arrangement allows, use A.22. Use E.18 for a question about transformation flow. One inspection Work enacts the Method.
-- **Case:** a failed pressure test opens a closure question about `PumpUnit-3` or about one readiness or acceptance claim. Use A.15.5 when the question is whether an intended performance in a `U.WorkPlan` or PlanItem can enter under its work-entry conditions. For equipment condition, product readiness or acceptance, use the predicate that defines that claim. Stop when the closure answer and its basis are known. Separate any later release or pumping use from evidence required for closure.
+- **Project:** for intended work the WorkPlan may suffice (A.15.2). For an actual project, first establish composite Work (A.15.1). Check its temporary boundary, connection to an accepted intention, continuity, actual work parts and grounds for the other project claims (§4.1). Work alone establishes no change to the subject of the project.
+- **Process:** for the reusable way of doing, use A.3.1. To recover a possible Method from what people or systems did, start with A.3.1.MR (§4.7). For how Methods fit together and what that arrangement allows, use A.22. For transformation flow, use E.18. A question about a particular performance or measure can stop there (§4.2).
+- **Case:** trace what opened the case to the subject or claim in question. Find what would settle it and for whom (§4.3). Use A.15.5 when the question is whether an intended performance in a `U.WorkPlan` or PlanItem can enter under its work-entry conditions. For equipment condition, product readiness or acceptance, use the predicate that defines that claim. Stop when the closure answer and its basis are known. Separate any later use from evidence required for closure.
 
 **What goes wrong if missed.** A plan is counted as performed work, a temporary organization is identified with its project, one work occurrence is mistaken for a repeatable process, or a case record replaces the named subject or claim whose bounded closure is being managed. Parallel `@Project`, `@Process`, and `@Case` names then create apparent kinds without identity rules.
 
@@ -130,7 +130,7 @@ When the result needs a reference, identify its C.2.1 episteme through all three
 | `EntityOfConcern` | the `DecisionSubject` whose current choice result is being recorded, at the declared `DecisionSubjectGranularity` |
 | effective reference scheme | one named project-decision scheme and edition whose designation, interpretation, comparison, and evaluation rules give the C.11 terms, alternatives, focus content, and result their meaning |
 
-This aboutness choice lets one chooser revise the selected problem. Authority, commitment, budget ownership, Agent status, and performed Work remain neighboring claims under their own governors; none changes the `EntityOfConcern` merely by appearing in the decision record. The applicable decision procedure and mandate determine whether that chooser’s decision binds others. When outcomes depend on what participants understood, agreed or did, use A.1.STM:4.1 and evidence of the relevant participants’ contributions. Compare their accounts when differences in what they take the project system or its use to be could affect their work.
+Keeping the same chooser as the subject lets us compare the original problem choice with a revision by that chooser. Establish separately who may revise it. Authority, commitment, budget ownership, Agent status, and performed Work remain neighboring claims under their own governors; none changes the `EntityOfConcern` merely by appearing in the decision record. The applicable decision procedure and mandate determine whether that chooser’s decision binds others. When outcomes depend on what participants understood, agreed or did, use A.1.STM:4.1 and evidence of the relevant participants’ contributions. Compare their accounts when differences in what they take the project system or its use to be could affect their work.
 
 When the rule supports a project-focus decision, give the grounds and result in five connected groups:
 
@@ -159,13 +159,13 @@ Shared chooser, performers, organization, budget source, label, or calendar alon
 Proceed by logical dependency, not by a compulsory Work sequence:
 
 1. compare what a participant is trying to do with what the present arrangement lets them do. At a mismatch, trace the operation to what is missing and propose a change the participant could recognize as overcoming the difficulty. Test the comparison too. For whose work would the proposed improvement count, against which feasible alternative and under what conditions? For instance, a late report might prevent a repair before restart. Check whether the team would still have time for the repair if the report arrived earlier. B.5.PI can expose a consequential question through an ordinary work occasion or a suitable mantra before a difficulty is felt;
-2. recover the result or use that makes the decision matter. For a systemic project question, A.1.STM first follows intended receiving changes at the operating time, including a possible future use, and moves from the system boundary to the larger whole and the joint functioning of its parts. A non-system or non-project question retains its own subject and grounds;
+2. recover the result or use that makes the decision matter. For a systemic project question, A.1.STM first follows intended receiving changes at the operating time, including a possible future use, and traces how the system contributes. Where that contribution depends on the system acting as a part, identify the larger whole and how its parts function together. A non-system or non-project question retains its own subject and grounds;
 3. compare candidate subjects for the current decision. Distinguish the common product SoI from a local system-in-hand, including an organization being engineered. Distinct usable product supplies can have their own SoIs under A.1.STM:4.1; a separate organizational project retains the product-use basis. Then investigate construction and creation using that basis. Keep functioning, behaviour, interaction, causal participation, intended Work, actual Work, and Method enactment under their own governors;
 4. compare materially different solution forms, which may be Systems, Methods, epistemes, arrangements, or combinations;
 5. designate a project Method-of-interest only when that Method's identity, architecture, comparison, enactment, development, or maintenance is the question; and
 6. recover the Methods and arrangements used to develop it and the other Methods whose change affects the selected problem or solution.
 
-Inspect the account through the lightest optional view that changes the decision:
+Use a view that helps you make or justify the choice while it is still open. Start with the simplest one that suffices.
 
 | View | Working question | First useful result | Boundary |
 | --- | --- | --- | --- |
@@ -175,7 +175,7 @@ Inspect the account through the lightest optional view that changes the decision
 
 The development lemniscate is a didactic view of recurrent dependency and feedback among these questions. For a mantra or diagram, state whether the order shown is teaching order, logical dependency, Method unfolding, planned Work order, observed Work order, or feedback. Establish each ordering from its own grounds.
 
-Return ordinary prose and add a small map only when it changes the decision. The account may be distributed across existing artifacts and may remain partly unresolved. A missing chooser, granularity, current option set, comparison basis, lawful choice result, direct-subject disposition, or receiving decision is a named stop or reroute—not an invitation to fill a project template. A missing performer basis or authority claim leaves only a selected claim that depends on it unresolved. An actual project occurrence enters section 4.1 and receives its identity only as admitted composite `U.Work`.
+Return ordinary prose and add a small map when it helps the recipient trace how a choice or its grounds depend on the other choices. The account may be distributed across existing artifacts and may remain partly unresolved. A missing chooser, granularity, current option set, comparison basis, lawful choice result, direct-subject disposition, or receiving decision is a named stop or reroute—not an invitation to fill a project template. A missing performer basis or authority claim leaves only a selected claim that depends on it unresolved. An actual project occurrence enters section 4.1 and receives its identity only as admitted composite `U.Work`.
 
 #### A.15.6:4.1 - Recover an actual project as composite `U.Work`
 
@@ -183,7 +183,7 @@ In Plain use, **actual project** denotes one temporary composite `U.Work` occurr
 
 The intended work and result are described in a `U.WorkPlan` or other intention episteme; the system being created or changed has its own identity. A continuing organization can perform successive or overlapping projects and ongoing operational work. A project-focus decision, authorization, schedule, budget, dashboard or repository is a neighboring object or claim; none supplies another identity for the performed whole.
 
-Admit the candidate composite under the full A.15.1:4.1 test, including the A.1:4.2 common construction of that same occurrence. While it is a candidate `U.Entity`, ground its construction and performance facts independently. Recover every actual performer's A.13 core: the admitted System, local agential system-role kind and classification, obtaining assignment for the scope, working situation and window, evidence adequate for the local criterion and classification, and any characteristic profile consumed by a Grade, autonomy, criterion-dependent or assurance claim.
+Admit the candidate composite under the full A.15.1:4.1 test, including the A.1:4.2 common construction of that same occurrence. While it is a candidate `U.Entity`, ground its construction and performance facts independently. For each System credited with performance at the scale claimed, recover its A.13 core (§4.0 of A.15.1): the admitted System, local agential system-role kind and classification, obtaining assignment for the scope, working situation and window, evidence adequate for the local criterion and classification, and any characteristic profile consumed by a Grade, autonomy, criterion-dependent or assurance claim.
 
 A.15.1:4.1 also governs the Method actually followed, temporal extent and complete-occurrence containment under a declared local rule; the containment facts precede the typed Work-containment assertion. Reuse an already established full admission result when it covers this occurrence.
 
@@ -214,7 +214,7 @@ The **system-of-interest (SoI)** is the product System that a particular extende
 
 A product undertaking can supply a usable test rig to laboratories and have that instrument as its SoI. A project developing the pump-test laboratory engineers a creator whose capability is justified by the pumps' qualification needs. A contract, performer or budget change for that same work does not change this distinction. Several products and other results can matter to one project; retain each use and the shared constraints relevant to the decision.
 
-A.1.STM:4.0–4.3 develops this use basis. It follows receiving changes at the selected operating time and moves from the system boundary to the larger whole of which the system is, or is intended to be, a part. The joint functioning of that whole's parts grounds the system's required contribution before the reasoning turns inward to construction and backward to Methods and creator contributions. If that whole is unknown, the missing account must be investigated before relying on a dependent function or construction judgement.
+A.1.STM:4.0–4.3 develops this use basis. It follows receiving changes at the selected operating time and traces the required contribution through the interactions at the system boundary. Where the system contributes as an actual or intended part, establish how the parts of the larger whole function together. Use those grounds before turning inward to construction and backward to Methods and creator contributions. If that whole is unknown, the missing account must be investigated before relying on a dependent function or construction judgement.
 
 A.1.STM:4.1.1 connects organizational design, provision and finite acceptance through the required product use and creator capability. The organization remains engineerable even when it is sold as a business. A new product supply requires its own use and bounded fitness obligations; an economic product label alone supplies neither. A local result can close while wider use remains open.
 
@@ -266,7 +266,7 @@ For a method-side `U.Structure`, identify the constituents, the selected obtaini
 
 A Work occurrence supports only facts grounded in its history and relations. For Method enactment, establish A.15.1 `enactsMethod` for that Work and Method. For an operation application, identify its A.6.1 declaration, application and argument/result bindings. A trace or record may supply evidence; a shared label, compatible result or record presence alone establishes neither predicate and does not retype Work as a Method or structure.
 
-Do not force multi-object event data into one preselected case key or one flattened sequence. Preserve the relevant object and event relations, then select a process execution, grouping, query, or constraint only when the use needs it. Work back from the question to the links that would settle it. To check which pumps a test covered, follow the test to each unit it included. To count tests, follow the links back and count the same test once, even if the log gives it one row per unit. Check which tests could be missing, including runs with no recorded unit (A.15.1 §12). A list without test identities may conceal whether the units were tested together.
+Do not force multi-object event data into one preselected case key or one flattened sequence. Preserve the relevant object and event relations, then select a process execution, grouping, query, or constraint only when the use needs it. Work back from the question to the links that would settle it. For coverage, trace an event to the objects involved. To count distinct events from those links, allow for several links to the same event and for events with no recorded link (A.15.1 §12). For example, a list of pumps tested may leave open whether they were tested together.
 
 Identify any selection-result episteme under C.2.1 from what its claim-bearing whole concerns: observed material, a selected structure, a rule or another independently identified subject. Its use as evidence requires an obtaining evidence-use relation. Method identity retains its own grounds. Stop when the reusable way, selected organization, or transformation-flow question has been answered.
 
@@ -281,7 +281,7 @@ If all you have is a case label, trace it to the request, incident or rule that 
 
 The subject need not be one continuing changed entity. It may be any independently identified thing or claim needed by the closure question—for example, a maintained System, patient, material batch, episteme edition thread, characteristic bearer or assignment, measurement or result episteme, relation occurrence, decision, Work occurrence, or selected edition-lineage structure. Each keeps its own identity rule. Changed claim content identifies another episteme; a measurement claim identifies its own bearer and value.
 
-Do not infer the case subject from a log's case key or from one record format. Object-centric evidence may connect several objects and several possible groupings. Select the grouping the closure question needs and state any information lost by flattening that limits that use or could mislead its reader. CMMN, DCR, Declare, and similar notations can help represent flexible case work. Evaluate their usefulness and ease of use for that representation task; establish the case subject, closure and any asserted Work from their own grounds.
+Do not infer the case subject from a log's case key or from one record format. Object-centric evidence may connect several objects and several possible groupings. Follow the closure rule back to the events, objects and links it uses. With the grouped record fixed, vary the links the record leaves open under the available evidence. If the answer or its required grounds can change, retain the distinction or state the limit on use. Compare CMMN, DCR, Declare or another notation by showing how its conventions preserve those relations and support the operation. For claims about perceived ease of use consult evidence for the relevant users and task (§11). Establish the subject, closure and any asserted Work on their own grounds.
 
 When case claims need separate reference, identify their C.2.1 epistemes from the claim-bearing whole. Several independently identified participants may occur in one account with one truthful `EntityOfConcern`. Split the account when that concern would be untruthful or the combination would break the identity or comparison needed by the use.
 
@@ -377,7 +377,7 @@ Suppose the operator starts `PumpingRunWork-8` after `PumpUpgradeWork-7` has end
 
 **Try the same questions in four other settings.** Which finite undertaking did the participants carry out? Which way of working could they use again? What must they follow to close this case?
 
-In each example assume the finite effort qualifies as project Work under §4.1, with independently admitted parts and established Work parthood. To identify a way of working the participants could use again, start with the Method. For questions about organization, identify the relations and use §4.2 to decide whether to select a structure. For a question about the observations themselves, follow the events to the subjects they concern. For a claim that someone followed a Method, establish enactment under A.15.1. For a result of applying an operation, recover the declaration and actual bindings under A.6.1.
+In each example assume the finite effort qualifies as project Work under §4.1, with independently admitted parts and established Work parthood. To recover a reusable way of working, start with the operations and their connections in the work or the instructions (§4.7). If a candidate way is already known, check its identity as a Method and when the participants could use it again. For questions about organization, identify the relations and use §4.2 to decide whether to select a structure. For a question about the observations themselves, follow the events to the subjects they concern. For a claim that someone followed a Method, establish enactment under A.15.1. For a result of applying an operation, recover the declaration and actual bindings under A.6.1.
 
 * **Construction.** Vasya builds a wall by laying bricks. The plan, resources and completion criterion guide the job. To account for a defect, ask whether an existing brick changed, something went wrong in production or the wall changed later. Use A.3.4 for a change to a continuing object. Establish when the wall first existed before attributing changes to it. Completion needs its own grounds.
 * **Medicine.** A hospital introduces and evaluates a care arrangement. The clinical pathway describes a way to deliver care across many episodes. To close one case, follow the patient's condition if that is what the question concerns. A diagnosis, the treatment performed and the decision made on the evidence answer different questions. The improvement plan, care team and patient record have their own identities.
@@ -415,7 +415,7 @@ To check whether a record has displaced its subject, hold the record fixed. Whic
 2. For an actual project, apply A.15.1 to the composite `U.Work`, then the five project qualifications in section 4.1. Planning material remains content of its `U.WorkPlan` after performance too.
 3. Use obtaining Work-part relations and A.15.1 identity rules; apply a continuity policy only for the boundary question the receiving use needs. A time interval, team, charter, repository, policy or label establishes neither parthood nor continuity.
 4. For a process concern, use §4.2 to distinguish `U.Method`, an A.22-selected `U.Structure` and `TransformationFlowStructure`. Retain the measure, evaluation, relation, event collection or dated Work as the subject when that is what the claim concerns. Ground each evidence use in the claim it supports: Method enactment needs the A.15.1 relation; an operation-application result needs its A.6.1 declaration, application and bindings; a timing, cost or condition claim needs its own relevant evidence. A report of admitted Work keeps its full admission basis recoverable under A.15.1:4.4 without repeating all of it in each narrow claim.
-5. Preserve multi-object evidence until the current use selects a grouping, query, or constraint. State omitted information when it limits that use or could mislead its reader. Identify the selection result from its claims under C.2.1; it can be a case subject when its independent identity and the closure question warrant that use. Method and Work claims retain their own admission grounds.
+5. Preserve multi-object evidence until the current use selects a grouping, query, or constraint. Check which histories fit the reduced record (§4.3). State which omitted links can change a required answer or its grounds. Identify the selection result from its claims under C.2.1; it can be a case subject when its independent identity and the closure question warrant that use. Method and Work claims retain their own admission grounds.
 6. For a case concern, name the subject or claim, the references used by closure and the closure basis. Distinguish any downstream use from evidence it must supply for closure. Keep any case-record episteme under its own identity.
 7. Recover each description's claim content, EntityOfConcern, and effective scheme under C.2.1. Treat notation readability or simulation support as a representation-use question, not as subject identity, claim truth, case closure, or performed Work.
 8. Recover the product, named extended enterprise and agreement basis for a SoI designation under section 4.1a, keeping the local system-in-hand and finite acceptance of organizational work distinct. System identity, designation, local system-role classification and any assignment occurrence remain separate in every direction. Do not backdate a future System.
@@ -454,7 +454,7 @@ A team can name the temporary work, its local subject and intended result, the p
 
 **Costs.** Practitioners must distinguish intended from performed work and recover a continuity policy when an identity ambiguity requires it. A legacy `@Project` reference may need its actual relation made explicit; descriptions with different EntitiesOfConcern need separate identities rather than one project label.
 
-**Limits.** This pattern does not supply project-management, process-management, or case-management methods. It does not decide success, acceptance, evidence strength, authority, or result semantics. It only recovers the FPF subject and relations those methods operate on.
+**Limits.** This pattern does not supply project-management, process-management, or case-management methods. It does not decide success, acceptance, evidence strength, authority, or result semantics. It helps recover the subjects and relations those methods operate on. When the project focus is still open, §4.0a also shows how to propose and compare alternatives and when the available grounds warrant a choice.
 
 ### A.15.6:10 - Rationale
 

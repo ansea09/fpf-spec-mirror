@@ -6,12 +6,12 @@ section_id: "A.1.STM:0"
 section_title: "Practitioner entry"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.STM/A.1.STM__002_practitioner-entry.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.1.STM — Connect Project Reasoning (System-Thinking Long Mantra)"
   - "A.1.STM:0 — Practitioner entry"
-line_start: 4913
-line_end: 4928
+line_start: 5076
+line_end: 5091
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -41,7 +41,7 @@ keywords:
 
 **Memorable reminder.**
 
-> What should change, continue or cease in use, for whom and when? What receives the result, and whose work depends on it? Which whole depends on the system’s contribution, and how do its parts achieve that result together? Follow the inclusions the answer depends on. Investigate an unknown whole when its functioning matters to that answer. For a future system, derive its function. Express the intended behaviour and qualities as tests of that system and of the whole in use. Compare constructions that could provide it. To sustain use, find what must keep working and how to secure it. To withdraw a system, find what must stop and what must still work afterwards. Work back to the needed methods, capable contributors and conditions for their work together. What creator do we need to build or improve? How will we test it in operation? Follow missing means back to what we have and forward to the use. Revise the affected answers as grounds change.
+> What should change, continue or cease in use, for whom and when? What receives the result, and whose work depends on it? Does the result depend on the system serving as a part? If so, how do the parts of that whole achieve it together? Follow the inclusions the answer depends on. Investigate an unknown whole when its functioning matters to that answer. For a future system, derive its function. Express the intended behaviour and qualities as tests of that system and, where needed, of the whole in use. Compare constructions that could provide it. To sustain use, find what must keep working and how to secure it. To withdraw a system, find what must stop and what must still work afterwards. Work back to the needed methods, capable contributors and conditions for their work together. Can existing creators supply what we need? If a capability is missing, could we obtain it, develop it or change the work? How could we test the proposed capability in operation? Follow missing means back to what we have and forward to the use. Revise the affected answers as grounds change.
 
 This is the Plain long mantra. Its first moves establish the use that gives the later choices their reason. Section 4 explains the two directions, the returns after changed knowledge, and the difference between this reasoning order and a schedule of work.
 

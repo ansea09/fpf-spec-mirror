@@ -6,12 +6,12 @@ section_id: "A.15.6:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15.6/A.15.6__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.15.6 — Recover What Project, Process, or Case Wording Refers To"
   - "A.15.6:1 — Problem frame"
-line_start: 36167
-line_end: 36204
+line_start: 36434
+line_end: 36471
 dependencies:
   - "A.1"
   - "A.1.STM"
@@ -61,9 +61,9 @@ In the system branch, distinguish the project's system-of-interest from the curr
 
 **Is this a project, a process or a case?** Which claim must you establish or decision must you make? The same undertaking can raise all three.
 
-- **Project:** for an intended upgrade to `PumpUnit-3` the WorkPlan may suffice (A.15.2). For an actual project, first establish composite Work (A.15.1). Check its temporary boundary, connection to an accepted intention, continuity, actual work parts and grounds for the other project claims (§4.1). Work alone establishes no change to the pump.
-- **Process:** several inspections use `BearingInspectionMethod-4`. Use A.3.1 for that reusable `U.Method` and stop when the way-of-doing question is answered. To explain how that Method fits with a repair Method and what the arrangement allows, use A.22. Use E.18 for a question about transformation flow. One inspection Work enacts the Method.
-- **Case:** a failed pressure test opens a closure question about `PumpUnit-3` or about one readiness or acceptance claim. Use A.15.5 when the question is whether an intended performance in a `U.WorkPlan` or PlanItem can enter under its work-entry conditions. For equipment condition, product readiness or acceptance, use the predicate that defines that claim. Stop when the closure answer and its basis are known. Separate any later release or pumping use from evidence required for closure.
+- **Project:** for intended work the WorkPlan may suffice (A.15.2). For an actual project, first establish composite Work (A.15.1). Check its temporary boundary, connection to an accepted intention, continuity, actual work parts and grounds for the other project claims (§4.1). Work alone establishes no change to the subject of the project.
+- **Process:** for the reusable way of doing, use A.3.1. To recover a possible Method from what people or systems did, start with A.3.1.MR (§4.7). For how Methods fit together and what that arrangement allows, use A.22. For transformation flow, use E.18. A question about a particular performance or measure can stop there (§4.2).
+- **Case:** trace what opened the case to the subject or claim in question. Find what would settle it and for whom (§4.3). Use A.15.5 when the question is whether an intended performance in a `U.WorkPlan` or PlanItem can enter under its work-entry conditions. For equipment condition, product readiness or acceptance, use the predicate that defines that claim. Stop when the closure answer and its basis are known. Separate any later use from evidence required for closure.
 
 **What goes wrong if missed.** A plan is counted as performed work, a temporary organization is identified with its project, one work occurrence is mistaken for a repeatable process, or a case record replaces the named subject or claim whose bounded closure is being managed. Parallel `@Project`, `@Process`, and `@Case` names then create apparent kinds without identity rules.
 

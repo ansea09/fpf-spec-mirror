@@ -6,12 +6,12 @@ section_id: "A.3.1:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1/A.3.1__010_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.1 — U.Method: Reusable Way of Doing with Explicit Applicability"
   - "A.3.1:9 — Consequences"
-line_start: 11285
-line_end: 11305
+line_start: 11448
+line_end: 11468
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -44,7 +44,7 @@ keywords:
 * Method-like language becomes reusable across physical, informational, organizational, and mathematical work without privileging software code or ordered instructions.
 * Teams can compare descriptions, variants, and implementations without confusing them with dated work.
 * Work planning and evidence become more reliable because a method statement separates reusable method semantics from authority, proof, schedule, and performed-work claims.
-* The cost is one explicit choice: before relying on method-like wording, say whether the source means a reusable way, its description, planned or performed Work, a mechanism, a representation, or another concrete claim.
+* First distinguish the claims the source makes (§4). When the way still has to be devised, work back from what the job calls for (§4.1). To revise it, establish which choices the instructions leave open and which grounds for the change they retain (§4.5.1).
 
 #### A.3.1:9.1 - Lowering and local repair conditions
 

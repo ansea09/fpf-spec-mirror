@@ -6,12 +6,12 @@ section_id: "C.44.BR:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44.BR/C.44.BR__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.44.BR — Decide What Can Wait Until You Return"
   - "C.44.BR:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 112090
-line_end: 112098
+line_start: 112433
+line_end: 112441
 dependencies:
   - "A.15.10"
   - "A.15.7"

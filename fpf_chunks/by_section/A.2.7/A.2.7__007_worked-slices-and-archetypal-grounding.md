@@ -6,12 +6,12 @@ section_id: "A.2.7:5"
 section_title: "Worked Slices and Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.7/A.2.7__007_worked-slices-and-archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.2.7 — SystemRoleKindRelationStructure - Relations among System-Role Kinds"
   - "A.2.7:5 — Worked Slices and Archetypal Grounding"
-line_start: 9150
-line_end: 9282
+line_start: 9313
+line_end: 9445
 dependencies:
   - "A.2"
   - "A.2.1"
@@ -36,7 +36,7 @@ keywords:
 
 Start with the work for which someone seeks admission. Which assignment does the entry rule require, which assignment does the candidate hold, and on what grounds may one satisfy the requirement for the other? Look for a rule that permits this direction of substitution for the work and time in question. A more senior title alone gives no such permission.
 
-For example, Plant A admits `SeniorHydraulicsTechnicianSystemRole` and `HydraulicsTechnicianSystemRole` as local kinds. During 2026H2, the pressure-test admission Method uses this rule: an assignment to the senior kind may satisfy the condition written for the technician kind only for `PumpPressureTestMethodFamily` and only while the candidate assignment satisfies A.2.5 predicate `PressureTestReady`.
+For example, Plant A admits `SeniorHydraulicsTechnicianSystemRole` and `HydraulicsTechnicianSystemRole` as local kinds. During 2026H2, the pressure-test admission Method uses this rule: the senior assignment satisfies this technician requirement exactly for work in `PumpPressureTestMethodFamily` while the candidate assignment meets A.2.5 predicate `PressureTestReady`.
 
 The direct species uses the local `PlantMaintenanceSystemRoleKindDomain`:
 
@@ -157,7 +157,7 @@ The lab proposes:
 RoboticsEngineerSystemRole U.SubkindOf EngineerSystemRole
 ```
 
-Under the aligned `KindSignature` editions and effective reference-scheme edition, does qualifying as a robotics engineer require every engineering qualification? If so the criteria establish inclusion. For inclusion limited to a closed finite roster the lab can also check that roster exhaustively. Classify Vasya and the other candidates independently of the proposed edge.
+Under the aligned `KindSignature` editions and effective reference-scheme edition, does every way of qualifying as a robotics engineer satisfy the engineering criterion? If so the criteria establish inclusion, even when different candidates qualify by different routes. For inclusion limited to a closed finite roster the lab can also check that roster exhaustively. Classify Vasya and the other candidates independently of the proposed edge.
 
 A known robotics-engineer `true` with engineer `false` refutes the relation. A missing broader dependency can leave an individual judgment `unknown`. It leaves the proposed order unresolved when that gap could conceal a counterexample and the aligned criteria do not already establish inclusion. A restriction concerning only one Method family, project phase, or allocation condition that fails monotonicity uses a residual qualification relation instead.
 

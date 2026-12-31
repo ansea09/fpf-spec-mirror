@@ -6,12 +6,12 @@ section_id: "C.30.ASV:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.ASV/C.30.ASV__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.30.ASV — Architecture Structural View Adequacy (ASV)"
   - "C.30.ASV:5 — Archetypal Grounding"
-line_start: 84290
-line_end: 84514
+line_start: 84590
+line_end: 84814
 dependencies:
   - "A.1"
   - "A.10"
@@ -67,7 +67,7 @@ keywords:
 
 | Tell-Show-Show row | Grounding |
 | --- | --- |
-| Tell | A practitioner looks at an architecture "view" and asks whether it is functional, flow, control, module-interface, information or data, placement, scale, work, evidence, or declared logical structure. C.30.ASV turns that question into structure-kind triage or a full description-plus-conformance record. |
+| Tell | A practitioner looks at an architecture "view" and asks whether it is functional, flow, control, module-interface, information or data, placement, scale, work, evidence, or declared logical structure. Trace the connections needed to answer the user’s question. Check which the description shows, which other views must agree with it and what a missing connection could change. Check conformance separately if the use calls for it. |
 | Show: `U.System` | A plant, vehicle, software system, product platform, AI-agent system, or neural-network model can require several structural descriptions over the same subject-side architecture. A maintenance engineer treats the pump as a replaceable module when asking which connections to undo. To determine whether water still reaches the user after isolation, she checks supply throughout isolation, including the switch to an alternative source or reserve. |
 | Show: `U.Episteme` | To decide whether a dependency diagram serves as a structural view, recover the description it expresses. Is one selected structure its EntityOfConcern under the applicable scheme (C.2.1)? Identify the structure kind (§§4.2, 4.5). Check which dependencies the viewpoint requires and apply E.17.0. If the drawing expresses a separate overview, establish its correspondence to the view. Recover any omitted dependency needed for the decision before relying on it (§4.7). |
 
@@ -282,7 +282,7 @@ Structural AI-agent security is architecture structure when these structure kind
 
 **Generated code-agent relation graph.** A probe output can supply a diagnostic description or representation. To claim an architecture structural view, establish its description identity, selected-structure subject and E.17.0 conformance. Recover relation meanings and the source basis for the claims being made. Distinguish observed, inferred or unknown relations and unexplored regions where that distinction changes the use. If the extractor found calls and the designer identified a missing dependency on shared data, the completed map can support a change review. The designer’s contribution is the dependency they identified and supported. Verifying supplied edges is a different contribution. Add a source-return condition when hidden distinctions matter. Claims about an agent's internal belief or the safety of a code change need their own grounds.
 
-Keep the code and the question fixed. The first map shows that two processes write to the same store. A later map omits one of the writes. The source still contains both. Check whether the later answer was meant to include both and whether the record of the first inspection was still available. A reader given the same observations may recover the missing write. A reader given a different set of files may simply have been shown both writers together. Only the first comparison holds the observations fixed. Neither result on its own establishes what the original author remembered ([§4.8](https://fpf.tools/C.30.ASV:4.8)).
+Keep the code and the question fixed. The first map shows that two processes write to the same store. A later map omits one of the writes. The source still contains both. Check whether the later answer was meant to include both and whether the record of the first inspection was still available. If the retained observations identify both writes and the same store, the reviewer can derive the shared dependency even without the later map. If the unseen part could contain either a write or no write by the second process, the observations alone leave that dependency open. In comparing actual reports, supplying files that show both writers together can change the observations as well as who selects them. Neither the derivation nor another reader’s report establishes what the original author remembered ([§4.8](https://fpf.tools/C.30.ASV:4.8)).
 
 **Neural-network block replacement.** For a neural-network modification, such as substituting an attention block or changing MoE path selection, recover which selected structure or relation changes and use `C.30` for its architecture relevance. Follow what reaches each block, which paths can carry its output and which interface commitments still hold. Match those connections to what the description shows or omits. Identify the affected characteristic and how the source supports the claim where they matter to the change. Establish any separate decision or evidence conclusion under its own rule; a modification need not assert every one of these claims.
 

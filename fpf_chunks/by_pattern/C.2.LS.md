@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.LS.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.2.LS — Language-State Facet Profile: Publish Readings and Use Conditions Together"
-line_start: 60567
-line_end: 60812
+line_start: 60838
+line_end: 61085
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -100,7 +100,7 @@ Use the definitions of F, AE, CD and representation factors in §4’s cited pat
 When the receiving use relies on a threshold, make its condition and input readings recoverable from the profile or an applicable cited source. Do not describe hidden sub-levels of `F` when the issue is articulation, closure, a source or use condition, or the representation-factor bundle. Test a required relation under its direct predicate. An A.19 `CharacteristicSpacePredicate` retains its declared space, Characteristic and Scale bindings, domain and test under A.19:5.1.8; only declared Characteristic readings supply its slot values.
 
 #### C.2.LS:4.2.a - Local profile-reading witness
-Can a reviewer find the assessed edition, scope, facet selection, readings, any chart and relied-on source or use claims, here or in an applicable source? Can they recover the threshold and inputs for each use? Link informative notes and overlays to the explicit facets. Apply the governing test to each claimed move, Bridge, gate state or downstream result.
+Starting with the profile and the applicable sources available to the reviewer, identify the assessed edition, scope, facet selection, readings, any chart and relied-on source or use claims. For each use trace the threshold and its inputs to those materials, including the dependencies needed to apply it (§4.3). Link informative notes and overlays to the explicit facets. Apply the governing test to each claimed move, Bridge, gate state or downstream result.
 
 #### C.2.LS:4.3 - Composite readings
 Begin with the judgement hidden in the description. Could someone recover the question and every proposed answer yet still have no grounds for choosing among them? Compare what the expression distinguishes with what the evidence excludes. For a diagnosis, derive what you could observe under each explanation. Rule out an explanation when no prediction it permits fits the observations at the available precision. A clearer question may leave the same explanations open. New evidence can settle the choice without changing the original message. Assess the revised account separately. If the judgement depends on how the signal was encoded, examine that encoding at its source. The symbols a reader sees can be produced from different internal codes.
@@ -270,6 +270,8 @@ A clearer note can leave the choice open. More symbolic notation can leave a pre
 ### C.2.LS:18 - Review Matrix and Migration Tests
 
 #### C.2.LS:18.1 - Review matrix
+
+First try the recipient’s judgement with the information available at the time of use. Could the same report permit cases that differ on the verdict or its required grounds? If a choice is due, does any permitted action work in all those cases? Include cases the reporting rule could have left out (§4.3).
 An assurance reader should ask:
 
 - does each published facet keep the definition and test supplied by its own pattern rather than by surrogate prose;

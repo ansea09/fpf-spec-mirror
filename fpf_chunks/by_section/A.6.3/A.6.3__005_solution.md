@@ -6,12 +6,12 @@ section_id: "A.6.3:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3/A.6.3__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.3 — Episteme viewing - EntityOfConcern-preserving episteme construction"
   - "A.6.3:4 — Solution"
-line_start: 21479
-line_end: 21605
+line_start: 21650
+line_end: 21776
 dependencies:
   - "A.13"
   - "A.15.1"
@@ -42,7 +42,7 @@ When Y is still to be written, identify X, its subject and the reading under whi
 
 Inside each connected group, separate cases by what the recipient will know independently. If one suitable action suffices, find one that works and is both available and permitted in every case left together. If the recipient must keep every choice, [compare the full sets of actions](https://fpf.tools/F.19:4.3.1), including who can make each choice and which choices can be combined. For an exact answer, check that all those cases require the same answer. If the required test fails, even identifying the group would leave the recipient short of what the task requires. Trace the links responsible. Which observation could the author obtain earlier? What could the recipient check directly?
 
-If the test passes, try to express each group distinctly using claims supported throughout it (§4.3). Take what the recipient needs to distinguish and compare the members. Where values differ, report the alternatives, bound their range or use a condition all meet. Try combining such claims. If the reports distinguish the groups, the terms permit them and the recipient can interpret them in time, the recipient can identify the group and recover the required answer, a suitable action or the full choice, as agreed. When groups share a report, repeat the recipient’s test on their union. For finite lists try assigning each group a report the author can produce in time. Check the terms and support for the whole assignment. Trying all such assignments covers every deterministic reporting rule because each must give one report per group. With several recipients of the same report, one assignment must serve them all. For interdependent actions [check the choices together](https://fpf.tools/C.32.LCA:4.4). If the message itself changes what the recipient may do, [rebuild the choices under its actual terms](https://fpf.tools/A.6.B:4.5).
+If the test passes, try to express each group distinctly using claims supported throughout it (§4.3). Take what the recipient needs to distinguish and compare the members. Where values differ, report the alternatives, bound their range or use a condition all meet. Try combining such claims. For each permitted report, use only what the recipient can know in time about its meaning and how it was chosen. Which groups could have produced it? A true claim sent for one group may hold in another. If the reporting rule is known and gives each group a distinct report, reverse the assignment to identify the group. Otherwise repeat the recipient’s test on the union of the groups still possible. Show how to obtain the agreed answer, suitable action or full choice there with the information and means available in time. For finite lists try assigning each group a report the author can produce in time. Check the terms and support for the whole assignment. Trying all such assignments covers every deterministic reporting rule because each must give one report per group. With several recipients of the same report, one assignment must serve them all. For interdependent actions [check the choices together](https://fpf.tools/C.32.LCA:4.4). If the message itself changes what the recipient may do, [rebuild the choices under its actual terms](https://fpf.tools/A.6.B:4.5).
 
 For a proposed viewing with both endpoints available, identify each episteme under C.2.1 by its
 
@@ -153,7 +153,7 @@ A composition requires the middle episteme to match. A claim that two routes yie
 
 For ordinary use, this can be enough:
 
-> State what the recipient needs to recover about the same subject. Give the source, the rule for selecting or combining its claims and any other grounds used. Keep the conditions each retained claim depends on. Check what the source warrants in the summary. Then work back from what the recipient needs. Could a required item have disappeared because a related entry was absent? State any relevant loss and when it is acceptable (§§4.1–4.3).
+> State what the recipient needs to recover about the same subject. Give the source, the rule for selecting or combining its claims and any other grounds used. Keep the conditions each retained claim depends on. Check what the source warrants in the summary. Then work back from what the recipient needs. Trace each needed conclusion back to its premises. Where the reader must choose, try the choice with just the summary and what else the reader will know in time. Keep a required item visible even if a related entry is missing. State any relevant loss and when it is acceptable (§§4.1–4.3).
 
 Add a reusable declaration, explicit mathematical arrow, correspondence episteme, evaluation result, work occurrence, production claim, or publication objects only when a named receiving work or decision depends on that object.
 

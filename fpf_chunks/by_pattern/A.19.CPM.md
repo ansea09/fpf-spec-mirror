@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.CPM.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19.CPM — Compare Admitted Profiles under a Declared Comparator"
-line_start: 44297
-line_end: 44610
+line_start: 44566
+line_end: 44879
 dependencies:
 keywords:
   - "ComparatorSet"
@@ -214,7 +214,7 @@ With a declared total order the comparison can return a single relation. Keep th
 
 **Does the order hold throughout the range?** When any smaller value wins, test `A < B` across the nonempty set of jointly possible pairs. Where differences are admissible, a negative upper bound on `A − B` suffices. If separate bounds leave the order open, look for joint constraints. Trace both readings to shared conditions. Where a common unknown enters both, express both contributions in terms of it before bounding the difference. If the same unknown offset was added to both, it cancels in the difference. Verify that the instrument and timing support a common offset before using that cancellation. Overlapping marginal intervals alone establish neither strict order. For probabilistic bounds retain their target and coverage.
 
-**Can we already rule out dominance?** Under a Pareto rule requiring a candidate to be at least as good on every criterion, establish one strict advantage for each side on a criterion that counts. Each advantage defeats the opposite dominance claim, however the remaining values turn out. This settles that comparison if both alternatives are eligible and the criteria fixed. It leaves their standing against other alternatives open. If a criterion has been added, [recover which earlier exclusions still hold](https://fpf.tools/PSDA.8:4.5).
+**Can we already rule out dominance?** With both alternatives eligible and the Pareto criteria fixed, one established strict advantage for each side rules out dominance in either direction, however the remaining values turn out. If the advantages could shift, apply the rule in each [jointly possible account](https://fpf.tools/C.18:4.4). Check that at least one fits. To establish incomparability, rule out “at least as good throughout” in both directions in every account. The decisive criteria can differ between accounts. A tie also excludes strict dominance but gives a different comparison. This pairwise comparison alone leaves their standing against other alternatives open. If a criterion has been added, [recover which earlier exclusions still hold](https://fpf.tools/PSDA.8:4.5).
 
 ### A.19.CPM:5 - Archetypal Grounding — informative
 
@@ -228,7 +228,7 @@ Return to the rule the recipient needs. If evidence is missing, ask whether the 
 
 The `Compare` result is a set of relation tokens. It can express a tie, an ordering, incomparability or the partial result allowed by the rule under uncertainty. Preserve its connection to the application so another team can repeat the comparison. To decide which options to retain, use the selection rule. To act on that choice, establish the applicable authority.
 
-**Which invocation returned the result ([§4.1](https://fpf.tools/A.19.CPM:4.1))?** Two invocations on the same workloads can return the same comparison. To attribute the result, establish what each invocation returned. A copy of one return does not establish a second invocation. For what a return can tell us about the rule used on the workloads above, see [A.15.3 §5.4](https://fpf.tools/A.15.3:5.4).
+**Which invocation returned the result ([§4.1](https://fpf.tools/A.19.CPM:4.1))?** Two invocations on the same workloads can return the same comparison. Trace the record to the invocation that supplied it. If two invocations agree, the tokens alone leave that origin open. A copy of one return does not establish a second invocation. To identify the rule, keep all comparators consistent with the return and other known facts, including possible departures from the plan. See [A.15.3 §5.4](https://fpf.tools/A.15.3:5.4).
 
 #### A.19.CPM:5.2 - Show (U.System) — comparing two supplier options without faking a total order
 
@@ -282,7 +282,7 @@ Apply the declaration checks to a CPM publication and the application checks to 
 
 ### A.19.CPM:8 - Common Anti‑Patterns and How to Avoid Them
 
-* **A score or winner comes back from comparison.** Obtain scores with USCM, compare with CPM, select with SelectorMechanism. A numeric comparator still returns relation tokens.
+* **A score or winner comes back from comparison.** Compare the admitted profiles with CPM. Use USCM if scores are needed and SelectorMechanism if a selection is required. A numeric comparator still returns relation tokens.
 * **“We usually compare safety first.”** Recover the actual ComparatorSpecRef from CG-Spec.ComparatorSet. Identify the editions carrying priorities, thresholds, epsilons and tie rules. If missing evidence became zero, equality or a loss by default, return to CompareEligibility.
 * **The plan stands in for the invocation.** Resolve the planned baseline under A.15.2 and independent receiving positions under A.15.3. Recover actual bindings under §4.1. Keep scope, predicate, window, comparator and evidence outside ComparisonResultSlot.
 * **A specialization repurposes profile, comparator or result slots.** Use the A.19.CHR §4.2.1 lexicon and derive SlotIndex. Keep GateDecision, GateLog and DecisionLog with their own patterns. Use the `…Eligibility` suffix for mechanism predicates. Avoid the reserved `…Guard` suffix.
@@ -290,7 +290,7 @@ Apply the declaration checks to a CPM publication and the application checks to 
 
 ### A.19.CPM:9 - Consequences
 
-Changing from Pareto comparison to a weighted sum needs admissible arithmetic, declared weights and a fresh comparison. A complete set of pairwise results can still leave a requirement on the whole ranking untested.
+A change of comparator calls for a fresh comparison. Check what trade-offs the new rule permits and what justifies them (§0). Replacing Pareto comparison by a weighted sum also requires admissible arithmetic and declared weights. A complete set of pairwise results can still leave a requirement on the whole ranking untested (§11).
 
 ### A.19.CPM:10 - Rationale
 

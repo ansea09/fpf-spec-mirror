@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.11.DBR.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.11.DBR — Reconsider a Decision When Its Relied-on Basis Changes"
-line_start: 64921
-line_end: 65115
+line_start: 65194
+line_end: 65388
 dependencies:
   - "A.10"
   - "A.10.1"
@@ -51,7 +51,7 @@ Neither recency nor surprise identifies the affected choice. The missing connect
 
 | Force | What must be kept together |
 | --- | --- |
-| Responsiveness and continuity | Act on a defeated premise while keeping independently supported results usable. |
+| Responsiveness and continuity | Reconsider the uses that depended on a premise once it fails. Keep independently supported results usable. |
 | Later evidence and prior reliance | Qualify the new result and recover what the old choice relied on; neither substitutes for the other. |
 | Comparable observations and changing conditions | A changed population, configuration or horizon can alter applicability without contradicting an earlier bounded claim. |
 | Useful uncertainty and inquiry cost | An unresolved cause can coexist with a justified current choice; weigh an optional inquiry against what it could add. A required investigation remains due. |
@@ -180,7 +180,7 @@ The shared preparation stops before these domain consequences and decisions. It 
 | --- | --- |
 | File the observation and continue as before | Locate the decision use that relied on the challenged premise. |
 | Reopen everything connected to the decision | Follow the actual dependencies through to their uses. Retain independently supported conclusions. |
-| Treat every prediction error as grounds for reversal | Check comparability and the decision's material condition first. |
+| Treat every prediction error as grounds for reversal | Which course of action did the forecast assume? Check what the observed course can test (§4.2) and whether the difference affects the grounds for this use. |
 | Demand a causal study before any useful answer | Distinguish the causal claim from the current choice; use C.11.DUA on attainable inquiry. |
 | Complete a formal feedback record before deciding | Supply the reconsideration the recipient needs. Use an existing binding condition or an independently established decision when it settles what happens next. |
 

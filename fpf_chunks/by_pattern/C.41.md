@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.41.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.41 — Select Checklist Questions for a Work Result"
-line_start: 108668
-line_end: 108901
+line_start: 109011
+line_end: 109244
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -89,9 +89,9 @@ The source line combines the supplied Methodology manuscript's checklist practic
 
 ### C.41:1 - Problem frame
 
-**Use this when** a recurring omission matters to a work result and you are choosing, shortening or revising the questions that could expose it. For example, an organizer receives twenty cards, yet the exercise fails because one card uses an obsolete phrase. A developer demonstrates an import, yet no one asks what happens to existing data when parsing fails.
+**Use this when** you are choosing or revising the questions a checklist should ask about a work result, or deciding which questions you can drop. You may have a delivery to assess against agreed terms, a recurring omission to prevent or a risk you need to uncover before the first attempt. For example, an organizer receives twenty cards, yet the exercise fails because one card uses an obsolete phrase. A developer demonstrates an import, yet no one asks what happens to existing data when parsing fails.
 
-The Method selects a bounded question set for a stated use. Start with the intended work result and one omission that can prevent it. The first useful result is a small set of answerable questions, each connected to its subject, interpretation basis and practical contribution.
+The Method selects a bounded question set for a stated use. Start with what someone must establish about the result or be able to do with it. Read off what the agreement calls for, if there is one. To look for a missing question, try omitting something the user will need. Would the result still pass (§§4.1–4.2)? The first useful result is a small set of answerable questions, each connected to its subject, interpretation basis and practical contribution.
 
 Use a direct question when that settles the immediate difficulty. Use domain inquiry when nobody yet knows what characteristics would serve the work. Selection can reveal that missing contribution, but cannot replace it.
 
@@ -135,7 +135,7 @@ Why does this characteristic matter? When the procedure affects the conclusion, 
 
 To compare two lists, look for a difference in what they ask or count as a pass. Could the work pass one list and fail the other? Which judgement is warranted? Even where they admit the same work, compare what they prompt and the effort to use them. Split a question when one reply would conceal which findings to report, which grounds support them or who needs to do what. Combine questions when one reply preserves what each user needs and saves enough work. Keep any separate checks still required. If only the observation is shared, keep the separate questions and use the observation for both.
 
-**Will asking change the result?** A checklist can specify what must pass, help someone pass or serve both purposes. Would the performer notice a need only because you asked? To prevent an omission, [ask in time to act](https://fpf.tools/C.41.OF:4.1). To judge independent recognition, [design the test](https://fpf.tools/C.39.RQ:4.1.1) from what the performer will see before choosing. Even the occasion can give a clue. To keep both opportunities, who could see the question early and still let the performer try first? Work back from when the correction must take effect. Would finishing at the deadline count? Can the attempt and any delay in detecting the omission still leave time to intervene? If the two purposes cannot be met together, protect the work and arrange another occasion to judge recognition (§5.1).
+**Will asking change the result?** A checklist can specify what must pass, help someone pass or serve both purposes. Would the performer notice a need only because you asked? To prevent an omission, [ask in time to act](https://fpf.tools/C.41.OF:4.1). For independent recognition, establish what the question itself reveals. Seek evidence of the performer’s choice before that help. If further evidence is needed, [design the test](https://fpf.tools/C.39.RQ:4.1.1) from what the performer will see before choosing. Even the occasion can give a clue. To keep both opportunities, who could see the question early and still let the performer try first? Work back from when the correction must take effect. Would finishing at the deadline count? Can the attempt and any delay in detecting the omission still leave time to intervene? If the two purposes cannot be met together, protect the work and arrange another occasion to judge recognition (§5.1).
 
 For each candidate, establish:
 
@@ -157,7 +157,7 @@ Distinguish an inquiry that generates an answer from a check on whether the inqu
 * For an exact verdict, keep apart every pair requiring different verdicts. A user with the same information in both situations cannot tell which verdict to give. Where such a pair remains, find a question or combination of questions that would reliably distinguish it in time. The relation between two answers may do this even if each answer alone is possible in both situations. If the full list fails, recover a missing observation or keep the decision open. If every group has just one warranted verdict, the remaining information determines the verdict. Show the user how to obtain it. Where the next question depends on the reply, [choose a sequence](https://fpf.tools/C.39.RQ:4.1.1) that can finish on every answer the work allows.
 * Where several actions can serve, keep the actions that work throughout each group ([C.39.RQ §4.1.1](https://fpf.tools/C.39.RQ:4.1.1)). An empty intersection rules out a guaranteed choice on those answers. Check joint constraints where decisions interact. If the list must prompt the work, also ask whether removing a question removes the occasion to notice or correct an omission.
 
-Two questions may substitute for one another, so removing either alone can succeed while removing both fails. A question may also supply only one side of a comparison. Keep such questions together where users need both. For an unanswered question, would knowing of the gap itself warrant action? If even the gap makes no difference to the work or any obligation, the user can dispense with that question. Can users still reach the instruction they will need after the cuts? Compare the burden of obtaining and interpreting the answers with their contribution.
+Two questions may substitute for one another, so removing either alone can succeed while removing both fails. A question may also supply only one side of a comparison. Keep such questions together where users need both. For an unanswered question, would knowing of the gap itself warrant action? If even the gap makes no difference to the work or any obligation, the user can dispense with that question. Starting with what users will still see, follow the directions to the instruction they need after the cuts. Does anything they need to find it disappear with the questions? Compare the burden of obtaining and interpreting the answers with their contribution.
 
 State coverage and significant limits. [Check the whole](https://fpf.tools/B.1.5:4) where someone can supply the grounds. Give C.41.TF the questions and meanings for a reusable form. Stop adding optional questions when further gain no longer warrants the cost.
 
@@ -173,7 +173,7 @@ Reopen selection after a missed difference, changed purpose or description, or r
 | Does the wording of each card match v2? | Compare each card with the agreed edition. | A match settles the wording question for v2. The facilitator still has to judge how well v2 works. |
 | Is the set assembled for delivery? | Inspect the collection and packaging. | Replacing a card may require reopening the package. |
 
-Together these answers let the organizer judge the set against the agreed description. For use in the exercise, what comparison will the participants have to make? The facilitator retains a trial to find out whether participants can make it with these cards. If v2 obscures the distinction, the organizer could receive exactly the agreed set and still have reason to revise the exercise or arrange a change of wording.
+Together these answers let the organizer judge the set against the agreed description. For use in the exercise, what comparison will the participants have to make? Using the wording, the exercise rules and what participants already know, derive how to make that comparison. If two cases with the same clues require incompatible answers, identify the missing distinction. Where actual performance still matters, the facilitator can use earlier work or retain a trial. If v2 obscures the distinction, the organizer could receive exactly the agreed set and still have reason to revise the exercise or arrange a change of wording.
 
 **A change to stored data.** An importer can report success after replacing the original identifier A17 with 1. The team extracts three requirements from its specification — preserve identifiers, report duplicates and keep the previous catalogue intact on a parse failure. It asks about each. A practitioner asks what a second import of an unchanged file would do. A system can preserve A17, warn of the duplicate and still append it. If users rely on retrying an interrupted import without adding copies, that contrast gives a fourth question (§4.2). Check what the agreement requires before rejecting a delivery.
 
@@ -185,9 +185,9 @@ Together these answers let the organizer judge the set against the agreed descri
 
 The organizer uses [C.41](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c41---select-checklist-questions-for-a-work-result) and the questions in §0.4. If only the worth of the aid remains open, start at **Worth and improvement** with [C.11.MV](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c11mv---compare-the-worth-of-a-method-option).
 
-**Selection.** Here the facilitator supplied the description, and the three questions concern contents and readability, wording and assembly. The packer can use the facilitator’s wording comparison together with the physical checks to judge the set against the agreed description. To commission the packer to design checks for future sets, give the packer the work and its acceptance conditions and examine which omissions the packer identified, which questions the packer selected and why. An earlier design with those choices can serve. The facilitator's separate trial addresses what the set enables participants to do in the exercise.
+**Selection.** Here the facilitator supplied the description, and the three questions concern contents and readability, wording and assembly. The packer can use the facilitator’s wording comparison together with the physical checks to judge the set against the agreed description. To commission the packer to design checks for future sets, give the packer the work and its acceptance conditions and examine which omissions the packer identified, which questions the packer selected and why. An earlier design with those choices can serve. The facilitator can derive what the wording lets participants compare (§5). A separate trial, when needed, shows what they actually do with it.
 
-Suppose the organiser also wants to find out whether the packer would notice the old wording unprompted (§4.2). The facilitator keeps the comparison question. Can the packer make the first inspection with access to v2, leaving enough time for the facilitator to check the set and replace any wrong cards before collection? If the time is too short, give the packer the question at once. A successful comparison then shows what the packer could do with it. Observe a fresh attempt before prompting on another set to learn what the packer can now recognise. To find out what the packer noticed this time, look for evidence from before the prompt.
+Suppose the organiser also wants to find out whether the packer would notice the old wording unprompted (§4.2). The facilitator keeps the comparison question. Can the packer make the first inspection with access to v2, leaving enough time for the facilitator to check the set and replace any wrong cards before collection? If the time is too short, give the packer the question at once. A successful comparison then shows what the packer could do with it. For present recognition, first look for comparable unprompted work. If that leaves a consequential gap, observe a first attempt on another set before prompting. To find out what the packer noticed this time, look for evidence from before the prompt.
 
 **Construction.** C.41.TF puts the set and description reference once above the questions. The packing view carries count/readability and assembly; the facilitator's view carries wording comparison. Both retain S and v2. The answer forms allow a supported negative or an unresolved question. The transposed example in C.41.TF shows the same answers without changing their subject.
 
@@ -199,7 +199,7 @@ The facilitator chooses v3 for the exercise. The mismatch gives the organizer re
 
 **What has dropped out of the report (§4.1)?** For a later exercise the organiser reports at 09:45 that the cards are packed. The facilitator needs them by noon. Has the courier accepted a booking for delivery by then? The courier can still be booked until ten. If the booking is missing, the organiser must act, even if the packer has finished. The organiser finds a confirmation at 09:50 and changes “unknown” to “yes”. The courier accepted at nine. What changed at 09:50 was what the organiser knew. A later replacement of a card might still delay collection. [Could the courier still deliver by noon?](https://fpf.tools/C.41.SR:4.3)
 
-**Worth and improvement.** In a [representative trial](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a31wt---design-and-interpret-a-method-work-trial), compare the checklist with a conversation before packing. Does either catch the discrepancy in time? What else could have caught it? Include reopening and repacking time in the [comparison](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c11mv---compare-the-worth-of-a-method-option). If the conversation suffices at lower cost, keep it. If the checklist helps but people cannot find the description, [improve access](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a31mi---introduce-a-method-into-practice-and-decide-what-to-keep-or-change).
+**Worth and improvement.** Compare the checklist with a conversation before packing. Trace when each could reveal a mismatch and how much time a correction would take. Use existing evidence of detection and cost. Where the choice still turns on uncertain performance, use a [representative trial](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a31wt---design-and-interpret-a-method-work-trial). Does either catch the discrepancy in time? What else could have caught it? Include reopening and repacking time in the [comparison](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#c11mv---compare-the-worth-of-a-method-option). If the conversation suffices at lower cost, keep it. If the checklist helps but people cannot find the description, [improve access](https://github.com/ailev/FPF/blob/main/FPF-Spec.md#a31mi---introduce-a-method-into-practice-and-decide-what-to-keep-or-change).
 
 ### C.41:6 - Bias-Annotation
 
@@ -209,7 +209,7 @@ A generated list reflects its prompt, examples and model as well as the task. Tr
 
 ### C.41:7 - Conformance Checklist
 
-To examine this Method's use, inspect the selected questions:
+To examine this Method's use, take the selected questions and what users will have when they need the answers. Trace each judgement below to those grounds (§§4.1–4.3). If two readings still fit, compare what they would let the user decide or do.
 
 - Can a user identify the work result, each subject and the intended occasion?
 - Can the user tell why a characteristic matters in use, which terms govern acceptance and what any participant undertook to deliver?

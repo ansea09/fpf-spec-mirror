@@ -6,12 +6,12 @@ section_id: "C.18:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.18/C.18__002_use-this-when.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.18 — Open-Ended Search Archive and Front Stewardship"
   - "C.18:0 — Use This When"
-line_start: 68688
-line_end: 68705
+line_start: 68961
+line_end: 68978
 dependencies:
   - "A.15"
   - "A.19"
@@ -43,7 +43,7 @@ keywords:
 
 ### C.18:0 - Use This When
 
-Use this pattern to recover what a search produced (§4.3), test what became possible (§4.3a), identify the current front, decide which variants to keep for further search and revisit those decisions after a change. Before discarding a dominated candidate, ask what you could build with it (§4.4.3). Before reducing an archive, [which rejections will stand as new candidates arrive?](https://fpf.tools/C.18:4.4.6)
+Use this pattern to recover what a search produced (§4.3), test what became possible (§4.3a), identify the current front, decide which variants to keep for further search and revisit those decisions after a change. Before discarding a dominated candidate, ask what you could build with it (§4.4.3). Before keeping only today’s selection, check [what a rejection can still change](https://fpf.tools/C.18:4.4.6). Could a later arrival bring a rejected candidate back into the selection? Could its absence change which others you select?
 
 **What does the recipient need?** One authenticated entry can establish presence at a given time. A complete inventory needs evidence of coverage. For the reason behind a choice, see §4.1. For a front, establish eligibility, comparisons and what to return. Do you need all nondominated candidates, the distinct values they attain or one candidate per value (§4.4)? Report settled memberships and any still open.
 

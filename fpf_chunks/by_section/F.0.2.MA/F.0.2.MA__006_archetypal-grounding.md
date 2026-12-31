@@ -6,12 +6,12 @@ section_id: "F.0.2.MA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2.MA/F.0.2.MA__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.0.2.MA — Synthesize and Allocate Method Contributions"
   - "F.0.2.MA:5 — Archetypal Grounding"
-line_start: 145179
-line_end: 145207
+line_start: 145635
+line_end: 145663
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"
@@ -41,7 +41,7 @@ The engineer's allocation is:
 | --- | --- |
 | Recheck a relied-on claim against its prior basis | Reuse A.3.1.CC. The sources do not require another general coherence Method. |
 | Reuse the earlier review after a change of display | Use H within L’s limits. Even with no change beyond layout, a finding confined to one period cannot by itself establish the same claim for another. Check the claims, question, grounds and qualification window. If the review covered visibility, check whether the new display still makes the warning visible. Reuse the unaffected findings. |
-| Shortening the warning | Retain W's rival accounts. Compare the two warnings. If a restriction may have disappeared, try varying the circumstance it governed while keeping the rest of the instruction applicable. Check whether the reader can still recover the restriction before acting and whether any applicable case was lost. To explain the earlier decision, seek evidence of what the team considered. Do not create an admitted “shortcut Method” from one reported occurrence. |
+| Shortening the warning | Retain W's rival accounts. Compare the two warnings. If a restriction may have disappeared, try varying the circumstance it governed while keeping the rest of the instruction applicable. Derive the restriction from what remains available before action, or show where the shorter instruction now permits a formerly excluded use. Check the reverse direction for a use it has lost. To explain the earlier decision, seek evidence of what the team considered. Do not create an admitted “shortcut Method” from one reported occurrence. |
 | Layout instructions for the handbook's publishing tool | Keep them in H. They do not belong in the reusable Method claim. |
 
 A description author can now decide which findings carry over and what to recheck with A.3.1.CC. If the warning omits a necessary condition, check what the reader can still conclude and whether the warning now asserts more.

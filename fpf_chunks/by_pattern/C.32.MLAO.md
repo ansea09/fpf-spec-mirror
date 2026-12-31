@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.MLAO.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.MLAO — Architecture Candidates to Reduce Cross-Scope Residuals"
-line_start: 90336
-line_end: 90630
+line_start: 90638
+line_end: 90932
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -73,7 +73,7 @@ Typical entry phrases:
 "The graph looks better, but which architecture change reduced the residual?"
 ```
 
-**First question.** Follow a proposed change through a use it would affect. Where would work disappear, be added or pass to someone else? Before extending the answer to all the work in question, check which uses the change would affect differently ([§4](https://fpf.tools/C.32.MLAO:4)). See [§5](https://fpf.tools/C.32.MLAO:5) for qualification across a product family.
+**First question.** What keeps the contributions from working together? If no change has been proposed, check which choices each use would allow. Try separating incompatible choices or changing how a common choice could be supplied. Follow the proposed change through a use it would affect. Where would work disappear, be added or pass to someone else? Before extending the answer to all the work in question, check which uses the change would affect differently ([§4](https://fpf.tools/C.32.MLAO:4)). See [§5](https://fpf.tools/C.32.MLAO:5) for qualification across a product family.
 
 The primary `EntityOfConcern` is a residual-reducing candidate frame for one grounded architecture question. The frame identifies conditions that conflict when the required contributions are combined. Each pair may be compatible while the whole combination exceeds a shared limit. Identify the combination the original question actually requires. A candidate may change how contributions are provided or connected. If it depends on a different use or a revised agreement, say who can choose that change and assess it on that basis. When previous work transferred a burden, follow it to the participant who now bears it. The described holon can be a system, organization-as-system, discipline, AI-agent setup, built asset, episteme, work occurrence, or an instance of another admitted holon kind. Recover source labels such as practice, culture, tradition, style, or method before architecture use. Use `E.10.ROLE` for unresolved `role` wording: it may resolve to a local system-role kind, an assignment occurrence, a participant position in a direct relation, a function claim, an organization or representation position, or ordinary wording. Carry only the recovered object or relation, never a generic role-side structure. Candidate Systems, assignments, Methods, plans, and structures remain modal content until their own facts obtain; a publication family appears only under its applicable pattern. Use `E.24.PUB` for a publication occurrence and audience availability; add `E.17` when a source-backed face and source return are needed. C.32.MLAO is not a universal optimizer, adequacy claim, selector, decision, assurance argument, publication pattern, or software-system-only pattern.
 
@@ -201,7 +201,7 @@ Work in eight steps:
 
 **Should the work be split or should someone mediate?** Identify what one party needs that the other cannot supply under the current conditions. If different demands could each be served separately, find who could distinguish them before routing the work. Check which commitments and limits would still be shared. If an intermediary could change the contribution, derive what it must return from what the recipient needs to do or establish. Which inputs would let it produce that result? Test both new connections together, including delays, failures and what happens if the same intermediary is needed elsewhere. If the available inputs leave incompatible results indistinguishable, changing their form alone cannot help. [Work back to the missing observation or decision](https://fpf.tools/C.32.LCA:4.4).
 
-For a claim of improvement across scopes, identify what is being compared and for whom. Recover the work each proposal entails, what can proceed concurrently and what determines completion. Compare each change with the same starting arrangement. To attribute a difference in frequency to the design, compare the designs on a common mix of cases under the same rules for counting and accepting them. When the mix is unknown, compare the alternatives for each kind of case. Include shared costs and interactions across cases. Use the applicable rules, records or bounds to restrict the possible mixes. If the conclusion holds across them, the exact frequencies can remain open. Otherwise identify which frequencies could change the answer and establish them or give the conditional results. Examine the effects of changes to the counting or acceptance rules separately ([§5](https://fpf.tools/C.32.MLAO:5)).
+For a claim of improvement across scopes, identify what is being compared and for whom. Recover the work each proposal entails, what can proceed concurrently and what determines completion. Compare each change with the same starting arrangement. For the same work, compare frequencies under each design on a common mix of incoming cases with the same rules for counting and accepting them. If the design changes which cases arise or reach a check, follow the same incoming work through both designs. Holding the later mix fixed could hide that effect. To attribute a difference to the design, establish how the change would produce it and account for other changes that could explain it. When the mix is unknown, compare the alternatives for each kind of case. Include shared costs and interactions across cases. Use the applicable rules, records or bounds to restrict the possible mixes. If the conclusion holds across them, the exact frequencies can remain open. Otherwise identify which frequencies could change the answer and establish them or give the conditional results. Examine the effects of changes to the counting or acceptance rules separately ([§5](https://fpf.tools/C.32.MLAO:5)).
 
 | Candidate change family | Consider when | Proposed repair and what to examine |
 |---|---|---|
@@ -277,7 +277,7 @@ After the specifications are fixed, suppose recovering that same design takes an
 | **Universal optimizer is assumed** | Treat optimization as bounded residual reduction over the identified composition scales or scopes, with comparison inputs, pattern for the next question, and stop condition. |
 | **Proxy result substitutes for comparison or choice claim** | When a score, vector, graph partition, front, DSM, or C.29 lens output is used to prefer a candidate, follow the affected connections back into use (§4). Identify the structures involved. State which dependencies the design would keep or change, which the model omits, the characteristic at stake and which pattern covers the proposed comparison or choice. |
 | **Level or scale wording leaves the relevant distinction unclear** | Use `E.10.ARCH`, `C.30.STRAT` or `C.16.P` for the unresolved meaning, and `E.10`/`B.2.P` for an unresolved whole-reidentification claim. Keep adequate ordinary wording and supply exact refs only where the receiving claim needs them. |
-| **Software-source overfit** | Treat software examples as domain lineage; admit other holons only after selected structures and affected scopes are recoverable. |
+| **Software-source overfit** | Find the dependency that limited the software change. Does a corresponding connection limit the work here? Check what the affected uses need together and which structures could change. Reuse the proposal only as far as its grounds carry over (§4). |
 | **Lossless repair is assumed** | Inspect possible new burdens in the affected scopes. Name any expected burden or loss; if none is identified, state the inspected structures, criteria, and evolution window without claiming universal losslessness. |
 | **Front member is treated as durable optimum** | A front member has archive or front membership under an evolution window; membership does not establish a durable architecture optimum. |
 | **Stepping stone is erased too early** | Keep retained stepping stones visible through `C.18` or `C.19` when they preserve future residual-reduction reach. |
@@ -313,7 +313,7 @@ After the specifications are fixed, suppose recovering that same design takes an
 
 `C.30.ILC` names cross-scope residuals and first architecture repair directions. `C.32` creates candidate palettes. C.32.MLAO is needed when the constructive candidate work is specifically about reducing a residual across the identified composition scales or scopes.
 
-The work is to prepare candidate architecture changes for later comparison by naming residual reduced and burden created, not by using an optimizer phrase, scalar output, or locally improved structure as the candidate frame.
+Work back from the conflicting demands to the connection that makes them hard to meet together. Try changing the connection or how a contribution is supplied. To prepare each proposal for comparison, explain why the loss could diminish and where a burden might remain or arise. A better local score can leave that conflict intact.
 
 Multilevel learning, frustration, RG-like, DSM and Pareto material can suggest candidate changes. Recover the source contribution and its applicable meaning before use; a source cue does not itself establish an architecture claim. A comparison or stronger conclusion needs the relevant structures, scopes, criteria and loss conditions under its own rules.
 

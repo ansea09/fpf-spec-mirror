@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.2.4.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.2.4 — Episteme Evidence-Use and Status-Use Relations"
-line_start: 7170
-line_end: 7477
+line_start: 7333
+line_end: 7640
 dependencies:
   - "A.10"
   - "A.2"
@@ -332,7 +332,7 @@ An episteme may be used for several claims or governed statuses. State each evid
 
 ### A.2.4:12 - Lowering, Repair, and Refresh
 
-Lower an attempted A.2.4 use when the episteme is known but the target claim, scope, polarity, status value, time window, or provenance constraints are not recoverable. The lowered result may be source-finding, orientation, an evidence-needed note, a status-source request, or a narrowed reliance use.
+Limit the use when you cannot recover the target claim or governed status, or when a missing distinction in scope, polarity, value, time or provenance could change what the episteme warrants for that use (§§4.1–4.3). The lowered result may be source-finding, orientation, an evidence-needed note, a status-source request, or a narrowed reliance use.
 
 When the intended answer goes beyond evidence-use or status-use classification, obtain that answer through the direct pattern in §4.6–§4.7.
 

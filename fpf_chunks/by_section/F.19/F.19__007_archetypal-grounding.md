@@ -6,12 +6,12 @@ section_id: "F.19:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__007_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.19 — Rewrite Technical Prose So Readers Can Use It"
   - "F.19:5 — Archetypal Grounding"
-line_start: 154052
-line_end: 154162
+line_start: 154515
+line_end: 154625
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -135,7 +135,7 @@ For a lesson on assigning a type, the author can say “the engine as a subsyste
 
 **Keep ordinary wording when it works.** A diagram may show, a framework may help, a reminder may cue and a constraint may limit. “Use `E.9` to record the decision” and “the framework maintainer compares the editions” need no invented Method, MethodDescription, performer, assignment or Work identity. In contrast, adding `comparative`, `safe`, `interactive` or `reliable` to an ambiguous noun can still leave the reader unsure what has the property.
 
-**What did the test supply?** Suppose an instruction says “Perform B2” and only the test scenario explains what B2 means. A reader succeeds with that help. Give the action in the instruction or a reference the practitioner can use. Keep the job inputs in the trial. For an actual first reading of the repaired instruction, use a reader with the intended preparation who has not already been told what B2 means. The earlier reader can show what they can do now.
+**What did the test supply?** Suppose an instruction says “Perform B2” and only the test scenario explains what B2 means. A reader succeeds with that help. Give the action in the instruction or a reference the practitioner can use. Keep the job inputs and trace the action from the revised instruction without the extra explanation. For an actual first reading of the repaired instruction, use a reader with the intended preparation who has not already been told what B2 means. The earlier reader can show what they can do now.
 
 **How much of a warning should stay?** For the evidence row above, suppose the instruction already reads “When new evidence arrives, check the first distinction and revise it if necessary.” A search for suspect verbs can miss both verbs in the added denial if neither is on the list. Read the paragraph once more. What difference does the denial make to the reader’s choice? With no reason to expect the mistake, I delete the denial and keep the instruction. If the instruction is missing, I need grounds for the intended response before writing it. For the seminar row, suppose the record confirms the date and the reader needs a rule for use today. Write “This guide covers the seminar held on 1 February 2026. For current practice, consult the current FPF edition.”
 

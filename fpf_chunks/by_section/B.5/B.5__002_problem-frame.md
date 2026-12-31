@@ -6,12 +6,12 @@ section_id: "B.5:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5/B.5__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5 — Choose the Next Reasoning Contribution (Canonical Reasoning Cycle)"
   - "B.5:1 — Problem frame"
-line_start: 52170
-line_end: 52183
+line_start: 52439
+line_end: 52452
 dependencies:
   - "A.10"
   - "B.5.1"
@@ -30,7 +30,7 @@ When work continues without a question because its outcomes are treated as ordin
 
 **First useful move.** Recover what the recipient needs to understand or make possible and what they have left you to choose. In your own inquiry you may be choosing the question itself. Use an existing answer if it settles the question. Recover any performance the commission also requires. Otherwise ask what a proposed next operation would establish even if it succeeded completely. Where it supplies a premise, identify what will connect that premise to the answer. Section 4.1.2 helps when the possible operations or distinctions are themselves unknown.
 
-When a model supplies another quantity, ask what range of the required quantity is still possible with that result (§5.2). Use the answer to decide what you need to find out before fitting the model again.
+When a model supplies another quantity, hold its result fixed. Vary what the model leaves open within the stated assumptions. Can a bound on the quantity you need already settle the question? If the answers can differ, find out what would distinguish them before fitting the model again (§4.3, worked comparison in §5.2).
 
 The practical gain is a useful answer or a better-founded next question. A correct answer to an inadequate formulation can otherwise consume the inquiry's effort.
 

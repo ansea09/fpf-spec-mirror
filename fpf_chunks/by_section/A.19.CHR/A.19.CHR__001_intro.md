@@ -6,12 +6,12 @@ section_id: "A.19.CHR:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CHR/A.19.CHR__001_intro.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19.CHR — Shared Rules for Characterization and Selection"
   - "A.19.CHR:intro — Intro"
-line_start: 42401
-line_end: 42413
+line_start: 42670
+line_end: 42682
 dependencies:
   - "A.15.2"
   - "A.15.3"
@@ -54,7 +54,7 @@ keywords:
 
 **Use this when.** A characterization or selection task combines normalization, indicator choice, scoring and comparison, and the stages must agree on admissibility, uncertainty and the meaning of their results. A locally reasonable calculation can still be unusable downstream if it changes a scale, hides a default or discards a distinction needed for comparison.
 
-**Start here.** Work back from the requested result. For example, to retain every unbeaten offer, identify the comparisons that can rule an offer out and the readings needed on both sides of each comparison (§4.8.1). Select the declaration edition for each of the six CHR roles in §4.2. For the intended protocol, resolve each stage to its operation and governing specifications before choosing input values. The first useful result is a chain whose arguments, results and stop conditions agree. Use §4.5.1 to find a distinction lost on the way. §4.8.1 works through the protocol from a baseline to a selected set.
+**Start here.** Work back from the requested result. Identify what could change it under the chosen rule. Trace each distinction the rule needs to the inputs of the operation that supplies it, then check that the preceding operations preserve it (§§4.3, 4.5.1). For a set of unbeaten offers, this means finding the comparisons that can rule an offer out and the readings needed on both sides (§4.8.1). Select the declaration edition for each of the six CHR roles in §4.2. For the intended protocol, resolve each stage to its operation and governing specifications before choosing input values. The first useful result is a chain whose arguments, results and stop conditions agree. Use §4.5.1 to find a distinction lost on the way. §4.8.1 works through the protocol from a baseline to a selected set.
 
 **Ordinary boundary.** For one operation, use its A.19 member pattern. For a different set of jointly used contracts, use A.6.7. For an edition/reference plan without shared CHR conditions, use A.15.2. A CHR suite describes the shared contract; applications, gate decisions and publication retain their own rules.
 

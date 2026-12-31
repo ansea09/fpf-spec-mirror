@@ -6,12 +6,12 @@ section_id: "E.11.FIND:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.FIND/E.11.FIND__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.11.FIND — Find a Pattern for Your Work"
   - "E.11.FIND:4 — Solution"
-line_start: 128151
-line_end: 128246
+line_start: 128612
+line_end: 128707
 dependencies:
   - "B.5.PI"
   - "E.11"
@@ -46,7 +46,7 @@ One job can require several of these uses together. A hundred repeats might need
 
 #### E.11.FIND:4.1 - I have no words for the problem yet
 
-Take the work as far as you can. Try passing it on, even when everything seems to work. Whose adjustment, judgement or explanation makes it work? What would happen without that help? If you want the next person to do it independently, ask how the helper knew what to change. A pattern for checking a supplied answer can leave the choice of **what to check** entirely to the helper.
+Take the work as far as you can. Even when everything works, take the next person’s first choice and trace its grounds back to what they receive and what they already know. Set aside help they will lose. If an adjustment or judgement is now missing, look for what guided it in earlier work or ask the helper how they knew what to change. A pattern for checking a supplied answer can leave the choice of **what to check** entirely to the helper.
 
 If a familiar label keeps bringing back the same explanation, describe the episode without it. Where would you expect the same result and get a different one? What would allow you to tell the two apart before acting? B.5.EA:4.2 helps put an experience into words. B.5.PI:4.2.1 helps uncover an unasked question.
 
@@ -62,13 +62,13 @@ You can ask, “When did you last have to do this differently? What told you to 
 
 In the FPF ecosystem, look for the contribution you need:
 
-* **How could this work across fields?** A general method in FPF Core (L3) can show you what a solution would have to accomplish.
+* **How could this work across fields?** Look in FPF Core for a method (L3) that shows what you can do and why it works. Find the participants, operations and conditions the argument needs in your field. If you need the mathematical basis (L4), look for what follows from the stated assumptions, even when the proof is in words (§10). For how to represent the work and interpret the result, see [C.29 §4.1](https://fpf.tools/C.29:4.1).
 * **How do people in this field actually obtain that result?** Look for a Domain Principle Framework (DPF, L2) that explains the operation. Participants may use their own DPFs alongside those in FPF Library. Ask what they add, borrow or replace. Look there if a general answer leaves the operation open or the particular source itself is wanted. A sufficient answer needn’t be found again in another book.
 * **How is this done here, and who can decide?** Find the practice of those who must act or accept the result. Their Local Practice Framework (LPF, L1) may tell you which edition, variation or exception they have adopted. Their current agreement may cover a matter the LPF leaves open.
 
-L3, L2 and L1 distinguish what the model says about the work. When a team adopts a disciplinary rule unchanged, that rule can stay at L2. Which rule the team uses for recurring work is a local question at L1. Who is on duty tonight is a question about a particular occasion.
+The kind of question matters more here than where you found the passage. A mathematical argument can appear in a field guide, and a field method can use it under further assumptions. When a team adopts a disciplinary rule unchanged, that rule can stay at L2. Which rule the team uses for recurring work is a local question at L1. Who is on duty tonight is a question about a particular occasion.
 
-These are different questions. Start with whichever matters. You need neither a tour of all three levels nor a single catalogue. A collection assembled for a project can include other publishers’ work without making it part of FPF Library. A participant may have no framework at all. Seek the actual basis of the choice.
+These are different questions. Start with whichever matters. Use the contributions you need, wherever you can find them. A collection assembled for a project can include other publishers’ work without making it part of FPF Library. A participant may have no framework at all. Seek the actual basis of the choice.
 
 **Would you get the same answer here?** With similar titles, copied passages or identical pattern IDs, follow the source people use to identify the publication and edition in force for this role, task and date. Ask what was adopted and what has changed since. Locality, publication date and rank in a list confer no authority. A partner’s rule may explain what they will do without governing your part. If both sides must act, check both undertakings. Where they conflict, look for an agreed exception or another way to meet both. Bring the unresolved choice to those entitled to settle it before committing anyone.
 

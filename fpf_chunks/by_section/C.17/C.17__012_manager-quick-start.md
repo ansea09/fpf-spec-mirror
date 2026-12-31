@@ -6,12 +6,12 @@ section_id: "C.17:10"
 section_title: "Manager quick start"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.17/C.17__012_manager-quick-start.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.17 — Characterising Generative Novelty and Value"
   - "C.17:10 — Manager quick start"
-line_start: 68569
-line_end: 68591
+line_start: 68842
+line_end: 68864
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -51,7 +51,7 @@ keywords:
 
 ### C.17:10 - Manager quick start
 
-1. Identify the bearer and what the receiver needs to judge. Name the reference for novelty, the objective for usefulness or the applicable condition for eligibility.
+1. Identify the bearer and what the receiver needs to judge. For novelty, ask where an earlier instance would count and compare the closest matches (§1.1). For usefulness, trace what the recipient can achieve. For eligibility, check which limits apply and whether the same arrangement meets them together (§4.4).
 2. State what the evidence establishes and where support ends. Stop if that meets the request and any required checks are complete.
 3. For a coordinate, including an ordered category, select the space and specification. For a measurement, reuse an applicable C.16 result or obtain one. For a non-measurement ascription under C.2.1, state the rule and check its conditions.
 4. For a comparison of profiles, apply the declared eligibility and dominance rules. Preserve open comparisons and established incomparability. For a single collection, report the set reading the question needs. For a change in that reading, identify the collections the change relates and compare them under the declared policy (§5.1).

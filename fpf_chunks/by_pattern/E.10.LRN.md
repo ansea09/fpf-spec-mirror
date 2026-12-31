@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.10.LRN.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.10.LRN — Recover What “Learning” Means in This Claim"
-line_start: 125004
-line_end: 125223
+line_start: 125461
+line_end: 125680
 dependencies:
   - "A.10"
   - "A.15"
@@ -147,7 +147,7 @@ An FPF pattern is an action-guiding episteme. In a named cultural case it can al
 
 #### E.10.LRN:4.4 - Lightweight local result
 
-Suppose a training record records optimization of both networks and links that minimax run to its resulting generator G-17 and identifies G-17 as the source of the samples evaluated in T1–T3. This supports the following clarification.
+To clarify a result, follow the evidence back to the work or change it establishes. State separately what would still have to be shown for the claim as worded. For instance, a GAN training record links a minimax run that optimized both networks to the resulting generator G-17 and identifies G-17 as the source of the samples evaluated in T1–T3. The objective tells us what the run sought to achieve. Which results does the record establish?
 
 ```text
 source wording: the GAN learned the target distribution
@@ -172,7 +172,7 @@ To credit a particular teaching Method with the change, examine the alternatives
 
 #### E.10.LRN:5.2 - GAN training
 
-A print studio retrains its image generator and discriminator on its poster set. The loss of an unchanged generator can vary with the discriminator. To compare small lettering, identify each saved generator by architecture, weights and preprocessing. Compare prints from the old and new editions on the same held-out lettering task under the same print settings. Compare the fraction of letters read correctly under the same viewing protocol. Record which edition produced each print. This settles the comparison on that benchmark. For a live order, inspect a proof of the actual lettering with the artwork and renderer to be used, or establish why the result carries over.
+A print studio retrains its image generator and discriminator on its poster set. The loss of an unchanged generator can vary with the discriminator. To compare small lettering, identify each saved generator by architecture, weights and preprocessing. Compare prints from the old and new editions on the same held-out lettering task under the same print settings. For a claim about what was printed, compare the output with the required lettering. For a claim about correct reading, use comparable readings already available or obtain the missing observations under the same viewing protocol. Score the same intended positions, counting omissions, and keep reader preparation and prior exposure comparable. Record which edition produced each print. This compares the observed scores on that benchmark. For a live order, inspect a proof of the actual lettering with the artwork and renderer to be used, or establish why the result carries over.
 
 #### E.10.LRN:5.3 - Variational inference
 
@@ -180,7 +180,7 @@ A variational-inference procedure selects an approximate distribution from a dec
 
 #### E.10.LRN:5.4 - Active learning
 
-An active-learning policy chooses a query or observation because its expected result may improve a model or decision. Recover the current model state, acquisition option, expected information or decision value, cost, returned observation, update, and next decision separately. The data-acquisition choice is closer to inquiry or mining in this branch than to a claim that a holder acquired a capability.
+An active-learning policy chooses a query or observation because its expected result may improve a model or decision. Recover the current model state, acquisition option, expected information or decision value, and cost. Distinguish these from any observation obtained, any update made and any decision that used the result. A request for the observation can stop there. The data-acquisition choice is closer to inquiry or mining in this branch than to a claim that a holder acquired a capability.
 
 #### E.10.LRN:5.5 - Public construction
 
@@ -233,11 +233,11 @@ To establish that people changed their practice, compare what they actually did 
 
 **Costs.** A load-bearing umbrella use needs one bounded recovery, and some sentences must be split. Domain methods and evidence still need their direct products.
 
-Reopen this pattern when a recurring claim-bearing use cannot reach one direct subject pattern, ordinary non-use, or exact blocker with the recovery fields above; when cold readers still transfer evidence among branches after the repair; or when a direct pattern absorbs the same entry, action, first result, and stop without losing discoverability.
+Reopen this pattern when a recurring claim-bearing use cannot reach one direct subject pattern, ordinary non-use, or exact blocker with the recovery fields above; when the revised wording and stated preparation still allow evidence for one claim to stand for another without grounds, or evidence from first uses shows that confusion persisting; or when a direct pattern absorbs the same entry, action, first result, and stop without losing discoverability.
 
 ### E.10.LRN:10 - Rationale
 
-The recurring transdisciplinary problem is lexical recovery, not a common learning substance. The same bounded action applies across these cases: recover who or what changed, separate Work and Method from result, state evidence and any action-changing transfer boundary, split unlike claims, and route each claim to its owner. That action changes practice while leaving every substantive ontology and Method with its direct pattern.
+The recurring transdisciplinary problem is lexical recovery, not a common learning substance. The same bounded action applies across these cases: recover who or what changed, separate Work and Method from result, state evidence and any limits on what the evidence establishes here or elsewhere, split unlike claims, and route each claim to its owner. That action changes practice while leaving every substantive ontology and Method with its direct pattern.
 
 Familiar spelling is insufficient for one `UnifiedTermRow`. A durable public row is considered only for an independently governed value after its own naming and use tests. The umbrella word creates neither that value nor a Bridge among the branches.
 

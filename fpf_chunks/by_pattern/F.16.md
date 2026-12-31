@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.16.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.16 — Worked-Example Template (Cross-Domain)"
-line_start: 151134
-line_end: 151441
+line_start: 151590
+line_end: 151897
 dependencies:
   - "A.10"
   - "A.15"
@@ -118,7 +118,7 @@ A compact worked example can make these nine contributions visible:
 
 1. **Title, working situation, and gain.** Ask what the recipient is to learn to explain, choose or do. Try the explanation with only the preparation you can assume of that reader. At the first choice or reason you supply from your own experience, ask whether the general explanation owes the reader that step. If so, restore it there and try again. What might readers still have trouble recognising or doing? Make that the point of the example. Use a reader’s earlier difficulty when it identifies the step. When a particular case is the subject, its supported answer can complete the work.
 
-   **How can you bring out a difference?** To compare which answers two rules permit, look for an input and an answer that one rule permits and the other excludes under the same conditions. Two different answers could both be allowed by both rules. For rules prescribing frequencies, order or dependence between answers, compare what they imply for sequences of choices. For example, could a different answer follow the first? If both rules allow that change, look for a longer sequence or a count over the specified period that one permits and the other excludes. Where the rules assign probabilities, compare those for the same event under the same circumstances. If a summary is supposed to determine one exact answer, try to construct two situations that give the same summary and require different answers. When several answers are acceptable, a pair may miss the difficulty. If you can list every answer open to the practitioner, fix the summary. For each answer seek an admissible situation with that summary in which the answer fails. Finding one for every answer shows that the summary alone cannot secure a correct choice. If each situation has a solution, can the reader make the necessary distinctions in time? If so, show how. Otherwise explain what would have to change in the task, means or timing. If one situation has none, explain that obstacle. Where an answer works throughout, explain why and illustrate the difficult step in that argument.
+   **How can you bring out a difference?** To compare which answers two rules permit, look for an input and an answer that one rule permits and the other excludes under the same conditions. Two different answers could both be allowed by both rules. For rules prescribing frequencies, order or dependence between answers, compare what they imply for sequences of choices. For example, could a different answer follow the first? If both rules allow that change, look for a longer sequence or a count over the specified period that one permits and the other excludes. If one person must keep options open for another, stop before the second person chooses. From the very same preparation, which options can that person still exercise under each rule? Even identical lists of completed sequences can hide a difference (A.6.3.RT.OE.LR §4.4.1). Where the rules assign probabilities, compare those for the same event under the same circumstances. If a summary is supposed to determine one exact answer, try to construct two situations that give the same summary and require different answers. When several answers are acceptable, a pair may miss the difficulty. If you can list every answer open to the practitioner, fix the summary. For each answer seek an admissible situation with that summary in which the answer fails. Finding one for every answer shows that the summary alone cannot secure a correct choice. If each situation has a solution, group the situations by what the practitioner can tell in time under one feasible way of obtaining information. The summary itself may suffice. Show how to find an answer that works throughout each group or establish why none is possible for a group. A failure may rule out only that way of obtaining information. If the information falls short, show what would have to change in the task, means or timing. If one situation has none, explain that obstacle. Where an answer works throughout, explain why and illustrate the difficult step in that argument.
 
 2. **Worked claim.** State what the reader can establish or decide in this case. If the page teaches a method for other cases, give the operation and the grounds for its stated range. Put this reasoning in a passage readers can use without the story, or lead directly to the relevant method. When you have only a particular solution, use C.39.RO to distinguish the case values from the conditions the solution depends on, construct the operation for other admissible inputs, and establish where it works.
 
@@ -300,7 +300,7 @@ Identify the MethodDescription edition where the claim or its replay depends on 
 
 #### F.16:14.1 - Static conformance
 
-* **SCR-F16-S01 (recognition).** Can the reader see the question the example addresses and how its reasoning warrants the conclusion at the reach claimed? Where a contrast matters, the case brings out the relevant difference. An assignment meant to assess independent choice leaves that choice to the reader.
+* **SCR-F16-S01 (recognition).** Starting with the stated preparation and the page, recover the question and derive the conclusion at the claimed scope. Trace each needed step to those resources. Where a step is missing, check whether another available route supplies it. Where a contrast matters, the case brings out the relevant difference. An assignment meant to assess independent choice leaves that choice to the reader.
 * **SCR-F16-S02 (actual subjects).** Does the worked inference identify each decisive object in the terms of the general method and the field together? Can the reader trace how the relationship between those objects changes what to look for or conclude?
 * **SCR-F16-S03 (direct relations).** Does each decisive relation have the right participants and grounds? With an indicator rule missing, which conclusions still follow directly?
 * **SCR-F16-S04 (conditional F.9).** F.9 appears when the worked claim needs a test of semantic correspondence between local meanings with different interpretation bases. Any asserted Bridge must meet its predicate.
@@ -326,7 +326,7 @@ Identify the MethodDescription edition where the claim or its replay depends on 
 3. **Replace cell subjects.** Name actual kinds, Systems, Work, claims, observations, values and evidence. Retain cells needed to identify meanings.
 4. **Split generic Bridges.** Restore MethodDescription membership, description use, enactment, performed-Work, measurement, evidence, reliance, fulfilment, kind, assignment, publication, or transformation claims as applicable. Add an indicator relation only when a defining or testing pattern supplies it; otherwise retain the blocker.
 5. **Repair trigger words.** Recover what *role*, *function*, *process*, *service*, or *context* denotes in each sentence before rewriting it.
-6. **Keep the gain.** Reread the repaired passage for the intended practitioner. Simplify wording that became harder without adding precision. When the conclusion depends on what an unbriefed reader recognizes, use an applicable reading by someone who did not receive the intended answer, or obtain one under those conditions.
+6. **Keep the gain.** Reread the repaired passage for the intended practitioner. Simplify wording that became harder without adding precision. To check what the wording supports, set aside the intended answer and derive the possible readings from the passage and the conventions the practitioner knows. For a claim about what readers actually recognize unaided, use relevant records of unbriefed reading. Seek a fresh reading only if independently required or if it could resolve a consequential uncertainty left by the available evidence.
 
 ### F.16:16 - Teaching variants
 

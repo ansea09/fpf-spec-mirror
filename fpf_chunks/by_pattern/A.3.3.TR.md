@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.3.TR.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.3.TR — Construct a Rule for State Change"
-line_start: 14430
-line_end: 14727
+line_start: 14599
+line_end: 14896
 dependencies:
   - "A.22.CGUS"
   - "A.3.3"
@@ -32,13 +32,13 @@ keywords:
 
 ### A.3.3.TR:1 - Problem frame
 
-Use this pattern when you can describe a state and need to construct or revise a rule for how it can change. Where several parts contribute, how do their operations and interactions determine the change? What load does a coupling carry even when the motion is known? How can two correct increments lose one update? Could the temperature have crossed a limit between equal readings? Which transformations preserve a value yet run forever?
+Use this pattern when you can describe a state and need to construct or revise a rule for how it can change. Where several parts contribute, how do their operations and interactions determine the change? Which changes must hold together and which are alternatives? To work backwards from observations, find out which intervening changes would fit them on the same run (§4.4). To check a guarantee, distinguish preserving a property from reaching a goal (§§4.4–4.5).
 
 **First useful move.** Take one change. What must hold for it to happen? Which values enter it, when are they taken and what can change in between? Write what the change determines and what stays fixed. For motion, start with the forces on the body whose acceleration you need ([§5.2](https://fpf.tools/A.3.3.TR:5.2)). For a program, find which value each instruction actually uses ([§5.1](https://fpf.tools/A.3.3.TR:5.1)).
 
 The Method constructs a rule relating states or describing their continuous evolution under stated inputs. “Allowed” means permitted by that model. The resulting rule can support a conditional calculation, reveal competing continuations or identify a missing interaction, operation or input. A.3.3 supplies the criteria for a U.Dynamics episteme and connects its state space, transition law and observation account.
 
-The finite cases require ordinary arithmetic and conditions. The continuous case additionally uses derivatives and Newton's equation for an ideal mechanical model. Subject laws and operation semantics supply the content that the common construction combines.
+The finite examples use ordinary arithmetic and conditions. The mechanical example in §5.2 also uses derivatives and Newton’s equation. For your own subject, supply the laws or operation rules that govern its change.
 
 If a suitable state-change rule already answers the question, apply it directly. When only compatible arrangements are needed, A.3.3.CC can supply that result before a rule of change is available. Use the present Method to construct or revise the rule.
 
@@ -81,7 +81,7 @@ For a discrete action, write its enabling condition and its relation between the
 
 An action may leave several after-values possible. Keep the relation broad enough to represent them. An expression x' = f(x,u) is appropriate when the supplied state and input u determine that after-value; a relation R(x,x',u) can retain several possibilities.
 
-For continuous evolution, trace the physical connections ([B.5.MPC §4.2](https://fpf.tools/B.5.MPC:4.2)). At each connection establish which quantities have to agree, which are related by a constraint and what the parts exchange. For each part, relate what crosses its boundary to what changes inside it. Supply the law of the part, including any dependence on its state or rates of change. Include the required initial and boundary conditions.
+For continuous evolution, state what governs each changing quantity over the interval. Use the subject law to relate its values or rates of change to the state, time and relevant inputs. Include the required initial and boundary conditions. For interacting physical parts, trace the connections ([B.5.MPC §4.2](https://fpf.tools/B.5.MPC:4.2)). At each connection establish which quantities have to agree, which are related by a constraint and what the parts exchange. For each part, relate what crosses its boundary to what changes inside it. Supply the law of the part, including any dependence on its state or rates of change.
 
 Choose what to eliminate by asking what you need to find. In an additive balance, equal and opposite contributions cancel when you combine the parts ([C.29.BB §§4.2–4](https://fpf.tools/C.29.BB:4.2)). If you need an internal force, cut the system at that connection and retain the force in a component balance. For motion, derive which velocities and accelerations the active constraints permit. Can the connections together supply reactions consistent with that motion? Keep all solutions that satisfy their physical limits. Check other permitted modes by their own laws and conditions, especially when the assumed constraints cannot hold. Report any missing law or unresolved inconsistency ([§5.2](https://fpf.tools/A.3.3.TR:5.2)).
 
@@ -253,7 +253,7 @@ Suppose first that the same station stays busy. One reply suffices. Send the job
 
 ### A.3.3.TR:6 - Bias-Annotation
 
-The continuous example uses an ideal Newtonian model with supplied masses, forces and constraints. Its simplicity makes the common construction visible; another phenomenon needs its own interaction account. The concurrent example assumes atomic reads and writes and makes interleaving observable at that scale. Choose the granularity from the interactions and intermediate effects that can change the answer.
+The continuous example uses an ideal Newtonian model with supplied masses, forces and constraints. Another phenomenon needs its own account of the interactions. The concurrent example distinguishes possible orders of atomic reads and writes. To infer their actual order, find a history compatible with the readings and when they were taken. Check which ordering relations hold in every compatible history (§§4.4 and 5.1). Choose the granularity from the interactions and intermediate effects that can change the answer.
 
 Finite examples can make complete exploration look inexpensive. Large state sets and continuous systems may require abstraction, symbolic reasoning, approximation or a less detailed conclusion. The Method permits a useful conditional result before that larger work.
 

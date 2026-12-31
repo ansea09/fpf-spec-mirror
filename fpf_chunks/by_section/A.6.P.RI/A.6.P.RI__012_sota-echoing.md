@@ -6,12 +6,12 @@ section_id: "A.6.P.RI:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P.RI/A.6.P.RI__012_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.P.RI — Recover Agent-Relative References for Action"
   - "A.6.P.RI:11 — SoTA-Echoing"
-line_start: 25197
-line_end: 25208
+line_start: 25460
+line_end: 25471
 dependencies:
   - "A.6.3.RT"
   - "A.6.4"
@@ -27,7 +27,7 @@ The practice question is how an explicit shared account becomes usable by an age
 
 **Adapt the distinction between common descriptions and agent-relative use.** [Partridge and colleagues, Ontology then Agentology (2018)](https://biblio.ugent.be/publication/8547739), §§2–4 and Figure 2, distinguish the reusable form of an account from its agent-dependent content and add a link identifying the system itself. This supports the self-identification required in §§4.2 and 4.5. It is a conceptual source, not evidence about human learning or current robot performance.
 
-Section 4.3 adds a choice that self-identification leaves open. In §5.1, a person moving a crate can follow the direction the speaker indicated or move it to their own left. This pattern develops the test for which task the instruction assigns.
+Section 4.3 adds a choice that self-identification leaves open. Read the assignment for what must stay fixed. If the result is fixed, work back to an action that can achieve it from the new position. If the relative rule is fixed, apply it from there and check what result that would give (§5.1).
 
 **Reuse representation and retargeting methods under their own conditions.** A.6.3.RT is sufficient when the receiving use needs only a representation change under already available bindings. A.6.4 is needed when the independently identified EntitiesOfConcern differ.
 

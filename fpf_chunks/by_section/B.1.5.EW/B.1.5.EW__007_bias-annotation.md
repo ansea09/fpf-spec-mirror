@@ -6,12 +6,12 @@ section_id: "B.1.5.EW:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.EW/B.1.5.EW__007_bias-annotation.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.1.5.EW — Recover How Constituent Actions Enact Encompassing Work"
   - "B.1.5.EW:6 — Bias-Annotation"
-line_start: 48395
-line_end: 48398
+line_start: 48664
+line_end: 48667
 dependencies:
   - "A.15.1"
   - "A.22.CGUS"
@@ -24,5 +24,5 @@ keywords:
 
 ### B.1.5.EW:6 - Bias-Annotation
 
-An observer can recognize their specialist operation while missing the connection needed by another participant. Ask the receiver what the encompassing work requires. Equally, do not presume that a manager's broad description supplies the constituent expertise. Constraints can invalidate the requested whole.
+An observer can recognize their specialist operation while missing the connection needed by another participant. Trace the contribution to what the receiver does with it (§§4.2–4.4). If you still lack a purpose or constraint that could change what to supply, ask the receiver for it. Equally, do not presume that a manager's broad description supplies the constituent expertise. Constraints can invalidate the requested whole.
 

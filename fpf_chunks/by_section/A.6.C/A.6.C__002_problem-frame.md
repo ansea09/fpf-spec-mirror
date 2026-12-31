@@ -6,12 +6,12 @@ section_id: "A.6.C:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.C/A.6.C__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.C — Contract Unpacking for Boundaries"
   - "A.6.C:1 — Problem frame"
-line_start: 17830
-line_end: 17850
+line_start: 18001
+line_end: 18021
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -71,6 +71,6 @@ A.6.C makes contract-language usable inside the A.6 stack by providing a canonic
 **Non‑goals (to preserve modularity).** A.6.C does **not**:
 * define “legal contract” doctrine (offer, acceptance, consideration, jurisdictional enforceability, etc.);
 * resolve conflicts across scales or contexts: keep the current grant or prohibition as its own D claim, classify the conflict finding as E through A.6.B §4.5 `A6-AW-CONFLICT`, and use the mediation predicate and assertion only when mediation is current;
-* redefine the core meanings of `U.PromiseContent`, `U.Work`, `U.SpeechAct`, `U.Commitment`, or the `A.2.8.PER` results—it only makes “contract talk” classifiable into those objects or claims.
+* redefine the core meanings of `U.PromiseContent`, `U.Work`, `U.SpeechAct`, `U.Commitment`, or the `A.2.8.PER` results. It uses those meanings to interpret claims, establish what remains due and test proposed terms.
 * redefine quadrant semantics (`L/A/D/E`) or cross‑quadrant reference rules; those are defined normatively in A.6.B.
 

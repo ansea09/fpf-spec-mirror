@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.NU.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.40.NU — Search Neighboring Uses and Means"
-line_start: 106192
-line_end: 106390
+line_start: 106535
+line_end: 106733
 dependencies:
   - "C.17"
   - "C.18"
@@ -71,7 +71,7 @@ Name what may be investigated at the chosen effort and with the available permis
 
 #### C.40.NU:4.2 - Search from more than one direction when it can change the answer
 
-**From a means to a use.** [Identify an effect](https://fpf.tools/C.39.INV:4.2) the means can produce. What changes? What could you see or measure with and without that change? If you have no user in mind, search available instructions or accounts of failed attempts for the object affected, the change or signs of its presence or absence. Or follow the object through work you can observe (§4.1). Who handles it next? Look for a step where someone checks for the change, pays to produce it, waits for it, works around its absence or gives up without it. To test the connection, observe or ask the performer what happens without the effect. What could the performer do if the effect were available at the step where it mattered? Follow the work past that step. A second constraint can still prevent the gain.
+**From a means to a use.** [Identify an effect](https://fpf.tools/C.39.INV:4.2) the means can produce. What changes? What could you see or measure with and without that change? If you have no user in mind, search available instructions or accounts of failed attempts for the object affected, the change or signs of its presence or absence. Or follow the object through work you can observe (§4.1). Who handles it next? Look for a step where someone checks for the change, pays to produce it, waits for it, works around its absence or gives up without it. Follow the step without the effect. Could something else supply what it needs? If you need to know what actually happens, use existing evidence from the work. Ask the performer or observe an attempt if the answer could still change which lead you pursue. What could the performer do if the effect were available at the step where it mattered? Follow the work past that step. A second constraint can still prevent the gain.
 
 **From a use to another means.** If a means is already proposed, trace what it supplies to the user’s work. Without it, where would the work first fail, cost more or lose a useful option? If you have only the request, take what the recipient needs to establish or do first. What must they have or know by then? Look earlier in that work or in another practice for a step that supplies the needed effect, even briefly. Could the recipient act earlier, carry that effect forward or change the work so the step becomes unnecessary? [C.39.INV §§4.1–3](https://fpf.tools/C.39.INV:4.1) develops these moves.
 
@@ -130,11 +130,11 @@ This constructed case stipulates an engineering-services unit's ninety-day inqui
 
 A first search finds three products with similar advertised functions. To look for a different use, trace an item in a long record to whoever might need it next. An acceptance engineer may need to find the test for a claim. The next shift may need to find an unresolved exception. Now vary the support. Could an index help the engineer? Could the outgoing shift change how it hands over unresolved work?
 
-The announcement establishes neither need. Ask the engineer which claims are hard to check and who may access the records. After their first attempt, ask the incoming staff which exceptions they noticed before showing them a list. Compare their account and what their first actions reveal with exceptions still open at shift change. Look for those in a permitted source independent of the handoff, or ask who could supply one. Leave unobserved recognition open. Ask the staff what help and time they can count on. Their recollection alone can miss the very exceptions at issue.
+The announcement establishes neither need. Ask the engineer which claims are hard to check and who may access the records. First check which open exceptions the handoff identifies and which other records the incoming staff could consult in time. To learn what the staff actually noticed, examine their first actions at handoff. If their account could resolve a doubt that matters, ask before showing them a list. Compare the evidence with the exceptions still open at shift change. Look for those in a permitted source independent of the handoff, or ask who could supply one. Leave unobserved recognition open. Ask the staff what help and time they can count on. Their recollection alone can miss the very exceptions at issue.
 
 Before discussing products, the engineer and the shift lead each try the aims separately (§4.2). To recover evidence quickly the engineer proposes an index of claims. To keep review independent, the shift lead suggests letting reviewers follow the original records even if the index fails. Can the unit give reviewers that access without exposing other clients’ records? A restricted set of original reports might be enough if it includes every relevant test. Check its coverage before relying on the combination.
 
-Both a search of the report and the proposed index find the test on every package tried. Might the index rely on the wording of the claim staying the same (§4.4)? The team finds that the index points from the exact heading to a test number. The report also gives that number in the text. In a permitted trial an engineer rephrases just the heading. The old index now misses the test. The engineer can still follow the number. Who could keep the index current when a heading changes?
+Both a search of the report and the proposed index find the test on every package tried. Might the index rely on the wording of the claim staying the same (§4.4)? The team finds that the index points from the exact heading to a test number. The report also gives that number in the text. Suppose lookup requires an exact match to the sole key for this test and the engineer rephrases only the heading. The new heading cannot match the unchanged key in the index. If the actual lookup rule is unknown, check it in the documentation or, if needed and permitted, try the changed heading. The engineer can still follow the number. Who could keep the index current when a heading changes?
 
 Turn the comparison round. In two archives the headings have always stayed the same and the index works equally well. Does either archive allow the engineer to recover the link from the report alone? Only one retains the test number there. Without the index the engineer can follow the number in that archive. In the other, the team still has to find a way to recover the link. Whether the link supports the claim is a further question.
 

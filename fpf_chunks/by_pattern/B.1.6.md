@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.1.6.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.1.6 — Work-Resource Aggregation"
-line_start: 48911
-line_end: 49141
+line_start: 49180
+line_end: 49410
 dependencies:
   - "A.1"
   - "A.10"
@@ -46,13 +46,13 @@ keywords:
 > **Status:** Stable
 > **Normativity:** Normative unless marked informative
 
-**Use this when.** You need to design or apply an account combining measured or estimated resource use, such as effort, time, energy, material, information or cost, across identified accounting subjects. These may include dated Work occurrences, A.15.1 temporal or operational Work parts, event-bounded episodes, non-Work carrier phases with an established identity and `PhaseOf` relation, or boundary partitions with the relations needed for their resource account.
+**Use this when.** You need to design or apply an account combining measured or estimated resource use, such as effort, time, energy, material, information or cost, across identified accounting subjects. To find what you can still promise, include demands on the same stock or capacity across the relevant accounting subjects. These may include dated Work occurrences, A.15.1 temporal or operational Work parts, event-bounded episodes, non-Work carrier phases with an established identity and `PhaseOf` relation, or boundary partitions with the relations needed for their resource account.
 
 **Not this pattern when.** Use `A.3.1` to identify a Method, `A.3.2` for a MethodDescription or reliance on its claims, `A.15.2` for a WorkPlan. Use `A.15.1` for occurrence, temporal and operational Work parts, episodes, retries and resumptions, `A.15.5` for entry readiness including resources and full kit. For time relations alone use `B.1.4`, for transformations `A.3.4`, for whole identity `B.2` and for unclear emergence wording `B.2.P`.
 
 **What goes wrong if missed.** A convenient resource total is taken from a method description, plan, dashboard or phase label without warranted input values, identified accounting subjects and a combination rule that handles any overlap.
 
-**What this buys.** Design the account or justify a total, vector, interval or bound. Establish which uses to count once and when an upper bound suffices.
+**What this buys.** Design the account or justify a total, vector, interval or bound. Establish which uses to count once and when an upper bound suffices. To find what remains available for a new commitment, follow earlier reservations through use and release, and check which demands can coincide (§§2 and 5).
 
 ### B.1.6:1 - Problem Frame
 
@@ -163,7 +163,7 @@ Use `PortionOf` only for a resource portion with its A.14 measure and additivity
 
 **What is shared?** For an additive total over two groups, subtract the value of their common contributions from the sum of the two totals. They entered the sum twice. With nonnegative contributions on the same basis, the union lies between the larger total and the sum. A ceiling at or above the sum holds even if the overlap is unknown. For shares, apply the assignment rule and reconcile the result to the amount distributed. If you must design that rule, first separate any use traceable to individual jobs. For the rest, check whether the agreement sets the shares. Where you can choose, trace how each job draws on the shared process. If use is proportional to a measurable quantity, multiply the shared amount by each job’s share of the total of that quantity, provided the total is positive. For a fixed shared cost, seek an agreed split or give the joint amount pending a choice. A total alone leaves that split open. Distinct uses of one person, tool or meter can each contribute.
 
-**What remains available?** For an interchangeable stock, start with the opening quantity. Add usable receipts and deduct withdrawals and losses as they occur. For a new commitment, free stock equals stock on hand less the amount still held exclusively for earlier commitments. When a withdrawal fulfils a reservation, reduce both stock on hand and the outstanding reservation by the amount used against it. The free amount stays the same. A withdrawal beyond the reservation draws on the free amount. Release unused stock only when the applicable terms allow it. A forecast of a receipt can support a conditional plan. To count on that receipt, establish what secures it by the time of use.
+**What remains available?** For an interchangeable stock, start with the opening quantity. Add usable receipts and deduct withdrawals and losses as they occur. How much of the stock on hand could you commit now? If the only restriction is a set of exclusive reservations, subtract the total still reserved from the usable quantity. A negative balance shows a shortfall. When a withdrawal fulfils a reservation, reduce both quantities by the amount used against it. Their difference stays the same. Charge any excess against the unreserved balance. For a promise, check the remaining stock against all uses due together at each withdrawal, including earlier commitments without reservations and any minimum stock that must remain. Count a reservation and its fulfilment only once ([A.15.5 §4.2](https://fpf.tools/A.15.5:4.2)). Release unused stock only when the applicable terms allow it. A forecast of a receipt can support a conditional plan. To count on that receipt, establish what secures it by the time of use.
 
 For capacity that becomes available again after use, compare simultaneous demands with usable capacity in each relevant interval. For fixed demands on freely divisible capacity with no other constraints, the comparison suffices. In each interval allocate each use its demand. The sum fits, and capacity is available again in the next interval. When the uses can move, a conflict in one schedule can disappear in another. If each request needs one eligible slot to itself, look for a group whose requests outnumber the distinct slots open to them (C.39.SA §4.2). Any such shortage survives rescheduling. If assignment must start before demand is known, check what the allocator can still guarantee with the information then available (C.43 §4.3).
 

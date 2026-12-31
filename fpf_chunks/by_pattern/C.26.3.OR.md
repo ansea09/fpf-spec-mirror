@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.26.3.OR.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.26.3.OR — Choose Observations and Responses within a Shared Reserve"
-line_start: 75647
-line_end: 75874
+line_start: 75924
+line_end: 76151
 dependencies:
   - "C.26.3"
   - "C.27.RTA"
@@ -202,14 +202,14 @@ Listing what each test reveals on a fresh sample can make either order look adeq
 
 ### C.26.3.OR:6 - Bias-Annotation
 
-The designer sees future readings and combines the records of several people. Try issuing each instruction with just the recipient's evidence at that moment. Then stand in for the observer. Can they produce the right message without the information they are trying to elicit? Check ordinary work as well as exceptional demands. A reserve available during rehearsal may already be committed in use.
+The designer sees future readings and combines the records of several people. For each participant group the courses still alike on that participant’s evidence at the time of choice. Derive one instruction they can follow throughout each group (§§4.5–7). Trace the observer’s message back to what the observer already knows before sending it. A reply that the message is meant to elicit cannot supply that premise. Check ordinary work as well as exceptional demands. A reserve available during rehearsal may already be committed in use.
 
 ### C.26.3.OR:7 - Conformance Checklist
 
 * What must be protected and which other uses of the means can coincide? What supports the bounds?
 * Which preparation is available before the first observation, and which changes does observing cause?
 * What can each participant distinguish when choosing, including a decision to wait? Which whole response works on the remaining possibilities?
-* Can the observer obtain and deliver the distinction in time and still act? Can each recipient use the instructions without reconstructing information available only to others?
+* For every permitted delivery outcome, follow the observer’s message and action and each recipient’s response from the evidence available to each in time (§§4.5–7). Do those instructions work together within the reserve?
 * Does the provision cover the entire course under the agreed conditions? For a minimum, what rules out every smaller admissible alternative?
 
 ### C.26.3.OR:8 - Common Anti-Patterns and How to Avoid Them

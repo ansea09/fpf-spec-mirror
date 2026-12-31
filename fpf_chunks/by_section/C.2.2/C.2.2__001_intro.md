@@ -6,12 +6,12 @@ section_id: "C.2.2:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.2/C.2.2__001_intro.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.2.2 — Reliability R in the F–G–R triad"
   - "C.2.2:intro — Intro"
-line_start: 59636
-line_end: 59642
+line_start: 59905
+line_end: 59911
 dependencies:
   - "A.2.6"
   - "A.21"
@@ -49,7 +49,7 @@ keywords:
 
 ## C.2.2 - Reliability R in the F–G–R triad
 
-> Use this pattern to decide how strongly the evidence supports one claim in its stated scope (G). For example, two reports each give a 90% pass rate on the same lot. How many units passed both tests? Section 4.3 shows what the separate reports settle and which comparison to request while the records can still be matched. A numerical R needs a model for the receiving use. Apply any justified loss on reuse to R. Changes in expression (F) and scope have their own rules.
+> Use this pattern to decide how strongly the evidence supports one claim in its stated scope (G). Identify what must hold together, what supplies an alternative argument and which sources depend on the same observation or assumption. Find what still follows across the possibilities the evidence leaves open (§4.3). For two tests on one lot, this gives bounds on how many units passed both and can tell you which comparison to request while the records can still be matched. A numerical R needs a model for the receiving use. Apply any justified loss on reuse to R. Changes in expression (F) and scope have their own rules.
 
 > **Type:** Architectural (A)
 > **Status:** Stable

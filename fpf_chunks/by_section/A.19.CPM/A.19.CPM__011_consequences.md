@@ -6,12 +6,12 @@ section_id: "A.19.CPM:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.CPM/A.19.CPM__011_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19.CPM — Compare Admitted Profiles under a Declared Comparator"
   - "A.19.CPM:9 — Consequences"
-line_start: 44563
-line_end: 44566
+line_start: 44832
+line_end: 44835
 dependencies:
 keywords:
   - "ComparatorSet"
@@ -25,5 +25,5 @@ keywords:
 
 ### A.19.CPM:9 - Consequences
 
-Changing from Pareto comparison to a weighted sum needs admissible arithmetic, declared weights and a fresh comparison. A complete set of pairwise results can still leave a requirement on the whole ranking untested.
+A change of comparator calls for a fresh comparison. Check what trade-offs the new rule permits and what justifies them (§0). Replacing Pareto comparison by a weighted sum also requires admissible arithmetic and declared weights. A complete set of pairwise results can still leave a requirement on the whole ranking untested (§11).
 

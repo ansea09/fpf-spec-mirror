@@ -6,12 +6,12 @@ section_id: "E.17.AUD.LHR:4"
 section_title: "Quick worked-slice starter"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.AUD.LHR/E.17.AUD.LHR__005_quick-worked-slice-starter.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.17.AUD.LHR — Restore the Local Meaning of an Overloaded Word or Phrase (Local Head Restoration)"
   - "E.17.AUD.LHR:4 — Quick worked-slice starter"
-line_start: 135450
-line_end: 135461
+line_start: 135913
+line_end: 135924
 dependencies:
   - "A.10"
   - "A.15"
@@ -37,7 +37,7 @@ keywords:
 
 ### E.17.AUD.LHR:4 - Quick worked-slice starter
 
-What needs clarifying in this sentence for the reader’s task? Start with the supported answer to that question. Here are three examples in which the author has checked the stated facts.
+Find the first inference or action where different readings of the word would matter. Use the sentence and its source to identify what could occupy that place in the relation (§3.4). If several readings remain, keep what they support in common. Here are three possible repairs where the author has checked the facts.
 
 | What the reader needs to recover | Possible wording |
 | --- | --- |

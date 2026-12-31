@@ -6,12 +6,12 @@ section_id: "E.11.DSG:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.DSG/E.11.DSG__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.11.DSG — Architectural Reference"
   - "E.11.DSG:4 — Solution"
-line_start: 129941
-line_end: 130119
+line_start: 130402
+line_end: 130580
 dependencies:
   - "C.2.1"
   - "C.2.P"
@@ -102,7 +102,7 @@ Distinguish a domain architectural Method used by the language's practitioners f
 
 A record explaining why this language selects one architecture is not automatically a new pattern; E.9 and the applicable architecture and authoring patterns supply the development Methods.
 
-First test the account for its user's work. From the account and its reachable suppliers, can the reader recognize when the language is useful, select and connect its contributions, and explain why a relevant architectural condition changes that use? If the reader can only repeat the arrangement or guess why it was chosen, develop the missing explanation.
+First derive a way to use the language from the public account, its reachable sources and the preparation it assumes. Starting with the practitioner’s question, show what calls for this language, how to select and connect its contributions and why a change in a relevant architectural condition could alter that use. Where the choice would need an unstated premise, supply its grounds or state the limit.
 
 An informed change proposal supplies an additional test of that understanding. A user who questions the arrangement should be able to identify the decision, the challenged premise, a meaningful alternative, its expected gain and the connections it could affect. This requires neither private authoring history nor a mandatory issue form. It does not replace the account's user-facing purpose with a Method for changing the framework.
 
@@ -112,7 +112,7 @@ Make the account noticeable from the ordinary entrance to the explained language
 
 Place that choice where readers first choose how to enter, alongside the route to a known Method. A link buried among filenames or offered only as an extra worked example does not communicate that purpose.
 
-Test this entrance from the reader's starting situation, without supplying the Reference's name or destination as the answer. Can the reader notice that the explanation exists, tell what question it answers, and choose it when the arrangement is unclear? Can someone with a familiar sufficient Method still proceed directly? Successful filename search or link resolution answers a different question.
+Start at the first choice of route with the practitioner’s question and preparation. Which words there identify the whole, the question about its arrangement and the way to its explanation without prior knowledge of the Reference title? Follow those directions. Show also how to reach a familiar Method directly. If the claim concerns what people actually noticed, look first for records of their choices before anyone supplied the title or destination.
 
 
 Make the facts needed to identify and use the architectural reference recoverable before the reader chooses an entry. An embedded account can use the containing publication's identifying information and ToC. A separately carried unit exposes the necessary information at its own entrance:

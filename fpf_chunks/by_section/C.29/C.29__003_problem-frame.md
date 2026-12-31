@@ -6,12 +6,12 @@ section_id: "C.29:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.29/C.29__003_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.29 — Mathematical Lens Use"
   - "C.29:1 — Problem frame"
-line_start: 78539
-line_end: 78566
+line_start: 78817
+line_end: 78844
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -73,7 +73,7 @@ Start from either end. If you have an account of the work, follow one step that 
 
 #### C.29:1.1 - First-minute working situation
 
-A production manager sees waiting work. Which change might help? Check arrivals, service, batching and storage. Speeding a station changes a service time (§7.6). Adding one can also change routing and which jobs can proceed together. Choose a model that represents the change under consideration (§4.2b).
+Trace the result you want to change to the step that could affect it. Keep what determines how that step works and what would still limit the result after the change. For instance, a production manager sees waiting work. Which change might help? Check arrivals, service, batching and storage. Speeding a station changes a service time (§7.6). Adding one can also change routing and which jobs can proceed together. Choose a model that represents the change under consideration (§4.2b).
 
 #### C.29:1.2 - Minimum scenario and anti-case set
 

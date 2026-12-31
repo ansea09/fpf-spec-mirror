@@ -6,12 +6,12 @@ section_id: "C.32.CONWAY:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.CONWAY/C.32.CONWAY__012_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.CONWAY — Architecture-Influence and Transformed-Architecture Correspondence"
   - "C.32.CONWAY:11 — SoTA-Echoing"
-line_start: 90305
-line_end: 90324
+line_start: 90607
+line_end: 90626
 dependencies:
   - "A.10"
   - "A.12"
@@ -55,7 +55,7 @@ keywords:
 
 **How should we organize design work to make a desired architecture possible?** A direct assignment of each module to its own team can give clear responsibility at low cost when stable agreements settle all dependencies between modules. A chart of assignments alone misses both an interface nobody can revise and a dependency that only the designers’ exchanges reveal. In [§4.1.1](https://fpf.tools/C.32.CONWAY:4.1.1) we therefore compare the decisions that have to agree with the ways designers can actually reach agreement. Start with a consequential design choice. Where existing agreements settle it and no relevant alternative is in doubt, the cost of mapping every exchange may be unwarranted.
 
-Conway already asks which alternatives the organization can pursue. Here we hold the groups and the module assignments fixed, find the decision the designers would need to reopen and locate the first point at which they lose that opportunity. Compare ways to restore it, including their costs and what production or acceptance would still require. In [§5.1](https://fpf.tools/C.32.CONWAY:5.1) the same two groups and the same division of modules allow different designs once the groups can reconsider the interface. Revisit the arrangement when a proposed change crosses a boundary the groups cannot question, an agreement ceases to suffice or recurrent coordination undermines the autonomy sought. The wider comparison in [§5.3](https://fpf.tools/C.32.CONWAY:5.3) tests production constraints on their own grounds.
+Conway already asks which alternatives the organization can pursue. Find the decision the designers would need to reopen. Trace who could question it and identify where, if anywhere, they lose that opportunity. To isolate what a change in communication could achieve, try keeping the groups and module assignments fixed. Compare ways to restore it, including their costs and what production or acceptance would still require. In [§5.1](https://fpf.tools/C.32.CONWAY:5.1) the same two groups and the same division of modules allow different designs once the groups can reconsider the interface. Revisit the arrangement when a proposed change crosses a boundary the groups cannot question, an agreement ceases to suffice or recurrent coordination undermines the autonomy sought. The wider comparison in [§5.3](https://fpf.tools/C.32.CONWAY:5.3) tests production constraints on their own grounds.
 
 | Source | What it contributes to the choice | What to use in §4.1.1 | Limit |
 |---|---|---|---|

@@ -6,12 +6,12 @@ section_id: "C.3.A:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.3.A/C.3.A__011_rationale.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.3.A — Typed Guard Macros for Kinds + USM (Annex)"
   - "C.3.A:10 — Rationale"
-line_start: 63765
-line_end: 64043
+line_start: 64038
+line_end: 64316
 dependencies:
   - "A.15"
   - "A.15.1"
@@ -95,7 +95,7 @@ Use §4.2 from the authority claim to the named local candidate, substituting §
 
 **Product classification and shipping.** Evaluate the product against its category in the target signature edition. The shipping policy uses that judgement together with the particular shipment, destination, intended use and date. Establish the kind correspondence or scope translation where each is needed. If the shipment exceeds the policy’s residual-risk threshold for automatic release, the policy may call for manual review even when the product classification is settled.
 
-**Lease exceptions.** Suppose a local register records leases but omits the term needed to check a short-term exception. Could two leases with the same entry on the fields used for classification fall on opposite sides of that exception? Check the applicable definitions. If the term changes membership in the target category, record the lost distinction in the correspondence and check the candidate under the applicable target definition once you have the missing evidence. If it changes only the obligation, preserve the lease classification and obtain the term before applying that rule.
+**Lease exceptions.** A local register omits the lease term. Check the short-term exception against the definitions in force. Can two leases agreeing on the available fields fall on opposite sides of the exception? If so, record that loss for the affected use. If the term affects membership, apply the target definition. If it affects only the obligation, retain the lease classification and check the obligation separately. A bound that puts every possible term on the same side of the cutoff can settle that test. Obtain the term itself if required, or seek further grounds where the answer is still open.
 
 
 
@@ -209,7 +209,7 @@ Both checks can use direct inputs or accessible exact references.
 
 | Anti-pattern | Remedy |
 | --- | --- |
-| one golden case stands for a kind | state the declaration-level claim and plan explicit subkind/boundary coverage |
+| one golden case stands for a kind | state the claim and plan coverage of subkinds and boundaries. Could a failure escape selection, observation or reporting? Establish what carries over to untested cases or limit the claim (§B.3) |
 | a matrix row is treated as classification | name exact candidates and judgments in candidate-bearing cells |
 | “latest data” | pin freshness and time policy |
 | trusted tool substitutes for content support | recover the proof and premises or other support for the claim, including candidate facts when the claim concerns an individual candidate |
@@ -305,7 +305,7 @@ After execution, actual `W = RiskScoreRun-2026-07-22T10:03Z-884 : U.Work` is ind
 | --- | --- |
 | widening Work scope to hide an input mismatch | repair declaration compatibility, adapter, local use declaration, or bridge; otherwise refuse |
 | calling JobSlice or WorkPlan the work | before execution keep W absent; after execution identify the independently grounded dated W |
-| treating a log or result row as W | keep it distinct from W; when it is a claim-bearing episteme, its content designates W |
+| treating a log or result row as W | check which occurrence, if any, the record identifies. Establish W on its own grounds (§C.2). A row can report a result without identifying the work that produced it |
 | omitting the exact candidate or signature edition | pin all four classification inputs and, for a tailored use, the local use declaration edition (§4.4) |
 | converting unavailable support to `false` | preserve any independently settled result (EA-3). Decide admission separately. |
 | treating bridge or adapter records as target truth | use the target declarations and establish any required candidate judgments on their applicable grounds |

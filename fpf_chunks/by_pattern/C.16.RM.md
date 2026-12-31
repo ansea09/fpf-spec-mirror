@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.16.RM.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.16.RM — Repair a Measurement Model or Arrangement"
-line_start: 66944
-line_end: 67242
+line_start: 67217
+line_end: 67515
 dependencies:
   - "B.5.MPC.R"
   - "B.5.RR"
@@ -126,7 +126,7 @@ The needed conclusion sets the reach of diagnosis. Replacing a defective assembl
 
 **Can any estimate meet the tolerance?** Even when the ideal readings determine the answer, check the [values compatible with each possible report](https://fpf.tools/C.16.IR:4.2), including errors and joint restrictions. An actual report with no compatible case calls the report or assumptions into question. If the quantity is a scalar and any real estimate is allowed, take the midpoint of finite lower and upper bounds. If the span is at most twice the allowed absolute error, every compatible value lies within tolerance of that midpoint. If only the outer bounds are too far apart, try tightening them. If the actual span is larger or unbounded, two compatible values differ by more than twice the tolerance. No one estimate can serve both. For a guarantee, choose a feasible setting with a usable estimate for every report it can yield.
 
-**What must we keep now?** Can the earlier and later observations together give the required answer? Suppose they determine one exact answer, all combinations are possible and the message is the only early evidence retained. Assume the message cannot affect the later observation. Group early readings requiring the same answer for every later reading. One message per group suffices. Different groups need distinct messages because some later reading requires different answers. If only certain combinations are possible, separate two earlier readings whenever some later reading can accompany either and would change the answer. For an estimate within tolerance, look instead for one acceptable estimate across the possibilities the recipient cannot distinguish (C.29.1 §4.4). Can the first observer tell which message to send? Can the recipient obtain and use it in time?
+**What must we keep now?** Can the earlier and later observations together give the required answer? Suppose they determine one exact answer, all combinations are possible and the message is the only early evidence retained. Assume the message cannot affect the later observation. Hold a possible later reading fixed and compare the answers for different early readings. Group early readings together exactly when their answers agree for each possible later reading considered in this way. The answer may change with the later reading. One message per group suffices. Different groups need distinct messages because some later reading requires different answers. If only certain combinations are possible, separate two earlier readings whenever some later reading can accompany either and would change the answer. For an estimate within tolerance, look instead for one acceptable estimate across the possibilities the recipient cannot distinguish (C.29.1 §4.4). Can the first observer tell which message to send? Can the recipient obtain and use it in time?
 
 **When may inspection stop?** We must decide whether at least an agreed number of items passed originally. Some original results will be available to the recipient only later. The others can be inspected now and only our message about them will survive. Suppose all combinations are possible. Each inspection reveals one original result without affecting the work. The recipient will learn just the message and the later results. Neither the time we stop nor any other trace conveys information.
 
@@ -254,7 +254,7 @@ Four messages suffice and are necessary (§4.3). Number the rows from the bottom
 
 If the first inspection was missed, a wash that erases every trace of dirt leaves the same parts clean however many arrived dirty. A replacement part needs a separate basis for any claim about this shipment. If the recipient may need to locate the dirt or change the threshold, reconsider what to keep before washing.
 
-Suppose the recipient can choose any threshold later. With both sealed parts dirty, even seven and eight early passes give opposite verdicts at eight. By the same argument every one of the nine counts from zero through eight needs a different message. We must inspect all eight. What if the inspector will instead see the original group again after some results may have changed? In [the class of four](https://fpf.tools/C.28.IE:5.3), the later count can save both a message distinction and an inspection.
+Suppose the recipient can choose any threshold later. With both sealed parts dirty, even seven and eight early passes give opposite verdicts at eight. By the same argument every one of the nine counts from zero through eight needs a different message. We must inspect all eight. What if the inspector will instead see the original group again after some results may have changed? Compare the later counts possible for the original totals still in doubt. If those ranges are disjoint, the recipient can distinguish the totals even with the same message. Check whether one message will work if we stop inspecting now ([C.28.IE §4.5](https://fpf.tools/C.28.IE:4.5), [the class of four](https://fpf.tools/C.28.IE:5.3)).
 
 ### C.16.RM:6 - Bias-Annotation
 
@@ -279,7 +279,7 @@ The method favors a repair sufficient for the receiving use. A fault investigati
 | Repeat a mixed signal and average it | The stable background remains in the result. | Cancel, estimate or control the consequential contribution through a justified relation. |
 | Add an unknown correction without a way to bound or determine it | The formula changes while the target stays unresolved. | Obtain the missing relation or change the arrangement to limit the influence. Would changing the equipment, setting, time or input reduce the remaining uncertainty enough for this use (§4.3)? |
 | Improve agreement by changing the wanted subject condition | The new reading answers a different question. | Preserve the target or derive the relation connecting the changed condition to it. |
-| Treat an implementation test as confirmation of the physical model | Correct arithmetic is used to support an untested subject premise. | Match the comparison to the contribution whose adequacy is in question. |
+| Treat an implementation test as confirmation of the physical model | Correct arithmetic is used to support an untested subject premise. | Find conditions where the suspect premise affects the prediction. Compare it with an independent reference or observation there, allowing for uncertainty in both (§4.5). |
 | Continue fault diagnosis after a sufficient repair | The present result is delayed for an unrelated explanation. | Return the adequate result and pursue the remaining cause only for a question that needs it. |
 | Apply a new correction to an old result without checking its conditions | The revised value can misrepresent the earlier measurement. | Reuse the retained observations through a relation supported for that situation. |
 

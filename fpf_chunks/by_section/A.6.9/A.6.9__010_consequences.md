@@ -6,12 +6,12 @@ section_id: "A.6.9:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.9/A.6.9__010_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.9 — Cross-Context Sameness Disambiguation - Restoring the claim behind \"same\", \"equivalent\", and \"align\" (RPR-XCTX)"
   - "A.6.9:9 — Consequences"
-line_start: 29420
-line_end: 29438
+line_start: 29683
+line_end: 29701
 dependencies:
   - "A.1.1"
   - "A.10"
@@ -70,7 +70,7 @@ keywords:
   * Reviewers must inspect the correspondence rule, tolerated loss, and evidence for the named action.
   * Many “same” claims become only an explanatory comparison or a negative use claim.
 
-**Adoption test (PRAG).** Take one sentence containing *same*, *equivalent*, *align*, or *map*. A practitioner passes when they can name the concrete action and state the truthful result of the selected branch. A non-semantic result uses its concrete predicate or constraint and exits before F.9.
+**Adoption test (PRAG).** Take one sentence containing *same*, *equivalent*, *align*, or *map*. With the recipient’s conventions, trace each supported reading to the action, the applicable branch and the result it warrants. If they differ, retain the distinction or identify the missing grounds. To assess a practitioner’s own use of this method, check their work for that reasoning and result. A non-semantic result uses its concrete predicate or constraint and exits before F.9.
 
 For a semantic-correspondence question, resolve the local senses and decide whether the F.9 branch applies. If it does, recover the cells and profile and say whether the Bridge obtains. Distinguish a false predicate result or an inapplicable case from missing facts or a missing governor. Give separate grounds for each bounded-use claim and any reliance on it. Leave an unsettled proposal open. Name any required authorization or claimed receiving occurrence that remains missing. If the wording prevents recovery, keep it explanatory and name the missing meaning; a complete false test is not missing information.
 

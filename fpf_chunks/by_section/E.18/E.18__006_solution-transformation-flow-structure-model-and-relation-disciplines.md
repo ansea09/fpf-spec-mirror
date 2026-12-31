@@ -6,12 +6,12 @@ section_id: "E.18:5"
 section_title: "Solution - Transformation-flow structure model and relation disciplines"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.18/E.18__006_solution-transformation-flow-structure-model-and-relation-disciplines.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.18 — Transformation Flow Structure"
   - "E.18:5 — Solution - Transformation-flow structure model and relation disciplines"
-line_start: 136098
-line_end: 136488
+line_start: 136561
+line_end: 136951
 dependencies:
   - "A.15.1"
   - "A.15.PROD"
@@ -83,7 +83,7 @@ Keep three bindings distinct: beta resolves a structural position; an A.6.1 oper
 
 S remains the same only while O/R/C/F remain the same. A new valuation, alias, path, description or publication can preserve that identity. A new actual application or selected relation occurrence must first pass its own identity rule and then A.22; calling it another valuation does not preserve S. A changed use annotation or policy does not change C unless its content is applied in selecting the structure.
 
-**Scope and use.** Gamma_time supplies the budget or horizon used by the relevant application, PublicationScope constrains the selected publication use under E.17/A.2.6, and PathSlice identifies portions used in telemetry and refresh. Section 5.13 defines how all dependent portions are covered.
+**Scope and use.** On a compare or launch face, Gamma_time identifies the time point or interval that applies (CC-E18-19a). For a loop, establish how much of that time is available for work if the interval also limits the loop. State the loop’s budget and iteration limit separately (§5.6). For aggregation over time use B.1.4 §3. PublicationScope constrains the selected publication use under E.17/A.2.6, and PathSlice identifies portions used in telemetry and refresh. Section 5.13 defines how all dependent portions are covered.
 
  **CtxState (bindings for one use; closed slots):** `CtxState = ⟨L, P, E⃗, D⟩` contains independently established bindings for one position-use. `P` here denotes the plane/units declaration; `Pos_S` above denotes participant positions. PublicationScope constrains applicability and publication of that use; it does not choose these bindings. A scope containing two slices chooses neither as L, and even a singleton scope supplies no unique plane, edition vector or design/run tag. Resolve each binding under the rules below, then check the applicable A.2.6/E.17 membership and publication conditions.
  **Slot definitions and changed-binding account boundary (normative):**
@@ -138,7 +138,7 @@ ChangedBindingAccount:  # local replay block, not an FPF kind or relation
 
 Facts or claims establish the case values. A declaration or rule supplies only the meaning, admissibility condition, or constraint it states; `ruleApplicationRefs` is present only when the current case depends on that rule applying to these values.
 
-A gate decision evaluates the crossing under A.21 and does not establish the underlying facts or apply a rule by itself. A permission claim is separate under A.2.8.PER and is cited only when authorization is current. None of those items entails another.
+A gate decision evaluates the crossing under A.21 and does not establish the underlying facts or apply a rule by itself. A permission claim is separate under A.2.8.PER and is cited only when authorization is current. Apply the rule for the operator, action and time. A pass can complete the conditions for authorization or leave a further permit outstanding (A.21 §§4.5, 5.1).
 
 When a value changes units, keep both values and the conversion basis. Establish the case values and the applicable rule separately. Apply a gate only when the current profile requires it. Check any separate authorization on its own grounds (§6).
 
@@ -150,7 +150,7 @@ When a value changes units, keep both values and the conversion basis. Establish
 | `D : DesignRunTag` | From/to tag values and the facts that establish them. Keep the A.21 gate decision and any A.15.5 prospective work-entry result as separate values. |
 | EntityOfConcern retargeting (outside `ChangedBindingIds`) | Exact endpoint epistemes and EntitiesOfConcern, one A.6.4 arrow r, separate q, current case facts, and a separate current-case judgement. Retargeting is not a `CtxState` binding and creates no GateCrossing; any crossing in the same case rests on a changed `L`, `P`, `E⃗`, or `D` binding. Any operation application, applicable rule, and Work remain separate. A kind difference alone only reopens the C.2.1 identity test. |
 
-`A.20` may supply an exact current constraint-validity result and witness or reason; `A.21` supplies the gate profile, retained check results, mapping, aggregate decision and rationale, with an optional decision log. Neither supplies a changed locality, plane, edition, tag, retargeting fact, rule application, or permission claim.
+`A.20` may supply an exact current constraint-validity result and witness or reason; `A.21` supplies the gate profile, retained check results, mapping, aggregate decision and rationale, with an optional decision log. Trace a changed locality, plane, edition, tag or retargeting to its own facts and any applicable rule. For permission use the rule for the proposed action, including any effect it gives the gate result.
 
 **Canonical reference.** `CrossingRef := ⟨TFSRef, GateId, FromPositionRef, ToPositionRef, FromCtxStateRef, ToCtxStateRef, ChangedBindingIds, PathSliceId⟩`. A DecisionLog or downstream use that depends on the crossing cites this ref and the required per-binding accounts.
 
@@ -221,7 +221,7 @@ Minimum split-and-join use names the selected `TransformationFlowStructure`, the
 
 Apply the definitions and tests in `A.19.CPM`, `A.19.SelectorMechanism`, `C.18`, `C.19`, and `G.5` when comparator, selector, archive, pool, or result-declaration claims are current; use `E.17` for a source-backed publication face and return to source, `E.24.PUB` for the publication occurrence, form, carrier, audience, bounded use, and availability, `A.21` for a gate claim, and `G.11` for a refresh claim.
 
-Which positions can the same selected structure contain? Identify the contributions that the question requires, including the actual use and revision of results where these affect the answer (§6).
+Which positions can the same selected structure contain? Identify the contributions that the question requires, including the actual use and revision of results where these affect the answer (§5.1 for selection, §5.13 for dependencies after a change, §6 for applications).
 
 E.18 defines the selected organization, its position and occurrence resolution, crossings, valuations, pins and dependency-addressed refresh.
 
@@ -321,7 +321,7 @@ For current selector, archive, pool, selected-set result-declaration, comparator
 #### E.18:5.6 - S6 - Cycle discipline (Selection ↔ Planning)
 
 * The selected structure may center a loop between the `SelectionAndTuning` locus, whose relation satisfies the named selector and comparator definitions or tests, and the `WorkPlanning` locus, which binds one `A.15.2 U.WorkPlan`. Any A.15.3 planned-filling row remains declaration-local content inside that WorkPlan.
-* Declare the local **budget and max_iter** in `Γ_time`. When choosing them, work back from the time and resources needed to use or report the result. Allow for obtaining fresh inputs and checking a revised plan. For a first iteration limit, see how many complete rounds would fit at a justified upper cost and duration per round. With estimates only, treat the count as provisional and enforce the budget separately. Before another iteration, check what can still finish within the remaining allowance. At expiry report the outcome supported under G.5:4.4b–4.4e. An admitted selection may have returned a set, including an empty shortlist under its criteria. Missing required grounds can justify abstention, and the declared handoff or escalation requires its own grounds. A search stopped by the budget establishes optimality only with a proof or adequate coverage of the stated domain. For a result over explored candidates, give that extent. If further tuning is needed, identify a separate `U.WorkPlan` with any A.15.3 declaration-local planned-filling rows, or a configuration or policy that passes its applicable rule. Carry it into the next `PathSlice` through its planning, configuration, policy or refresh relation.
+* Declare the local **budget and max_iter** for the loop. Identify the applicable time window and what counts against each allowance. When choosing them, work back from the time and resources needed to use or report the result. Allow for obtaining fresh inputs and checking a revised plan. For a first iteration limit, see how many complete rounds would fit at a justified upper cost and duration per round. With estimates only, treat the count as provisional and enforce the budget separately. Before another iteration, check what can still finish within the remaining allowance. At expiry report the outcome supported under G.5:4.4b–4.4e. An admitted selection may have returned a set, including an empty shortlist under its criteria. Missing required grounds can justify abstention, and the declared handoff or escalation requires its own grounds. A search stopped by the budget establishes optimality only with a proof or adequate coverage of the stated domain. For a result over explored candidates, give that extent. If further tuning is needed, identify a separate `U.WorkPlan` with any A.15.3 declaration-local planned-filling rows, or a configuration or policy that passes its applicable rule. Carry it into the next `PathSlice` through its planning, configuration, policy or refresh relation.
 * **Establish the comparison basis before the loop.** Use it directly when adequate; apply UNM when normalization is required. If the applicable measurement, currentness or UNM check finds missing or stale measurements, retain that finding. A request for fresh measurements does not by itself establish a refresh plan.
 
   If the receiving use plans measurement refresh, A.15.2 identifies the WorkPlan; when a reusable declaration member must be pinned, A.15.3 adds only a declaration-local row inside that WorkPlan. For later dated refresh Work, recover each actual performer through A.13 and let A.15.1 independently admit the occurrence. Add F.6 only when the receiving use also consumes precise assignment-bound attribution; F.6 neither discovers the performer nor supplies classification, and its failure alone leaves independently admitted Work intact. Keep the later measurement and calibration separate. A `RefreshReport@Context` is likewise separate from the request, plan, Work, measurement, and calibration.
@@ -349,7 +349,7 @@ For current selector, archive, pool, selected-set result-declaration, comparator
 
 **Scope-translation guards (cross-reference).** `A.2.6` defines and tests exact slice and scope membership and any actual translated-scope application. When that translation relies on different local senses, it additionally requires an obtaining F.9 Bridge, a separate affirmative C.2.1 bounded-use claim, and current A.10 or B.3 reliance. Use `A.21` for gate aggregation; no `CL` value or Bridge Card decides the guard.
 
-**Error, timeout, or unknown (profile-bound).** Keep each source error, timeout, `unknown`, and `notRun` result explicit. The current profile application cites the rule and edition that maps that result to `abstain`, `pass`, `degrade`, or `block`. A profile name alone supplies no fixed fold, and no missing or unrun required result maps to `pass` or neutral `abstain`. The `GateDecisionResult` retains the mapping and rationale.
+**Error, timeout, or unknown (profile-bound).** Keep each source error, timeout, `unknown`, and `notRun` result explicit. Apply the current profile’s cited rule and edition within A.21 §§4.4–4.5. For required checks, exclude `abstain` for a missing, unknown, failed or unrun result. A missing or unrun required result allows only `degrade` or `block`. A `pass` that accepts known uncertainty requires an explicit rule covering that uncertainty and the bounded action. The `GateDecisionResult` retains the mapping and rationale.
 
 #### E.18:5.9 - S9 - Transport and crossings
 

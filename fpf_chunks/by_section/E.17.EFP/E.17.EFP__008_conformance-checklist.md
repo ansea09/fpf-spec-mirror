@@ -6,12 +6,12 @@ section_id: "E.17.EFP:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.17.EFP/E.17.EFP__008_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.17.EFP — ExplanationFaithfulnessProfile — explanation-use discipline over existing MVPK faces"
   - "E.17.EFP:7 — Conformance Checklist"
-line_start: 134196
-line_end: 134235
+line_start: 134659
+line_end: 134698
 dependencies:
   - "A.10"
   - "A.15"
@@ -72,7 +72,7 @@ Use core ordinary checks first. Conditional rows open only when reader-fit, bund
 5. **CC-EF-9 — Source-loss or changed-claim cases retain exact identity and use boundaries.**
    A didactic target names its exact A.6.3 or other relation. A speculative expression names its exact B.5.2 hypothesis episteme. Any material source loss or reliability downgrade states its bounded and forbidden uses without pretending that the EFP class supplies identity or relation evidence.
 6. **CC-EF-10 — Reopen triggers match the class.**
-   The published review note makes class-relevant reopen triggers visible when source claim set, pins, provenance, or face-use assumptions change.
+   The published review note makes class-relevant reopen triggers visible when source claim set, pins, provenance, or face-use assumptions change (§5.5). Identify which source, derivation, reported relation, teaching use or hypothesis the explanation depends on.
 7. **CC-EF-11 — Every non-obvious source-linked connective has a basis in the source.**
    The exact source claims and effective scheme yield a stated derivation, or those source claims already report an exact relation occurrence whose obtaining is independently established. `addedLinkPolicy` points to that basis. Withhold an unsupported connection. When the expression asserts new content, identify and justify the target separately.
 8. **CC-EF-12 — Derivative renderings keep source links operative.**

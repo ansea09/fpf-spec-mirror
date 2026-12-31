@@ -6,12 +6,12 @@ section_id: "A.1.CSD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.CSD/A.1.CSD__006_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.1.CSD — Discovering Systems That May Bear Consequences"
   - "A.1.CSD:4 — Solution"
-line_start: 4670
-line_end: 4753
+line_start: 4833
+line_end: 4916
 dependencies:
   - "A.1"
   - "A.1.SCR"
@@ -117,7 +117,7 @@ A thin account may contain one qualified consequence claim plus one unresolved b
 
 #### A.1.CSD:4.4 - Recognition and Assurance Split
 
-**Recognition.** A reader can identify the focus, receiving work, criterion and scope of the finding. For a possible bearer, the reader can trace its path and distinguish a relation established by the available grounds from a proposed one. For a complete register, including an empty one, the reader can recover why it includes exactly the qualifying Systems. For a result about several Systems together, the reader can identify what connects their effects. The text states which decision follows and what is still open.
+**Recognition.** From the account recover the focus, receiving work, criterion and scope. For a possible bearer, follow the path and identify which links the stated grounds establish and which are proposed. For a complete register, test its rule both ways (§4.1, step 7). Does every entry qualify and would every qualifying System appear, even if the register is empty? For a joint result, trace how the effects combine under the shared conditions. State what follows for the receiving decision or investigation and what remains open.
 
-**Assurance.** Verify the grounds each conclusion actually uses. System identity, an observed relation, measurement, causation, comparison, a statistical estimate and authority to act each have a governing method. Recognition of a clear account establishes that the reader can follow it. The evidence must also support its claimed reach.
+**Assurance.** Verify the grounds each conclusion actually uses. System identity, an observed relation, measurement, causation, comparison, a statistical estimate and authority to act each have a governing method. Compare the reach of the finding with what that evidence supports. An explicit argument can still rely on a false premise.
 

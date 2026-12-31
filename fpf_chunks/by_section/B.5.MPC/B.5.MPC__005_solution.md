@@ -6,12 +6,12 @@ section_id: "B.5.MPC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC/B.5.MPC__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.MPC — Connect Physical, Mathematical and Computational Reasoning"
   - "B.5.MPC:4 — Solution"
-line_start: 53153
-line_end: 53310
+line_start: 53422
+line_end: 53579
 dependencies:
   - "A.15.9"
   - "A.3.3"
@@ -89,7 +89,7 @@ If none works, check whether a target value or limit is open to revision. If it 
 
 An equality constrains quantities. A program assignment changes a stored value. Check the dimensions, scale, sign and range of each expression, then choose how to compute the required result (C.29.2).
 
-**Let the notation reveal a missing operation.** Which distinctions must we see together? Which relation must we follow through the calculation? Try the operation on a compound expression. Read the result back in terms of the physical participants. If the notation hides a difference, can we give another value to a feature that already carries meaning? Check whether old expressions would acquire a second reading. If the feature is already in use for another distinction, try one the notation leaves free. Can the intended user still distinguish it after combining, transforming and transmitting the expressions? See §5.1 for a change of notation that preserves an earlier convention.
+**Let the notation reveal a missing operation.** Which distinctions must we see together? Which relation must we follow through the calculation? Try the operation on a compound expression. Read the result back in terms of the physical participants. If the notation hides a difference, can we give another value to a feature that already carries meaning? Check whether old expressions would acquire a second reading. If the feature is already in use for another distinction, try one the notation leaves free. After combining, transforming and transmitting the expressions, recover each participant and event needed for the calculation under the user’s conventions. Could two assignments give that same expression and require different operations or answers? See §5.1 for a change of notation that preserves an earlier convention.
 
 Choose a different representation or develop one if the operation remains hard to express. To follow a chain of interactions back to its starting point, represent the participants and their connections (§5.2). To check that every change takes an item from one state to another, lay out the mutually exclusive possibilities side by side (§5.3).
 
@@ -191,5 +191,5 @@ Follow one result into action. Who proposed the rule, who chose it and on what g
 
 **What could the developer still change without the supplier?** Try changing the effect the recipient needs, the operating conditions or what the recipient needs to establish about the effect. Trace which result would have to be obtained anew. Start from the relations and means that would remain. Can the developer recognise when to redo the operation, supply its inputs and obtain the new result in time? Where the supplier made a choice, recover what distinguished the alternatives. This can expose a need for an observation, a skill or the right to change a procedure while it is still possible to arrange it ([HCE.Reference §4.3](https://fpf.tools/HCE.Reference:4.3)).
 
-To assess an agent's preparation for that work, try such a changed job with the assistance the agent will have. If recognizing the need to reformulate is part of the task, examine the first attempt before suggesting a new unknown or supplying an equation. Whose capability did we undertake to change? It can be a [third party’s](https://fpf.tools/C.40.PC:4.1), even when the supplier and recipient already know how to do the work. Trace an instruction from the helper back to [who chose its content](https://fpf.tools/C.40.DC:4.2). The helper may be returning a choice the performer made earlier. Following that advice shows neither that the helper made the choice nor that the performer can make a new one (§5.1).
+Derive the preparation needed by tracing the revised calculation back to its inputs and the operations the remaining help leaves to the agent. For the agent’s actual ability, use evidence from comparable work. If doubt still affects the assignment, try such a changed job with the assistance the agent will have. If recognizing the need to reformulate is part of the task, examine the first attempt before suggesting a new unknown or supplying an equation. Whose capability did we undertake to change? It can be a [third party’s](https://fpf.tools/C.40.PC:4.1), even when the supplier and recipient already know how to do the work. Trace an instruction from the helper back to [who chose its content](https://fpf.tools/C.40.DC:4.2). The helper may be returning a choice the performer made earlier. Following that advice shows neither that the helper made the choice nor that the performer can make a new one (§5.1).
 

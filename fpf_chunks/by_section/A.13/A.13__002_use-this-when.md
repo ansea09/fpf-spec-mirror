@@ -6,12 +6,12 @@ section_id: "A.13:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.13/A.13__002_use-this-when.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.13 — The Agential Role & Agency Spectrum"
   - "A.13:0 — Use This When"
-line_start: 33029
-line_end: 33036
+line_start: 33294
+line_end: 33303
 dependencies:
   - "A.10"
   - "A.12"
@@ -40,7 +40,9 @@ keywords:
 
 ### A.13:0 - Use This When
 
-Use this pattern when a precise claim of agency matters: which System qualifies for a local goal-directed system-role kind, and which assignment actually holds for the action in question? Start with that System, the kind and criterion it satisfies, the obtaining assignment, and only the scope, situation and window the use needs. Keep the evidence for those facts recoverable. The first result is a supported agency claim, not a five-characteristic measurement exercise.
+Use this pattern when a precise claim of agency matters: which System qualifies for a local goal-directed system-role kind, and which assignment actually holds for the action in question? If the candidate is unknown, trace what the outcome needs back to whoever could initiate or correct the relevant operations (§4.1). Check the local criterion and the assignment separately for the scope, situation and window at issue. Keep the grounds for each finding and identify what remains open.
+
+To find who settled a choice or what a participant or successor can guarantee, use §4.1. Trace the alternatives open at the time. For a guarantee, ask what the participant can secure with the information available despite others’ permitted responses.
 
 Open the characteristic profile when a Grade, autonomy or profile claim consumes it, when the local kind’s criterion depends on a characteristic, or when a named assurance use requires it. Otherwise stop at the core. A characteristic-only claim about an admitted System need not assert a system-role assignment.
 

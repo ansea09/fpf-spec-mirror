@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.1.5.CM.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.1.5.CM — Construct and Qualify a Composite Method"
-line_start: 48706
-line_end: 48910
+line_start: 48975
+line_end: 49179
 dependencies:
   - "A.3.1"
   - "B.1.5"
@@ -73,7 +73,7 @@ One failure declares a whole whenever a document gives several steps a shared na
 
 **From the use to the parts and back.** Find what the recipient must be able to do. Work back to what that action needs. Find which available operations can supply it. Join them where their results are used. Follow the effects forward, including what one operation makes harder for another. Return the first unmet condition to the choice that can still change it. State what the combination achieves and what it requires. Use an existing arrangement directly where it already answers the question.
 
-#### B.1.5.CM:4.1 - Pattern-Use Unfolding
+#### B.1.5.CM:4.1 - Find and combine the contributions, then test what the design would deliver
 
 1. **Name the receiving use.** Start with the situations the combination should serve, who will do the work, who will use it and what each needs. Trace a possible interruption to its effects during the job and at the end (A.3.1 §4.1). Establish what the combination must deliver or keep available, when and for which decisions or other uses. Identify the configuration or edition and time window when they change the claim or its use.
 2. **Find contributions.** Look for an action that could complete the job. For a change, try the next step with what the caller supplies. If someone has requested a change, imagine giving them exactly that. Trace how far they could then get. Check any separate promise to make the change. Look for a difference a participant could bring about. To establish a fact, take a possible answer. Look for a record, observation or inference that could support or rule it out. For a proof, try a rule that yields the desired conclusion and work back to its premises (A.3.1 §4.1). To keep a service running or a quantity within limits, trace a possible interruption or excursion to a cause a participant could prevent or counter. Try the resulting action. What must already be true for it to work? What must remain true while it runs? Separate what the caller can supply from what the Method must obtain or check (B.1.5 §4.1). For each unmet condition, look for operations whose effects would establish it. Trace what those operations use and what makes them possible back to the means at hand. If each proposed start requires another missing result, find an outside supply or a different start (B.1.1 §4.4). Keep alternative ways of supplying one contribution separate from contributions needed together.
@@ -197,7 +197,7 @@ Suppose the override lowers the permitted delay from ten seconds to eight. It le
 
 ### B.1.5.CM:9 - Consequences
 
-The comparison can expose an open question of identity or composition. After useful trials some proposals remain candidates and some resolve into several Methods or a structure of other relations.
+You can devise a combination before you know all its parts. Work back from the effect needed in use, then check what each proposed operation could delay or undo for another (§4.1). The comparison can expose an open question of identity or composition. After useful trials some proposals remain candidates and some resolve into several Methods or a structure of other relations.
 
 ### B.1.5.CM:10 - Rationale
 
@@ -210,7 +210,7 @@ Writing a proposal can change an episteme or WorkPlan immediately. The reasons w
 | Henderson-Sellers and Ralyté, [Situational Method Engineering review](https://opus.lib.uts.edu.au/handle/10453/13456) | Construction and adaptation of Methods for situations. | Source-local fragment, process, role, and assembly concepts do not establish FPF identity or composition. |
 | Gericke, Eckert, and Stacey, [Elements of a design method](https://doi.org/10.1017/dsj.2022.23) | Intended use, procedure, representation, tool, ecosystem, and adaptation conditions for a coherent proposal. | Conceptual completeness does not prove world-side Method existence or relations. |
 | [Rothermel and Harrold, §3.1.2](https://www.cs.purdue.edu/homes/xyzhang/fall07/Papers/p173-rothermel.pdf#page=13) and [Mokhov, Mitchell and Peyton Jones, §§5.2–5.4](https://simon.peytonjones.org/assets/pdfs/build-systems-jfp.pdf#page=26) | For §4.1, follow the earlier execution and check the dependencies of the result to be reused. | Controlled regression testing and reuse of build results each have their own assumptions. An incomplete record can miss what determined the next operation. |
-| Current FPF `A.3.1`, `A.22`, `B.1.5`, and `C.32.MWA` | Method identification, selected structures, Method composition, and several-structure synthesis. | B.1.5.CM adds the whole-versus-prospective-account resolution and realization continuation. |
+| Current FPF `A.3.1`, `A.22`, `B.1.5`, and `C.32.MWA` | Method identification, selected structures, Method composition, and several-structure synthesis. | B.1.5.CM follows a needed contribution back to operations that could supply it, then tests how they would work together. It distinguishes a proposal from an established composition and identifies what realization or trial could settle. |
 
 Reconsider the account when its content fits none of these supported results, when variation defeats its reidentification rule, or when the claimed composition depends only on Work order or co-use.
 

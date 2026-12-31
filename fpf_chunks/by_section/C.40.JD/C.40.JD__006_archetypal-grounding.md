@@ -6,12 +6,12 @@ section_id: "C.40.JD:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JD/C.40.JD__006_archetypal-grounding.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.40.JD — Develop a Way, Its Holder and Its Provision Together"
   - "C.40.JD:5 — Archetypal Grounding"
-line_start: 108053
-line_end: 108090
+line_start: 108396
+line_end: 108433
 dependencies:
   - "A.12"
   - "C.32.MWA.PP"
@@ -37,13 +37,13 @@ Apply [§4.2](https://fpf.tools/C.40.JD:4.2) once the leads have noticed the rev
 
 The leads also need time, permitted data and access to the specialist. A manager proposes to use every uncertainty report against the person who raised it. The leads explain why that would discourage early reporting. The manager agrees to protect the inquiry and allocates the time. Without those agreements the proposed arrangement would still depend on a change in working conditions.
 
-#### C.40.JD:5.2 - Show the changed capability in consequential work
+#### C.40.JD:5.2 - What would show a gain in capability when access may have changed?
 
 Apply [§4.4](https://fpf.tools/C.40.JD:4.4). The first lead has noticed changes in source records. The specialist calls some of them replacements. When the lead questions a total, one colleague would count both records and another would keep only the later one. The lead asks which record the supplier withdrew. They agree how to distinguish a replacement from a new order, and the supplier undertakes to answer before the lead commits to a total. The lead can now raise the next query directly.
 
 On two further jobs the definition is stable and the records clearly distinguish replacements. On each job the lead has her usual access to the schedule. She decides whether to commit before anyone suggests a check. On one job the data will be available in time. She uses the familiar calculation and commits to the report. On the other, even an instant calculation would come too late. She asks whether the source can deliver earlier or the recipient can use a later report. Reopening the definition on both jobs would have missed what mattered. Had the adviser suggested checking the time, we could still judge how she did it and what she did about the delay.
 
-Earlier records might show that she asked about late delivery whenever she had the schedule. In that case giving her access to the schedule restored an opportunity. To judge whether she learned to spot the risk herself, look for earlier work with comparable access and help. Observe her first attempt on a different job before asking what might have changed. The question itself could prompt her to look ([§4.3](https://fpf.tools/C.40.JD:4.3)).
+Earlier records might show that she asked about late delivery whenever she had the schedule. In that case giving her access to the schedule restored an opportunity. To judge whether she learned to spot the risk herself, look for earlier work with comparable access and help. The two later jobs show what she did with access. If a further comparison could distinguish remaining explanations, observe her first attempt on a different job before asking what might have changed. The question itself could prompt her to look ([§4.3](https://fpf.tools/C.40.JD:4.3)).
 
 #### C.40.JD:5.3 - Support several masteries in a company without centralising every judgement
 
@@ -61,5 +61,5 @@ The teams can share a way of requesting and interpreting specialist answers whil
 
 Now confidential material rules out a session for all four. May two pairs meet separately? If so, two sessions require four hours, and the reviews and existing work bring the total to eight. If each team must meet separately, the four sessions alone take eight hours and the total is twelve. Neither arrangement fits. Could the specialist use material cleared for all four in one session, leaving confidential judgements to the individual reviews? The original six hours suffice only if that material supports the common work and the individual reviews together fit the two remaining hours, for instance half an hour each as before. Otherwise find a different division, more time or a change to the commitments ([§4.5](https://fpf.tools/C.40.JD:4.5)).
 
-A specialist from outside the company can assess the estimates once consulted. Who noticed the need to ask? An adviser or an AI assistant might save time by selecting the promises to compare. The lead may still judge them correctly. To assess recognition, let the lead see the ordinary commitments before anyone singles out the pair ([§4.3](https://fpf.tools/C.40.JD:4.3)). This changes what the adviser should leave to the lead ([§4.5](https://fpf.tools/C.40.JD:4.5)).
+A specialist from outside the company can assess the estimates once consulted. Who noticed the need to ask? An adviser or an AI assistant might save time by selecting the promises to compare. The lead may still judge them correctly. A correct judgement on a selected pair leaves open whether the lead would have picked it. Look for that choice in the lead’s earlier handling of ordinary commitments. If the evidence is missing and recognition matters, observe how the lead handles ordinary commitments before anyone singles out a pair ([§4.3](https://fpf.tools/C.40.JD:4.3)). This changes what the adviser should leave to the lead ([§4.5](https://fpf.tools/C.40.JD:4.5)).
 

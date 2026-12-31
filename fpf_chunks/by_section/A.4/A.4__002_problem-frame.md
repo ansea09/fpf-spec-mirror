@@ -6,12 +6,12 @@ section_id: "A.4:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.4/A.4__002_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.4 — Compare a System's Intended Design with Its Operating Conditions"
   - "A.4:1 — Problem frame"
-line_start: 15647
-line_end: 15654
+line_start: 15818
+line_end: 15825
 dependencies:
   - "A.1"
   - "A.1.1"
@@ -30,7 +30,7 @@ keywords:
 
 ### A.4:1 - Problem frame
 
-**Use this when** a decision depends on whether an independently identified System's operation matches a selected design account, and that comparison is unresolved. The account may state an intended operating condition, required result or predicted behavior. Select the account edition and its operative comparison criterion before diagnosing a discrepancy or choosing a change.
+**Use this when** you need to establish whether an independently identified System’s operation matches a design account, or to choose how to establish that. The account may state an intended operating condition, required result or predicted behavior. To choose an acceptance rule, compare the errors the alternatives would allow (§4, step 2). To change what gets measured or reported, check which findings must remain possible (§4.2). Select the account edition and its operative comparison criterion before diagnosing a discrepancy or choosing a change.
 
 The first useful result is a fit, a discrepancy or the missing/incomparable basis. An engineer can obtain that answer without starting an adaptation loop or changing the System or its design.
 

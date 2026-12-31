@@ -6,12 +6,12 @@ section_id: "C.39.SMS.MP:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS.MP/C.39.SMS.MP__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.39.SMS.MP — Decide Which Models to Supply and Whom to Teach"
   - "C.39.SMS.MP:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 99463
-line_end: 99470
+line_start: 99806
+line_end: 99813
 dependencies:
   - "C.22.1"
   - "C.3.3"
@@ -27,5 +27,5 @@ keywords:
 
 **Reserve as if you had to deliver.** Distinguish keeping help available from disclosing it. Even the timing of an offer can tell a learner where to look.
 
-**Preserve the catalogue.** After teaching, ask whether supplying a smaller part would let the group make a better revision of its own.
+**Preserve the catalogue.** After teaching, try leaving the group a step it can now perform. Follow its revision through to use. Can you offer less help and still meet the commitments, perhaps leaving the group more room to improve its own model (§4.2)?
 

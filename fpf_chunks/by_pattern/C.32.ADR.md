@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.ADR.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.ADR — Architecture Decision Record Projection"
-line_start: 92954
-line_end: 93177
+line_start: 93256
+line_end: 93479
 dependencies:
   - "A.10"
   - "A.15"
@@ -146,7 +146,7 @@ Use the following steps for the purposes the record must serve ([§4.1](https://
 5. For a comparison, record the alternatives actually considered and any [limits on the search](https://fpf.tools/C.32.PAD:4.1) that affect the conclusion. Distinguish a proposal that never reached review from one the reviewers rejected. Date later proposals separately and check the conditions for reopening the decision. If no comparison was needed for an adopted choice, explain what settled it. In a consultation, identify the alternatives still open and what else readers can propose.
 6. Carry the outcome that has been reached. A consultation can invite a choice among open options. For an adopted decision, identify the selected architecture option, bounded exception or supersession from PAD.
 7. Explain the rationale, consequences and accepted losses the reader needs to understand the decision. Include the trade-offs between architecture characteristics and the limits the design must respect.
-8. When the record guides implementation, state what the decision fixes and which choices remain with the developer. Take a proposed local change, or devise one by varying a choice the decision leaves open. Follow its effect on the required result and on anyone who depends on it. Keep the decision fixed and vary the circumstances to which a condition or exception might apply. Could the developer, using everything available, still mistake a prohibited change for a permitted one or lose a choice the decision allows? Make the distinction and any applicable exceptions available before that choice. For one implementation, trace its choices. If developers can vary the implementation, try a different one and show why the grounds suffice throughout the permitted range. Where teams choose independently, [establish compatibility](https://fpf.tools/C.31:4.1.1) across the choices they may combine, or identify where and when they must agree ([C.32.PAD §4](https://fpf.tools/C.32.PAD:4)).
+8. When the record guides implementation, state what the decision fixes and which choices remain with the developer. Take a proposed local change, or devise one by varying a choice the decision leaves open. Follow its effect on the required result and on anyone who depends on it. Keep the decision fixed and vary the circumstances to which a condition or exception might apply. For each variation, derive which changes are allowed from the decision and again from the record and the rules and facts the developer can use at that point. Check both ways for a prohibition lost or a permission withheld. If two circumstances still look alike but call for different rulings, identify what would distinguish them in time. Make the distinction and any applicable exceptions available before that choice. For one implementation, trace its choices. If developers can vary the implementation, try a different one and show why the grounds suffice throughout the permitted range. Where teams choose independently, [establish compatibility](https://fpf.tools/C.31:4.1.1) across the choices they may combine, or identify where and when they must agree ([C.32.PAD §4](https://fpf.tools/C.32.PAD:4)).
 9. Carry the confirmation, evaluation or violation-detection conditions needed by the decision's use. If the reader must detect a violation, follow a required effect or action to where a failure or omission could be distinguished from compliance (§8, `NoConfirmationPath`). Identify what the reader would need to inspect there. Use `C.32.ACE` for evaluation framing, `C.16` for measurement, `A.10` for a needed account of the sources and their use that a reviewer must be able to reconstruct, and `B.3`, `A.21` or the governance rule for the respective assurance, gate or authority claim. Preserve the support each claim requires.
 10. Carry the applicable publication and source-return boundaries. Use `E.24.PUB` for publication occurrences and audience availability, `E.17` when a source-backed face and source return are needed, and `C.30.AD` for architecture-description claims.
 11. State the current status. Identify any superseding decision and the conditions for updating the record that readers need. Preserve the history subject to the applicable archival policy.
@@ -190,9 +190,9 @@ When one decision changes another, use explicit supersession or amendment links.
 | Risk handled | How C.32.ADR handles it |
 |---|---|
 | Template-first writing | The record recovers actual decision content and status; a template helps only where its functions serve the reader. |
-| Publication-as-decision drift | The ADR projection cites the decision relation and remains a publication object. |
+| Publication-as-decision drift | For a proposal, show what remains open. For a decision in force, show which authorized act gave it effect. A signature on this record can serve that purpose where the rule so provides (§4). |
 | Architecture-copy drift | Architecture descriptions are cited through `C.30.AD`; the record carries only decision-relevant references. |
-| Method prose drift | Method-use instruction is typed through `A.15`, `E.8`, or `E.11.PUR` when live. |
+| Method prose drift | Show what the developers must do differently and which choices they keep (§4, step 8). Qualify the instruction through `A.15`, `E.8`, or `E.11.PUR` when live. |
 | History loss | Status and supersession are record functions; old records stay recoverable unless governed archival policy says otherwise. |
 | Software-only overread | ADR-like projection is generalized by section function and reader use, not by software tool convention. |
 
@@ -206,16 +206,16 @@ When one decision changes another, use explicit supersession or amendment links.
 | `CC-ADR-4` | For the stated use, can readers recover the question, status and any outcome reached, and the grounds, consequences, options, checks and update conditions they need? Can they tell what the decision fixes, which rules or commitments apply and what remains a proposal, including any suggestion by the writer? |
 | `CC-ADR-5` | When the record guides implementation, can developers recover what the decision fixes and what they can decide locally, including when another team can also make changes? For a prescribed method, can they identify who required it and under what authority? |
 | `CC-ADR-6` | Architecture descriptions, views, evidence, assurance, gate, method, work, and publication claims exit to their subject patterns. |
-| `CC-ADR-7` | The record does not create new candidate options, new architecture-description adequacy, or new evidence authority by prose. |
+| `CC-ADR-7` | Readers can tell options actually considered from new suggestions in the record. Describing an option does not establish the adequacy of its description or the authority of its evidence. |
 
 ### C.32.ADR:8 - Common Anti-Patterns and How to Avoid Them
 
 | Anti-pattern | Symptom | Repair |
 |---|---|---|
-| `BlankTemplateADR` | A template is filled with plausible prose but no PAD relation can be cited. | Develop or recover the decision content with `C.32.PAD`, using the same draft if useful. Publish its status rather than treating completed template fields as a made decision. |
+| `BlankTemplateADR` | A filled template leaves readers unable to tell what is proposed or what gives a reported decision its force. | Develop or recover the decision content with `C.32.PAD`, using the same draft if useful. Publish its status rather than treating completed template fields as a made decision. |
 | `ArchitectureDescriptionDump` | The ADR copies diagrams, views, or model text and the decision outcome is hard to find. | Keep the record small; cite architecture-description refs and restore decision outcome, rationale, consequences, and work effects. |
 | `OptionsInventedInRecord` | The ADR lists options that were not part of candidate synthesis or accepted decision basis. | Check which options informed the decision. Correct a false attribution in the record. Identify a later proposal as such. Reopen under the decision’s conditions and authority (C.32.PAD). |
-| `MethodInstructionHiddenInRationale` | A decision requires developers to change their practice, but the instruction is buried in rationale prose. | Record the prospective content through the exact plan, policy, commitment, permission, decision, responsibility, authority, or other direct relation that states it, with Method refs, intended Systems, expected structure effect, and readiness or gate exit. If no applicable predicate is admitted, return the missing governor; keep an unresolved application premise distinct. Do not manufacture a current assignment or performed Work. If performance later occurs, recover every performer's A.13 core and independently admit the Work under A.15.1; add F.6 only when precise assignment-bound attribution is current, and add only the other direct relations that independently obtain. |
+| `MethodInstructionHiddenInRationale` | A decision requires developers to change their practice, but the instruction is buried in rationale prose. | Where developers will look before making the change, state what they must do, when and what they can still choose (§4, step 8). Trace that instruction to the exact plan, policy, commitment, permission, decision, responsibility, authority, or other direct relation that states it, with Method refs, intended Systems, expected structure effect, and readiness or gate exit. If no applicable predicate is admitted, return the missing governor; keep an unresolved application premise distinct. Do not manufacture a current assignment or performed Work. If performance later occurs, recover every performer's A.13 core and independently admit the Work under A.15.1; add F.6 only when precise assignment-bound attribution is current, and add only the other direct relations that independently obtain. |
 | `NoConfirmationPath` | Future teams cannot tell whether the decision holds or has been violated. | Identify a required effect or action. Consider how it could fail, including through an omission. Trace where a reviewer could distinguish performance from failure and what evidence would be available there. Cite the applicable checks, limits, sources and any rule for amendment or supersession. Use the receiving evaluation or governance pattern. |
 | `PackageOrderAsGovernance` | The latest file by number is treated as active without explicit status or supersession. | Add package map or status fields; make active, proposed, superseded, and related relations explicit. |
 

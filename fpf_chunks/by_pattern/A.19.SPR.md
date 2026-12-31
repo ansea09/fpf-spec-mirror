@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.SPR.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19.SPR — Repair State and Status Wording"
-line_start: 40961
-line_end: 41213
+line_start: 41230
+line_end: 41482
 dependencies:
   - "A.10"
   - "A.16"
@@ -234,7 +234,7 @@ For replay, make the plan, item, intended performance, criterion, input facts, r
 
 **Before:** “The source posture is good.”
 
-**After:** “We need to qualify a TS-2 cold start at −15 °C. Edition E2 supported a sensor error bound of 0.8 °C at that temperature. Under E3 the range for that bound starts at −10 °C. For this release, check whether the particular unit has evidence from the new calibration method at −15 °C.” A.10.1:5.1 shows which units already have that evidence.
+**After:** “We need to qualify a TS-2 cold start at −15 °C. Edition E2 supported a sensor error bound of 0.8 °C at that temperature. Under E3 the range for that bound starts at −10 °C. For this release, check whether the particular unit has evidence from the new calibration method at −15 °C.” When a source changes, trace the altered claim to the uses that relied on it and check their present grounds (A.10.1 §4.1). In §5.1 of that pattern, even a unit with the same numerical bound can now depend on different evidence.
 
 When the decision relies on the earlier claim from E2, assess that claim’s currentness under B.3.4 using the premises and time limits that matter to this use. Preserve source and result identities when the receiving operation depends on them.
 
@@ -258,7 +258,7 @@ When the decision relies on the earlier claim from E2, assess that claim’s cur
 | `CC-A19SPR-6` | Source, evidence, assurance, publication, assignment state, work entry, gates, decisions, release or admission, and project records use the patterns or records that define or test those claims. |
 | `CC-A19SPR-7` | Source and publication patterns are not used as a general home for evidence, assurance, gate, Work, temporal, mathematical-lens, or project status. |
 | `CC-A19SPR-8` | A retained technical field names its item, possible values, and rule; it adds use, time, evidence, and blocked-inference fields only under their triggers. |
-| `CC-A19SPR-9` | A cold reader can say what the sentence is about, what it claims, and what to do or check next. Type-correct but opaque wording fails. |
+| `CC-A19SPR-9` | From the sentence and its context, using only the intended reader’s starting knowledge and accessible rules, recover the subject, the claim and what, if anything, follows for the next step. If another reading fits, compare its consequences (§4.1). Type-correct but opaque wording fails. |
 | `CC-A19SPR-10` | Corpus repair classifies each use; it never performs a blind global replacement of `posture`, `state`, `status`, or `readiness`. |
 
 ### A.19.SPR:7 - Common mistakes

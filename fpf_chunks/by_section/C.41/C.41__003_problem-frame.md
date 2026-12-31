@@ -6,12 +6,12 @@ section_id: "C.41:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41/C.41__003_problem-frame.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.41 — Select Checklist Questions for a Work Result"
   - "C.41:1 — Problem frame"
-line_start: 108733
-line_end: 108740
+line_start: 109076
+line_end: 109083
 dependencies:
   - "A.3.1"
   - "A.3.2"
@@ -25,9 +25,9 @@ keywords:
 
 ### C.41:1 - Problem frame
 
-**Use this when** a recurring omission matters to a work result and you are choosing, shortening or revising the questions that could expose it. For example, an organizer receives twenty cards, yet the exercise fails because one card uses an obsolete phrase. A developer demonstrates an import, yet no one asks what happens to existing data when parsing fails.
+**Use this when** you are choosing or revising the questions a checklist should ask about a work result, or deciding which questions you can drop. You may have a delivery to assess against agreed terms, a recurring omission to prevent or a risk you need to uncover before the first attempt. For example, an organizer receives twenty cards, yet the exercise fails because one card uses an obsolete phrase. A developer demonstrates an import, yet no one asks what happens to existing data when parsing fails.
 
-The Method selects a bounded question set for a stated use. Start with the intended work result and one omission that can prevent it. The first useful result is a small set of answerable questions, each connected to its subject, interpretation basis and practical contribution.
+The Method selects a bounded question set for a stated use. Start with what someone must establish about the result or be able to do with it. Read off what the agreement calls for, if there is one. To look for a missing question, try omitting something the user will need. Would the result still pass (§§4.1–4.2)? The first useful result is a small set of answerable questions, each connected to its subject, interpretation basis and practical contribution.
 
 Use a direct question when that settles the immediate difficulty. Use domain inquiry when nobody yet knows what characteristics would serve the work. Selection can reveal that missing contribution, but cannot replace it.
 

@@ -6,12 +6,12 @@ section_id: "A.1:5"
 section_title: "Archetypal Grounding (Worked Cases)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1/A.1__007_archetypal-grounding-worked-cases.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.1 — Recognize a Whole with Parts (U.Holon and Admitted Holon Kinds)"
   - "A.1:5 — Archetypal Grounding (Worked Cases)"
-line_start: 3390
-line_end: 3467
+line_start: 3551
+line_end: 3628
 dependencies:
   - "A.1.1"
   - "A.1.STM"
@@ -65,7 +65,7 @@ For the larger-assembly test, `CW-Install-1` is the case's governed plant-instal
 
 These facts supply one larger-assembly witness: CW-Install-1's conditions are satisfied and its construction preserves the pump as a constituent. Together with the identified candidate, components, assembly, reidentification rule, response of the whole, and acting eligibility, they establish the A.1 criterion for this illustrative `U.System` case. A classification evaluation given these inputs returns `true`; a separate C.2.1 assertion may state that result.
 
-Withhold the mass. If no other input settles compatibility and the facts still admit both answers about compatibility with any larger assembly, evaluation returns `unknown`. The pump has not changed. Now suppose only two configurations remain possible, one weighing 35 kg and the other 45 kg. Both available supports fit the known mounting pattern. One works only for loads of 30–40 kg and the other only for 40–50 kg. Both matched installations meet all remaining conditions. We can establish condition 6 before weighing the pump. If we can order only one support, we must distinguish the two masses before ordering ([§4.2.1](https://fpf.tools/A.1:4.2.1)).
+Withhold the mass. If no other input settles compatibility and the facts still admit both answers about compatibility with any larger assembly, evaluation returns `unknown`. The pump has not changed. Now suppose only two configurations remain possible, one weighing 35 kg and the other 45 kg. Both available supports fit the known mounting pattern. One works only for loads of 30–40 kg and the other only for 40–50 kg. Both matched installations meet all remaining conditions. We can establish condition 6 before weighing the pump. To guarantee a fit when ordering just one of these two supports, we must tell which configuration we have before committing to the order ([§4.2.1](https://fpf.tools/A.1:4.2.1)).
 
 Compare two repairs that restore exactly the same flow. Replacing S37 by the specified S38 preserves Pump #37 through the admitted maintenance phase. Replacing C37 ends its identity under this rule. The flow reading cannot settle which pump returned to service ([§4.2](https://fpf.tools/A.1:4.2)).
 

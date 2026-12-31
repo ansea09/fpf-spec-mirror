@@ -6,12 +6,12 @@ section_id: "E.24.UK:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.24.UK/E.24.UK__009_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.24.UK — U-kind Admission and Ontic Settlement"
   - "E.24.UK:7 — Conformance Checklist"
-line_start: 144490
-line_end: 144519
+line_start: 144946
+line_end: 144975
 dependencies:
   - "A.1.1"
   - "A.11"
@@ -50,7 +50,7 @@ keywords:
 | `CC-E24UK-2` | Durable membership follows the admitted kind's direct predicate and reference scheme; its extent contains exactly the independently identified candidates for which that predicate holds. |
 | `CC-E24UK-2a` | A C.3 local projection cites the durable predicate in its own `KindSignature` criterion and creates neither durable admission nor an automatic `U.SubkindOf` edge. |
 | `CC-E24UK-2b` | `E24UK-AR-UKIND-R5-01` retains U.Kind root admission through its C.3/C.3.1 candidate domain, operative membership condition, member/non-member boundary and continuity rule. E24-CO-UKIND-R19-01 independently returns direct subject-pattern use without an additional durable ontic; the original R5 decision remains provenance. Locality, spelling, scheme, declaration, extension, assertion and publication decide neither identity nor membership by themselves. |
-| `CC-E24UK-2c` | `U.SubkindOf` is admitted only through atomic decision `E24-CO-USUBKINDOF-R5-01` and its separate outputs `E24-OS-USUBKINDOF-R5-01` and `E24UK-AR-USUBKINDOF-R5-01`. It is a same-individual dependent kind under `U.Relation`; its occurrence has exact ordered kind participants and obtains only by exact criterion entailment or exhaustive evaluation over a deliberately closed finite domain. A hierarchy edge, sample, or assertion is not the occurrence. |
+| `CC-E24UK-2c` | `U.SubkindOf` is admitted only through atomic decision `E24-CO-USUBKINDOF-R5-01` and its separate outputs `E24-OS-USUBKINDOF-R5-01` and `E24UK-AR-USUBKINDOF-R5-01`. It is a same-individual dependent kind under `U.Relation`; its occurrence has exact ordered kind participants and obtains only by exact criterion entailment or exhaustive confirmation, on a deliberately closed finite domain, that every member of the first kind also belongs to the second under the aligned declarations. A hierarchy edge, sample, or assertion is not the occurrence. |
 | `CC-E24UK-3` | Every positive result cites the kind's direct membership, extent and branch-specific law and all eight admission conditions. Its shared decision either cites an accepted ontic the use needs, supplies a separately justified new ontic, or records direct use or bounded coordination with no additional durable ontic. A reconstructed RG result keeps its exact admission reference and by-value basis; test any newly needed coordination instead of inventing a sibling identifier. |
 | `CC-E24UK-3a` | Root `U.Relation` classifies only individuable obtaining relation occurrences. `A.6.REL` supplies the common discipline; each admitted direct or derived relation kind has a direct subject settlement for participant meanings, obtaining, applicability, and occurrence identity. An `A.6.RCD` local-claim or predicate-definition result does not count as kind admission; only a derived or primitive candidate that carries the proposed direct subject settlement can be tested by the E.24/E.24.UK admission rules. |
 | `CC-E24UK-3b` | A resolved claim-bearing decision episteme records exactly one typed `AdmissionDisposition` value — `root`, `same-individual-dependent`, `identity-dependent`, `reuse`, `local-kind`, or `reject` — and only the detail fields conditional on that value; it creates no project-side relation occurrence, and naming begins only after disposition. |

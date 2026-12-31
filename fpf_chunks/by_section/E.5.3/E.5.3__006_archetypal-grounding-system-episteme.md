@@ -6,12 +6,12 @@ section_id: "E.5.3:5"
 section_title: "Archetypal Grounding (System / Episteme)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.5.3/E.5.3__006_archetypal-grounding-system-episteme.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.5.3 — Unidirectional Dependency between FPF Families"
   - "E.5.3:5 — Archetypal Grounding (System / Episteme)"
-line_start: 120421
-line_end: 120428
+line_start: 120874
+line_end: 120881
 dependencies:
   - "E.4"
   - "E.5"
@@ -24,5 +24,5 @@ Follow the pump boundary rule and the assurance score from their definitions to 
 
 For each subject the checker needs the Core rule it checks. A guide that explains the system boundary or a change in the assurance score can rely directly on Core. Where the guide teaches the checker’s procedure, it needs that procedure too. Core readers must be able to interpret the rule without the guide or the checker.
 
-A guide teaches the boundary invariant from Core and links to a profile checker for practice. Readers can establish a boundary from the published rule with the checker unavailable. One exercise accepts any report satisfying a separately published format. Another generator can supply it if its report meets the acceptance conditions. A separate exercise requires a report signed by the named checker in the agreed format. A retained signed report can satisfy that exercise if it covers this case, edition and acceptance conditions, even after the checker closes. If the exercise commissions a new check or a fresh signature, establish whether the named checker or an accepted compatible edition can supply it when required. If the new check is unavailable, report which requirement can no longer be met and why. This can complete an inquiry about dependencies. When changing the exercise is part of your commission or standing duty, make a revision within your authority or take the proposal to those entitled to decide. Readers can continue to work from the Core definition. Recheck their explanation if its definition or the argument used to teach it changes.
+A guide teaches the boundary invariant from Core and links to a profile checker for practice. Readers can establish a boundary from the published rule with the checker unavailable. One exercise accepts any report satisfying a separately published format. Another generator can supply it if its report meets the acceptance conditions. A separate exercise requires a report signed by the named checker in the agreed format. A retained signed report can satisfy that exercise if it covers this case, edition and acceptance conditions, even after the checker closes. If the exercise commissions a new check or a fresh signature, establish whether the named checker or an accepted compatible edition can supply it when required. If the new check is unavailable, report which requirement can no longer be met and why. This can complete an inquiry about dependencies. When changing the exercise is part of your commission or standing duty, make a revision within your authority or take the proposal to those entitled to decide. Readers can continue to work from the Core definition. If the definition or the argument used to teach it changes, trace the boundary judgement again from the revised Core text and the installation facts. Check whether any step now requires the guide or checker.
 

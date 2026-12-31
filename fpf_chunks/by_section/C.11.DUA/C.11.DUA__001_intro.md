@@ -6,12 +6,12 @@ section_id: "C.11.DUA:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DUA/C.11.DUA__001_intro.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.11.DUA — Make Advice and Evidence Demands Worth Their Burden"
   - "C.11.DUA:intro — Intro"
-line_start: 65116
-line_end: 65125
+line_start: 65389
+line_end: 65398
 dependencies:
   - "A.10"
   - "B.5.2"
@@ -37,7 +37,7 @@ keywords:
 
 > **Tech name:** `DecisionUsefulAdvice`
 >
-> **Plain name:** make advice and evidence demands useful to the recipient's decision
+> **Plain name:** judge what advice or a request for evidence could help the recipient learn, decide or do, and at what cost
 >
 > **Type:** C-pattern
 >

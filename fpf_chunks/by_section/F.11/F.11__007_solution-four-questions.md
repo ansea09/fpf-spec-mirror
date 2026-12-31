@@ -6,12 +6,12 @@ section_id: "F.11:6"
 section_title: "Solution — four questions"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.11/F.11__007_solution-four-questions.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.11 — Distinguish Method, MethodDescription, Work and Outputs"
   - "F.11:6 — Solution — four questions"
-line_start: 149425
-line_end: 149452
+line_start: 149881
+line_end: 149908
 dependencies:
   - "A.13"
   - "A.15"
@@ -55,7 +55,7 @@ Name the episteme, the one admitted Method that is its exact `EntityOfConcern` a
 
 Several epistemes may each concern the same Method. One episteme may concern one admitted composite Method, while a document or publication may present several separately identified epistemes; one MethodDescription episteme never has several Methods as its `EntityOfConcern`.
 
-Saying that the episteme *describes* the Method is A.3.2's plain shorthand for this membership judgement. Approval remains a separate claim and is not evidence that Work occurred or succeeded.
+Saying that the episteme *describes* the Method is A.3.2's plain shorthand for this membership judgement. Approval is a separate claim. To use it as evidence of performance or success, establish what had to be shown for approval and whether those grounds held for the Work in question (F.10 §4.7).
 
 #### F.11:6.3 - Which Work occurred?
 

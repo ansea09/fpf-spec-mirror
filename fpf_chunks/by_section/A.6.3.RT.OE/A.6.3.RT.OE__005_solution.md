@@ -6,12 +6,12 @@ section_id: "A.6.3.RT.OE:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT.OE/A.6.3.RT.OE__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.6.3.RT.OE — Construct an Operative Expression"
   - "A.6.3.RT.OE:4 — Solution"
-line_start: 23003
-line_end: 23180
+line_start: 23174
+line_end: 23351
 dependencies:
   - "A.6.3.RT"
   - "B.5.RA"
@@ -26,7 +26,7 @@ keywords:
 
 ### A.6.3.RT.OE:4 - Solution
 
-Recover the next operation, prepare its participating parts under an available representation language, arrange them around the relation the operation needs, and try that operation. Use its success or failure to keep or repair the expression.
+Recover the next operation, prepare its participating parts under an available representation language, arrange them around the relation the operation needs, and work through the operation. Show how each step follows from the expression, givens and assumed skills. Repair any missing connection. A successful attempt may have used more than these supply.
 
 **What do I need to do, or what could I try? → Which parts would I use together? → How could I show their relation? → What else could this expression mean? → Try the operation. What can I now work out? → What should I keep or change for the next use?**
 
@@ -58,7 +58,7 @@ For each test, identify who can make it and when. If the effect arises directly 
 
 With no definite question yet, what could you try? Put two reports side by side, order events by their stated times, separate observation from interpretation or compare an aim with the available means. What might the arrangement let you distinguish?
 
-**Try an exchange.** In two accounts find expressions that seem to play the same part. Exchange just those. Is the new statement meaningful? Could it be true? Mark it as a conjecture or question. Which observation or experiment would distinguish the original claim from the new one? If the question itself is an achievement you want to explain, recover what the investigator could see before the arrangement suggested it (§§5.4, 5.6).
+**Try an exchange.** In two accounts find expressions that seem to play the same part. Exchange just those. Is the new statement meaningful? Could it be true? Mark it as a conjecture or question. Find a consequence on which they differ. Can the rules or existing evidence settle it? If an observation would help, what difference should it reveal? If the question itself is an achievement you want to explain, recover what the investigator could see before the arrangement suggested it (§§5.4, 5.6).
 
 A gap can reveal a missing observation. Two incompatible readings can expose two questions. If the form rules out an occurrence the source permits, find which part you had treated as a unit. Can you give each occurrence its own place while keeping its relation to the whole (§5.4)? Seek a missing premise when rearrangement cannot supply it.
 
@@ -104,7 +104,7 @@ A useful relation may require an intermediate expression. Expand a shorthand, in
 
 **What else will I learn?** Take two originals that would leave the same summary. Try each possible later report together with everything else the reader could know by then, including information available independently of the summary. When that same information can accompany either original, do both originals still allow exactly the same combinations? If they differ, keep a way to distinguish them. If they agree in every such comparison, the summary and the reader’s information determine the answer. With a finite list I can take any original compatible with both and work out what remains possible. I could prepare a table of those answers in advance. If I also need to detect a report contradicting the original, compare the cases where one original rules out the report and the other admits it. They too must remain distinguishable ([B.5.WN §5.5](https://fpf.tools/B.5.WN:5.5)).
 
-Check that the reader can actually recover the combinations in time. If only one decision matters, [a smaller record may suffice](https://fpf.tools/C.29.1:4.4). The combinations alone need not tell me how likely each one was. If I must show how I know, keep access to the evidence. The argument covers the features and reports I allowed for.
+Show how to obtain the combinations from the available entries and rules. Include the time to find and use them. If that time is unknown, state when the result would be timely. If only one decision matters, [a smaller record may suffice](https://fpf.tools/C.29.1:4.4). The combinations alone need not tell me how likely each one was. If I must show how I know, keep access to the evidence. The argument covers the features and reports I allowed for.
 
 ##### A.6.3.RT.OE:4.3.1 - Express and reconstruct a line of reasoning
 
@@ -124,7 +124,7 @@ At a change of branch, try carrying forward an assumption peculiar to the previo
 
 **Who sees the whole picture?** If several participants decide separately, try reading the account once for each of them. On each reading, keep only what that participant can use in time, including what they can recall or infer. Could two situations now look alike yet call for different actions under your proposed rules? Look for rules each can follow with their own information. Check that the resulting actions work **together** in every situation ([C.27.RTA:4.4](https://fpf.tools/C.27.RTA:4.4)). Giving the reader a joint view can hide the need for a message between participants.
 
-If the distinction would come too late, work back from [when a choice could still take effect](https://fpf.tools/C.27.RTA:4.4). Where could the participant first recover the distinction from this expression? Is the reader to discover the connection or follow one you supply? For discovery, make the evidence available in time and let the reader try before pointing out the connection. To help the reader follow it, move an available clue forward or give access to an earlier source. If necessary, change the work so the choice can wait. Read forward again, allowing time to notice, interpret and use what is available. In a retrospective account, showing an earlier event sooner to the reader cannot give the participant earlier knowledge of it.
+If the distinction would come too late, work back from [when a choice could still take effect](https://fpf.tools/C.27.RTA:4.4). Where could the participant first recover the distinction from this expression? Is the reader to discover the connection or follow one you supply? For discovery, set your hint aside. Show what could suggest the connection in time and how to investigate it with the assumed skills. In an exercise, give the reader that opportunity before pointing out the connection. To help the reader follow it, move an available clue forward or give access to an earlier source. If necessary, change the work so the choice can wait. Read forward again, allowing time to notice, interpret and use what is available. In a retrospective account, showing an earlier event sooner to the reader cannot give the participant earlier knowledge of it.
 
 | Form | What could disappear or slip into the reading? | How to construct and read back the expression |
 | --- | --- | --- |
@@ -148,7 +148,7 @@ Keep three questions separate. Can I recover the structure? Can I construct the 
 
 Read the prepared expression using the selected conventions. Compare its participating parts, grouping, ordering and reference with the source content.
 
-Pay attention to a relation conveyed by position, enclosure, adjacency, repetition or timing. Which inference would the reader draw from it? State its meaning when the convention does not already supply it (§§5.3, 5.5).
+Pay attention to a relation conveyed by position, enclosure, adjacency, repetition or timing. Which inferences do the conventions available to the reader warrant? State its meaning when the convention does not already supply it (§§5.3, 5.5).
 
 When a plausible alternative interpretation would change the operation, look for a continuation one reading permits and the other rules out. Try it in both directions. A comparison of the signs alone can miss a change in the work the reader may perform (§5.2).
 
@@ -156,7 +156,7 @@ When the expression is used as a replacement for another, A.6.3.RT compares the 
 
 #### A.6.3.RT.OE:4.5 - Perform the operation and repair the expression
 
-Perform the intended operation. Where did the expression help you see what to use together? If it hid a dependency, a scope or a reference, restore it. Missing distinction in the notation? Change the language. Missing premise or operation? Return to the subject Method.
+Perform the intended operation. At each step trace what you used together to the expression or an available rule or skill. Where did you have to supply something else? If it hid a dependency, a scope or a reference, restore it. Missing distinction in the notation? Change the language. Missing premise or operation? Return to the subject Method.
 
 **How can I stop working this out each time?** Change just the expression. What does it take to prepare it? Now keep it fixed and vary how you reason with it. Put the result of a recurring step where you can use it directly. Which change would make it mislead you? Can you [prepare the step](https://fpf.tools/C.39:4.3.4.4) while leaving that choice open?
 
@@ -186,15 +186,15 @@ This gives a construction for finite alternatives. Assign the forced choices fir
 
 **What must the early signal say?** Suppose the sender knows which report applies and can send any mark. The person choosing the question has only that mark to go on. Allow a fixed rule for choosing, including when to ask nothing. Only the chosen action can affect the continuation. The mark leaves no other trace. For any successful rule, send the choice itself. Reports leading to the same question can share a mark because the later rule never uses their separate marks. Distinct choices require different marks. So the fewest marks equal the fewest distinct choices in any successful assignment. Two arrangements can both work while neither lets us reconstruct the other ([MATH.2 §4.3.1](https://fpf.tools/MATH.2:4.3.1), §5.8 below). Reconsider the argument if the recipient knows something the sender lacks or the signal survives until the verdict.
 
-**Which part may disappear after use?** Try removing each proposed entry from the later record while keeping its earlier use. If a later group now has no common finish, trace the conflict back to what the user could still set down before losing that entry. For each possible entry in the shorter record, could the writer produce it from what they knew then? Check the entries we can keep together. Consider changing the question as well. Distinctions needed to interpret one reply may be immaterial for another.
+**Which part may disappear after use?** Try removing each proposed entry from the later record while keeping its earlier use. Then remove all the proposed omissions together and regroup the histories by what the user could still tell. If a later group now has no common finish, trace the conflict back to what the user could still set down before losing that entry. For each possible entry in the shorter record, could the writer produce it from what they knew then? Can the writer produce the whole retained record in time? Consider changing the question as well. Distinctions needed to interpret one reply may be immaterial for another.
 
 **When will the next question be known?** If it can be chosen later, try each permitted question on the surviving information. If the same earlier choice has to support them all, keep that choice fixed across these trials. Where any question about the original possibilities may be asked, use §4.3. With only some questions in scope, keep what distinguishes the answers we owe. A question that can already be answered may still require a separate performance.
 
-**What should come first?** Place the part that guides the early choice where the user can read and act on it before committing. Check whether the reader or tool can actually use a part before receiving the rest. Could the reader recover a result but lose the grounds for attributing the earlier choice? Could a cue bring the person back without the means to use the reply? [Arrange the return](https://fpf.tools/A.15.10:4.2) and the recovery of the missing relation separately (§5.8).
+**What should come first?** Place the part that guides the early choice where the user can read and act on it before committing. Stop the input there. From the rules for access and interpretation, establish what is already available to the reader or tool and whether it suffices to act in time. Could the reader recover a result but lose the grounds for attributing the earlier choice? Could a cue bring the person back without the means to use the reply? [Arrange the return](https://fpf.tools/A.15.10:4.2) and the recovery of the missing relation separately (§5.8).
 
 **Return to the choice.** Vary the rule and the record of what happened in turn. Can I recover the rule (A.3.2) and identify the situation in time? What must survive the next edit (C.40:4.11)? If I still lack a way to act, [start with the effect the expression would have to make possible](https://fpf.tools/C.39.INV:4.1). To develop a family of ways, use C.39:4.3.4. For how someone actually arrived at the expression, seek evidence of that work (A.3.1.MR).
 
-For each new inference, establish which rule of the subject warrants it. Keep those grounds with the conclusion (§5.1). A successful operation leaves another agent’s recovery (C.2.8), fluency and transfer to be assessed separately.
+For each new inference, establish which rule of the subject warrants it. Keep those grounds with the conclusion (§5.1). For another agent, derive what the expression makes recoverable with that agent’s assumed preparation (C.2.8). For actual fluency or transfer, use existing work first and seek another observation only if it could settle a remaining question.
 
 #### A.6.3.RT.OE:4.6 - Return the expression for its next use
 

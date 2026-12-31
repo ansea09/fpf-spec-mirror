@@ -6,12 +6,12 @@ section_id: "A.3.1.DR:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.DR/A.3.1.DR__010_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3.1.DR — Recover Method Contributions from Documentary Sources"
   - "A.3.1.DR:9 — Consequences"
-line_start: 11777
-line_end: 11782
+line_start: 11940
+line_end: 11945
 dependencies:
   - "A.3.1.MR"
   - "A.3.1.QM"
@@ -22,7 +22,7 @@ keywords:
 
 ### A.3.1.DR:9 - Consequences
 
-The package becomes selectively reusable while its provenance and the kinds of its contributions remain explicit. Later qualification can inspect one Method or account together with the dependencies that make its use meaningful.
+For a single instruction as well as a whole package, you can distinguish the rule a source supplies, the choice its author made for one case and the work left to you. Before shortening the account, check which choices the recipient can still justify when circumstances change (§4.1.2). Later qualification can inspect one Method or account with its sources and the support it needs.
 
 The cost is explicit kind and relation recovery. Important support, authority, or evidence conditions may become more visible than the source's headline procedure.
 

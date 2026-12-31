@@ -6,12 +6,12 @@ section_id: "D.4:2"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.4/D.4__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "D.4 — Ethical Mediation and Decision Use"
   - "D.4:2 — Solution"
-line_start: 114319
-line_end: 114433
+line_start: 114772
+line_end: 114886
 dependencies:
   - "A.1.CSD"
   - "A.10"
@@ -36,7 +36,7 @@ keywords:
 
 ### D.4:2 - Solution
 
-**Find out what creates the conflict.** For each affected party ask what they stand to gain or lose. Trace each effect to what someone would do or leave undone. If nobody has proposed a way forward, start with what it would take to honour each claim in turn. Where do those actions get in each other’s way? If the benefit and the harm arise from different features, try keeping the first and changing the second. If they depend on the same act, examine who can choose whether, when and to what extent it occurs. Follow the costs and risks to anyone who would take over the work. A change that moves the harm to someone else calls for a new comparison. [Follow the change from a proposed means to the contribution actually needed](https://fpf.tools/D.4:4.1).
+**Find out what creates the conflict.** For each affected party ask what they stand to gain or lose. Trace each effect to what someone would do or leave undone. If nobody has proposed a way forward, start with what it would take to honour each claim in turn. Where do those actions get in each other’s way? If the benefit and the harm arise from different features, try keeping the first and changing the second. If they depend on the same act, examine who can choose whether, when and to what extent it occurs. Follow the costs and risks to anyone who would take over the work. A change that moves the harm to someone else calls for a new comparison. To find another way to supply the needed contribution, trace the benefit and the harm back to the point where they meet (§2.1.1). [See how this changes a proposal to publish calendars](https://fpf.tools/D.4:4.1).
 
 Compare feasible alternatives under the stated value premises. What can the parties do on the terms in force? Which alternatives depend on a change to those terms? Give the warranted recommendation or decision and say which concerns it leaves unresolved. A short answer can complete this work.
 
@@ -68,7 +68,7 @@ For a standing rule, examine whom it would serve, turn away or keep waiting. Com
 
 **Whose objection could change the design?** Separate what the designers value, what the proposed arrangement actually supports and what people affected by it value. [Whose loss could the improvement hide?](https://fpf.tools/D.2:2) Include people who never use the service but whose opportunities or exposure it changes. Ask who could be missing from the answers. Where the proposal depends on a group’s cooperation, find out what it would take for them to contribute.
 
-For each group look separately for strong objections to a feature, even from a few people, and benefits many want to keep. Trace the reasons for both judgements. A single popularity score can hide a serious objection or fail to say which part of the service people want. Where the two depend on the same feature, vary the technical means and the terms of use separately and together. Before consulting anyone, trace who could learn of their involvement from an invitation or a reply. Find a permissible way for those who would gain, contribute or bear the loss to examine the change. Invite them to follow the proposed work up to the step they valued or objected to. Check whether they could still get the benefit and what would become of the objection. Where a trial is warranted, compare with what happens when they try it. If consultation is impossible, state whose views remain unknown and which duties remain. A reason to investigate gives neither a veto nor permission (§4.1).
+For each group look separately for strong objections to a feature, even from a few people, and benefits many want to keep. Trace the reasons for both judgements. A single popularity score can hide a serious objection or fail to say which part of the service people want. Where the two depend on the same feature, vary the technical means and the terms of use separately and together. Before consulting anyone, trace who could learn of their involvement from an invitation or a reply. Find a permissible way for those who would gain, contribute or bear the loss to examine the change. Trace the proposed work to the step they valued or objected to. Under its terms, could the benefit still reach them and would the disputed effect still occur? Use what they have already told you. Invite them to examine that step and give their own assessment. Honour their right to be heard even where the effect follows from the terms alone. Where a trial is warranted, compare with what happens when they try it. If consultation is impossible, state whose views remain unknown and which duties remain. A reason to investigate gives neither a veto nor permission (§4.1).
 
 **Would the remedy reach them?** Find out when the people at risk could still receive what they are owed. Allow for the time to carry out a correction, reach a decision, hear the objection and notice the loss. For each step find who could act and when. Work back from feasible times for the next step. Check that one schedule fits all the handovers and any other calls on those people. A strict deadline can leave no last permissible start (D.7 §4.2). For someone unable to complain, look for evidence independent of complaints, such as an unanswered request. Try arranging protection in advance wherever the need could become apparent too late. Include what approaching someone or correcting the loss could reveal. [Design the service and its protection together](https://fpf.tools/D.7:4) if getting a remedy depends on changing the work. Bring back the alternatives, what each would require and which claims, if any, they leave unmet. [Consider a remedy that would arrive too late](https://fpf.tools/D.4:4.1).
 

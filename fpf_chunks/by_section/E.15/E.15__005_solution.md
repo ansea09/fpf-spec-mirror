@@ -6,12 +6,12 @@ section_id: "E.15:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.15/E.15__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "E.15 — Pattern Change, Edition Continuity, and Impact Analysis"
   - "E.15:4 — Solution"
-line_start: 131153
-line_end: 131252
+line_start: 131614
+line_end: 131713
 dependencies:
   - "C.18"
   - "C.19"
@@ -92,7 +92,7 @@ Then test each probe against the candidate:
 * **retired:** an explicit decision removes it and states the affected use;
 * **lost or unresolved:** repair it or return it before claiming continuity.
 
-For text copied unchanged, identity can establish preservation of wording. To establish preservation of a working function, compare the reader's question, referents, conditions and available support before and after the move. A passage that still names the same operation can lead its new recipient to do a different job. For a deletion, compression, move or rewrite, follow each affected predecessor function to its destination or identify the loss.
+For text copied unchanged, identity can establish preservation of wording. To establish preservation of a working function, compare the reader's question, referents, conditions and available support before and after the move. A passage that still names the same operation can lead its new recipient to do a different job. For a deletion, compression, move or rewrite, follow each affected predecessor function to its destination. For any preparation covered by the continuity claim, show how someone who could obtain the result before can still obtain it on the required grounds. If a route disappears, check for another that works with that preparation. To establish loss, find a supported starting point where all adequate routes fail. Check separately for newly allowed errors and for a usable way to begin under the conditions the new edition promises.
 
 The independent inventory need not become a permanent row-by-row file when the receiving workflow needs only the verified candidate and aggregate result, but the inspection must be complete.
 
@@ -100,7 +100,7 @@ The independent inventory need not become a permanent row-by-row file when the r
 
 When advice or its premises change, recover the grounds at the practitioner’s point of choice. If they fall short, vary a condition the advice leaves open. Follow the effect on the recommendation and its uses. Select checks for the actual change and intended conclusion. A small Δ-0 repair may need one focused check. A Δ-2 or Δ-3 change may require semantic, ontological, consumer, source, preservation, or independent quality checks. Reuse a current check result when candidate, question, conclusion, and conditions are unchanged.
 
-After a material ontological or formal repair, read the **whole changed pattern** for what an intended practitioner can recover from the publication and its stated prerequisites. This author walkthrough supplies expert evidence. Obtain an actual reading under F.19 when its conditions require one.
+After a material ontological or formal repair, read the **whole changed pattern** for what an intended practitioner can recover from the publication and its stated prerequisites. In this expert reading, derive the affected steps as in §4.5. Mark anything supplied from the author’s private knowledge. Where actual reader performance matters, use F.19 to assess existing evidence and obtain a further reading if a consequential question about performance still calls for it or a separate commission requires it.
 
 Check whether readers can recover the situation, choice, grounds, limits and result from the publication and its stated prerequisites. Keep a term, formula or qualification when it helps them follow the reasoning or distinguish where it applies, even if they would take the same first step. Remove wording that adds nothing to that understanding or use.
 

@@ -6,12 +6,12 @@ section_id: "C.40.NP:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NP/C.40.NP__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.40.NP — Continue from a Result to New Attainable Problems"
   - "C.40.NP:4 — Solution"
-line_start: 108549
-line_end: 108592
+line_start: 108892
+line_end: 108935
 dependencies:
   - "C.18"
   - "C.19"
@@ -32,7 +32,7 @@ keywords:
 
 *What can I now do, notice or explain? Where did I need that before? What had to be supplied for me? What would become possible if I could obtain it myself? Which part is worth attempting now?*
 
-Recover what made the result possible. Distinguish an operation someone can perform again, an explanation they can use to draw another inference and a favourable circumstance they may never have again. What ended with the job? Keep the means of trying again where warranted (C.40.OP). Reconsider the result under changed conditions, including support (C.40.RQ). If you use what you obtained to ask a different question, [what do the old grounds still establish](https://fpf.tools/C.39.QR:4.5)? If another practitioner is to continue the work, [arrange a first use from which both sides can learn](https://fpf.tools/C.40.NP:4.3).
+Recover what made the result possible. Distinguish an operation someone can perform again, an explanation they can use to draw another inference and a favourable circumstance they may never have again. What ended with the job? Keep the means of trying again where warranted (C.40.OP). Reconsider the result under changed conditions, including support (C.40.RQ). If you use what you obtained to ask a different question, [what do the old grounds still establish](https://fpf.tools/C.39.QR:4.5)? For a successor, trace a possible next step from the material and means they will have. Where the work calls for it, [arrange a first use from which both sides can learn](https://fpf.tools/C.40.NP:4.3).
 
 #### C.40.NP:4.2 - Construct the next worthwhile attainable problem
 
@@ -54,13 +54,13 @@ To find a newly possible offer, take the jobs one new way supports. For each ear
 
 **Can someone else choose the next problem?** Trace an idea back to what prompted it. Who noticed a limitation, raised the question, chose what to vary and judged the result? How much of that choice did the assignment or the available help already make ([§5.1](https://fpf.tools/C.40.NP:5.1))? [Change what the partner contributes](https://fpf.tools/Library.Reference:7.3.3.1). What can the successor still question or change?
 
-If the same help supplies both the warning and the remedy, separate them. Make the evidence available while leaving the remedy open. To examine whether successors can spot the need themselves, leave the choice of what to examine open too. Keep essential protection. If a warning cannot be withheld, seek evidence from before it. Without such evidence a warning that selects the comparison leaves credit for that choice open. [Reconsider the division of work](https://fpf.tools/C.36.RP:4.4) when the ability belongs to the partners together.
+If the same help supplies both the warning and the remedy, separate them. Work out what the available evidence could reveal before the warning and what choices the warning still leaves open. To credit successors with spotting the need, look first for their own earlier choices. If a further observation matters, leave them both the choice of what to examine and the choice of remedy. Keep essential protection. If a warning cannot be withheld, seek evidence from before it. Without such evidence a warning that selects the comparison leaves credit for that choice open. [Reconsider the division of work](https://fpf.tools/C.36.RP:4.4) when the ability belongs to the partners together.
 
 **Who else might want to try or change the method?** Trace what people generate, pass on, reconstruct, use, select and retain (C.36). Who encounters the difficulty in their own work? Who could bring the practice into question and secure a hearing for a different approach? Inside one workplace the person who assigns the work and the person colleagues consult can differ. Follow both routes. Across workplaces ask what would make an attempt worthwhile to each participant. Establish willingness, terms of access and ability to contribute. If a contribution is voluntary, what can still be tried if it is declined? A common employer or formal membership is unnecessary.
 
 **What should come back from the first use?** Give the practitioner access to the reasoning, the alternatives it distinguishes and the conditions on which the choice depends. Agree what they can try in their own work and what they may share afterwards. [Follow the attempt](https://fpf.tools/C.36.RP:4.5). For a surprising failure, a reasoned objection or a useful variant, recover which decision changed and which conditions differed. Could the earlier method have worked under the new conditions? Would the variant still help under the old ones? Where possible change one condition at a time. When several changed together, keep rival explanations open and derive a comparison on which their predictions differ.
 
-Return the failure or the variant with the grounds for the difference to people who could revise the method and to those who might use it. If disclosure is restricted, what comparison could they still make from permitted material? Try the revised account on work that needs the disputed choice. Decide which condition to teach, which alternative to retain and which unanswered question is now attainable ([§4.2](https://fpf.tools/C.40.NP:4.2), [§5.2](https://fpf.tools/C.40.NP:5.2)). Establish separately who can [sustain the practice](https://fpf.tools/C.36.RP:4.6). Use C.36.MC for a claim about the practice in a community.
+Return the failure or the variant with the grounds for the difference to people who could revise the method and to those who might use it. If disclosure is restricted, what comparison could they still make from permitted material? Use the revised account to derive what the practitioner may choose in each of the disputed circumstances, with the evidence available there. Which choices are still open? Decide which condition to teach, which alternative to retain and which unanswered question is now attainable ([§4.2](https://fpf.tools/C.40.NP:4.2), [§5.2](https://fpf.tools/C.40.NP:5.2)). Establish separately who can [sustain the practice](https://fpf.tools/C.36.RP:4.6). Use C.36.MC for a claim about the practice in a community.
 
 #### C.40.NP:4.4 - Distinguish reuse, recursion and growth
 

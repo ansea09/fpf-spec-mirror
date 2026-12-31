@@ -6,12 +6,12 @@ section_id: "B.5.MPC.IC:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC.IC/B.5.MPC.IC__012_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.MPC.IC — Choose Indications and Commands for a Required Physical Effect"
   - "B.5.MPC.IC:11 — SoTA-Echoing"
-line_start: 54093
-line_end: 54100
+line_start: 54362
+line_end: 54369
 dependencies:
   - "B.5.MPC"
   - "B.5.MPC.R"

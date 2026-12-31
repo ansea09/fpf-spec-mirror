@@ -6,12 +6,12 @@ section_id: "C.30.ASV:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.30.ASV/C.30.ASV__008_conformance-checklist.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.30.ASV — Architecture Structural View Adequacy (ASV)"
   - "C.30.ASV:7 — Conformance Checklist"
-line_start: 84529
-line_end: 84548
+line_start: 84829
+line_end: 84848
 dependencies:
   - "A.1"
   - "A.10"
@@ -74,12 +74,12 @@ keywords:
 | **CC-ASV-5 Lost structure.** | The view makes any hidden or lost structure relevant to its intended use recoverable. A use with no relevant omission needs no invented loss. | Identify the loss and recover what the decision requires, or limit use to what remains warranted (§4.7). |
 | **CC-ASV-6 Correspondence.** | Cross-view use rests on a warranted correspondence claim or independently established obtaining relation. Ordinary prose can state that claim; shared packaging or graph adjacency alone cannot supply its basis. | Add a correspondence claim or direct relation, or stop at a single-view statement without a cross-view consistency claim. |
 | **CC-ASV-7 No representation or publication collapse.** | A diagram, model, table, dashboard, generated relation graph, ADR, publication occurrence, form, or carrier is kept separate from the view episteme and selected structure. | Identify the description and any representation or publication objects needed by the use. Use C.29 when a mathematical representation or transfer needs its construction; use E.24.PUB for the publication occurrence, form and carrier. Claim `U.View` only when E.17.0 conformance obtains. |
-| **CC-ASV-8 No single-view architecture.** | If a decision uses an architecture view, it names the affected structures and views, not only one favored diagram. | Add affected structure and view refs, or narrow the decision to the single view's admissible use. |
+| **CC-ASV-8 No single-view architecture.** | If a decision uses an architecture view, it names the affected structures and views, not only one favored diagram. | Follow the proposed decision through those structures. Check whether the views support the conclusion together (§4.8). Add the references needed or limit the decision to what the view supports. |
 | **CC-ASV-9 No proof overread.** | The view does not stand in for empirical grounding, evidence, safety proof, causal proof, gate decision, or work record; each such claim needs the basis required by its pattern. | Use `EpistemeEmpiricalGroundingRelation` for grounding, `A.10` for bounded source-to-use reliance, `G.6` for citable provenance paths, `B.3` only for named assurance, `A.20` for internal-constraint validity, `A.21` for gate decisions, `C.28` for causal support, and the applicable safety or Work pattern for its result; mark an unsupported claim as such. Do not add more ASV fields as a substitute. |
 | **CC-ASV-10 Relation or correspondence record named by value.** | Every cross-reference names the kind, claim, relation, or record: selected structure, structure kind, viewpoint, conformance occurrence, correspondence claim or relation, allocation record, bridge record, evidence relation, publication relation when publication is at issue, interface specification, or applicable record kind named by value. | Replace the ambiguous reference with the object that carries the claim, or split the sentence into separate objects. |
 | **CC-ASV-11 Source return.** | When compression, extraction, coarsening, evidence reuse, publication, or many-to-many allocation hides distinctions on which the intended use relies, `SourceReturnCondition` is present. | State when to return and resolve the distinction in time for the affected use. Otherwise narrow that use. |
 | **CC-ASV-12 Architecture-name recovery.** | When `<X>Architecture` carries a technical claim, its selected structure, structure kind, relation or claim must be recoverable. | Repair the phrase in ordinary wording or a triage note if needed. Keep an already clear name or ordinary prose; word shape alone supplies no ontology. |
-| **CC-ASV-13 Useful action.** | The repair leaves an admissible architecture move: inspect, split, relate, downgrade, generate candidates, state a structural description or view, add correspondence, add source return, use the applicable pattern, or stop. | Restore one move, or classify the phrase as reduced-use cue, quote-only wording, blocked transfer, or incomplete rewrite. |
+| **CC-ASV-13 Useful action.** | The repair leaves an admissible architecture move: inspect, split, relate, downgrade, generate candidates, state a structural description or view, add correspondence, add source return, use the applicable pattern, or stop. | Try that move on the original question (§4.8). State what it can establish and what remains open. If none is warranted, classify the phrase as reduced-use cue, quote-only wording, blocked transfer, or incomplete rewrite. |
 
 For a Method-architecture use, check that the selected questions in §4.5a recover the affected Method, its relations and the consequence of a changed condition. A calculation and a domain claim used to extend its application retain their separate premises and limits; state which uses must be reconsidered if either loses its basis. Keep allocation and Work facts under their own rules. When orientation carries a claim, apply A.22:4.3a to its named structure and representation convention.
 

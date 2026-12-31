@@ -6,12 +6,12 @@ section_id: "F.2:6"
 section_title: "Solution — three mental moves"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.2/F.2__007_solution-three-mental-moves.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.2 — Source-Local Term Harvesting & Normalisation"
   - "F.2:6 — Solution — three mental moves"
-line_start: 145988
-line_end: 146007
+line_start: 146444
+line_end: 146463
 dependencies:
   - "A.11"
   - "A.7"
@@ -43,7 +43,7 @@ Name the source and edition, locate the passages that support the meaning, and r
 
 Ask: **“How does this source express the meaning?”**
 
-Choose the LNF with minimal editing and explain the LocalSenseClaim. When the receiving use needs an additional label, keep the Tech designation in the source's idiom; add a Plain designation when it helps the intended reader recover the same meaning. Preserve meaningful head nouns and modifiers. To test a shorter explanation, put it back into a source rule and its exceptions. Look for a case the short wording would now admit or rule out. Restore any lost condition and try again. Include a source-grounded equation, obligation or kind criterion when it is part of that meaning. Establishing a factual instance, performance, obligation or classification remains a separate claim under its direct pattern.
+Choose the LNF with minimal editing and explain the LocalSenseClaim. When the receiving use needs an additional label, keep the Tech designation in the source's idiom; where the Tech wording presupposes unfamiliar knowledge, use familiar terms for the same action, relation or object in the Plain designation. Preserve meaningful head nouns and modifiers. To test a shorter explanation, put it back into a source rule and its exceptions. Check both directions. Under the same assumptions, does each version still warrant the other's conclusions throughout the required range? A case admitted by just one defeats that comparison. Restore any lost condition and try again. Include a source-grounded equation, obligation or kind criterion when it is part of that meaning. Establishing a factual instance, performance, obligation or classification remains a separate claim under its direct pattern.
 
 #### F.2:6.3 - Move C — Fence the result
 

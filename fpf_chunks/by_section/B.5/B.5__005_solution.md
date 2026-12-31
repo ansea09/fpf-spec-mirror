@@ -6,12 +6,12 @@ section_id: "B.5:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5/B.5__005_solution.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5 — Choose the Next Reasoning Contribution (Canonical Reasoning Cycle)"
   - "B.5:4 — Solution"
-line_start: 52200
-line_end: 52410
+line_start: 52469
+line_end: 52679
 dependencies:
   - "A.10"
   - "B.5.1"
@@ -175,7 +175,7 @@ What would another practitioner have to establish afresh to use the result? Show
 
 Start from what the whole must supply. Trace each contribution from where it was established to where the whole needs it. What could change it on the way? For a conserved quantity over a common interval, account for everything that enters, returns, accumulates or leaves across the chosen boundary. Total input equals total output plus the change in storage. Isolate the unknown term and establish which other terms can be measured or bounded (§5.11).
 
-A name can suffice for identification. Use the field name, its type or both where they determine which rule applies, what to measure or how far the conclusion travels. E.7:4.1 tests which inference the peer can recover from the explanation.
+A name can suffice for identification. Use the field name, its type or both where they determine which rule applies, what to measure or how far the conclusion travels. With the example set aside, derive the needed inference from the explanation and what the intended practitioner already knows. Use E.7:4.1 to decide which step to illustrate.
 
 **Recover the argument needed for that use.** Begin with the conclusion or proposed change the receiver needs to understand. B.5.RA develops both the main reason for the result and the local transitions needed to use it.
 
@@ -231,5 +231,5 @@ Use [A.15.9][fpf-a15-9-ref] for a result from another practice. Establish what t
 
 **Who made the choice?** Trace a decisive step back from the result actually used. Who proposed that question? Who could adopt it? Which choices had the author of the model or program already made, which did the running service make, and which did the recipient make using its answer? Compare the contribution requested of each participant with what they did on that occasion (A.15.1). If you need to establish that the work was performed under a particular assignment, use F.6 after identifying the work. An acceptable result can leave the source of an inference unknown (§5.4).
 
-Whose capability are we assessing? At the scale the commission specifies, derive the capability from the later work. What must that team, service or individual be able to understand, construct, criticize or arrange with the help available then? If several ways of providing the result would satisfy the commission, determine which could have produced the evidence you have. What would distinguish them? To assess independent judgement, leave the choice open under the permitted assistance. Examine the first attempt before a hint supplies the question or the operation (§§5.1–2, 5.4, [HCD.12 §4.2](https://fpf.tools/HCD.12:4.2)).
+Whose capability are we assessing? At the scale the commission specifies, derive what the later work requires. What must that team, service or individual be able to understand, construct, criticize or arrange with the help available then? If several ways of providing the result would satisfy the commission, determine which could have produced the evidence you have. What would distinguish them? For independent judgement, identify any choice the task or the help already settles. Look for evidence of what the performer chose before a hint supplied the question or the operation. If their ability is still at issue, observe an attempt that leaves that choice open under the permitted assistance (§§5.1–2, 5.4, [HCD.12 §4.2](https://fpf.tools/HCD.12:4.2)).
 

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.2.0.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.5.2.0 — Question Form for Entering Abduction (U.AbductivePrompt)"
-line_start: 56808
-line_end: 57046
+line_start: 57077
+line_end: 57315
 dependencies:
   - "A.16"
   - "A.16.0"
@@ -162,12 +162,12 @@ The pattern admits several prompt species while keeping the explanatory question
 - `CC-B.5.2.0-7` Before restarting an inquiry, or reusing its prompt after a change in wording, scope or motivating grounds that may affect the question or account, the user **SHALL** apply §4.2.1–4.2.2 to establish the affected continuity and entry conditions. Already established identity and unaffected grounds remain reusable while their basis holds; comparing another rival with an unchanged prompt requires no new continuity assessment.
 
 ### B.5.2.0:8 - Common Anti-Patterns and How to Avoid Them
-- **Prompt equals hypothesis.** Keep the prompt distinct from the abductive output.
+- **Prompt equals hypothesis.** Set aside the proposed explanation. What still needs explaining, for which subjects and under what conditions? Check whether the wording has ruled out a rival without grounds (§§4.2.1, 17).
 - **A choice disguised as abduction.** Recover the explanatory question, if one exists; send the probe, action or acquisition choice to its Method.
-- **Route amnesia.** A cue-derived prompt loses the early route provenance that explains why it entered here.
+- **Route amnesia.** Trace the question back to what prompted it. Which observation, inference or opportunity made it worth asking? Preserve the grounds actually used and what investigators can obtain through a permitted channel (§14.3).
 
 ### B.5.2.0:9 - Consequences
-The benefit is a common entry criterion for cue clarification, abductive comparison and later return to the inquiry. The cost is distinguishing the question from its account when either changes; a new form, file or question identifier is unnecessary when the existing publication makes that distinction recoverable.
+Investigators can tell when a cue still needs clarification, when there is enough to compare explanations and what to reopen if the grounds change (§§4.2, 16–17). The cost is distinguishing the question from its account when either changes; a new form, file or question identifier is unnecessary when the existing publication makes that distinction recoverable.
 
 ### B.5.2.0:10 - Rationale
 A typed prompt lets a preserved cue contribute its explanatory question to `B.5.2` while retaining the grounds that made the question worth asking.
@@ -238,7 +238,7 @@ A prompt account states what is being asked and why, while leaving the answer op
 The motivating provenance is part of prompt admission. Preserve the cue, witness or route actually used. If access is restricted, a permitted summary or reference can supply the grounds the investigator needs. If the investigator cannot obtain the necessary grounds, state what this prevents. Keep the original account distinct from what the investigator can use now.
 
 #### B.5.2.0:14.4 - Check prompt against silent promotion
-What conclusion would a reader take as settled? Preserve any actual assertion and assess it on its grounds. Where the evidence still leaves rival answers open, state the question separately and retain the grounds for reopening it (§4.2.2).
+What would have to be true for the question to arise as worded? Separate what the account asserts from what the question takes for granted. If a rival explanation fits the evidence but cannot answer the question because it denies that assumption, establish the assumption or reopen it (§17). Preserve any actual assertion and assess it on its grounds. Where the evidence still leaves rival answers open, state the question separately and retain the grounds for reopening it (§4.2.2).
 
 ### B.5.2.0:15 - Species boundary reminders
 
@@ -254,7 +254,7 @@ Entry into `B.5.2` requires a question explicit enough to compare potential expl
 
 Determine what a missing contrast or witness prevents. If it leaves the explanatory question or other membership conditions unrecoverable, `U.AbductivePrompt` membership is not established. If the account meets those conditions but lacks grounds for entry now, retain the account with that current-use limit under §4.2.2.
 
-A common failure mode is drift from cue -> prompt -> hypothesis without anyone naming the boundary crossings. `B.5.2.0` blocks that drift by keeping the prompt package distinct from both the earlier cue pack and the downstream prime hypothesis.
+To check a proposed transition, recover what raised the question, what remains unexplained and which answer, if any, the author now endorses. Compare the stated grounds with what that endorsement requires. `B.5.2.0` establishes when comparison can begin. For a preference among rival explanations, look for the comparison itself (B.5.2 §§4.2–4.4).
 
 ### B.5.2.0:17 - Scope, rival-set, and comparative-validity discipline
 

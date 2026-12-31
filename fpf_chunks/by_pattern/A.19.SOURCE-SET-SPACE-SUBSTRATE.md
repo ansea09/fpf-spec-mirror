@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.SOURCE-SET-SPACE-SUBSTRATE.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.19.SOURCE-SET-SPACE-SUBSTRATE — Source-Set and Search/Outcome-Space Substrate"
-line_start: 41214
-line_end: 41618
+line_start: 41483
+line_end: 41887
 dependencies:
   - "A.0"
   - "A.15.7"
@@ -221,8 +221,8 @@ When declaring one substrate-bearing line, proceed in this order:
    When joining several views, match entries through the underlying participants and how each entry was derived. Respect shared sources and restrictions on reuse. If the correspondence was lost, retain every jointly possible matching. If no consistent matching exists, recheck the assumptions and data before drawing a conclusion. A conclusion shared by all surviving matchings can settle the use even when the pairing is unknown.
 2. **Recover the space refs.** Point `SearchSpaceRef` and `OutcomeSpaceRef` to the declared spaces for the choices or descriptors used in search and the results used in judgement. If either declaration is missing, construct it first (A.19 §0). For §1, the order of tests can be varied while the durations on two workloads are the results to compare.
 3. **Choose the ref-to-ref relation kind.** Declare `sameDeclaredSpaceAs` when both references resolve to the same A.19 space by value, and `distinctDeclaredSpaceFrom` when their defining contents establish distinct values. If that identity question is unresolved, retain the uncertainty rather than inferring difference from two declarations.
-4. **State the source-to-outcome relation.** Follow the calculation, simulation or trial from the chosen inputs to the reported outcome. For a proposal, construct that step from the observations or predictions the comparison needs. Match outcomes to their sources and conditions. For durations, identify the start and finish events on each workload. To attribute a difference to the procedure, compare the same workloads under comparable conditions or justify how you account for other influences. Without that basis, report what happened in each run. For incomplete observations establish what is still bounded. Evidence that the work was unfinished at a known cutoff gives a lower bound on its duration. A missing reply alone can also reflect a delivery failure. Distinguish a prediction from an observation of the same quantity. Give direction, mode, and carrier. If one named `OutcomeMapRef` or another declared interpretive qualifier carries the relation, cite that qualifier. Otherwise state the relation definition or supplying operation in prose.
-5. **State the qualifications.** Identify the loss, model or metric dependence, transition dependence, uncertainty, adaptation or refresh limit that affects the use. A transparency claim needs a basis. Retain every material condition; use a primary token when useful for indexing or required by a selected interface.
+4. **State the source-to-outcome relation.** Follow the calculation, simulation or trial from the chosen inputs to the reported outcome. For a proposal, construct that step from the observations or predictions the comparison needs. Match outcomes to their sources and conditions. To attribute a difference to the choice under study, trace what else could affect the outcome. Compare under conditions that keep those influences the same or justify how you account for them. Otherwise limit the claim to what the observations establish. For a duration comparison, identify the start and finish events and check which procedures ran on the same workloads. For incomplete observations establish what is still bounded. Evidence that the work was unfinished at a known cutoff gives a lower bound on its duration. A missing reply alone can also reflect a delivery failure. Distinguish a prediction from an observation of the same quantity. Give direction, mode, and carrier. If one named `OutcomeMapRef` or another declared interpretive qualifier carries the relation, cite that qualifier. Otherwise state the relation definition or supplying operation in prose.
+5. **State the qualifications.** Identify the loss, model or metric dependence, transition dependence, uncertainty, adaptation or refresh limit that affects the use. For a claim of transparency, hold the reported outcomes fixed. Could a different source assignment, model or allowed error change the conclusion the recipient draws from them? Establish why the conclusion survives the possibilities left open, or state the limitation. Retain every material condition; use a primary token when useful for indexing or required by a selected interface.
 6. **Add only needed fields.** Add composition, derived-view, base-palette, metric, transition, or bridge qualifiers only when the case depends on them.
 7. **Run the boundary check.** If the line starts deciding publication metadata, shortlist identity, live candidate policy, enactment policy, or interpretive-view organization, stop and apply the pattern that governs that question.
 
@@ -324,11 +324,11 @@ DistanceDefRef          = ArchiveNeighborhoodDistance@ed=4
 SpaceMetricRef          = ArchiveNeighborhoodMetric@ed=4
 ```
 
-The archive identifies the candidate members, and both space references resolve to the same declared `CharacteristicSpace`. The descriptor map and metric let the reader assess coverage by those members under the specified neighborhood rule. To rule out filling a gap, establish what excludes every candidate that could fill it. Use the allowed edits or transition rule to work back from the missing behaviour to possible preceding candidates (§4.8). Include several edits if the search permits them. If selection determines which parents can undergo those changes, follow the choices that actually enable them (C.40 §4.8.3). Check whether any such route starts from the available material. Include all the parents an edit needs and establish whether they can be available together. If every possible starting candidate has a property that the gap excludes and all available changes preserve it, even repeated use of those changes cannot fill the gap.
+The archive identifies the candidate members, and both space references resolve to the same declared `CharacteristicSpace`. The descriptor map and metric let the reader assess coverage by those members under the specified neighborhood rule. To rule out filling a gap, establish what excludes every candidate that could fill it. Use the allowed edits or transition rule to work back from the missing behaviour to possible preceding candidates (§4.5, step 1). Use §4.8 to identify any transition rule the claim relies on. Include several edits if the search permits them. If selection determines which parents can undergo those changes, follow the choices that actually enable them (C.40 §4.8.3). Check whether any such route starts from the available material. Include all the parents an edit needs and establish whether they can be available together. If every possible starting candidate has a property that the gap excludes and all available changes preserve it, even repeated use of those changes cannot fill the gap.
 
 #### A.19.SOURCE-SET-SPACE-SUBSTRATE:5.2 - Episteme
 
-In `TraditionComparisonSpace@ed=3` keep a profile unless another covers at least the same techniques with at most as many prerequisites and improves at least one of the two.
+When search and use favour different properties, check whether eliminating an alternative during search could discard the best outcome for the user (§4.5). Here the search compares techniques and prerequisites. The team wants to compare the effects of adopting them. In `TraditionComparisonSpace@ed=3` keep a profile unless another covers at least the same techniques with at most as many prerequisites and improves at least one of the two.
 
 
 ```text
@@ -389,7 +389,7 @@ Apply these declaration checks to the claims and qualifiers used:
 | `CC-A19SS-7` | If `DescriptorMapRef` or `DistanceDefRef` is active, does the text say they realize or qualify the relation rather than replace the space ref? | The descriptor map or distance definition is treated as if it were the declared search-side or outcome-side space. | Re-state the docking rule and keep the two space refs visible. |
 | `CC-A19SS-8` | Does the line stay out of publication and policy work? | The prose starts deciding shortlist identity, selector outcome, shipping closure, or live-pool/enactment policy. | Split the line and move those downstream decisions to their governing patterns. |
 | `CC-A19SS-9` | Can the account establish the substrate claim needed by the use without inventing facts? | A required source identity, space resolution, relation or material qualification remains unsupported. | Return the recovered components and the missing basis; withhold the complete claim and only uses that depend on that gap. |
-| `CC-A19SS-10` | Could a cold reader take the next declaration step from this line without surrounding memo help? | The line still speaks only in umbrella words such as `space`, `projection`, or `portfolio`, and the reader cannot tell what to fill next. | Use the declaration sequence in §4.5 and recover the needed content from §4.2 before reuse. |
+| `CC-A19SS-10` | Using only this line, its accessible references and the intended reader’s starting knowledge, identify the next declaration step in §4.5. What supplies its inputs or identifies what is missing? | The line still speaks only in umbrella words such as `space`, `projection`, or `portfolio`, and the reader cannot tell what to fill next. | Use the declaration sequence in §4.5 and recover the needed content from §4.2 before reuse. |
 | `CC-A19SS-11` | When the next question is interpretive-view, publication, or policy, is the next governing pattern explicit? | The text fails to distinguish substrate declaration, interpretation, publication and policy decisions, so the reader cannot tell where to continue. | Separate the claims and use the corresponding alternative in §0. |
 | `CC-A19SS-12` | Does the use claim only the breadth its declared posture and qualifiers license? | The prose implies universal geometric closure or one universal heavy-qualification story, but the declared posture or qualifiers stay narrower, uncertain, learned/adaptive, or case-bound. | Narrow the claim or add the missing posture/interpretive qualifiers that make the broader claim honest. |
 
@@ -402,20 +402,20 @@ Apply these declaration checks to the claims and qualifiers used:
 | Letting `DescriptorMapRef` stand in for the whole substrate | A descriptor map is distinct from the declared space and its uses. | State the docking rule and keep the space refs visible. |
 | Making `SourceSetComposition` or `DerivedViewKind` mandatory in every line | The line fabricates composition or derivation where none exists. | Keep them conditional. |
 | Publishing with bare `portfolio` language | `portfolio` blurs retained-set, selected-set, and posture talk. | Use declared source-set and outcome metadata instead. |
-| Treating all distortion as one bridge story | Not every qualified relation is bridge-mediated. | State the posture. |
+| Attributing every limitation to a bridge | The choice of model or metric, for instance, can affect the conclusion within one space. | Trace the outcome back to the operation that produced it. State which conclusions depend on each assumption and what the available evidence warrants (§4.5, steps 4–5). |
 | Letting `G.5` or `G.10` sound like the substrate itself | Publication metadata then replaces substrate semantics. | Keep publication as downstream use of the substrate. |
 
 ### A.19.SOURCE-SET-SPACE-SUBSTRATE:9 - Consequences
 
 **Benefits**
 
-- Readers can see what the line is acting on, what spaces it distinguishes, what relation is declared between the two space refs, and what outcome load it claims.
+- Readers can tell which alternatives the search covered, whether search and assessment use the same space and how candidates relate to outcomes. They can check how far a comparison extends beyond the retained set (§4.5).
 - The source and space declaration can be reused for representation, selector-result declaration and publication.
 - Heavier qualifiers such as declared map refs, metrics, transitions, and bridge-loss notes remain usable without being forced into every initial declaration.
 
 **Trade-offs**
 
-- The line must expose one relation and one posture instead of hiding them in umbrella prose.
+- Even when both uses share one space, the account must explain how the candidates give rise to the outcomes and state all limitations that matter to the use.
 - Some cases that used to look "simple" will expose uncertainty or loss that now needs to be declared.
 - Neighboring interpretive-view or publication patterns may need to be read as companions rather than assumed from local shorthand.
 

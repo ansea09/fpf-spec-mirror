@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.3 — Transformer Quartet: Distinguish Work, Performer, Method and Method Description"
-line_start: 10577
-line_end: 10804
+line_start: 10740
+line_end: 10967
 dependencies:
   - "A.10"
   - "A.12-A.15"
@@ -35,7 +35,7 @@ keywords:
 
 ### A.3:1 - Intent
 
-Use this pattern to distinguish a performed Work occurrence from its performer, enacted Method and any relied-on MethodDescription. Recover the A.13 basis of the System or Systems credited at the scale of the claimed work. A.15.1 independently admits the dated Work with its enacted Method. Use F.6 when the account also needs precise assignment-bound attribution. Add MethodDescription, capability, work-to-change, evidence or aggregation claims only when the receiving use relies on them.
+Use this pattern to distinguish a performed Work occurrence from its performer, enacted Method and any relied-on MethodDescription. Recover the A.13 basis of the System or Systems credited at the scale of the claimed work. A.15.1 independently admits the dated Work with its enacted Method. Use F.6 when the account also needs precise assignment-bound attribution. Add MethodDescription, capability, work-to-change, evidence or aggregation claims only when the receiving use relies on them. To tell who chose the method, or which choices a replacement would have to make, follow the work back to what each performer was given (§5.5).
 
 The **Transformer Quartet** keeps those object families distinct; it does not require every change claim or Work assertion to name all four. A.3.4 independently identifies an actual bounded change. That result alone establishes no acting System, agency, assignment, Method or Work. A.2, A.15.1 and C.2.1 define the neighboring objects; A.7 preserves their distinctions and A.10 governs evidence use.
 
@@ -68,7 +68,7 @@ Shorthand such as “actor,” “process” or “blueprint” can hide these d
 
 ### A.3:5 - Solution — The Transformer Quartet
 
-If you have only a process box or a log entry, ask who put it there and on what occasion. Read the legend or the recording rule. The box might prescribe a step, show what usually happens or report a particular event. An entry can record a plan. Follow an instruction to the choices it gives the performer (A.3.1.DR). Follow an event record back to what triggered it. Could a different participant have produced the same trace? Follow the contribution you want to attribute to the point where the accounts would differ, and look for evidence there. Could the same entry appear after someone issued a command that the machine never carried out? Look at the machine’s response before crediting it with the work (§5.5). For work enactment, A.3 distinguishes four objects: the performer or performers at the scale of the work, with their assignment basis, a MethodDescription edition when the use relies on one, the enacted Method, and the dated Work. Another independently grounded actor-side claim uses only the participants and relations required by its direct governing pattern. These distinctions qualify that acting-side claim; they are not occurrence conditions for every `U.Transformation`.
+If you have only a process box or a log entry, ask who put it there and on what occasion. Read the legend or the recording rule. The box might prescribe a step, show what usually happens or report a particular event. An entry can record a plan. Follow an instruction to the choices it gives the performer (A.3.1.DR). Follow an event record back to what triggered it. Could a different participant have produced the same trace? Follow the contribution you want to attribute to the point where the accounts would differ, and look for evidence there. Could the entry follow a request even if the work never took place? Trace what the proposed performer contributed beyond receipt of the request (§5.5). For a machine, check which response the signal actually records (§6.1). For work enactment, A.3 distinguishes four objects: the performer or performers at the scale of the work, with their assignment basis, a MethodDescription edition when the use relies on one, the enacted Method, and the dated Work. Another independently grounded actor-side claim uses only the participants and relations required by its direct governing pattern. These distinctions qualify that acting-side claim; they are not occurrence conditions for every `U.Transformation`.
 
 #### A.3:5.1 - The four anchors (terms & types)
 
@@ -112,7 +112,7 @@ For work on oneself, use the A.12 reflexive split only after two distinct intern
 * One Work individual admitted under `U.Work` has its own governed temporal extent and performer basis under A.13/A.15.1. Use F.6 with the same obtaining assignment only when precise assignment-bound attribution is claimed; an assertion or description may designate those facts, but is not the occurrence.
 * When a work-to-change claim is current, identify the world-side Work under A.15.1, the actual change under A.3.4, and the exact direct relation between them. A formal ordering boundary or natural change remains under A.3.4 without a work-facing inference.
 
-#### A.3:5.5 - Evidence Graph Referring
+#### A.3:5.5 - Evidence for performance, choice of method and replacement
 
 An assertion or description episteme about one Work occurrence makes recoverable the enacted Method and the A.13 basis of the System or Systems to which it attributes the performance. An account that identifies the service performing the Work can leave members’ contributions unresolved. Cite an obtaining F.6 relation for a claimed assignment-bound attribution and a MethodDescription edition only when the receiving use depends on it. Logs, observations, provenance, evidence, and their carriers remain separately related under their direct owners; neither the assertion nor a carrier or output produced by the performer is the Work occurrence or self-certifying evidence for it or its effects.
 

@@ -6,12 +6,12 @@ section_id: "C.22.2:9"
 section_title: "Goldilocks and Set-Return Docking"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.22.2/C.22.2__010_goldilocks-and-set-return-docking.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.22.2 — ProblemCard"
   - "C.22.2:9 — Goldilocks and Set-Return Docking"
-line_start: 72440
-line_end: 72464
+line_start: 72717
+line_end: 72741
 dependencies:
   - "A.10"
   - "A.15"
@@ -60,7 +60,7 @@ keywords:
 
 Use a Goldilocks interpretation only when a declared search or learning policy seeks a problem of suitable difficulty for current capability. Explain that fit through the applicable characteristics, constraints and comparison or retention rule. It supplies neither a universal readiness score nor a new problem kind.
 
-A Goldilocks, stepping-stone, or archive-derived problem is represented by its source-set reference, selection or retention criterion, and current next use, not by one difficulty, priority, or readiness score.
+Explain how the problem fits the learner’s or searcher’s present capabilities or what further work it could make possible (§14). For a problem drawn from a set, also preserve the source-set reference and the selection or retention criterion. State the next use. A score alone leaves these grounds open.
 
 `ProblemCard` carries only the problem-side readiness fields and relation references:
 

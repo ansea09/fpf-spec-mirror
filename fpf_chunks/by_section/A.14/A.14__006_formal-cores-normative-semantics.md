@@ -6,12 +6,12 @@ section_id: "A.14:5"
 section_title: "Formal cores (normative semantics)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.14/A.14__006_formal-cores-normative-semantics.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.14 — Mereology: Components, Portions, Aspects & Phases"
   - "A.14:5 — Formal cores (normative semantics)"
-line_start: 33430
-line_end: 33525
+line_start: 33697
+line_end: 33792
 dependencies:
   - "A.1"
   - "A.15"
@@ -73,7 +73,7 @@ Several expressions of one episteme can have different text lengths, pagination 
 * **POR‑4 (Kind integrity).** x and y must share the same **measure kind** and **unit** (or a declared conversion).
 * **POR‑5 (Boundary compatibility).** For physical wholes, the whole’s boundary encloses the union of its portions; cross‑boundary “leaks” are interactions, not portions.
 
-Check POR-2 separately for the chosen measure: additivity alone supplies only non-strict monotonicity. One sufficient case is an admitted disjoint decomposition `y = x ⊔ r` with finite `μ(y)` and positive `μ(x)` and `μ(r)`; additivity then gives strict dominance.
+Check POR-2 separately for the chosen measure. For an admitted disjoint decomposition `y = x ⊔ r` under POR-3, `μ(y) = μ(x) + μ(r)`. A nonnegative remainder gives `μ(x) ≤ μ(y)`. If `μ(y)` is finite and both terms are positive, this proves `0 < μ(x) < μ(y)`. Where the decomposition is unavailable, justify the comparison separately.
 
 If a proposed proper part has zero measure or the same measure as the whole, use a measure that distinguishes the portion and remainder, or retain the separately justified part relation under its own pattern.
 
@@ -81,7 +81,7 @@ If a proposed proper part has zero measure or the same measure as the whole, use
 
 - ✔ A 5 kg region of a 20 kg billet — PortionOf while the region and billet are admitted holons within that boundary.
 - ✔ Take two such disjoint regions of the same billet. If their union is also admitted as a holon and part of the billet, its mass is 10 kg. It meets POR‑2.
-- ✔ “The report text rendered on pages 1–10” — measure the span within the selected expression under fixed pagination or a separately established token count. Use PortionOf when the span and whole text are independently admitted holons and satisfy the same-content, measure and boundary rules.
+- ✔ “The report text rendered on pages 1–10” — measure the span within the selected expression under fixed pagination. For a count in tokens, segment the whole once and assign each token to one span under a common boundary rule. Use PortionOf when the span and whole text are independently admitted holons and satisfy the same-content, measure and boundary rules.
 - ✘ “The pump module of the plant” as an integrated structural part — use **ComponentOf** for that claim, not PortionOf.
 - ✘ “The Methods section of the paper” as a conceptual part of its argument — use **ConstituentOf** for that claim, not PortionOf.
 

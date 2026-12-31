@@ -6,12 +6,12 @@ section_id: "F.14:10"
 section_title: "Worked cases"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.14/F.14__011_worked-cases.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "F.14 — Anti-Explosion Control for System-Role and Status Name Families"
   - "F.14:10 — Worked cases"
-line_start: 150494
-line_end: 150563
+line_start: 150950
+line_end: 151019
 dependencies:
   - "A.10"
   - "A.15.1"
@@ -101,7 +101,7 @@ Result:
 
 A plant team uses `Operator` for one local system-role kind. An access-control team uses `Operator` for one permission grouping. Recover both independently under their direct patterns; neither spelling nor organizational proximity makes them one value.
 
-If each expression serves its local readers at no greater total cost than the alternatives, keep both for those uses. Otherwise apply F.8 to the local choice. Where readers encounter both meanings, test the instructions they will use. For example, use the duty rule and shift list to find who should respond and the access policy and relevant assignments to find who may open the file. Even when the same person qualifies, can readers recover the grounds they need for each answer? Try a change to one assignment that the other rules permit. If a cross-local naming use needs a semantic correspondence, resolve the two exact F.17 `SchemeSenseCell` endpoints and test the proposed F.9 relation. Cite a Bridge only when its predicate obtains, then state the use direction, rule, tolerated loss, polarity, and reliance separately.
+Where readers encounter both meanings, follow the instructions they will use before deciding to keep both names. For example, use the duty rule and shift list to find who should respond and the access policy and relevant assignments to find who may open the file. Even when the same person qualifies, check that each instruction leads to its own rule. Try changing one assignment if the other rules permit. Keep both names in their local uses if they still make the required distinctions and cost no more over the combined uses, counting shared costs once (§4). Otherwise apply F.8 to the choices still open. If a cross-local naming use needs a semantic correspondence, resolve the two exact F.17 `SchemeSenseCell` endpoints and test the proposed F.9 relation. Cite a Bridge only when its predicate obtains, then state the use direction, rule, tolerated loss, polarity, and reliance separately.
 
 A Bridge, NameCard, cell, or row imports no access permission as `U.SystemRoleAssignment`, capability, authority, or performed Work. Publish an F.17 row only when the public or durable reuse threshold independently holds.
 

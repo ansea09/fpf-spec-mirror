@@ -6,12 +6,12 @@ section_id: "B.2.3:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.2.3/B.2.3__002_use-this-when.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "B.2.3 — Meta-Holon Transition With Episteme Result"
   - "B.2.3:0 — Use This When"
-line_start: 50017
-line_end: 50038
+line_start: 50286
+line_end: 50307
 dependencies:
   - "A.1"
   - "A.10"
@@ -46,7 +46,7 @@ Keep grounding, viewpoint, view, publication, source use, representation, eviden
 
 **What goes wrong if missed.** A catalogue, literature review, dashboard, model repository, or vocabulary is called a new theory without claim-graph reidentification; or a new episteme whole is treated as a pile of publications.
 
-**What this buys.** The practitioner can recognize B.2's candidate as an episteme under C.2.1 and distinguish that result from its publication, use, and assurance claims.
+**What this buys.** You can find which premises and interpretation the recipient needs for a conclusion and what a shorter account must keep when those premises change (§4.1). You can also test whether B.2’s candidate constitutes one episteme under A.1 and C.2.1. Publication, use and assurance need their own grounds.
 
 **Not this pattern when.**
 

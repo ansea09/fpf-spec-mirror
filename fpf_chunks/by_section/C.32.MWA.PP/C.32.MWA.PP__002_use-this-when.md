@@ -6,12 +6,12 @@ section_id: "C.32.MWA.PP:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.PP/C.32.MWA.PP__002_use-this-when.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.32.MWA.PP — Construct and Compare Method Performance and Provision Arrangements"
   - "C.32.MWA.PP:0 — Use This When"
-line_start: 91062
-line_end: 91097
+line_start: 91364
+line_end: 91399
 dependencies:
   - "A.3.1.MI"
   - "A.3.1.QM"
@@ -29,7 +29,7 @@ Should I learn to do this myself, change how I work or use a service? A speciali
 
 Start with what the practice must enable its recipients to obtain or maintain. If several outcomes are due, establish which must hold together and when. Follow the needed contributions to the Methods, performers and support that could provide them. Consider competence, time, equipment, evidence, permission and access where they affect this work. For one feasible arrangement, show how the contributions can meet those conditions together. To compare proposed arrangements, trace their differences through to the recipients. To [develop another arrangement](https://fpf.tools/C.32.MWA.PP:4.5), try changing one connection. Who else could supply a contribution? How else could it reach the next operation? What does that enable or rule out?
 
-**How much must we find out before we intervene?** Changing who does the work can remove a need for diagnosis or make evidence disappear. [Work out who will still need help and what it will take to reach them](https://fpf.tools/C.32.MWA.PP:4.7.3). If those requirements already hold under a routine assignment, use it.
+**How much must we find out before we intervene?** Changing who does the work can remove a need for diagnosis or make evidence disappear. [Work out who will still need help and what it will take to reach them](https://fpf.tools/C.32.MWA.PP:4.7.3). Use a routine assignment if it suffices. If you also owe an explanation of the difficulty, find out which evidence you need to obtain before the intervention (§4.7.3).
 
 **What can we hand over and still put right?** [Start with a change that could matter](https://fpf.tools/C.32.MWA.PP:4.5.1). For an existing service, [which tasks could we give up together](https://fpf.tools/C.32.MWA.TR:4.4) and still be able to notice, question and correct a result? Changing the division can also change who can start something together when the work goes well.
 

@@ -6,12 +6,12 @@ section_id: "D.5:4"
 section_title: "Causal Fairness Boundary"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.5/D.5__007_causal-fairness-boundary.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "D.5 — Bias Audit and Ethical Assurance"
   - "D.5:4 — Causal Fairness Boundary"
-line_start: 114745
-line_end: 114754
+line_start: 115198
+line_end: 115207
 dependencies:
   - "A.10"
   - "B.3"
@@ -30,7 +30,7 @@ keywords:
 
 ### D.5:4 - Causal Fairness Boundary
 
-Compare outcomes recorded for different groups to describe an association. For an interventional claim, compare how outcomes would be distributed under the proposed action and the alternative in question, such as changing a rule or leaving it in force. A counterfactual claim about these very applicants also needs grounds for relating what happened to them to what would have happened under the change. Two accounts can agree on the rates under both rules while disagreeing on who would gain. Spell out which comparison the fairness claim requires. C.28 supplies the causal-use question, rung, estimand, separate support components, common-threat result, and `CausalUseSupportResultRef`. D.5 keeps the bias/fairness audit and its conclusion.
+Compare outcomes recorded for different groups to describe an association. For an interventional claim, compare how outcomes would be distributed under the proposed action and the alternative in question, such as changing a rule or leaving it in force. For a counterfactual claim about the same people or cases, explain how the evidence and assumptions connect what actually happened to what would have happened to them under the alternative. Two accounts can agree on the rates under both rules while disagreeing on who would gain. Spell out which comparison the fairness claim requires. C.28 supplies the causal-use question, rung, estimand, separate support components, common-threat result, and `CausalUseSupportResultRef`. D.5 keeps the bias/fairness audit and its conclusion.
 
 When counterfactual fairness is consequential, reusable, published, or used for assurance, the cited C.28 components expose the additional counterfactual-identifiability assumptions required for that question. If the audit relies on an estimated fairness result, they also expose the estimate and its estimation-consistency result. Missing identification or consistency lowers the C.28 result to `bounded` or `unsupported`; more of the same data does not repair either gap.
 

@@ -6,12 +6,12 @@ section_id: "A.22.CGUS:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.22.CGUS/A.22.CGUS__011_consequences.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "A.22.CGUS — Which Continuations Are Available? — Constraint-Governed Unfolding Structure (CGUS)"
   - "A.22.CGUS:9 — Consequences"
-line_start: 46480
-line_end: 46485
+line_start: 46749
+line_end: 46754
 dependencies:
   - "A.10"
   - "A.15"
@@ -45,7 +45,7 @@ keywords:
 
 ### A.22.CGUS:9 - Consequences
 
-CGUS preserves the usefulness of a route-shaped explanation without making it a workflow. Ordinary use is cheap: decision, alternatives, conditions, facts, result, and stop. Formal use costs more because structure identity, CGUS membership, the case result, and any description or neighboring claim must remain separately checkable.
+A displayed path can suggest a continuation. Work back from the result to what it needs and check which alternatives the available means and conditions allow (§4.1). One feasible way can settle existence. To promise a choice in time, show how the chooser can recognise and take a suitable way. A complete list needs coverage of the alternatives. Formal qualification adds separate checks of structure identity and membership (§4.2).
 
-This separation prevents a changed fact from reidentifying a stable structure and prevents a missing publication, evidence, or assurance value from erasing a useful ordinary answer.
+A new case finding can change which continuation is available while the structure stays the same (§4.5). Missing evidence leaves open the answers that depend on it. Retain independently supported conclusions even when a separate publication or assurance claim is unresolved.
 

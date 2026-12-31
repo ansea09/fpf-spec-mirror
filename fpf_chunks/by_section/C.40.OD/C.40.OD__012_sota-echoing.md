@@ -6,12 +6,12 @@ section_id: "C.40.OD:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OD/C.40.OD__012_sota-echoing.md"
-commit_sha: "4434196b18f2b8cd50da334ec143d8f2ce0be2ed"
+commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
 heading_path:
   - "C.40.OD — Construct and Continue Open-Ended Development"
   - "C.40.OD:11 — SoTA-Echoing"
-line_start: 107893
-line_end: 107910
+line_start: 108236
+line_end: 108253
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.CD"
@@ -26,7 +26,7 @@ keywords:
 
 **When is the existing combination enough?** C.32.MWA.PP compares arrangements for doing and supporting work. C.40.CU develops a reproducible use from an observed response. The relevant disciplines supply the research, learning, engineering and organisational methods. If these already explain how to obtain the result and continue from it, use that explanation.
 
-**What changes when the means of development must themselves grow?** Ask who will recognise the next difficulty, formulate the question and construct a way to address it. This can change the present division of work (§§4.2–4.4). C.40.JD develops the working method and the performer together, including what a provider supplies. C.40.NP returns from an achieved result to the next problem. Together these allow us to revise a successful arrangement when the intended continuation remains out of reach. If the provider changes, [derive what must be reassigned](https://fpf.tools/C.40.JD:4.4) before counting the service as restored (§4.4). When the result is good, [what would establish a gain in capability](https://fpf.tools/C.40.JD:5.2)? [What could a successor now take on](https://fpf.tools/C.40.NP:5.1)? Extra work to reconstruct these connections pays off when a different answer would change what we arrange now or what we can still obtain later.
+**What changes when the means of development must themselves grow?** Ask who will recognise the next difficulty, formulate the question and construct a way to address it. This can change the present division of work (§§4.2–4.4). C.40.JD develops the working method and the performer together, including what a provider supplies. C.40.NP returns from an achieved result to the next problem. Together these allow us to revise a successful arrangement when the intended continuation remains out of reach. If the provider changes, [derive what must be reassigned](https://fpf.tools/C.40.JD:4.4) before counting the service as restored (§4.4). To investigate a gain in capability, [compare what the performer could do before and after with comparable help](https://fpf.tools/C.40.JD:4.3) ([worked comparison](https://fpf.tools/C.40.JD:5.2)). To find what a successor could now take on, [trace the gain to a step previously out of reach or examine what the successful way depended on](https://fpf.tools/C.40.NP:4.2) ([worked continuation](https://fpf.tools/C.40.NP:5.1)). Extra work to reconstruct these connections pays off when a different answer would change what we arrange now or what we can still obtain later.
 
 **Adapt** [Rebecca Peters’s comparison of operating models, CIPD, 9 July 2024](https://www.cipd.org/uk/views-and-insights/thought-leadership/insight/transforming-operating-models), especially Figure 1. Joint provision can reduce duplication. Local provision can respond to circumstances the common service misses. In §4.4 vary what is shared and who makes the decisions. Include the coordination work a mixed arrangement adds. Reconsider the split when the same request brings the same answer but the people who need it no longer get to ask (§5.2).
 
