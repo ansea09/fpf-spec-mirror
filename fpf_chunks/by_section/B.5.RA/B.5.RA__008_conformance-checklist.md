@@ -6,12 +6,12 @@ section_id: "B.5.RA:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RA/B.5.RA__008_conformance-checklist.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "B.5.RA — Recover an Argument for Use"
   - "B.5.RA:7 — Conformance Checklist"
-line_start: 54920
-line_end: 54937
+line_start: 54977
+line_end: 54994
 dependencies:
   - "B.5"
   - "B.5.MPC"

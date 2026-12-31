@@ -6,12 +6,12 @@ section_id: "C.27:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.27/C.27__013_sota-echoing.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.27 — Temporal Claim Adequacy: State Readings, Temporal Trends, and Intervention-Sensitive Change"
   - "C.27:11 — SoTA-Echoing"
-line_start: 76496
-line_end: 76525
+line_start: 76560
+line_end: 76589
 dependencies:
   - "A.10"
   - "A.3.3"

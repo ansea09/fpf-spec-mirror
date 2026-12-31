@@ -6,12 +6,12 @@ section_id: "G.Core:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/G.Core/G.Core__010_consequences.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "G.Core — Discipline SoTA Kit Invariants, Defaults and Refresh Triggers (Part G)"
   - "G.Core:9 — Consequences"
-line_start: 155148
-line_end: 155155
+line_start: 155985
+line_end: 155992
 dependencies:
   - "A.15.3"
   - "A.19"

@@ -6,12 +6,12 @@ section_id: "C.40.NP:End"
 section_title: "C.40.NP:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.NP/C.40.NP__014_c-40-np-end.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.40.NP — Continue from a Result to New Attainable Problems"
   - "C.40.NP:End — C.40.NP:End"
-line_start: 109009
-line_end: 109010
+line_start: 109178
+line_end: 109179
 dependencies:
   - "C.18"
   - "C.19"

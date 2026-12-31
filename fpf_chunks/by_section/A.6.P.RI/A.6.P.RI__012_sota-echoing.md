@@ -6,12 +6,12 @@ section_id: "A.6.P.RI:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.P.RI/A.6.P.RI__012_sota-echoing.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.6.P.RI — Recover Agent-Relative References for Action"
   - "A.6.P.RI:11 — SoTA-Echoing"
-line_start: 25460
-line_end: 25471
+line_start: 25517
+line_end: 25528
 dependencies:
   - "A.6.3.RT"
   - "A.6.4"

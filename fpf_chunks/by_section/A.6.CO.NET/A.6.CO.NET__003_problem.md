@@ -6,12 +6,12 @@ section_id: "A.6.CO.NET:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO.NET/A.6.CO.NET__003_problem.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.6.CO.NET — Design an Offer Through a Group or Intermediary"
   - "A.6.CO.NET:2 — Problem"
-line_start: 18664
-line_end: 18667
+line_start: 18673
+line_end: 18676
 dependencies:
   - "A.6.C"
   - "A.6.CO"

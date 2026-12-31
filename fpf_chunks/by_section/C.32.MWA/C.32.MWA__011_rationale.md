@@ -6,12 +6,12 @@ section_id: "C.32.MWA:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA/C.32.MWA__011_rationale.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.32.MWA — Synthesize an Architecture Account of Methods and Their Use"
   - "C.32.MWA:10 — Rationale"
-line_start: 91169
-line_end: 91174
+line_start: 91235
+line_end: 91240
 dependencies:
   - "A.13"
   - "A.15.1"

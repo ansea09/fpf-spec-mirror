@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.40.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.40 — Develop Branching Search from Reusable Material"
-line_start: 102927
-line_end: 105115
+line_start: 103070
+line_end: 105274
 dependencies:
   - "C.11"
   - "C.18"
@@ -148,6 +148,22 @@ Lower and incomparable scores cannot help here. Higher scores already have to pr
 ##### C.40:4.2.8 - Which trial next?
 
 If equal A readings always imply equal B readings of the same unknown, each A reading determines its B reading (C.39.SMS §4.3.1). Can we get A and derive B in time at no greater cost than B alone? With other effects equal, that makes A sufficient for every decision B could inform. If B alone supplies material for variation, reconsider both and their combinations (C.19 §4.2, C.11). See §5.15 for a measurement that removes a choice.
+
+**What must we record before handing over the investigation?** The next investigator may have to question an assumption that made today’s observations sufficient. Keep the observations and reopen that assumption. Which explanations still fit? If none do, check the evidence and the remaining assumptions.
+
+**Will the next investigator receive the question or have to find it?** If they must find it, put aside the proposed question and the comparison that suggested it. Follow their ordinary work. Where could they encounter a result the accepted explanation left out? Could they retrieve what happened together and vary what the earlier investigators took for granted (§4.2.9)? Keep the means for that discovery when comparing archives. A record can settle every listed question and lose the clue to a new one.
+
+**For a specified family of questions**, the following calculation finds what to keep for exact answers. Look for pairs of explanations requiring different answers. Which distinctions can the successor still establish by testing, and which will they need from the record?
+
+Suppose we have finite lists of possible explanations, later questions and tests. For each test we know which reading each explanation predicts with certainty. Each explanation fixes the answer to each applicable question. We can choose additional readings to record **before** seeing their results. The successor receives the full record and learns the question and which tests are still available. The successor can run at most one test. Each listed test fits the budget. The early measurements leave the subject, subsequent questions, access and resources for later tests unchanged. Assume the successor can carry out the comparisons below, read the record, run any one available test and use its reading in time.
+
+1. Take one possible question and state of access. Keep the explanations consistent with them and with the evidence already in hand. Group them by the additional readings the proposed record would give. If all members give the same answer, use it. With no test left, the record must separate every pair needing different answers.
+2. **Can we choose one test from this record?** Within each unsettled group find a test that separates **every** pair needing different answers. Then each possible reading of that test gives just one answer. Having a test for each pair can still leave us unable to choose one before knowing which explanation holds.
+3. **Which records could repair a failure?** For each available test take a pair in the failed group that it leaves together despite their different answers. Collect the explanations in these pairs. With no test available, take one conflicting pair. Any sufficient record must split that collection. Otherwise the same choice of test would have to serve all of it and we have a pair defeating each choice. Keep the options for recording a reading that varies within the collection. One that merely tells us **which test to run** can help. It may split the collection while leaving each pair you picked intact.
+
+Try the revised record on all questions, access conditions and possible readings. If a group still fails, it supplies another collection to split. For the least cost among finitely many recording plans with known prices that meet the other obligations, [choose afresh against all the requirements found so far](https://fpf.tools/C.39.INV:4.5). Each failure rules out the plan just tried while retaining every sufficient one. Stop at the first success under that rule or when none remain.
+
+If we can choose later tests in sequence, start with a test available throughout the group. Follow each possible reading and find a way to finish with the remaining time, means and rights. With more than one performer, check [who could choose what](https://fpf.tools/C.32.LCA:4.4). If a test changes the subject or our opportunity to test again, follow what that action would leave in each situation. Compare plans from the same archive when judging the value of renewed access ([C.40.OD §4.9](https://fpf.tools/C.40.OD:4.9)).
 
 **When observations are uncertain.** If two models predict identical distributions of observation histories under each available policy, those observations cannot favour either over the other. Different distributions allow evidence without ensuring a verdict. In **active inference** a policy shapes what we can learn. Are we inferring states, learning parameters or comparing models? After observing the result, what can we update? What survives a reset? A model that predicts observations need not give us a way to invent a rival.
 

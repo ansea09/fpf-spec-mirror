@@ -6,12 +6,12 @@ section_id: "C.19:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19/C.19__003_problem-frame.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.19 — Explore-Exploit Live-Pool Governor"
   - "C.19:1 — Problem frame"
-line_start: 69775
-line_end: 69786
+line_start: 69831
+line_end: 69835
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -47,14 +47,7 @@ keywords:
 ---
 
 ### C.19:1 - Problem frame
-C.19 describes policies and lenses for treating an identified live pool. Use the applicable C.18 generation, archive or front account when the treatment depends on it; the existence of a record is not an entry condition.
+A developer has to choose what to do while some possibilities are still uncertain. Compare three decisions. What could we put to use today? Which work would be worth doing to find out more? What must we keep so somebody can return to the question? A candidate can matter in any combination of these decisions.
 
-C.11 concerns local choice among a fixed `OptionSet`; C.19 concerns treatment of several live candidate lines, family regions or frontier segments. Either question can arise without first completing the other.
-
-Immediate failure indicators for this pattern:
-- the pool-policy result cannot name the live candidate pool whose treatment it states
-- the governing lens or policy state is missing
-- the next pool-side treatment exists only as one vague promise to continue exploration later
-
-Use C.19 while the question concerns treatment of a live pool; otherwise use the applicable exit in `C.19:4.4`.
+Recover the lines, their earlier results and the resources now at stake. If the answer depends on how candidates were generated, what the archive kept or which proposals remain on the front, obtain the relevant account from C.18. The policy can be discussed before anyone has written a record. You can decide how to support research without choosing one method for use. You can also make a local choice from a fixed `OptionSet` (C.11) while leaving future research open. Follow §4.4 for the work still needed.
 

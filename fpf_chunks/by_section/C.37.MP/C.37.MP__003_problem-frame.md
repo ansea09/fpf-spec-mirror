@@ -6,12 +6,12 @@ section_id: "C.37.MP:1"
 section_title: "Problem Frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MP/C.37.MP__003_problem-frame.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.37.MP — Maintain a Method Representation Profile"
   - "C.37.MP:1 — Problem Frame"
-line_start: 95418
-line_end: 95423
+line_start: 95484
+line_end: 95489
 dependencies:
   - "A.10"
   - "A.3.1"

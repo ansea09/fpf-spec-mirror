@@ -6,12 +6,12 @@ section_id: "C.40.OC:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OC/C.40.OC__006_archetypal-grounding.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.40.OC — Characterize a Subject for a Possible Change"
   - "C.40.OC:5 — Archetypal Grounding"
-line_start: 106425
-line_end: 106458
+line_start: 106584
+line_end: 106617
 dependencies:
   - "C.11.CRC"
   - "C.16"

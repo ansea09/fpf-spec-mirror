@@ -6,12 +6,12 @@ section_id: "A.6.CO.AL:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO.AL/A.6.CO.AL__008_conformance-checklist.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.6.CO.AL — Align What Participants Can Conclude About an Undertaking"
   - "A.6.CO.AL:7 — Conformance Checklist"
-line_start: 18852
-line_end: 18855
+line_start: 18861
+line_end: 18864
 dependencies:
   - "A.2.8"
   - "A.6.CO"

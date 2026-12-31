@@ -6,12 +6,12 @@ section_id: "E.11.FIND:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.FIND/E.11.FIND__012_sota-echoing.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "E.11.FIND — Find a Pattern for Your Work"
   - "E.11.FIND:11 — SoTA-Echoing"
-line_start: 128760
-line_end: 128771
+line_start: 129392
+line_end: 129403
 dependencies:
   - "B.5.PI"
   - "E.11"

@@ -6,12 +6,12 @@ section_id: "F.0.2.RC:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2.RC/F.0.2.RC__011_architectural-rationale.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "F.0.2.RC — Test Constructive Coverage and Refresh Dependent Explanations"
   - "F.0.2.RC:10 — Architectural Rationale"
-line_start: 145876
-line_end: 145881
+line_start: 146705
+line_end: 146710
 dependencies:
   - "A.10.1"
   - "A.3.1.CC"

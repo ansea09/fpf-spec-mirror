@@ -6,12 +6,12 @@ section_id: "A.3.1.MR:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MR/A.3.1.MR__004_forces.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.3.1.MR — Candidate-Method Recovery from Work Evidence"
   - "A.3.1.MR:3 — Forces"
-line_start: 11543
-line_end: 11554
+line_start: 11550
+line_end: 11561
 dependencies:
   - "A.10"
   - "A.13"

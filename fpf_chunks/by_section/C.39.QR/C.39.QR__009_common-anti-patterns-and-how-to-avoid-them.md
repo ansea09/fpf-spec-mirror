@@ -6,12 +6,12 @@ section_id: "C.39.QR:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.QR/C.39.QR__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.39.QR — Return Results to the Original Question"
   - "C.39.QR:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 100466
-line_end: 100474
+line_start: 100609
+line_end: 100617
 dependencies:
   - "C.11.DUA"
   - "C.39"

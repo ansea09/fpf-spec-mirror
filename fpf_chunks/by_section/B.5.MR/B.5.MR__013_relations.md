@@ -6,12 +6,12 @@ section_id: "B.5.MR:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MR/B.5.MR__013_relations.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "B.5.MR — Compare Models by Refinement and Abstraction"
   - "B.5.MR:12 — Relations"
-line_start: 55723
-line_end: 55726
+line_start: 55780
+line_end: 55783
 dependencies:
   - "B.1"
   - "B.5.FM"

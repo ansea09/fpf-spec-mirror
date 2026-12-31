@@ -6,12 +6,12 @@ section_id: "A.3.1.MV:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.MV/A.3.1.MV__009_conformance-checklist.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.3.1.MV — Construct and Maintain a Method Variant"
   - "A.3.1.MV:7 — Conformance Checklist"
-line_start: 13123
-line_end: 13136
+line_start: 13130
+line_end: 13143
 dependencies:
   - "A.3.1"
   - "A.3.1.MI"

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.CO.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.6.CO — Design Cooperation Between Autonomous Agents"
-line_start: 18520
-line_end: 18654
+line_start: 18527
+line_end: 18663
 dependencies:
   - "A.2.3"
   - "A.6.C"
@@ -99,6 +99,8 @@ Apply [the value of learning before a choice](https://fpf.tools/C.11.DUA:4.2.3) 
 Compare the feasible joint arrangement with the best attainable alternative without it. If only improvement over the present arrangement was required, report that narrower result. A high rate of agreement can coexist with no gain. Acceptance of good advice and rejection of bad advice matter on different occasions. For specified rules and outcomes, work out the comparison over all relevant opportunities, including those with no offer. For an inference about actual use, first check what prior work establishes (§4.5, below). Seek new observations only where the answer could turn on behaviour they can reveal.
 
 Where does the offer first change what either agent can do or expect? Start the comparison just before that change, including work that would never have started under one arrangement. The switching calculation in §4.4 assumes that both outcomes can be compared. To establish a switch on a particular occasion, compare the initial answer recorded before advice, the advice and the final decision. A switch to a different advised answer establishes a change within this procedure. Agreement from the start cannot show a switch. The initial answer need not show what someone would do if preparing to work alone. Advice may change the questions asked, the outcome being judged, the availability of a later label or what either party learns. In that case compare whole arrangements from before their first effect, including preparation and later independent performance. If a check itself changes the result, use [C.28.CM](https://fpf.tools/C.28.CM:4) to establish the comparison or leave its effect open. For linked decisions with a common reserve, evaluate [joint rules](https://fpf.tools/C.26.3.OR:4), not separate group maxima.
+
+**Who now decides when to look?** The recipient may still perform every operation, yet the helper may select every occasion for using it. Work out what the recipient can still choose at each possible time of warning. Could timely advice prevent an error? Could earlier advice remove the opportunity even to detect the need? To say the warning made a difference, establish what the recipient did and compare it with what would have happened without the warning (§4.5). What drew the helper’s attention to the change? What could the helper still learn about when to act? Would either agent have noticed a change left out of their shared summary? What could the recipient still decide without the offer, including when the helper stays silent? [Follow the same demand through both allocations](https://fpf.tools/C.44.AR:4.2) before relying on either agent alone.
 
 Return a change in provider, audience, selection or response to everyone whose conduct matters. Which earlier estimates still concern the same occasions and behaviour? [Reconsider reliance and checks](https://fpf.tools/A.6.CO.RE:4). Would the new arrangement still give each agent reason and means to play its part? If not, revisit the division of work, the terms or the aim itself. A favourable assessment by one observer is a reason to investigate transfer, not a transferable trust score.
 

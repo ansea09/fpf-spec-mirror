@@ -6,12 +6,12 @@ section_id: "C.36.MC:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.36.MC/C.36.MC__005_forces.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.36.MC — Qualify and Develop a Method Culture"
   - "C.36.MC:3 — Forces"
-line_start: 113716
-line_end: 113728
+line_start: 114318
+line_end: 114330
 dependencies:
   - "A.15.1"
   - "A.3.1"

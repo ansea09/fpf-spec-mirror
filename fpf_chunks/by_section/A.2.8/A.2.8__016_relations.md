@@ -6,12 +6,12 @@ section_id: "A.2.8:13"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.8/A.2.8__016_relations.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.2.8 — U.Commitment — Individual Duties to Act or Refrain"
   - "A.2.8:13 — Relations"
-line_start: 9872
-line_end: 9877
+line_start: 9879
+line_end: 9884
 dependencies:
   - "A.10"
   - "A.15.1"

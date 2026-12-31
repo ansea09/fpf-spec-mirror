@@ -6,12 +6,12 @@ section_id: "A.19.USCM:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.19.USCM/A.19.USCM__014_relations.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.19.USCM — Scoring Mechanism"
   - "A.19.USCM:12 — Relations"
-line_start: 44290
-line_end: 44312
+line_start: 44347
+line_end: 44369
 dependencies:
 keywords:
   - "CG-Spec.MinimalEvidence"

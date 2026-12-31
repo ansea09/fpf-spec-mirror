@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.RO.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.6.RO — Choose Which Reporting Options to Offer Together"
-line_start: 19184
-line_end: 19433
+line_start: 19193
+line_end: 19442
 dependencies:
   - "A.4"
   - "A.6"

@@ -6,12 +6,12 @@ section_id: "C.39.PAR:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.PAR/C.39.PAR__001_intro.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.39.PAR — Change How You Devise Methods"
   - "C.39.PAR:intro — Intro"
-line_start: 98433
-line_end: 98438
+line_start: 98510
+line_end: 98515
 dependencies:
   - "B.5.QD"
   - "C.39"

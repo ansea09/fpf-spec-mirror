@@ -6,12 +6,12 @@ section_id: "C.31.IA:End"
 section_title: "C.31.IA:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31.IA/C.31.IA__014_c-31-ia-end.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.31.IA — Group Changes for Independent Adoption"
   - "C.31.IA:End — C.31.IA:End"
-line_start: 87265
-line_end: 87266
+line_start: 87329
+line_end: 87330
 dependencies:
   - "C.31"
   - "C.32"

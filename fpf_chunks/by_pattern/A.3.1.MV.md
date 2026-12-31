@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.3.1.MV.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.3.1.MV — Construct and Maintain a Method Variant"
-line_start: 12949
-line_end: 13178
+line_start: 12956
+line_end: 13185
 dependencies:
   - "A.3.1"
   - "A.3.1.MI"

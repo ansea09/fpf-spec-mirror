@@ -6,12 +6,12 @@ section_id: "C.39.SMS:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__013_relations.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:12 — Relations"
-line_start: 99639
-line_end: 99642
+line_start: 99751
+line_end: 99754
 dependencies:
   - "B.5.MR"
   - "C.36"

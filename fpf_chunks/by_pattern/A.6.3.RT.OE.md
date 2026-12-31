@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.3.RT.OE.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.6.3.RT.OE — Construct an Operative Expression"
-line_start: 23137
-line_end: 23646
+line_start: 23146
+line_end: 23655
 dependencies:
   - "A.6.3.RT"
   - "B.5.RA"

@@ -6,12 +6,12 @@ section_id: "C.37.MM.IE:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MM.IE/C.37.MM.IE__005_solution.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.37.MM.IE — Design Independent Edits through Related Views"
   - "C.37.MM.IE:4 — Solution"
-line_start: 96128
-line_end: 96209
+line_start: 96194
+line_end: 96275
 dependencies:
   - "B.5.MR"
   - "C.36.RP"

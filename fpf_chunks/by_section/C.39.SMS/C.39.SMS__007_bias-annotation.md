@@ -6,12 +6,12 @@ section_id: "C.39.SMS:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SMS/C.39.SMS__007_bias-annotation.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.39.SMS — Build and Revise a Methodological Synthesis across Schools and Practices"
   - "C.39.SMS:6 — Bias-Annotation"
-line_start: 99551
-line_end: 99554
+line_start: 99663
+line_end: 99666
 dependencies:
   - "B.5.MR"
   - "C.36"

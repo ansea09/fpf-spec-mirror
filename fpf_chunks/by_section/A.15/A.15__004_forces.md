@@ -6,12 +6,12 @@ section_id: "A.15:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.15/A.15__004_forces.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.15 — System-Role–Method–Work Alignment"
   - "A.15:3 — Forces"
-line_start: 34096
-line_end: 34105
+line_start: 34153
+line_end: 34162
 dependencies:
   - "A.10"
   - "A.13"

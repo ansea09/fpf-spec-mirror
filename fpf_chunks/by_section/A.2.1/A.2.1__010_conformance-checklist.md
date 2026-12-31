@@ -6,12 +6,12 @@ section_id: "A.2.1:8"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.1/A.2.1__010_conformance-checklist.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.2.1 — U.SystemRoleAssignment - Contextual System-Role Assignment"
   - "A.2.1:8 — Conformance Checklist"
-line_start: 6305
-line_end: 6323
+line_start: 6312
+line_end: 6330
 dependencies:
   - "A.15"
   - "A.15.1"

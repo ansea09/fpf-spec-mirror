@@ -6,12 +6,12 @@ section_id: "C.40.JD:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JD/C.40.JD__008_conformance-checklist.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.40.JD — Develop a Way, Its Holder and Its Provision Together"
   - "C.40.JD:7 — Conformance Checklist"
-line_start: 108438
-line_end: 108447
+line_start: 108607
+line_end: 108616
 dependencies:
   - "A.12"
   - "C.32.MWA.PP"

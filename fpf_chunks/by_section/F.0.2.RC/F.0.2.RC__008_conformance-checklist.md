@@ -6,12 +6,12 @@ section_id: "F.0.2.RC:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.0.2.RC/F.0.2.RC__008_conformance-checklist.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "F.0.2.RC — Test Constructive Coverage and Refresh Dependent Explanations"
   - "F.0.2.RC:7 — Conformance Checklist"
-line_start: 145850
-line_end: 145859
+line_start: 146679
+line_end: 146688
 dependencies:
   - "A.10.1"
   - "A.3.1.CC"
@@ -24,9 +24,9 @@ keywords:
 
 ### F.0.2.RC:7 - Conformance Checklist
 
-- The source/language editions, receiving use and coverage promise are identifiable.
+- Identify the source and language editions and the intended use. Check a specific promise within its scope. For coverage of a commission, include work the promise left out.
 - The reconstruction tests actionable meaning, conditions, stops and source qualifications, not just the presence of a topic.
-- Unsupported additions and deliberate omissions are distinguished from missing promised content.
+- Distinguish an unsupported addition, a deliberate omission with a usable return and work the reader still needs. Begin before each choice the reader must learn to make.
 - The result states its tested scope and evidence limits.
 - For each change, identify what depends on it, justify a finding of no effect or say where the extent remains unknown.
 - Preserved results retain their own supporting basis.

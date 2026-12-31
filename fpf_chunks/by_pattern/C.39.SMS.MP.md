@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.SMS.MP.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.39.SMS.MP — Decide Which Models to Supply and Whom to Teach"
-line_start: 99645
-line_end: 99839
+line_start: 99757
+line_end: 99974
 dependencies:
   - "C.22.1"
   - "C.3.3"
@@ -32,7 +32,7 @@ Use this when **several groups need models for their work and you can arrange bo
 
 Start with the work the groups have undertaken. Find what the groups can do with and without help. Choose a plan they and the providers can carry out together in time. Say what to prepare, which services to keep available and when each could end. Before withdrawing a service, establish what those who rely on it can still do and whether the remaining provision meets the agreed and practical aims (§4.2). Check separately that withdrawal is permitted. If a change makes that impossible, identify what someone must still learn, provide or renegotiate.
 
-If the difficulty is [how to build the method itself](https://fpf.tools/C.39.SMS:4), start there. For [one performer's choice of help or development](https://fpf.tools/E.23.CDI:4.2.1) start with the capability they need. For full coverage check first what the groups can do and which commitments you must keep (§4.2). If each remaining need can be met either by teaching its group or by supplying its model, all choices fit together and costs are fixed, additive and nonnegative, identify the payments each set of lessons would actually release (§4.3) and use [C.3.3 §7.2](https://fpf.tools/C.3.3:7.2) to find a cheapest cover.
+If the difficulty is [how to build the method itself](https://fpf.tools/C.39.SMS:4), start there. For [one performer's choice of help or development](https://fpf.tools/E.23.CDI:4.2.1) start with the capability they need. For full coverage check first what the groups can do and which commitments you must keep (§4.2). When the same specialist could teach, look for needs or supply a model, which groups might need a visit even without asking? Whose chance to make a discovery could a visit take away (§4.2.1)? If each remaining need can be met either by teaching its group or by supplying its model, all choices fit together and costs are fixed, additive and nonnegative, identify the payments each set of lessons would actually release (§4.3) and use [C.3.3 §7.2](https://fpf.tools/C.3.3:7.2) to find a cheapest cover.
 
 ### C.39.SMS.MP:2 - Problem
 
@@ -52,9 +52,9 @@ A group can work well from supplied models and miss every occasion to ask for a 
 
 For each group take a job it has undertaken, even one it has yet to start. Compare what the group needs to notice, establish, decide or build with what its observations and current means supply. If the job already succeeds with help, imagine continuing without that help and trace how far the group could get. At the first gap in either case, find the relation, construction or prediction that would let it continue. Check which choices the group must make for itself. Count back from when the result is needed to allow time to check, adapt, build or retrieve the model. Trace what could reveal the need in time, including a change that would invalidate an earlier answer. Who could see the first sign, recognise it or alert someone who could act?
 
-A supplier who can see the sign may offer the comparison without waiting for a request. If only the group can see it, the group must at least know when to ask, or be able and entitled to pass on enough for someone else to notice. If the sign emerges only in making the comparison, arrange for someone to start that much of the work without it. A service that starts on request cannot by itself supply the grounds for making its own first request.
+A supplier who can see the sign may offer the comparison without waiting for a request. If only the group can see it, how will the comparison get started? The group can recognise the occasion and ask, arrange a regular check where one is affordable and timely, or pass on enough information for someone else to notice if entitled to do so. If the sign emerges only in making the comparison, arrange for someone to start that much of the work without it. A service that starts on request cannot by itself supply the grounds for making its own first request.
 
-Look for omissions in the work itself. Have someone who knows what to look for examine comparable opportunities **including those that led to no request**. Use existing work to establish what the group noticed, tried and checked before help and what it accomplished afterwards. If that comparison is still needed and [help can wait](https://fpf.tools/C.44:4.6), observe the first attempt, then give help and see how far they get. The second attempt shows use after prior effort. To assess help from the outset, compare first attempts on comparable work. Include hints in the choice of material. When help cannot wait, give it and leave open what the group would have discovered. For [two claims about the same first attempt](https://fpf.tools/C.39.SMS:4.6.1), recover the order of disclosure (§5.1).
+Look for omissions in the work itself. From the work the group undertook, identify occasions for a revision **including those that led to no request**. Try changing what the model should show while keeping everything available to the group before the last useful request the same. Could the group still justify one response throughout, perhaps by routinely asking or checking? If not, find an earlier sign or change the help. To locate actual omissions, compare those opportunities with the requests and the assistance supplied. Have the need assessed independently of whether anyone asked. Use existing work to establish what the group noticed, tried and checked before help and what it accomplished afterwards. If that comparison is still needed and [help can wait](https://fpf.tools/C.44:4.6), observe the first attempt, then give help and see how far they get. The second attempt shows use after prior effort. To assess help from the outset, compare first attempts on comparable work. Include hints in the choice of material. When help cannot wait, give it and leave open what the group would have discovered. For [two claims about the same first attempt](https://fpf.tools/C.39.SMS:4.6.1), recover the order of disclosure (§5.1).
 
 #### C.39.SMS.MP:4.2 - Will either contribution do?
 
@@ -75,9 +75,32 @@ Where such effects matter, compare [complete preparations](https://fpf.tools/C.4
 
 To guarantee full coverage with finite alternatives and decision occasions, start each plan with what is known at commitment. At each next choice retain an action only if it leaves a way to finish under every permitted response. Use the same action wherever the choice must be made on the same information, including across schedules still possible. Keep these agreements together through the last choice. A successful procedure supplies just such actions. Conversely, carrying them out covers each course checked. For separate actors, [check their rules together](https://fpf.tools/C.32.LCA:4.4). If no procedure survives, show for each remaining proposal which commitments conflict or which course defeats it. See §5.2.
 
+##### C.39.SMS.MP:4.2.1 - Which groups should we prepare before we know who will need help?
+
+The same specialist can teach people to revise their models, check who needs help or visit groups to do the revision with them. A visit can come too late. It can also come too soon and supply a choice someone had to make for themselves. Work back from each group’s use of its model. When can they still notice the need and revise it? If they never ask, what could reveal the need to someone else in time (§4.1)?
+
+**Build a plan from what would defeat it.** Consider a finite list of possible situations. In each, try carrying the revision through to use without a visit and with one. A group needs a visit if only the second way meets the promises. Rule the visit out if only the first works. Where both work the choice is free. Where neither works, first secure another way to serve the group or revise the promise with those entitled to change it. Use the following calculation when these conditions and a common limit on visits settle delivery.
+
+* One coordinator decides on all visits at once. Each takes one interchangeable slot. Include what the coordinator can tell without the proposed checks. They may send help without waiting for a request.
+* Beforehand we can equip certain groups to handle all their cases locally. They will need no visit. Count a group only if it can recognise the need in time and its members retain the choices they must make. Establish what training would actually achieve. A scheduled lesson alone gives no such assurance.
+* We can choose checks in advance from a finite list. For each situation we can work out what each check would show in time for dispatch. Each check would give the same result whatever else we checked. Apart from using resources, equipping a group changes only its own need for a visit and checking changes only what the coordinator can tell. Check that the whole preparation fits before relying on it.
+
+Start with a proposed number of slots to reserve for visits. Group situations by what the coordinator can tell by dispatch time without the proposed checks. Within each group of situations, [look for two kinds of conflict](https://fpf.tools/C.32.MWA.PP:4.7.3).
+
+1. The same group must receive a visit in one situation and must be left to work alone in another. Equip that group or choose a check that gives different readings in those situations.
+2. List every group that needs a visit in at least one situation. If the list is longer than the reserve, take one more name than there are slots. For each name pick a situation requiring that visit. The situations may be different, even mutually exclusive. Equip at least one of those groups or choose a check whose readings differ somewhere among those situations.
+
+**Which preparations suffice?** Every conflict left intact forces either opposite decisions or too many visits on the same information. Conversely, after dealing with every conflict, combine the readings with what the coordinator will already know. Send help to every unequipped group that could still need it. No forbidden visit or excess of names can remain, since it would give a conflict that survived.
+
+To find a plan, start with the checks and local provision already secured. Take one conflict that remains. Try each way to remove it in turn. A change can remove several conflicts. Look for the next conflict with that change in force. Every workable extension of this plan must include one of the changes tried. When using a check, form new lists for each reading. If a choice fails, go back and try the others. A failed search rules out that reserve only if you have covered all permitted ways to remove conflicts and checked their joint demands. If comparing costs, include the plans with more preparation where they could cost less overall. Compare different reserves. When the specialist supplies all three contributions, fit the checks and teaching alongside the visits, counting shared work once.
+
+**Would teaching save time?** Hold the checks fixed. Take a feasible plan with the smallest reserve for its present preparation. Equipping one more group can remove at most that group’s own name from each list. Take a list that required the whole reserve. All its other names are still there. If preparing that group takes a full additional slot from the same specialist, this change alone cannot reduce the total number of slots you must secure for this round. It can still move work to an earlier time or enable later rounds. Training can even make a guarantee possible where visits alone would have to be both made and withheld. A check that distinguishes many calls at once can free several visit slots. Count the time it takes too.
+
+**Will the next groups still get help?** What would you have to secure beyond this round? Work back from the first revision after the specialist leaves. What in the work could alert a successor to a group nobody visited? How could they learn what the group needs without supplying the answer? Trace who can renew access, teach that judgement and arrange another opportunity for practice. Count as local provision only what the group can still obtain then. If learning changes which needs arise, who can teach, how much time remains or what a check reveals, [derive the later choices anew](https://fpf.tools/C.36.RP:4.6.1) under each proposal (§4.2).
+
 #### C.39.SMS.MP:4.3 - Which groups have to learn together?
 
-Suppose one lesson prepares a whole row and one standing supply serves a whole column. After the commitments in §4.2, the remaining choices are independent and any cover works together. Compare costs over the same period on one scale. What would we actually stop paying, and from when? Keep unavoidable expenditure on both sides.
+Put each group on a row and each model in a column. Mark the needs as in §4.2. Suppose one lesson prepares a whole row and one standing supply serves a whole column. After the commitments in §4.2, the remaining choices are independent and any cover works together. Compare costs over the same period on one scale. What would we actually stop paying, and from when? Keep unavoidable expenditure on both sides.
 
 Start with no optional lessons. Include the supplies already required and provide the rest of the models still needed. For each model list all groups relying on it. If lessons can replace the service for every one of them, **teaching the last** lets us do without it. We save the standing charge only if we can end the payment in time.
 

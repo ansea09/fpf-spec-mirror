@@ -6,12 +6,12 @@ section_id: "A.2.8.RT:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.2.8.RT/A.2.8.RT__006_archetypal-grounding.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.2.8.RT — Establish Who Can Require or Change What"
   - "A.2.8.RT:5 — Archetypal Grounding"
-line_start: 10263
-line_end: 10268
+line_start: 10270
+line_end: 10275
 dependencies:
   - "A.2.8"
   - "A.2.8.PER"

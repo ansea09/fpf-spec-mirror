@@ -6,12 +6,12 @@ section_id: "D.6:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.6/D.6__006_archetypal-grounding.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "D.6 — Multiscale Ethics — Choosing Ends, Means and Your Part in the Work"
   - "D.6:5 — Archetypal Grounding"
-line_start: 115458
-line_end: 115477
+line_start: 116060
+line_end: 116079
 dependencies:
   - "A.1.CSD"
   - "C.11.CRC"

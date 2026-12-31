@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.47.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.47 — Explain a Mathematical Method in Natural Language"
-line_start: 113016
-line_end: 113125
+line_start: 113613
+line_end: 113725
 dependencies:
   - "A.6.3.RT.OE.LR"
   - "C.29"
@@ -26,67 +26,70 @@ keywords:
 
 ### C.47:1 - Problem frame
 
-**Use this when** explaining a mathematical method in ordinary language or recovering the mathematics behind an instruction.
+**Use this when** explaining a mathematical method in natural language or recovering the mathematical reasoning behind an instruction.
 
-**Put the mathematical step beside the step the reader needs to take.** Where the mathematician can assume something, the practitioner may have to find it out, choose it or make it happen. Explain how to do that part of the work. Read your words back into the mathematics to see what they allow.
+**Compare the practitioner’s reasoning with the mathematics, from the original question through to use.** What does one take for granted that the other must discover, choose or produce? Explain how to do that work. Read the mathematics back out of your words. What do they now allow?
 
-For readers who know the method, the result and its grounds may suffice.
+For readers who already know the method, the result and its grounds may suffice.
 
 ### C.47:2 - Problem
 
-“Choose a change that preserves the required property.” Even an engineer who knows the mathematics may have to guess what must keep working, who relies on it and how to find a suitable change.
+An instruction to “choose a result that meets the specification” can leave the reader with the entire search. A procedure can settle a choice the reader was to make.
 
 ### C.47:3 - Forces
 
-Professional terms help readers recognise their work. Symbols keep dependencies in view across a long argument. A short procedure can save a difficult inference or make the very choice the reader needs to learn.
+Professional terms help readers recognise their work. Symbols keep dependencies in view. A familiar procedure can save the effort of learning a new paradigm. That paradigm may help the reader invent procedures for new tasks.
 
 ### C.47:4 - Solution
 
 #### C.47:4.1 - Find what the mathematics lets the reader do
 
-Start before the reader knows the answer. Complete “Given …, I can now …, because …” in their terms. Name what they can count on, the operation to teach and its grounds.
+What was the practitioner trying to do before choosing a model? Where did they get stuck? In their terms complete “Given …, I can now …, because …”. Follow the result to its first use. Vary what the job leaves open. Which differences must the model preserve? If two ways of working give the same result but only one is permitted, checking the result alone cannot settle compliance.
 
-**From the work to the model.** Follow a result to the first comparison, prediction or change that uses it. Vary what the job leaves open. Express what depends on it. “Exceeds” gives a yes or no. If the next step uses the amount of the excess, keep the measurements or their difference.
+Work back from each conclusion to its grounds. Name each quantity in the field’s terms, explain what it means and, where needed, how to obtain it. For a predicate, what can fill each place, what relation does it assert and how do practitioners establish it? Put those names and verbs back into the reasoning where the formula is used. Read it through to the conclusion. Could the same calculation now concern the report of an event when you needed the event itself? Identify what connects the two and when the conclusion carries over. In mathematics the objects of the argument may themselves be the subject.
 
-**From the model to the work.** Restore the professional names. Trace each quantity to its definition and, where needed, how to obtain it. For a predicate, name what can go in each place, what it asserts about those things and what makes it true. Faced with “check the conditions”, find the first conclusion that uses the check and work back to the facts it needs.
-
-Structural resemblance suggests a reading. Test it against definitions, how the data were produced and the use of the answer. Try a broader and a narrower reading. Where several fit, say what follows on all of them and what turns on the difference.
+Structural resemblance suggests a reading. Try a broader and a narrower one. Check each against definitions, how the evidence arose and what it will be used for. Where several fit, say what follows on all of them and what turns on the difference.
 
 #### C.47:4.2 - Separate three changes a rewrite can hide
 
-* **Model and level of abstraction.** For the same question, what can each model rule out? To use a mathematical result (L4) across disciplines (L3), explain what relation in the work warrants the inference and what it lets practitioners do. Show how a discipline establishes that relation (L2). A local rule (L1) may settle a choice. An account of one occasion (L0) may tell us what someone chose. A formula fits any of [these levels](https://fpf.tools/B.5.MR:4.3). Models may refine different aspects at each.
-* **Language and degree of formalization.** For one model, identify the conventions needed to interpret each expression. Pseudocode can fix the order while leaving a verb unexplained. Ordinary words can express a proof.
-* **Paradigm of thinking.** With the same notation, try another way to pose the problem, generate proposals or justify stopping. Logic can specify which answers qualify. A search procedure must generate candidates. Thinking in functions can help you combine transformations. Explain any change of model the new way of reasoning requires.
+* **Model and level of abstraction.** For the same question, what can each model rule out? To use a mathematical result (L4) across disciplines (L3), identify the relation in the work that warrants the inference and what it lets practitioners do. Show how each discipline establishes it (L2). A local rule (L1) may settle a choice. An account of one occasion (L0) can tell us what someone chose. A formula fits any of [these levels](https://fpf.tools/B.5.MR:4.3). Models may refine different aspects at each.
+* **Language and degree of formalization.** Which meanings and operations do the language rules settle? Which depend on professional conventions? Pseudocode can fix the order while leaving a verb unexplained. Ordinary words can express a proof.
+* **Paradigm of thinking.** Keep model and notation where possible. Change how you pose the problem, devise a solution or justify stopping. In logic, derive what follows from the relations a solution must satisfy. In procedural thinking, build a sequence from what the performer can do. In functional thinking, look for transformations you can compose.
+
+**Can we change just one?** Express the old model in the new language and try the old reasoning. What new information or choice did the wording require? Before offering independent choices, [show how to substitute each option in any working combination](https://fpf.tools/A.6.3.RT.OE.LR:4.4.1). Where changes must go together, judge what they achieve together.
 
 #### C.47:4.3 - Restore the work hidden in a verb
 
-Follow “take” to its first use. For an assumption, keep the “if”. For a fact to establish, give the observation, record or calculation that settles it. For a property to preserve, trace who relies on it and what would fail without it.
+Follow a verb such as “take” to the first step that needs its result. Keep the “if” for an assumption. For a fact, give the observation, record or calculation. For a property to preserve, find who relies on it and how the change could disrupt that use. For each quantifier, name the range. Is there anything to choose from? On a second substitution, what must stay the same? Where could a different value satisfy the formula?
 
-For each quantifier, name the range. Try a second substitution. Say which choices stay fixed and which can change. For “choose”, **return to the last step where you can still try a proposal** before the argument reduces the answer to “yes”.
+**When can someone act?** Quantifier order alone gives no timetable. A single answer can work throughout even if chosen late. A procedure fixed early can give different answers as information arrives. From the work, establish who may decide, when the action must take effect and [what they can learn in time](https://fpf.tools/C.32.LCA:4.7).
 
-* **Check a proposal.** For a step that finishes with a definite output, substitute that output into the requirement. Explain how to check the resulting condition on the inputs.
-* **Find one answer.** Try reading the test backwards. Undo a reversible calculation to find what input would work. With a complete finite list and a test that settles each entry, scan the list. To invent a proposal, look for [an operation that produces a needed effect](https://fpf.tools/C.39:4.3), even as a by-product. Try it with available inputs. Use a shortfall to locate what to change. Check the whole proposal again. Say what the search has ruled out when you stop.
-* **Guarantee the result.** For one decision, drop any move that fails in a situation the chooser cannot yet rule out. Show how to identify and use a remaining move in time. For successive decisions, regroup by what each person can then tell. [Check the choices together](https://fpf.tools/A.6.3.RT.OE.LR:4.4.1) through every possible outcome. To leave the choice to someone else, work back from each promised option to what must be ready. Show how one preparation keeps them all open.
+**From a condition to a procedure.** Did the author give us a test, establish existence or show how to produce a solution? Look for a construction in the proof. Trace it from what the reader already has. Where the argument reduces the answer to “yes”, go back to where you could still try a proposal.
 
-To express a procedure as a rule, try replacing a step. Name what its replacement must still supply. Look for a substitute your rule would admit that defeats the purpose. Restore the missing requirement.
+* **Check a proposal.** For a step with a definite output, substitute the output into the requirement. Show how to check the resulting condition on the inputs.
+* **Find a proposal.** For a reversible calculation, work back to a suitable input. With a complete finite list and a test that decides each entry, scan the list. To [invent a candidate](https://fpf.tools/C.39:4.3), [find work that produces the effect](https://fpf.tools/C.39.PAR:4.2), even incidentally. Try it with what you have. What would make up the shortfall? Check the whole proposal again.
+* **Choose in stages.** For a finite sequence of design decisions, [work back from the last choice](https://fpf.tools/A.6.3.RT.OE.LR:4.4.1). Which earlier decisions allow a continuation that meets all requirements together? Keep a way to obtain it. When completion is possible and you can recover a suitable choice at each stage, choose in forward order. If you can only rule some choices out, [allow for backtracking](https://fpf.tools/A.3.2.DE:4.1.1). Explain what warrants stopping.
+* **Guarantee a result.** Which situations fit the evidence available to the performer? If none fit, revisit the premises. Otherwise rule out moves that fail in even one remaining situation. Show how to choose and act in time. Regroup by what each chooser can then tell. Check the decisions together through every allowed outcome. To leave another person a choice, work back from each promised option and find one preparation that keeps them all open.
 
-**For a synthesis across schools**, start from the work each school teaches in its own terms. Trace a step from premises to conclusion. Try the inference with another school’s premises. Where it fails, look for a missing relation or keep the arguments separate. For results needed together, hold each fixed and vary what connects them. Explain any dependence that changes the joint conclusion.
+**From a procedure to a rule.** A sound procedure may leave permitted alternatives unused. Try replacing a step. What must a substitute still supply? Use the original purpose to find what your proposed rule would wrongly admit or exclude. Even if you know all permitted answers to each input, could a procedure give one of those answers every time yet violate a requirement on how they are combined or produced? Recover that requirement where the designer chooses the procedure.
+
+**For a synthesis across schools**, take a step from premises to conclusion in each school’s own terms. Try the inference with another school’s premises. What relation warrants it in both? Show how each practice establishes it. Where it fails, seek a missing relation or keep the arguments separate. For results needed together, hold each fixed and vary what connects them. Restore any link that changes the joint conclusion.
 
 #### C.47:4.4 - Decide what to say, show or teach
 
-Try a familiar operation first. Tell a colleague what to look for, how to proceed and why it works. Where words hide a dependency, put the formula beside them and read it in professional terms. Demonstrate a difficult correspondence. Say what still holds when the example changes.
+Start with familiar operations. Tell colleagues in their terms what to look for, how to proceed and why it works. Where words obscure a dependency, put the formula beside the words and read it in professional terms. Show a difficult correspondence and explain what still holds when circumstances change. Leave the intended discovery to the learner.
 
-Set the example aside. Try another reading of a verb, a repeated name or the range of “each”. On every reading the text and professional conventions allow, [work back from the next step to what the reader needs](https://fpf.tools/A.6.3.RT.OE.LR:4.5.1). Derive it using only their available help and skills. Exclude the skill you promised to teach. After a shortcut use only what remains available, even in a later chapter. Look for another route around a missing step. Check what the new wording permits. If readers must be able to follow any instruction safely, one unwarranted move defeats that assurance.
+Set the illustration aside. Try other readings of a verb, a repeated name or the range of “each”. For every reading the text and professional conventions allow, derive what readers can do with their preparation, time and help. Exclude the skill you intend to teach. Change a premise. Follow it through later chapters, dropping whatever the text allowed readers to discard. Where the reasoning fails, find the last chance to retain the information or choice. Could another route work? One unwarranted move defeats a promise that **any** permitted move will be sound.
 
-Among explanations that preserve timely action and the reader’s choices, compare costs. Count each reader’s savings from the first use onwards against the cost of learning and retaining the new way of thinking. Teach the paradigm when that pays or the reader needs it to devise variations.
+Among explanations that preserve timely action and the reader’s choices, compare the cost of learning and retaining a new way of thinking with savings from the first use onwards. Count uses where the preparation remains available. Teach the paradigm when it pays or when readers need it to invent variations.
 
 ### C.47:5 - Archetypal Grounding
 
 A designer writes “For every load, choose a suitable setting.” Here `P(l,s)` means “at speed `s` the machine can finish a batch of size `l` within one shift.” The capacity chart has one row per possible batch size, listing all speeds that work. The chart and each list are finite and nonempty.
 
-`∀l ∃s P(l,s)` allows a different speed for each size. When the operator knows the size and can set the speed for that batch, write “Read the batch size on the order. Choose a speed from its row.”
+`∀l ∃s P(l,s)` says that each size has a suitable speed. The speeds can differ. When the operator knows the size and can set the speed for that batch, write “Read the batch size on the order. Choose a speed from its row.”
 
-If one speed must work for every size, the designer needs `∃s ∀l P(l,s)`. Write “Start with the first row. Cross out any speed missing from another row.” Each survivor works throughout. Every speed excluded fails for some size. If none remain, no single speed will do. Give the operator all the survivors if the choice is theirs.
+If one speed must work for every size, the designer needs `∃s ∀l P(l,s)`. Write “Start with the first row. Cross out any speed missing from another row.” Each survivor works throughout. Every speed excluded fails for some size. If none remain, no single speed will do. Give the operator all the survivors if the choice is theirs. The need to set the speed before the order arrives would come from the production schedule.
 
 The order may give a range before the exact size is known. Use everything the operator can establish by the time the speed must be set. Apply the same test to just the rows for sizes still possible.
 
@@ -100,7 +103,7 @@ Experts can supply a missing inference from memory. Derive it with the reader’
 
 * Can the reader tell what each mathematical relation concerns and how to establish it?
 * Can they start, justify the result and still make the choices entrusted to them?
-* Where could the wording license more than the source warrants?
+* Where could the wording license more than the source warrants? What in the job or the model justifies the order of work?
 
 ### C.47:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -114,7 +117,7 @@ If the model lost a distinction the reader needs, go back to the work. Where the
 
 ### C.47:10 - Architectural Rationale
 
-Comparing operations exposes what a glossary misses, even when all the displayed answers agree.
+The same relation can serve as a test for a proposed answer or as a starting point for a construction. Showing how the practitioner could construct the answer exposes what the change of paradigm asks the writer to develop. Checking the reasoning with another premise can reveal a loss even when every answer shown still agrees.
 
 ### C.47:11 - SoTA-Echoing
 

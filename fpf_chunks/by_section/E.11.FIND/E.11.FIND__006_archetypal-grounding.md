@@ -6,12 +6,12 @@ section_id: "E.11.FIND:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.11.FIND/E.11.FIND__006_archetypal-grounding.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "E.11.FIND — Find a Pattern for Your Work"
   - "E.11.FIND:5 — Archetypal Grounding"
-line_start: 128708
-line_end: 128723
+line_start: 129340
+line_end: 129355
 dependencies:
   - "B.5.PI"
   - "E.11"

@@ -6,12 +6,12 @@ section_id: "C.2:11"
 section_title: "Further applications of §4"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2/C.2__012_further-applications-of-4.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.2 — Epistemic holon composition (KD-CAL)"
   - "C.2:11 — Further applications of §4"
-line_start: 58372
-line_end: 58375
+line_start: 58429
+line_end: 58432
 dependencies:
   - "A.1"
   - "A.10"

@@ -6,12 +6,12 @@ section_id: "E.24:0"
 section_title: "Use This When"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.24/E.24__002_use-this-when.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "E.24 — U.Ontic and Ontic Introduction Discipline"
   - "E.24:0 — Use This When"
-line_start: 142923
-line_end: 142972
+line_start: 143564
+line_end: 143613
 dependencies:
   - "A.19.ECS"
   - "A.6.0"
@@ -42,7 +42,7 @@ keywords:
 
 ### E.24:0 - Use This When
 
-Use this pattern when FPF work appears to need a durable ontic: a connected action-facing ontology unit whose stable identity and admissible uses depend on keeping several direct relation kinds, their participant identities and meanings, any required kind conditions, reusable declarations, and neighboring subject patterns coherent.
+Use this pattern when FPF work appears to need a durable ontic: a connected action-facing ontology unit whose stable identity and admissible uses depend on keeping the necessary direct relation rules, their participant identities and meanings, any required kind conditions, reusable declarations and neighbouring subject patterns coherent. Which patterns would have to settle the same question separately? One relation rule can need that coordination across several uses (E.24.UK §4.2.3).
 
 Start with a question the ontology must let someone answer. Identify the distinction on which their explanation, decision or way of working depends. Then characterize the candidate and test the available rule content, identity, relations, dependent uses and possible duplication. The **ontology disposition** can be a new durable ontic, a bounded local episteme connecting existing claims, direct use of existing assertions and their `ClaimGraph` sources, or an unresolved result.
 

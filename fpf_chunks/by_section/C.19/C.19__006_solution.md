@@ -6,12 +6,12 @@ section_id: "C.19:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19/C.19__006_solution.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.19 — Explore-Exploit Live-Pool Governor"
   - "C.19:4 — Solution"
-line_start: 69795
-line_end: 70012
+line_start: 69845
+line_end: 70076
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -53,6 +53,14 @@ keywords:
 Decide which lines remain worth exploring, which remain worth retaining without new probing, and which no longer warrant a place in the live pool. Use the pool's intended contribution and horizon, the resources and opportunity window still available, and what keeping each line displaces. State the resulting treatment and the change that would make it worth reconsidering.
 
 Judge readiness for exploitation separately. A line may warrant further research or cheap retention before it supports deployment or transfer. Conversely, neither missing readiness nor past expenditure justifies keeping it indefinitely. Retaining an archive record under C.18 need not keep the line active or fund another experiment.
+
+**How do we decide what counts as better?** Take the use first. Which candidates meet its requirements? Which differences among the eligible ones count in their favour? A comparison *lens* makes these choices explicit. Use the lens specified for this decision. When using dominance, follow the declared criteria and tolerances. With ordinary Pareto dominance, a candidate displaces another from the front if it is at least as good on every criterion and better on at least one. When two candidates each have an advantage, that comparison leaves their trade open. A rule for choosing among them can settle it for this use (§4.1a). Distinguish the front from a choice made by scoring its members. The selection record must identify the lens used (§4.1a).
+
+**Did our choice depend on how we numbered the ranks?** Keep the order on each criterion. Change only the numerical gaps the scale leaves free ([G.3 §4.3](https://fpf.tools/G.3:4.3)). A reversal shows that the ranking alone did not warrant the choice. To keep the score, find what in the use justifies those trade-offs. Otherwise preserve the comparison you can defend.
+
+For a weighted sum of numerical codes, we can say exactly when a choice follows from the ranks alone. Take a finite set of eligible candidates. On each of finitely many criteria, rank them all, allowing ties. Let higher be better, all weights strictly positive and fixed, and each scale admit **any** strictly increasing numerical coding independently. Which candidate stays in first place, possibly tied, under every such coding? It must be at least as good as each rival on every criterion. If a rival is better on even one, widen a gap between their ranks on that scale until that advantage outweighs all the others. Conversely, a candidate at least as good throughout can never score less. For a sole winner it must also have some strict advantage over each rival. The argument needs the freedom to change that gap. With linked scales or justified limits on trade-offs, compare the scores under the changes actually allowed.
+
+**Return to the pool.** If we choose one for use, what would still require a different line? A line dominated on present performance can be the only one we know how to change in a useful direction. Work back from that improvement before releasing its means (§4.0). If the policy already settles continuation, use it at each `rebalance_period` (§4.1a).
 
 #### C.19:4.0 - Develop the continuation basis when needed
 
@@ -144,7 +152,7 @@ Use the ordinary default tokens defined in `G.Core` and `G.5`. The rules below e
 - **Tie-breaks.** Use only the constituted and compatible results named by the current policy. Promotion of Surprise or Illumination into the dominance set MUST be declared by lens or policy id and captured in provenance.
 - **Graduation.** A candidate line or pool member moves from Explore to Exploit only when eligibility holds and the direct condition cited by `graduationConditionRef` is satisfied. When that condition relies on assurance, `assuranceResultRef` cites the exact B.3 result whose named use and bounded scope support the judgement. An optional profile may supply evidence; neither the profile nor a label graduates the line.
 - **Continue, retain, narrow or sunset.** At `rebalance_period`, or earlier if a choice would close before then, judge the line's prospective exploration or stepping-stone contribution against the remaining opportunity, obtainable resources, retention burden and displaced lines. Keep active exploration only while that commitment is warranted; cheaper retention may remain worthwhile without new probing. Narrow, pivot or sunset when the applicable continuation basis no longer warrants the current treatment. An unsatisfied graduation condition blocks the use it governs, not continuation by itself. A defeated continuation basis can justify retirement even if much has already been spent. The optional profile remains evidence, not the treated object.
-**Pool-policy operation.** Determine the treatment of the identified live pool. Obtain a needed generation, archive, front or implementation result through the corresponding operation in §4.4.
+**Review the commitments.** Return to the lines of work and the decisions in §4. Use the parts of the policy above that apply to this comparison. Work through the decisions below before the next scheduled review if a delay would put one of them beyond reach.
 
 **Pool-policy pass (per `rebalance_period`).**
 1) Identify the live pool. Read any C.18 archive/front account on which the treatment depends and retain its replay boundary; front or archive recomputation remains a C.18 question.
@@ -184,6 +192,12 @@ A supported pool-treatment conclusion identifies the pool and its next treatment
 
 For the treatment of the present pool under its governing policy, apply that policy to the relevant candidates and evidence. When comparing two policies, apply them on a common basis and compare how each would treat those lines. With the same permitted actions they can still give different commitments, resource allocations or sampling probabilities. Retain the differences that matter to the present decision. For a comparison starting from this pool, hold its initial candidates and the external opportunity and resource conditions comparable. For performance across pools, establish a comparable basis across the population in question. Trace how each policy’s treatments would affect the candidates explored, the evidence obtained and the later choices available. Identify which differences follow from the policy and which depend on an external change. A prospective comparison can remain conditional on an outcome still to be observed.
 
+**Could we still reconsider the policy after adopting it?** Take a decision to stop developing a line. What could turn it into a worthwhile alternative? Find out how someone could establish that under the proposed policy. Keep the recipient’s requirements in view. A rival may meet them without an assumption our selection rule makes. A refusal on the merits and a loss of the means to decide call for different responses.
+
+Start with the observations, rights and resources that would remain. Follow a rival from a proposal to a comparison that could affect a decision. Who could authorise and support that comparison? Work back from the evidence they require. If the only way to earn a trial is to show an advantage that only the trial could reveal, nobody can start. Look for independent evidence or another way to authorise the comparison. Could a consequential difference in predictions warrant the cost of a trial? Keep the decision to adopt the rival open until its own grounds are available.
+
+Where several conditions depend on one another, [find what could come first](https://fpf.tools/C.39.INV:4.5). Compare the feasible arrangements before giving up the means to try them. Include the work a trial would displace. Permission to compare can restore an opportunity even if the rival ultimately fails. To establish a loss, show how the comparison could have been made before the change. For a rival nobody has proposed yet, [examine what the next developer could notice and change](https://fpf.tools/C.40.OD:4.9).
+
 When the question has stopped being pool policy, carry the established result or qualified open question into the applicable handoff in `C.19:4.4`; the next pattern is recorded outside `currentTreatment`.
 
 One internal retained subset here is still one pool-treatment result. It is not yet a declared `Shortlist` or `RankedShortlist`, and it has no `ShortlistId` merely by being retained. When a downstream use needs declaration or audience availability, use `C.19:4.4`.
@@ -210,7 +224,7 @@ For `keep_frontier`, say which lines warrant further investigation now and which
 
 When `currentTreatment = narrow_to_subset`, `livePool` still names one internal retained subset or one live pool subset. Retaining the subset does not declare a public `Shortlist` or `RankedShortlist` or assign a `ShortlistId`. If selector-facing result declaration is now required, the `C.19` record leaves `currentTreatment` as the last pool treatment and fills `nextQuestionPatternLocator = G.5`, with the reason that the next question concerns result declaration rather than pool policy.
 
-Goal and task space growth is one pool-policy doctrine over the archive or curriculum side. When autotelic or capability-discovery pressure is active, cite `goalSpaceExpansionPolicyRef` only for an independently declared policy.
+If the policy can change which goals the archive or curriculum helps people discover, identify who can introduce a new task. How will the decision affect what participants can try and which abilities they can develop or recognise? Use `goalSpaceExpansionPolicyRef` only for an independently declared policy governing that expansion.
 
 Retain every supporting information-acquisition, capability, novelty, objective, articulated-endpoint, or other result or claim through its native direct-owner reference and kind. Add `a10RelianceRef` when the needed evidence or source basis requires a replayable A.10 account. Use `competenceModelRef` only for one exact model episteme, never as an alternative name for the capability, result, or reliance account.
 

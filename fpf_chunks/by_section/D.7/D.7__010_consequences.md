@@ -6,12 +6,12 @@ section_id: "D.7:9"
 section_title: "Consequences"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.7/D.7__010_consequences.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "D.7 — Design a Service That Protects Those at Risk"
   - "D.7:9 — Consequences"
-line_start: 115748
-line_end: 115753
+line_start: 116350
+line_end: 116355
 dependencies:
   - "C.32.LCA"
   - "C.43"

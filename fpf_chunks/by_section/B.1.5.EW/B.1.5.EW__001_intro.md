@@ -6,12 +6,12 @@ section_id: "B.1.5.EW:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.1.5.EW/B.1.5.EW__001_intro.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "B.1.5.EW — Recover How Constituent Actions Enact Encompassing Work"
   - "B.1.5.EW:intro — Intro"
-line_start: 48521
-line_end: 48525
+line_start: 48578
+line_end: 48582
 dependencies:
   - "A.15.1"
   - "A.22.CGUS"

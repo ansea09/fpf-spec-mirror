@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.RO.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.39.RO — Turn a Construction into a Reusable Operation"
-line_start: 101161
-line_end: 101431
+line_start: 101304
+line_end: 101574
 dependencies:
   - "A.3.1"
   - "A.3.2"

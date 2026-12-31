@@ -6,12 +6,12 @@ section_id: "C.2.3:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.2.3/C.2.3__001_intro.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.2.3 — Formality of an Episteme"
   - "C.2.3:intro — Intro"
-line_start: 60469
-line_end: 60478
+line_start: 60526
+line_end: 60535
 dependencies:
   - "A.16"
   - "A.18"

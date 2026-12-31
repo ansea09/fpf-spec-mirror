@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.MF.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.39.MF — Choose and Reopen a Method Development Focus"
-line_start: 101432
-line_end: 101621
+line_start: 101575
+line_end: 101764
 dependencies:
   - "A.15.6"
   - "A.3.1"

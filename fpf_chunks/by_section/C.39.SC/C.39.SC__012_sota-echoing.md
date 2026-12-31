@@ -6,12 +6,12 @@ section_id: "C.39.SC:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SC/C.39.SC__012_sota-echoing.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.39.SC — Track Structural Coordinates in Reasoning"
   - "C.39.SC:11 — SoTA-Echoing"
-line_start: 98802
-line_end: 98817
+line_start: 98902
+line_end: 98919
 dependencies:
   - "A.17"
   - "A.18"
@@ -31,6 +31,8 @@ keywords:
 [Evans, *Domain-Driven Design*, ch. 14, pp. 247–249](https://fabiofumarola.github.io/nosql/readingMaterial/Evans03.pdf#page=247) uses different names in Fig. 14.5 and the code. Apply §4.3 to match the operations by use. One supplies the input to a search. The other needs both its answer and further records.
 
 Section 4.3.1 uses [Nash, Segoufin and Vianu, Proposition 5.1](https://dbucsd.github.io/paperpdfs/2010_3.pdf#page=21) for conjunctive queries without constants. Their Theorem 5.2 shows that reports can determine the answer even when no conjunctive query over them computes it.
+
+**Could the rules supply what a report omits?** In §4.3.2 we **adapt** the [chase and backchase of Deutsch, Popa and Tannen, §§2–4](https://cs.uwaterloo.ca/~david/cs448/chase-backchase.pdf) and the use of [two related constructions in Benedikt and colleagues, Algorithm 1](https://proceedings.kr.org/2024/11/kr2024-0011-benedikt-et-al.pdf#page=5). Testing only the uncompleted rows can reject a recovery guaranteed by the field. We pay for full application of the rules to derive an exact test for the stated existence questions. The proof here depends on both completions finishing. Reconsider the method when the rules or the permitted language change.
 
 **Could the steps hold together?** Adopt the reachable path test of [Clarke and colleagues, §4.3.1](https://cse.usf.edu/~haozheng/lib/verification/abstraction/cegar-smc.pdf#page=21) for a fixed finite sequence. [König and colleagues](https://arxiv.org/abs/2504.08617) use counterexamples to refine predicates for graph transformations. Adapt the return from a failed path to a missing distinction. In §4.3 we choose from distinctions the practitioner can actually establish, paying for a search only when a simpler check fails. Checking adjacent steps separately can admit an impossible path. Neither source determines the intended reasoning or which observations can settle it. Revisit the separation when a newly admitted transition crosses it.
 

@@ -6,12 +6,12 @@ section_id: "C.39.MF:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.MF/C.39.MF__012_rationale.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.39.MF — Choose and Reopen a Method Development Focus"
   - "C.39.MF:10 — Rationale"
-line_start: 101597
-line_end: 101602
+line_start: 101740
+line_end: 101745
 dependencies:
   - "A.15.6"
   - "A.3.1"

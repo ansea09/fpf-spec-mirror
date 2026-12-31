@@ -6,12 +6,12 @@ section_id: "A.6.CO.NET:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO.NET/A.6.CO.NET__001_intro.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.6.CO.NET — Design an Offer Through a Group or Intermediary"
   - "A.6.CO.NET:intro — Intro"
-line_start: 18655
-line_end: 18659
+line_start: 18664
+line_end: 18668
 dependencies:
   - "A.6.C"
   - "A.6.CO"

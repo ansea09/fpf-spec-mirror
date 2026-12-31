@@ -6,12 +6,12 @@ section_id: "A.3.1.DR:End"
 section_title: "A.3.1.DR:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.1.DR/A.3.1.DR__014_a-3-1-dr-end.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.3.1.DR — Recover Method Contributions from Documentary Sources"
   - "A.3.1.DR:End — A.3.1.DR:End"
-line_start: 11972
-line_end: 11973
+line_start: 11979
+line_end: 11980
 dependencies:
   - "A.3.1.MR"
   - "A.3.1.QM"

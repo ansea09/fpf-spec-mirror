@@ -6,12 +6,12 @@ section_id: "A.3.3.PI:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.3.3.PI/A.3.3.PI__012_sota-echoing.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.3.3.PI — Retain the Information Needed for Prediction"
   - "A.3.3.PI:11 — SoTA-Echoing"
-line_start: 15158
-line_end: 15175
+line_start: 15165
+line_end: 15182
 dependencies:
   - "A.3.3"
   - "A.3.3.CC"

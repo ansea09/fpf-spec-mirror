@@ -6,12 +6,12 @@ section_id: "C.40.EV:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.EV/C.40.EV__005_solution.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.40.EV — Explain and Shape Evolvability"
   - "C.40.EV:4 — Solution"
-line_start: 108696
-line_end: 108795
+line_start: 108865
+line_end: 108964
 dependencies:
   - "C.18"
   - "C.19"

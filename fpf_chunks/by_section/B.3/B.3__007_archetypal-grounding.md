@@ -6,12 +6,12 @@ section_id: "B.3:6"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.3/B.3__007_archetypal-grounding.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "B.3 — Is This Claim Supported for This Use? — Trust and Assurance Calculus"
   - "B.3:6 — Archetypal Grounding"
-line_start: 51173
-line_end: 51214
+line_start: 51230
+line_end: 51271
 dependencies:
   - "A.10"
   - "A.15.1"

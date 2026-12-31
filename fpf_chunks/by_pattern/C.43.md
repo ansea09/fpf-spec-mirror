@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.43.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.43 — Control a Process: Coordinate Planning and Correction"
-line_start: 110544
-line_end: 111456
+line_start: 110713
+line_end: 111627
 dependencies:
   - "A.12"
   - "C.11"
@@ -193,6 +193,8 @@ Name who changes what, on which information and within which commitments. Use C.
 **Which disturbance cannot wait for a new plan?** Start from the controlled variable, its permitted deviation and what the process will do under the command already in force. Find how soon the deviation could exhaust the margin. Include drift between observations, delay before a command takes effect and the time the process then needs to respond. Compare working out a fresh plan in time with keeping a faster correction available. A single regulator can suffice. If the full calculation comes too late, which decision can the regulator make with the information already at hand?
 
 A useful split gives the **planning layer** a choice of reference, limits and resources. The **regulating layer** adjusts the input to track the reference or stay within the limits. One performer can do both. The planning horizon tells us how far ahead the planner looks. Find separately how often the plan can change, how old the information is and how soon a change can take effect (§4.5.1).
+
+**Which reference did the performer actually use?** A local correction can restore the reading on a display without restoring the condition the planner relied on. Check whether two possible disturbances could give the same reading and require incompatible responses. If so, no rule using that reading alone can guarantee the right response. Even where each pair allows a common response, check what would serve all the disturbances consistent with that reading. To identify the reference actually used, look for evidence from the decision itself, including any other information available then. Which observation could reach the regulating layer in time? Which evidence would the correction leave for the next planning decision? If the performer can state the reference yet acts on a substitute, [find what drew their attention and what they did with it](https://fpf.tools/C.44.RG:4.3). Check the effect on the process separately. A report sent upstream has supplied feedback to a decision only if information from the work reached that decision.
 
 **Who must be able to respond at each scale?** Follow a local correction to the other work that relies on the same provision. Which commitments of the whole does it affect? Work back from them to the choices each participant can keep. Where two actions fit separately but conflict together, can the participants tell when to defer one? If the conflict will be visible too late, arrange the division of capacity in advance, provide for a joint choice in time or change the promise (§4.3). A disturbance in one part can require an immediate decision for the whole. One setting in that part may have to be settled far in advance ([§5.2](https://fpf.tools/C.43:5.2)).
 

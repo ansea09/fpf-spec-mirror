@@ -6,12 +6,12 @@ section_id: "A.1.STM:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.1.STM/A.1.STM__001_intro.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.1.STM — Connect Project Reasoning (System-Thinking Long Mantra)"
   - "A.1.STM:intro — Intro"
-line_start: 5066
-line_end: 5075
+line_start: 5073
+line_end: 5082
 dependencies:
   - "A.1"
   - "A.1.SCR"

@@ -6,12 +6,12 @@ section_id: "A.6:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6/A.6__006_archetypal-grounding.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.6 — Signature Stack: Classify and Place Boundary Claims"
   - "A.6:5 — Archetypal Grounding"
-line_start: 16374
-line_end: 16600
+line_start: 16381
+line_end: 16607
 dependencies:
   - "A.10"
   - "A.15"

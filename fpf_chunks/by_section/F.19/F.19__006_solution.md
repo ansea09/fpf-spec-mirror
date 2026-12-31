@@ -6,12 +6,12 @@ section_id: "F.19:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/F.19/F.19__006_solution.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "F.19 — Rewrite Technical Prose So Readers Can Use It"
   - "F.19:4 — Solution"
-line_start: 154202
-line_end: 154514
+line_start: 155031
+line_end: 155351
 dependencies:
   - "A.19.SPR"
   - "A.6.P"
@@ -34,7 +34,13 @@ keywords:
 
 ### F.19:4 - Solution
 
-Read and revise a sentence, row, paragraph, list or short section as a whole, alongside the reader’s actual request. Try to do the reader’s work with the text they will have. Use that attempt to decide which things and relations to make clear before choosing words. This is the order meant by `OntologyFirstPlainRewrite`. A named wording problem may already determine the passage to read.
+**How far does the reasoning reach?** If the question concerns [how the reader is to reason](https://fpf.tools/C.47), recover the argument from the practitioner’s problem through to the use of the answer. It may depend on several chapters. Find the point at which the reader must recognise a subject, obtain a premise or devise a move. What would let them do that? Use this to choose the passage to rewrite. Where the method itself is missing, [develop it](https://fpf.tools/C.39:4.3) before relying on a change of wording.
+
+**Has the paradigm of thinking changed?** Work through the original question in the terms of the practice. What can the practitioner identify, change and find out? At the point where the author introduces a mathematical model, say which relation in the work warrants the mathematical operation. Trace the result back to what the practitioner could conclude or do. In mathematics follow the construction or proof on its own objects. A change from symbols to words can leave the reasoning intact. A change from testing an answer to finding one calls for a way to begin. Now take the prose alone with the reader’s usual sources and skills. Where would the reader have to guess that relation, invent the operation or accept a choice the author made? In a synthesis, begin with each school’s own account of the work. Check the common explanation without borrowing the very arguments it claims to replace ([C.39.SMS §4.4](https://fpf.tools/C.39.SMS:4.4)). Where the method itself is missing, [develop it](https://fpf.tools/C.39:4.3) before relying on a change of wording.
+
+**Where does the reader recover the subject?** Start from what the practitioner needs to explain. Use the words they would use to tell what changed and why it mattered. Find the corresponding objects and relations at the step in the new account that depends on them. If a field term is missing there, follow its meaning through the argument before deciding whether to restore the word. A new name can express the same relation. An unchanged name can now refer to the evidence for a quality instead of the quality of the agent or system. Follow a change of question back to the original work (§4.3.1). For a synthesis, check the grounds for replacing the account itself (C.39.SQ §4.2).
+
+Within that explanation, read each passage you revise as a whole, alongside the reader’s actual request. Try to do the reader’s work with the text they will have. Use that attempt to decide which things and relations to make clear before choosing words. This is the order meant by `OntologyFirstPlainRewrite`. A named wording problem may already determine the passage to read.
 
 
 
@@ -287,6 +293,8 @@ Correct recovery of what the text asserts and the subject-matter warrant or prac
 Keep wording that already serves the reader. Where a change is needed, return the repaired text or identify the meaning that still needs to be established. Do not require a separate record for each facet of the reading, whether a form, card, table, progress row, or written answer.
 
 After changing words or syntax, reread the changed sentence with the passages needed to determine its referents, predicate, participants, contrast, modality, support, action, and result. Revisit a directly affected instruction wherever it appears. If the recipient gets a task, summary or criterion separately, read that text with what will accompany it there. Does it still preserve the relation or choice on which the commissioned work depends? Try the exchange in §4.3, step 7, on the words you will issue, including any correction suggested during review. If the correction tells the reviewer what to check, recover what the person receiving the advice needs to do or understand.
+
+When the repair serves a longer argument, read the resulting account from the original question again. With the illustrations set aside, can the reader now obtain, use and revise the answer on the grounds the practice supplies? Follow a change in a premise through the later reasoning, including unchanged passages. If a correction still leaves the reader to invent the very operation the text was to teach, return to the development of that operation (§4.3.1).
 
 **Can the reader still get the result for which you cited a source?** Find the claim, operation or choice for which you used the source. Try omitting its contribution or using a competing account. Trace the reason for any difference to the first step it affects in your passage. Try that step before and after the rewrite with the illustration covered. If the source sets a limit, show on paper where the advice would cease to apply. Where the source supplies a finding, check what it establishes for this use and what assumptions let you carry it over. The citation and the conclusion can both survive the loss of the deciding step. Restore that step or a usable route to it. Say what the source warrants, what you have changed or derived and what would make you reconsider. See [§5.1](https://fpf.tools/F.19:5.1), [E.8 §11](https://fpf.tools/E.8:11) and [C.39.SQ §4.5](https://fpf.tools/C.39.SQ:4.5).
 

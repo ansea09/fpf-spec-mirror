@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.11.FIND.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "E.11.FIND — Find a Pattern for Your Work"
-line_start: 128586
-line_end: 128779
+line_start: 129218
+line_end: 129411
 dependencies:
   - "B.5.PI"
   - "E.11"

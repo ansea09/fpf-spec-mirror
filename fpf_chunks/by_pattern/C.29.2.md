@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.29.2.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.29.2 — Computational Formulation"
-line_start: 80737
-line_end: 81140
+line_start: 80801
+line_end: 81204
 dependencies:
   - "A.10"
   - "A.3.1"

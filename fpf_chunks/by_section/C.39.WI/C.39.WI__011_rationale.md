@@ -6,12 +6,12 @@ section_id: "C.39.WI:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.WI/C.39.WI__011_rationale.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.39.WI — Discover Worthwhile Method Improvements"
   - "C.39.WI:10 — Rationale"
-line_start: 102003
-line_end: 102008
+line_start: 102146
+line_end: 102151
 dependencies:
   - "C.11.DUA"
   - "C.11.MV"

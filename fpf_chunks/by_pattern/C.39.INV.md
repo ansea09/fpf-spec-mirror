@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.39.INV.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.39.INV — Invent a Method"
-line_start: 98129
-line_end: 98432
+line_start: 98195
+line_end: 98509
 dependencies:
   - "B.5.2"
   - "B.5.2.1"
@@ -203,6 +203,15 @@ If the offer adds only permanent starting supplies and leaves the rules unchange
 
 **Which start costs least?** Compare a finite list of complete offers at known prices. On paper take the cheapest offer covering all groups found so far. Work forward from the original start with that offer. If it fails, add the missed group and [choose afresh from the whole list](https://fpf.tools/C.39:4.3.4.2). Each failure excludes at least that offer and spares every sufficient one. The first success therefore costs least. If no offer remains, none suffices.
 
+**Could a change of rules get us started?** An offer may give us a new way to obtain something. What would we receive at the start? What could we then do, and what would we still need to do it? Treat a standing permission as an input. To carry out the operation, obtain that permission **and** meet all the conditions for using it. If several permissions are needed, require them together. Crediting the result as soon as permission arrives can hide a plan in which no one can start.
+
+To compare offers that add operations, use the same finite list of possible inputs and results for all offers. Include what a new operation could supply. Keep the original operations and the assumptions of reusable inputs, compatible gains and ample time. Include the operations a proposed package would enable. Starting with the original supplies, obtain everything now within reach. If the required result is missing, take **all** the results still missing, including intermediate ones. Which other packages add an operation that supplies something in this group and needs no input from the group?
+
+* Every successful package must do this. Consider the first member of the group its users would obtain. No original operation could supply it from outside the group alone. Otherwise we would have reached it already.
+* Such a way in can still depend on work outside the group that the other package would leave impossible. Try that package from the original start too. Each failure gives a new requirement on the packages worth considering. Use the price comparison above, keeping **all** the requirements found so far. Use the full price of each package, counting a shared cost once.
+
+This can guide invention even without a catalogue of offers. Which operation could we arrange entirely from outside the group? Which prerequisite could we satisfy differently? Keep requirements on the result and on how we may obtain it. If granting access takes an opportunity away from someone else, check the changed arrangement as a whole ([C.40.JF §4.4](https://fpf.tools/C.40.JF:4.4)).
+
 **What must last?** For a loan, find what the builders can make before returning it. Can they finish with what remains? If a use consumes a resource or time is short, [compare the situations left by different uses](https://fpf.tools/C.39.INV:4.4.1). For repeated supply, work out what each further delivery needs at the start. Show how the same course of action can deliver what is due now and leave or restore those means in time. Follow this through the promised run. For continuing supply, show how to start and how to keep the work repeatable after each delivery. To [leave invention to the recipient](https://fpf.tools/C.40.JD:4.2), consider the first step they could try (§4.1). Which help would let them start, and which would give away how to get the effect? For a fresh attempt you could vary the means available or, if the task allows, the effect sought. What can they devise before anyone suggests a way?
 
 **When the choice has to precede the evidence**, group the situations that still look alike to the performer. Try one action available throughout. [For each possible observation](https://fpf.tools/C.43:4.3), check that one way to continue works across the situations left open then, with the remaining means. When the next chooser changes or forgets part of the earlier work, group the possibilities again across earlier branches by what that chooser can tell. Try the instructions together, revising earlier choices if needed. Where that fails, use §4.3.1, move the choice to someone who can tell or change the preparation.
@@ -303,6 +312,8 @@ Many actions can produce a given effect. Many effects can come from one action. 
 **Inventing the means.** [Dorst, pp. 523–525](https://doi.org/10.1016/j.destud.2011.07.006) distinguishes design with a known working principle from the search for both principle and arrangement. [Koskela and Kroll](https://doi.org/10.1017/S0890060420000165) also examine the inventive choice of what to tackle first in a design process. In §4 we adapt that question to a stalled search. When the principle is missing, abstract a dependence (§4.3). Compare the expected behaviour with what the arrangement would produce, following [Gero and Kannengiesser, Fig. 1](https://doi.org/10.1016/j.destud.2003.10.010). These distinctions can redirect the search. Test the proposed connection before relying on it.
 
 **Who can start?** [Allamigeon, §4.1, pp. 58–59, Fig. 4.1](https://www.cmap.polytechnique.fr/~allamigeon/publications/thesis.pdf#page=59) presents Gallo and colleagues’ reachability algorithm for directed hypergraphs. To adapt the single source, let a common start supply all the initial means together. In Petri nets, any move supplying a member of a siphon needs a member as input ([Esparza, Definition 4.4.1 and Proposition 4.4.2](https://www.cse.iitb.ac.in/~akshayss/courses/cs735/Esparza-lecture-notes.pdf#page=90)). This explains why a group can stay empty. The sufficiency of covering the groups in §4.5 depends on retaining the inputs. Reaching each of two consumable inputs separately may leave no way of using them together.
+
+**How can failed proposals guide the next choice?** [Chandrasekaran, Karp, Moreno-Centeno and Vempala, §2.1](https://arxiv.org/pdf/1102.1472#page=5) solve a hitting set problem using the sets missed so far. In §4.5 the search from the original supplies tells us which offers cannot work. The comparison by price uses the same argument. The least cost of meeting the requirements found so far gives a lower bound on the cost of success. A feasible package at that price attains it. Finding that package can itself take considerable work.
 
 **Joining the searches.** [Vazirani and colleagues, Fig. 1 and Table 4](https://doi.org/10.1038/s41598-023-50232-y) use BrainSwarming to connect goals with features of resources. [Poole and Mackworth, §6.5](https://www.cs.ubc.ca/~poole/aibook/3e/html/ArtInt3e.Ch6.S5.html) protect a causal link in a partial-order plan by placing a threatening action outside it. In §4.4, when both orders fail, the reasons they fail suggest which part to split off. The planning argument assumes given actions. Splitting one is a design proposal.
 

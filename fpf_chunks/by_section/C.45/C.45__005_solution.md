@@ -6,12 +6,12 @@ section_id: "C.45:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.45/C.45__005_solution.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.45 — Design How Signs Guide Thought and Action"
   - "C.45:4 — Solution"
-line_start: 112495
-line_end: 112676
+line_start: 113090
+line_end: 113273
 dependencies:
   - "A.15.11"
   - "A.16.1"
@@ -86,6 +86,8 @@ Consider [each permission separately and the combinations people could use](http
 - If the agent seeks the right evidence but cannot reach it, arrange legitimate access. If they have the evidence but cannot act, address skill, authority, resources or the proposed action. If they disagree about the purpose, settle that difference with them. A more compelling sign may be the wrong intervention.
 
 Where do the familiar reading and a workable alternative still lead to the same move, early enough for a reply to matter? If there is a last such occasion, try it before committing to earlier help that could take over part of the choice. Bring the relevant consequence or a person who can challenge the choice into that move. If the familiar reading lets the agent stop before encountering that consequence, change what counts as finishing ([§5.2](https://fpf.tools/C.45:5.2)). If there is no shared start, arrange encounters with the same work whose consequences the participants can compare. If this is impossible in time, change the preparation or leave the unsupported promise open.
+
+**Did the sign become permission to stop?** Work out where the grounds permit stopping. If the sign can stay the same where permission changes, compare what the performer does in those circumstances. Would the performer now seek other evidence or withhold the conclusion? Where possible, compare different signs for the same grounds. If the performer still stops without permission in the first comparison or abandons the grounds in the second, ask what the sign drew attention to. [Redirect attention to what the performer has yet to establish](https://fpf.tools/C.44.RG:4.4). A second reading can help if it brings the missing comparison into focus. Repeating the recent interpretation can reinforce the early stop.
 
 **What would a practitioner notice without being told the answer?** Separate the feature they pick out, what they count it as and how they put it alongside other evidence. Which difference still visible in the material disappears under the professional classification? Try making the feature salient, changing the classification or rearranging the material for direct comparison. Which step does the recipient now perform? Compare what has to be remembered, the time to decide and the errors that remain. Can the worker rearrange the material for the comparison and put it back? A physical change may simplify a judgement, alter the outcome directly, or do both. Test the judgement on an occasion when the person still has to choose.
 

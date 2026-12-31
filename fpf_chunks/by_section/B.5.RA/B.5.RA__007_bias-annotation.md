@@ -6,12 +6,12 @@ section_id: "B.5.RA:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.RA/B.5.RA__007_bias-annotation.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "B.5.RA — Recover an Argument for Use"
   - "B.5.RA:6 — Bias-Annotation"
-line_start: 54912
-line_end: 54919
+line_start: 54969
+line_end: 54976
 dependencies:
   - "B.5"
   - "B.5.MPC"

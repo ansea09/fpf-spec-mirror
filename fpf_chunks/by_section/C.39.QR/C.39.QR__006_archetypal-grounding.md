@@ -6,12 +6,12 @@ section_id: "C.39.QR:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.QR/C.39.QR__006_archetypal-grounding.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.39.QR — Return Results to the Original Question"
   - "C.39.QR:5 — Archetypal Grounding"
-line_start: 100369
-line_end: 100445
+line_start: 100512
+line_end: 100588
 dependencies:
   - "C.11.DUA"
   - "C.39"

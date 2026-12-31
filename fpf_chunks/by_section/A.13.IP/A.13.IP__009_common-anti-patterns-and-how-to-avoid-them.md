@@ -6,12 +6,12 @@ section_id: "A.13.IP:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.13.IP/A.13.IP__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.13.IP — Infer an Agent’s Policy or Aim from Its Actions"
   - "A.13.IP:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 33600
-line_end: 33605
+line_start: 33657
+line_end: 33662
 dependencies:
   - "A.13"
   - "A.6.CO"

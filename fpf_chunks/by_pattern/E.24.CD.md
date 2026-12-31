@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.24.CD.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "E.24.CD — Ontic Candidate Detection and First-Use Disposition"
-line_start: 143720
-line_end: 144077
+line_start: 144367
+line_end: 144728
 dependencies:
   - "A.1"
   - "A.14"
@@ -146,7 +146,11 @@ When a durable public `U.*` kind is also proposed, `E.24.UK` returns its separat
 
 #### E.24.CD:4.2 - Recover objects hidden by a visible form
 
-For a project card, row, schema or diagram, take a field or feature on which the work depends. For a proposed form, follow the rules for making an entry. What has to be known before it can be made? What follows whenever those rules produce that entry? For an existing entry, check how it could have arisen and, where needed, how it did. Compare what this can establish with what the recipient needs to infer. Look for another admissible way to produce the same entry with a different answer. If the answers differ, check the source rule, the actual work or both as needed. Use the following questions only for the distinctions the work needs.
+For a project card, row, schema or diagram, take a field or feature on which the work depends. For a proposed form, follow the rules for making an entry. What has to be known before it can be made? What follows whenever those rules produce that entry? For an existing entry, check how it could have arisen and, where needed, how it did. Compare what this can establish with what the recipient needs to infer. Look for another admissible way to produce the same entry with a different answer. If the answers differ, the entry alone leaves the exact answer open. Check what the recipient can establish in time from the rule, the other fields and independent sources together. If an action suffices, could one justified response serve throughout (E.18.1 §4.2 and E.24 §4)? Trace actual work where the claim needs it.
+
+**When several forms describe related parts of the work, where do their entries meet?** Find the first decision that needs them together. Trace each entry back to the person, item, event or relation it concerns. Use the rules for issuing and changing identifiers and what was known at the time. Which matches would have to change together? Try another consistent way to match all the affected entries. Does it change what the recipient can conclude or do (SIE.5 §4.1.1)? If it does, look for the link in the work that established the correspondence. If several matches remain possible, retain unconditionally what follows under every remaining match. A needed link can be missing from every form. Use [F.0.2.OA §4.4](https://fpf.tools/F.0.2.OA:4.4) to find what the forms must let you recover or what must be established before filling them in. To decide whether its rule needs a shared definition, use §4.3 and E.24 §4.
+
+Use the following questions only for the distinctions the work needs.
 
 1. Which filled statements are claims, and what is each claim about?
 2. Which entities or non-entity values are independently identified under their direct patterns?

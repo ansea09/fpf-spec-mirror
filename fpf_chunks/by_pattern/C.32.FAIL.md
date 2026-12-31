@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.FAIL.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.32.FAIL — Architecture Failure Recognition and Repair"
-line_start: 92635
-line_end: 92859
+line_start: 92701
+line_end: 92925
 dependencies:
   - "A.10"
   - "A.13"

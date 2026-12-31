@@ -6,12 +6,12 @@ section_id: "A.21.AU:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.21.AU/A.21.AU__006_archetypal-grounding.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.21.AU — Put Authority Checks Where They Can Still Govern Action"
   - "A.21.AU:5 — Archetypal Grounding"
-line_start: 45870
-line_end: 45877
+line_start: 45927
+line_end: 45934
 dependencies:
   - "A.2.8.RT"
   - "A.21"

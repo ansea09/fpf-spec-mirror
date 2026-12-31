@@ -6,12 +6,12 @@ section_id: "B.5.WN:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.WN/B.5.WN__001_intro.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "B.5.WN — Develop Lines of Thought with Notes"
   - "B.5.WN:intro — Intro"
-line_start: 53095
-line_end: 53100
+line_start: 53152
+line_end: 53157
 dependencies:
   - "A.15.10"
   - "A.15.11"

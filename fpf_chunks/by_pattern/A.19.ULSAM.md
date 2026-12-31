@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.19.ULSAM.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.19.ULSAM — Unified Lawful Scale Aggregation Mechanism"
-line_start: 44315
-line_end: 44565
+line_start: 44372
+line_end: 44622
 dependencies:
   - "A.19.CPM"
   - "A.19.SelectorMechanism"

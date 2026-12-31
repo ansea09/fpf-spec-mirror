@@ -6,12 +6,12 @@ section_id: "D.6:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.6/D.6__011_architectural-rationale.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "D.6 — Multiscale Ethics — Choosing Ends, Means and Your Part in the Work"
   - "D.6:10 — Architectural Rationale"
-line_start: 115507
-line_end: 115510
+line_start: 116109
+line_end: 116112
 dependencies:
   - "A.1.CSD"
   - "C.11.CRC"

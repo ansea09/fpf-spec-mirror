@@ -6,12 +6,12 @@ section_id: "B.5.MPC:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC/B.5.MPC__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "B.5.MPC — Connect Physical, Mathematical and Computational Reasoning"
   - "B.5.MPC:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 53780
-line_end: 53792
+line_start: 53837
+line_end: 53849
 dependencies:
   - "A.15.9"
   - "A.3.3"

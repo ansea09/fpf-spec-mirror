@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/F.0.1.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "F.0.1 — Source-Local Meaning Recovery"
-line_start: 145046
-line_end: 145296
+line_start: 145697
+line_end: 145947
 dependencies:
   - "E.10"
   - "E.10.D1"

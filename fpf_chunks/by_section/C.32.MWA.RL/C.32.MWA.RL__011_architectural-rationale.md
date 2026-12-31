@@ -6,12 +6,12 @@ section_id: "C.32.MWA.RL:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.32.MWA.RL/C.32.MWA.RL__011_architectural-rationale.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.32.MWA.RL — Choose Which Changes to Release Together"
   - "C.32.MWA.RL:10 — Architectural Rationale"
-line_start: 91340
-line_end: 91343
+line_start: 91406
+line_end: 91409
 dependencies:
   - "A.3.1.MI"
   - "C.31.IA"

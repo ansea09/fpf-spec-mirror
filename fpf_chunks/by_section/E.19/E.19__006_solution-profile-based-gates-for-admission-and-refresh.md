@@ -6,12 +6,12 @@ section_id: "E.19:4"
 section_title: "Solution — Profile-based gates for admission and refresh"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.19/E.19__006_solution-profile-based-gates-for-admission-and-refresh.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "E.19 — Pattern Quality Gates: Review and Refresh Profiles"
   - "E.19:4 — Solution — Profile-based gates for admission and refresh"
-line_start: 139346
-line_end: 139890
+line_start: 139978
+line_end: 140526
 dependencies:
   - "A.15.1"
   - "A.6.1"
@@ -492,6 +492,8 @@ Use these questions only for the selected review concern:
 4. **Domain-tightened profile depth.** Open this when a domain-specific note tightens a selected profile. Apply its questions; do not add a second account of positive results.
 5. **Accepted-decision or accepted-source-material carry-through.** Open this when the reviewed pattern, subset, or current change is claimed to implement an accepted `DRR`, repair findings, intake material, architecture source material, or other accepted source material named by value. Inspect each independently applicable decision against the reviewed loci and the concrete pattern, claim, companion, result, or accepted source that carries it; require exact predicate or defining `ClaimGraph` identity only when that decision or the named reliance needs it. Repair or report partial, missing, wrongly rejected, wrongly routed, or wrongly classified carry-through. The accepted source remains the decision source; E.19 does not duplicate decisions that are expressed sufficiently, inherited unchanged, correctly absent, or outside the reviewed subset. An `E.17.ID.CR` comparative review unit, `PublicationUnit`, publication form or face, source-pinned interpretation case, source material, or project-side review relation retains its own kind in that comparison.
 
+   **Would faithful execution leave part of the commission undone?** Where the admission question depends on this result, start from the originating work as well. Trace the needed contribution through any summary and design decision to the explanation and the entry that offers it. If an earlier step omitted it, establish what that step left for others to decide. Find who could still supply it. A sound partial decision can be fully implemented. Give the finding about its implementation separately from what the practitioner can obtain from the combined account. If a decision changed the question, inspect the grounds and disposition of the original use (E.9 §4).
+
 6. **Decision-useful advice and evidence demands.** Use this check when the work a pattern calls for, its feasibility or its cost could change the review. Apply `C.11.DUA` to identify what someone would have to do and what that work could achieve at what cost. For a disputed criterion, examine which decisions it changes and what rule, if any, makes it binding. Follow the Method through its result, prescribed fields and stopping point. Retain worthwhile evidence work and any explanation needed for the decision or subsequent use. When the inquiry is optional and the decision is already settled, remove any demand to account for omitting it unless an applicable rule or agreement calls for that account. Apply `F.19` to wording that needs repair. This check adds no universal profile or second language pass.
 
 For `PCP-ENTRY`, the ordinary compact pattern-local change note remains enough when the governed discoverability decision requires one; no separate E.19 account is required for checking the profile.
@@ -501,6 +503,8 @@ For `PCP-ENTRY`, the ordinary compact pattern-local change note remains enough w
 Use this replay when an exact candidate pattern edition changes materially under `E.8:4.1.2`. Use the replay on the stable candidate before acceptance or landing. An applicable replay already performed on that candidate can supply the result. Perform any new replay the commission expressly requires. Start with the bounded E.8 loop over the actual predecessor and proposed prose, then open only each affected prior-edition or candidate-only use whose result can differ, pinned to its exact basis and changed locus.
 
 Treat a change as mechanical only when the smallest relevant comparison shows that every materiality value named in `E.8:4.1.2` is preserved. A genuinely bounded local semantic edit opens only its affected use probe and changed wording group; the physical size of the rewrite does not establish its scope.
+
+If neither edition supplies the whole use, compare the steps, choices and grounds that each does supply. An earlier useful step can still have been lost. For anything both editions lack, return to the original task (§4.1). Where fulfilment of that task is at issue, check what remains due, applying §4.3.2, item 5, when an accepted source or decision is being implemented. Preserve the conclusion about unchanged work. Identify where the additional work is needed, even when every earlier use survived.
 
 When the candidate keeps, merges, removes, profiles, reuses, externally supplies, or omits a narrower contribution, apply the same-situation decision in `E.8:4.1.3`. If reuse or a gap answers the working question, establish what is returned: a result of its own kind from the supplying product, a MethodDescription reference, direct-source evidence, or a named unavailable result. For an external result, verify the exact result and supplying product, receiving use, practical discovery route, material currentness or availability, and the statement that it remains outside the receiving framework; state maintenance only when it changes that use. Otherwise the package still has a gap or omission.
 

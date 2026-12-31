@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.RCD.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.6.RCD — Relation Claim Derivation and Relation-Kind Admission"
-line_start: 25974
-line_end: 26397
+line_start: 26031
+line_end: 26454
 dependencies:
   - "A.11"
   - "A.6.0"

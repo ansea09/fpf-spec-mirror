@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.2.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.2 — Epistemic holon composition (KD-CAL)"
-line_start: 58229
-line_end: 58377
+line_start: 58286
+line_end: 58434
 dependencies:
   - "A.1"
   - "A.10"

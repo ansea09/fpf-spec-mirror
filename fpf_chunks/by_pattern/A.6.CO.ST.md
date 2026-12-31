@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.CO.ST.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.6.CO.ST — Coordinate Through the Work Itself"
-line_start: 18880
-line_end: 18976
+line_start: 18889
+line_end: 18985
 dependencies:
   - "A.3.3.TR"
   - "A.6.CO"

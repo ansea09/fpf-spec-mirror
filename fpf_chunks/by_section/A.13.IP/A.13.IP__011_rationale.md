@@ -6,12 +6,12 @@ section_id: "A.13.IP:10"
 section_title: "Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.13.IP/A.13.IP__011_rationale.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.13.IP — Infer an Agent’s Policy or Aim from Its Actions"
   - "A.13.IP:10 — Rationale"
-line_start: 33610
-line_end: 33613
+line_start: 33667
+line_end: 33670
 dependencies:
   - "A.13"
   - "A.6.CO"

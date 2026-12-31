@@ -6,12 +6,12 @@ section_id: "C.40.OI:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OI/C.40.OI__008_conformance-checklist.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.40.OI — Bound an Opportunity Inquiry"
   - "C.40.OI:7 — Conformance Checklist"
-line_start: 106161
-line_end: 106177
+line_start: 106320
+line_end: 106336
 dependencies:
   - "A.15.9"
   - "B.5.PI"

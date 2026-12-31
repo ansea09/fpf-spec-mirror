@@ -2,11 +2,11 @@
 
 Source: `FPF-Spec.md`
 
-Commit SHA: `fe60ff6cc53f5f90b645efe78f2f8301315f85d7`
+Commit SHA: `de15024943881132b766518167456654e7b1f59d`
 
 Chunking method: `pattern-aware`
 
-Patterns: `446`
+Patterns: `449`
 
 ## Patterns
 
@@ -333,6 +333,8 @@ Patterns: `446`
 - [C.43.CT — Keep Control through a Change of Controller](by_pattern/C.43.CT.md)
 - [C.44 — Engineer Attention Control for Work with Multiple Demands](by_pattern/C.44.md)
 - [C.44.BR — Decide What Can Wait Until You Return](by_pattern/C.44.BR.md)
+- [C.44.RG — Redirect Attention When Work Drifts from the Goal](by_pattern/C.44.RG.md)
+- [C.44.AR — Evaluate Attentional Reliability in Work](by_pattern/C.44.AR.md)
 - [C.45 — Design How Signs Guide Thought and Action](by_pattern/C.45.md)
 - [C.46 — Choose and Revise Help by What It Makes Possible](by_pattern/C.46.md)
 - [C.47 — Explain a Mathematical Method in Natural Language](by_pattern/C.47.md)
@@ -419,6 +421,7 @@ Patterns: `446`
 - [E.24.UK — U-kind Admission and Ontic Settlement](by_pattern/E.24.UK.md)
 - [F.0.1 — Source-Local Meaning Recovery](by_pattern/F.0.1.md)
 - [F.0.2 — Semantic Synthesis across Source Ontologies](by_pattern/F.0.2.md)
+- [F.0.2.OA — Build a Shared Ontology from Different Accounts](by_pattern/F.0.2.OA.md)
 - [F.0.2.MA — Synthesize and Allocate Method Contributions](by_pattern/F.0.2.MA.md)
 - [F.0.2.RC — Test Constructive Coverage and Refresh Dependent Explanations](by_pattern/F.0.2.RC.md)
 - [F.1 — Find and Select Sources for a Current Question](by_pattern/F.1.md)

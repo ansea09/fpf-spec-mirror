@@ -6,12 +6,12 @@ section_id: "C.37.MM:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.37.MM/C.37.MM__005_solution.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.37.MM — Coordinate Related Models for Use and Handover"
   - "C.37.MM:4 — Solution"
-line_start: 95944
-line_end: 96033
+line_start: 96010
+line_end: 96099
 dependencies:
   - "B.5.MR"
   - "C.2.1"
@@ -53,7 +53,7 @@ What if a new question calls for a different range? Follow the new dependence. R
 
 Align units, conditions, time, configuration and the standing of each value as stipulated, observed or predicted. **Do the models admit a common case?** Start with a possible reading of one model. Carry its constraints into the next and keep every compatible extension, including alternative matches between entities. Repeat with the accumulated constraints. With finite alternatives, return to an earlier choice when an extension fails and try the next possibility. A constraint covering many alternatives can save that enumeration. An extension fitting the last two models alone can contradict the first. Exhausting all possibilities without a joint case establishes a conflict. To isolate one conflict, hold a consistent background fixed. Set one constraint aside for diagnosis. Leave it out only if you can show that the rest still conflict. With finitely many constraints and a conclusive test each time, trying each in turn leaves a conflict in which every remaining constraint is necessary (C.30.ILC §4). Otherwise report the conflict established so far. Check the interpretation of the surviving constraints. Further independent conflicts may remain.
 
-**Can different people check the parts separately?** Keep the links between the parts. Compare what the local checks and those links admit together with what the original condition admits. Could an originally possible case fail to pass? Could the parts pass together without representing any originally possible case? If both answers are no, the new checks preserve the possible joint cases. Agreement on the possible values of each part alone would miss a dependence between them. To repeat a correction, check the permitted changes as well (§4.4). [Try two reviews](https://fpf.tools/C.37.MM:5.2).
+**Can different people check the parts separately?** Keep the links between the parts. Compare what the local checks and those links admit together with what the original condition admits. Could an originally possible case fail to pass? Could the parts pass together without representing any originally possible case? If both answers are no, the new checks preserve the possible joint cases. Agreement on the possible values of each part alone would miss a dependence between them. To repeat a correction, check the permitted changes as well (§4.4). [Try two reviews](https://fpf.tools/C.37.MM:5.2). Where the model parts share choices, [F.0.2.OA §4.5](https://fpf.tools/F.0.2.OA:4.5) gives a condition under which checking neighbours suffices for extending each local possibility to a whole. First establish that the parts and their links express all the restrictions on the whole.
 
 For **possibility**, exhibit a joint case with the outcome or prove one exists. For a usable setting, obtain and check one. For a **guarantee**, establish that there are joint cases and all give the outcome. One admissible exception defeats it.
 

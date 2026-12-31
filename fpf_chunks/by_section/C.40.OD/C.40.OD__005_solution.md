@@ -6,12 +6,12 @@ section_id: "C.40.OD:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OD/C.40.OD__005_solution.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.40.OD — Construct and Continue Open-Ended Development"
   - "C.40.OD:4 — Solution"
-line_start: 107973
-line_end: 108150
+line_start: 108132
+line_end: 108319
 dependencies:
   - "C.32.MWA.PP"
   - "C.40.CD"
@@ -195,6 +195,16 @@ Which inputs could replace one we assumed had to come first? Work back from its 
 **Bring the new problem back to selection.** Two ways of producing a result can agree whenever a familiar condition accompanies the task. Keep the task fixed and vary that condition where permissible. Where would the predicted results first differ? If the comparison is for a past occurrence, recover the evidence from that time. A new construction can establish possibility while leaving what actually happened open.
 
 An alternative discarded for failing the old criterion can supply the missing variation. Recover [what earlier selection excluded](https://fpf.tools/C.40:4.2.10). Which rival predictions must [survive selection](https://fpf.tools/B.5.2.1:4) for the proposed trial? Could the successor obtain them again? Work back from the comparison to the material, operations and observations the successor needs together. To recover a discarded means of producing a variation, try [other starting points](https://fpf.tools/C.40:4.12.1) and check the resulting work. Reconsider what to keep, what to try and what to teach (C.40 §§4.2, 4.7, 4.11, [B.5.2.1 §10.1](https://fpf.tools/B.5.2.1:10.1)).
+
+**How can a success suggest a new inquiry?** Go back before selection. What did people have to supply, correct or rule out before any proposals entered the comparison? Pick one contribution and trace where the winner needed it. Look for work that obtains the same effect another way ([§4.2.9 of C.40](https://fpf.tools/C.40:4.2.9)). What difference would matter to a user? Find an observation that could reveal it and a decision it could change. The selection process itself may have removed every occasion to see it.
+
+**What should we pass on?** Start with the next question the recipient must be able to investigate. Where they must find the question themselves, work back to the first difference they could notice without a hint. Compare what they could do by starting afresh, with the archive and with the archive plus instruction in how to change the search, selection and tests. Compare these possibilities with continuing in the original group. Allow the same time and resources from the point of decision. Include the cost of transfer, learning and regaining access. What would retaining the group supply that the handover omits?
+
+Hold the archived evidence fixed and change one assumption the next investigator may have to reconsider. Could the same records now justify a different conclusion? Try deriving the answer without relying on the archived verdict. If the record settles the question but the recipient lacks a way of drawing the inference, give them the operation or a way to learn it. If two accounts fit everything available yet require different answers, no rearrangement of that material can tell them apart.
+
+Now change **only the opportunity to investigate further**. What could still be observed in time? Could it distinguish those accounts? [Work out what to record before access lapses](https://fpf.tools/C.40:4.2.8), including any clue the recipient needs to choose the next test. A new test can settle a present question yet say nothing about what a predecessor saw. When the archive suffices for all the intended revisions, look for a different reason before paying for renewed access.
+
+Can someone challenge the rule that selects proposals ([C.19 §4.2](https://fpf.tools/C.19:4.2))? Trace who could put a difference before someone able to act. Giving the successor a rival to examine may leave them the whole evaluation while supplying the idea. To credit the successor with conceiving it, look for their own proposal and what they had been given when they made it.
 
 **Who gained the ability to improve?** Identify what the successor must recognise, decide or devise. Which part did someone else supply? When a prepared view guides the work, compare what it flags, groups or omits with what the underlying evidence permits the reader to establish. Which choices has the presentation already made? Where a judgement is claimed, trace who made it and check its grounds. From the sources the reader could consult without the prepared view or the hint, derive the judgement or show what remains open. Check which answers the fields available together determine and how to obtain them within the budget (C.2.8 §4.6). For a gain in ability, look first for evidence of what the reader actually did before the hint (C.2.8 §§4.3–4.5). If a further comparison matters, use shared questions with comparable help. For transfer to unfamiliar work, examine a changed task from a new source. Which new question can the successor [devise and try](https://fpf.tools/Library.Reference:9.1.1.1)? A change of task mix can favour old skills. Compare what arrives next, the help available, the means to vary what was retained and the cost of learning, recognising the occasion and acting (E.23.CDI §4.2.2, E.10.INT §4.2). If the description grew shorter, compare lengths for the same content under the same convention (E.10.INT §5.2). That gain alone leaves the successor’s ability open.
 

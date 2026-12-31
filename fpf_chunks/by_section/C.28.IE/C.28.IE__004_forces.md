@@ -6,12 +6,12 @@ section_id: "C.28.IE:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.28.IE/C.28.IE__004_forces.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.28.IE — Intervene and Keep the Evidence Needed Later"
   - "C.28.IE:3 — Forces"
-line_start: 78548
-line_end: 78553
+line_start: 78612
+line_end: 78617
 dependencies:
   - "C.11.DUA"
   - "C.28.CM"

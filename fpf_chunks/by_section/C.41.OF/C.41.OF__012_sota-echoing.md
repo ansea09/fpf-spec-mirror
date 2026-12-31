@@ -6,12 +6,12 @@ section_id: "C.41.OF:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.41.OF/C.41.OF__012_sota-echoing.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.41.OF — Fit a Checklist to Its Occasion of Use"
   - "C.41.OF:11 — SoTA-Echoing"
-line_start: 109577
-line_end: 109588
+line_start: 109746
+line_end: 109757
 dependencies:
   - "A.15.8"
   - "C.41"

@@ -6,12 +6,12 @@ section_id: "B.5.MPC.IC:10"
 section_title: "Architectural Rationale"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC.IC/B.5.MPC.IC__011_architectural-rationale.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "B.5.MPC.IC — Choose Indications and Commands for a Required Physical Effect"
   - "B.5.MPC.IC:10 — Architectural Rationale"
-line_start: 54356
-line_end: 54361
+line_start: 54413
+line_end: 54418
 dependencies:
   - "B.5.MPC"
   - "B.5.MPC.R"

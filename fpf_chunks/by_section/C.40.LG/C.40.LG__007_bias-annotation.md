@@ -6,12 +6,12 @@ section_id: "C.40.LG:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.LG/C.40.LG__007_bias-annotation.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.40.LG — Establish What Learning Would Add"
   - "C.40.LG:6 — Bias-Annotation"
-line_start: 108624
-line_end: 108627
+line_start: 108793
+line_end: 108796
 dependencies:
   - "C.40"
   - "C.40.JD"

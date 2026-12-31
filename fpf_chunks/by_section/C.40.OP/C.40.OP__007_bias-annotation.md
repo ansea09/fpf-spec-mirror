@@ -6,12 +6,12 @@ section_id: "C.40.OP:6"
 section_title: "Bias-Annotation"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OP/C.40.OP__007_bias-annotation.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.40.OP — Maintain Opportunities and Stepping Stones"
   - "C.40.OP:6 — Bias-Annotation"
-line_start: 107629
-line_end: 107634
+line_start: 107788
+line_end: 107793
 dependencies:
   - "A.15.9"
   - "C.11.CRC"

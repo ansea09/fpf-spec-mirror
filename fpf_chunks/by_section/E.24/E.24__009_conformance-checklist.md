@@ -6,12 +6,12 @@ section_id: "E.24:6"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.24/E.24__009_conformance-checklist.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "E.24 — U.Ontic and Ontic Introduction Discipline"
   - "E.24:6 — Conformance Checklist"
-line_start: 143606
-line_end: 143639
+line_start: 144253
+line_end: 144286
 dependencies:
   - "A.19.ECS"
   - "A.6.0"
@@ -58,7 +58,7 @@ Omit an inactive row.
 | `CC-E24-4a` | A constructive-grounding claim names its direct rule and required subject facts. C.13 supplies an inspectable construction account when needed. For elected or independently required profile coverage, follow the E.14/B.3.5 branch-specific Working-Model, validation-mode and `tv:groundedBy` conditions, including a `Γ_m` trace where that branch requires it. Non-structural ontics retain their direct identity, grounding or recognition rule. |
 | `CC-E24-4b` | Ontic introduction creates no project-side relation occurrence. A designator designates and a governed reference resolves only after the direct predicate and identity rule reidentify the occurrence; an assertion or description episteme carries the claim and designation. Publication makes the selected edition available. For a constitutive effect, establish the governing terms and the authorized publication that satisfies them. The occurrence described by an ordinary report has its own identity and grounds. |
 | `CC-E24-4c` | E.24 and E.24.UK use one `E24FamilySettlementDecision`. Independent positive kind admission may return the explicit direct-use or bounded-coordination conclusion that no additional durable ontic is needed, with no `OnticSettlementResult`. When both new outputs are independently needed, one atomic decision returns separate result references from common inputs; neither is prior evidence for the other and both remain provisional while a required branch is unresolved. An empty relation set or a nearby relation added for form supplies no coordination contribution. |
-| `CC-E24-5` | When the durable branch is selected, the decision states the primary governed subject kind, stable identity criterion, exact identity or constitution rule, minimal governed relation set and direct governors, the reliance basis of each named dependent pattern, existing-pattern reuse, and non-use boundary by value. E.10.ARCH wording-restoration coordinates are included only when that restoration opened the case, and the E.8 pattern nest remains publication placement; neither becomes a component or identity criterion of the ontic. |
+| `CC-E24-5` | When the durable branch is selected, the decision states the primary governed subject kind, the stable criterion for reidentifying the ontic, the subject’s exact identity, constitution or recognition rule, the minimal governed relation set and its direct governors, the reliance basis of each named dependent pattern, which dependencies require common rules and how far separate definitions with references would suffice (§4), existing-pattern reuse, and non-use boundary by value. E.10.ARCH wording-restoration coordinates are included only when that restoration opened the case, and the E.8 pattern nest remains publication placement; neither becomes a component or identity criterion of the ontic. |
 | `CC-E24-5a` | Every current object is classified by the selection question and subject pattern in `E.24:4.3a`. Ontology/declaration-layer inclusion and reliance claims remain typed decision claims unless a separate direct relation is independently governed; none is silently promoted to a world-side occurrence. |
 | `CC-E24-5b` | An encountered card, table, schema, diagram, file, or record is classified through `E.24:4.3a`; visible shape and field co-occurrence decide no governed use. Only an identified `U.System` performs description, rendering, or publication work. |
 | `CC-E24-5c` | A mathematical object can itself be the subject (C.29 §6.3). When an operand, tuple component, node or edge represents a relation, state what the correspondence warrants. To identify an actual occurrence, apply its own identity rule to the facts established. |

@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.CO.AL.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.6.CO.AL — Align What Participants Can Conclude About an Undertaking"
-line_start: 18774
-line_end: 18879
+line_start: 18783
+line_end: 18888
 dependencies:
   - "A.2.8"
   - "A.6.CO"

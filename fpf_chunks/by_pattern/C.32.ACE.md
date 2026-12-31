@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.32.ACE.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.32.ACE — Architecture Characteristic Eval Programs"
-line_start: 89891
-line_end: 90134
+line_start: 89957
+line_end: 90200
 dependencies:
   - "A.10"
   - "A.15.1"

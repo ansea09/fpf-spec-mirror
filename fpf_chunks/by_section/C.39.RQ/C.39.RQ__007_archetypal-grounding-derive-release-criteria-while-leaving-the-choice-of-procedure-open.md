@@ -6,12 +6,12 @@ section_id: "C.39.RQ:5"
 section_title: "Archetypal Grounding — Derive release criteria while leaving the choice of procedure open"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RQ/C.39.RQ__007_archetypal-grounding-derive-release-criteria-while-leaving-the-choice-of-procedure-open.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.39.RQ — Derive Criteria for a Method in Use"
   - "C.39.RQ:5 — Archetypal Grounding — Derive release criteria while leaving the choice of procedure open"
-line_start: 102448
-line_end: 102539
+line_start: 102591
+line_end: 102682
 dependencies:
   - "A.3.1"
   - "C.11"

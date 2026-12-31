@@ -6,12 +6,12 @@ section_id: "C.40.OCN:End"
 section_title: "C.40.OCN:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.OCN/C.40.OCN__014_c-40-ocn-end.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.40.OCN — Construct a Bounded Opportunity"
   - "C.40.OCN:End — C.40.OCN:End"
-line_start: 105963
-line_end: 105964
+line_start: 106122
+line_end: 106123
 dependencies:
   - "A.15.9"
   - "C.11"

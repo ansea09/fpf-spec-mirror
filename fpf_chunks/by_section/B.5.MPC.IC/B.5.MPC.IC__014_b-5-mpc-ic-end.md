@@ -6,12 +6,12 @@ section_id: "B.5.MPC.IC:End"
 section_title: "B.5.MPC.IC:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/B.5.MPC.IC/B.5.MPC.IC__014_b-5-mpc-ic-end.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "B.5.MPC.IC — Choose Indications and Commands for a Required Physical Effect"
   - "B.5.MPC.IC:End — B.5.MPC.IC:End"
-line_start: 54376
-line_end: 54377
+line_start: 54433
+line_end: 54434
 dependencies:
   - "B.5.MPC"
   - "B.5.MPC.R"

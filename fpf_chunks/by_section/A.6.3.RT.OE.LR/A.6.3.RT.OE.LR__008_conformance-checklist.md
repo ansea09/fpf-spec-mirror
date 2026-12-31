@@ -6,12 +6,12 @@ section_id: "A.6.3.RT.OE.LR:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT.OE.LR/A.6.3.RT.OE.LR__008_conformance-checklist.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.6.3.RT.OE.LR — Express and Reconstruct a Line of Reasoning"
   - "A.6.3.RT.OE.LR:7 — Conformance Checklist"
-line_start: 23910
-line_end: 23918
+line_start: 23963
+line_end: 23971
 dependencies:
   - "A.6.3.NAR"
   - "A.6.3.RT.OE"

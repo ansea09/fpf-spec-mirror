@@ -6,12 +6,12 @@ section_id: "C.40.JF:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.40.JF/C.40.JF__004_forces.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.40.JF — Qualify Dependencies and Joint Reachability"
   - "C.40.JF:3 — Forces"
-line_start: 107208
-line_end: 107218
+line_start: 107367
+line_end: 107377
 dependencies:
   - "A.10"
   - "A.15.9"

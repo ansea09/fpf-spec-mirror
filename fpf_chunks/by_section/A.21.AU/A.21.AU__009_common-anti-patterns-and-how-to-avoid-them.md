@@ -6,12 +6,12 @@ section_id: "A.21.AU:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.21.AU/A.21.AU__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.21.AU — Put Authority Checks Where They Can Still Govern Action"
   - "A.21.AU:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 45886
-line_end: 45889
+line_start: 45943
+line_end: 45946
 dependencies:
   - "A.2.8.RT"
   - "A.21"

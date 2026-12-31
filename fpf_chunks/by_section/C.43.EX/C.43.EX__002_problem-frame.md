@@ -6,12 +6,12 @@ section_id: "C.43.EX:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43.EX/C.43.EX__002_problem-frame.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.43.EX — Explain a Control Response"
   - "C.43.EX:1 — Problem frame"
-line_start: 111463
-line_end: 111472
+line_start: 111634
+line_end: 111643
 dependencies:
   - "C.28.CM"
   - "C.28.MR"

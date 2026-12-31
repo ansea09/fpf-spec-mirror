@@ -6,12 +6,12 @@ section_id: "C.43.CT:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43.CT/C.43.CT__001_intro.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.43.CT — Keep Control through a Change of Controller"
   - "C.43.CT:intro — Intro"
-line_start: 111645
-line_end: 111650
+line_start: 111816
+line_end: 111821
 dependencies:
   - "B.1.5.RS"
   - "C.32.LCA"

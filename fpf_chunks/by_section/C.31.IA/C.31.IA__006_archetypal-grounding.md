@@ -6,12 +6,12 @@ section_id: "C.31.IA:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.31.IA/C.31.IA__006_archetypal-grounding.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.31.IA — Group Changes for Independent Adoption"
   - "C.31.IA:5 — Archetypal Grounding"
-line_start: 87179
-line_end: 87223
+line_start: 87243
+line_end: 87287
 dependencies:
   - "C.31"
   - "C.32"

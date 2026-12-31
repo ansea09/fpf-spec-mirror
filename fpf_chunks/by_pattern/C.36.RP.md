@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.36.RP.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.36.RP — Sustain and Renew Shared Ways of Working"
-line_start: 113301
-line_end: 113663
+line_start: 113901
+line_end: 114265
 dependencies:
   - "B.5.MPC"
   - "B.5.RA"
@@ -160,6 +160,8 @@ What would let the additional teams rely on one another in time? Obtain a commit
 Take any group of teams yet to join that includes at least one we want to reach. Imagine everyone outside it already in place. Could anyone inside start, alone or with others in the group? Try the removals for one round. If nobody could, **help must reach at least one member of this group**. Otherwise consider the first of them to join. Even counting all outsiders as earlier partners could not enable that first move.
 
 Equipping at least one member of every such group also suffices. Start the teams selected for help, then proceed by rounds. If a required team is still missing when we stop, all the remaining teams form just such a group, with nobody helped inside. With few teams, start by trying without help. If the required teams cannot all join, take the group left when progress stops. Try each eligible member as a separate choice for additional help. From each choice repeat until we succeed or no eligible member remains. To find the fewest teams to equip, compare the successful choices. This finds a possible start. Who will actually agree to it? If help covers only one prerequisite, recalculate who could start with it ([DTM.6 §5.2](https://fpf.tools/DTM.6:5.2)).
+
+**What if we can offer permission to work together?** Find what each group could then do. Which partners must already be ready, and which could start together? Try the new agreement with those conditions. For permanent gains acquired in turn, [work from the new permission to the first contribution it could enable](https://fpf.tools/C.39.INV:4.5). When partners must join at the same time, try the removals above with the new terms. A promise to let someone participate need not put them in a position to start on their own.
 
 **Whom should we teach first?** Suppose one teacher suffices for each learner, the network is finite and learners retain the skill. Draw an arrow from each participant to everyone they could teach once they know the method. Check that they could actually teach it. Count as starts those who already know the method and those you teach directly. If only some must learn, trace paths back from each of them. Choose whom to teach so each required learner is a start or can be reached from one. One start may serve several learners.
 

@@ -6,12 +6,12 @@ section_id: "A.13.IP:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.13.IP/A.13.IP__008_conformance-checklist.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.13.IP — Infer an Agent’s Policy or Aim from Its Actions"
   - "A.13.IP:7 — Conformance Checklist"
-line_start: 33594
-line_end: 33599
+line_start: 33651
+line_end: 33656
 dependencies:
   - "A.13"
   - "A.6.CO"

@@ -6,12 +6,12 @@ section_id: "C.45:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.45/C.45__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.45 — Design How Signs Guide Thought and Action"
   - "C.45:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 112742
-line_end: 112748
+line_start: 113339
+line_end: 113345
 dependencies:
   - "A.15.11"
   - "A.16.1"

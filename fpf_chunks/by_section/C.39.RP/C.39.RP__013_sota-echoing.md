@@ -6,12 +6,12 @@ section_id: "C.39.RP:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.RP/C.39.RP__013_sota-echoing.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.39.RP — Organize a Repertoire for Method Development"
   - "C.39.RP:11 — SoTA-Echoing"
-line_start: 102259
-line_end: 102267
+line_start: 102402
+line_end: 102410
 dependencies:
   - "A.3.1.DR"
   - "A.3.1.MR"

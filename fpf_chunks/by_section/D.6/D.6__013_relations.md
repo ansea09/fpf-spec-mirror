@@ -6,12 +6,12 @@ section_id: "D.6:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.6/D.6__013_relations.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "D.6 — Multiscale Ethics — Choosing Ends, Means and Your Part in the Work"
   - "D.6:12 — Relations"
-line_start: 115529
-line_end: 115534
+line_start: 116131
+line_end: 116136
 dependencies:
   - "A.1.CSD"
   - "C.11.CRC"

@@ -6,12 +6,12 @@ section_id: "A.6.3.RT.OE.LR:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.3.RT.OE.LR/A.6.3.RT.OE.LR__012_sota-echoing.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.6.3.RT.OE.LR — Express and Reconstruct a Line of Reasoning"
   - "A.6.3.RT.OE.LR:11 — SoTA-Echoing"
-line_start: 23936
-line_end: 23965
+line_start: 23989
+line_end: 24022
 dependencies:
   - "A.6.3.NAR"
   - "A.6.3.RT.OE"
@@ -32,6 +32,10 @@ keywords:
 **What does “all” attach to?** [A study of the grammar of multiply quantified statements](https://doi.org/10.1016/j.jmathb.2022.100992) describes a collective reading of a universal quantifier that can lead students to seek one witness for the whole collection. In §4.4.1 we change one argument of the predicate and ask whether the choice made for it may change too. That comparison reveals a difference between the claims even where we have no evidence about which reading a particular person adopted.
 
 **How can a condition yield a procedure?** [Dijkstra, §3.1, Example 3](https://www.cs.utexas.edu/~EWD/transcriptions/EWD04xx/EWD472.html) gives the composition rule for weakest preconditions. [Program Verification, Table 2.6](https://pv.cmath.eu/01-overview.html) gives the calculation for assignments and sequences. In §4.4.1 we use the backward direction to find what an earlier step must supply. For a human decision, also establish who can make it and which states that person can tell apart at the time. A separate solution in each fully described state can leave the person without a way to act.
+
+**When does the check help us construct a solution?** In [syntax-guided synthesis](https://sygus-org.github.io/) the specification and the language of admissible programs make distinct demands. In §4.4.1 this distinction explains why finding an answer for every observation can still leave the writer without a procedure to give the reader. [Larrosa and Dechter, p. 7](https://ics.uci.edu/~dechter/publications/r89a.pdf#page=7) eliminate variables while retaining the means to build an optimal assignment. We derive the simpler feasibility argument for choosing parts of a design. Compare the cost of computing intermediate tests with the cost of returning to earlier choices.
+
+**Which rule did the procedure implement?** [Mitchell](https://www.cs.cmu.edu/~tom/pubs/generalizationassearch1982.pdf) retains competing hypotheses compatible with the evidence in a specified language. For §4.4.1, even complete knowledge of a sound procedure’s outputs can leave competing accounts of what the work permits. Recover the independent grounds of the requirement before attributing a restriction to it.
 
 **When does the subject enter the mathematics?** [Kuo and colleagues](https://arxiv.org/abs/1102.3453) examine how physical reasoning can guide the manipulation of equations. In §4.4.1 look for the first inference that draws on the subject and teach the connection there. Compare [Sowa and Majumdar](https://jfsowa.com/pubs/analog.htm) on finding structural analogies. Adapt the search for a similar relation to suggest another reading. Require grounds for carrying the particular inference across (§4.2).
 

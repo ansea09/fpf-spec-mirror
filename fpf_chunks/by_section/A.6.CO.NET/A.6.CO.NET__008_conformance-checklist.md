@@ -6,12 +6,12 @@ section_id: "A.6.CO.NET:7"
 section_title: "Conformance Checklist"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO.NET/A.6.CO.NET__008_conformance-checklist.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.6.CO.NET — Design an Offer Through a Group or Intermediary"
   - "A.6.CO.NET:7 — Conformance Checklist"
-line_start: 18744
-line_end: 18747
+line_start: 18753
+line_end: 18756
 dependencies:
   - "A.6.C"
   - "A.6.CO"

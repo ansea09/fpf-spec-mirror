@@ -6,12 +6,12 @@ section_id: "C.39.PAR:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.PAR/C.39.PAR__003_problem.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.39.PAR — Change How You Devise Methods"
   - "C.39.PAR:2 — Problem"
-line_start: 98447
-line_end: 98450
+line_start: 98524
+line_end: 98527
 dependencies:
   - "B.5.QD"
   - "C.39"

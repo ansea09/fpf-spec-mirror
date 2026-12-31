@@ -6,12 +6,12 @@ section_id: "C.47:5"
 section_title: "Archetypal Grounding"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.47/C.47__006_archetypal-grounding.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.47 — Explain a Mathematical Method in Natural Language"
   - "C.47:5 — Archetypal Grounding"
-line_start: 113078
-line_end: 113089
+line_start: 113678
+line_end: 113689
 dependencies:
   - "A.6.3.RT.OE.LR"
   - "C.29"
@@ -23,9 +23,9 @@ keywords:
 
 A designer writes “For every load, choose a suitable setting.” Here `P(l,s)` means “at speed `s` the machine can finish a batch of size `l` within one shift.” The capacity chart has one row per possible batch size, listing all speeds that work. The chart and each list are finite and nonempty.
 
-`∀l ∃s P(l,s)` allows a different speed for each size. When the operator knows the size and can set the speed for that batch, write “Read the batch size on the order. Choose a speed from its row.”
+`∀l ∃s P(l,s)` says that each size has a suitable speed. The speeds can differ. When the operator knows the size and can set the speed for that batch, write “Read the batch size on the order. Choose a speed from its row.”
 
-If one speed must work for every size, the designer needs `∃s ∀l P(l,s)`. Write “Start with the first row. Cross out any speed missing from another row.” Each survivor works throughout. Every speed excluded fails for some size. If none remain, no single speed will do. Give the operator all the survivors if the choice is theirs.
+If one speed must work for every size, the designer needs `∃s ∀l P(l,s)`. Write “Start with the first row. Cross out any speed missing from another row.” Each survivor works throughout. Every speed excluded fails for some size. If none remain, no single speed will do. Give the operator all the survivors if the choice is theirs. The need to set the speed before the order arrives would come from the production schedule.
 
 The order may give a range before the exact size is known. Use everything the operator can establish by the time the speed must be set. Apply the same test to just the rows for sizes still possible.
 

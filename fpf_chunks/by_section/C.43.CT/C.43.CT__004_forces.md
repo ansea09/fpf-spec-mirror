@@ -6,12 +6,12 @@ section_id: "C.43.CT:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43.CT/C.43.CT__004_forces.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.43.CT — Keep Control through a Change of Controller"
   - "C.43.CT:3 — Forces"
-line_start: 111665
-line_end: 111670
+line_start: 111836
+line_end: 111841
 dependencies:
   - "B.1.5.RS"
   - "C.32.LCA"

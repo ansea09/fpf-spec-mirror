@@ -6,12 +6,12 @@ section_id: "C.11.DBR:1"
 section_title: "Problem frame"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.11.DBR/C.11.DBR__002_problem-frame.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.11.DBR — Reconsider a Decision When Its Relied-on Basis Changes"
   - "C.11.DBR:1 — Problem frame"
-line_start: 65199
-line_end: 65210
+line_start: 65256
+line_end: 65267
 dependencies:
   - "A.10"
   - "A.10.1"

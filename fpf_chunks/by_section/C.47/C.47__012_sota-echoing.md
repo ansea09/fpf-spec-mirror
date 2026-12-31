@@ -6,12 +6,12 @@ section_id: "C.47:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.47/C.47__012_sota-echoing.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.47 — Explain a Mathematical Method in Natural Language"
   - "C.47:11 — SoTA-Echoing"
-line_start: 113114
-line_end: 113119
+line_start: 113714
+line_end: 113719
 dependencies:
   - "A.6.3.RT.OE.LR"
   - "C.29"

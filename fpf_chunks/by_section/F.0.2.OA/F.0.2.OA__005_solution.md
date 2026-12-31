@@ -1,0 +1,110 @@
+---
+chunk_kind: "child"
+pattern_id: "F.0.2.OA"
+pattern_title: "Build a Shared Ontology from Different Accounts"
+section_id: "F.0.2.OA:4"
+section_title: "Solution"
+source_path: "FPF-Spec.md"
+output_path: "by_section/F.0.2.OA/F.0.2.OA__005_solution.md"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
+heading_path:
+  - "F.0.2.OA — Build a Shared Ontology from Different Accounts"
+  - "F.0.2.OA:4 — Solution"
+line_start: 146241
+line_end: 146326
+dependencies:
+  - "A.6.REL"
+  - "C.39.SC"
+  - "C.39.SMS"
+  - "C.39.SQ"
+  - "E.24"
+  - "F.0.2"
+keywords:
+---
+
+### F.0.2.OA:4 - Solution
+
+#### F.0.2.OA:4.1 - Recover what each account explains
+
+Begin in the language of the work. What does the practitioner distinguish? What can they infer, make or change as a result? Start before the first choice they have to make for themselves. Recover the grounds for the step, including any way they have of finding those grounds. Where did they get a useful result even though they could go no further? Keep that result too. If the sources already combine other accounts, follow a conclusion back through them to the practice that gives it meaning.
+
+Read the verbs. Who or what acts, on what, with what, for whom and when? Read a definition the same way. Which things does it relate, in what capacities? What makes the relation hold? What would count as another instance with the very same participants? Include what the practitioner knows to supply without saying it. If uncertain, keep the alternative readings and ask what difference they would make.
+
+Distinguish the part of the world under discussion from what someone says about it. If a relation can recur between the same participants, find what establishes each occurrence and how to distinguish it from the others. Does the inference need a particular occurrence or will any one that meets the conditions do (§5)? [A.6.REL §4.3](https://fpf.tools/A.6.REL:4.3) develops this distinction for relations.
+
+#### F.0.2.OA:4.2 - Find a candidate relation before settling the names
+
+Try putting one practitioner's result to work where the other needs grounds. At the first doubtful step, what must be true about the people, things, events or conditions involved for the step to work? For two explanations of the same phenomenon, try replacing a premise in one with what the other can establish. What does the rest of the argument still need?
+
+**Look for structure.** Pick a relation that carries an inference in one account. In the other, look for something that would do the same job. Follow each participant into the next relation. If one position must be filled twice by the same thing, try following its counterpart both times. Then carry the proposed correspondence to another inference that depends on those relations. Does it explain why a change there would matter? A similarity in several consequences gives you more to investigate than a shared name.
+
+**Try another division of the subject.** At a mismatch, expand a noun into what constitutes it or a compound verb into the activities it covers. Let a different participant occupy each newly exposed place wherever the practice allows it. Try distinguishing aspects of one thing, a whole and its constituents, a plan and its execution, or several occurrences of a recurring relation. In the other direction, look for an effect none of the parts could produce alone. What arrangement of the parts could produce it? Can you treat that arrangement as one participant in the next explanation and still recover the distinctions needed inside it?
+
+Compare the alternatives where they first change a conclusion. For a difference of scale, establish how the parts together give the particular property of the whole. For an abstraction, ask which changes in the same subject you could now overlook. Both questions can arise at once. If the accounts use different relations throughout, try deriving the same observable consequence by each route. Where do their predictions or interventions first come apart? That question can guide an inquiry even when the best result is to keep both explanations.
+
+#### F.0.2.OA:4.3 - Decide what can be joined
+
+Start with separate references wherever each source could have chosen its participant independently. Allow them to refer to the same thing unless there are grounds for difference. Now try varying one while keeping the other fixed. Respect the rules and facts of each practice. If a change requires others, vary them together. What fails in the joint argument?
+
+* If you need **the same thing**, find how to recognise it again. Trace a handover, a continuing history or a rule that singles it out. Check the scope of a name, including who assigned it and when it can be reused. If you also need the same occurrence of a relation, apply its own rule from §4.1.
+* If you need **related things**, state the relation in the field's own terms. Find what establishes it. Work back from the effect to what could produce it, from an obligation to what created it, or from a result to how it was obtained. In design, you may have to arrange for the relation to hold. Say who can do that and what this would change.
+* If you need **the same way of reasoning**, let the participants differ. State what must be preserved for the inference to work. Put back the local conditions that give each application its force. A wider category can preserve a conclusion in one direction only. To substitute either way, justify both directions for the use in question.
+
+**Why this matters.** One participant satisfying two conditions supplies a participant for each. The converse holds if, for instance, both conditions can only be met by the very same individual. To establish a real difference, find an admissible situation with someone for each and nobody for both. Under negation the direction reverses. If the two conditions cannot both be met even when their participants may be the same or different, one participant cannot meet both. A rule against one person meeting both can still allow different people to meet one each.
+
+Restore constraints set aside while looking for a match. Try substituting the proposed relation in every use that relies on it. Can you recover each supported result with the grounds its practitioner has? Which new conclusions or prohibitions could you now derive? Which previously possible combinations have you ruled out? Explain each change. A theory may improve on a predecessor. Show why, where the old result can still be recovered, with what accuracy and where practice should change. Keep an unestablished connection conditional. If several survive, look for a decision that distinguishes them before seeking more evidence. [Section 5](https://fpf.tools/F.0.2.OA:5) shows how a change in authority separates two conclusions about the same unit.
+
+#### F.0.2.OA:4.4 - Find what the accounts must share
+
+Work out what the second practitioner must be able to settle with the first practitioner's contribution. Include what they know separately. Take two possible contributions that the proposed wording or report would make indistinguishable. Complete the argument with the same information on the other side. Could the answer differ? Include whether the combination is possible if that is part of the question.
+
+For an exact answer with finite, complete lists, lay out the possible contributions down the side and the possible completions across the top. Put the answer for each combination in its place. If the answer includes a reason, a further choice or a limit on use, include it. Give each row one description for all its columns. The recipient must recover the answer from the description and the column. When every combination can occur or the answer must also identify impossible combinations, two rows can share a description exactly when their answers agree throughout. One disagreement would demand two answers to the same message with the same further information. With full agreement the recipient can use either row.
+
+Where impossible combinations need no answer, leave them blank. A group of rows can share a description exactly when all the filled answers in each column agree. The recipient can use any of those answers. Check the whole group. Two rows can each agree with a third on all shared answers and still disagree with each other in a column blank in that third row. To build a description, group rows only where every filled answer agrees with the others in its column. A column blank throughout that group cannot arise under the assumed conditions. Establish how the sender can identify the group and the recipient can use it in time.
+
+**Turn the disagreement into a question about the subject.** Take the completion that separates the rows. Which step first needs something different of the two contributions? Follow that step back into the first practice. How could someone there establish the difference? Try conveying just that relation or using it at the source before summarising. Repeat for differences that matter together. The row comparison discovers a distinction worth explaining. Giving the row a number leaves the explanation to you.
+
+For one satisfactory action, group the situations by what the decision maker can tell in time. Within each group find an action that works throughout it. Different groups may call for different actions. Check that the decision maker can make those choices by one available rule. Agreement on every fact may be unnecessary. If someone else must still be free to choose later, check that the same preparation leaves **all** their promised options available. [C.40.OC §4](https://fpf.tools/C.40.OC:4) develops the difference.
+
+**When the sources stay separate.** In data federation the shared part may be just enough to answer a question. Take the relations the answer depends on and work out what each source can return. Try deriving the answer again from those reports. Where two references have to agree, who can check the agreement before it becomes impossible to tell? A name valid only inside one reply can suffice if the source establishes both conditions together. Across replies you may need an independent way to recognise the participant. If the sources can establish only part of the answer, state that part. [C.39.SC §4.3](https://fpf.tools/C.39.SC:4.3) shows how to construct a question over reports or establish limits on what they can tell you.
+
+#### F.0.2.OA:4.5 - Establish what holds together
+
+A shared account has to support the local achievements as well as the **combinations** you promise. Take a proposed way of interpreting all the sources. Can every local possibility you undertake to keep be part of a whole? Can each promised combination be realised? Conversely, what combinations does the new explanation admit that the subject rules exclude? Try changing just one proposed correspondence and follow the change through all its uses. A common interpretation may exist without being unique. If no interpretation survives, return to the first conflict. Check the source constraints and the proposed links. For an unconditional claim about the combined subject, establish that some interpretation fits and that the claim holds under every interpretation still open.
+
+**When is it enough to check neighbours?** Suppose you can express the problem as a finite, nonempty collection of pieces, each allowing certain combinations of values. Values may identify participants, occasions or interpretations. Give every shared choice the same meaning wherever it occurs. Include every restriction, making it a separate piece if necessary. Under those rules a selection of one combination per piece describes a possible whole exactly when all the shared values agree and every piece satisfies its own restrictions. To use that test, show that the rules together capture all and only the restrictions on the whole. A collection of extracts from possible wholes may have lost a restriction on the way out ([C.37.MM §4.2](https://fpf.tools/C.37.MM:4.2)).
+
+Try to arrange the pieces as a tree. For each shared choice, the path between any two pieces using it must carry it all the way. To find such a tree, set aside a piece whose remaining shared choices all occur together in one other piece. Remember that neighbour. Continue until one piece remains and put the others back in reverse order, each next to its recorded neighbour. This keeps every shared choice connected. Any eligible removal will do. Suppose a suitable tree exists. Remove the chosen piece from that tree. In one remaining branch lies the piece you recorded as its future neighbour. From the piece in each other branch that lost its link, draw a new link to the recorded neighbour. A choice shared across the cut had to pass through the removed piece, so it occurs at the recorded neighbour too. The old paths within each branch still carry it. The smaller tree therefore works. If several pieces remain and none qualifies, no such tree exists, since an end piece of any such tree would qualify. You can still examine whole combinations or gather interdependent restrictions into a larger piece.
+
+On such a tree, check that each piece has at least one possibility. Then check each link in both directions. Does every possibility on one side have a partner on the other agreeing on **all** their shared choices at once? If both checks pass, start anywhere with any one possibility. Extend outwards. Whatever the next piece shares with the growing whole occurs in its neighbour on the way back. Otherwise the path carrying that choice would have a gap. A partner matching that neighbour therefore works with the entire part already built. Repeat to obtain a whole containing the chosen start.
+
+For finite lists remove possibilities lacking a partner and repeat in both directions until nothing changes. No member of a possible whole can be the first from that whole to go. The construction shows that every survivor on the tree extends to a whole. An empty list rules out a whole. Even one removal matters if you promised to preserve that very possibility. The argument establishes compatibility under the stated rules. Whether the rules describe the field faithfully, or separate people can make the choices in time, still needs its own grounds.
+
+#### F.0.2.OA:4.6 - Give the ontology its working units
+
+Find what the specialists have to recognise again as they move between explanations. Propose the **kind of thing** and the rule for telling what it is, how it is constituted or when it is the same one. Follow a first inference through the others that depend on that rule. For every relation needed along the way, give its participants and their parts in it, what makes it hold, how to tell one occurrence from another, and how someone could establish it for this work. Put the terms specialists use at the steps where the distinctions do work.
+
+In FPF an **ontic** (`U.Ontic`) brings a primary subject kind and its rule together with a minimal set of relations that must be understood together for specified uses. The ontic lets us reason about the subject. Several texts can describe it. None of those descriptions, by itself, makes a particular relation hold.
+
+**Try dividing the account.** Which choice could each author make independently? Could those choices together make it impossible to carry through a promised inference or licence a false one? Hold an already shared rule fixed and try again. If telling both authors how to recognise the same occurrence suffices, share that rule. Leave the remaining choices local. If a choice about one relation repeatedly determines how you must understand another to recognise and work with that subject, show where they have to be settled together. Follow the dependence to every proposed member. Two independent tasks can each make their own relations indispensable. Even a list with nothing to spare can therefore contain two separate units.
+
+**Try doing without a relation.** Let the practitioners use everything they would still have, including alternative ways of reaching the conclusion. What could now go either way? If what remains suffices, try the next removal on that remainder. If restoring a rule can itself invalidate a solution, check joint removals too. To claim a minimal set, rule out every sufficient proper subset ([E.24 §4](https://fpf.tools/E.24:4)). A different explanation may have a different minimal set.
+
+For several primary subjects, explain how the units connect. Give each common rule one accessible explanation. Where it is used, tell the reader what to carry over and how. A single chapter can do this. So can several chapters when the reader can recover the relation before relying on it. For an FPF decision to adopt an ontic use [E.24 §4.0a](https://fpf.tools/E.24:4.0a). Use existing rules directly where they suffice.
+
+#### F.0.2.OA:4.7 - Put the explanation to work, in either direction
+
+**From a difficulty.** Where do the available grounds first stop short of the conclusion? Find what would connect them (§§4.1–4.3). Try recovering that connection from what the sources still supply. If necessary change what they make available (§4.4). Establish which connections must hold together (§§4.5–4.6). Give the practitioner the means to establish them before the step that relies on them.
+
+**From a discovery.** Which existing explanation could the proposed relation supply, extend or contradict? Go back to the subject to check what occupies each place in that relation. If two interpretations survive, work out what would differ in an inference, a measurement or the choice of a method. Revisit the affected conclusions. An unchanged result can now have a different explanation. If the argument had another sufficient ground, retain it.
+
+A teaching demonstration can follow either route. To recover the structure behind the demonstration, ask what each step used from the others. Change that contribution and follow the dependence. Which steps can start independently? Which earlier choice could you now reopen? A **mantra** can remind you of the reasoning or demonstrate one way to unfold it. The dependencies and admissible alternatives decide how to proceed this time ([A.22.CGUS §4.4](https://fpf.tools/A.22.CGUS:4.4)).
+
+**Apply this to conceptual synthesis itself.** What we are building is an explanation of a subject. In each source, someone makes a claim about something in a particular sense and has grounds for using it in a further inference. To reuse the claim, recover what occupies each place in the relation it asserts. Carry across the very participant, occurrence or condition on which that inference depends, or show why a replacement will do. This connects the subject, the claims made about it and the uses of those claims ([C.2.1 §4.1](https://fpf.tools/C.2.1:4.1)). Changing a claim may leave intact the rules by which we recognise the subject. Changing a rule can call several claims back into question.
+
+**When the sources are themselves syntheses**, trace each conclusion you need to the original practice. Which readings of an intermediate term would warrant it there? Keep each reading with its conditions. Wherever the same sense is required, treat it as a shared choice in §4.5. Take the readings that support the first step. Carry each forward with its grounds. When a later step needs the same sense, keep only extensions that meet both sets of conditions. Keep the links between several terms that have to change together. Can you carry one interpretation through the whole inference? Each synthesis may admit a reading that works on its own, yet the first may require what the second rules out. If none works, keep the separate results. If one works, you have a way to combine them. To rely on it in the field, establish why it applies there or what follows under every reading still possible. If the terms designate different things, look for a relation between them that could do the work you expected of identity (§4.3).
+
+This explains why analogy, ontology merging and data federation make different contributions to the same work. Analogy suggests a place to look by allowing a change of participant. In a merge we decide which changes preserve the inference and define the relations accordingly. In a federation we must also find out whether the information needed to make those distinctions survives the way the sources answer. Thus if a first translation can tell two occurrences apart and a second keeps only their participants, work out **before the second translation** what a later user may need to know about the very occurrence. Establish it there, preserve a way to recover it or limit the later inference. If the later question is still open, consider all the questions the user remains entitled to ask.
+
+To contribute to a **methodological synthesis**, take the relation back to the first operation it changes. What must someone now find out, arrange or leave for a colleague to decide? Can they do so with the means they have then? Give the grounds and the operation together. [C.39.SMS §4.2](https://fpf.tools/C.39.SMS:4.2) carries this into method design.
+

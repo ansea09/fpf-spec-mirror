@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/C.31.IA.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.31.IA — Group Changes for Independent Adoption"
-line_start: 87062
-line_end: 87266
+line_start: 87126
+line_end: 87330
 dependencies:
   - "C.31"
   - "C.32"

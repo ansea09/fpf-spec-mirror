@@ -6,12 +6,12 @@ section_id: "C.19:intro"
 section_title: "Intro"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19/C.19__001_intro.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.19 — Explore-Exploit Live-Pool Governor"
   - "C.19:intro — Intro"
-line_start: 69727
-line_end: 69737
+line_start: 69784
+line_end: 69794
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -54,6 +54,6 @@ keywords:
 
 **Plain-name.** Explore-exploit governor.
 
-**Intent.** State and test exploration and exploitation policy over live candidate pools so frontier treatment, graduation, narrowing, and sunset treatment stay explicit and auditable. A C.19 result governs pool treatment only. C.19 does not generate candidates; use `C.19:4.4` when the next result requires another operation.
+**Intent.** Decide which lines of work to investigate, keep available or retire, and when to reconsider. A line ready for use can still deserve further investigation. A line we cannot use yet may give us the only way to develop a better one. C.19 governs the treatment of the pool. For generation and other work that follows, use §4.4.
 
 

@@ -6,12 +6,12 @@ section_id: "C.39.INV:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.INV/C.39.INV__005_solution.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.39.INV — Invent a Method"
   - "C.39.INV:4 — Solution"
-line_start: 98155
-line_end: 98339
+line_start: 98221
+line_end: 98414
 dependencies:
   - "B.5.2"
   - "B.5.2.1"
@@ -177,6 +177,15 @@ Take one result still missing. For **each** way of getting it, pick one missing 
 If the offer adds only permanent starting supplies and leaves the rules unchanged, you must provide at least one member of the group. Different choices can give different groups. **Covering every such group suffices** for this result by the listed means. You need not list the groups. Add the offer and work forward again. If the result is still missing, work back using inputs still missing now. Each of those inputs was also missing before the offer. This gives a group the offer missed. Ask for one of its members or [invent a way around the dependence](https://fpf.tools/C.39.INV:4.3).
 
 **Which start costs least?** Compare a finite list of complete offers at known prices. On paper take the cheapest offer covering all groups found so far. Work forward from the original start with that offer. If it fails, add the missed group and [choose afresh from the whole list](https://fpf.tools/C.39:4.3.4.2). Each failure excludes at least that offer and spares every sufficient one. The first success therefore costs least. If no offer remains, none suffices.
+
+**Could a change of rules get us started?** An offer may give us a new way to obtain something. What would we receive at the start? What could we then do, and what would we still need to do it? Treat a standing permission as an input. To carry out the operation, obtain that permission **and** meet all the conditions for using it. If several permissions are needed, require them together. Crediting the result as soon as permission arrives can hide a plan in which no one can start.
+
+To compare offers that add operations, use the same finite list of possible inputs and results for all offers. Include what a new operation could supply. Keep the original operations and the assumptions of reusable inputs, compatible gains and ample time. Include the operations a proposed package would enable. Starting with the original supplies, obtain everything now within reach. If the required result is missing, take **all** the results still missing, including intermediate ones. Which other packages add an operation that supplies something in this group and needs no input from the group?
+
+* Every successful package must do this. Consider the first member of the group its users would obtain. No original operation could supply it from outside the group alone. Otherwise we would have reached it already.
+* Such a way in can still depend on work outside the group that the other package would leave impossible. Try that package from the original start too. Each failure gives a new requirement on the packages worth considering. Use the price comparison above, keeping **all** the requirements found so far. Use the full price of each package, counting a shared cost once.
+
+This can guide invention even without a catalogue of offers. Which operation could we arrange entirely from outside the group? Which prerequisite could we satisfy differently? Keep requirements on the result and on how we may obtain it. If granting access takes an opportunity away from someone else, check the changed arrangement as a whole ([C.40.JF §4.4](https://fpf.tools/C.40.JF:4.4)).
 
 **What must last?** For a loan, find what the builders can make before returning it. Can they finish with what remains? If a use consumes a resource or time is short, [compare the situations left by different uses](https://fpf.tools/C.39.INV:4.4.1). For repeated supply, work out what each further delivery needs at the start. Show how the same course of action can deliver what is due now and leave or restore those means in time. Follow this through the promised run. For continuing supply, show how to start and how to keep the work repeatable after each delivery. To [leave invention to the recipient](https://fpf.tools/C.40.JD:4.2), consider the first step they could try (§4.1). Which help would let them start, and which would give away how to get the effect? For a fresh attempt you could vary the means available or, if the task allows, the effect sought. What can they devise before anyone suggests a way?
 

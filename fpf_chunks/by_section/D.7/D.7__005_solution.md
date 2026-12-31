@@ -6,12 +6,12 @@ section_id: "D.7:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/D.7/D.7__005_solution.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "D.7 — Design a Service That Protects Those at Risk"
   - "D.7:4 — Solution"
-line_start: 115564
-line_end: 115686
+line_start: 116166
+line_end: 116288
 dependencies:
   - "C.32.LCA"
   - "C.43"

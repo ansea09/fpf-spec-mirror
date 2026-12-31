@@ -6,12 +6,12 @@ section_id: "C.19:3"
 section_title: "Forces"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.19/C.19__005_forces.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.19 — Explore-Exploit Live-Pool Governor"
   - "C.19:3 — Forces"
-line_start: 69790
-line_end: 69794
+line_start: 69839
+line_end: 69844
 dependencies:
   - "A.10"
   - "A.19.CPM"
@@ -47,7 +47,8 @@ keywords:
 ---
 
 ### C.19:3 - Forces
-- Readiness vs. continuation — exploitation needs its direct qualification, while active exploration and cheaper retention need their own prospective contribution and affordable commitments. None of these judgements follows from the others.
-- Heterogeneity vs. focus — fairness quotas by family vs. depth on proven lines.
-- Lens expressiveness vs. audit — scalarised choices must not be called 'the frontier' and MUST record lens ids.
+- Evidence sufficient to justify a trial may fall short of what the intended use requires. Insisting on evidence of success before a trial can keep us from finding out.
+- Reserving places for different families can protect alternatives. Where resources are shared, how much room will that leave for developing a promising line in depth?
+- A common score makes a choice easy to repeat. Its assumptions about value and measurement can exclude an alternative someone still needs.
+- Recording why we selected a line takes effort now. The reasons may be hardest to recover after the selection changes what people can observe.
 

@@ -6,12 +6,12 @@ section_id: "C.39.SC:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SC/C.39.SC__013_relations.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.39.SC — Track Structural Coordinates in Reasoning"
   - "C.39.SC:12 — Relations"
-line_start: 98818
-line_end: 98823
+line_start: 98920
+line_end: 98925
 dependencies:
   - "A.17"
   - "A.18"

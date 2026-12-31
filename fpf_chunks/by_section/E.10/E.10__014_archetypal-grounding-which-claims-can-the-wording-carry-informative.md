@@ -6,12 +6,12 @@ section_id: "E.10:12"
 section_title: "Archetypal grounding — Which claims can the wording carry? (informative)"
 source_path: "FPF-Spec.md"
 output_path: "by_section/E.10/E.10__014_archetypal-grounding-which-claims-can-the-wording-carry-informative.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "E.10 — Unified Lexical Rules for FPF"
   - "E.10:12 — Archetypal grounding — Which claims can the wording carry? (informative)"
-line_start: 125290
-line_end: 125333
+line_start: 125922
+line_end: 125965
 dependencies:
   - "A.10"
   - "A.15"

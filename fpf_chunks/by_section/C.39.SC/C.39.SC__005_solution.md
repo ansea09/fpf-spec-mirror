@@ -6,12 +6,12 @@ section_id: "C.39.SC:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.SC/C.39.SC__005_solution.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.39.SC — Track Structural Coordinates in Reasoning"
   - "C.39.SC:4 — Solution"
-line_start: 98664
-line_end: 98742
+line_start: 98741
+line_end: 98842
 dependencies:
   - "A.17"
   - "A.18"
@@ -58,7 +58,7 @@ Before using a result again, say what would have to be the same. Does one partic
 
 One model may list pairs of participants. Another may identify each occurrence of the relation and give its participants by role. From each occurrence recover the pairs those roles warrant. Could the same pairs come from one occurrence or several? Where the inference needs a shared occurrence, preserve what identifies it.
 
-When splitting an entry, try recombining its parts with those of another. While the link is known, you can give the parts a reference unique to that entry (§5.1). Check for lost and spurious connections. For a particular question, try [working directly from the reports](https://fpf.tools/C.39:4.3.4.4) (§4.3.1 for matching rows). For what actually happened, seek evidence from the work itself.
+When splitting an entry, try recombining its parts with those of another. While the link is known, you can give the parts a reference unique to that entry (§5.1). Check for lost and spurious connections. For a particular question, try [working directly from the reports](https://fpf.tools/C.39:4.3.4.4) (§4.3.1 for matching rows, §4.3.2 for a question of existence under additional rules). For what actually happened, seek evidence from the work itself.
 
 **Can I get here by one line of reasoning?** Begin with all starting positions consistent with what you know. From each, follow the permitted operation and keep the results consistent with the next observation or claim. Keep an earlier choice as long as it can constrain a later one. Retain the predecessor when you need to exhibit the path. At each step every survivor has a way to reach it, since you extended only reachable positions. Every possible path also survives if you included all the starts and allowed extensions. This supplies the test for any finite sequence; the sets themselves may require an argument rather than enumeration.
 
@@ -82,6 +82,29 @@ Each report gives the exact result of its query on the same source. We want one 
 If step 4 fails, the second source lacks that answer. Its reports still contain every row reported from the first. Any conjunctive query giving the required answer on the first reports would repeat it wrongly on the second because adding rows preserves a match.
 
 A rule such as uniqueness by record number may exclude either source. Account for it before ruling out a method. Other calculations may still work. To exclude **every** way of getting an exact answer from the reports alone, look for admissible sources with identical reports and different answers (§4.1).
+
+##### C.39.SC:4.3.2 - Can the rules of the field restore a lost connection?
+
+A report omits who took part in two activities. A rule may imply that the participants must have been the same, or let you recover the needed conclusion by a different route. Can **any** question in the language of §4.3.1 recover whether the original match exists?
+
+Use this construction for a yes or no question. The question and each proposed replacement ask for a simultaneous match of a finite set of rows, with no constants. Specify which relations the recipient may see. Use the field rules and the rules relating the original and visible facts. In the rules too, use only variables for participants and finitely many rows. Write each rule in one of these forms.
+
+* Whenever these rows match, these further rows must match together. Carry the indicated participants over. Some further participants may be left unspecified.
+* Whenever these rows match, two of the participants must be the same.
+
+For an exact report give both directions, including what must have been there to produce each report row. Treat the actual report as all the visible facts of that kind in the situation in question. Here we allow every situation satisfying the rules. We assume no extra limit on the population, no demands for different participants, no exceptions and no alternative conclusions to a rule. Use the following test when both constructions finish.
+
+1. **Complete the question.** Start from the marked rows in §4.3.1, step 1. For each match of each rule, supply its whole consequence if still missing. Give fresh marks to new unknowns, repeating each mark where the rule does. Different marks need not stand for different things. When equality is forced, merge the marks everywhere. Look for new matches after additions and mergers. Continue until every consequence holds.
+2. **Keep what the recipient can see.** Copy just the visible rows from this first completed collection, retaining every repetition of a mark. Read them as a question asking for a simultaneous match. Include the possibility of an empty collection.
+3. **Complete again**, starting with just that copy. Apply the same rules, supplying new marks as needed. Can the original question find a match in this second completed collection? If so, use the question from step 2. Otherwise there is no equivalent question of the specified form using only those visible relations.
+
+**Why does that settle it?** Any actual match of the starting rows gives values to their marks. Each added consequence can be realised there by the rule. Each forced merger agrees with those values. Thus you can interpret the completed collection wherever the start matches. The collection is itself a possible situation. Take exactly the rows you obtained, using one participant for each surviving mark, with an arbitrary participant if there are none. All the rules hold because you finished applying them.
+
+So wherever the original question succeeds, the visible question succeeds by the first construction. Wherever the visible question succeeds, every match in the second construction carries over. This proves the converse if step 3 succeeds.
+
+If it fails, the original question succeeds in the first situation and fails in the second. Any replacement of the stated form would have a match in the visible part of the first. All those rows carried over to the second, possibly with marks merged. They still give a match. The replacement would answer yes in error. To exclude **all** ways of answering, the difference between carrying over these rows and having identical visible information still matters (§4.3.1).
+
+At a failure, look for positions that could not be filled together. Who could establish the missing link before giving up the original records? Check whether a further rule really holds in the field before using it to connect them ([F.0.2.OA §4.3](https://fpf.tools/F.0.2.OA:4.3)). If the construction never finishes, or the answer depends on counts, absence, timing or independent choice, recover the argument for that question. A match alone establishes existence.
 
 #### C.39.SC:4.4 - Return with what the branches warrant
 

@@ -6,12 +6,12 @@ section_id: "A.6.CO:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO/A.6.CO__003_problem.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.6.CO — Design Cooperation Between Autonomous Agents"
   - "A.6.CO:2 — Problem"
-line_start: 18529
-line_end: 18532
+line_start: 18536
+line_end: 18539
 dependencies:
   - "A.2.3"
   - "A.6.C"

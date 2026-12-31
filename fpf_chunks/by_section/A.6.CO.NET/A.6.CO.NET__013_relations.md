@@ -6,12 +6,12 @@ section_id: "A.6.CO.NET:12"
 section_title: "Relations"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO.NET/A.6.CO.NET__013_relations.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.6.CO.NET — Design an Offer Through a Group or Intermediary"
   - "A.6.CO.NET:12 — Relations"
-line_start: 18768
-line_end: 18771
+line_start: 18777
+line_end: 18780
 dependencies:
   - "A.6.C"
   - "A.6.CO"

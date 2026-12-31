@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/A.6.CO.RE.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.6.CO.RE — Decide What to Rely On and What to Check"
-line_start: 19085
-line_end: 19183
+line_start: 19094
+line_end: 19192
 dependencies:
   - "A.10"
   - "A.6.CO"

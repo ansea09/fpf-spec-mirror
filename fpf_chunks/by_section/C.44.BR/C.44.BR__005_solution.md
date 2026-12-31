@@ -6,12 +6,12 @@ section_id: "C.44.BR:4"
 section_title: "Solution"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44.BR/C.44.BR__005_solution.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.44.BR — Decide What Can Wait Until You Return"
   - "C.44.BR:4 — Solution"
-line_start: 112300
-line_end: 112392
+line_start: 112519
+line_end: 112611
 dependencies:
   - "A.15.10"
   - "A.15.7"

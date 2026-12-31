@@ -6,18 +6,20 @@ section_id: "C.44:8"
 section_title: "Common Anti-Patterns and How to Avoid Them"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.44/C.44__009_common-anti-patterns-and-how-to-avoid-them.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.44 — Engineer Attention Control for Work with Multiple Demands"
   - "C.44:8 — Common Anti-Patterns and How to Avoid Them"
-line_start: 112230
-line_end: 112239
+line_start: 112442
+line_end: 112451
 dependencies:
   - "A.15.8"
   - "C.27.RTA"
   - "C.39.QR"
   - "C.43"
+  - "C.44.AR"
   - "C.44.BR"
+  - "C.44.RG"
 keywords:
 ---
 

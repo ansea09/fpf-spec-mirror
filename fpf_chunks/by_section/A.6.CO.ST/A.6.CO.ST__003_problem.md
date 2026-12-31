@@ -6,12 +6,12 @@ section_id: "A.6.CO.ST:2"
 section_title: "Problem"
 source_path: "FPF-Spec.md"
 output_path: "by_section/A.6.CO.ST/A.6.CO.ST__003_problem.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "A.6.CO.ST — Coordinate Through the Work Itself"
   - "A.6.CO.ST:2 — Problem"
-line_start: 18889
-line_end: 18892
+line_start: 18898
+line_end: 18901
 dependencies:
   - "A.3.3.TR"
   - "A.6.CO"

@@ -6,12 +6,12 @@ section_id: "C.39.INV:11"
 section_title: "SoTA-Echoing"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.39.INV/C.39.INV__012_sota-echoing.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.39.INV — Invent a Method"
   - "C.39.INV:11 — SoTA-Echoing"
-line_start: 98397
-line_end: 98424
+line_start: 98472
+line_end: 98501
 dependencies:
   - "B.5.2"
   - "B.5.2.1"
@@ -36,6 +36,8 @@ keywords:
 **Inventing the means.** [Dorst, pp. 523–525](https://doi.org/10.1016/j.destud.2011.07.006) distinguishes design with a known working principle from the search for both principle and arrangement. [Koskela and Kroll](https://doi.org/10.1017/S0890060420000165) also examine the inventive choice of what to tackle first in a design process. In §4 we adapt that question to a stalled search. When the principle is missing, abstract a dependence (§4.3). Compare the expected behaviour with what the arrangement would produce, following [Gero and Kannengiesser, Fig. 1](https://doi.org/10.1016/j.destud.2003.10.010). These distinctions can redirect the search. Test the proposed connection before relying on it.
 
 **Who can start?** [Allamigeon, §4.1, pp. 58–59, Fig. 4.1](https://www.cmap.polytechnique.fr/~allamigeon/publications/thesis.pdf#page=59) presents Gallo and colleagues’ reachability algorithm for directed hypergraphs. To adapt the single source, let a common start supply all the initial means together. In Petri nets, any move supplying a member of a siphon needs a member as input ([Esparza, Definition 4.4.1 and Proposition 4.4.2](https://www.cse.iitb.ac.in/~akshayss/courses/cs735/Esparza-lecture-notes.pdf#page=90)). This explains why a group can stay empty. The sufficiency of covering the groups in §4.5 depends on retaining the inputs. Reaching each of two consumable inputs separately may leave no way of using them together.
+
+**How can failed proposals guide the next choice?** [Chandrasekaran, Karp, Moreno-Centeno and Vempala, §2.1](https://arxiv.org/pdf/1102.1472#page=5) solve a hitting set problem using the sets missed so far. In §4.5 the search from the original supplies tells us which offers cannot work. The comparison by price uses the same argument. The least cost of meeting the requirements found so far gives a lower bound on the cost of success. A feasible package at that price attains it. Finding that package can itself take considerable work.
 
 **Joining the searches.** [Vazirani and colleagues, Fig. 1 and Table 4](https://doi.org/10.1038/s41598-023-50232-y) use BrainSwarming to connect goals with features of resources. [Poole and Mackworth, §6.5](https://www.cs.ubc.ca/~poole/aibook/3e/html/ArtInt3e.Ch6.S5.html) protect a causal link in a partial-order plan by placing a threatening action outside it. In §4.4, when both orders fail, the reasons they fail suggest which part to split off. The planning argument assumes given actions. Splitting one is a design proposal.
 

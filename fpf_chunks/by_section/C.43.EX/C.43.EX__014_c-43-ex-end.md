@@ -6,12 +6,12 @@ section_id: "C.43.EX:End"
 section_title: "C.43.EX:End"
 source_path: "FPF-Spec.md"
 output_path: "by_section/C.43.EX/C.43.EX__014_c-43-ex-end.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "C.43.EX — Explain a Control Response"
   - "C.43.EX:End — C.43.EX:End"
-line_start: 111643
-line_end: 111644
+line_start: 111814
+line_end: 111815
 dependencies:
   - "C.28.CM"
   - "C.28.MR"

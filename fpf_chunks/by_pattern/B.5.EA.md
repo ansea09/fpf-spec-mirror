@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/B.5.EA.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "B.5.EA — Articulate a Distinction from Experience"
-line_start: 52917
-line_end: 53094
+line_start: 52974
+line_end: 53151
 dependencies:
   - "B.5"
   - "B.5.4"

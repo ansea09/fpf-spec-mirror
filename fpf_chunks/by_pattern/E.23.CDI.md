@@ -6,11 +6,11 @@ section_id: null
 section_title: null
 source_path: "FPF-Spec.md"
 output_path: "by_pattern/E.23.CDI.md"
-commit_sha: "fe60ff6cc53f5f90b645efe78f2f8301315f85d7"
+commit_sha: "de15024943881132b766518167456654e7b1f59d"
 heading_path:
   - "E.23.CDI — Developing Capability for a Named Work Family"
-line_start: 142302
-line_end: 142611
+line_start: 142943
+line_end: 143252
 dependencies:
   - "A.15.1"
   - "A.2.2"
